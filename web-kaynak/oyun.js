@@ -11,7 +11,8 @@ import { OutputPass } from './ekler/OutputPass.js';
 // Kayıt ve ayarlar
 // =====================================================================
 const KAYIT = 'yildizAkincisi.v1';
-const BOLUM_SAYISI = 10;
+const BOLUM_SAYISI = 30;
+const SONSUZ_ESIK = 10; // sonsuz mod 10. bölümden sonra açılır (eski kayıtlarda açık kalsın)
 function yeniProfil() {
   return {
     acik: 1, rekor: 0, altin: 0, yildiz: {},
@@ -868,8 +869,183 @@ const BOLUMLER = [
     renk: { ana: 0xffb040, isik: 0xffee88, kaya: 0x6a4a2a, kayaIsik: 0xff6600, duvar: 0xc0a888 },
     turler: { avci: 2, dalga: 2, tank: 2, kamikaze: 2, mayin: 1, bolucu: 2, keskin: 1.5, isinlanan: 1.5, yuva: 0.8 },
     siklik: 0.85, duvar: 16, simsek: 10, boss: 'imparator', bossMuzik: 'muzik_son_boss',
-    ipucu: 'Son bölüm! Bütün düşmanlar, duvarlar ve şimşekler burada. Karanlık İmparator seni bekliyor.'
+    ipucu: 'Birinci galaksinin son bölümü! Bütün düşmanlar, duvarlar ve şimşekler burada. Karanlık İmparator seni bekliyor.'
+  },
+  // ===================== 2. GALAKSİ (11-20) =====================
+  {
+    ad: 'Meteor Yağmuru', muzik: 'muzik_1', sure: 135,
+    sis: 0x0a0604, isik1: 0xffc89a, isik2: 0x2a1408,
+    gezegen: { renk: ['#e0b080', '#9a6a40', '#3a2410'], boy: 100, x: -150, y: 45, serit: false, isik: 0x221000 },
+    bulut: ['rgba(255,170,100,A)', 'rgba(255,110,60,A)'],
+    renk: { ana: 0xcc5522, isik: 0xffaa44, kaya: 0x9a7a5a, kayaIsik: 0x552200 },
+    turler: { kaya: 7, mayin: 2, avci: 3, kamikaze: 2 }, siklik: 0.9, boss: 'gokkral',
+    ipucu: 'İkinci galaksiye hoş geldin! Gökten taş yağıyor. Büyük taşlar ikiye bölünür, dikkat et.'
+  },
+  {
+    ad: 'Donmuş Ay', muzik: 'muzik_2', sure: 135,
+    sis: 0x060e18, isik1: 0xd8f4ff, isik2: 0x18304a,
+    gezegen: { renk: ['#ffffff', '#b8e8ff', '#5a9ad0'], boy: 95, x: 140, y: -40, serit: false, isik: 0x224466 },
+    bulut: ['rgba(160,230,255,A)', 'rgba(220,240,255,A)'],
+    renk: { ana: 0x5ab0ff, isik: 0xaaffff, kaya: 0xd8f4ff, kayaIsik: 0x3388cc },
+    turler: { mayin: 3, dalga: 3, avci: 2, kaya: 3, bolucu: 1 }, siklik: 0.9, boss: 'karcanavari'
+  },
+  {
+    ad: 'Mantar Gezegeni', muzik: 'muzik_3', sure: 140,
+    sis: 0x0a0612, isik1: 0xe0a0ff, isik2: 0x2a1030,
+    gezegen: { renk: ['#ff9ae0', '#a04ab0', '#3a1040'], boy: 110, x: -130, y: -45, serit: true, isik: 0x330a33 },
+    bulut: ['rgba(255,120,220,A)', 'rgba(140,255,160,A)'],
+    renk: { ana: 0xd055c0, isik: 0x88ff99, kaya: 0x6a3a5a, kayaIsik: 0x33ff66 },
+    turler: { bolucu: 3, sinek: 3, dalga: 2, kamikaze: 2 }, siklik: 0.88, boss: 'sporana',
+    ipucu: 'Mantar gezegeninde bölünen yaratıklar çok. Vurduğunda üç küçük sineğe ayrılırlar.'
+  },
+  {
+    ad: 'Volkan Ayı', muzik: 'muzik_4', sure: 140,
+    sis: 0x140402, isik1: 0xff9a6a, isik2: 0x3a0800,
+    gezegen: { renk: ['#ffcc55', '#e0400a', '#300400'], boy: 115, x: 150, y: 35, serit: false, isik: 0x881100 },
+    bulut: ['rgba(255,90,30,A)', 'rgba(255,200,60,A)'],
+    renk: { ana: 0xff4411, isik: 0xffee33, kaya: 0x4a1a0a, kayaIsik: 0xff4400 },
+    turler: { tank: 3, kamikaze: 3, kaya: 2, mayin: 2, avci: 2 }, siklik: 0.88, boss: 'magma'
+  },
+  {
+    ad: 'Solucan Deliği', muzik: 'muzik_5', sure: 145,
+    sis: 0x04020e, isik1: 0xa0b0ff, isik2: 0x100a33,
+    gezegen: { renk: ['#000000', '#1a2a6a', '#000000'], boy: 100, x: 0, y: 55, serit: true, isik: 0x2244cc },
+    bulut: ['rgba(90,120,255,A)', 'rgba(200,90,255,A)'],
+    renk: { ana: 0x4a5aff, isik: 0xcc88ff, kaya: 0x2a2a4a, kayaIsik: 0x4433cc },
+    turler: { isinlanan: 4, avci: 2, dalga: 2, kamikaze: 2, mayin: 1 }, siklik: 0.86, boss: 'bosluk',
+    ipucu: 'Solucan deliğinde düşmanlar ışınlanıp aniden yer değiştirir. Sesi duyunca hazır ol.'
+  },
+  {
+    ad: 'İstasyon Harabesi', muzik: 'muzik_6', sure: 140,
+    sis: 0x0a0a0c, isik1: 0xc8d0e0, isik2: 0x1a1c22,
+    gezegen: { renk: ['#a0a8b0', '#50585e', '#181a1e'], boy: 100, x: -140, y: 40, serit: true, isik: 0x111418 },
+    bulut: ['rgba(140,160,190,A)', 'rgba(255,150,80,A)'],
+    renk: { ana: 0x8a8f99, isik: 0xff8833, kaya: 0x55585e, kayaIsik: 0x332200, duvar: 0xa0a4ac },
+    turler: { tank: 2, bolucu: 2, avci: 3, kaya: 2, mayin: 2 }, siklik: 0.88, duvar: 13, boss: 'pasli'
+  },
+  {
+    ad: 'Plazma Kasırgası', muzik: 'muzik_7', sure: 140,
+    sis: 0x0a0418, isik1: 0xd0a0ff, isik2: 0x1a0a40,
+    gezegen: { renk: ['#f0c8ff', '#9a4aff', '#200a50'], boy: 110, x: 140, y: 40, serit: true, isik: 0x331166 },
+    bulut: ['rgba(190,90,255,A)', 'rgba(90,200,255,A)'],
+    renk: { ana: 0x8a3aff, isik: 0x66eeff, kaya: 0x3a2a66, kayaIsik: 0x5522cc },
+    turler: { isinlanan: 3, dalga: 3, sinek: 3, avci: 2 }, siklik: 0.86, simsek: 7, boss: 'yildirimejder'
+  },
+  {
+    ad: 'Elmas Mağarası', muzik: 'muzik_8', sure: 145,
+    sis: 0x041014, isik1: 0xa0fff0, isik2: 0x0a2a2a,
+    gezegen: { renk: ['#e0fff8', '#4adcc8', '#0a4a44'], boy: 105, x: -130, y: -40, serit: false, isik: 0x115544 },
+    bulut: ['rgba(90,255,220,A)', 'rgba(200,255,255,A)'],
+    renk: { ana: 0x2ad0c0, isik: 0xccffff, kaya: 0xa0fff0, kayaIsik: 0x22aa99, duvar: 0x88d8d0 },
+    turler: { keskin: 3, kaya: 3, bolucu: 2, avci: 2 }, siklik: 0.86, duvar: 12, boss: 'elmasakrep'
+  },
+  {
+    ad: 'Mekanik Ay', muzik: 'muzik_9', sure: 145,
+    sis: 0x0c0a06, isik1: 0xffe0a0, isik2: 0x2a2010,
+    gezegen: { renk: ['#ffe8a0', '#a08040', '#302410'], boy: 105, x: 130, y: -40, serit: true, isik: 0x332200 },
+    bulut: ['rgba(255,210,90,A)', 'rgba(255,90,60,A)'],
+    renk: { ana: 0xb09040, isik: 0xff5533, kaya: 0x6a5a3a, kayaIsik: 0x331100, duvar: 0xc8b088 },
+    turler: { yuva: 1.5, tank: 2, keskin: 2, kamikaze: 2, sinek: 2 }, siklik: 0.85, duvar: 14, boss: 'demirkral'
+  },
+  {
+    ad: 'Süpernova', muzik: 'muzik_10', sure: 150,
+    sis: 0x100808, isik1: 0xffd0c0, isik2: 0x331010,
+    gezegen: { renk: ['#ffffff', '#ff8a6a', '#6a0a1a'], boy: 150, x: 0, y: 60, serit: false, isik: 0x881a22 },
+    bulut: ['rgba(255,120,90,A)', 'rgba(255,220,120,A)', 'rgba(160,90,255,A)'],
+    renk: { ana: 0xff6a5a, isik: 0xffee99, kaya: 0x6a3a2a, kayaIsik: 0xff5500, duvar: 0xd0a898 },
+    turler: { avci: 2, dalga: 2, tank: 2, kamikaze: 2, mayin: 1, bolucu: 2, keskin: 1.5, isinlanan: 1.5, yuva: 0.8 },
+    siklik: 0.82, duvar: 15, simsek: 9, boss: 'golgekralice', bossMuzik: 'muzik_son_boss',
+    ipucu: 'İkinci galaksinin son bölümü! Bir yıldız patlıyor. Gölge Kraliçe seni bekliyor.'
+  },
+  // ===================== 3. GALAKSİ (21-30) =====================
+  {
+    ad: 'Asit Bulutları', muzik: 'muzik_3', sure: 145,
+    sis: 0x061006, isik1: 0xccff88, isik2: 0x1a2a08,
+    gezegen: { renk: ['#eaff88', '#7acc22', '#1a3a08'], boy: 110, x: 140, y: 45, serit: true, isik: 0x224400 },
+    bulut: ['rgba(180,255,60,A)', 'rgba(255,255,90,A)'],
+    renk: { ana: 0x88dd22, isik: 0xeeff44, kaya: 0x4a5a2a, kayaIsik: 0x88ff00 },
+    turler: { yuva: 1, sinek: 3, dalga: 3, kamikaze: 2, mayin: 2 }, siklik: 0.84, boss: 'zehirkovan',
+    ipucu: 'Üçüncü galaksiye hoş geldin! Burası en zor yer. Asit bulutlarında sinek robotlar çok.'
+  },
+  {
+    ad: 'Kuyruklu Yıldız Yolu', muzik: 'muzik_2', sure: 145,
+    sis: 0x040a14, isik1: 0xb0e0ff, isik2: 0x0a2040,
+    gezegen: { renk: ['#ffffff', '#7ac8ff', '#10305a'], boy: 90, x: -150, y: -45, serit: false, isik: 0x113366 },
+    bulut: ['rgba(120,200,255,A)', 'rgba(255,255,255,A)'],
+    renk: { ana: 0x44aaff, isik: 0xffffff, kaya: 0xc0e4ff, kayaIsik: 0x4499dd },
+    turler: { kaya: 5, kamikaze: 3, avci: 3, mayin: 2, keskin: 1 }, siklik: 0.84, boss: 'kuyrukluyildiz'
+  },
+  {
+    ad: 'Pulsar Fırtınası', muzik: 'muzik_7', sure: 145,
+    sis: 0x020814, isik1: 0x90d8ff, isik2: 0x082040,
+    gezegen: { renk: ['#ffffff', '#44c8ff', '#062a55'], boy: 80, x: 150, y: 50, serit: true, isik: 0x1166aa },
+    bulut: ['rgba(60,200,255,A)', 'rgba(255,255,160,A)'],
+    renk: { ana: 0x22aaff, isik: 0xffff88, kaya: 0x2a4a66, kayaIsik: 0x2288ff },
+    turler: { isinlanan: 3, dalga: 3, avci: 3, sinek: 2, keskin: 1 }, siklik: 0.83, simsek: 5, boss: 'pulsarkus',
+    ipucu: 'Pulsar fırtınasında şimşekler çok sık çakar. Uyarı sesini duyar duymaz kaç.'
+  },
+  {
+    ad: 'Lav Kuşağı', muzik: 'muzik_4', sure: 150,
+    sis: 0x120402, isik1: 0xffa070, isik2: 0x3a0a00,
+    gezegen: { renk: ['#ffe080', '#ff5a10', '#400800'], boy: 125, x: -140, y: 35, serit: true, isik: 0xaa2200 },
+    bulut: ['rgba(255,80,20,A)', 'rgba(255,170,40,A)'],
+    renk: { ana: 0xff5511, isik: 0xffdd22, kaya: 0x5a1a08, kayaIsik: 0xff5500 },
+    turler: { tank: 3, kaya: 3, kamikaze: 3, mayin: 2, bolucu: 2 }, siklik: 0.83, boss: 'atesyilani'
+  },
+  {
+    ad: 'Korsan Üssü', muzik: 'muzik_6', sure: 150,
+    sis: 0x0c0806, isik1: 0xffcc90, isik2: 0x2a1808,
+    gezegen: { renk: ['#c09060', '#6a4a2a', '#1a1008'], boy: 100, x: 140, y: -45, serit: false, isik: 0x221100 },
+    bulut: ['rgba(255,150,70,A)', 'rgba(255,60,60,A)'],
+    renk: { ana: 0x9a6a3a, isik: 0xff4433, kaya: 0x5a4a3a, kayaIsik: 0x330a00, duvar: 0xb09878 },
+    turler: { avci: 3, tank: 2, keskin: 2, kamikaze: 2, bolucu: 2 }, siklik: 0.82, duvar: 12, boss: 'korsan',
+    ipucu: 'Korsanların üssü dev duvarlarla korunuyor. Boşluğu bul, içinden geç.'
+  },
+  {
+    ad: 'Yansıma Kristalleri', muzik: 'muzik_8', sure: 150,
+    sis: 0x0e0614, isik1: 0xffc0f0, isik2: 0x2a0a30,
+    gezegen: { renk: ['#ffe0ff', '#ff6ad8', '#4a0a40'], boy: 105, x: -130, y: 45, serit: true, isik: 0x550a44 },
+    bulut: ['rgba(255,110,220,A)', 'rgba(150,220,255,A)'],
+    renk: { ana: 0xff55cc, isik: 0xaaffff, kaya: 0xffc0f0, kayaIsik: 0xcc3399, duvar: 0xe0a8d8 },
+    turler: { keskin: 3, kaya: 3, isinlanan: 2, bolucu: 2, avci: 1 }, siklik: 0.82, duvar: 12, boss: 'aynaorumcek'
+  },
+  {
+    ad: 'Siber Kovan', muzik: 'muzik_9', sure: 150,
+    sis: 0x060a0a, isik1: 0xa0ffe0, isik2: 0x0a2420,
+    gezegen: { renk: ['#c8fff0', '#3aa890', '#0a2a24'], boy: 110, x: 130, y: 40, serit: true, isik: 0x0a3a30 },
+    bulut: ['rgba(60,255,200,A)', 'rgba(255,60,120,A)'],
+    renk: { ana: 0x33bb99, isik: 0xff3388, kaya: 0x3a5a54, kayaIsik: 0x00ffaa, duvar: 0x88c8b8 },
+    turler: { yuva: 2, sinek: 2, tank: 2, keskin: 2, kamikaze: 2 }, siklik: 0.8, duvar: 14, boss: 'makinekovan'
+  },
+  {
+    ad: 'Karanlık Bulutsu', muzik: 'muzik_5', sure: 150,
+    sis: 0x060208, isik1: 0xc090ff, isik2: 0x18062a,
+    gezegen: { renk: ['#1a0a2a', '#4a1a6a', '#000000'], boy: 110, x: -120, y: -45, serit: true, isik: 0x7722cc },
+    bulut: ['rgba(150,60,255,A)', 'rgba(255,60,160,A)'],
+    renk: { ana: 0x8833ff, isik: 0xff55aa, kaya: 0x2a1a3a, kayaIsik: 0x6622aa },
+    turler: { isinlanan: 3, avci: 2, tank: 2, kamikaze: 2, mayin: 2, sinek: 2 }, siklik: 0.8, simsek: 9, boss: 'karagoz'
+  },
+  {
+    ad: 'Galaksi Kapısı', muzik: 'muzik_1', sure: 155,
+    sis: 0x0a0a10, isik1: 0xe0e0ff, isik2: 0x202040,
+    gezegen: { renk: ['#ffffff', '#a0a0ff', '#20205a'], boy: 120, x: 140, y: 50, serit: true, isik: 0x333388 },
+    bulut: ['rgba(170,170,255,A)', 'rgba(255,200,120,A)'],
+    renk: { ana: 0x8888ee, isik: 0xffdd66, kaya: 0x5a5a7a, kayaIsik: 0x4444aa, duvar: 0xb0b0d8 },
+    turler: { avci: 2, dalga: 2, tank: 2, kamikaze: 2, bolucu: 2, keskin: 2, isinlanan: 2, kaya: 2 },
+    siklik: 0.8, duvar: 13, simsek: 10, boss: 'kapibekcisi',
+    ipucu: 'Evrenin kalbine açılan kapıdasın. Kapı Bekçisi seni geçirmek istemiyor.'
+  },
+  {
+    ad: 'Evrenin Kalbi', muzik: 'muzik_10', sure: 160,
+    sis: 0x0c0604, isik1: 0xfff0c0, isik2: 0x331a08,
+    gezegen: { renk: ['#ffffff', '#ffd060', '#602000'], boy: 160, x: 0, y: 60, serit: true, isik: 0x884400 },
+    bulut: ['rgba(255,220,120,A)', 'rgba(255,100,200,A)', 'rgba(100,200,255,A)'],
+    renk: { ana: 0xffc040, isik: 0xffffff, kaya: 0x6a4a2a, kayaIsik: 0xff8800, duvar: 0xd8c098 },
+    turler: { avci: 2, dalga: 2, tank: 2, kamikaze: 2, mayin: 1, bolucu: 2, keskin: 2, isinlanan: 2, yuva: 1 },
+    siklik: 0.78, duvar: 14, simsek: 9, boss: 'kozmikimparator', bossMuzik: 'muzik_son_boss',
+    ipucu: 'Son bölüm! Evrenin kalbindesin. Kozmik İmparator en güçlü düşman. Bütün gücünle savaş!'
   }
+
 ];
 
 // =====================================================================
@@ -886,7 +1062,31 @@ const BOSSLAR = {
   kristal: { ad: 'Kristal Örümcek', can: 200, renk: 0x9a5cff, isik: 0xff88ff, parca: 6, saldirilar: ['halka', 'yayilim', 'nisan', 'kaya'], hiz: 1.2, govde: 'kristal' },
   robot: { ad: 'Robot Komutan', can: 220, renk: 0x7a8a99, isik: 0xff3344, parca: 4, saldirilar: ['cagir', 'lazer', 'yayilim', 'nisan', 'halka'], hiz: 1.15, govde: 'robot' },
   imparator: { ad: 'Karanlık İmparator', can: 280, renk: 0x1a0f2a, isik: 0xffd23a, parca: 6, ikinciHalka: true,
-    saldirilar: ['lazer', 'cagir', 'halka', 'nisan', 'yayilim', 'kaya', 'lazer'], hiz: 1.35, govde: 'imparator' }
+    saldirilar: ['lazer', 'cagir', 'halka', 'nisan', 'yayilim', 'kaya', 'lazer'], hiz: 1.35, govde: 'imparator' },
+  // 2. galaksi
+  gokkral: { ad: 'Göktaşı Kralı', can: 240, renk: 0x9a6a4a, isik: 0xffaa33, parca: 4, saldirilar: ['kaya', 'yayilim', 'kaya', 'halka'], hiz: 1.1, govde: 'kaya' },
+  karcanavari: { ad: 'Kar Canavarı', can: 250, renk: 0xe0f6ff, isik: 0x66ddff, parca: 4, saldirilar: ['halka', 'nisan', 'yayilim', 'halka'], hiz: 1.2, govde: 'buz' },
+  sporana: { ad: 'Spor Ana', can: 260, renk: 0xb04ab0, isik: 0x88ff99, parca: 5, saldirilar: ['cagir', 'yayilim', 'halka', 'cagir'], hiz: 1.1, govde: 'kovan' },
+  magma: { ad: 'Magma Devi', can: 275, renk: 0xaa2a0a, isik: 0xffee33, parca: 5, saldirilar: ['lazer', 'halka', 'kaya', 'nisan'], hiz: 1.25, govde: 'alev' },
+  bosluk: { ad: 'Boşluk Gözü', can: 290, renk: 0x1a2a6a, isik: 0x88aaff, parca: 6, saldirilar: ['lazer', 'cagir', 'halka', 'nisan', 'yayilim'], hiz: 1.35, govde: 'goz' },
+  pasli: { ad: 'Paslı Dev', can: 300, renk: 0x7a5a3a, isik: 0xff7722, parca: 5, saldirilar: ['kaya', 'yayilim', 'cagir', 'nisan', 'halka'], hiz: 1.1, govde: 'hurda' },
+  yildirimejder: { ad: 'Yıldırım Ejderi', can: 310, renk: 0x5a2aaa, isik: 0x66eeff, parca: 5, saldirilar: ['lazer', 'halka', 'nisan', 'lazer', 'yayilim'], hiz: 1.45, govde: 'firtina' },
+  elmasakrep: { ad: 'Elmas Akrep', can: 320, renk: 0x2ab0a0, isik: 0xccffff, parca: 6, saldirilar: ['halka', 'yayilim', 'nisan', 'kaya', 'nisan'], hiz: 1.25, govde: 'kristal' },
+  demirkral: { ad: 'Demir Kral', can: 335, renk: 0x9a8050, isik: 0xff5533, parca: 5, saldirilar: ['cagir', 'lazer', 'yayilim', 'nisan', 'halka'], hiz: 1.2, govde: 'robot' },
+  golgekralice: { ad: 'Gölge Kraliçe', can: 380, renk: 0x2a0a2a, isik: 0xff6a8a, parca: 6, ikinciHalka: true,
+    saldirilar: ['lazer', 'cagir', 'halka', 'nisan', 'yayilim', 'kaya', 'lazer'], hiz: 1.4, govde: 'imparator' },
+  // 3. galaksi
+  zehirkovan: { ad: 'Zehir Kovanı', can: 360, renk: 0x6aaa1a, isik: 0xeeff44, parca: 6, saldirilar: ['cagir', 'yayilim', 'halka', 'cagir', 'nisan'], hiz: 1.2, govde: 'kovan' },
+  kuyrukluyildiz: { ad: 'Buz Kuyrukluyıldız', can: 370, renk: 0xc0e8ff, isik: 0xffffff, parca: 5, saldirilar: ['kaya', 'halka', 'nisan', 'yayilim', 'kaya'], hiz: 1.35, govde: 'buz' },
+  pulsarkus: { ad: 'Pulsar Kuşu', can: 380, renk: 0x1a6aaa, isik: 0xffff88, parca: 5, saldirilar: ['lazer', 'halka', 'lazer', 'nisan', 'yayilim'], hiz: 1.5, govde: 'firtina' },
+  atesyilani: { ad: 'Ateş Yılanı', can: 390, renk: 0xcc3a0a, isik: 0xffdd22, parca: 6, saldirilar: ['lazer', 'halka', 'kaya', 'nisan', 'yayilim'], hiz: 1.35, govde: 'alev' },
+  korsan: { ad: 'Korsan Kaptan', can: 400, renk: 0x6a4a2a, isik: 0xff4433, parca: 6, saldirilar: ['kaya', 'yayilim', 'cagir', 'nisan', 'lazer'], hiz: 1.2, govde: 'hurda' },
+  aynaorumcek: { ad: 'Ayna Örümcek', can: 410, renk: 0xdd44bb, isik: 0xaaffff, parca: 6, saldirilar: ['halka', 'yayilim', 'nisan', 'kaya', 'lazer'], hiz: 1.3, govde: 'kristal' },
+  makinekovan: { ad: 'Makine Kovanı', can: 420, renk: 0x2a9a80, isik: 0xff3388, parca: 6, saldirilar: ['cagir', 'lazer', 'yayilim', 'nisan', 'halka', 'cagir'], hiz: 1.25, govde: 'robot' },
+  karagoz: { ad: 'Kara Göz', can: 430, renk: 0x220a3a, isik: 0xff55aa, parca: 6, saldirilar: ['lazer', 'cagir', 'halka', 'nisan', 'yayilim', 'lazer'], hiz: 1.45, govde: 'goz' },
+  kapibekcisi: { ad: 'Kapı Bekçisi', can: 450, renk: 0x6a6a9a, isik: 0xffdd66, parca: 6, saldirilar: ['kaya', 'yayilim', 'halka', 'lazer', 'nisan', 'cagir'], hiz: 1.3, govde: 'kaya' },
+  kozmikimparator: { ad: 'Kozmik İmparator', can: 520, renk: 0x3a2a0a, isik: 0xffffff, parca: 6, ikinciHalka: true,
+    saldirilar: ['lazer', 'cagir', 'halka', 'nisan', 'yayilim', 'kaya', 'lazer', 'halka'], hiz: 1.5, govde: 'imparator' }
 };
 
 const BOSS_OLCEK = 1.7;
@@ -1232,7 +1432,7 @@ function dusmanEkle(tur, x, y, z, ek = {}) {
   if (tur === 'kaya') { const s = ek.boy || rastgele(0.9, 1.7); grup.scale.setScalar(s); ek.boy = s; }
   grup.position.set(x, y, z);
   dunya.add(grup);
-  const bolumCarpan = oyun.sonsuz ? 1 + oyun.sonsuzSeviye * 0.15 : 1 + (oyun.bolumNo - 1) * 0.1;
+  const bolumCarpan = oyun.sonsuz ? 1 + oyun.sonsuzSeviye * 0.15 : (oyun.bolumNo <= 10 ? 1 + (oyun.bolumNo - 1) * 0.1 : 1.9 + (oyun.bolumNo - 10) * 0.04);
   const can = Math.max(1, Math.round(t.can * oyun.z.dusmanCan * (ek.boy ? ek.boy : 1) * bolumCarpan));
   const d = {
     tur, grup, x, y, z, can, maxCan: can, r: t.r * (ek.boy || 1),
@@ -2039,14 +2239,16 @@ function bolumBitti() {
   const ozet = 'Puan ' + puan + ' · Düşman ' + oyun.oldurulen + ' · Altın +' + toplam + ' (toplam ' + p.altin + ')';
   const altinSoz = 'Bu bölümde ' + oyun.kazanilan + ' altın topladın, ' + bonus + ' altın da ödül kazandın. Toplam ' + p.altin + ' altının var.';
   if (son) {
-    soyle('Tebrikler! On bölümün hepsini bitirdin ve Karanlık İmparator\'u yendin! Galaksi kurtuldu! ' + yildiz + ' yıldız. ' + altinSoz + ' Sonsuz mod açıldı.', true, true);
-    menuAc('GALAKSİ KURTULDU! ' + yazi, ozet, [
+    soyle('Tebrikler! Otuz bölümün hepsini bitirdin ve Kozmik İmparator\'u yendin! Bütün evren kurtuldu! ' + yildiz + ' yıldız. ' + altinSoz + ' Sonsuz mod açıldı.', true, true);
+    menuAc('EVREN KURTULDU! ' + yazi, ozet, [
       { ad: 'Sonsuz moda başla', yap: () => oyunBaslat(profil, 1, true) },
       { ad: () => 'Hangar · ' + kayit[profil].altin + ' altın', yap: () => hangarMenu(profil) },
       { ad: 'Ana menü', yap: anaMenu }
     ], anaMenu, true);
   } else {
-    const yarim = no === 5 ? ' Yolun yarısına geldin! Şimdi galaksinin derinliklerine gidiyoruz.' : '';
+    const yarim = no === 10 ? ' Birinci galaksi kurtuldu! Karanlık İmparator yenildi. Sonsuz mod açıldı. Şimdi ikinci galaksiye gidiyoruz!'
+      : no === 20 ? ' İkinci galaksi de kurtuldu! Gölge Kraliçe yenildi. Şimdi son galaksiye, evrenin kalbine gidiyoruz!'
+      : no === 5 || no === 15 || no === 25 ? ' Bu galaksinin yarısına geldin!' : '';
     soyle('Bölüm tamamlandı! ' + yildiz + ' yıldız.' + yarim + ' ' + altinSoz, true, true);
     menuAc('BÖLÜM TAMAM! ' + yazi, oyun.b.ad + ' · ' + ozet, [
       { ad: 'Sonraki bölüm: ' + BOLUMLER[sonraki - 1].ad, yap: () => oyunBaslat(profil, sonraki) },
@@ -2223,14 +2425,24 @@ function menuAc(baslik, alt, ogeler, geri, sessiz) {
   if (!sessiz) soyle(baslik + '. ' + (alt ? alt + '. ' : '') + menuAdi(menuOgeler[0]), true, true);
   else setTimeout(() => soyle(menuAdi(menuOgeler[0]), false, true), 2600);
 }
+const MENU_PENCERE = 6; // ekrana en çok bu kadar seçenek sığar; fazlası kaydırılır
 function menuCiz() {
   const l = $('menuListe'); l.innerHTML = '';
-  menuOgeler.forEach((m, i) => {
+  const n = menuOgeler.length;
+  let bas = 0, son = n;
+  if (n > MENU_PENCERE) {
+    bas = Math.max(0, Math.min(n - MENU_PENCERE, menuNo - Math.floor(MENU_PENCERE / 2)));
+    son = bas + MENU_PENCERE;
+  }
+  const ok = (yazi) => { const d = document.createElement('div'); d.className = 'menuOk'; d.textContent = yazi; l.appendChild(d); };
+  if (n > MENU_PENCERE) ok(bas > 0 ? '▲ ' + bas + ' seçenek daha' : ' ');
+  for (let i = bas; i < son; i++) {
     const d = document.createElement('div');
     d.className = 'secenek' + (i === menuNo ? ' secili' : '');
-    d.textContent = menuAdi(m);
+    d.textContent = menuAdi(menuOgeler[i]);
     l.appendChild(d);
-  });
+  }
+  if (n > MENU_PENCERE) ok(son < n ? '▼ ' + (n - son) + ' seçenek daha' : ' ');
 }
 function menuKapat() { $('menu').classList.remove('goster'); }
 function menuTasi(f) {
@@ -2248,12 +2460,12 @@ function anaMenu() {
   gemiModeli.visible = false;
   arkaPlanKur(BOLUMLER[4]);
   muzikCal('muzik_menu');
-  const sonsuzAcik = kayit.kucuk.acik > BOLUM_SAYISI || kayit.buyuk.acik > BOLUM_SAYISI;
+  const sonsuzAcik = kayit.kucuk.acik > SONSUZ_ESIK || kayit.buyuk.acik > SONSUZ_ESIK;
   const ogeler = [
     { ad: () => 'Küçük pilot · 5 yaş · ' + profilDurumu('kucuk'), yap: () => profilMenu('kucuk') },
     { ad: () => 'Büyük pilot · 8 yaş · ' + profilDurumu('buyuk'), yap: () => profilMenu('buyuk') }
   ];
-  if (sonsuzAcik) ogeler.push({ ad: () => 'Sonsuz mod · Rekor ' + kayit.sonsuzRekor, yap: () => oyunBaslat(kayit.buyuk.acik > BOLUM_SAYISI ? 'buyuk' : 'kucuk', 1, true) });
+  if (sonsuzAcik) ogeler.push({ ad: () => 'Sonsuz mod · Rekor ' + kayit.sonsuzRekor, yap: () => oyunBaslat(kayit.buyuk.acik > SONSUZ_ESIK ? 'buyuk' : 'kucuk', 1, true) });
   ogeler.push(
     { ad: 'Nasıl oynanır?', yap: nasil },
     { ad: () => 'Sesli anlatım: ' + (kayit.anlatim ? 'Açık' : 'Kapalı'), yap: () => { kayit.anlatim = !kayit.anlatim; kaydet(); menuCiz(); soyle('Sesli anlatım ' + (kayit.anlatim ? 'açık' : 'kapalı'), true, true); } },
@@ -2366,7 +2578,7 @@ function nasil() {
     'Düşmanlardan altın düşer; altınlarla hangarda gemini geliştir ve yeni gemiler al. Ölsen bile topladığın altınlar kaybolmaz. ' +
     'Ortadaki Tamam tuşu bomba atar ve ekranı temizler. 1 tuşu durumunu söyler. 0 tuşu sesli anlatımı kapatır ya da açar. Geri tuşu oyunu durdurur. ' +
     'Bazı bölümlerde dev duvarlar gelir: boşluğun yeri söylenir, boşluktan zil sesi gelir; boşluğun içindeyken zil inceleşir. ' +
-    'Her bölümün sonunda dev bir düşman gelir: önce çevresindeki topları, sonra ortadaki parlayan çekirdeği vur. On bölüm var.',
+    'Her bölümün sonunda dev bir düşman gelir: önce çevresindeki topları, sonra ortadaki parlayan çekirdeği vur. Üç galakside otuz bölüm var.',
     [{ ad: 'Anladım', yap: anaMenu }], anaMenu);
 }
 function duraklat() {
@@ -2513,6 +2725,7 @@ window.__parlama = (v) => { if (v !== undefined) parlamaAcik = v; return parlama
 window.__tus = tuslar;
 window.__baslat = (p, b, s) => oyunBaslat(p, b, s);
 window.__kayit = () => kayit;
+window.__bossHedefi = () => bossHedefi();
 window.__menu = () => ({ baslik: $('menuBaslik').textContent, alt: $('menuAlt').textContent, ogeler: menuOgeler.map(menuAdi), no: menuNo, acik: menuAcik() });
 
 $('yukleniyor').style.display = 'none';

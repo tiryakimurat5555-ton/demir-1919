@@ -38,16 +38,25 @@ geçmişinde, "O oyunu her şeyiyle paketleyip Bahtiyar'a göndermiştik"). Depo
 ## Oyun
 - Kamera geminin arkasında, dünya karşıdan akar (z eksi uzak). Gemi x ±8, y ±4,6. Otomatik ateş; güç kutuları: çift atış,
   yayılan atış (ikinci kutu güçlendirir), güdümlü füze, kalkan, ek can, bomba. Vurulunca silah bir kademe (geminin başlangıç silahına) düşer.
-- 10 bölüm (BOLUMLER): 1 Göktaşı Kuşağı, 2 Buz Gezegeni Yörüngesi, 3 Uzaylı Kovanı, 4 Ateş Bulutsusu, 5 Kara Delik,
-  6 Gemi Mezarlığı (duvar), 7 Elektrik Fırtınası (şimşek), 8 Kristal Kuşağı (duvar), 9 Robot Fabrikası (duvar), 10 Galaksi Merkezi (hepsi).
-  Bölüm alanları: duvar (sn aralık), simsek (sn aralık), ipucu (başta sesli), bossMuzik. Düşman canı bölüm başına %10 artar.
+- 30 bölüm, 3 galaksi (BOLUMLER, BOLUM_SAYISI=30). 1. galaksi: 1 Göktaşı Kuşağı, 2 Buz Gezegeni Yörüngesi, 3 Uzaylı Kovanı,
+  4 Ateş Bulutsusu, 5 Kara Delik, 6 Gemi Mezarlığı (duvar), 7 Elektrik Fırtınası (şimşek), 8 Kristal Kuşağı (duvar),
+  9 Robot Fabrikası (duvar), 10 Galaksi Merkezi (hepsi). 2. galaksi (3.2): 11 Meteor Yağmuru, 12 Donmuş Ay, 13 Mantar Gezegeni,
+  14 Volkan Ayı, 15 Solucan Deliği, 16 İstasyon Harabesi (duvar), 17 Plazma Kasırgası (şimşek), 18 Elmas Mağarası (duvar),
+  19 Mekanik Ay (duvar), 20 Süpernova (hepsi). 3. galaksi: 21 Asit Bulutları, 22 Kuyruklu Yıldız Yolu, 23 Pulsar Fırtınası
+  (şimşek), 24 Lav Kuşağı, 25 Korsan Üssü (duvar), 26 Yansıma Kristalleri (duvar), 27 Siber Kovan (duvar), 28 Karanlık Bulutsu
+  (şimşek), 29 Galaksi Kapısı (hepsi), 30 Evrenin Kalbi (hepsi). Müzikler muzik_1..10'dan yeniden kullanılır (yeni müzik yok).
+  Bölüm alanları: duvar (sn aralık), simsek (sn aralık), ipucu (başta sesli), bossMuzik. Düşman canı: 1-10 bölümde %10 artar,
+  sonra 1,9 + %4/bölüm (30. bölüm ×2,7). Sonsuz mod 10. bölümden sonra açılır (SONSUZ_ESIK=10).
 - Düşmanlar: avci, dalga, tank, kamikaze, mayin, kaya; yeni: bolucu (ölünce 3 sinek), sinek (küçük, kovalar), yuva (sinek
   doğurur, en çok 8 sinek), keskin (durur, kırmızı nişan çizgisi + şarj sesi, sonra hızlı mermi), isinlanan.
 - Delikli duvar (duvarEkle/duvarIlerle): boşluğun yönü sesli söylenir, boşluktan konumlu zil gelir (içindeyken ince çift zil),
   çarparsa can gider ve gemi boşluğa itilir; oyuncu mermileri duvarda durur. Şimşek = mavi lazerBaslat(simsek=true).
-- Boss'lar (BOSSLAR, her birinin govde türüyle ayrı modeli): Taş Muhafız, Buz Ejderi, Kovan Kraliçesi, Alev Çekirdeği,
-  Karanlık Göz, Hurda Devi, Fırtına Kuşu, Kristal Örümcek, Robot Komutan, Karanlık İmparator (ikinciHalka: ilk toplar bitince
-  1,8 sn sonra ikinci, daha geniş top halkası kurulur; bu sırada çekirdek kapalı). Önce toplar, sonra çekirdek.
+- Boss'lar (BOSSLAR, govde türü modeli belirler): 1. galaksi Taş Muhafız, Buz Ejderi, Kovan Kraliçesi, Alev Çekirdeği,
+  Karanlık Göz, Hurda Devi, Fırtına Kuşu, Kristal Örümcek, Robot Komutan, Karanlık İmparator. 2. galaksi (aynı gövdeler, yeni
+  renk/can/saldırı): Göktaşı Kralı, Kar Canavarı, Spor Ana, Magma Devi, Boşluk Gözü, Paslı Dev, Yıldırım Ejderi, Elmas Akrep,
+  Demir Kral, Gölge Kraliçe (ikinciHalka). 3. galaksi: Zehir Kovanı, Buz Kuyrukluyıldız, Pulsar Kuşu, Ateş Yılanı, Korsan Kaptan,
+  Ayna Örümcek, Makine Kovanı, Kara Göz, Kapı Bekçisi, Kozmik İmparator (ikinciHalka, can 520). ikinciHalka: ilk toplar bitince
+  1,8 sn sonra ikinci, daha geniş top halkası kurulur. Önce toplar, sonra çekirdek. Bölüm 10 ve 20 sonunda galaksi geçiş konuşması.
 - Altın: düşmandan puan/10 (küçük pilot ×1,25), mıknatısla çekilir; boss ölünce 10 altın; bölüm sonu ödül 100×bölüm + 50×yıldız.
   Ölünce toplanan altın kaybolmaz. Yıldız: hiç vurulmadan 3, 1-2 kez 2, fazlası 1 (profil başına en iyisi saklanır).
 - Hangar (hangarMenu, her profilin kendi): GELISIMLER lazer/atis (5 sv), zirh/bomba/kalkan/miknatis/fuze (3 sv);
@@ -55,6 +64,7 @@ geçmişinde, "O oyunu her şeyiyle paketleyip Bahtiyar'a göndermiştik"). Depo
   "aciklama"sı seçilince sesli okunur.
 - Zorluk (zorlukAyari): küçük 7 can/4 bomba, nişan yardımı, mermi 15, boss canı ×0,6; büyük 4 can/3 bomba. Murat: zorluk "tam kıvamında".
 - Sonsuz mod: 10. bölüm bitince açılır; her boss sonrası seviye ve hız artar, 2. seviyeden yeni düşmanlar ve duvar, 3.'den şimşek.
+- Menü: 6'dan fazla seçenekte kaydırmalı pencere (MENU_PENCERE, ▲/▼ 'n seçenek daha').
 - Erişilebilirlik: menüler ve olaylar sesli; 1 tuşu durum (duvar boşluğunun yönü dahil); 0 tuşu oyunun sesli anlatımını aç/kapat
   (anlatimDegistir, menüde ve oyunda, kayit.anlatim'a kaydedilir); yakın mermide konumlu tık; HRTF ses.
 - Kayıt localStorage 'yildizAkincisi.v1' (eski kayıt yeni alanlarla tamamlanır). Düşük kare hızında kalite kendiliğinden düşer
@@ -81,7 +91,10 @@ geçmişinde, "O oyunu her şeyiyle paketleyip Bahtiyar'a göndermiştik"). Depo
 ## Test
 - Headless Chrome (swiftshader): `google-chrome --headless=new --no-sandbox --use-angle=swiftshader --enable-unsafe-swiftshader
   --allow-file-access-from-files --virtual-time-budget=... --dump-dom|--screenshot` ; kancalar window.__oyun(), __ekran(),
-  __ilerle(dt, ciz), __tus.
+  __ilerle(dt, ciz), __tus, __bossHedefi(), __baslat(p,n), __menu(). Dikkat: __tus ile tuş 0,9 sn sonra bırakılmış sayılır
+  (tusGuvenligi) → otomatik pilotta gemiyi doğrudan kaydır; bölüm sonu menüsü setTimeout ile açılır → tek döngüde bekleme,
+  patronun ölümünü (oyun.boss null) ölç. 3.2 ölçümü (geliştirmesiz gemi, tam nişan): patron küçük 18/20/23 sn,
+  büyük 37/44/55 sn (bölüm 10/20/30).
 
 ## Sürümler
 - 2.0 (19 Aralık): Yıldız Akıncısı ilk sürüm. Murat televizyonda çocuklarla oynadı: "Hiç sorun yoktu" (akıcı, kumanda ve
@@ -92,4 +105,6 @@ geçmişinde, "O oyunu her şeyiyle paketleyip Bahtiyar'a göndermiştik"). Depo
 - 3.1 (19 Aralık): Murat istedi: sesler uzay temasına uygun olsun, görsellik gelişsin, 0 tuşu anlatımı aç/kapatsın.
   34 efekt yeniden üretildi, görsel katmanlar eklendi (yukarıda), 0 tuşu. Headless: 10. bölüm 9000 kare hatasız; televizyonda
   Murat: "Görselliği kötü oldu, çocuklar çok ışık var hiçbir şey göremiyoruz diyor."
-- 3.1.1 (19 Aralık): sade görsel (yukarıda). Televizyonda henüz denenmedi.
+- 3.1.1 (19 Aralık): sade görsel (yukarıda).
+- 3.2 (19 Aralık): Murat: "Oyuna çok bölüm ekle, 10 bölüm hemen bitti." 20 yeni bölüm + 20 patron (toplam 30), kaydırmalı menü.
+  Headless: 11-30 hepsi açılıyor, doğru patron geliyor, hata yok. Televizyonda henüz denenmedi.
