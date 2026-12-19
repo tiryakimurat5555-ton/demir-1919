@@ -1,0 +1,18 @@
+{
+ "not": "19 Aralık: uzay temalı efektler v2 (akış 'Yıldız Akıncısı uzay efektleri v2'). Oyunda bunlar kullanılıyor. bolum_bitti, oyun_bitti, motor ve müzikler ilk akıştan (elevenlabs-sesler.json).",
+ "flow_id": "wP9lplElfNhwnhwzpOkd",
+ "oturumlar": {
+  "lazer": "wl5vEtvmLkCcadybW1ka", "lazer_guclu": "zOFSjc0PPAUbMHOeiR3t", "fuze": "V0rSDXj0AbMO9y9cts27",
+  "patlama_kucuk": "rTRoNVKLxtpjf0RFbCpi", "patlama_buyuk": "d9HgR2Qm25HsctSCxJ1p", "patlama_boss": "UVngxuUZtD0ceuVpBltv",
+  "isabet": "CW09jugJvwtTmqVfvz2x", "vuruldu": "khNhc0Va9MCxScnZ9X0V", "kalkan": "tsIPNxEPc6g6Shbsleig",
+  "kalkan_vurus": "iUrL6g0sgoCMnq2vC1fG", "guc": "58SKuQWoFdWMQeSNF4Bl", "can": "fR1ws4xMJ84t5wBIQNqZ",
+  "bomba": "EkLZAr9k4WvUJIiWQ9hI", "dusman_ates": "ORDYgH07V3gRxizCdalW", "siren": "CGvRc3I6Ru4KdUfzygBf",
+  "boss_kukreme": "LSUZURdv2JARqfGIy7JE", "gelis": "FJfqE9a1S7NUpjNDj9Gt", "kaya_kirilma": "w01UQ4lpHo9SsMbMWhYE",
+  "menu_sec": "Ruj536nJmw8dKep3ofsL", "menu_tamam": "UA3ujavDGyTdrfrIXzAW", "lazer_uyari": "vm4MKRP8iHdYyMjcdBw2",
+  "lazer_isin": "cPf8X20cBDMWUAAvk7dz", "altin": "su5ZNFHMRngemlvtMKaK", "satin_al": "XZUG4LkCjvZ1Q5fzRBrK",
+  "yetersiz": "WW95IZwM5XstumZrQIjv", "duvar_uyari": "dilVte6TUTvl5J6SPJpO", "duvar_gecti": "VDGYy9y6ZL1atVoAhIff",
+  "isinlanma": "qnsekTlFYkD38SFYwblB", "simsek": "KrRxG0qilt3BKJtKZFq6", "bolunme": "1cCHESiqDlMCnIOtKpMH",
+  "keskin_sarj": "isqfCdzxz32ou38IJdl3", "sinek": "xSooNI15JxaRJOkFfYJH", "yildiz": "RKDJ9NnkOoNhYFkOQlxH",
+  "halka_yenilenme": "RgbgMswn37XtWQxh3ikC"
+ }
+}

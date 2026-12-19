@@ -55,18 +55,24 @@ geçmişinde, "O oyunu her şeyiyle paketleyip Bahtiyar'a göndermiştik"). Depo
   "aciklama"sı seçilince sesli okunur.
 - Zorluk (zorlukAyari): küçük 7 can/4 bomba, nişan yardımı, mermi 15, boss canı ×0,6; büyük 4 can/3 bomba. Murat: zorluk "tam kıvamında".
 - Sonsuz mod: 10. bölüm bitince açılır; her boss sonrası seviye ve hız artar, 2. seviyeden yeni düşmanlar ve duvar, 3.'den şimşek.
-- Erişilebilirlik: menüler ve olaylar sesli; 1 tuşu durum (duvar boşluğunun yönü dahil); yakın mermide konumlu tık; HRTF ses.
-- Kayıt localStorage 'yildizAkincisi.v1' (eski kayıt yeni alanlarla tamamlanır). Düşük kare hızında kalite kendiliğinden düşer.
+- Erişilebilirlik: menüler ve olaylar sesli; 1 tuşu durum (duvar boşluğunun yönü dahil); 0 tuşu oyunun sesli anlatımını aç/kapat
+  (anlatimDegistir, menüde ve oyunda, kayit.anlatim'a kaydedilir); yakın mermide konumlu tık; HRTF ses.
+- Kayıt localStorage 'yildizAkincisi.v1' (eski kayıt yeni alanlarla tamamlanır). Düşük kare hızında kalite kendiliğinden düşer
+  (önce parlama kapanır: fps<42; sonra çözünürlük ve parçacık: fps<38).
+- Görsel (3.1): ACES renk işleme (pozlama 1,25); parlama/bloom (web-kaynak/ekler: three r170 EffectComposer, RenderPass,
+  UnrealBloomPass yarım çözünürlük, OutputPass; ciz(dt) çizer, __parlama() kancası); bölüme özel boyanmış gökyüzü küresi
+  (gokyuzuDokusu, 2048x1024, bulutsu kolu + 4200 yıldız); gezegen atmosfer halesi, şeritli gezegenlere halka; hız çizgileri
+  (hizCizgileri, geminin önü boş, z>0 olunca yenilenir); büyük patlamalarda şok dalgası (sokDalgalari); motor izi gemi türünün
+  renginde (motorIzi, userData.izRenk); index.html'de kenar kararması (#vinyet).
 
 ## ElevenLabs sesleri
-- Hepsi üretildi (akış "Yıldız Akıncısı sesleri"); ad → üretim/oturum kimlikleri araclar/elevenlabs-sesler.json içinde.
-  _b/_c/_d ekli adlar yedek çekimlerdir, oyuna konmaz.
-- 19 Aralık: 51 ses indirildi, assets/web/ses/<ad>.mp3 (~20 MB). İşlem: efektlerde baştaki ve sondaki sessizlik kırpıldı,
-  tepe -1 dB, tek kanal 128k; sık çalanlara üst süre + sönüm (ör. lazer 0,4, lazer_guclu 0,9, fuze 1,2, dusman_ates 0,6,
-  patlama_kucuk 1,2, patlama_buyuk 2,2, patlama_boss 4,5, bomba 3, siren 4 sn). Müzik: loudnorm -16 LUFS, başta 0,08 sn,
-  sonda 0,25 sn sönüm (döngüde çıt olmasın), stereo 128k. motor: tepe -3 dB, kırpılmadı (döngü). Televizyonda henüz denenmedi.
-- Yeniden indirmek gerekirse: creative_get_flow_run_status(flow_id, oturumlar) → generation_links.download_url
-  (elevenlabsusercontent.com bu ortamda artık açık).
+- Efektler (34): uzay temalı v2, akış "Yıldız Akıncısı uzay efektleri v2"; ad → oturum araclar/elevenlabs-sesler-v2.json.
+  Hepsi sentezlenmiş bilimkurgu dilinde (yazar kasa, çan, çakıl, gök gürültüsü, böcek yok). siren 1 sn geldi, üç kez
+  arka arkaya döngülendi (~3 sn). Şu an bağlı ElevenLabs bağlayıcısı kısıtlı: müzik üretemez.
+- İlk akıştan kalanlar (araclar/elevenlabs-sesler.json): 14 müzik, bolum_bitti, oyun_bitti, motor. _b/_c/_d yedek çekimler.
+- İşlem: efektlerde baştaki/sondaki sessizlik kırpılır, tepe -1 dB, tek kanal 128k, üst süre + sönüm (ör. lazer 0,4,
+  dusman_ates 0,5, patlama_buyuk 2, patlama_boss 4,2 sn). Müzik: loudnorm -16 LUFS, 0,08/0,25 sn sönüm, stereo. motor: tepe -3 dB.
+- İndirme: creative_get_flow_run_status(flow_id, oturumlar) → generation_links.download_url (elevenlabsusercontent.com açık).
 
 ## Test
 - Headless Chrome (swiftshader): `google-chrome --headless=new --no-sandbox --use-angle=swiftshader --enable-unsafe-swiftshader
@@ -78,4 +84,7 @@ geçmişinde, "O oyunu her şeyiyle paketleyip Bahtiyar'a göndermiştik"). Depo
   Türkçe anlatım çalışıyor), zorluk tam kıvamında.
 - 3.0 (19 Aralık): Murat "ciddi bir oyun haline getir" dedi; seçtikleri: gemi geliştirme ve dükkân, daha çok bölüm ve düşman,
   gerçek müzik ve efektler. 10 bölüm, altın, hangar, 4 gemi, yeni düşmanlar, duvarlar, şimşek, ayrı boss modelleri. Headless
-  otomatik oyunla 10 bölüm ve boss'lar bitirildi; televizyonda henüz denenmedi.
+  otomatik oyunla 10 bölüm ve boss'lar bitirildi. Murat ElevenLabs sesleriyle televizyonda denedi: "Güzel çalışıyor".
+- 3.1 (19 Aralık): Murat istedi: sesler uzay temasına uygun olsun, görsellik gelişsin, 0 tuşu anlatımı aç/kapatsın.
+  34 efekt yeniden üretildi, görsel katmanlar eklendi (yukarıda), 0 tuşu. Headless: 10. bölüm 9000 kare hatasız; televizyonda
+  henüz denenmedi (özellikle parlamanın kare hızına etkisi).

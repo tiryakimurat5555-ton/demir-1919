@@ -2,6 +2,10 @@
 // Space Impact ruhunda: gemi ilerler, düşmanlar karşıdan gelir, güç kutuları, bölüm sonu canavarları.
 // Bu dosya bun ile tek bir klasik betiğe paketlenir (araclar/derle.sh) → assets/web/oyun.js
 import * as THREE from './three.module.min.js';
+import { EffectComposer } from './ekler/EffectComposer.js';
+import { RenderPass } from './ekler/RenderPass.js';
+import { UnrealBloomPass } from './ekler/UnrealBloomPass.js';
+import { OutputPass } from './ekler/OutputPass.js';
 
 // =====================================================================
 // Kayıt ve ayarlar
@@ -90,6 +94,20 @@ function soyle(t, kesme = true, oncelikli = false) {
       const u = new SpeechSynthesisUtterance(t); u.lang = 'tr-TR'; speechSynthesis.speak(u);
     }
   } catch (e) {}
+}
+// Kumandanın 0 tuşu: oyunun kendi sesli anlatımını aç/kapat (menüde de, oyun içinde de çalışır; ayar kaydedilir)
+function anlatimDegistir() {
+  if (kayit.anlatim) {
+    soyle('Sesli anlatım kapalı. Açmak için sıfıra bas.', true, true);
+    kayit.anlatim = false;
+    cal('menu_sec', { vol: 0.8 });
+  } else {
+    kayit.anlatim = true;
+    cal('menu_tamam', { vol: 0.8 });
+    soyle('Sesli anlatım açık.', true, true);
+  }
+  kaydet();
+  if (menuAcik()) menuCiz();
 }
 function uygulamaya(v) { try { window.ReactNativeWebView && window.ReactNativeWebView.postMessage(JSON.stringify(v)); } catch (e) {} }
 
@@ -298,14 +316,37 @@ function motorDurdur() {
 const tuval = $('sahne');
 const cizer = new THREE.WebGLRenderer({ canvas: tuval, antialias: false, powerPreference: 'high-performance' });
 cizer.outputColorSpace = THREE.SRGBColorSpace;
+cizer.toneMapping = THREE.ACESFilmicToneMapping; // sinema gibi renk işleme: parlak yerler patlamaz, renkler doygun kalır
+cizer.toneMappingExposure = 1.25;
 const sahne = new THREE.Scene();
-const kamera = new THREE.PerspectiveCamera(62, 16 / 9, 0.1, 600);
+const kamera = new THREE.PerspectiveCamera(62, 16 / 9, 0.1, 1200);
 let kalite = 1;
+// Parlama (bloom): ışıklı şeylerin etrafında hale. Yarım çözünürlükte hesaplanır; televizyon yavaşlarsa kendiliğinden kapanır.
+let parlamaAcik = true, birlestirici = null, parlamaGecisi = null;
+try {
+  birlestirici = new EffectComposer(cizer);
+  birlestirici.addPass(new RenderPass(sahne, kamera));
+  parlamaGecisi = new UnrealBloomPass(new THREE.Vector2(480, 270), 0.85, 0.5, 0.62);
+  birlestirici.addPass(parlamaGecisi);
+  birlestirici.addPass(new OutputPass());
+} catch (e) { parlamaAcik = false; birlestirici = null; }
 function boyutla() {
   const w = window.innerWidth || 960, h = window.innerHeight || 540;
-  cizer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1) * kalite);
+  const oran = Math.min(window.devicePixelRatio || 1, 1) * kalite;
+  cizer.setPixelRatio(oran);
   cizer.setSize(w, h, false);
+  if (birlestirici) {
+    birlestirici.setPixelRatio(oran);
+    birlestirici.setSize(w, h);
+    parlamaGecisi.setSize(Math.max(160, Math.round(w * oran * 0.5)), Math.max(90, Math.round(h * oran * 0.5)));
+  }
   kamera.aspect = w / h; kamera.updateProjectionMatrix();
+}
+function ciz(dt) {
+  if (parlamaAcik && birlestirici) {
+    try { birlestirici.render(dt); return; } catch (e) { parlamaAcik = false; }
+  }
+  cizer.render(sahne, kamera);
 }
 window.addEventListener('resize', boyutla);
 boyutla();
@@ -356,6 +397,80 @@ function bulutDokusu(renk) {
   });
 }
 
+const atmosferDoku = tuvalDoku(128, 128, (g) => {
+  const r = g.createRadialGradient(64, 64, 22, 64, 64, 64);
+  r.addColorStop(0, 'rgba(255,255,255,0)'); r.addColorStop(0.66, 'rgba(255,255,255,0.0)');
+  r.addColorStop(0.72, 'rgba(255,255,255,0.7)'); r.addColorStop(0.84, 'rgba(255,255,255,0.2)'); r.addColorStop(1, 'rgba(255,255,255,0)');
+  g.fillStyle = r; g.fillRect(0, 0, 128, 128);
+});
+function halkaDokusu(renkler) {
+  // RingGeometry düzlemsel UV kullanır: ortadan dışa doğru renkli bantlar çiz
+  return tuvalDoku(512, 512, (g) => {
+    const ic = 512 * 0.5 * (1.3 / 2.15), dis = 256;
+    for (let r = ic; r < dis; r += 2) {
+      const u = (r - ic) / (dis - ic);
+      const kenar = Math.min(1, u * 6) * Math.min(1, (1 - u) * 5);
+      const a = (0.25 + 0.5 * Math.abs(Math.sin(u * 23) * Math.sin(u * 7.3))) * kenar * (Math.sin(u * 40) > 0.85 ? 0.3 : 1);
+      g.strokeStyle = renkler[Math.floor(u * 2.99) % renkler.length];
+      g.globalAlpha = a; g.lineWidth = 2.2;
+      g.beginPath(); g.arc(256, 256, r, 0, Math.PI * 2); g.stroke();
+    }
+    g.globalAlpha = 1;
+  });
+}
+function renkRgba(c, a) { const k = new THREE.Color(c); return 'rgba(' + Math.round(k.r * 255) + ',' + Math.round(k.g * 255) + ',' + Math.round(k.b * 255) + ',' + a + ')'; }
+function gokyuzuDokusu(b) {
+  // Eşdikdörtgen doku: kameranın baktığı yön (-z) dokuda u=0,75'e düşer, bulutsular oraya yoğunlaşır
+  return tuvalDoku(2048, 1024, (g, w, h) => {
+    const taban = new THREE.Color(b.sis);
+    const gr = g.createLinearGradient(0, 0, 0, h);
+    gr.addColorStop(0, renkRgba(taban.clone().multiplyScalar(0.6), 1));
+    gr.addColorStop(0.5, renkRgba(taban.clone().multiplyScalar(1.6).add(new THREE.Color(0x05040a)), 1));
+    gr.addColorStop(1, renkRgba(taban.clone().multiplyScalar(0.6), 1));
+    g.fillStyle = gr; g.fillRect(0, 0, w, h);
+    const merkezX = w * 0.75, merkezY = h * 0.5;
+    const renkler = b.bulut.map((r) => r.replace('A', '1'));
+    // çapraz bir galaksi kolu boyunca yumuşak bulut kümeleri
+    g.globalCompositeOperation = 'lighter';
+    for (let i = 0; i < 260; i++) {
+      const t = rastgele(-1, 1);
+      const x = merkezX + t * w * 0.32 + rastgele(-90, 90);
+      const y = merkezY + t * h * 0.22 + rastgele(-110, 110) * (1 - Math.abs(t) * 0.5);
+      const r = rastgele(30, 150) * (1 - Math.abs(t) * 0.45);
+      const k = renkler[i % renkler.length].replace(',1)', ',' + rastgele(0.025, 0.085).toFixed(3) + ')');
+      const rg = g.createRadialGradient(x, y, 0, x, y, r);
+      rg.addColorStop(0, k); rg.addColorStop(1, k.replace(/,[0-9.]+\)$/, ',0)'));
+      g.fillStyle = rg; g.fillRect(x - r, y - r, r * 2, r * 2);
+    }
+    g.globalCompositeOperation = 'source-over';
+    // koyu toz şeritleri
+    for (let i = 0; i < 40; i++) {
+      const t = rastgele(-0.8, 0.8);
+      const x = merkezX + t * w * 0.3 + rastgele(-40, 40), y = merkezY + t * h * 0.21 + rastgele(-30, 30), r = rastgele(20, 70);
+      const rg = g.createRadialGradient(x, y, 0, x, y, r);
+      rg.addColorStop(0, 'rgba(0,0,0,0.28)'); rg.addColorStop(1, 'rgba(0,0,0,0)');
+      g.fillStyle = rg; g.fillRect(x - r, y - r, r * 2, r * 2);
+    }
+    // uzak yıldızlar: çok sayıda sönük, birkaç parlak ve renkli
+    for (let i = 0; i < 4200; i++) {
+      const x = rastgele(0, w), y = h * (0.5 + 0.5 * Math.sin(rastgele(-1.4, 1.4)));
+      const p = Math.random();
+      const a = p < 0.85 ? rastgele(0.15, 0.5) : rastgele(0.5, 1);
+      const sicak = Math.random();
+      g.fillStyle = sicak < 0.15 ? 'rgba(255,210,170,' + a + ')' : sicak < 0.35 ? 'rgba(170,200,255,' + a + ')' : 'rgba(255,255,255,' + a + ')';
+      const boy = p < 0.92 ? 1 : p < 0.985 ? 1.6 : 2.4;
+      g.fillRect(x, y, boy, boy);
+    }
+    for (let i = 0; i < 26; i++) { // parlak yıldızlarda çapraz ışık
+      const x = merkezX + rastgele(-w * 0.35, w * 0.35), y = rastgele(h * 0.15, h * 0.85), l = rastgele(6, 16);
+      const rg = g.createRadialGradient(x, y, 0, x, y, l);
+      rg.addColorStop(0, 'rgba(255,255,255,0.9)'); rg.addColorStop(1, 'rgba(255,255,255,0)');
+      g.fillStyle = rg; g.fillRect(x - l, y - l, l * 2, l * 2);
+      g.fillStyle = 'rgba(255,255,255,0.35)'; g.fillRect(x - l * 1.6, y - 0.5, l * 3.2, 1); g.fillRect(x - 0.5, y - l * 1.6, 1, l * 3.2);
+    }
+  });
+}
+
 // --- Yıldız alanı (hızla akan) ---
 const YILDIZ_SAYI = 700;
 const yildizGeo = new THREE.BufferGeometry();
@@ -370,6 +485,27 @@ const yildizlar = new THREE.Points(yildizGeo, new THREE.PointsMaterial({
   size: 0.55, map: parlamaDoku, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, color: 0xcfe6ff, fog: false
 }));
 sahne.add(yildizlar);
+// Hız çizgileri: hızlandıkça uzayan ışık çizgileri (geminin tam önünü boş bırakır)
+const CIZGI_SAYI = 110;
+const cizgiKonum = new Float32Array(CIZGI_SAYI * 6), cizgiRenk = new Float32Array(CIZGI_SAYI * 6);
+const cizgiGeo = new THREE.BufferGeometry();
+cizgiGeo.setAttribute('position', new THREE.BufferAttribute(cizgiKonum, 3));
+cizgiGeo.setAttribute('color', new THREE.BufferAttribute(cizgiRenk, 3));
+function cizgiYerlestir(i, z) {
+  let x, y;
+  do { x = rastgele(-60, 60); y = rastgele(-36, 36); } while (Math.abs(x) < 16 && Math.abs(y) < 10);
+  cizgiKonum[i * 6] = cizgiKonum[i * 6 + 3] = x;
+  cizgiKonum[i * 6 + 1] = cizgiKonum[i * 6 + 4] = y;
+  cizgiKonum[i * 6 + 2] = z;
+  const c = Math.random() < 0.25 ? [0.55, 0.75, 1] : [0.85, 0.9, 1];
+  const a = rastgele(0.2, 0.6);
+  cizgiRenk[i * 6] = c[0] * a; cizgiRenk[i * 6 + 1] = c[1] * a; cizgiRenk[i * 6 + 2] = c[2] * a; // baş parlak
+  cizgiRenk[i * 6 + 3] = cizgiRenk[i * 6 + 4] = cizgiRenk[i * 6 + 5] = 0; // kuyruk sönük
+}
+for (let i = 0; i < CIZGI_SAYI; i++) cizgiYerlestir(i, rastgele(-200, 0));
+const hizCizgileri = new THREE.LineSegments(cizgiGeo, new THREE.LineBasicMaterial({ vertexColors: true, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, fog: false }));
+hizCizgileri.frustumCulled = false;
+sahne.add(hizCizgileri);
 
 // --- Uzak arka plan: gezegen ve bulutsular (her bölümde değişir) ---
 const arkaPlan = new THREE.Group();
@@ -380,15 +516,33 @@ function arkaPlanKur(b) {
     if (c.material) { if (c.material.map) c.material.map.dispose(); c.material.dispose(); }
     if (c.geometry) c.geometry.dispose();
   }
+  // Bölüme özel boyanmış bulutsu gökyüzü (tek bir küre, kameranın etrafında)
+  const gok = new THREE.Mesh(new THREE.SphereGeometry(900, 48, 24),
+    new THREE.MeshBasicMaterial({ map: gokyuzuDokusu(b), side: THREE.BackSide, fog: false, depthWrite: false }));
+  gok.renderOrder = -10;
+  arkaPlan.add(gok);
   const gez = new THREE.Mesh(
-    new THREE.SphereGeometry(b.gezegen.boy, 32, 20),
+    new THREE.SphereGeometry(b.gezegen.boy, 48, 28),
     new THREE.MeshLambertMaterial({ map: gezegenDokusu(b.gezegen.renk, b.gezegen.serit), fog: false, emissive: new THREE.Color(b.gezegen.isik || 0x000000), emissiveIntensity: 0.25 })
   );
   gez.position.set(b.gezegen.x, b.gezegen.y, -380);
   arkaPlan.add(gez);
+  // atmosfer parıltısı: gezegenin arkasında, kenarlarından taşan yumuşak hale
+  const atmRenk = new THREE.Color(b.gezegen.renk[1]).lerp(new THREE.Color(0xffffff), 0.25);
+  const atm = new THREE.Sprite(new THREE.SpriteMaterial({ map: atmosferDoku, color: atmRenk, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, fog: false, opacity: 0.75 }));
+  atm.scale.set(b.gezegen.boy * 2.75, b.gezegen.boy * 2.75, 1);
+  atm.position.set(b.gezegen.x, b.gezegen.y, -390);
+  arkaPlan.add(atm);
+  if (b.gezegen.serit) { // şeritli dev gezegenlere halka
+    const halka = new THREE.Mesh(new THREE.RingGeometry(b.gezegen.boy * 1.3, b.gezegen.boy * 2.15, 96),
+      new THREE.MeshBasicMaterial({ map: halkaDokusu(b.gezegen.renk), transparent: true, side: THREE.DoubleSide, depthWrite: false, fog: false, opacity: 0.5 }));
+    halka.position.copy(gez.position);
+    halka.rotation.set(-1.25, 0.25, 0.35);
+    arkaPlan.add(halka);
+  }
   for (let i = 0; i < 6; i++) {
     const s = new THREE.Sprite(new THREE.SpriteMaterial({
-      map: bulutDokusu(b.bulut[i % b.bulut.length]), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, fog: false, opacity: 0.9
+      map: bulutDokusu(b.bulut[i % b.bulut.length]), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, fog: false, opacity: 0.45
     }));
     s.position.set(rastgele(-220, 220), rastgele(-110, 110), rastgele(-420, -330));
     const o = rastgele(140, 260); s.scale.set(o, o, 1);
@@ -457,6 +611,7 @@ function oyuncuModeli(tip = 'akinci') {
     const motor = new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.2, 0.7, 8), malzeme(0x8899cc));
     motor.rotation.x = Math.PI / 2; motor.position.set(mx * y, -0.05, 0.95); g.add(motor);
     const alev = parilti(tip === 'simsek' ? 0xffdd55 : 0x55ccff, 0.55); alev.position.set(mx * y, -0.05, 1.4); g.add(alev);
+    g.userData.izRenk = tip === 'simsek' ? 0xffc844 : tip === 'yildiz' ? 0xc58bff : tip === 'kale' ? 0x66ffbb : 0x3fb6ff;
     g.userData.alevler.push(alev);
   });
   const kalkan = new THREE.Mesh(new THREE.IcosahedronGeometry(1.9, 1),
@@ -927,6 +1082,17 @@ function parcacikSac(x, y, z, sayi, renk, hiz, omur = 0.8, yayilma = 1) {
     parKonum[i * 3] = x; parKonum[i * 3 + 1] = y; parKonum[i * 3 + 2] = z;
   }
 }
+const izKonum = new THREE.Vector3();
+const izRenkTmp = new THREE.Color();
+function motorIzi(x, y, z, renk) {
+  if (parcacikCarpani < 0.7 && Math.random() < 0.5) return;
+  const i = parSira; parSira = (parSira + 1) % PARCACIK;
+  const p = parVeri[i];
+  p.vx = rastgele(-0.25, 0.25); p.vy = rastgele(-0.25, 0.25); p.vz = rastgele(7, 10);
+  p.omur = p.ilk = rastgele(0.2, 0.3);
+  izRenkTmp.set(renk); p.r = izRenkTmp.r; p.g = izRenkTmp.g; p.b = izRenkTmp.b;
+  parKonum[i * 3] = x + rastgele(-0.06, 0.06); parKonum[i * 3 + 1] = y + rastgele(-0.06, 0.06); parKonum[i * 3 + 2] = z;
+}
 function parcacikIlerle(dt) {
   for (let i = 0; i < PARCACIK; i++) {
     const p = parVeri[i];
@@ -945,7 +1111,23 @@ const patlamalar = havuz(() => {
   const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: parlamaDoku, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending }));
   return { nesne: s, t: 0, sure: 0.5, boy: 4 };
 }, 20);
+const halkaDoku = tuvalDoku(128, 128, (g) => {
+  const r = g.createRadialGradient(64, 64, 30, 64, 64, 64);
+  r.addColorStop(0, 'rgba(255,255,255,0)'); r.addColorStop(0.72, 'rgba(255,255,255,0.0)');
+  r.addColorStop(0.86, 'rgba(255,255,255,0.9)'); r.addColorStop(1, 'rgba(255,255,255,0)');
+  g.fillStyle = r; g.fillRect(0, 0, 128, 128);
+});
+const sokDalgalari = havuz(() => {
+  const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: halkaDoku, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending }));
+  return { nesne: s, t: 0, sure: 0.5, boy: 4 };
+}, 14);
+function sokDalgasi(x, y, z, boy, renk) {
+  const p = sokDalgalari.al(); if (!p) return;
+  p.nesne.position.set(x, y, z); p.t = 0; p.sure = 0.45 + boy * 0.05; p.boy = boy;
+  p.nesne.material.color.set(renk).lerp(new THREE.Color(0xffffff), 0.4); p.nesne.material.opacity = 1; p.nesne.scale.set(0.1, 0.1, 1);
+}
 function patlama(x, y, z, boy, renk, parcacik = 40) {
+  if (boy >= 2.5) sokDalgasi(x, y, z, boy, renk);
   const p = patlamalar.al();
   if (p) {
     p.nesne.position.set(x, y, z); p.t = 0; p.sure = 0.35 + boy * 0.06; p.boy = boy;
@@ -1926,9 +2108,14 @@ function gemiIlerle(dt) {
   // motor izi
   const alevBoy = 0.45 + Math.random() * 0.25;
   for (const al of gemiModeli.userData.alevler) al.scale.set(alevBoy, alevBoy, 1);
-  if (Math.random() < 0.8) {
-    parcacikSac(g.x + 0.55, g.y - 0.05, 1.5, 1, 0x3fb6ff, 1, 0.35, 0.2);
-    parcacikSac(g.x - 0.55, g.y - 0.05, 1.5, 1, 0x3fb6ff, 1, 0.35, 0.2);
+  if (gemiModeli.visible) {
+    const izRenk = gemiModeli.userData.izRenk || 0x3fb6ff;
+    for (const al of gemiModeli.userData.alevler) {
+      al.getWorldPosition(izKonum);
+      motorIzi(izKonum.x, izKonum.y, izKonum.z + 0.15, izRenk);
+      motorIzi(izKonum.x, izKonum.y, izKonum.z + 0.35, izRenk);
+      if (Math.random() < 0.35) motorIzi(izKonum.x, izKonum.y, izKonum.z + 0.1, 0xffffff);
+    }
   }
   // motor sesi hıza göre
   if (Ses.motor && Ses.motor.kaynak.playbackRate) Ses.motor.kaynak.playbackRate.value = 1 + Math.hypot(g.vx, g.vy) * 0.015;
@@ -1952,6 +2139,14 @@ function yildizIlerle(dt, hiz) {
     if (yildizKonum[i * 3 + 2] > 10) { yildizKonum[i * 3 + 2] -= 230; yildizKonum[i * 3] = rastgele(-70, 70); yildizKonum[i * 3 + 1] = rastgele(-45, 45); }
   }
   yildizGeo.attributes.position.needsUpdate = true;
+  const boy = Math.min(6, hiz * 0.06);
+  for (let i = 0; i < CIZGI_SAYI; i++) {
+    const z = cizgiKonum[i * 6 + 2] + hiz * 1.6 * dt;
+    if (z > 0) { cizgiYerlestir(i, rastgele(-200, -150)); continue; } // kameraya yaklaşmadan yenile (yoksa ekranı kesen uzun çizgi olur)
+    cizgiKonum[i * 6 + 2] = z;
+    cizgiKonum[i * 6 + 5] = z - boy;
+  }
+  cizgiGeo.attributes.position.needsUpdate = true;
   arkaPlan.rotation.z += dt * 0.005;
 }
 
@@ -2170,7 +2365,7 @@ function nasil() {
     'Yön tuşlarıyla gemini yukarı, aşağı, sağa ve sola sür. Ateş kendiliğinden yapılır. ' +
     'Renkli kutuları topla: sarı çift atış, yeşil yayılan atış, kırmızı güdümlü füze, mavi kalkan, pembe ek can, beyaz bomba. ' +
     'Düşmanlardan altın düşer; altınlarla hangarda gemini geliştir ve yeni gemiler al. Ölsen bile topladığın altınlar kaybolmaz. ' +
-    'Ortadaki Tamam tuşu bomba atar ve ekranı temizler. 1 tuşu durumunu söyler. Geri tuşu oyunu durdurur. ' +
+    'Ortadaki Tamam tuşu bomba atar ve ekranı temizler. 1 tuşu durumunu söyler. 0 tuşu sesli anlatımı kapatır ya da açar. Geri tuşu oyunu durdurur. ' +
     'Bazı bölümlerde dev duvarlar gelir: boşluğun yeri söylenir, boşluktan zil sesi gelir; boşluğun içindeyken zil inceleşir. ' +
     'Her bölümün sonunda dev bir düşman gelir: önce çevresindeki topları, sonra ortadaki parlayan çekirdeği vur. On bölüm var.',
     [{ ad: 'Anladım', yap: anaMenu }], anaMenu);
@@ -2225,6 +2420,7 @@ document.addEventListener('keydown', (e) => {
   e.preventDefault();
   sesBaslat();
   if (t === 'geri') { if (!e.repeat) window.geri(); return; }
+  if (t === 'r0') { if (!e.repeat) anlatimDegistir(); return; }
   if (menuAcik()) {
     if (e.repeat && t === 'tamam') return;
     if (t === 'yukari' || t === 'sol') menuTasi(-1);
@@ -2279,6 +2475,15 @@ function guncelle(dt) {
     p.nesne.material.opacity = Math.max(0, 1 - u);
     if (u >= 1) patlamalar.birak(p);
   }
+  for (const p of sokDalgalari.liste) {
+    if (!p.aktif) continue;
+    p.t += dt;
+    const u = p.t / p.sure;
+    const s = p.boy * (0.4 + Math.sqrt(u) * 2.6);
+    p.nesne.scale.set(s, s, 1);
+    p.nesne.material.opacity = Math.max(0, 1 - u) * 0.9;
+    if (u >= 1) sokDalgalari.birak(p);
+  }
   if (flasDeger > 0) { flasDeger = Math.max(0, flasDeger - dt * 2.5); $('flas').style.opacity = flasDeger; }
   kameraIlerle(dt);
 }
@@ -2289,6 +2494,7 @@ function kaliteDenetle(dt) {
   if (fpsZaman < 4) return;
   const fps = fpsSayi / fpsToplam;
   fpsToplam = 0; fpsSayi = 0; fpsZaman = 0;
+  if (fps < 42 && parlamaAcik) { parlamaAcik = false; return; }
   if (fps < 38 && kalite > 0.55) { kalite = Math.max(0.55, kalite - 0.15); parcacikCarpani = Math.max(0.4, parcacikCarpani - 0.2); boyutla(); }
 }
 function dongu(simdi) {
@@ -2296,14 +2502,15 @@ function dongu(simdi) {
   onceki = simdi;
   guncelle(dt);
   kaliteDenetle(dt);
-  cizer.render(sahne, kamera);
+  ciz(dt);
   requestAnimationFrame(dongu);
 }
 
 // Testler için
 window.__oyun = () => oyun;
 window.__ekran = () => ekran;
-window.__ilerle = (dt, ciz) => { guncelle(dt); if (ciz) cizer.render(sahne, kamera); };
+window.__ilerle = (dt, cizilsin) => { guncelle(dt); if (cizilsin) ciz(dt); };
+window.__parlama = (v) => { if (v !== undefined) parlamaAcik = v; return parlamaAcik; };
 window.__tus = tuslar;
 window.__baslat = (p, b, s) => oyunBaslat(p, b, s);
 window.__kayit = () => kayit;

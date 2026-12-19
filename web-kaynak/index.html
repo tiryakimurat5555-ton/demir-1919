@@ -8,6 +8,7 @@
 html,body{margin:0;height:100%;background:#000;overflow:hidden;font-family:"Trebuchet MS",Verdana,sans-serif;color:#fff;user-select:none}
 #sahne{position:absolute;left:0;top:0;width:100%;height:100%;display:block}
 #flas{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+#vinyet{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 55%,rgba(0,0,0,0) 58%,rgba(0,0,0,.5) 100%)}
 #hud{position:absolute;left:0;top:0;right:0;padding:2vh 3vw;display:none;justify-content:space-between;align-items:flex-start;font-size:3.6vh;text-shadow:0 0 1vh #000,0 0 .4vh #000;pointer-events:none}
 #hud .sol div,#hud .sag div{margin-bottom:.6vh}
 #canlar{color:#ff5a8a;letter-spacing:.4vh;font-size:4.2vh}
@@ -33,6 +34,7 @@ h1{font-size:9vh;margin:0 0 1vh;color:#ffe26a;text-shadow:0 0 2.5vh #f70,0 0 .6v
 </head>
 <body>
 <canvas id="sahne"></canvas>
+<div id="vinyet"></div>
 <div id="flas"></div>
 <div id="hud">
   <div class="sol"><div id="canlar"></div><div id="bombalar"></div><div id="silah"></div></div>
