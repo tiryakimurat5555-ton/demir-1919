@@ -1,23 +1,23 @@
 {
   "expo": {
-    "name": "Canavar Labirenti",
+    "name": "Yıldız Akıncısı",
     "slug": "demir-1919",
     "owner": "murat5561",
-    "version": "1.0.0",
+    "version": "2.0.0",
     "orientation": "landscape",
     "userInterfaceStyle": "dark",
-    "backgroundColor": "#0A0618",
+    "backgroundColor": "#05030f",
     "icon": "./assets/simge/icon.png",
     "android": {
-      "package": "com.murat5561.canavarlabirenti",
-      "versionCode": 1,
+      "package": "com.murat5561.yildizakincisi",
+      "versionCode": 2,
       "adaptiveIcon": {
         "foregroundImage": "./assets/simge/adaptive-on.png",
-        "backgroundColor": "#0A0618"
+        "backgroundColor": "#05030f"
       }
     },
     "ios": {
-      "bundleIdentifier": "com.murat5561.canavarlabirenti"
+      "bundleIdentifier": "com.murat5561.yildizakincisi"
     },
     "plugins": [
       "./plugins/tv.js"

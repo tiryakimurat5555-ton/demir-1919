@@ -1,64 +1,55 @@
-// Canavar Labirenti — Android TV kabuğu.
-// Oyunun kendisi src/oyunHtml.js içindeki HTML'dir (oyun/oyun.html'den üretilir).
-// Bu dosya yalnız WebView'i açar, kumandanın Geri tuşunu oyuna iletir ve
-// oyunun konuşma isteklerini telefonun / televizyonun konuşma motoruna verir.
+// Yıldız Akıncısı — Android TV kabuğu. Oyunun kendisi assets/web içinde (three.js ile 3B);
+// derleme sırasında plugins/tv.js onu android/app/src/main/assets/web klasörüne kopyalar.
 import React, { useEffect, useRef } from 'react';
 import { BackHandler, StyleSheet, View } from 'react-native';
+import { StatusBar } from 'expo-status-bar';
 import { WebView } from 'react-native-webview';
 import * as Speech from 'expo-speech';
-import { StatusBar } from 'expo-status-bar';
-import OYUN_HTML from './src/oyunHtml';
+
+const OYUN = 'file:///android_asset/web/index.html';
 
 export default function App() {
-  const wv = useRef(null);
+  const web = useRef(null);
 
   useEffect(() => {
-    const abone = BackHandler.addEventListener('hardwareBackPress', () => {
-      if (wv.current) wv.current.injectJavaScript('window.geri && window.geri(); true;');
+    const alt = BackHandler.addEventListener('hardwareBackPress', () => {
+      web.current && web.current.injectJavaScript('window.geri && window.geri(); true;');
       return true;
     });
-    return () => abone.remove();
+    return () => alt.remove();
   }, []);
 
-  const mesaj = (e) => {
+  function mesaj(e) {
     let v;
-    try { v = JSON.parse(e.nativeEvent.data); } catch (_) { return; }
-    if (v.soyle !== undefined) {
-      if (v.kes !== false) Speech.stop();
-      Speech.speak(String(v.soyle), { language: 'tr-TR', rate: 1.0 });
+    try { v = JSON.parse(e.nativeEvent.data); } catch (h) { return; }
+    if (v.cik) { Speech.stop(); BackHandler.exitApp(); return; }
+    if (v.soyle) {
+      if (v.kes) Speech.stop();
+      Speech.speak(String(v.soyle), { language: 'tr-TR', rate: 1.05 });
     }
-    if (v.cik) {
-      Speech.stop();
-      BackHandler.exitApp();
-    }
-  };
-
-  const odakla = () => {
-    if (wv.current && wv.current.requestFocus) wv.current.requestFocus();
-  };
+  }
 
   return (
     <View style={stil.kap}>
       <StatusBar hidden />
       <WebView
-        ref={wv}
-        source={{ html: OYUN_HTML, baseUrl: 'https://canavar-labirenti.local/' }}
+        ref={web}
+        source={{ uri: OYUN }}
         originWhitelist={['*']}
+        allowFileAccess
+        allowFileAccessFromFileURLs
+        allowUniversalAccessFromFileURLs
         javaScriptEnabled
         domStorageEnabled
         mediaPlaybackRequiresUserAction={false}
-        allowsInlineMediaPlayback
-        onMessage={mesaj}
-        onLoadEnd={odakla}
-        focusable
-        hasTVPreferredFocus
         androidLayerType="hardware"
+        setSupportMultipleWindows={false}
+        overScrollMode="never"
+        onMessage={mesaj}
         style={stil.kap}
       />
     </View>
   );
 }
 
-const stil = StyleSheet.create({
-  kap: { flex: 1, backgroundColor: '#000' },
-});
+const stil = StyleSheet.create({ kap: { flex: 1, backgroundColor: '#05030f' } });

@@ -1,5 +1,6 @@
 // Android TV desteği: uygulama televizyonun uygulama listesinde (Leanback başlatıcı)
-// görünsün, dokunmatik ekran şart olmasın, televizyon afişi (banner) eklensin.
+// görünsün, dokunmatik ekran şart olmasın, televizyon afişi (banner) eklensin,
+// oyunun web dosyaları (assets/web) APK'nın içine konsun.
 const fs = require('fs');
 const path = require('path');
 const { withAndroidManifest, withDangerousMod, AndroidConfig } = require('expo/config-plugins');
@@ -44,6 +45,11 @@ function withTv(config) {
         path.join(c.modRequest.projectRoot, 'assets', 'simge', 'tv_afis.png'),
         path.join(hedef, 'tv_afis.png')
       );
+      // Oyunun web dosyaları (index.html, oyun.js, ses/) → Android varlıkları
+      const kaynak = path.join(c.modRequest.projectRoot, 'assets', 'web');
+      const varlik = path.join(c.modRequest.platformProjectRoot, 'app', 'src', 'main', 'assets', 'web');
+      fs.mkdirSync(varlik, { recursive: true });
+      fs.cpSync(kaynak, varlik, { recursive: true });
       return c;
     },
   ]);

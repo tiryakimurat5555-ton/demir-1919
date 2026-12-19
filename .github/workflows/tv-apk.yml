@@ -1,4 +1,4 @@
-# Canavar Labirenti: her main gönderiminde Android TV APK'sı derlenir ve
+# Yıldız Akıncısı: her main gönderiminde Android TV APK'sı derlenir ve
 # "tv-son" sürüm sayfasına konur. Depo herkese açık olduğu için GitHub dakikası harcanmaz,
 # Expo'nun derleme kredisi de kullanılmaz (derleme bu makinede, Gradle ile yapılır).
 name: TV APK
@@ -34,8 +34,10 @@ jobs:
       - name: Paketleri kur
         run: npm install --no-audit --no-fund
 
-      - name: Gömülü oyunu güncelle
-        run: node araclar/html-gom.js
+      - uses: oven-sh/setup-bun@v2
+
+      - name: Oyunu paketle (web-kaynak → assets/web)
+        run: sh araclar/derle.sh
 
       - name: Android projesini oluştur
         run: npx expo prebuild --platform android --no-install --clean
@@ -52,8 +54,9 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          cp android/app/build/outputs/apk/release/app-release.apk canavar-labirenti.apk
-          ls -la canavar-labirenti.apk
-          gh release view tv-son >/dev/null 2>&1 || gh release create tv-son --title "Canavar Labirenti (son sürüm)" --notes "Android TV için APK. Her güncellemede yenilenir."
-          gh release upload tv-son canavar-labirenti.apk --clobber
+          cp android/app/build/outputs/apk/release/app-release.apk yildiz-akincisi.apk
+          ls -la yildiz-akincisi.apk
+          gh release view tv-son >/dev/null 2>&1 || gh release create tv-son --title "Yıldız Akıncısı (son sürüm)" --notes "Android TV için APK. Her güncellemede yenilenir."
+          gh release delete-asset tv-son canavar-labirenti.apk -y || true
+          gh release upload tv-son yildiz-akincisi.apk --clobber
           gh release edit tv-son --notes "Android TV için APK. Son derleme: $(date -u '+%Y-%m-%d %H:%M') UTC, commit ${GITHUB_SHA::7}."
