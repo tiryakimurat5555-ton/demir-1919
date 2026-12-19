@@ -3,14 +3,14 @@
     "name": "Yıldız Akıncısı",
     "slug": "demir-1919",
     "owner": "murat5561",
-    "version": "2.0.0",
+    "version": "3.0.0",
     "orientation": "landscape",
     "userInterfaceStyle": "dark",
     "backgroundColor": "#05030f",
     "icon": "./assets/simge/icon.png",
     "android": {
       "package": "com.murat5561.yildizakincisi",
-      "versionCode": 2,
+      "versionCode": 3,
       "adaptiveIcon": {
         "foregroundImage": "./assets/simge/adaptive-on.png",
         "backgroundColor": "#05030f"

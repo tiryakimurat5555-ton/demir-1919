@@ -37,15 +37,33 @@ geçmişinde, "O oyunu her şeyiyle paketleyip Bahtiyar'a göndermiştik"). Depo
 
 ## Oyun
 - Kamera geminin arkasında, dünya karşıdan akar (z eksi uzak). Gemi x ±8, y ±4,6. Otomatik ateş; güç kutuları: çift atış,
-  yayılan atış (ikinci kutu güçlendirir), güdümlü füze (14 sn), kalkan (12 sn), ek can, bomba. Vurulunca silah bir kademe düşer.
-- Düşmanlar: avci (ateş eder), dalga (yılan), tank (3'lü ateş), kamikaze (kilitlenip dalar), mayin (yakında patlar, saçılır),
-  kaya (büyüğü ikiye bölünür). Dizilişler: sıra, V, yılan, çember.
-- Bölümler ~105-130 sn, sonra boss: Taş Muhafız, Buz Ejderi, Kovan Kraliçesi, Alev Çekirdeği, Karanlık Göz. Önce çevre topları,
-  sonra çekirdek. Saldırılar: yayilim, nisan, halka, kaya, cagir, lazer (uyarı çizgisi sonra ışın).
-- Zorluk (zorlukAyari): küçük 7 can/4 bomba, nişan yardımı, mermi 15, boss canı ×0,6, kutu çekimi 9; büyük 4 can/3 bomba.
-- Sonsuz mod: 5. bölüm bitince açılır; her boss sonrası seviye ve hız artar.
-- Erişilebilirlik: menüler ve olaylar sesli; 1 tuşu durum; yakın mermide konumlu tık sesi; boss konumlu (HRTF) ses.
-- Kayıt localStorage 'yildizAkincisi.v1'. Düşük kare hızında çözünürlük ve parçacık sayısı kendiliğinden düşer.
+  yayılan atış (ikinci kutu güçlendirir), güdümlü füze, kalkan, ek can, bomba. Vurulunca silah bir kademe (geminin başlangıç silahına) düşer.
+- 10 bölüm (BOLUMLER): 1 Göktaşı Kuşağı, 2 Buz Gezegeni Yörüngesi, 3 Uzaylı Kovanı, 4 Ateş Bulutsusu, 5 Kara Delik,
+  6 Gemi Mezarlığı (duvar), 7 Elektrik Fırtınası (şimşek), 8 Kristal Kuşağı (duvar), 9 Robot Fabrikası (duvar), 10 Galaksi Merkezi (hepsi).
+  Bölüm alanları: duvar (sn aralık), simsek (sn aralık), ipucu (başta sesli), bossMuzik. Düşman canı bölüm başına %10 artar.
+- Düşmanlar: avci, dalga, tank, kamikaze, mayin, kaya; yeni: bolucu (ölünce 3 sinek), sinek (küçük, kovalar), yuva (sinek
+  doğurur, en çok 8 sinek), keskin (durur, kırmızı nişan çizgisi + şarj sesi, sonra hızlı mermi), isinlanan.
+- Delikli duvar (duvarEkle/duvarIlerle): boşluğun yönü sesli söylenir, boşluktan konumlu zil gelir (içindeyken ince çift zil),
+  çarparsa can gider ve gemi boşluğa itilir; oyuncu mermileri duvarda durur. Şimşek = mavi lazerBaslat(simsek=true).
+- Boss'lar (BOSSLAR, her birinin govde türüyle ayrı modeli): Taş Muhafız, Buz Ejderi, Kovan Kraliçesi, Alev Çekirdeği,
+  Karanlık Göz, Hurda Devi, Fırtına Kuşu, Kristal Örümcek, Robot Komutan, Karanlık İmparator (ikinciHalka: ilk toplar bitince
+  1,8 sn sonra ikinci, daha geniş top halkası kurulur; bu sırada çekirdek kapalı). Önce toplar, sonra çekirdek.
+- Altın: düşmandan puan/10 (küçük pilot ×1,25), mıknatısla çekilir; boss ölünce 10 altın; bölüm sonu ödül 100×bölüm + 50×yıldız.
+  Ölünce toplanan altın kaybolmaz. Yıldız: hiç vurulmadan 3, 1-2 kez 2, fazlası 1 (profil başına en iyisi saklanır).
+- Hangar (hangarMenu, her profilin kendi): GELISIMLER lazer/atis (5 sv), zirh/bomba/kalkan/miknatis/fuze (3 sv);
+  GEMILER Akıncı (bedava), Şimşek 1500, Kale 2500, Yıldız 4000 (her birinin ayrı modeli ve değerleri). Menü öğelerinin
+  "aciklama"sı seçilince sesli okunur.
+- Zorluk (zorlukAyari): küçük 7 can/4 bomba, nişan yardımı, mermi 15, boss canı ×0,6; büyük 4 can/3 bomba. Murat: zorluk "tam kıvamında".
+- Sonsuz mod: 10. bölüm bitince açılır; her boss sonrası seviye ve hız artar, 2. seviyeden yeni düşmanlar ve duvar, 3.'den şimşek.
+- Erişilebilirlik: menüler ve olaylar sesli; 1 tuşu durum (duvar boşluğunun yönü dahil); yakın mermide konumlu tık; HRTF ses.
+- Kayıt localStorage 'yildizAkincisi.v1' (eski kayıt yeni alanlarla tamamlanır). Düşük kare hızında kalite kendiliğinden düşer.
+
+## ElevenLabs sesleri
+- Hepsi üretildi (akış "Yıldız Akıncısı sesleri"); ad → üretim/oturum kimlikleri araclar/elevenlabs-sesler.json içinde.
+  Bu makine elevenlabsusercontent.com'a erişemediği için henüz indirilmedi; şimdilik kodla üretilen yedek sesler çalıyor.
+  Murat 19 Aralık'ta ayarlardan o adrese izin vereceğini söyledi (yeni sohbette geçerli olur). Yapılacak: creative_get_flow_run_status
+  ile taze bağlantıları al, indir, ffmpeg ile ses düzeyini eşitle (müzikleri döngüye uygun kırp/sönümle), assets/web/ses/<ad>.mp3
+  olarak koy. _b/_c/_d ekli adlar yedek çekimlerdir, oyuna konmaz.
 
 ## Test
 - Headless Chrome (swiftshader): `google-chrome --headless=new --no-sandbox --use-angle=swiftshader --enable-unsafe-swiftshader
@@ -53,6 +71,8 @@ geçmişinde, "O oyunu her şeyiyle paketleyip Bahtiyar'a göndermiştik"). Depo
   __ilerle(dt, ciz), __tus.
 
 ## Sürümler
-- 2.0 (19 Aralık): Yıldız Akıncısı ilk sürüm. Televizyonda denenmedi. Belirsiz: WebGL hızı TV'de, kumanda tuşları,
-  expo-speech Türkçe sesi. ElevenLabs sesleri üretildi (ElevenLabs akışı "Yıldız Akıncısı sesleri") ama bu makine
-  elevenlabsusercontent.com'a erişemediği için henüz depoya konmadı; şimdilik yedek sesler çalıyor.
+- 2.0 (19 Aralık): Yıldız Akıncısı ilk sürüm. Murat televizyonda çocuklarla oynadı: "Hiç sorun yoktu" (akıcı, kumanda ve
+  Türkçe anlatım çalışıyor), zorluk tam kıvamında.
+- 3.0 (19 Aralık): Murat "ciddi bir oyun haline getir" dedi; seçtikleri: gemi geliştirme ve dükkân, daha çok bölüm ve düşman,
+  gerçek müzik ve efektler. 10 bölüm, altın, hangar, 4 gemi, yeni düşmanlar, duvarlar, şimşek, ayrı boss modelleri. Headless
+  otomatik oyunla 10 bölüm ve boss'lar bitirildi; televizyonda henüz denenmedi.

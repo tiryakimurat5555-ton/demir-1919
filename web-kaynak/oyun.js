@@ -7,17 +7,56 @@ import * as THREE from './three.module.min.js';
 // Kayıt ve ayarlar
 // =====================================================================
 const KAYIT = 'yildizAkincisi.v1';
-const BOLUM_SAYISI = 5;
+const BOLUM_SAYISI = 10;
+function yeniProfil() {
+  return {
+    acik: 1, rekor: 0, altin: 0, yildiz: {},
+    gelisim: { lazer: 0, atis: 0, zirh: 0, bomba: 0, kalkan: 0, miknatis: 0, fuze: 0 },
+    gemiler: ['akinci'], gemi: 'akinci'
+  };
+}
 let kayit = {
-  kucuk: { acik: 1, rekor: 0 },
-  buyuk: { acik: 1, rekor: 0 },
+  kucuk: yeniProfil(),
+  buyuk: yeniProfil(),
   sonsuzRekor: 0,
   efekt: true, muzik: true, anlatim: true
 };
 try {
   const k = JSON.parse(localStorage.getItem(KAYIT) || 'null');
-  if (k && k.kucuk && k.buyuk) kayit = Object.assign(kayit, k);
+  if (k && k.kucuk && k.buyuk) {
+    for (const p of ['kucuk', 'buyuk']) {
+      const v = yeniProfil();
+      k[p] = Object.assign(v, k[p]);
+      k[p].gelisim = Object.assign(yeniProfil().gelisim, k[p].gelisim || {});
+    }
+    kayit = Object.assign(kayit, k);
+  }
 } catch (e) {}
+
+// =====================================================================
+// Hangar: gemiler ve geliştirmeler (altınla satın alınır, her çocuğun kendi hangarı)
+// =====================================================================
+const GEMILER = {
+  akinci: { ad: 'Akıncı', fiyat: 0, can: 0, hiz: 1, atesHiz: 1, silah: 'tek', kalkan: 0, renk: 0x4f6dff, uc: 0xff4466,
+    aciklama: 'Dengeli başlangıç gemisi.' },
+  simsek: { ad: 'Şimşek', fiyat: 1500, can: -1, hiz: 1.3, atesHiz: 1.25, silah: 'tek', kalkan: 0, renk: 0xffc21a, uc: 0xffffff,
+    aciklama: 'Çok hızlı uçar ve hızlı ateş eder, ama bir canı eksiktir.' },
+  kale: { ad: 'Kale', fiyat: 2500, can: 2, hiz: 0.85, atesHiz: 0.9, silah: 'cift', kalkan: 8, renk: 0x34c776, uc: 0x9cffc8,
+    aciklama: 'Ağır zırhlı. İki can fazladır, çift atış ve kalkanla başlar, ama yavaştır.' },
+  yildiz: { ad: 'Yıldız', fiyat: 4000, can: 1, hiz: 1.15, atesHiz: 1.15, silah: 'yayilim', kalkan: 4, renk: 0xff5fc8, uc: 0xffe066,
+    aciklama: 'Efsane gemi. Yayılan atışla başlar, hızlıdır, bir can fazladır.' }
+};
+const GEMI_SIRASI = ['akinci', 'simsek', 'kale', 'yildiz'];
+const GELISIMLER = [
+  { id: 'lazer', ad: 'Lazer gücü', fiyat: [200, 400, 700, 1100, 1600], aciklama: 'Her seviye lazerleri yüzde 20 güçlendirir.' },
+  { id: 'atis', ad: 'Atış hızı', fiyat: [200, 400, 700, 1100, 1600], aciklama: 'Her seviye daha sık ateş eder.' },
+  { id: 'zirh', ad: 'Zırh', fiyat: [500, 1000, 1800], aciklama: 'Her seviye bir ek canla başlarsın.' },
+  { id: 'bomba', ad: 'Bomba deposu', fiyat: [300, 600, 1000], aciklama: 'Her seviye bir bomba fazla taşırsın.' },
+  { id: 'kalkan', ad: 'Kalkan üreteci', fiyat: [400, 800, 1400], aciklama: 'Kalkanlar 4 saniye daha uzun sürer. Son seviyede her bölüme kalkanla başlarsın.' },
+  { id: 'miknatis', ad: 'Mıknatıs', fiyat: [250, 500, 900], aciklama: 'Altınları ve kutuları daha uzaktan çeker.' },
+  { id: 'fuze', ad: 'Füze rampası', fiyat: [600, 1200, 2000], aciklama: 'Füzeler uzun sürer ve sık atılır. Son seviyede gemin her zaman füze atar.' }
+];
+function gelisimSeviye(profil, id) { return kayit[profil].gelisim[id] || 0; }
 function kaydet() { try { localStorage.setItem(KAYIT, JSON.stringify(kayit)); } catch (e) {} }
 
 window.onerror = (m) => {
@@ -60,9 +99,12 @@ function uygulamaya(v) { try { window.ReactNativeWebView && window.ReactNativeWe
 const SES_DOSYALARI = [
   'lazer', 'lazer_guclu', 'fuze', 'patlama_kucuk', 'patlama_buyuk', 'patlama_boss', 'isabet', 'vuruldu',
   'kalkan', 'kalkan_vurus', 'guc', 'can', 'bomba', 'dusman_ates', 'siren', 'boss_kukreme', 'gelis',
-  'kaya_kirilma', 'menu_sec', 'menu_tamam', 'bolum_bitti', 'oyun_bitti', 'motor', 'lazer_uyari', 'lazer_isin'
+  'kaya_kirilma', 'menu_sec', 'menu_tamam', 'bolum_bitti', 'oyun_bitti', 'motor', 'lazer_uyari', 'lazer_isin',
+  'altin', 'satin_al', 'yetersiz', 'duvar_uyari', 'duvar_gecti', 'isinlanma', 'simsek', 'bolunme', 'keskin_sarj',
+  'sinek', 'yildiz', 'halka_yenilenme'
 ];
-const MUZIKLER = ['muzik_menu', 'muzik_1', 'muzik_2', 'muzik_3', 'muzik_4', 'muzik_5', 'muzik_boss'];
+const MUZIKLER = ['muzik_menu', 'muzik_hangar', 'muzik_1', 'muzik_2', 'muzik_3', 'muzik_4', 'muzik_5', 'muzik_6', 'muzik_7',
+  'muzik_8', 'muzik_9', 'muzik_10', 'muzik_boss', 'muzik_son_boss'];
 
 const Ses = { ac: null, ana: null, efekt: null, muzik: null, tampon: {}, aktif: 0, muzikAd: null, muzikKaynak: null, muzikKazanc: null, motor: null };
 
@@ -185,7 +227,19 @@ const SENTEZ = {
   bolum_bitti: (h, v) => [523, 659, 784, 1047, 1319].forEach((f, i) => ton(h, f, 0.35, 'triangle', 0.2 * v, i * 0.13)),
   oyun_bitti: (h, v) => [392, 330, 262, 196].forEach((f, i) => ton(h, f, 0.45, 'triangle', 0.2 * v, i * 0.25)),
   lazer_uyari: (h, v) => ton(h, 1200, 0.9, 'sine', 0.12 * v, 0, 2400),
-  lazer_isin: (h, v) => { ton(h, 110, 1.0, 'sawtooth', 0.25 * v); gurultu(h, 1.0, 0.2 * v, 2000, 'bandpass'); }
+  lazer_isin: (h, v) => { ton(h, 110, 1.0, 'sawtooth', 0.25 * v); gurultu(h, 1.0, 0.2 * v, 2000, 'bandpass'); },
+  altin: (h, v) => { ton(h, 1568, 0.08, 'square', 0.06 * v); ton(h, 2093, 0.18, 'square', 0.06 * v, 0.06); },
+  satin_al: (h, v) => [784, 988, 1175, 1568].forEach((f, i) => ton(h, f, 0.2, 'triangle', 0.18 * v, i * 0.06)),
+  yetersiz: (h, v) => { ton(h, 180, 0.15, 'square', 0.12 * v); ton(h, 150, 0.2, 'square', 0.12 * v, 0.18); },
+  duvar_uyari: (h, v) => { gurultu(h, 1.0, 0.3 * v, 200); [0, 0.25].forEach((g) => ton(h, 660, 0.12, 'square', 0.1 * v, g)); },
+  duvar_gecti: (h, v) => gurultu(h, 0.5, 0.3 * v, 600, 'bandpass', 0, 3000),
+  isinlanma: (h, v) => ton(h, 300, 0.25, 'sine', 0.15 * v, 0, 1800),
+  simsek: (h, v) => { gurultu(h, 0.15, 0.6 * v, 6000, 'highpass'); gurultu(h, 1.2, 0.5 * v, 400, 'lowpass', 0.05, 60); },
+  bolunme: (h, v) => { ton(h, 400, 0.12, 'sine', 0.2 * v, 0, 120); ton(h, 600, 0.1, 'sine', 0.15 * v, 0.08, 200); },
+  keskin_sarj: (h, v) => ton(h, 400, 1.2, 'sawtooth', 0.06 * v, 0, 2400),
+  sinek: (h, v) => ton(h, 900, 0.4, 'sawtooth', 0.04 * v, 0, 1100),
+  yildiz: (h, v) => [1319, 1760, 2637].forEach((f, i) => ton(h, f, 0.3, 'sine', 0.15 * v, i * 0.09)),
+  halka_yenilenme: (h, v) => { ton(h, 100, 1.8, 'sawtooth', 0.15 * v, 0, 600); gurultu(h, 1.8, 0.15 * v, 300, 'bandpass', 0, 2000); }
 };
 function muzikCal(ad, hemen) {
   if (!Ses.ac) return;
@@ -357,23 +411,53 @@ function parilti(renk, boy) {
   return s;
 }
 
-function oyuncuModeli() {
+function oyuncuModeli(tip = 'akinci') {
+  const t = GEMILER[tip] || GEMILER.akinci;
   const g = new THREE.Group();
-  const govde = new THREE.Mesh(new THREE.ConeGeometry(0.42, 2.4, 6), malzeme(0xe8eeff, 0x2244aa, 0.25));
+  const govdeUzun = tip === 'simsek' ? 2.9 : tip === 'kale' ? 2.2 : 2.4;
+  const govdeEn = tip === 'kale' ? 0.6 : tip === 'simsek' ? 0.34 : 0.42;
+  const govde = new THREE.Mesh(new THREE.ConeGeometry(govdeEn, govdeUzun, 6), malzeme(0xe8eeff, t.renk, 0.2));
   govde.rotation.x = -Math.PI / 2; g.add(govde);
-  const sirt = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.35, 1.3), malzeme(0x9fb3ff));
+  const sirt = new THREE.Mesh(new THREE.BoxGeometry(govdeEn * 1.2, 0.35, 1.3), malzeme(0x9fb3ff));
   sirt.position.set(0, 0.12, 0.35); g.add(sirt);
   const kokpit = new THREE.Mesh(new THREE.SphereGeometry(0.26, 12, 8), malzeme(0x66e0ff, 0x22aaff, 0.9, false));
   kokpit.scale.set(1, 0.7, 1.6); kokpit.position.set(0, 0.28, -0.25); g.add(kokpit);
-  const kanat = new THREE.Mesh(new THREE.BoxGeometry(2.8, 0.08, 0.9), malzeme(0x4f6dff, 0x1133aa, 0.3));
-  kanat.position.set(0, -0.05, 0.45); g.add(kanat);
-  [-1, 1].forEach((y) => {
-    const uc = new THREE.Mesh(new THREE.BoxGeometry(0.14, 0.45, 0.9), malzeme(0xff4466, 0xff2244, 0.8));
-    uc.position.set(1.4 * y, 0.12, 0.5); g.add(uc);
+  const kanatMal = malzeme(t.renk, t.renk, 0.3), ucMal = malzeme(t.uc, t.uc, 0.8);
+  let motorX = [0.55];
+  if (tip === 'simsek') {
+    // geriye ok gibi süpürülmüş ince kanatlar
+    [-1, 1].forEach((y) => {
+      const k = new THREE.Mesh(new THREE.BoxGeometry(1.7, 0.06, 0.5), kanatMal);
+      k.position.set(0.75 * y, -0.05, 0.7); k.rotation.y = -0.55 * y; g.add(k);
+      const uc = new THREE.Mesh(new THREE.BoxGeometry(0.1, 0.35, 0.7), ucMal); uc.position.set(1.45 * y, 0.05, 1.1); g.add(uc);
+    });
+  } else if (tip === 'kale') {
+    // geniş, kutu gibi zırhlı kanatlar ve iki yan top
+    const k = new THREE.Mesh(new THREE.BoxGeometry(3.0, 0.22, 1.3), kanatMal); k.position.set(0, -0.05, 0.4); g.add(k);
+    [-1, 1].forEach((y) => {
+      const kule = new THREE.Mesh(new THREE.BoxGeometry(0.45, 0.5, 1.6), malzeme(0x5a6b7a)); kule.position.set(1.5 * y, 0.05, 0.2); g.add(kule);
+      const nam = new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.09, 0.9, 6), ucMal); nam.rotation.x = Math.PI / 2; nam.position.set(1.5 * y, 0.1, -0.9); g.add(nam);
+    });
+    motorX = [0.45, 1.0];
+  } else if (tip === 'yildiz') {
+    // dört kanatlı yıldız
+    for (let i = 0; i < 4; i++) {
+      const a = Math.PI / 4 + i * Math.PI / 2;
+      const k = new THREE.Mesh(new THREE.BoxGeometry(1.5, 0.07, 0.55), kanatMal);
+      k.position.set(Math.cos(a) * 0.75, Math.sin(a) * 0.75, 0.5); k.rotation.z = a; g.add(k);
+      const uc = new THREE.Mesh(new THREE.OctahedronGeometry(0.2, 0), ucMal); uc.position.set(Math.cos(a) * 1.5, Math.sin(a) * 1.5, 0.5); g.add(uc);
+    }
+  } else {
+    const kanat = new THREE.Mesh(new THREE.BoxGeometry(2.8, 0.08, 0.9), kanatMal);
+    kanat.position.set(0, -0.05, 0.45); g.add(kanat);
+    [-1, 1].forEach((y) => { const uc = new THREE.Mesh(new THREE.BoxGeometry(0.14, 0.45, 0.9), ucMal); uc.position.set(1.4 * y, 0.12, 0.5); g.add(uc); });
+  }
+  g.userData.alevler = [];
+  for (const mx of motorX) [-1, 1].forEach((y) => {
     const motor = new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.2, 0.7, 8), malzeme(0x8899cc));
-    motor.rotation.x = Math.PI / 2; motor.position.set(0.55 * y, -0.05, 0.95); g.add(motor);
-    const alev = parilti(0x55ccff, 0.55); alev.position.set(0.55 * y, -0.05, 1.4); g.add(alev);
-    g.userData['alev' + (y > 0 ? 'Sag' : 'Sol')] = alev;
+    motor.rotation.x = Math.PI / 2; motor.position.set(mx * y, -0.05, 0.95); g.add(motor);
+    const alev = parilti(tip === 'simsek' ? 0xffdd55 : 0x55ccff, 0.55); alev.position.set(mx * y, -0.05, 1.4); g.add(alev);
+    g.userData.alevler.push(alev);
   });
   const kalkan = new THREE.Mesh(new THREE.IcosahedronGeometry(1.9, 1),
     new THREE.MeshBasicMaterial({ color: 0x55aaff, transparent: true, opacity: 0.25, wireframe: true, blending: THREE.AdditiveBlending, depthWrite: false }));
@@ -430,7 +514,74 @@ function dusmanModeli(tur, renk) {
     }
     geo.computeVertexNormals();
     g.add(new THREE.Mesh(geo, malzeme(renk.kaya || 0x7a6a5a, renk.kayaIsik || 0x000000, 0.2)));
+  } else if (tur === 'bolucu') {
+    const c = new THREE.Mesh(new THREE.DodecahedronGeometry(0.9, 0), malzeme(0xb05cff, 0xd08cff, 0.45));
+    g.add(c);
+    for (let i = 0; i < 3; i++) {
+      const a = i / 3 * Math.PI * 2;
+      const t = new THREE.Mesh(new THREE.SphereGeometry(0.35, 8, 6), malzeme(0xffffff, 0xd08cff, 0.9, false));
+      t.position.set(Math.cos(a) * 0.75, Math.sin(a) * 0.75, 0.2); g.add(t);
+    }
+  } else if (tur === 'sinek') {
+    const c = new THREE.Mesh(new THREE.TetrahedronGeometry(0.45, 0), malzeme(0xffee55, 0xffaa00, 0.7));
+    g.add(c);
+    const p = parilti(0xffcc33, 0.9); g.add(p);
+  } else if (tur === 'yuva') {
+    const b = new THREE.Mesh(new THREE.CylinderGeometry(2.2, 2.6, 0.9, 10), malzeme(0x55606e, isik, 0.15));
+    b.rotation.x = Math.PI / 2; g.add(b);
+    for (let i = 0; i < 6; i++) {
+      const a = i / 6 * Math.PI * 2;
+      const kapi = parilti(0xffbb33, 0.9); kapi.position.set(Math.cos(a) * 1.7, Math.sin(a) * 1.7, 0.6); g.add(kapi);
+    }
+    const cek = new THREE.Mesh(new THREE.SphereGeometry(0.6, 12, 8), malzeme(0xffffff, isik, 1, false));
+    cek.position.z = 0.6; g.add(cek);
+  } else if (tur === 'keskin') {
+    const b = new THREE.Mesh(new THREE.OctahedronGeometry(0.7, 0), malzeme(0x30343c, 0xff2244, 0.3));
+    b.scale.set(0.8, 0.8, 1.6); g.add(b);
+    const nam = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.12, 2.2, 6), malzeme(0x888899));
+    nam.rotation.x = Math.PI / 2; nam.position.z = 1.4; g.add(nam);
+    const goz = parilti(0xff2233, 1.1); goz.position.z = 2.5; g.add(goz); g.userData.goz = goz;
+  } else if (tur === 'isinlanan') {
+    const c = new THREE.Mesh(new THREE.TorusKnotGeometry(0.5, 0.16, 40, 6), malzeme(0x33ddff, 0x22aaff, 0.6));
+    g.add(c);
+    const p = parilti(0x66eeff, 1.6); g.add(p);
   }
+  return g;
+}
+
+const duvarDokusu = (() => {
+  const t = tuvalDoku(128, 128, (g) => {
+    g.fillStyle = '#6a6a72'; g.fillRect(0, 0, 128, 128);
+    g.fillStyle = '#4a4a52'; g.fillRect(4, 4, 56, 56); g.fillRect(68, 4, 56, 56); g.fillRect(4, 68, 56, 56); g.fillRect(68, 68, 56, 56);
+    g.fillStyle = '#9a9aa2'; for (const [x, y] of [[10, 10], [54, 10], [10, 54], [54, 54], [74, 74], [118, 74], [74, 118], [118, 118]]) g.fillRect(x - 2, y - 2, 4, 4);
+    g.fillStyle = 'rgba(255,200,60,0.5)'; g.fillRect(68, 30, 56, 4); g.fillRect(4, 94, 56, 4);
+  });
+  t.wrapS = t.wrapT = THREE.RepeatWrapping;
+  return t;
+})();
+// Delikli duvar: kalın bir duvar, ortasında geçilecek bir boşluk
+function duvarModeli(hx, hy, w, h, renk) {
+  const g = new THREE.Group();
+  const D = 22, Y = 14, kal = 0.8;
+  const parca = (x1, x2, y1, y2) => {
+    if (x2 - x1 < 0.05 || y2 - y1 < 0.05) return;
+    const doku = duvarDokusu.clone(); doku.needsUpdate = true;
+    doku.repeat.set((x2 - x1) / 6, (y2 - y1) / 6);
+    const mal = new THREE.MeshLambertMaterial({ map: doku, color: renk.duvar || 0x3a4250, emissive: renk.isik, emissiveIntensity: 0.05 });
+    const m = new THREE.Mesh(new THREE.BoxGeometry(x2 - x1, y2 - y1, kal), mal);
+    m.position.set((x1 + x2) / 2, (y1 + y2) / 2, 0); g.add(m);
+  };
+  parca(-D, hx - w / 2, -Y, Y);
+  parca(hx + w / 2, D, -Y, Y);
+  parca(hx - w / 2, hx + w / 2, hy + h / 2, Y);
+  parca(hx - w / 2, hx + w / 2, -Y, hy - h / 2);
+  // boşluğun parlayan çerçevesi
+  const cer = new THREE.MeshBasicMaterial({ color: 0x66ffcc });
+  [[w + 0.4, 0.2, 0, h / 2], [w + 0.4, 0.2, 0, -h / 2], [0.2, h, -w / 2, 0], [0.2, h, w / 2, 0]].forEach(([a, b, x, y]) => {
+    const m = new THREE.Mesh(new THREE.BoxGeometry(a, b, kal + 0.1), cer);
+    m.position.set(hx + x, hy + y, 0); g.add(m);
+  });
+  const isk = parilti(0x66ffcc, Math.max(w, h) * 1.4); isk.position.set(hx, hy, 0.6); isk.material.opacity = 0.35; g.add(isk);
   return g;
 }
 
@@ -466,7 +617,12 @@ const TURLER = {
   tank: { can: 9, hiz: 10, r: 1.9, puan: 300, ates: 1.7, yayilim: 3 },
   kamikaze: { can: 2, hiz: 30, r: 1.0, puan: 150 },
   mayin: { can: 3, hiz: 13, r: 1.2, puan: 120 },
-  kaya: { can: 4, hiz: 15, r: 1.5, puan: 50 }
+  kaya: { can: 4, hiz: 15, r: 1.5, puan: 50 },
+  bolucu: { can: 5, hiz: 14, r: 1.2, puan: 160 },
+  sinek: { can: 1, hiz: 20, r: 0.75, puan: 40 },
+  yuva: { can: 16, hiz: 6, r: 2.5, puan: 450, ates: 2.6 },
+  keskin: { can: 4, hiz: 16, r: 1.1, puan: 250 },
+  isinlanan: { can: 3, hiz: 15, r: 1.0, puan: 200, ates: 2.2 }
 };
 
 // =====================================================================
@@ -512,6 +668,52 @@ const BOLUMLER = [
     bulut: ['rgba(180,80,255,A)', 'rgba(80,120,255,A)', 'rgba(255,80,200,A)'],
     renk: { ana: 0x9a3aff, isik: 0xff66ff, kaya: 0x3a2a4a, kayaIsik: 0x7722cc },
     turler: { avci: 3, dalga: 3, tank: 2, kamikaze: 3, mayin: 2, kaya: 1 }, siklik: 0.9, boss: 'goz'
+  },
+  {
+    ad: 'Gemi Mezarlığı', muzik: 'muzik_6', sure: 125,
+    sis: 0x0c0a08, isik1: 0xffd2a0, isik2: 0x2a1a10,
+    gezegen: { renk: ['#8a8a8a', '#4a4440', '#1a1816'], boy: 105, x: 140, y: 45, serit: false, isik: 0x221100 },
+    bulut: ['rgba(255,170,90,A)', 'rgba(120,120,140,A)'],
+    renk: { ana: 0x8a6a4a, isik: 0xffaa44, kaya: 0x5a5560, kayaIsik: 0x331a00, duvar: 0xb0a898 },
+    turler: { avci: 3, tank: 2, bolucu: 3, kaya: 2, mayin: 1 }, siklik: 1.0, duvar: 15, boss: 'hurda',
+    ipucu: 'Bu bölümde dev duvarlar var. Duvardaki boşluğu bul ve içinden geç. Boşluğun yeri sesli söylenir ve oradan zil sesi gelir.'
+  },
+  {
+    ad: 'Elektrik Fırtınası', muzik: 'muzik_7', sure: 125,
+    sis: 0x040818, isik1: 0x9ac8ff, isik2: 0x101a44,
+    gezegen: { renk: ['#c8e0ff', '#4a6aff', '#101a55'], boy: 115, x: -150, y: 40, serit: true, isik: 0x112266 },
+    bulut: ['rgba(90,150,255,A)', 'rgba(200,220,255,A)'],
+    renk: { ana: 0x3a6aff, isik: 0x88ddff, kaya: 0x3a4466, kayaIsik: 0x2244aa },
+    turler: { dalga: 3, isinlanan: 3, avci: 2, sinek: 2 }, siklik: 0.95, simsek: 6, boss: 'firtina',
+    ipucu: 'Fırtınada şimşekler çakar. İnce mavi çizgiyi ve uyarı sesini duyunca hemen yer değiştir.'
+  },
+  {
+    ad: 'Kristal Kuşağı', muzik: 'muzik_8', sure: 130,
+    sis: 0x0c0418, isik1: 0xe0b8ff, isik2: 0x2a1044,
+    gezegen: { renk: ['#ffd8ff', '#b05cff', '#3a1060'], boy: 100, x: 130, y: -45, serit: false, isik: 0x441166 },
+    bulut: ['rgba(220,120,255,A)', 'rgba(120,220,255,A)'],
+    renk: { ana: 0xb05cff, isik: 0xff88ff, kaya: 0xc8a0ff, kayaIsik: 0x7733cc, duvar: 0xb89ae0 },
+    turler: { keskin: 2, kaya: 3, bolucu: 2, avci: 2, mayin: 1 }, siklik: 0.95, duvar: 13, boss: 'kristal',
+    ipucu: 'Keskin nişancılar seni hedef alır. Kırmızı çizgi ve yükselen ses gelince yerinden çekil.'
+  },
+  {
+    ad: 'Robot Fabrikası', muzik: 'muzik_9', sure: 130,
+    sis: 0x0a0c0e, isik1: 0xc8d8e8, isik2: 0x1a2028,
+    gezegen: { renk: ['#d0d8e0', '#6a7a8a', '#202830'], boy: 110, x: -120, y: -40, serit: true, isik: 0x222a33 },
+    bulut: ['rgba(255,80,80,A)', 'rgba(150,170,190,A)'],
+    renk: { ana: 0x7a8a99, isik: 0xff3344, kaya: 0x55606a, kayaIsik: 0x220000, duvar: 0xa8b4c0 },
+    turler: { yuva: 1.5, tank: 2, keskin: 2, kamikaze: 2, avci: 2, sinek: 1 }, siklik: 0.9, duvar: 17, boss: 'robot',
+    ipucu: 'Büyük yuva gemileri sürekli küçük sinek robotlar çıkarır. Önce yuvayı vur.'
+  },
+  {
+    ad: 'Galaksi Merkezi', muzik: 'muzik_10', sure: 140,
+    sis: 0x0e0806, isik1: 0xffe6a0, isik2: 0x331a08,
+    gezegen: { renk: ['#fff8d0', '#ffb040', '#401000'], boy: 140, x: 0, y: 60, serit: true, isik: 0x663300 },
+    bulut: ['rgba(255,200,90,A)', 'rgba(255,90,160,A)', 'rgba(120,90,255,A)'],
+    renk: { ana: 0xffb040, isik: 0xffee88, kaya: 0x6a4a2a, kayaIsik: 0xff6600, duvar: 0xc0a888 },
+    turler: { avci: 2, dalga: 2, tank: 2, kamikaze: 2, mayin: 1, bolucu: 2, keskin: 1.5, isinlanan: 1.5, yuva: 0.8 },
+    siklik: 0.85, duvar: 16, simsek: 10, boss: 'imparator', bossMuzik: 'muzik_son_boss',
+    ipucu: 'Son bölüm! Bütün düşmanlar, duvarlar ve şimşekler burada. Karanlık İmparator seni bekliyor.'
   }
 ];
 
@@ -519,39 +721,144 @@ const BOLUMLER = [
 // Bölüm sonu canavarları
 // =====================================================================
 const BOSSLAR = {
-  tas: { ad: 'Taş Muhafız', can: 60, renk: 0x8a7a6a, isik: 0xff7733, parca: 2, saldirilar: ['yayilim', 'kaya', 'yayilim'], hiz: 1.0 },
-  buz: { ad: 'Buz Ejderi', can: 80, renk: 0x9fdcff, isik: 0x33ccff, parca: 3, saldirilar: ['halka', 'nisan', 'yayilim'], hiz: 1.1 },
-  kovan: { ad: 'Kovan Kraliçesi', can: 95, renk: 0x6aa22a, isik: 0xffee33, parca: 4, saldirilar: ['cagir', 'yayilim', 'halka'], hiz: 1.0 },
-  alev: { ad: 'Alev Çekirdeği', can: 110, renk: 0xcc4411, isik: 0xffcc22, parca: 4, saldirilar: ['lazer', 'halka', 'nisan'], hiz: 1.2 },
-  goz: { ad: 'Karanlık Göz', can: 140, renk: 0x3a1a5a, isik: 0xff44ff, parca: 6, saldirilar: ['lazer', 'cagir', 'halka', 'nisan', 'yayilim'], hiz: 1.3 }
+  tas: { ad: 'Taş Muhafız', can: 60, renk: 0x8a7a6a, isik: 0xff7733, parca: 2, saldirilar: ['yayilim', 'kaya', 'yayilim'], hiz: 1.0, govde: 'kaya' },
+  buz: { ad: 'Buz Ejderi', can: 80, renk: 0x9fdcff, isik: 0x33ccff, parca: 3, saldirilar: ['halka', 'nisan', 'yayilim'], hiz: 1.1, govde: 'buz' },
+  kovan: { ad: 'Kovan Kraliçesi', can: 95, renk: 0x6aa22a, isik: 0xffee33, parca: 4, saldirilar: ['cagir', 'yayilim', 'halka'], hiz: 1.0, govde: 'kovan' },
+  alev: { ad: 'Alev Çekirdeği', can: 110, renk: 0xcc4411, isik: 0xffcc22, parca: 4, saldirilar: ['lazer', 'halka', 'nisan'], hiz: 1.2, govde: 'alev' },
+  goz: { ad: 'Karanlık Göz', can: 140, renk: 0x3a1a5a, isik: 0xff44ff, parca: 6, saldirilar: ['lazer', 'cagir', 'halka', 'nisan', 'yayilim'], hiz: 1.3, govde: 'goz' },
+  hurda: { ad: 'Hurda Devi', can: 165, renk: 0x6b5a48, isik: 0xff9933, parca: 4, saldirilar: ['kaya', 'yayilim', 'cagir', 'nisan'], hiz: 1.0, govde: 'hurda' },
+  firtina: { ad: 'Fırtına Kuşu', can: 180, renk: 0x2a3a8a, isik: 0x66ccff, parca: 4, saldirilar: ['lazer', 'halka', 'nisan', 'lazer', 'yayilim'], hiz: 1.4, govde: 'firtina' },
+  kristal: { ad: 'Kristal Örümcek', can: 200, renk: 0x9a5cff, isik: 0xff88ff, parca: 6, saldirilar: ['halka', 'yayilim', 'nisan', 'kaya'], hiz: 1.2, govde: 'kristal' },
+  robot: { ad: 'Robot Komutan', can: 220, renk: 0x7a8a99, isik: 0xff3344, parca: 4, saldirilar: ['cagir', 'lazer', 'yayilim', 'nisan', 'halka'], hiz: 1.15, govde: 'robot' },
+  imparator: { ad: 'Karanlık İmparator', can: 280, renk: 0x1a0f2a, isik: 0xffd23a, parca: 6, ikinciHalka: true,
+    saldirilar: ['lazer', 'cagir', 'halka', 'nisan', 'yayilim', 'kaya', 'lazer'], hiz: 1.35, govde: 'imparator' }
 };
 
 const BOSS_OLCEK = 1.7;
-function bossModeli(tanim) {
-  const g = new THREE.Group();
-  const govde = new THREE.Group(); g.add(govde);
-  const ana = new THREE.Mesh(new THREE.IcosahedronGeometry(3.2, 1), malzeme(tanim.renk, tanim.isik, 0.15));
-  govde.add(ana);
-  const halka = new THREE.Mesh(new THREE.TorusGeometry(4.6, 0.35, 8, 28), malzeme(0x555566, tanim.isik, 0.3));
-  govde.add(halka); g.userData.halka = halka;
-  const cekirdek = new THREE.Mesh(new THREE.SphereGeometry(1.1, 16, 12), malzeme(0xffffff, tanim.isik, 1.2, false));
-  cekirdek.position.z = 2.6; g.add(cekirdek);
-  const cp = parilti(tanim.isik, 5); cp.position.z = 2.8; g.add(cp);
-  g.userData.cekirdek = cekirdek; g.userData.cekirdekParilti = cp;
+function bossGovdesi(tanim, govde) {
+  const r = tanim.renk, i = tanim.isik;
+  const ekle = (geo, mal, x = 0, y = 0, z = 0) => { const m = new THREE.Mesh(geo, mal); m.position.set(x, y, z); govde.add(m); return m; };
+  switch (tanim.govde) {
+    case 'buz': {
+      ekle(new THREE.OctahedronGeometry(3.0, 0), malzeme(r, i, 0.25));
+      for (let k = 0; k < 8; k++) {
+        const a = k / 8 * Math.PI * 2;
+        const d = ekle(new THREE.ConeGeometry(0.45, 2.6, 4), malzeme(0xe8fbff, i, 0.4), Math.cos(a) * 2.8, Math.sin(a) * 2.8, -0.4);
+        d.rotation.z = a - Math.PI / 2;
+      }
+      return;
+    }
+    case 'kovan': {
+      const k = ekle(new THREE.SphereGeometry(3.0, 14, 10), malzeme(r, i, 0.15)); k.scale.set(1, 0.85, 1);
+      for (let n = 0; n < 14; n++) {
+        const v = new THREE.Vector3(rastgele(-1, 1), rastgele(-1, 1), rastgele(0, 1)).normalize().multiplyScalar(2.7);
+        ekle(new THREE.CylinderGeometry(0.45, 0.45, 0.5, 6), malzeme(0xffdd33, i, 0.6), v.x, v.y * 0.85, v.z);
+      }
+      return;
+    }
+    case 'alev': {
+      ekle(new THREE.SphereGeometry(3.0, 18, 12), malzeme(0xff7722, 0xff5500, 0.8, false));
+      for (let n = 0; n < 10; n++) {
+        const a = n / 10 * Math.PI * 2;
+        const f = ekle(new THREE.ConeGeometry(0.6, 2.2, 6), malzeme(0xffcc33, 0xffaa00, 1.0), Math.cos(a) * 3.2, Math.sin(a) * 3.2, 0);
+        f.rotation.z = a - Math.PI / 2;
+      }
+      const p = parilti(0xff8833, 14); govde.add(p);
+      return;
+    }
+    case 'goz': {
+      ekle(new THREE.SphereGeometry(3.0, 20, 14), malzeme(0xf2e8ff, 0x442266, 0.2, false));
+      const iris = ekle(new THREE.CircleGeometry(1.7, 24), new THREE.MeshBasicMaterial({ color: i }), 0, 0, 2.95);
+      ekle(new THREE.CircleGeometry(0.8, 20), new THREE.MeshBasicMaterial({ color: 0x000000 }), 0, 0, 3.0);
+      return;
+    }
+    case 'hurda': {
+      for (let n = 0; n < 12; n++) {
+        const m = ekle(new THREE.BoxGeometry(rastgele(1, 2.4), rastgele(1, 2.4), rastgele(1, 2.4)),
+          malzeme([0x6b5a48, 0x556066, 0x7a4a30][n % 3], i, 0.08), rastgele(-2, 2), rastgele(-2, 2), rastgele(-1.2, 1.2));
+        m.rotation.set(rastgele(0, 3), rastgele(0, 3), rastgele(0, 3));
+      }
+      return;
+    }
+    case 'firtina': {
+      ekle(new THREE.TorusKnotGeometry(2.2, 0.55, 80, 10), malzeme(r, i, 0.5));
+      [-1, 1].forEach((y) => {
+        const k = ekle(new THREE.BoxGeometry(5.5, 0.15, 1.8), malzeme(0x4a6aff, i, 0.5), y * 4.2, 0.6, 0);
+        k.rotation.z = -0.3 * y;
+      });
+      return;
+    }
+    case 'kristal': {
+      ekle(new THREE.OctahedronGeometry(2.2, 0), malzeme(r, i, 0.5));
+      for (let n = 0; n < 8; n++) {
+        const a = n / 8 * Math.PI * 2;
+        const b = ekle(new THREE.CylinderGeometry(0.18, 0.08, 4.2, 5), malzeme(0xd9b8ff, i, 0.3), Math.cos(a) * 2.6, Math.sin(a) * 2.6, -0.8);
+        b.rotation.z = a - Math.PI / 2; b.rotation.x = 0.4;
+      }
+      return;
+    }
+    case 'robot': {
+      ekle(new THREE.BoxGeometry(4.6, 3.6, 2.6), malzeme(r, i, 0.1));
+      ekle(new THREE.BoxGeometry(2.0, 1.4, 1.6), malzeme(0x9aa8b6), 0, 2.6, 0);
+      [-0.5, 0.5].forEach((x) => { const p = parilti(i, 1.2); p.position.set(x, 2.6, 0.9); govde.add(p); });
+      [-1, 1].forEach((y) => ekle(new THREE.BoxGeometry(1.2, 3.4, 1.2), malzeme(0x5a6670), y * 3.0, -0.2, 0));
+      return;
+    }
+    case 'imparator': {
+      ekle(new THREE.DodecahedronGeometry(3.0, 0), malzeme(r, i, 0.2));
+      const tac = ekle(new THREE.TorusGeometry(2.4, 0.3, 6, 24), malzeme(0xffd23a, 0xffaa00, 0.7), 0, 2.6, 0);
+      tac.rotation.x = Math.PI / 2;
+      for (let n = 0; n < 7; n++) {
+        const a = n / 7 * Math.PI * 2;
+        ekle(new THREE.ConeGeometry(0.3, 1.2, 4), malzeme(0xffd23a, 0xffaa00, 0.7), Math.cos(a) * 2.4, 3.2, Math.sin(a) * 2.4);
+      }
+      return;
+    }
+    default: { // kaya
+      const geo = new THREE.IcosahedronGeometry(3.2, 1);
+      const p = geo.attributes.position;
+      for (let n = 0; n < p.count; n++) { const v = new THREE.Vector3().fromBufferAttribute(p, n); v.multiplyScalar(rastgele(0.85, 1.12)); p.setXYZ(n, v.x, v.y, v.z); }
+      geo.computeVertexNormals();
+      ekle(geo, malzeme(r, i, 0.15));
+    }
+  }
+}
+function bossParcasi(tanim) {
+  const p = new THREE.Group();
+  const t = tanim.govde;
+  const geo = t === 'buz' || t === 'kristal' ? new THREE.OctahedronGeometry(1.0, 0)
+    : t === 'robot' || t === 'hurda' ? new THREE.BoxGeometry(1.5, 1.5, 1.5)
+    : t === 'kovan' ? new THREE.SphereGeometry(0.95, 10, 8)
+    : t === 'goz' || t === 'imparator' ? new THREE.SphereGeometry(0.9, 14, 10)
+    : new THREE.DodecahedronGeometry(1.0, 0);
+  p.add(new THREE.Mesh(geo, malzeme(t === 'goz' ? 0xffffff : tanim.renk, tanim.isik, 0.4)));
+  const nam = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.3, 1.4, 6), malzeme(0x444455));
+  nam.rotation.x = Math.PI / 2; nam.position.z = 0.9; p.add(nam);
+  const pp = parilti(tanim.isik, 1.8); pp.position.z = 1.4; p.add(pp);
+  return p;
+}
+function bossParcalariKur(g, tanim, yaricap, aciEk) {
   const parcalar = [];
   for (let i = 0; i < tanim.parca; i++) {
-    const a = (i / tanim.parca) * Math.PI * 2 + Math.PI / tanim.parca;
-    const p = new THREE.Group();
-    const top = new THREE.Mesh(new THREE.DodecahedronGeometry(1.0, 0), malzeme(tanim.renk, tanim.isik, 0.4));
-    p.add(top);
-    const nam = new THREE.Mesh(new THREE.CylinderGeometry(0.22, 0.3, 1.4, 6), malzeme(0x444455));
-    nam.rotation.x = Math.PI / 2; nam.position.z = 0.9; p.add(nam);
-    const pp = parilti(tanim.isik, 1.8); pp.position.z = 1.4; p.add(pp);
-    p.position.set(Math.cos(a) * 4.6, Math.sin(a) * 4.6, 0.8);
+    const a = (i / tanim.parca) * Math.PI * 2 + Math.PI / tanim.parca + aciEk;
+    const p = bossParcasi(tanim);
+    p.position.set(Math.cos(a) * yaricap, Math.sin(a) * yaricap, 0.8);
     g.add(p);
     parcalar.push({ grup: p, a });
   }
-  return { grup: g, parcalar };
+  return parcalar;
+}
+function bossModeli(tanim) {
+  const g = new THREE.Group();
+  const govde = new THREE.Group(); g.add(govde);
+  bossGovdesi(tanim, govde);
+  const halka = new THREE.Mesh(new THREE.TorusGeometry(3.9, 0.3, 8, 28), malzeme(0x555566, tanim.isik, 0.3));
+  govde.add(halka); g.userData.halka = halka;
+  const cekirdek = new THREE.Mesh(new THREE.SphereGeometry(1.1, 16, 12), malzeme(0xffffff, tanim.isik, 1.2, false));
+  cekirdek.position.z = 3.2; g.add(cekirdek);
+  const cp = parilti(tanim.isik, 5); cp.position.z = 3.4; g.add(cp);
+  g.userData.cekirdek = cekirdek; g.userData.cekirdekParilti = cp;
+  return { grup: g, parcalar: bossParcalariKur(g, tanim, 3.9, 0) };
 }
 
 // =====================================================================
@@ -653,10 +960,17 @@ function patlama(x, y, z, boy, renk, parcacik = 40) {
 // =====================================================================
 let ekran = 'menu';
 let oyun = null;
-const gemiModeli = oyuncuModeli();
+let gemiModeli = oyuncuModeli();
 gemiModeli.scale.setScalar(0.62);
 gemiModeli.visible = false;
 sahne.add(gemiModeli);
+function gemiKur(tip) {
+  sahne.remove(gemiModeli);
+  gemiModeli.traverse((n) => { if (n.geometry) n.geometry.dispose(); });
+  gemiModeli = oyuncuModeli(tip);
+  gemiModeli.scale.setScalar(0.62);
+  sahne.add(gemiModeli);
+}
 const dunya = new THREE.Group(); // düşmanlar, kutular, boss bu grupta
 sahne.add(dunya);
 
@@ -669,20 +983,35 @@ function zorlukAyari(profil) {
 function oyunBaslat(profil, bolumNo, sonsuz = false) {
   temizle();
   const z = zorlukAyari(profil);
+  const pr = kayit[profil];
+  const gemiTip = GEMILER[pr.gemi] ? pr.gemi : 'akinci';
+  const gt = GEMILER[gemiTip];
+  const lv = (id) => gelisimSeviye(profil, id);
+  const no = sonsuz ? 1 : bolumNo;
   oyun = {
-    profil, z, sonsuz,
-    bolumNo: sonsuz ? 1 : bolumNo,
-    b: BOLUMLER[(sonsuz ? 0 : bolumNo - 1)],
-    can: z.can, bomba: z.bomba, puan: 0, vurulma: 0,
-    gemi: { x: 0, y: -0.5, vx: 0, vy: 0, dokunulmaz: 2.0, kalkan: 0 },
-    silah: 'tek', silahSeviye: 1, fuze: 0,
+    profil, z, sonsuz, gemiTip,
+    bolumNo: no,
+    b: BOLUMLER[no - 1],
+    can: Math.max(1, z.can + gt.can + lv('zirh')), bomba: z.bomba + lv('bomba'), puan: 0, vurulma: 0,
+    gemi: { x: 0, y: -0.5, vx: 0, vy: 0, dokunulmaz: 2.0, kalkan: Math.max(gt.kalkan, lv('kalkan') >= 3 ? 6 : 0) },
+    silah: gt.silah, silahSeviye: 1, fuze: 0, baslangicSilah: gt.silah,
+    hasar: 1 + 0.2 * lv('lazer'),
+    atesAraligi: (profil === 'kucuk' ? 0.15 : 0.17) / (gt.atesHiz * (1 + 0.12 * lv('atis'))),
+    gemiHiz: gt.hiz,
+    kalkanSure: 12 + 4 * lv('kalkan'),
+    fuzeSure: lv('fuze') >= 1 ? 24 : 14,
+    fuzeAralik: lv('fuze') >= 2 ? 0.6 : 0.9,
+    kaliciFuze: lv('fuze') >= 3,
+    cekim: z.cekim + 3 * lv('miknatis'),
     atesSayac: 0, fuzeSayac: 0,
     t: 0, dogmaSayac: 2.5, dizilisSayac: 9, kutuSayac: 18,
-    dusmanlar: [], kutular: [], boss: null, bossGeldi: false,
+    duvarSayac: 10, simsekSayac: 8,
+    dusmanlar: [], kutular: [], altinlar: [], duvarlar: [], boss: null, bossGeldi: false,
     lazerler: [], bitti: false, durdu: false,
     sarsinti: 0, hiz: 1, sonsuzSeviye: 1, sonsuzBossSayac: 95,
-    yakinUyari: 0, durumSayac: 0
+    yakinUyari: 0, durumSayac: 0, kazanilan: 0, oldurulen: 0, altinSesSayac: 0
   };
+  gemiKur(gemiTip);
   arkaPlanKur(oyun.b);
   gemiModeli.visible = true;
   gemiModeli.position.set(0, -0.5, 0);
@@ -694,12 +1023,17 @@ function oyunBaslat(profil, bolumNo, sonsuz = false) {
   motorBaslat();
   const ad = sonsuz ? 'Sonsuz mod' : 'Bölüm ' + oyun.bolumNo + ': ' + oyun.b.ad;
   buyukMesaj(sonsuz ? 'SONSUZ MOD' : 'BÖLÜM ' + oyun.bolumNo, sonsuz ? 'Ne kadar dayanabilirsin?' : oyun.b.ad, 3);
-  soyle(ad + '. Yön tuşlarıyla gemiyi yönet, ateş kendiliğinden. Tamam tuşu bomba atar. ' + oyun.can + ' canın, ' + oyun.bomba + ' bomban var.', true, true);
+  let soz = ad + '. ' + gt.ad + ' gemisiyle. ' + oyun.can + ' canın, ' + oyun.bomba + ' bomban var.';
+  if (!sonsuz && oyun.b.ipucu) soz += ' ' + oyun.b.ipucu;
+  else if (!sonsuz && no === 1) soz += ' Yön tuşlarıyla gemiyi yönet, ateş kendiliğinden. Tamam tuşu bomba atar. Düşmanlardan düşen altınları topla, hangarda gemini geliştir.';
+  soyle(soz, true, true);
 }
 
 function temizle() {
-  for (const d of (oyun ? oyun.dusmanlar : [])) dunya.remove(d.grup);
+  for (const d of (oyun ? oyun.dusmanlar : [])) { dunya.remove(d.grup); if (d.nisanCizgi) sahne.remove(d.nisanCizgi); }
   for (const k of (oyun ? oyun.kutular : [])) dunya.remove(k.grup);
+  for (const k of (oyun ? oyun.altinlar : [])) dunya.remove(k.grup);
+  for (const k of (oyun ? oyun.duvarlar : [])) { dunya.remove(k.grup); k.grup.traverse((n) => { if (n.geometry) n.geometry.dispose(); }); }
   if (oyun && oyun.boss) dunya.remove(oyun.boss.grup);
   if (oyun) for (const l of oyun.lazerler) sahne.remove(l.mesh);
   while (dunya.children.length) dunya.remove(dunya.children[0]);
@@ -716,14 +1050,16 @@ function dusmanEkle(tur, x, y, z, ek = {}) {
   if (tur === 'kaya') { const s = ek.boy || rastgele(0.9, 1.7); grup.scale.setScalar(s); ek.boy = s; }
   grup.position.set(x, y, z);
   dunya.add(grup);
-  const can = Math.max(1, Math.round(t.can * oyun.z.dusmanCan * (ek.boy ? ek.boy : 1) * (oyun.sonsuz ? 1 + oyun.sonsuzSeviye * 0.15 : 1)));
+  const bolumCarpan = oyun.sonsuz ? 1 + oyun.sonsuzSeviye * 0.15 : 1 + (oyun.bolumNo - 1) * 0.1;
+  const can = Math.max(1, Math.round(t.can * oyun.z.dusmanCan * (ek.boy ? ek.boy : 1) * bolumCarpan));
   const d = {
     tur, grup, x, y, z, can, maxCan: can, r: t.r * (ek.boy || 1),
     hiz: t.hiz * (ek.hizCarpan || 1) * oyun.hiz,
     t: rastgele(0, 6), atesSayac: t.ates ? rastgele(1, t.ates / oyun.z.atesCarpan) : 0,
     ox: x, oy: y, dalgaGenlik: ek.genlik || 0, dalgaHiz: ek.dalgaHiz || 2,
     donus: new THREE.Vector3(rastgele(-1, 1), rastgele(-1, 1), rastgele(-1, 1)),
-    hedefKilit: false, vurulduSayac: 0
+    hedefKilit: false, vurulduSayac: 0,
+    durum: 'gel', durumT: 0, isinSayac: rastgele(1, 2), yavruSayac: 2
   };
   oyun.dusmanlar.push(d);
   if (oyun.dusmanlar.length < 6 || Math.random() < 0.3) cal('gelis', { vol: 0.6, konum: { x, y, z: Math.max(z, -60) } });
@@ -766,7 +1102,7 @@ function ates(dt) {
   const g = oyun.gemi;
   oyun.atesSayac -= dt;
   if (oyun.atesSayac <= 0) {
-    oyun.atesSayac = oyun.profil === 'kucuk' ? 0.15 : 0.17;
+    oyun.atesSayac = oyun.atesAraligi;
     const desen = oyun.silah === 'tek' ? [[0, 0]] : oyun.silah === 'cift' ? [[-0.55, 0], [0.55, 0]] :
       oyun.silahSeviye >= 2 ? [[0, 0], [-0.3, -0.12], [0.3, 0.12], [-0.6, -0.24], [0.6, 0.24]] : [[0, 0], [-0.3, -0.12], [0.3, 0.12]];
     for (const [dx, aci] of desen) {
@@ -780,11 +1116,12 @@ function ates(dt) {
     }
     cal(oyun.silah === 'tek' ? 'lazer' : 'lazer_guclu', { vol: 0.35, oran: rastgele(0.95, 1.05) });
   }
-  if (oyun.fuze > 0) {
-    oyun.fuze -= dt;
+  if (oyun.fuze > 0 || oyun.kaliciFuze) {
+    const vardi = oyun.fuze > 0;
+    if (vardi) oyun.fuze -= dt;
     oyun.fuzeSayac -= dt;
     if (oyun.fuzeSayac <= 0) {
-      oyun.fuzeSayac = 0.9;
+      oyun.fuzeSayac = vardi ? oyun.fuzeAralik : 1.6;
       for (const yan of [-1, 1]) {
         const f = fuzeler.al(); if (!f) break;
         f.x = g.x + yan * 1.3; f.y = g.y; f.z = -0.5; f.vx = yan * 6; f.vy = 4; f.vz = -20; f.hedef = null; f.omur = 4;
@@ -792,7 +1129,7 @@ function ates(dt) {
       }
       cal('fuze', { vol: 0.5 });
     }
-    if (oyun.fuze <= 0) { soyle('Füzeler bitti.', false); hudGuncelle(); }
+    if (vardi && oyun.fuze <= 0) { soyle('Füze takviyesi bitti.', false); hudGuncelle(); }
   }
 }
 
@@ -827,6 +1164,7 @@ function mermiIlerle(dt) {
     m.x += m.vx * dt; m.y += m.vy * dt;
     m.nesne.position.set(m.x, m.y, m.z);
     if (m.z < -175) { oyuncuMermileri.birak(m); continue; }
+    if (oyun.duvarlar.length && duvardaDurur(m.x, m.y, m.z, zEski)) { parcacikSac(m.x, m.y, m.z, 4, 0xffaa66, 4, 0.2); oyuncuMermileri.birak(m); continue; }
     // düşmanlara çarpma (bu karedeki yol boyunca)
     let vurdu = false;
     for (const d of oyun.dusmanlar) {
@@ -889,7 +1227,7 @@ function dusmanAtes(d, hedefX, hedefY, hiz, renk = 0xff5577, adet = 1, yayilim =
 }
 
 function dusmanVur(d, guc) {
-  d.can -= guc;
+  d.can -= guc * oyun.hasar;
   d.vurulduSayac = 0.08;
   if (d.can <= 0) dusmanOldu(d, true);
   else cal('isabet', { vol: 0.35, konum: d });
@@ -900,11 +1238,18 @@ function dusmanOldu(d, puanli) {
   oyun.dusmanlar.splice(i, 1);
   dunya.remove(d.grup);
   const renk = d.tur === 'kaya' ? (oyun.b.renk.kaya || 0xaa8866) : oyun.b.renk.isik;
-  const buyuk = d.tur === 'tank' || (d.tur === 'kaya' && d.r > 2);
+  const buyuk = d.tur === 'tank' || d.tur === 'yuva' || (d.tur === 'kaya' && d.r > 2);
+  if (d.nisanCizgi) { sahne.remove(d.nisanCizgi); d.nisanCizgi.geometry.dispose(); d.nisanCizgi = null; }
   patlama(d.x, d.y, d.z, buyuk ? 5 : 3, renk, buyuk ? 70 : 40);
   cal(d.tur === 'kaya' ? 'kaya_kirilma' : buyuk ? 'patlama_buyuk' : 'patlama_kucuk', { vol: 0.8, konum: d, oran: rastgele(0.9, 1.1) });
   if (!puanli) return;
   oyun.puan += TURLER[d.tur].puan;
+  oyun.oldurulen++;
+  altinDusur(d.x, d.y, d.z, Math.max(5, Math.round(TURLER[d.tur].puan / 10)));
+  if (d.tur === 'bolucu') { // üç küçük sineğe bölünür
+    cal('bolunme', { vol: 0.9, konum: d });
+    for (let k = 0; k < 3; k++) { const a = k / 3 * Math.PI * 2; dusmanEkle('sinek', d.x + Math.cos(a) * 1.2, d.y + Math.sin(a) * 1.2, d.z - 1); }
+  }
   if (d.tur === 'mayin') { // mayın patlayınca çevresine saçılır
     for (let k = 0; k < 6; k++) { const a = k / 6 * Math.PI * 2; dusmanMermiYon(d, Math.cos(a) * 6, Math.sin(a) * 6, 10); }
   }
@@ -947,6 +1292,60 @@ function dusmanIlerle(dt) {
       d.grup.rotation.x += d.donus.x * dt; d.grup.rotation.y += d.donus.y * dt;
     } else if (d.tur === 'tank') {
       d.x += (g.x - d.x) * 0.15 * dt;
+    } else if (d.tur === 'bolucu') {
+      d.x = d.ox + Math.sin(d.t * 0.9) * 2; d.grup.rotation.z += dt * 1.5; d.grup.rotation.y += dt;
+    } else if (d.tur === 'sinek') {
+      if (d.z > -80) { const ck = oyun.profil === 'kucuk' ? 0.4 : 0.6; d.x += (g.x - d.x) * ck * dt + Math.sin(d.t * 9) * 3 * dt; d.y += (g.y - d.y) * ck * dt + Math.cos(d.t * 7) * 3 * dt; }
+      d.grup.rotation.y += dt * 10;
+      if (!d.sesli && d.z > -40) { d.sesli = true; if (Math.random() < 0.4) cal('sinek', { vol: 0.5, konum: d }); }
+    } else if (d.tur === 'yuva') {
+      d.grup.rotation.z += dt * 0.4;
+      d.x += (g.x * 0.5 - d.x) * 0.1 * dt;
+      if (d.z > -150 && d.z < -25) {
+        d.yavruSayac -= dt;
+        if (d.yavruSayac <= 0) {
+          d.yavruSayac = oyun.profil === 'kucuk' ? 4.2 : 3.0;
+          if (oyun.dusmanlar.filter((e) => e.tur === 'sinek').length < 8) {
+            const a = rastgele(0, Math.PI * 2);
+            dusmanEkle('sinek', d.x + Math.cos(a) * 2, d.y + Math.sin(a) * 2, d.z + 1);
+          }
+        }
+      }
+    } else if (d.tur === 'keskin') {
+      const sarj = oyun.profil === 'kucuk' ? 2.2 : 1.5;
+      if (d.durum === 'gel' && d.z > -65) {
+        d.durum = 'nisan'; d.durumT = 0; d.hiz = 0; d.hx = g.x; d.hy = g.y;
+        cal('keskin_sarj', { vol: 0.9, konum: d });
+        const geo = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(), new THREE.Vector3()]);
+        d.nisanCizgi = new THREE.Line(geo, new THREE.LineBasicMaterial({ color: 0xff2233, transparent: true, opacity: 0.8 }));
+        d.nisanCizgi.frustumCulled = false;
+        sahne.add(d.nisanCizgi);
+      } else if (d.durum === 'nisan') {
+        d.durumT += dt;
+        if (d.durumT < sarj * 0.7) { d.hx += (g.x - d.hx) * 4 * dt; d.hy += (g.y - d.hy) * 4 * dt; }
+        const pos = d.nisanCizgi.geometry.attributes.position;
+        pos.setXYZ(0, d.x, d.y, d.z + 2.5); pos.setXYZ(1, d.hx, d.hy, 6); pos.needsUpdate = true;
+        d.nisanCizgi.material.opacity = 0.3 + 0.6 * Math.abs(Math.sin(d.durumT * (d.durumT > sarj * 0.7 ? 30 : 8)));
+        if (d.grup.userData.goz) { const s2 = 1 + d.durumT * 1.2; d.grup.userData.goz.scale.set(s2, s2, 1); }
+        if (d.durumT >= sarj) {
+          dusmanAtes({ x: d.x, y: d.y, z: d.z + 2 }, d.hx, d.hy, oyun.z.mermiHiz * 2.2, 0xff2233);
+          cal('lazer_guclu', { vol: 0.9, konum: d, oran: 0.7 });
+          sahne.remove(d.nisanCizgi); d.nisanCizgi.geometry.dispose(); d.nisanCizgi = null;
+          d.durum = 'git'; d.hiz = 32 * oyun.hiz;
+        }
+      }
+    } else if (d.tur === 'isinlanan') {
+      d.grup.rotation.x += dt * 2; d.grup.rotation.y += dt * 3;
+      if (d.z > -120 && d.z < -15) {
+        d.isinSayac -= dt;
+        if (d.isinSayac <= 0) {
+          d.isinSayac = rastgele(1.3, 2.0);
+          parcacikSac(d.x, d.y, d.z, 20, 0x66eeff, 5, 0.4);
+          d.x = rastgele(-7, 7); d.y = rastgele(-4, 4);
+          parcacikSac(d.x, d.y, d.z, 20, 0x66eeff, 5, 0.4);
+          cal('isinlanma', { vol: 0.6, konum: d });
+        }
+      }
     }
     d.grup.position.set(d.x, d.y, d.z);
     // vurulunca kısa parlama
@@ -967,8 +1366,109 @@ function dusmanIlerle(dt) {
       const dx = d.x - g.x, dy = d.y - g.y, r = d.r * 0.8 + 0.7;
       if (dx * dx + dy * dy < r * r) { dusmanOldu(d, false); oyuncuVuruldu(); continue; }
     }
-    if (d.z > 8) { oyun.dusmanlar.splice(i, 1); dunya.remove(d.grup); }
+    if (d.z > 8) {
+      oyun.dusmanlar.splice(i, 1); dunya.remove(d.grup);
+      if (d.nisanCizgi) { sahne.remove(d.nisanCizgi); d.nisanCizgi.geometry.dispose(); d.nisanCizgi = null; }
+    }
   }
+}
+
+// --- Altınlar ---
+const altinGeo = new THREE.CylinderGeometry(0.45, 0.45, 0.12, 14);
+const altinMal = new THREE.MeshLambertMaterial({ color: 0xffcc33, emissive: 0xaa7700, emissiveIntensity: 0.6 });
+function altinDusur(x, y, z, deger) {
+  if (!oyun || oyun.altinlar.length > 40) return;
+  const g = new THREE.Group();
+  const m = new THREE.Mesh(altinGeo, altinMal); m.rotation.x = Math.PI / 2; g.add(m);
+  const p = parilti(0xffcc33, 1.4); g.add(p);
+  g.position.set(x, y, z);
+  dunya.add(g);
+  oyun.altinlar.push({ grup: g, x, y, z, deger: Math.round(deger * (oyun.profil === 'kucuk' ? 1.25 : 1)) });
+}
+function altinIlerle(dt) {
+  const g = oyun.gemi;
+  oyun.altinSesSayac -= dt;
+  for (let i = oyun.altinlar.length - 1; i >= 0; i--) {
+    const a = oyun.altinlar[i];
+    a.z += 16 * dt * oyun.hiz;
+    const dx = g.x - a.x, dy = g.y - a.y;
+    if (a.z > -35 && Math.sqrt(dx * dx + dy * dy) < oyun.cekim + 2) {
+      a.x += dx * 3.5 * dt; a.y += dy * 3.5 * dt;
+      if (a.z > -8) a.z += 30 * dt;
+    }
+    a.grup.position.set(a.x, a.y, a.z);
+    a.grup.rotation.y += dt * 5;
+    if (a.z > -1.5 && a.z < 1.5 && dx * dx + dy * dy < 2.6 * 2.6) {
+      oyun.kazanilan += a.deger;
+      if (oyun.altinSesSayac <= 0) { cal('altin', { vol: 0.45, oran: rastgele(0.95, 1.1) }); oyun.altinSesSayac = 0.07; }
+      oyun.altinlar.splice(i, 1); dunya.remove(a.grup);
+      hudGuncelle();
+      continue;
+    }
+    if (a.z > 8) { oyun.altinlar.splice(i, 1); dunya.remove(a.grup); }
+  }
+}
+
+// --- Delikli duvarlar ---
+function yonAdi(dx, dy) {
+  const yatay = dx > 1.2 ? 'sağda' : dx < -1.2 ? 'solda' : '';
+  const dikey = dy > 1.0 ? 'yukarıda' : dy < -1.0 ? 'aşağıda' : '';
+  if (!yatay && !dikey) return 'tam önünde';
+  return [yatay, dikey].filter(Boolean).join(' ');
+}
+function duvarEkle() {
+  const kucuk = oyun.profil === 'kucuk';
+  const w = kucuk ? 6.2 : 4.8, h = kucuk ? 4.8 : 3.8;
+  const hx = rastgele(-5.5, 5.5), hy = rastgele(-2.6, 2.6);
+  const grup = duvarModeli(hx, hy, w, h, oyun.b.renk);
+  const z = -175;
+  grup.position.z = z;
+  dunya.add(grup);
+  oyun.duvarlar.push({ grup, z, hx, hy, w, h, ping: 0, gecildi: false, soylendi: false });
+  cal('duvar_uyari', { vol: 0.9 });
+  buyukMesaj('DUVAR!', 'Boşluktan geç', 2, true);
+}
+function duvarIcinde(d, x, y, pay = 0) {
+  return Math.abs(x - d.hx) < d.w / 2 - pay && Math.abs(y - d.hy) < d.h / 2 - pay;
+}
+function duvarIlerle(dt) {
+  const g = oyun.gemi;
+  for (let i = oyun.duvarlar.length - 1; i >= 0; i--) {
+    const d = oyun.duvarlar[i];
+    const zEski = d.z;
+    d.z += 20 * dt * oyun.hiz;
+    d.grup.position.z = d.z;
+    if (!d.soylendi && d.z > -150) { d.soylendi = true; soyle('Duvar geliyor! Boşluk ' + yonAdi(d.hx - g.x, d.hy - g.y) + '.', true, true); }
+    // boşluktan gelen yön sesi: içindeysen çift ince zil
+    d.ping -= dt;
+    if (d.z < -2 && d.ping <= 0 && Ses.ac && kayit.efekt) {
+      const icinde = duvarIcinde(d, g.x, g.y, 0.6);
+      const yakin = d.z > -60;
+      d.ping = icinde ? 0.55 : yakin ? 0.28 : 0.45;
+      const h = konumluCikis({ x: d.hx, y: d.hy, z: Math.max(d.z, -30) });
+      ton(h, icinde ? 1760 : 1046, 0.07, 'sine', 0.22);
+      if (icinde) ton(h, 2349, 0.07, 'sine', 0.18, 0.08);
+    }
+    // ortadan geçiş anı
+    if (!d.gecildi && zEski < 0 && d.z >= 0) {
+      d.gecildi = true;
+      if (duvarIcinde(d, g.x, g.y, 0.55)) {
+        cal('duvar_gecti', { vol: 0.9 }); oyun.duvarGecis = (oyun.duvarGecis || 0) + 1;
+        oyun.puan += 200; altinDusur(g.x, g.y, -3, 20);
+        soyle('Harika geçtin!', true);
+      } else {
+        oyun.duvarCarpma = (oyun.duvarCarpma || 0) + 1;
+        oyuncuVuruldu();
+        oyun.sarsinti = Math.max(oyun.sarsinti, 0.8);
+        g.x = d.hx; g.y = d.hy; g.vx = 0; g.vy = 0;
+      }
+    }
+    if (d.z > 10) { oyun.duvarlar.splice(i, 1); dunya.remove(d.grup); d.grup.traverse((n) => { if (n.geometry) n.geometry.dispose(); }); }
+  }
+}
+function duvardaDurur(x, y, z, zEski) {
+  for (const d of oyun.duvarlar) if (zEski >= d.z && z <= d.z && !duvarIcinde(d, x, y)) return true;
+  return false;
 }
 
 function kutuIlerle(dt) {
@@ -980,7 +1480,7 @@ function kutuIlerle(dt) {
     if (k.z > -25) {
       const dx = g.x - k.x, dy = g.y - k.y;
       const mesafe = Math.sqrt(dx * dx + dy * dy);
-      if (mesafe < oyun.z.cekim) { k.x += dx * 2.5 * dt; k.y += dy * 2.5 * dt; }
+      if (mesafe < oyun.cekim) { k.x += dx * 2.5 * dt; k.y += dy * 2.5 * dt; }
     }
     k.grup.position.set(k.x, k.y, k.z);
     k.grup.rotation.y += dt * 2;
@@ -997,8 +1497,8 @@ function gucAl(tur) {
   const ad = GUCLER[tur].ad;
   if (tur === 'cift') { if (oyun.silah === 'cift' || oyun.silah === 'yayilim') oyun.silahSeviye = 2; if (oyun.silah !== 'yayilim') oyun.silah = 'cift'; }
   else if (tur === 'yayilim') { if (oyun.silah === 'yayilim') oyun.silahSeviye = 2; oyun.silah = 'yayilim'; }
-  else if (tur === 'fuze') oyun.fuze = Math.max(oyun.fuze, 0) + 14;
-  else if (tur === 'kalkan') { oyun.gemi.kalkan = 12; cal('kalkan', { vol: 0.8 }); }
+  else if (tur === 'fuze') oyun.fuze = Math.max(oyun.fuze, 0) + oyun.fuzeSure;
+  else if (tur === 'kalkan') { oyun.gemi.kalkan = oyun.kalkanSure; cal('kalkan', { vol: 0.8 }); }
   else if (tur === 'can') { oyun.can++; cal('can', { vol: 0.9 }); }
   else if (tur === 'bomba') oyun.bomba++;
   if (tur !== 'can' && tur !== 'kalkan') cal('guc', { vol: 0.9 });
@@ -1027,7 +1527,7 @@ function oyuncuVuruldu() {
   cal('vuruldu', { vol: 1 });
   g.dokunulmaz = oyun.z.dokunulmaz;
   // silah bir kademe düşer
-  if (oyun.silahSeviye > 1) oyun.silahSeviye = 1; else oyun.silah = 'tek';
+  if (oyun.silahSeviye > 1) oyun.silahSeviye = 1; else oyun.silah = oyun.baslangicSilah;
   if (oyun.can <= 0) { hudGuncelle(); oyunBitti(); return; }
   soyle('Vuruldun! ' + (oyun.can === 1 ? 'Son canın kaldı, dikkat!' : oyun.can + ' can kaldı.'), true);
   hudGuncelle();
@@ -1059,7 +1559,8 @@ function bossBaslat(anahtar) {
     anahtar, tanim, grup: m.grup, x: 0, y: 1.5, z: -190, hazir: false,
     cekirdekCan: toplamCan - parcaCan * tanim.parca, cekirdekMax: toplamCan - parcaCan * tanim.parca,
     parcalar: m.parcalar.map((p) => ({ ...p, can: parcaCan, max: parcaCan, olu: false })),
-    toplamMax: toplamCan, t: 0, saldiriSayac: 3, saldiriNo: 0, faz: 1, vurulduSayac: 0, soyleSayac: 0
+    toplamMax: toplamCan + (tanim.ikinciHalka ? parcaCan * tanim.parca : 0), parcaCan, ikinciKuruldu: false,
+    t: 0, saldiriSayac: 3, saldiriNo: 0, faz: 1, vurulduSayac: 0, soyleSayac: 0
   };
   m.grup.position.set(boss.x, boss.y, boss.z);
   m.grup.scale.setScalar(BOSS_OLCEK);
@@ -1070,7 +1571,7 @@ function bossBaslat(anahtar) {
   $('ilerleme').style.display = 'none';
   cal('siren', { vol: 0.9 });
   setTimeout(() => cal('boss_kukreme', { vol: 1 }), 1800);
-  if (!oyun.sonsuz) muzikCal('muzik_boss');
+  if (!oyun.sonsuz) muzikCal(oyun.b.bossMuzik || 'muzik_boss');
   buyukMesaj('DİKKAT!', tanim.ad + ' geliyor!', 3);
   soyle('Dikkat! ' + tanim.ad + ' geliyor! Önce çevresindeki ' + tanim.parca + ' topu vur, sonra ortadaki parlayan çekirdeği.', true, true);
   bossCubukGuncelle();
@@ -1099,6 +1600,7 @@ function bossHedefi() {
 }
 function bossMermiDenetle(x, y, z, zEski, guc) {
   const b = oyun.boss; if (!b || !b.hazir) return false;
+  guc *= oyun.hasar;
   const bz = b.z;
   if (z > bz + 4 || zEski < bz - 4) return false;
   let vurdu = false;
@@ -1110,7 +1612,7 @@ function bossMermiDenetle(x, y, z, zEski, guc) {
   }
   if (!vurdu) {
     const c = new THREE.Vector3(); b.grup.userData.cekirdek.getWorldPosition(c);
-    const acik = b.parcalar.every((p) => p.olu);
+    const acik = b.parcalar.every((p) => p.olu) && !b.yenileniyor;
     const r = 1.8 * BOSS_OLCEK + oyun.z.yaricapEk;
     if ((c.x - x) ** 2 + (c.y - y) ** 2 < r * r) {
       if (acik) { bossHasar(guc, null); } else { cal('kalkan_vurus', { vol: 0.25, konum: c, oran: 1.5 }); }
@@ -1132,7 +1634,13 @@ function bossHasar(guc, parca) {
       parca.grup.visible = false;
       oyun.puan += 500; oyun.sarsinti = 0.4;
       const kalan = b.parcalar.filter((p) => !p.olu).length;
-      if (kalan === 0) {
+      if (kalan === 0 && b.tanim.ikinciHalka && !b.ikinciKuruldu) {
+        b.ikinciKuruldu = true; b.yenileniyor = true;
+        cal('halka_yenilenme', { vol: 1 });
+        soyle('Dikkat! ' + b.tanim.ad + ' yeni bir zırh halkası kuruyor! Yeni topları da vur!', true, true);
+        buyukMesaj('YENİ ZIRH!', '', 2);
+        b.yenilenmeSayac = 1.8;
+      } else if (kalan === 0) {
         b.faz = 2;
         cal('boss_kukreme', { vol: 1, oran: 1.2 });
         soyle('Bütün toplar yok! Şimdi ortadaki parlayan çekirdeği vur!', true, true);
@@ -1140,6 +1648,7 @@ function bossHasar(guc, parca) {
       } else soyle(kalan + ' top kaldı.', true);
     }
   } else {
+    if (b.yenileniyor) return;
     const hepsi = b.parcalar.every((p) => p.olu);
     if (!hepsi) { // bomba: canlı parçalara dağıt
       for (const p of b.parcalar) if (!p.olu) { bossHasar(guc / 2, p); }
@@ -1156,6 +1665,8 @@ function bossHasar(guc, parca) {
 function bossOldu() {
   const b = oyun.boss;
   oyun.puan += 5000;
+  const odul = 150 + 50 * (oyun.sonsuz ? oyun.sonsuzSeviye : oyun.bolumNo);
+  for (let i = 0; i < 10; i++) altinDusur(b.x * 0.3 + rastgele(-3, 3), b.y * 0.3 + rastgele(-2, 2), -20 - i * 3, odul / 10);
   for (let i = 0; i < 8; i++) {
     setTimeout(() => { if (!oyun) return; patlama(b.x + rastgele(-5, 5), b.y + rastgele(-4, 4), b.z + rastgele(-2, 2), 7, i % 2 ? b.tanim.isik : 0xffffff, 90); cal('patlama_buyuk', { vol: 0.8, konum: b }); }, i * 180);
   }
@@ -1174,6 +1685,17 @@ function bossOldu() {
 function bossIlerle(dt) {
   const b = oyun.boss; if (!b) return;
   b.t += dt;
+  if (b.yenileniyor) {
+    b.yenilenmeSayac -= dt;
+    if (b.yenilenmeSayac <= 0) {
+      for (const p of b.parcalar) b.grup.remove(p.grup);
+      b.parcalar = bossParcalariKur(b.grup, b.tanim, 5.0, Math.PI / b.tanim.parca).map((p) => ({ ...p, can: b.parcaCan, max: b.parcaCan, olu: false }));
+      b.tanim = Object.assign({}, b.tanim, { hiz: b.tanim.hiz * 1.15 });
+      b.yenileniyor = false;
+      patlama(b.x, b.y, b.z + 3, 6, b.tanim.isik, 50);
+      bossCubukGuncelle();
+    }
+  }
   const g = b.grup;
   if (!b.hazir) {
     b.z += 28 * dt;
@@ -1224,17 +1746,18 @@ function bossSaldir(b, s) {
   }
 }
 // Lazer ışını: önce ince kırmızı uyarı çizgisi, sonra kalın ışın (uyarı yerinden kaç)
-function lazerBaslat(b) {
+function lazerBaslat(b, simsek = false) {
   const hx = oyun.gemi.x, hy = oyun.gemi.y;
   const uzun = Math.abs(b.z) + 10;
   const geo = new THREE.CylinderGeometry(0.15, 0.15, uzun, 8, 1, true);
-  const mesh = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color: 0xff2244, transparent: true, opacity: 0.35, blending: THREE.AdditiveBlending, depthWrite: false }));
+  const mesh = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color: simsek ? 0x55aaff : 0xff2244, transparent: true, opacity: 0.35, blending: THREE.AdditiveBlending, depthWrite: false }));
   mesh.rotation.x = Math.PI / 2;
   mesh.position.set(hx, hy, b.z / 2 + 5);
   sahne.add(mesh);
-  oyun.lazerler.push({ mesh, x: hx, y: hy, t: 0, uyari: oyun.profil === 'kucuk' ? 1.8 : 1.2, sure: 1.0, ses: false });
-  cal('lazer_uyari', { vol: 0.9, konum: { x: hx, y: hy, z: -10 } });
-  soyle('Lazer! Kaç!', true);
+  const uyari = (oyun.profil === 'kucuk' ? 1.8 : 1.2) + (simsek ? 0.2 : 0);
+  oyun.lazerler.push({ mesh, x: hx, y: hy, t: 0, uyari, sure: simsek ? 0.35 : 1.0, ses: false, simsek });
+  cal('lazer_uyari', { vol: 0.9, konum: { x: hx, y: hy, z: -10 }, oran: simsek ? 1.3 : 1 });
+  soyle(simsek ? 'Şimşek! Kaç!' : 'Lazer! Kaç!', true);
 }
 function lazerIlerle(dt) {
   for (let i = oyun.lazerler.length - 1; i >= 0; i--) {
@@ -1243,7 +1766,12 @@ function lazerIlerle(dt) {
     if (l.t < l.uyari) {
       l.mesh.material.opacity = 0.25 + 0.25 * Math.sin(l.t * 30);
     } else if (l.t < l.uyari + l.sure) {
-      if (!l.ses) { l.ses = true; cal('lazer_isin', { vol: 1, konum: { x: l.x, y: l.y, z: -10 } }); l.mesh.scale.set(7, 1, 7); l.mesh.material.opacity = 0.85; l.mesh.material.color.set(0xff88aa); }
+      if (!l.ses) {
+        l.ses = true;
+        cal(l.simsek ? 'simsek' : 'lazer_isin', { vol: 1, konum: { x: l.x, y: l.y, z: -10 } });
+        l.mesh.scale.set(7, 1, 7); l.mesh.material.opacity = 0.85; l.mesh.material.color.set(l.simsek ? 0xddeeff : 0xff88aa);
+        if (l.simsek) flas('#aaccff', 0.35);
+      }
       const dx = l.x - oyun.gemi.x, dy = l.y - oyun.gemi.y;
       if (dx * dx + dy * dy < 1.25 * 1.25) oyuncuVuruldu();
       if (Math.random() < 0.5) parcacikSac(l.x + rastgele(-0.5, 0.5), l.y + rastgele(-0.5, 0.5), rastgele(-40, 0), 2, 0xff6688, 4, 0.3);
@@ -1276,41 +1804,71 @@ function bolumIlerle(dt) {
     if (o.dizilisSayac <= 0) { o.dizilisSayac = rastgele(11, 16) * o.z.siklik; dizilis(); }
     o.kutuSayac -= dt;
     if (o.kutuSayac <= 0) { o.kutuSayac = rastgele(20, 28); kutuEkle(rastgele(-5, 5), rastgele(-3, 3), -170); }
+    const bossaYakin = !o.sonsuz && o.t > o.b.sure - 9;
+    if (o.b.duvar && !bossaYakin) {
+      o.duvarSayac -= dt;
+      if (o.duvarSayac <= 0) { o.duvarSayac = o.b.duvar * rastgele(0.85, 1.2) * (o.profil === 'kucuk' ? 1.3 : 1); duvarEkle(); }
+    }
+    if (o.b.simsek && !bossaYakin) {
+      o.simsekSayac -= dt;
+      if (o.simsekSayac <= 0) { o.simsekSayac = o.b.simsek * rastgele(0.8, 1.3) * (o.profil === 'kucuk' ? 1.4 : 1); lazerBaslat({ z: -120 }, true); }
+    }
   }
 }
 function sonsuzManzara() {
   const b = BOLUMLER[(oyun.sonsuzSeviye - 1) % BOLUMLER.length];
-  oyun.b = Object.assign({}, b, { turler: { avci: 3, dalga: 3, tank: 1 + oyun.sonsuzSeviye * 0.3, kamikaze: 2, mayin: 2, kaya: 2 } });
+  const sv = oyun.sonsuzSeviye;
+  const turler = { avci: 3, dalga: 3, tank: 1 + sv * 0.3, kamikaze: 2, mayin: 2, kaya: 2 };
+  if (sv >= 2) Object.assign(turler, { bolucu: 2, isinlanan: 1.5 });
+  if (sv >= 3) Object.assign(turler, { keskin: 1.5, yuva: 0.8 });
+  oyun.b = Object.assign({}, b, { turler, duvar: sv >= 2 ? 18 : 0, simsek: sv >= 3 ? 11 : 0, ipucu: '' });
   arkaPlanKur(oyun.b);
   muzikCal(b.muzik);
   hudGuncelle();
 }
 
+function altinlariTopla() {
+  for (const a of oyun.altinlar) { oyun.kazanilan += a.deger; dunya.remove(a.grup); }
+  oyun.altinlar = [];
+}
 function bolumBitti() {
   if (!oyun || oyun.bitti) return;
   oyun.bitti = true;
   motorDurdur();
   muzikDurdur();
   cal('bolum_bitti', { vol: 1 });
+  altinlariTopla();
   const p = kayit[oyun.profil];
-  const sonraki = oyun.bolumNo + 1;
+  const no = oyun.bolumNo;
+  const sonraki = no + 1;
   if (sonraki > p.acik) p.acik = Math.min(sonraki, BOLUM_SAYISI + 1);
   if (oyun.puan > p.rekor) p.rekor = oyun.puan;
-  kaydet();
   const yildiz = oyun.vurulma === 0 ? 3 : oyun.vurulma <= 2 ? 2 : 1;
+  const eskiYildiz = p.yildiz[no] || 0;
+  if (yildiz > eskiYildiz) p.yildiz[no] = yildiz;
+  const bonus = 100 * no + 50 * yildiz;
+  const toplam = oyun.kazanilan + bonus;
+  p.altin += toplam;
+  kaydet();
+  setTimeout(() => cal('yildiz', { vol: 0.9 }), 1200);
   const yazi = '★'.repeat(yildiz) + '☆'.repeat(3 - yildiz);
-  const son = oyun.bolumNo >= BOLUM_SAYISI;
-  const puan = oyun.puan;
+  const son = no >= BOLUM_SAYISI;
+  const puan = oyun.puan, profil = oyun.profil;
+  const ozet = 'Puan ' + puan + ' · Düşman ' + oyun.oldurulen + ' · Altın +' + toplam + ' (toplam ' + p.altin + ')';
+  const altinSoz = 'Bu bölümde ' + oyun.kazanilan + ' altın topladın, ' + bonus + ' altın da ödül kazandın. Toplam ' + p.altin + ' altının var.';
   if (son) {
-    soyle('Tebrikler! Beş bölümün hepsini bitirdin ve Karanlık Göz\'ü yendin! Galaksi kurtuldu! Puanın ' + puan + '. Sonsuz mod açıldı.', true, true);
-    menuAc('GALAKSİ KURTULDU! ' + yazi, 'Puan: ' + puan + ' · Sonsuz mod açıldı!', [
-      { ad: 'Sonsuz moda başla', yap: () => oyunBaslat(oyun.profil, 1, true) },
+    soyle('Tebrikler! On bölümün hepsini bitirdin ve Karanlık İmparator\'u yendin! Galaksi kurtuldu! ' + yildiz + ' yıldız. ' + altinSoz + ' Sonsuz mod açıldı.', true, true);
+    menuAc('GALAKSİ KURTULDU! ' + yazi, ozet, [
+      { ad: 'Sonsuz moda başla', yap: () => oyunBaslat(profil, 1, true) },
+      { ad: () => 'Hangar · ' + kayit[profil].altin + ' altın', yap: () => hangarMenu(profil) },
       { ad: 'Ana menü', yap: anaMenu }
     ], anaMenu, true);
   } else {
-    soyle('Bölüm tamamlandı! ' + yildiz + ' yıldız. Puanın ' + puan + '.', true, true);
-    menuAc('BÖLÜM TAMAM! ' + yazi, oyun.b.ad + ' · Puan: ' + puan, [
-      { ad: 'Sonraki bölüm: ' + BOLUMLER[sonraki - 1].ad, yap: () => oyunBaslat(oyun.profil, sonraki) },
+    const yarim = no === 5 ? ' Yolun yarısına geldin! Şimdi galaksinin derinliklerine gidiyoruz.' : '';
+    soyle('Bölüm tamamlandı! ' + yildiz + ' yıldız.' + yarim + ' ' + altinSoz, true, true);
+    menuAc('BÖLÜM TAMAM! ' + yazi, oyun.b.ad + ' · ' + ozet, [
+      { ad: 'Sonraki bölüm: ' + BOLUMLER[sonraki - 1].ad, yap: () => oyunBaslat(profil, sonraki) },
+      { ad: () => 'Hangar · ' + kayit[profil].altin + ' altın', yap: () => hangarMenu(profil, () => oyunBaslat(profil, sonraki), 'Sonraki bölüme başla') },
       { ad: 'Ana menü', yap: anaMenu }
     ], anaMenu, true);
   }
@@ -1322,14 +1880,18 @@ function oyunBitti() {
   gemiModeli.visible = false;
   oyun.sarsinti = 1;
   setTimeout(() => cal('oyun_bitti', { vol: 1 }), 700);
-  if (oyun.sonsuz && oyun.puan > kayit.sonsuzRekor) { kayit.sonsuzRekor = oyun.puan; kaydet(); }
+  altinlariTopla();
+  if (oyun.sonsuz && oyun.puan > kayit.sonsuzRekor) kayit.sonsuzRekor = oyun.puan;
   const p = kayit[oyun.profil];
-  if (oyun.puan > p.rekor) { p.rekor = oyun.puan; kaydet(); }
-  const profil = oyun.profil, bolumNo = oyun.bolumNo, sonsuz = oyun.sonsuz, puan = oyun.puan;
+  if (oyun.puan > p.rekor) p.rekor = oyun.puan;
+  p.altin += oyun.kazanilan; // toplanan altınlar kaybolmaz
+  kaydet();
+  const profil = oyun.profil, bolumNo = oyun.bolumNo, sonsuz = oyun.sonsuz, puan = oyun.puan, kazanilan = oyun.kazanilan;
   setTimeout(() => {
-    soyle('Oyun bitti. Puanın ' + puan + '. Korkma, tekrar deneyebilirsin!', true, true);
-    menuAc('OYUN BİTTİ', 'Puan: ' + puan + (sonsuz ? ' · Rekor: ' + kayit.sonsuzRekor : ''), [
+    soyle('Oyun bitti. Puanın ' + puan + '. Topladığın ' + kazanilan + ' altın kasana kondu, toplam ' + kayit[profil].altin + ' altının var. Hangarda gemini güçlendirip tekrar deneyebilirsin!', true, true);
+    menuAc('OYUN BİTTİ', 'Puan: ' + puan + ' · Altın +' + kazanilan + (sonsuz ? ' · Rekor: ' + kayit.sonsuzRekor : ''), [
       { ad: 'Tekrar dene', yap: () => oyunBaslat(profil, bolumNo, sonsuz) },
+      { ad: () => 'Hangar · ' + kayit[profil].altin + ' altın', yap: () => hangarMenu(profil, () => oyunBaslat(profil, bolumNo, sonsuz), 'Tekrar dene') },
       { ad: 'Ana menü', yap: anaMenu }
     ], anaMenu, true);
   }, 1800);
@@ -1341,7 +1903,7 @@ function oyunBitti() {
 const SINIR_X = 8, SINIR_Y = 4.6;
 function gemiIlerle(dt) {
   const g = oyun.gemi;
-  const ivme = 70, maks = oyun.profil === 'kucuk' ? 11 : 13, surtunme = 8;
+  const ivme = 70 * oyun.gemiHiz, maks = (oyun.profil === 'kucuk' ? 11 : 13) * oyun.gemiHiz, surtunme = 8;
   let ax = 0, ay = 0;
   if (tuslar.sol) ax -= 1; if (tuslar.sag) ax += 1;
   if (tuslar.yukari) ay += 1; if (tuslar.asagi) ay -= 1;
@@ -1363,8 +1925,7 @@ function gemiIlerle(dt) {
   if (k.visible) { k.rotation.y += dt * 1.5; k.material.opacity = 0.2 + 0.12 * Math.sin(performance.now() / 120) + (g.kalkan < 3 ? 0.15 * Math.sin(performance.now() / 50) : 0); }
   // motor izi
   const alevBoy = 0.45 + Math.random() * 0.25;
-  gemiModeli.userData.alevSag.scale.set(alevBoy, alevBoy, 1);
-  gemiModeli.userData.alevSol.scale.set(alevBoy, alevBoy, 1);
+  for (const al of gemiModeli.userData.alevler) al.scale.set(alevBoy, alevBoy, 1);
   if (Math.random() < 0.8) {
     parcacikSac(g.x + 0.55, g.y - 0.05, 1.5, 1, 0x3fb6ff, 1, 0.35, 0.2);
     parcacikSac(g.x - 0.55, g.y - 0.05, 1.5, 1, 0x3fb6ff, 1, 0.35, 0.2);
@@ -1416,7 +1977,9 @@ function yakinTehditler(dt) {
 }
 function durumSoyle() {
   if (!oyun) return;
-  let t = oyun.can + ' can, ' + oyun.bomba + ' bomba, puan ' + oyun.puan + '. ';
+  let t = oyun.can + ' can, ' + oyun.bomba + ' bomba, puan ' + oyun.puan + ', ' + oyun.kazanilan + ' altın. ';
+  const duvar = oyun.duvarlar.find((d) => d.z < 0);
+  if (duvar) t += 'Duvar boşluğu ' + yonAdi(duvar.hx - oyun.gemi.x, duvar.hy - oyun.gemi.y) + '. ';
   t += 'Silah: ' + (oyun.silah === 'tek' ? 'tek atış' : GUCLER[oyun.silah].ad) + (oyun.silahSeviye > 1 ? ', güçlü' : '') + '. ';
   if (oyun.fuze > 0) t += 'Füze ' + Math.ceil(oyun.fuze) + ' saniye. ';
   if (oyun.gemi.kalkan > 0) t += 'Kalkan ' + Math.ceil(oyun.gemi.kalkan) + ' saniye. ';
@@ -1446,7 +2009,7 @@ function hudGuncelle() {
   if (oyun.fuze > 0) silah += ' · Füze';
   if (oyun.gemi.kalkan > 0) silah += ' · Kalkan';
   $('silah').textContent = silah;
-  $('puan').textContent = oyun.puan.toLocaleString('tr-TR');
+  $('puan').textContent = oyun.puan.toLocaleString('tr-TR') + ' · ' + oyun.kazanilan + ' altın';
   $('bolumAd').textContent = oyun.sonsuz ? 'Sonsuz · Seviye ' + oyun.sonsuzSeviye : 'Bölüm ' + oyun.bolumNo + ' · ' + oyun.b.ad;
 }
 
@@ -1476,7 +2039,12 @@ function menuCiz() {
   });
 }
 function menuKapat() { $('menu').classList.remove('goster'); }
-function menuTasi(f) { menuNo = (menuNo + f + menuOgeler.length) % menuOgeler.length; cal('menu_sec', { vol: 0.6 }); menuCiz(); soyle(menuAdi(menuOgeler[menuNo]), true, true); }
+function menuTasi(f) {
+  menuNo = (menuNo + f + menuOgeler.length) % menuOgeler.length;
+  cal('menu_sec', { vol: 0.6 }); menuCiz();
+  const m = menuOgeler[menuNo];
+  soyle(menuAdi(m) + (m.aciklama ? '. ' + m.aciklama : ''), true, true);
+}
 function menuSec() { const m = menuOgeler[menuNo]; if (!m) return; cal('menu_tamam', { vol: 0.7 }); m.yap(); }
 
 function anaMenu() {
@@ -1502,22 +2070,109 @@ function anaMenu() {
 }
 function profilDurumu(p) {
   const a = kayit[p].acik;
-  return a > BOLUM_SAYISI ? 'Hepsi bitti' : 'Bölüm ' + a;
+  return (a > BOLUM_SAYISI ? 'Hepsi bitti' : 'Bölüm ' + a) + ' · ' + kayit[p].altin + ' altın';
 }
+function yildizYazi(n) { return n ? '★'.repeat(n) + '☆'.repeat(3 - n) : 'yıldız yok'; }
+function toplamYildiz(p) { return Object.values(kayit[p].yildiz).reduce((t, v) => t + v, 0); }
 function profilMenu(p) {
-  const acik = Math.min(kayit[p].acik, BOLUM_SAYISI);
+  muzikCal('muzik_menu');
+  const pr = kayit[p];
+  const acik = Math.min(pr.acik, BOLUM_SAYISI);
   const ogeler = [];
   ogeler.push({ ad: 'Devam: Bölüm ' + acik + ' · ' + BOLUMLER[acik - 1].ad, yap: () => oyunBaslat(p, acik) });
-  for (let i = 1; i <= acik; i++) if (i !== acik) ogeler.push({ ad: 'Bölüm ' + i + ' · ' + BOLUMLER[i - 1].ad, yap: () => oyunBaslat(p, i) });
+  ogeler.push({ ad: () => 'Hangar · ' + kayit[p].altin + ' altın', aciklama: 'Altınlarla gemini geliştir ve yeni gemiler al.', yap: () => hangarMenu(p) });
+  for (let i = acik; i >= 1; i--) {
+    if (i === acik && pr.acik <= BOLUM_SAYISI) continue;
+    ogeler.push({ ad: 'Bölüm ' + i + ' · ' + BOLUMLER[i - 1].ad + ' · ' + yildizYazi(pr.yildiz[i] || 0), yap: () => oyunBaslat(p, i) });
+  }
   ogeler.push({ ad: 'Geri', yap: anaMenu });
-  menuAc(p === 'kucuk' ? 'KÜÇÜK PİLOT' : 'BÜYÜK PİLOT', 'Rekor: ' + kayit[p].rekor, ogeler, anaMenu);
+  menuAc(p === 'kucuk' ? 'KÜÇÜK PİLOT' : 'BÜYÜK PİLOT',
+    'Gemi: ' + GEMILER[pr.gemi].ad + ' · Yıldız ' + toplamYildiz(p) + '/' + (BOLUM_SAYISI * 3) + ' · Rekor ' + pr.rekor, ogeler, anaMenu);
+}
+
+// --- Hangar ---
+function hangarAlt(p) { return 'Kasada ' + kayit[p].altin + ' altın · Gemi: ' + GEMILER[kayit[p].gemi].ad; }
+function hangarMenu(p, devamYap, devamAd) {
+  muzikCal('muzik_hangar');
+  const geri = () => profilMenu(p);
+  const ogeler = [];
+  if (devamYap) ogeler.push({ ad: devamAd, yap: devamYap });
+  for (const g of GELISIMLER) {
+    ogeler.push({
+      ad: () => {
+        const lv = gelisimSeviye(p, g.id), maks = g.fiyat.length;
+        return g.ad + ' · seviye ' + lv + '/' + maks + ' · ' + (lv >= maks ? 'en üst seviye' : g.fiyat[lv] + ' altın');
+      },
+      aciklama: g.aciklama,
+      yap: () => gelisimAl(p, g)
+    });
+  }
+  ogeler.push({ ad: 'Gemiler', aciklama: 'Yeni gemi satın al ya da sahip olduğun gemiyi seç.', yap: () => gemilerMenu(p, devamYap, devamAd) });
+  ogeler.push({ ad: 'Geri', yap: geri });
+  menuAc('HANGAR · ' + (p === 'kucuk' ? 'KÜÇÜK PİLOT' : 'BÜYÜK PİLOT'), hangarAlt(p), ogeler, geri);
+}
+function gelisimAl(p, g) {
+  const pr = kayit[p];
+  const lv = gelisimSeviye(p, g.id), maks = g.fiyat.length;
+  if (lv >= maks) { cal('yetersiz', { vol: 0.7 }); soyle(g.ad + ' zaten en üst seviyede.', true, true); return; }
+  const fiyat = g.fiyat[lv];
+  if (pr.altin < fiyat) {
+    cal('yetersiz', { vol: 0.8 });
+    soyle('Yeterli altın yok. ' + (fiyat - pr.altin) + ' altın daha gerekli.', true, true);
+    return;
+  }
+  pr.altin -= fiyat; pr.gelisim[g.id] = lv + 1; kaydet();
+  cal('satin_al', { vol: 0.9 });
+  flas('#ffd23a', 0.3);
+  $('menuAlt').textContent = hangarAlt(p);
+  menuCiz();
+  soyle(g.ad + ' seviye ' + (lv + 1) + ' oldu! Kalan altın ' + pr.altin + '.', true, true);
+}
+function gemilerMenu(p, devamYap, devamAd) {
+  const geri = () => hangarMenu(p, devamYap, devamAd);
+  const ogeler = GEMI_SIRASI.map((id) => {
+    const t = GEMILER[id];
+    return {
+      ad: () => {
+        const pr = kayit[p];
+        const durum = pr.gemi === id ? 'seçili' : pr.gemiler.includes(id) ? 'sende var, seçmek için Tamam' : t.fiyat + ' altın';
+        return t.ad + ' · ' + durum;
+      },
+      aciklama: t.aciklama,
+      yap: () => gemiSec(p, id)
+    };
+  });
+  ogeler.push({ ad: 'Geri', yap: geri });
+  menuAc('GEMİLER', hangarAlt(p), ogeler, geri);
+}
+function gemiSec(p, id) {
+  const pr = kayit[p], t = GEMILER[id];
+  if (!pr.gemiler.includes(id)) {
+    if (pr.altin < t.fiyat) {
+      cal('yetersiz', { vol: 0.8 });
+      soyle('Yeterli altın yok. ' + (t.fiyat - pr.altin) + ' altın daha gerekli.', true, true);
+      return;
+    }
+    pr.altin -= t.fiyat; pr.gemiler.push(id);
+    cal('satin_al', { vol: 0.9 }); flas('#ffd23a', 0.3);
+    pr.gemi = id; kaydet();
+    soyle(t.ad + ' gemisini aldın ve seçtin! Kalan altın ' + pr.altin + '.', true, true);
+  } else {
+    pr.gemi = id; kaydet();
+    cal('menu_tamam', { vol: 0.7 });
+    soyle(t.ad + ' seçildi.', true, true);
+  }
+  $('menuAlt').textContent = hangarAlt(p);
+  menuCiz();
 }
 function nasil() {
   menuAc('NASIL OYNANIR?',
     'Yön tuşlarıyla gemini yukarı, aşağı, sağa ve sola sür. Ateş kendiliğinden yapılır. ' +
     'Renkli kutuları topla: sarı çift atış, yeşil yayılan atış, kırmızı güdümlü füze, mavi kalkan, pembe ek can, beyaz bomba. ' +
+    'Düşmanlardan altın düşer; altınlarla hangarda gemini geliştir ve yeni gemiler al. Ölsen bile topladığın altınlar kaybolmaz. ' +
     'Ortadaki Tamam tuşu bomba atar ve ekranı temizler. 1 tuşu durumunu söyler. Geri tuşu oyunu durdurur. ' +
-    'Her bölümün sonunda dev bir düşman gelir: önce çevresindeki topları, sonra ortadaki parlayan çekirdeği vur.',
+    'Bazı bölümlerde dev duvarlar gelir: boşluğun yeri söylenir, boşluktan zil sesi gelir; boşluğun içindeyken zil inceleşir. ' +
+    'Her bölümün sonunda dev bir düşman gelir: önce çevresindeki topları, sonra ortadaki parlayan çekirdeği vur. On bölüm var.',
     [{ ad: 'Anladım', yap: anaMenu }], anaMenu);
 }
 function duraklat() {
@@ -1603,6 +2258,8 @@ function guncelle(dt) {
       bolumIlerle(dt);
       dusmanIlerle(dt);
       kutuIlerle(dt);
+      altinIlerle(dt);
+      duvarIlerle(dt);
       bossIlerle(dt);
       lazerIlerle(dt);
       yakinTehditler(dt);
@@ -1648,6 +2305,9 @@ window.__oyun = () => oyun;
 window.__ekran = () => ekran;
 window.__ilerle = (dt, ciz) => { guncelle(dt); if (ciz) cizer.render(sahne, kamera); };
 window.__tus = tuslar;
+window.__baslat = (p, b, s) => oyunBaslat(p, b, s);
+window.__kayit = () => kayit;
+window.__menu = () => ({ baslik: $('menuBaslik').textContent, alt: $('menuAlt').textContent, ogeler: menuOgeler.map(menuAdi), no: menuNo, acik: menuAcik() });
 
 $('yukleniyor').style.display = 'none';
 anaMenu();
