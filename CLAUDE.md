@@ -60,10 +60,13 @@ geçmişinde, "O oyunu her şeyiyle paketleyip Bahtiyar'a göndermiştik"). Depo
 
 ## ElevenLabs sesleri
 - Hepsi üretildi (akış "Yıldız Akıncısı sesleri"); ad → üretim/oturum kimlikleri araclar/elevenlabs-sesler.json içinde.
-  Bu makine elevenlabsusercontent.com'a erişemediği için henüz indirilmedi; şimdilik kodla üretilen yedek sesler çalıyor.
-  Murat 19 Aralık'ta ayarlardan o adrese izin vereceğini söyledi (yeni sohbette geçerli olur). Yapılacak: creative_get_flow_run_status
-  ile taze bağlantıları al, indir, ffmpeg ile ses düzeyini eşitle (müzikleri döngüye uygun kırp/sönümle), assets/web/ses/<ad>.mp3
-  olarak koy. _b/_c/_d ekli adlar yedek çekimlerdir, oyuna konmaz.
+  _b/_c/_d ekli adlar yedek çekimlerdir, oyuna konmaz.
+- 19 Aralık: 51 ses indirildi, assets/web/ses/<ad>.mp3 (~20 MB). İşlem: efektlerde baştaki ve sondaki sessizlik kırpıldı,
+  tepe -1 dB, tek kanal 128k; sık çalanlara üst süre + sönüm (ör. lazer 0,4, lazer_guclu 0,9, fuze 1,2, dusman_ates 0,6,
+  patlama_kucuk 1,2, patlama_buyuk 2,2, patlama_boss 4,5, bomba 3, siren 4 sn). Müzik: loudnorm -16 LUFS, başta 0,08 sn,
+  sonda 0,25 sn sönüm (döngüde çıt olmasın), stereo 128k. motor: tepe -3 dB, kırpılmadı (döngü). Televizyonda henüz denenmedi.
+- Yeniden indirmek gerekirse: creative_get_flow_run_status(flow_id, oturumlar) → generation_links.download_url
+  (elevenlabsusercontent.com bu ortamda artık açık).
 
 ## Test
 - Headless Chrome (swiftshader): `google-chrome --headless=new --no-sandbox --use-angle=swiftshader --enable-unsafe-swiftshader
