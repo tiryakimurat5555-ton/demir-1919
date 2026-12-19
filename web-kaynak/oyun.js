@@ -316,17 +316,17 @@ function motorDurdur() {
 const tuval = $('sahne');
 const cizer = new THREE.WebGLRenderer({ canvas: tuval, antialias: false, powerPreference: 'high-performance' });
 cizer.outputColorSpace = THREE.SRGBColorSpace;
-cizer.toneMapping = THREE.ACESFilmicToneMapping; // sinema gibi renk işleme: parlak yerler patlamaz, renkler doygun kalır
-cizer.toneMappingExposure = 1.25;
+cizer.toneMapping = THREE.NoToneMapping; // 3.0 gibi: nesneler kendi renginde, net
+cizer.toneMappingExposure = 1.0;
 const sahne = new THREE.Scene();
 const kamera = new THREE.PerspectiveCamera(62, 16 / 9, 0.1, 1200);
 let kalite = 1;
 // Parlama (bloom): ışıklı şeylerin etrafında hale. Yarım çözünürlükte hesaplanır; televizyon yavaşlarsa kendiliğinden kapanır.
-let parlamaAcik = true, birlestirici = null, parlamaGecisi = null;
+let parlamaAcik = false, birlestirici = null, parlamaGecisi = null; // çocuklar 'çok ışık var, göremiyoruz' dedi: varsayılan kapalı
 try {
   birlestirici = new EffectComposer(cizer);
   birlestirici.addPass(new RenderPass(sahne, kamera));
-  parlamaGecisi = new UnrealBloomPass(new THREE.Vector2(480, 270), 0.85, 0.5, 0.62);
+  parlamaGecisi = new UnrealBloomPass(new THREE.Vector2(480, 270), 0.35, 0.3, 0.85);
   birlestirici.addPass(parlamaGecisi);
   birlestirici.addPass(new OutputPass());
 } catch (e) { parlamaAcik = false; birlestirici = null; }
@@ -425,7 +425,7 @@ function gokyuzuDokusu(b) {
     const taban = new THREE.Color(b.sis);
     const gr = g.createLinearGradient(0, 0, 0, h);
     gr.addColorStop(0, renkRgba(taban.clone().multiplyScalar(0.6), 1));
-    gr.addColorStop(0.5, renkRgba(taban.clone().multiplyScalar(1.6).add(new THREE.Color(0x05040a)), 1));
+    gr.addColorStop(0.5, renkRgba(taban.clone().multiplyScalar(1.1), 1));
     gr.addColorStop(1, renkRgba(taban.clone().multiplyScalar(0.6), 1));
     g.fillStyle = gr; g.fillRect(0, 0, w, h);
     const merkezX = w * 0.75, merkezY = h * 0.5;
@@ -437,7 +437,7 @@ function gokyuzuDokusu(b) {
       const x = merkezX + t * w * 0.32 + rastgele(-90, 90);
       const y = merkezY + t * h * 0.22 + rastgele(-110, 110) * (1 - Math.abs(t) * 0.5);
       const r = rastgele(30, 150) * (1 - Math.abs(t) * 0.45);
-      const k = renkler[i % renkler.length].replace(',1)', ',' + rastgele(0.025, 0.085).toFixed(3) + ')');
+      const k = renkler[i % renkler.length].replace(',1)', ',' + rastgele(0.01, 0.035).toFixed(3) + ')');
       const rg = g.createRadialGradient(x, y, 0, x, y, r);
       rg.addColorStop(0, k); rg.addColorStop(1, k.replace(/,[0-9.]+\)$/, ',0)'));
       g.fillStyle = rg; g.fillRect(x - r, y - r, r * 2, r * 2);
@@ -455,18 +455,18 @@ function gokyuzuDokusu(b) {
     for (let i = 0; i < 4200; i++) {
       const x = rastgele(0, w), y = h * (0.5 + 0.5 * Math.sin(rastgele(-1.4, 1.4)));
       const p = Math.random();
-      const a = p < 0.85 ? rastgele(0.15, 0.5) : rastgele(0.5, 1);
+      const a = p < 0.85 ? rastgele(0.08, 0.3) : rastgele(0.3, 0.6);
       const sicak = Math.random();
       g.fillStyle = sicak < 0.15 ? 'rgba(255,210,170,' + a + ')' : sicak < 0.35 ? 'rgba(170,200,255,' + a + ')' : 'rgba(255,255,255,' + a + ')';
       const boy = p < 0.92 ? 1 : p < 0.985 ? 1.6 : 2.4;
       g.fillRect(x, y, boy, boy);
     }
-    for (let i = 0; i < 26; i++) { // parlak yıldızlarda çapraz ışık
+    for (let i = 0; i < 6; i++) { // parlak yıldızlarda çapraz ışık
       const x = merkezX + rastgele(-w * 0.35, w * 0.35), y = rastgele(h * 0.15, h * 0.85), l = rastgele(6, 16);
       const rg = g.createRadialGradient(x, y, 0, x, y, l);
-      rg.addColorStop(0, 'rgba(255,255,255,0.9)'); rg.addColorStop(1, 'rgba(255,255,255,0)');
+      rg.addColorStop(0, 'rgba(255,255,255,0.5)'); rg.addColorStop(1, 'rgba(255,255,255,0)');
       g.fillStyle = rg; g.fillRect(x - l, y - l, l * 2, l * 2);
-      g.fillStyle = 'rgba(255,255,255,0.35)'; g.fillRect(x - l * 1.6, y - 0.5, l * 3.2, 1); g.fillRect(x - 0.5, y - l * 1.6, 1, l * 3.2);
+      g.fillStyle = 'rgba(255,255,255,0.15)'; g.fillRect(x - l * 1.6, y - 0.5, l * 3.2, 1); g.fillRect(x - 0.5, y - l * 1.6, 1, l * 3.2);
     }
   });
 }
@@ -486,7 +486,7 @@ const yildizlar = new THREE.Points(yildizGeo, new THREE.PointsMaterial({
 }));
 sahne.add(yildizlar);
 // Hız çizgileri: hızlandıkça uzayan ışık çizgileri (geminin tam önünü boş bırakır)
-const CIZGI_SAYI = 110;
+const CIZGI_SAYI = 0; // 3.1.1: kaldırıldı (çocuklar kalabalık buldu); istenirse sayı artırılır
 const cizgiKonum = new Float32Array(CIZGI_SAYI * 6), cizgiRenk = new Float32Array(CIZGI_SAYI * 6);
 const cizgiGeo = new THREE.BufferGeometry();
 cizgiGeo.setAttribute('position', new THREE.BufferAttribute(cizgiKonum, 3));
@@ -498,7 +498,7 @@ function cizgiYerlestir(i, z) {
   cizgiKonum[i * 6 + 1] = cizgiKonum[i * 6 + 4] = y;
   cizgiKonum[i * 6 + 2] = z;
   const c = Math.random() < 0.25 ? [0.55, 0.75, 1] : [0.85, 0.9, 1];
-  const a = rastgele(0.2, 0.6);
+  const a = rastgele(0.1, 0.3);
   cizgiRenk[i * 6] = c[0] * a; cizgiRenk[i * 6 + 1] = c[1] * a; cizgiRenk[i * 6 + 2] = c[2] * a; // baş parlak
   cizgiRenk[i * 6 + 3] = cizgiRenk[i * 6 + 4] = cizgiRenk[i * 6 + 5] = 0; // kuyruk sönük
 }
@@ -523,26 +523,26 @@ function arkaPlanKur(b) {
   arkaPlan.add(gok);
   const gez = new THREE.Mesh(
     new THREE.SphereGeometry(b.gezegen.boy, 48, 28),
-    new THREE.MeshLambertMaterial({ map: gezegenDokusu(b.gezegen.renk, b.gezegen.serit), fog: false, emissive: new THREE.Color(b.gezegen.isik || 0x000000), emissiveIntensity: 0.25 })
+    new THREE.MeshLambertMaterial({ map: gezegenDokusu(b.gezegen.renk, b.gezegen.serit), fog: false, emissive: new THREE.Color(b.gezegen.isik || 0x000000), emissiveIntensity: 0.12, color: 0xb0b0b0 })
   );
   gez.position.set(b.gezegen.x, b.gezegen.y, -380);
   arkaPlan.add(gez);
   // atmosfer parıltısı: gezegenin arkasında, kenarlarından taşan yumuşak hale
   const atmRenk = new THREE.Color(b.gezegen.renk[1]).lerp(new THREE.Color(0xffffff), 0.25);
-  const atm = new THREE.Sprite(new THREE.SpriteMaterial({ map: atmosferDoku, color: atmRenk, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, fog: false, opacity: 0.75 }));
+  const atm = new THREE.Sprite(new THREE.SpriteMaterial({ map: atmosferDoku, color: atmRenk, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, fog: false, opacity: 0.35 }));
   atm.scale.set(b.gezegen.boy * 2.75, b.gezegen.boy * 2.75, 1);
   atm.position.set(b.gezegen.x, b.gezegen.y, -390);
   arkaPlan.add(atm);
   if (b.gezegen.serit) { // şeritli dev gezegenlere halka
     const halka = new THREE.Mesh(new THREE.RingGeometry(b.gezegen.boy * 1.3, b.gezegen.boy * 2.15, 96),
-      new THREE.MeshBasicMaterial({ map: halkaDokusu(b.gezegen.renk), transparent: true, side: THREE.DoubleSide, depthWrite: false, fog: false, opacity: 0.5 }));
+      new THREE.MeshBasicMaterial({ map: halkaDokusu(b.gezegen.renk), transparent: true, side: THREE.DoubleSide, depthWrite: false, fog: false, opacity: 0.18 }));
     halka.position.copy(gez.position);
     halka.rotation.set(-1.25, 0.25, 0.35);
     arkaPlan.add(halka);
   }
   for (let i = 0; i < 6; i++) {
     const s = new THREE.Sprite(new THREE.SpriteMaterial({
-      map: bulutDokusu(b.bulut[i % b.bulut.length]), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, fog: false, opacity: 0.45
+      map: bulutDokusu(b.bulut[i % b.bulut.length]), transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, fog: false, opacity: 0.25
     }));
     s.position.set(rastgele(-220, 220), rastgele(-110, 110), rastgele(-420, -330));
     const o = rastgele(140, 260); s.scale.set(o, o, 1);
@@ -2113,8 +2113,7 @@ function gemiIlerle(dt) {
     for (const al of gemiModeli.userData.alevler) {
       al.getWorldPosition(izKonum);
       motorIzi(izKonum.x, izKonum.y, izKonum.z + 0.15, izRenk);
-      motorIzi(izKonum.x, izKonum.y, izKonum.z + 0.35, izRenk);
-      if (Math.random() < 0.35) motorIzi(izKonum.x, izKonum.y, izKonum.z + 0.1, 0xffffff);
+      if (Math.random() < 0.5) motorIzi(izKonum.x, izKonum.y, izKonum.z + 0.35, izRenk);
     }
   }
   // motor sesi hıza göre
@@ -2481,7 +2480,7 @@ function guncelle(dt) {
     const u = p.t / p.sure;
     const s = p.boy * (0.4 + Math.sqrt(u) * 2.6);
     p.nesne.scale.set(s, s, 1);
-    p.nesne.material.opacity = Math.max(0, 1 - u) * 0.9;
+    p.nesne.material.opacity = Math.max(0, 1 - u) * 0.45;
     if (u >= 1) sokDalgalari.birak(p);
   }
   if (flasDeger > 0) { flasDeger = Math.max(0, flasDeger - dt * 2.5); $('flas').style.opacity = flasDeger; }

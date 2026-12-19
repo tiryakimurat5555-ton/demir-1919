@@ -59,7 +59,11 @@ geçmişinde, "O oyunu her şeyiyle paketleyip Bahtiyar'a göndermiştik"). Depo
   (anlatimDegistir, menüde ve oyunda, kayit.anlatim'a kaydedilir); yakın mermide konumlu tık; HRTF ses.
 - Kayıt localStorage 'yildizAkincisi.v1' (eski kayıt yeni alanlarla tamamlanır). Düşük kare hızında kalite kendiliğinden düşer
   (önce parlama kapanır: fps<42; sonra çözünürlük ve parçacık: fps<38).
-- Görsel (3.1): ACES renk işleme (pozlama 1,25); parlama/bloom (web-kaynak/ekler: three r170 EffectComposer, RenderPass,
+- Görsel (3.1.1 sade hali): Murat 3.1 için "çocuklar çok ışık var, hiçbir şey göremiyoruz" dedi. Bu yüzden: renk işleme yok
+  (NoToneMapping, 3.0 gibi), parlama varsayılan KAPALI (parlamaAcik=false; açılırsa hafif: 0,35/0,3/0,85), gökyüzü dokusu
+  çok sönük, bulut lekeleri 0,25, atmosfer 0,35, halka 0,18, hız çizgileri kaldırıldı (CIZGI_SAYI=0), motor izi beyazsız,
+  şok dalgası 0,45. Kural: arka plan oyun nesnelerinden belirgin biçimde koyu kalmalı; yeni ışık efekti eklemeden önce sor.
+- Görsel (3.1 ilk hali, aşırı parlaktı): ACES renk işleme (pozlama 1,25); parlama/bloom (web-kaynak/ekler: three r170 EffectComposer, RenderPass,
   UnrealBloomPass yarım çözünürlük, OutputPass; ciz(dt) çizer, __parlama() kancası); bölüme özel boyanmış gökyüzü küresi
   (gokyuzuDokusu, 2048x1024, bulutsu kolu + 4200 yıldız); gezegen atmosfer halesi, şeritli gezegenlere halka; hız çizgileri
   (hizCizgileri, geminin önü boş, z>0 olunca yenilenir); büyük patlamalarda şok dalgası (sokDalgalari); motor izi gemi türünün
@@ -87,4 +91,5 @@ geçmişinde, "O oyunu her şeyiyle paketleyip Bahtiyar'a göndermiştik"). Depo
   otomatik oyunla 10 bölüm ve boss'lar bitirildi. Murat ElevenLabs sesleriyle televizyonda denedi: "Güzel çalışıyor".
 - 3.1 (19 Aralık): Murat istedi: sesler uzay temasına uygun olsun, görsellik gelişsin, 0 tuşu anlatımı aç/kapatsın.
   34 efekt yeniden üretildi, görsel katmanlar eklendi (yukarıda), 0 tuşu. Headless: 10. bölüm 9000 kare hatasız; televizyonda
-  henüz denenmedi (özellikle parlamanın kare hızına etkisi).
+  Murat: "Görselliği kötü oldu, çocuklar çok ışık var hiçbir şey göremiyoruz diyor."
+- 3.1.1 (19 Aralık): sade görsel (yukarıda). Televizyonda henüz denenmedi.
