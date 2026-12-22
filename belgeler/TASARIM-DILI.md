@@ -38,6 +38,13 @@ Tek yazı ailesi: Atkinson Hyperlegible Next. Braille Institute'un az görenler 
 Üstte geri taşı ve başlık, ortada içerik, altta ekranın eylemleri. Oyun ekranı hep aynı sıradadır:
 durum şeridi → oyuncular → masa → elin → eylemler. 24 oyunun hepsi bu sırayı ve aynı bileşenleri kullanır.
 
+## Derli toplu ekran
+- Her ekran olabildiğince tek bakışta görülür; kaydırma son çaredir. Uzun metin, uzun liste ve az kullanılan işler panelde ya da kapalı bölümde durur.
+- Oyunlar sekmesi dört öbektir: Kart, Taş, Zar, Tahta ve zekâ. Bir öbekte en çok dokuz oyun bulunur, son öbek hatırlanır.
+- Ayar tek satırdır: solda adı, sağda değeri; basınca seçenekler açılır.
+- Boş bölge gösterilmez (`gizleBos`). Oyun bitince yalnız sonuç kalır, masanın son hali istenirse açılır.
+- Ekran okuyucu açıkken önce yapılabilecek hamleler gelir; tahtanın kareleri "Tahta üzerinde gez" ile açılır. Kapalıyken tahta öndedir, hamle listesi yalnız taş seçilince çıkar.
+
 ## Hareket
 Yalnız bir şeyin değiştiğini göstermek için: taş basılınca iner, yere düşen kart yerine oturur, zar döner. 200 milisaniyeyi geçmez
 (zar 450). Telefonda hareketi azalt açıksa hiçbiri oynatılmaz.

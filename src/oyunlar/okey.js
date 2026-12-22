@@ -121,7 +121,7 @@ export default {
     if (at) bitisler(el, ok).slice(0, 2).forEach((c) => eylemler.push({ e: `Bitir, ${tasAdi(c, ok)} at`, h: { k: 'bitir', c }, ana: true }));
     return {
       durum: benim ? (at ? 'Bir taş at' : 'Taş al') : `Ortada ${d.yigin.length} taş`,
-      oyuncular: d.puan.map((p, i) => `${p} puan` + (d.atilan[i].length ? `, son attığı ${tasAdi(d.atilan[i][d.atilan[i].length - 1], ok)}` : '')),
+      oyuncular: d.puan.map((p) => `${p} puan`),
       bolgeler: [
         { ad: 'Masa', tur: 'sira', masa: true, ogeler: [
           tasOge(d.gosterge, ok, undefined, { e: `Gösterge ${tipAdi(Math.floor(d.gosterge / 2))}`, alt: 'Gösterge' }),
@@ -131,7 +131,7 @@ export default {
       ],
       eylemler,
       duzen: { v: d.duzen[k], secenekler: DUZEN },
-      bilgi: `Okey ${tipAdi(ok)}. Ortada ${d.yigin.length} taş var. ${d.el}. el.`,
+      bilgi: `Okey ${tipAdi(ok)}. Ortada ${d.yigin.length} taş var. ${d.el}. el.` + (d.atilan.some((a) => a.length) ? ` Son atılanlar: ${d.atilan.map((a, i) => (a.length ? `${b.ad(i)} ${tasAdi(a[a.length - 1], ok)}` : '')).filter(Boolean).join(', ')}.` : ''),
     };
   },
 };

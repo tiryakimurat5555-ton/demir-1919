@@ -107,7 +107,7 @@ export default {
       bolgeler: [{ ad: 'Tahta', tur: 'tahta', stil: 'dama', satir: 8, sutun: 8, son: d.son,
         gidis: l.map((h) => ({ a: h.yol[0], b: h.yol[h.yol.length - 1], h: hm(h), e: h.yol.slice(1).map(kareAdi).join(', sonra ') + (h.al.length ? `, ${h.al.length} taş al` : '') })),
         hucreler: sira.map((c) => { const v = d.t[c] * r; const ad = Math.abs(v) === 2 ? 'Dama' : 'Taş'; return { id: c, e: v ? `${ad}, ${v > 0 ? 'senin' : 'rakip'}, ${kareAdi(c)}` : `${kareAdi(c)}, boş`, p: d.t[c], benim: v > 0, koyu: ((c >> 3) + (c & 7)) % 2 === 1, kisa: v ? `${ad} ${kareAdi(c)}` : kareAdi(c) }; }) }],
-      eylemler: benim ? [{ e: 'Oyunu bırak', h: { k: 'cekil' }, onay: 'Oyunu bırakırsan rakibin kazanır.' }] : [],
+      eylemler: benim ? [{ e: 'Oyunu bırak', menude: true, h: { k: 'cekil' }, onay: 'Oyunu bırakırsan rakibin kazanır.' }] : [],
     };
   },
 };

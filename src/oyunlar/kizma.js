@@ -59,7 +59,7 @@ export default {
       oyuncular: d.piyon.map((p, i) => `${RENK[renk(b, i)]}, evde ${p.filter((x) => x === -1).length}, yolda ${p.filter((x) => x >= 0 && x < 40).length}, hedefte ${p.filter((x) => x > 39).length}`),
       bolgeler: [
         { ad: 'Tahta', tur: 'kizma', masa: true, zar: d.zar, piyonlar: d.piyon.map((p, i) => ({ renk: renk(b, i), yerler: p.map((x) => (x === -1 ? { ev: true } : x > 39 ? { hedef: x - 40 } : { yol: mutlak(b, i, x) })) })) },
-        { ad: 'Piyonların', tur: 'liste', ogeler: d.piyon[k].map((x, i) => { const y = x === -1 ? 0 : x + d.zar; const v = s.includes(i) ? vurulacak(b, k, y) : null; return { id: i, e: `${i + 1}. piyon`, deger: yer(x) + (s.includes(i) ? `, ${y > 39 ? 'hedefe girer' : `${y + 1}. kareye gider`}` + (v ? `, ${b.ad(v[0])} evine döner` : '') : ''), h: s.includes(i) ? { k: 'oyna', p: i } : undefined, renk: renk(b, k) }; }) },
+        { ad: 'Piyonların', tur: 'liste', izgara: true, ogeler: d.piyon[k].map((x, i) => { const y = x === -1 ? 0 : x + d.zar; const v = s.includes(i) ? vurulacak(b, k, y) : null; return { id: i, e: `${i + 1}. piyon`, deger: yer(x) + (s.includes(i) ? `, ${y > 39 ? 'hedefe girer' : `${y + 1}. kareye gider`}` + (v ? `, ${b.ad(v[0])} evine döner` : '') : ''), h: s.includes(i) ? { k: 'oyna', p: i } : undefined, renk: renk(b, k) }; }) },
       ],
       eylemler: benim && d.asama === 'at' ? [{ e: 'Zar at', h: { k: 'at' }, ana: true }] : [],
     };

@@ -106,8 +106,8 @@ export default {
       durum: !oyunda ? `Bahis zamanı, ${d.pul[k]} pulun var` : `Elinde ${t}, kasada ${kartAdi(d.kasa[0])}`,
       oyuncular: d.pul.map((p, i) => `${p} pul` + (d.bahis[i] ? `, bahis ${d.bahis[i]}` : '') + (d.eller[i].length ? `, toplam ${toplam(d.eller[i]).t}` : '')),
       bolgeler: [
-        { ad: 'Kasa', tur: 'sira', masa: true, bos: 'Kartlar bahislerden sonra dağıtılacak', ogeler: d.kasa.map((c, i) => (i === 1 ? { id: i, e: 'Kapalı kart', g: kapali } : { id: i, e: kartAdi(c), g: kartG(c) })) },
-        { ad: oyunda ? `Elin, toplam ${t}` : 'Elin', tur: 'sira', el: true, bos: 'Önce bahsini koy', ogeler: d.eller[k].map((c, i) => ({ id: i, e: kartAdi(c), g: kartG(c) })) },
+        { ad: 'Kasa', tur: 'sira', masa: true, gizleBos: true, bos: 'Kartlar bahislerden sonra dağıtılacak', ogeler: d.kasa.map((c, i) => (i === 1 ? { id: i, e: 'Kapalı kart', g: kapali } : { id: i, e: kartAdi(c), g: kartG(c) })) },
+        { ad: oyunda ? `Elin, toplam ${t}` : 'Elin', tur: 'sira', el: true, gizleBos: true, bos: 'Önce bahsini koy', ogeler: d.eller[k].map((c, i) => ({ id: i, e: kartAdi(c), g: kartG(c) })) },
       ],
       eylemler: d.sira === k ? this.hamleler(d, k).map((h) => ({ e: h.k === 'bahis' ? `${h.x} pul koy` : ad[h.k], h })) : [],
       bilgi: `${d.turu}. tur, toplam ${b.ayar.tur}.`,

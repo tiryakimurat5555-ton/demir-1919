@@ -41,7 +41,7 @@ export function Bekle({ e = 'Bekleniyor' }) {
 }
 
 // Taş: basılabilen her şey. tur: ana (safran), acik (fildişi), koyu (örtü)
-export const Tas = React.forwardRef(function Tas({ e, etiket, tur = 'koyu', simge, alt, bas, pasif, secili, tehlike, stil, rol = 'button', ses = 'dugme', orta = true, durum, ...p }, ref) {
+export const Tas = React.forwardRef(function Tas({ e, etiket, tur = 'koyu', simge, alt, bas, pasif, secili, tehlike, stil, rol = 'button', ses = 'dugme', orta = true, dar, durum, ...p }, ref) {
   const { r } = useTema();
   const y = useRef(new Animated.Value(0)).current;
   const git = (v) => { if (!hareketAz()) Animated.timing(y, { toValue: v, duration: 70, useNativeDriver: Platform.OS !== 'web' }).start(); };
@@ -50,7 +50,7 @@ export const Tas = React.forwardRef(function Tas({ e, etiket, tur = 'koyu', simg
     <Animated.View style={[{ transform: [{ translateY: y }] }, stil]}>
       <Pressable ref={ref} accessible accessibilityRole={rol} accessibilityLabel={etiket || e} accessibilityState={{ disabled: !!pasif, ...durum }} disabled={pasif}
         onPressIn={() => git(3)} onPressOut={() => git(0)} onPress={() => { if (ses) cal(ses); bas && bas(); }}
-        style={[s.tas, { backgroundColor: zemin, borderBottomColor: kenar, justifyContent: orta ? 'center' : 'flex-start', opacity: pasif ? 0.5 : 1, borderWidth: tur === 'koyu' && !secili ? 1 : 0, borderColor: kenar, borderBottomWidth: 4 }]} {...p}>
+        style={[s.tas, { backgroundColor: zemin, borderBottomColor: kenar, justifyContent: orta ? 'center' : 'flex-start', opacity: pasif ? 0.5 : 1, borderWidth: tur === 'koyu' && !secili ? 1 : 0, borderColor: kenar, borderBottomWidth: 4, paddingHorizontal: dar ? 9 : 16 }]} {...p}>
         {simge}
         <View style={{ flexShrink: 1 }}>
           <Yazi agirlik="kalin" renk={yazi} stil={{ textAlign: orta ? 'center' : 'left' }}>{e}</Yazi>
@@ -79,6 +79,18 @@ export function Satir({ e, etiket, deger, yan, bas, simge, son, sag, pasif, duru
   const ar = { accessible: true, accessibilityLabel: etiket || [e, deger].filter(Boolean).join(', '), accessibilityState: durum };
   if (eylemler) { ar.accessibilityActions = eylemler.map((x) => ({ name: x.e, label: x.e })); ar.onAccessibilityAction = (o) => { const x = eylemler.find((q) => q.e === o.nativeEvent.actionName); if (x) x.bas(); }; }
   return bas ? <Pressable {...ar} accessibilityRole={rol || 'button'} onPress={() => { if (ses) cal(ses); bas(); }} style={({ pressed }) => [st, pressed && { backgroundColor: r.ortu }]}>{ic}</Pressable> : <View {...ar} style={st}>{ic}</View>;
+}
+
+// Tek satırlık ayar: adı ve değeri yazar, basınca seçenekleri açar
+export function SecimSatiri({ ad, v, secenekler, sec, son }) {
+  const [acik, setAcik] = useState(false);
+  const d = (secenekler.find((x) => x[0] === v) || [])[1];
+  return (
+    <>
+      <Satir e={ad} deger={d} yan son={son} bas={() => setAcik(true)} />
+      <Panel acik={acik} ad={ad} kapat={() => setAcik(false)}>{secenekler.map(([x, a]) => <Tas key={String(x)} e={a} etiket={(x === v ? 'Seçili, ' : '') + a} secili={x === v} ses="secildi" bas={() => { sec(x); setAcik(false); }} />)}</Panel>
+    </>
+  );
 }
 
 export function Bolum({ ad, children, stil }) {

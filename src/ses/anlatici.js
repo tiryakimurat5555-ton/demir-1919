@@ -1,4 +1,5 @@
 // Olayları kullanıcıya söyler: ekran okuyucu açıksa onun sesiyle, kapalıysa istenirse uygulamanın kendi sesiyle.
+import { useSyncExternalStore } from 'react';
 import { AccessibilityInfo, Platform } from 'react-native';
 import * as Speech from 'expo-speech';
 import { ayarOku } from '../arayuz/ayarlar';
@@ -9,6 +10,9 @@ AccessibilityInfo.isScreenReaderEnabled().then((v) => { okuyucu = !!v; dinleyen.
 AccessibilityInfo.addEventListener('screenReaderChanged', (v) => { okuyucu = !!v; if (v) Speech.stop(); dinleyen.forEach((f) => f()); });
 export const okuyucuAcik = () => okuyucu;
 export const okuyucuDinle = (f) => { dinleyen.add(f); return () => dinleyen.delete(f); };
+
+// Ekran okuyucu açıkken hamle listeleri öne gelir, büyük tahtalar isteğe bağlı açılır
+export const useOkuyucu = () => useSyncExternalStore(okuyucuDinle, () => (typeof window !== 'undefined' && window.__okuyucu !== undefined ? window.__okuyucu : okuyucu), () => false);
 
 export function soyle(metin, { kes = false } = {}) {
   if (!metin) return;

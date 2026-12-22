@@ -101,7 +101,7 @@ export default {
     return {
       durum: d.birikim ? `Biriken ${d.birikim} puan` : `${d.puan[k]} puanın var, hedef ${b.ayar.hedef}`,
       oyuncular: d.puan.map((p) => `${p} puan`),
-      bolgeler: [{ ad: benim && d.zar ? 'Zarlar, ayıracaklarını seç' : 'Zarlar', tur: 'sira', masa: true, bos: `${d.adet} zar atılmayı bekliyor`, coklu: benim && !!d.zar, secAnahtar: `${d.birikim}-${d.adet}-${b.m.hamleNo}`, ogeler: (d.zar || []).map((x, i) => ({ id: i, e: String(x), g: { t: 'zar', d: x } })) }],
+      bolgeler: [{ ad: benim && d.zar ? 'Zarlar, ayıracaklarını seç' : 'Zarlar', tur: 'sira', masa: true, gizleBos: true, bos: `${d.adet} zar atılmayı bekliyor`, coklu: benim && !!d.zar, secAnahtar: `${d.birikim}-${d.adet}-${b.m.hamleNo}`, ogeler: (d.zar || []).map((x, i) => ({ id: i, e: String(x), g: { t: 'zar', d: x } })) }],
       eylemler,
     };
   },

@@ -8,4 +8,6 @@ import kelime from './kelime'; import bilgi from './bilgi';
 export const OYUNLAR = [okey101, okey, batak, pisti, tavla, renk, emlak, poker, binkm, yirmibir, blof, papaz, domino, tombala, beszar, acgozlu, yalanci, kizma, satranc, dama, amiral, dorttas, kelime, bilgi];
 const H = Object.fromEntries(OYUNLAR.map((o) => [o.id, o]));
 export const oyunBul = (id) => H[id];
-export const TURLER = [['kart', 'Kart'], ['tas', 'Taş'], ['zar', 'Zar'], ['tahta', 'Tahta'], ['zeka', 'Zekâ']];
+// Oyunlar sekmesindeki öbekler: [kimlik, ad, içindeki türler]
+export const OBEKLER = [['kart', 'Kart', ['kart']], ['tas', 'Taş', ['tas']], ['zar', 'Zar', ['zar']], ['tahta', 'Tahta ve zekâ', ['tahta', 'zeka']]];
+export const obekOyunlari = (id) => { const t = OBEKLER.find((x) => x[0] === id)[2]; return OYUNLAR.filter((o) => t.includes(o.tur)); };

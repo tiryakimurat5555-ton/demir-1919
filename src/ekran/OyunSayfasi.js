@@ -1,9 +1,9 @@
 import React, { useState } from 'react';
 import { View } from 'react-native';
 import { ARA, useTema } from '../arayuz/tema';
-import { Bolum, Satir, Sayfa, Secim, Tas, Yazi } from '../arayuz/bilesen';
+import { Bolum, Panel, Satir, Sayfa, SecimSatiri, Tas, Yazi } from '../arayuz/bilesen';
 import { OyunSimge } from '../arayuz/gorsel';
-import { OYUNLAR, oyunBul } from '../oyunlar';
+import { OBEKLER, obekOyunlari, oyunBul } from '../oyunlar';
 import { ayarYaz, useAyar } from '../arayuz/ayarlar';
 
 export const ZORLUK = [[0, 'Kolay'], [1, 'Orta'], [2, 'Zor']];
@@ -19,6 +19,7 @@ export function OyunSayfasi({ id, geri, git, istek, hataSoyle, masa }) {
   const [n, setN] = useState(sayilar.includes(2) ? 2 : sayilar.includes(4) ? 4 : sayilar[0]);
   const [ayar, setAyar] = useState(() => Object.fromEntries((o.ayarlar || []).map((s) => [s.id, s.v])));
   const [mesgul, setMesgul] = useState(false);
+  const [kural, setKural] = useState(false);
   const kur = async (hizli) => {
     if (mesgul) return;
     setMesgul(true);
@@ -37,14 +38,17 @@ export function OyunSayfasi({ id, geri, git, istek, hataSoyle, masa }) {
         <OyunSimge o={o} boy={96} />
         <View accessible style={{ flex: 1 }}><Yazi agirlik="kalin">{o.ozet}</Yazi><Yazi renk={r.soluk} stil={{ marginTop: 4 }}>{`${kisi(o)}, yaklaşık ${o.sure}`}</Yazi></View>
       </View>
-      {sayilar.length > 1 ? <Secim ad="Kaç kişi oynansın" v={n} secenekler={sayilar.map((x) => [x, x === 1 ? 'Tek başına' : `${x} kişi`])} sec={setN} /> : null}
-      {n > 1 ? <Secim ad="Bilgisayarın gücü" v={a.zorluk} secenekler={ZORLUK} sec={(zorluk) => ayarYaz({ zorluk })} /> : null}
-      {(o.ayarlar || []).map((s) => <Secim key={s.id} ad={s.ad} v={ayar[s.id]} secenekler={s.secenekler} sec={(v) => setAyar({ ...ayar, [s.id]: v })} />)}
-      <Bolum ad="Nasıl oynanır"><Kurallar o={o} /></Bolum>
+      <View style={{ marginTop: ARA.l }}>
+      {sayilar.length > 1 ? <SecimSatiri ad="Kişi sayısı" v={n} secenekler={sayilar.map((x) => [x, x === 1 ? 'Tek başına' : `${x} kişi`])} sec={setN} /> : null}
+      {n > 1 ? <SecimSatiri ad="Bilgisayarın gücü" v={a.zorluk} secenekler={ZORLUK} sec={(zorluk) => ayarYaz({ zorluk })} /> : null}
+      {(o.ayarlar || []).map((s) => <SecimSatiri key={s.id} ad={s.ad} v={ayar[s.id]} secenekler={s.secenekler} sec={(v) => setAyar({ ...ayar, [s.id]: v })} />)}
+      </View>
+      <Tas stil={{ marginTop: ARA.l }} e="Nasıl oynanır" bas={() => setKural(true)} />
+      <Panel acik={kural} ad={`${o.ad} nasıl oynanır`} kapat={() => setKural(false)} kapatAd="Kapat"><Kurallar o={o} /></Panel>
     </Sayfa>
   );
 }
 
 export function OyunSec({ geri, git }) {
-  return <Sayfa ad="Hangi oyun?" geri={geri}>{OYUNLAR.map((o, i) => <Satir key={o.id} simge={<OyunSimge o={o} boy={40} />} e={o.ad} deger={o.ozet} son={i === OYUNLAR.length - 1} bas={() => git('oyun', { id: o.id })} />)}</Sayfa>;
+  return <Sayfa ad="Hangi oyun?" geri={geri}>{OBEKLER.map(([id, ad]) => <Bolum key={id} ad={ad}>{obekOyunlari(id).map((o, i, l) => <Satir key={o.id} simge={<OyunSimge o={o} boy={36} />} e={o.ad} son={i === l.length - 1} bas={() => git('oyun', { id: o.id })} />)}</Bolum>)}</Sayfa>;
 }

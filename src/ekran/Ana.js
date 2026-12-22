@@ -6,9 +6,9 @@ import Svg, { Circle, Path, Rect } from 'react-native-svg';
 import { ARA, TUR_RENK, useTema } from '../arayuz/tema';
 import { AltiNokta, Bolum, GIZLI, Girdi, Logo, odakla, Panel, Satir, Tas, Yazi } from '../arayuz/bilesen';
 import { KISI_AD, KisiSimge, OyunSimge } from '../arayuz/gorsel';
-import { OYUNLAR, oyunBul, TURLER } from '../oyunlar';
+import { OBEKLER, obekOyunlari, OYUNLAR, oyunBul } from '../oyunlar';
 import { seviye, seviyePuani } from '../cekirdek/sunucu';
-import { useAyar } from '../arayuz/ayarlar';
+import { ayarYaz, useAyar } from '../arayuz/ayarlar';
 import { cevrimici } from '../sunucu';
 import { cal } from '../ses/ses';
 import { soyle } from '../ses/anlatici';
@@ -29,19 +29,22 @@ function OyunTasi({ o, bas, en }) {
   );
 }
 
-function Oyunlar({ masa, git, profil }) {
-  const { r } = useTema();
+function Oyunlar({ masa, git }) {
   const { width } = useWindowDimensions();
   const a = useAyar();
   const kol = width > 600 ? 6 : 3;
   const en = Math.floor((Math.min(width, 760) - ARA.l * 2 - ARA.m * (kol - 1)) / kol);
-  const son = a.sonOyunlar.map(oyunBul).filter(Boolean).slice(0, kol);
-  const izgara = (l) => <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: ARA.m }}>{l.map((o) => <OyunTasi key={o.id} o={o} en={en} bas={() => git('oyun', { id: o.id })} />)}</View>;
+  const son = oyunBul(a.sonOyunlar[0]);
+  const obek = OBEKLER.find((x) => x[0] === a.obek) || OBEKLER[0];
+  const l = obekOyunlari(obek[0]);
   return (
     <>
-      {masa ? <Tas tur="ana" stil={{ marginTop: ARA.m }} e={`${oyunBul(masa.oyun).ad} masana dön`} alt={masa.durum === 'oynaniyor' ? 'Oyun sürüyor' : 'Masa bekliyor'} etiket={`${oyunBul(masa.oyun).ad} masana dön, ${masa.durum === 'oynaniyor' ? 'oyun sürüyor' : 'masa bekliyor'}`} bas={() => git('masa')} /> : null}
-      {son.length ? <Bolum ad="Son oynadıkların">{izgara(son)}</Bolum> : null}
-      {TURLER.map(([t, ad]) => <Bolum key={t} ad={`${ad} oyunları`}>{izgara(OYUNLAR.filter((o) => o.tur === t))}</Bolum>)}
+      {masa ? <Tas tur="ana" stil={{ marginTop: ARA.s }} e={`${oyunBul(masa.oyun).ad} masana dön`} etiket={`${oyunBul(masa.oyun).ad} masana dön, ${masa.durum === 'oynaniyor' ? 'oyun sürüyor' : 'masa bekliyor'}`} bas={() => git('masa')} />
+        : son ? <Tas stil={{ marginTop: ARA.s }} e={`Son oynadığın: ${son.ad}`} bas={() => git('oyun', { id: son.id })} /> : null}
+      <View style={{ flexDirection: 'row', gap: 6, marginTop: ARA.m }}>
+        {OBEKLER.map(([id, ad]) => <Tas key={id} e={ad} etiket={`${id === obek[0] ? 'Seçili, ' : ''}${ad}, ${obekOyunlari(id).length} oyun`} secili={id === obek[0]} ses="secildi" dar stil={{ flexGrow: 1 }} bas={() => ayarYaz({ obek: id })} />)}
+      </View>
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap', columnGap: ARA.m, rowGap: ARA.m, marginTop: ARA.l }}>{l.map((o) => <OyunTasi key={o.id} o={o} en={en} bas={() => git('oyun', { id: o.id })} />)}</View>
     </>
   );
 }

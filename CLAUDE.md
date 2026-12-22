@@ -34,6 +34,10 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - Çizimler src/arayuz/gorsel.js (SVG). Yeni oyuna CIZ[id] eklenir, sağ altta braille baş harf kendiliğinden gelir.
 - İki parmakla çift dokunma (onMagicTap) ve Durum taşı: tam durum okur. Kart listelerinin anahtarı sıradır (odak kaybolmasın).
 
+- src/ses/anlatici.js useOkuyucu(): ekran okuyucuya göre düzen (web'de hep açık sayılır; testte window.__okuyucu=true/false). bilesen.js SecimSatiri tek satır ayar.
+  Oyun öbekleri src/oyunlar/index.js OBEKLER. Eylemde `menude: true` → Menü'de durur.
+- 1.1 (22 Aralık, Murat: "Oyunları derli toplu hale getir"): öbekler, kısa oyun sayfası, tek ekrana sığan oyunlar.
+
 ## Yayın
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,
   EXPO_GO_BAGLANTISI satırı. Anahtar yoksa atlar; o zaman Expo iş akışı yayin.yml (mcp workflow_run).

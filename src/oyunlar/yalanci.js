@@ -73,7 +73,7 @@ export default {
       durum: t ? `${b.ad(t.k)}: ${t.a} tane ${SAYI[t.s]}` : 'İlk iddia bekleniyor',
       oyuncular: d.adet.map((n) => (n ? `${n} zar` : 'elendi')),
       bolgeler: [
-        { ad: 'Son iddia', tur: 'sira', masa: true, bos: 'Henüz iddia yok', ogeler: t ? [{ id: 't', e: `${t.a} tane ${SAYI[t.s]}`, g: { t: 'zar', d: t.s }, alt: `${t.a} tane` }] : [] },
+        { ad: 'Son iddia', tur: 'sira', masa: true, gizleBos: true, bos: 'Henüz iddia yok', ogeler: t ? [{ id: 't', e: `${t.a} tane ${SAYI[t.s]}`, g: { t: 'zar', d: t.s }, alt: `${t.a} tane` }] : [] },
         { ad: 'Zarların', tur: 'sira', el: true, bos: 'Zarın kalmadı', ogeler: d.zarlar[k].map((x, i) => ({ id: i, e: x === 1 ? 'Bir, joker' : String(x), g: { t: 'zar', d: x } })) },
       ],
       eylemler,

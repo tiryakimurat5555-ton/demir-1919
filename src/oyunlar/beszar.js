@@ -92,8 +92,8 @@ export default {
       durum: d.zar ? `Zarlar ${d.zar.join(', ')}` : `${toplam(d.tablo[k])} puanın var`,
       oyuncular: d.tablo.map((t) => `${toplam(t)} puan, ${t.filter((x) => x === null).length} boş kutu`),
       bolgeler: [
-        { ad: benim && d.zar && d.hak ? 'Zarlar, tutmak istediklerini seç' : 'Zarlar', tur: 'sira', masa: true, bos: 'Zar atılmadı', coklu: benim && !!d.zar && d.hak > 0, secAnahtar: d.hak, ogeler: (d.zar || []).map((x, i) => ({ id: i, e: String(x), g: { t: 'zar', d: x } })) },
-        { ad: `Tablon. Üst kutular ${ust(d.tablo[k])}, ödül için 63`, tur: 'liste', ogeler: KUTU.map((a, i) => ({ id: i, e: a, deger: d.tablo[k][i] !== null ? String(d.tablo[k][i]) : benim && d.zar ? `boş, ${kutuPuani(d.zar, i)} yazar` : 'boş', dolu: d.tablo[k][i] !== null, h: benim && d.zar && d.tablo[k][i] === null ? { k: 'yaz', i } : undefined })) },
+        { ad: benim && d.zar && d.hak ? 'Zarlar, tutmak istediklerini seç' : 'Zarlar', tur: 'sira', masa: true, gizleBos: true, bos: 'Zar atılmadı', coklu: benim && !!d.zar && d.hak > 0, secAnahtar: d.hak, ogeler: (d.zar || []).map((x, i) => ({ id: i, e: String(x), g: { t: 'zar', d: x } })) },
+        { ad: `Tablon. Üst kutular ${ust(d.tablo[k])}, ödül için 63`, tur: 'liste', izgara: true, ogeler: KUTU.map((a, i) => ({ id: i, e: a, deger: d.tablo[k][i] !== null ? String(d.tablo[k][i]) : benim && d.zar ? `boş, ${kutuPuani(d.zar, i)} yazar` : 'boş', dolu: d.tablo[k][i] !== null, h: benim && d.zar && d.tablo[k][i] === null ? { k: 'yaz', i } : undefined })) },
       ],
       eylemler,
     };
