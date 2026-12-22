@@ -51,7 +51,7 @@ function ProfilIci({ profil, istek, git, setProfil, bildir }) {
         </View>
       </View>
       <Tas stil={{ marginTop: ARA.l }} e="Simgeni değiştir" etiket={`Simgeni değiştir, şimdiki ${KISI_AD[profil.simge]}`} bas={() => setPanel(true)} />
-      <Bolum ad="Oyunların"><Yazi>{`${t.o} oyun oynadın, ${t.k} oyun kazandın.${profil.yarim ? ` Oyunlarının yüzde ${tamamlama(profil)} kadarını tamamladın.` : ''}`}</Yazi>
+      <Bolum ad="Oyunların"><Yazi>{`${t.o} oyun oynadın, ${t.k} oyun kazandın${t.o ? `, yüzde ${Math.round((t.k / t.o) * 100)}` : ''}.${profil.kupa ? ` ${profil.kupa} turnuva kupan var.` : ''}${profil.yarim ? ` Oyunlarının yüzde ${tamamlama(profil)} kadarını tamamladın.` : ''}`}</Yazi>
         {oy.map(([id, x], i) => <Satir key={id} simge={<OyunSimge o={oyunBul(id)} boy={36} />} e={oyunBul(id).ad} deger={`${x.o} oyun, ${x.k} galibiyet`} son={i === oy.length - 1} />)}
       </Bolum>
       <Panel acik={panel} ad="Simgeni seç" kapat={() => setPanel(false)}>

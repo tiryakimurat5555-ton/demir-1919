@@ -3,6 +3,7 @@ import renk from './renk'; import doksandokuz from './doksandokuz'; import scopa
 import okey from './okey'; import domino from './domino'; import tombala from './tombala';
 import tavla from './tavla'; import kizma from './kizma'; import yalanci from './yalanci'; import acgozlu from './acgozlu';
 import satranc from './satranc'; import dama from './dama'; import dorttas from './dorttas'; import amiral from './amiral';
+import mangala from './mangala'; import hafiza from './hafiza'; import tkm from './tkm';
 import kelime from './kelime'; import bilgi from './bilgi';
 
 // Yeni masa ekranındaki kategoriler ve içlerindeki sıra: [ad, oyunlar]
@@ -10,9 +11,9 @@ import kelime from './kelime'; import bilgi from './bilgi';
 export const OBEKLER = [
   ['İskambil', [pisti, batak, scopa, doksandokuz, blof, papaz]],
   ['Özel kartlar', [renk, binkm, barut]],
-  ['Taş', [okey, domino, tombala]],
+  ['Taş', [okey, mangala, domino, tombala]],
   ['Zar', [tavla, kizma, yalanci, acgozlu]],
-  ['Tahta ve zekâ', [satranc, dama, dorttas, amiral, bilgi, kelime]],
+  ['Tahta ve zekâ', [satranc, dama, dorttas, amiral, bilgi, kelime, hafiza, tkm]],
 ];
 export const OYUNLAR = OBEKLER.flatMap((o) => o[1]);
 const H = Object.fromEntries(OYUNLAR.map((o) => [o.id, o]));

@@ -11,7 +11,7 @@ function yeni(b) {
   b.yaz(`${d.no + 1}. soru, ${x[0]}. ${x[1]}`, 'zil');
 }
 export default {
-  id: 'bilgi', ad: 'Bilgi Yarışması', tur: 'zeka', enAz: 2, enCok: 8, sure: '10 dakika',
+  id: 'bilgi', ad: 'Bilgi Yarışması', tur: 'zeka', ipucuYok: true, enAz: 2, enCok: 8, sure: '10 dakika',
   ozet: 'Soruyu dinle, doğru şıkkı seç.',
   kurallar: [
     'Herkes aynı soruyu sırayla yanıtlar. Verilen yanıtlar herkes bitirene kadar gizli kalır.',
@@ -20,7 +20,7 @@ export default {
   ],
   ayarlar: [
     { id: 'soru', ad: 'Soru sayısı', v: '10', secenekler: [['5', '5 soru'], ['10', '10 soru'], ['20', '20 soru']] },
-    { id: 'konu', ad: 'Konu', v: 'hepsi', secenekler: [['hepsi', 'Karışık'], ['Coğrafya', 'Coğrafya'], ['Tarih', 'Tarih'], ['Bilim', 'Bilim'], ['Sanat', 'Sanat'], ['Spor', 'Spor'], ['Genel kültür', 'Genel kültür']] },
+    { id: 'konu', ad: 'Konu', v: 'hepsi', secenekler: [['hepsi', 'Karışık'], ['Coğrafya', 'Coğrafya'], ['Tarih', 'Tarih'], ['Bilim', 'Bilim'], ['Sanat', 'Sanat'], ['Spor', 'Spor'], ['Genel kültür', 'Genel kültür'], ['Erişilebilirlik', 'Erişilebilirlik']] },
   ],
   kur(b) {
     const h = SORULAR.map((_, i) => i).filter((i) => b.ayar.konu === 'hepsi' || SORULAR[i][0] === b.ayar.konu);

@@ -102,6 +102,10 @@ export function SayiKart({ d, c, en = 58 }) {
   const z = c > 4 ? r.kirmizi : c > 1 ? '#8A5A00' : r.murekkep;
   return <View style={kutu(r, en, en * 1.3)}><T renk={z} boy={en * (d > 99 ? 0.42 : 0.52)} stil={{ letterSpacing: -1 }}>{d}</T><View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', width: en * 0.74, gap: en * 0.05, marginTop: 2 }}>{Array.from({ length: c }, (_, i) => <View key={i} style={{ width: en * 0.11, height: en * 0.11, borderRadius: en, backgroundColor: z }} />)}</View></View>;
 }
+export function NumaraKart({ d, en = 58 }) {
+  const { r } = useTema();
+  return <View style={kutu(r, en, en * 1.1, { backgroundColor: '#6B2E66', borderBottomColor: r.ortuKoyu })}><T renk="#fff" boy={en * 0.46}>{d}</T></View>;
+}
 export function JokerKart({ en = 58 }) {
   const { r } = useTema();
   return <View style={kutu(r, en, en * 1.42)}><Svg width={en * 0.66} height={en * 0.6} viewBox="0 0 48 44"><Path d="M8 34 2 12l12 9L24 4l10 17 12-9-6 22Z" fill="#6B2E66" /><Rect x="8" y="36" width="32" height="6" rx="2" fill="#FFC145" /><Circle cx="3" cy="10" r="3" fill="#C2263C" /><Circle cx="24" cy="4" r="3.500" fill="#1E8A55" /><Circle cx="45" cy="10" r="3" fill="#1F57B8" /></Svg><T renk={r.murekkep} boy={en * 0.24}>Joker</T></View>;
@@ -115,6 +119,7 @@ const OZ_RENK = ['#A86F00', '#2B62C9', '#1E8A55', '#C2263C', '#6B2E66', '#6A5A66
 const OZ = {
   bina0: <Path d="M4 40V16l8 6 12-14 12 14 8-6v24Z" fill="#fff" />, bina1: <Path d="M8 42V22L24 6l16 16v20H28V30h-8v12Z" fill="#fff" />, bina2: <Path d="M6 20 10 8h28l4 12v4H6Zm4 8h28v14H10Z" fill="#fff" />, bina3: <Path d="M8 42V8h7v6h5V8h8v6h5V8h7v34Z" fill="#fff" />, bina4: <Path d="M24 3l6 14 15 1-11 10 3 15-13-8-13 8 3-15L3 18l15-1Z" fill="#fff" />,
   fici: <><Circle cx="21" cy="29" r="15" fill="#fff" /><Path d="M31 18l5-6c3-3 6-2 8 1" stroke="#fff" strokeWidth="4" fill="none" /></>, su: <><Path d="M16 30 38 6M32 30 10 6" stroke="#fff" strokeWidth="5" strokeLinecap="round" /><Circle cx="12" cy="36" r="6" fill="none" stroke="#fff" strokeWidth="4" /><Circle cx="36" cy="36" r="6" fill="none" stroke="#fff" strokeWidth="4" /></>, dur: <Path d="M16 4h16l12 12v16L32 44H16L4 32V16Z" fill="#fff" />,
+  tas: <Path d="M10 38 5 24 15 9l17-3 11 13-3 17-12 7Z" fill="#fff" />, kagit: <><Path d="M10 4h20l9 9v31H10Z" fill="#fff" /><Path d="M16 20h17M16 28h17M16 36h11" stroke="#2B62C9" strokeWidth="3" /></>,
   saldir: <Path d="M26 2 8 27h12l-4 19 22-27H25Z" fill="#fff" />, hedef: <><Circle cx="24" cy="24" r="17" fill="none" stroke="#fff" strokeWidth="5" /><Circle cx="24" cy="24" r="6" fill="#fff" /></>, atla: <Path d="M6 8l16 16L6 40Zm20 0 16 16-16 16Z" fill="#fff" />, ters: <Path d="M14 6 4 17h8v18h6V17h8Zm20 36 10-11h-8V13h-6v18h-8Z" fill="#fff" />,
   rica: <Path d="M24 42C8 30 4 24 4 16 4 6 18 4 24 14 30 4 44 6 44 16c0 8-4 14-20 26Z" fill="#fff" />, karis: <Path d="M4 14h10l20 20h10M4 34h10l20-20h10" stroke="#fff" strokeWidth="6" fill="none" />, gor: <><Path d="M2 24c10-18 34-18 44 0-10 18-34 18-44 0Z" fill="#fff" /><Circle cx="24" cy="24" r="7" fill="#26101F" /></>, alttan: <Path d="M10 6h28v20H10Zm14 24v10M16 34l8 10 8-10" fill="#fff" stroke="#fff" strokeWidth="4" />,
 };
@@ -182,6 +187,8 @@ export function DamaTas({ v, boy }) {
 export function Gorsel({ g, en, don }) {
   if (!g) return null;
   if (g.t === 'kart') return <Kart g={g} en={en} />;
+  if (g.t === 'resim') return <KisiSimge n={g.n} boy={en} />;
+  if (g.t === 'numara') return <NumaraKart d={g.d} en={en} />;
   if (g.t === 'joker') return <JokerKart en={en} />;
   if (g.t === 'renk') return <RenkKart g={g} en={en} />;
   if (g.t === 'okey') return <OkeyTas g={g} en={en && en * 0.76} />;
@@ -238,6 +245,9 @@ const CIZ = {
   tren: <><Path d="M10 34h42v34H10Z M52 22h34v46H52Z" fill={K} stroke={M} strokeWidth="4" /><Rect x="60" y="30" width="18" height="14" fill="#fff" stroke={M} strokeWidth="3" /><Path d="M18 34V18h12v16" fill={M} />{[22, 42, 66, 80].map((x) => <Circle key={x} cx={x} cy="74" r="10" fill="#fff" stroke={M} strokeWidth="4" />)}</>,
   kutu: <>{[1, 2, 3].map((n, i) => <G key={n}><Rect x={8 + i * 29} y={i === 1 ? 34 : 12} width="26" height="38" rx="4" fill={i === 1 ? '#6B2E66' : '#fff'} stroke={M} strokeWidth="3.500" />{yz(21 + i * 29, i === 1 ? 62 : 40, 26, n, i === 1 ? '#fff' : M)}</G>)}<Rect x="4" y="76" width="92" height="9" rx="4" fill="#8B5A2B" /></>,
   reversi: <><Rect x="8" y="8" width="84" height="84" rx="4" fill="#1E8A55" stroke={M} strokeWidth="4" /><Path d="M50 8v84M8 50h84" stroke={M} strokeWidth="3" />{[[29, 29, M], [71, 29, '#fff'], [29, 71, '#fff'], [71, 71, M]].map(([x, y, f]) => <Circle key={`${x}${y}`} cx={x} cy={y} r="15" fill={f} stroke={M} strokeWidth="3" />)}</>,
+  mangala: <><Rect x="6" y="28" width="88" height="46" rx="12" fill="#8B5A2B" stroke={M} strokeWidth="4" />{[0, 1, 2].map((x) => [0, 1].map((y) => <Circle key={`${x}${y}`} cx={30 + x * 20} cy={41 + y * 20} r="8" fill="#5A3516" />))}{[[28, 39], [33, 43], [50, 61], [68, 40], [73, 42], [70, 60]].map(([x, y]) => <Circle key={x + y} cx={x} cy={y} r="3.500" fill="#FFC145" />)}</>,
+  hafiza: <>{[0, 1].map((y) => [0, 1].map((x) => <Rect key={`${x}${y}`} x={14 + x * 38} y={10 + y * 42} width="33" height="37" rx="5" fill={x === y ? '#FFC145' : '#6B2E66'} stroke={M} strokeWidth="4" />))}<Circle cx="30.500" cy="28.500" r="8" fill={K} /><Circle cx="68.500" cy="70.500" r="8" fill={K} /></>,
+  tkm: <><Circle cx="26" cy="30" r="18" fill="#6A5A66" stroke={M} strokeWidth="4" /><Path d="M58 10h28v36H58Z" fill="#fff" stroke={M} strokeWidth="4" /><Path d="M64 22h16M64 32h16" stroke="#2B62C9" strokeWidth="4" /><Path d="M38 88 62 52M62 88 38 52" stroke={K} strokeWidth="6" strokeLinecap="round" /></>,
   kelime: <>{['K', '', 'L'].map((h, i) => <G key={i}><Rect x={8 + i * 29} y="24" width="26" height="34" rx="4" fill="#fff" stroke={M} strokeWidth="3.500" />{h ? yz(21 + i * 29, 50, 24, h) : null}</G>)}<Path d="M20 78h60" stroke={K} strokeWidth="6" strokeLinecap="round" strokeDasharray="14 10" /></>,
   bilgi: <><Circle cx="50" cy="50" r="40" fill="none" stroke={M} strokeWidth="7" />{yz(50, 72, 62, '?', K)}</>,
 };

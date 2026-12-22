@@ -134,6 +134,29 @@ export function hamleYap(m, k, h) {
   return '';
 }
 
+// Hamlenin ekrandaki adı: "At g1, f3", "Kupa 5", "Seçilenleri ayır: 1, 1"
+export function hamleAdi(g, h) {
+  const kap = Object.keys(h).filter((x) => x !== 'sec').reduce((a, x) => ({ ...a, [x]: h[x] }), {});
+  const bul = (l) => { for (const o of l || []) { if (o.h && !o.girdi && (ayni(o.h, h) || (!o.secimli && ayni(o.h, h)))) return o.kisa || o.harf || o.e; if (o.secenek) { const y = bul(o.secenek); if (y) return y.startsWith(o.e) ? y : `${o.e}: ${y}`; } } return null; };
+  for (const b of g.bolgeler) {
+    const git = (b.gidis || []).find((x) => (x.h && ayni(x.h, h)) || (x.secenek || []).some((q) => ayni(q.h, h)));
+    if (git) { const k = (b.hucreler || []).find((x) => x.id === git.a); return `${k ? k.kisa : git.a === 25 ? 'Kırık pul' : `${git.a}. hane`}, ${git.e}`; }
+    const y = bul(b.ogeler) || bul(b.hucreler) || bul(b.sutunlar) || bul(b.benim);
+    if (y) return y;
+  }
+  for (const x of g.eylemler || []) {
+    if (x.girdi && h[x.alan] !== undefined) return `${x.e}: ${h[x.alan]}`;
+    if (x.secimli && h.sec && ayni(x.h, kap)) { const b = g.bolgeler.find((q) => q.coklu); const ad = h.sec.map((i) => (b.ogeler.find((q) => q.id === i) || {}).e); return `${x.e}: ${ad.length ? ad.join(', ') : 'hiçbiri'}`; }
+  }
+  return bul(g.eylemler);
+}
+
+// Zor bilgisayarın bu koltukta oynayacağı hamle; masaya dokunmaz
+export function ipucu(m, k) {
+  const c = JSON.parse(JSON.stringify(m)), o = oyunBul(m.oyun), b = baglam(c);
+  return hamleAdi(o.gorunum(baglam(m), k), o.bot(b, k, 2));
+}
+
 export function botHamlesi(m) {
   const k = m.d.sira;
   const o = oyunBul(m.oyun);

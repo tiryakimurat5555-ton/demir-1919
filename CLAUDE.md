@@ -24,9 +24,9 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 
 ## Yapı
 - src/cekirdek/masa.js: oyun modülü sözleşmesi (dosya başında), olaylar (b.yap → "Defne attı" / "attın"), hamle denetimi, kişiye özel görünüm.
-- src/oyunlar/*.js: 22 oyun; her biri kur, hamleler, dogrula?, serbest?, oyna, bot(0 kolay 1 orta 2 zor), gorunum. index.js listeler.
+- src/oyunlar/*.js: 25 oyun; her biri kur, hamleler, dogrula?, serbest?, oyna, bot(0 kolay 1 orta 2 zor), gorunum. index.js listeler.
   gorunum → {durum, oyuncular[], bolgeler[], eylemler[], bilgi, duzen}. Bölge türleri src/arayuz/bolgeler.js'te:
-  sira (coklu, grup, istaka, masa, el, kolon, buyuk, tekOge), siralar (satirlar), tahta dogrudan (tek adımlık hamle listesi), liste, tahta (gidis: kaynak → hedef), tavla, dort, zincir, perler, tombala, yol, kizma, emlak, kelime, harfler, soru.
+  sira (coklu, grup, istaka, masa, el, kolon, buyuk, tekOge), siralar (satirlar), tahta dogrudan (tek adımlık hamle listesi), mangala (benim, rakip, hz), liste, tahta (gidis: kaynak → hedef), tavla, dort, zincir, perler, tombala, yol, kizma, emlak, kelime, harfler, soru.
 - src/cekirdek/sunucu.js: SunucuCekirdegi (hesap, lobi, masa, sohbet, arkadaş, engel, şikâyet, davet, seviye). Telefonda src/sunucu/yerel.js
   sarar; internet için src/sunucu/uzak.js + ayar.js SUNUCU_ADRESI. Ayrıntı belgeler/PROTOKOL.md.
 - src/ekran: Giris, Ana (ana menü; YeniMasa, Kurulu, Kayitli), Kisiler (Arkadaslar, Profil), OyunSayfasi (Kurallar, Secenekler), Masa (Bekleme, Oynanis, Sohbet), Ayarlar. App.js: ekran yığını, bildirimler.
@@ -55,6 +55,8 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - 3.1 (22 Aralık, Murat: "Galaktik sunucusunu ortak kullanabiliriz ama şimdilik kalsın. Uygulamayı iyice oturtalım… baştan incele"): kısa anlatım (kisa, sus, banaGore), masada hazır rakip ve
   "Kaç kişi oynasın", bilgisayar gücü masadakilere de işler, Bin Mil tek dokunuş, Farkle seçim puanı, tahta koordinatları, puansız oyunlarda sonuç sözü (notlar), Bilgi ve Kelime en az 2 kişi.
   Sunucu ileride Galaktik İmparatorluk'un sunucusuyla ortak olabilir; Murat isteyince.
+- 4.0 (22 Aralık, Murat: "Uygulamayı her açıdan geliştir genişlet"): Mangala, Hafıza, Taş Kâğıt Makas; İpucu (masa.js ipucu, hamleAdi), Hamleni geri al (oyunda `geriAl: true`),
+  günün oyunu, turnuva (Oyun salonu içinde), kutlama.js, lacivert ve orman renkleri, 284 soru, 550 kelime. Oyun bayrakları: `geriAl`, `ipucuYok`; öğede `sade` → "Oynanmaz" denmez.
 
 ## Yayın
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,

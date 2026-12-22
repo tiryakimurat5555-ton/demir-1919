@@ -57,7 +57,7 @@ function ara(t, r, der, a, b, say) {
 }
 const hm = (h) => ({ k: 'oyna', y: h.yol, al: h.al });
 export default {
-  id: 'dama', ad: 'Dama', tur: 'tahta', enAz: 2, enCok: 2, sure: '15 dakika',
+  id: 'dama', ad: 'Dama', tur: 'tahta', geriAl: true, enAz: 2, enCok: 2, sure: '15 dakika',
   ozet: 'Türk daması: düz ilerle, almak zorundasın.',
   kurallar: [
     'Türk daması 64 karenin hepsinde, on altışar taşla oynanır. Sütunlar a’dan h’ye, satırlar 1’den 8’e adlandırılır.',

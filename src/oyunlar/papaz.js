@@ -11,7 +11,7 @@ function ciftAt(el) {
 }
 const sonrakiDolu = (b, k) => { let x = b.sonraki(k); while (!b.d.eller[x].length && x !== k) x = b.sonraki(x); return x; };
 export default {
-  id: 'papaz', ad: 'Papaz Kaçtı', tur: 'kart', enAz: 2, enCok: 6, sure: '5 dakika',
+  id: 'papaz', ad: 'Papaz Kaçtı', tur: 'kart', ipucuYok: true, enAz: 2, enCok: 6, sure: '5 dakika',
   ozet: 'Çiftlerini at, papaz elinde kalmasın.',
   kurallar: [
     'Destede tek bir papaz bırakılır ve bütün kartlar dağıtılır. Elindeki aynı değerde çiftler kendiliğinden atılır.',

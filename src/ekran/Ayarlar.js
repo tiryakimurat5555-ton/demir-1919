@@ -7,7 +7,7 @@ import { cal } from '../ses/ses';
 import { soyle, sus } from '../ses/anlatici';
 import { cevrimici } from '../sunucu';
 
-export const SURUM = '3.1';
+export const SURUM = '4.0';
 function OyunAyarlari() {
   const a = useAyar();
   return (
@@ -17,7 +17,7 @@ function OyunAyarlari() {
       <SecimSatiri ad="Anlatım" v={a.anlatim} secenekler={[['oto', Platform.OS === 'ios' ? 'VoiceOver ile' : 'TalkBack ile'], ['kendi', 'Uygulamanın sesi'], ['kapali', 'Kapalı']]} sec={(anlatim) => { sus(); ayarYaz({ anlatim }); setTimeout(() => soyle('Oyun olayları böyle okunacak'), 400); }} />
       {a.anlatim === 'kendi' ? <SecimSatiri ad="Konuşma hızı" v={a.konusma} secenekler={[[0.8, 'Yavaş'], [1, 'Normal'], [1.25, 'Hızlı'], [1.6, 'Çok hızlı']]} sec={(konusma) => { ayarYaz({ konusma }); soyle('Konuşma hızı böyle olacak', { kes: true }); }} /> : null}
       <SecimSatiri ad="Yazı boyu" v={a.yazi} secenekler={[[1, 'Normal'], [1.18, 'Büyük'], [1.36, 'Çok büyük']]} sec={(yazi) => ayarYaz({ yazi })} />
-      <SecimSatiri ad="Görünüm" v={a.tema} secenekler={[['murdum', 'Mürdüm'], ['karsit', 'Yüksek karşıtlık']]} sec={(tema) => ayarYaz({ tema })} />
+      <SecimSatiri ad="Görünüm" v={a.tema} secenekler={[['murdum', 'Mürdüm'], ['lacivert', 'Lacivert'], ['orman', 'Orman yeşili'], ['karsit', 'Yüksek karşıtlık']]} sec={(tema) => ayarYaz({ tema })} />
     </>
   );
 }

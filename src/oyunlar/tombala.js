@@ -27,7 +27,7 @@ function kartYap(b) {
 const ODUL = ['birinci çinko', 'ikinci çinko', 'tombala'];
 const PUAN = [1, 2, 5];
 export default {
-  id: 'tombala', ad: 'Tombala', tur: 'tas', enAz: 2, enCok: 8, sure: '5 dakika',
+  id: 'tombala', ad: 'Tombala', tur: 'tas', ipucuYok: true, enAz: 2, enCok: 8, sure: '5 dakika',
   ozet: 'Torbadan taş çek, kartını ilk sen doldur.',
   kurallar: [
     'Herkesin kartında 1 ile 90 arasından on beş sayı vardır; her satırda beş sayı bulunur.',

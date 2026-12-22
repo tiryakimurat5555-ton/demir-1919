@@ -104,7 +104,7 @@ function ara(o, der, a, b, say) {
 const imza = (o) => o.t.join('') + o.renk + o.rok.join('') + o.ep;
 const renkAd = (v) => (v > 0 ? 'beyaz' : 'siyah');
 export default {
-  id: 'satranc', ad: 'Satranç', tur: 'tahta', enAz: 2, enCok: 2, sure: '20 dakika',
+  id: 'satranc', ad: 'Satranç', tur: 'tahta', geriAl: true, enAz: 2, enCok: 2, sure: '20 dakika',
   ozet: 'Rakip şahı mat et.',
   kurallar: [
     'Sütunlar a’dan h’ye, satırlar 1’den 8’e adlandırılır. Önce taşını, sonra gideceği kareyi seçersin; seçtiğin taşın gidebileceği kareler ayrıca liste olarak verilir.',

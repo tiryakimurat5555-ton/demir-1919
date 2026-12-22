@@ -14,6 +14,7 @@ import { cal } from '../ses/ses';
 
 const IKON = {
   yeni: (c) => <><Rect x="3" y="3" width="18" height="18" rx="4" fill="none" stroke={c} strokeWidth="2.400" /><Path d="M12 7.500v9M7.500 12h9" stroke={c} strokeWidth="2.800" strokeLinecap="round" /></>,
+  gun: (c) => <><Circle cx="12" cy="12" r="5" fill={c} /><Path d="M12 1v3M12 20v3M1 12h3M20 12h3M4.200 4.200l2.100 2.100M17.700 17.700l2.100 2.100M4.200 19.800l2.100-2.100M17.700 6.300l2.100-2.100" stroke={c} strokeWidth="2.400" strokeLinecap="round" /></>,
   kurulu: (c) => <Path d="M2 9h20M5 9v11M19 9v11M8 9l1-5h6l1 5" fill="none" stroke={c} strokeWidth="2.600" strokeLinecap="round" />,
   kayitli: (c) => <Path d="M6 3h12v18l-6-5-6 5Z" fill="none" stroke={c} strokeWidth="2.600" strokeLinejoin="round" />,
   arkadas: (c) => <><Circle cx="8" cy="8" r="4" fill={c} /><Path d="M1 21c0-6 3-8 7-8s7 2 7 8Z" fill={c} /><Circle cx="17" cy="9" r="3" fill="none" stroke={c} strokeWidth="2.200" /><Path d="M17 14c4 0 6 2 6 6" fill="none" stroke={c} strokeWidth="2.200" /></>,
@@ -26,11 +27,15 @@ export default function Ana({ masa, git, istek, tik, hataSoyle, bildir }) {
   const a = useAyar();
   const kenar = useSafeAreaInsets();
   const ref = useRef(null);
-  const [say, setSay] = useState({ kurulu: 0, kayitli: 0, kisi: 0, yeni: 0 });
+  const [say, setSay] = useState({ kurulu: 0, kayitli: 0, kisi: 0, yeni: 0, gun: null });
   useEffect(() => { odakla(ref); }, []);
-  useEffect(() => { Promise.all([istek('masalar'), istek('kayitlar'), istek('oyuncular'), istek('mesajlar')]).then(([a, b, c, d]) => setSay({ kisi: c.tamam ? c.veri.length : 0, yeni: d.tamam ? d.veri.reduce((t, x) => t + x.yeni, 0) : 0, kurulu: a.tamam ? a.veri.filter((m) => !masa || m.id !== masa.id).length : 0, kayitli: b.tamam ? b.veri.length : 0 })); }, [tik, masa && masa.id]);
+  useEffect(() => { Promise.all([istek('masalar'), istek('kayitlar'), istek('oyuncular'), istek('mesajlar'), istek('gunluk')]).then(([a, b, c, d, e]) => setSay({ gun: e.tamam ? e.veri : null, kisi: c.tamam ? c.veri.length : 0, yeni: d.tamam ? d.veri.reduce((t, x) => t + x.yeni, 0) : 0, kurulu: a.tamam ? a.veri.filter((m) => !masa || m.id !== masa.id).length : 0, kayitli: b.tamam ? b.veri.length : 0 })); }, [tik, masa && masa.id]);
   // Rotorda son oynanan oyunlar: ana ekrandan çıkmadan masa kurulur
   const hizliKur = masa ? null : a.sonOyunlar.filter(oyunBul).map((id) => ({ e: `${oyunBul(id).ad} masası kur`, bas: async () => { const y = await istek('masaKur', masaIstegi(a, oyunBul(id), cevrimici)); if (!y.tamam) return hataSoyle(y.hata); git('masa'); } }));
+  const gunBas = async () => {
+    if (masa && !masa.izleyici) return hataSoyle(`Önce ${oyunBul(masa.oyun).ad} masanı bitir, kaydet ya da ondan ayrıl.`);
+    const y = await istek('masaKur', masaIstegi(a, oyunBul(say.gun.oyun), cevrimici)); if (!y.tamam) return hataSoyle(y.hata); git('masa');
+  };
   const kaydet = async () => { const y = await istek('masaKaydet'); if (!y.tamam) return hataSoyle(y.hata); bildir('Masa kaydedildi'); };
   const Dugme = ({ ikon, e, ek, bas, ana, eylemler }) => <Tas eylemler={eylemler} tur={ana ? 'ana' : 'koyu'} orta={false} e={e} alt={ek} etiket={ek ? `${e}, ${ek}` : e} bas={bas} simge={<View {...GIZLI} style={{ width: 34, alignItems: 'center' }}><Svg width="28" height="28" viewBox="0 0 24 24">{IKON[ikon](ana ? r.murekkep : r.fildisi)}</Svg></View>} />;
   return (
@@ -42,6 +47,7 @@ export default function Ana({ masa, git, istek, tik, hataSoyle, bildir }) {
       <View style={{ gap: ARA.m }}>
         {masa ? <Tas tur="ana" orta={false} e={`${oyunBul(masa.oyun).ad} ${masa.izleyici ? 'izlemeye' : 'masana'} dön`} alt={durumAdi(masa.durum)} etiket={`${oyunBul(masa.oyun).ad} ${masa.izleyici ? 'izlemeye' : 'masana'} dön, ${durumAdi(masa.durum)}`} simge={<View {...GIZLI}><OyunSimge o={oyunBul(masa.oyun)} boy={34} /></View>} bas={() => git('masa')} eylemler={masa.kurucu && masa.durum !== 'bitti' ? [{ e: masa.durum === 'oynaniyor' ? 'Kaydet ve kapat' : 'Masayı kaydet', bas: kaydet }] : null} /> : null}
         <Dugme ana={!masa} ikon="yeni" e="Yeni masa kur" eylemler={hizliKur} bas={() => git('yeniMasa')} />
+        {say.gun && oyunBul(say.gun.oyun) ? <Dugme ikon="gun" e={`Günün oyunu: ${oyunBul(say.gun.oyun).ad}`} ek={(say.gun.tamam ? 'bugün kazandın' : 'kazanırsan 50 puan') + (say.gun.seri > 1 ? `, ${say.gun.seri} gün üst üste` : '')} bas={gunBas} /> : null}
         <Dugme ikon="kurulu" e="Kurulu masalar" ek={say.kurulu ? `${say.kurulu} masa` : 'masa yok'} bas={() => git('kurulu')} />
         <Dugme ikon="kayitli" e="Kayıtlı masalar" ek={say.kayitli ? `${say.kayitli} masa` : 'kayıt yok'} bas={() => git('kayitli')} />
         <Dugme ikon="arkadas" e="Oyun salonu" ek={!cevrimici ? null : say.yeni ? `${say.yeni} yeni mesaj` : `${say.kisi} kişi çevrimiçi`} bas={() => git('salon')} />

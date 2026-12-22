@@ -14,7 +14,7 @@ function ara(t, r, der, a, b) {
 }
 const yer = (i) => `${(i % S) + 1}. sütun ${R - Math.floor(i / S)}. sıra`;
 export default {
-  id: 'dorttas', ad: 'Connect 4', tur: 'tahta', enAz: 2, enCok: 2, sure: '5 dakika',
+  id: 'dorttas', ad: 'Connect 4', tur: 'tahta', geriAl: true, enAz: 2, enCok: 2, sure: '5 dakika',
   ozet: 'Taşlarını düşür, dördünü yan yana getir.',
   kurallar: [
     'Yedi sütunlu, altı sıralı dik bir tahtada oynanır. Bir sütun seçersin, taşın en alttaki boş yere düşer.',
@@ -50,7 +50,7 @@ export default {
       kisa: '',
       durum: d.son >= 0 ? `Son taş ${yer(d.son)}` : 'Tahta boş',
       oyuncular: [0, 1].map((x) => (+b.ayar.oyun > 1 ? `aldığı ${d.sayi[x]} oyun, ` : '') + `${d.t.filter((v) => v === (x ? -1 : 1)).length} taş`),
-      bolgeler: [{ ad: 'Sütunlar', tur: 'dort', t: d.t.map((v) => v * r), kazanan: kazanan(d.t), sutunlar: Array.from({ length: S }, (_, c) => { const l = sutun(c); return { e: `${c + 1}. sütun, ${l.length === R ? 'dolu, ' : ''}${l.length ? 'alttan üste ' + l.join(', ') : 'boş'}`, h: benim && l.length < R ? { k: 'at', c } : undefined }; }) }],
+      bolgeler: [{ ad: 'Sütunlar', tur: 'dort', t: d.t.map((v) => v * r), kazanan: kazanan(d.t), sutunlar: Array.from({ length: S }, (_, c) => { const l = sutun(c); return { kisa: `${c + 1}. sütun`, e: `${c + 1}. sütun, ${l.length === R ? 'dolu, ' : ''}${l.length ? 'alttan üste ' + l.join(', ') : 'boş'}`, h: benim && l.length < R ? { k: 'at', c } : undefined }; }) }],
     };
   },
 };

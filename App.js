@@ -16,7 +16,7 @@ import { soyle } from './src/ses/anlatici';
 import Giris from './src/ekran/Giris';
 import Ana, { Kayitli, Kurulu, YeniMasa } from './src/ekran/Ana';
 import { Arkadaslar, Profil } from './src/ekran/Kisiler';
-import { Mesajlar, Oyuncu, Oyuncular, Salon, SalonSohbet, Siralama, Yazisma } from './src/ekran/Salon';
+import { Mesajlar, Oyuncu, Oyuncular, Salon, SalonSohbet, Siralama, Turnuva, Yazisma } from './src/ekran/Salon';
 import Masa from './src/ekran/Masa';
 import Ayarlar from './src/ekran/Ayarlar';
 
@@ -42,14 +42,14 @@ function Uygulama() {
     soyle(m);
   }, []);
   const hataSoyle = useCallback((m) => { cal('hata'); bildir(m, true); }, []);
-  const git = useCallback((e, p = {}) => setYigin((y) => (e === 'masa' ? [{ e: 'ana' }, ...y.filter((x) => x.e === 'yeniMasa'), { e: 'masa' }] : [...y, { e, p }])), []);
+  const git = useCallback((e, p = {}) => setYigin((y) => (e === 'masa' ? [{ e: 'ana' }, ...y.filter((x) => x.e === 'yeniMasa' || x.e === 'turnuva'), { e: 'masa' }] : [...y, { e, p }])), []);
   const geri = useCallback(() => setYigin((y) => (y.length > 1 ? y.slice(0, -1) : y)), []);
   const ana = useCallback(() => setYigin([{ e: 'ana' }]), []);
   const cikildi = useCallback((m) => { ayarYaz({ belirtec: null }); setProfil(null); setMasa(null); ana(); if (m) bildir(m); }, []);
   const masaCek = useCallback(async () => { const y = await istek('masam'); if (y.tamam) setMasa(y.veri); }, []);
   const istekli = useCallback(async (ad, veri) => {
     const y = await istek(ad, veri);
-    if (y.tamam && ['masaKur', 'katil', 'kayitAc', 'izle'].includes(ad)) setMasa(y.veri);
+    if (y.tamam && ['masaKur', 'katil', 'kayitAc', 'izle', 'turnuvaMac'].includes(ad)) setMasa(y.veri);
     if (y.tamam && (ad === 'ayril' || ad === 'izleBirak' || (ad === 'masaKaydet' && y.veri.suruyor))) setMasa(null);
     return y;
   }, []);
@@ -88,7 +88,7 @@ function Uygulama() {
 
   const ust = yigin[yigin.length - 1];
   const p = { istek: istekli, git, geri, ana, hataSoyle, bildir, profil, setProfil, masa, tik, ...ust.p };
-  const E = { ana: Ana, yeniMasa: YeniMasa, kurulu: Kurulu, kayitli: Kayitli, arkadaslar: Arkadaslar, profil: Profil, masa: Masa, ayarlar: Ayarlar, salon: Salon, salonSohbet: SalonSohbet, oyuncular: Oyuncular, mesajlar: Mesajlar, yazisma: Yazisma, oyuncu: Oyuncu, siralama: Siralama }[ust.e];
+  const E = { ana: Ana, yeniMasa: YeniMasa, kurulu: Kurulu, kayitli: Kayitli, arkadaslar: Arkadaslar, profil: Profil, masa: Masa, ayarlar: Ayarlar, salon: Salon, salonSohbet: SalonSohbet, oyuncular: Oyuncular, mesajlar: Mesajlar, yazisma: Yazisma, oyuncu: Oyuncu, siralama: Siralama, turnuva: Turnuva }[ust.e];
   return (
     <>
       <E key={`${yigin.length}${ust.e}${(ust.p && (ust.p.id || ust.p.ad)) || ''}`} {...p} cikildi={() => cikildi('Çıkış yapıldı')} />

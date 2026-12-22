@@ -26,7 +26,7 @@ function oyna(o, n, ayar, tohum, kay) {
         if (m.durum === 'oynaniyor' && m.d.sira === k && s % 21 === 0) {
           const h = [];
           const gez = (a) => { if (!a) return; if (a.h && !a.secimli && !a.girdi) h.push(a.h); (a.secenek || []).forEach(gez); };
-          g.g.bolgeler.forEach((b) => ['ogeler', 'hucreler', 'gidis', 'sutunlar', 'satirlar', 'dogrudan'].forEach((q) => (b[q] || []).forEach(gez)));
+          g.g.bolgeler.forEach((b) => ['ogeler', 'hucreler', 'gidis', 'sutunlar', 'satirlar', 'dogrudan', 'benim'].forEach((q) => (b[q] || []).forEach(gez)));
           (g.g.eylemler || []).forEach(gez);
           if (!h.length && !(g.g.eylemler || []).some((e) => e.secimli)) throw new Error(`${o.id}: oyuncunun yapacak hamlesi yok: ${g.g.durum}`);
           for (const x of h.slice(0, 8)) { const kop = JSON.parse(JSON.stringify(m)); const e = hamleYap(kop, k, x); if (e) throw new Error(`${o.id} ekrandaki hamle reddedildi ${JSON.stringify(x)}: ${e}`); }

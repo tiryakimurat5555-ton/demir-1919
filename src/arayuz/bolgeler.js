@@ -18,7 +18,7 @@ const yollar = (o, yap, sor) => (o.h && o.yan ? o.yan.map((s) => ({ e: s.e, bas:
 
 // Bölgenin tek cümlelik okunuşu ("Yer: Karo 4, Maça As")
 export function bolgeOku(b) {
-  const l = b.tekOge ? [b.tekOge] : b.satirlar ? b.satirlar.map((x) => x.e) : b.perler ? b.perler.map((x) => x.e) : b.tur === 'tahta' && b.stil !== 'deniz' ? ['senin', 'rakip'].map((k) => { const t = b.hucreler.filter((h) => h.p && h.e.toLocaleLowerCase('tr').includes(k)).map((h) => h.e.split(', ').filter((x) => x.toLocaleLowerCase('tr') !== k).join(' ')); return t.length ? `${k === 'senin' ? 'Senin' : 'Rakibin'}: ${t.join(', ')}` : ''; }) : b.tur === 'tavla' ? b.noktalar.filter((h) => h.adet).map((h) => h.e) : b.tur === 'dort' ? b.sutunlar.map((h) => h.e) : b.tur === 'tahta' || b.tur === 'harfler' || b.kapali ? [] : b.ogeler ? b.ogeler.map((x) => [x.e, x.deger].filter(Boolean).join(' ')) : b.e ? [b.e] : [];
+  const l = b.tekOge ? [b.tekOge] : b.satirlar ? b.satirlar.map((x) => x.e) : b.perler ? b.perler.map((x) => x.e) : b.tur === 'tahta' && b.stil !== 'deniz' ? ['senin', 'rakip'].map((k) => { const t = b.hucreler.filter((h) => h.p && h.e.toLocaleLowerCase('tr').includes(k)).map((h) => h.e.split(', ').filter((x) => x.toLocaleLowerCase('tr') !== k).join(' ')); return t.length ? `${k === 'senin' ? 'Senin' : 'Rakibin'}: ${t.join(', ')}` : ''; }) : b.tur === 'tavla' ? b.noktalar.filter((h) => h.adet).map((h) => h.e) : b.tur === 'mangala' ? [...b.benim.map((x) => x.e), ...b.rakip.map((x) => `Rakibin ${x.e.replace("kuyu,", "kuyusu,")}`)] : b.tur === 'dort' ? b.sutunlar.map((h) => h.e) : b.tur === 'tahta' || b.tur === 'harfler' || b.kapali ? [] : b.ogeler ? b.ogeler.map((x) => [x.e, x.deger].filter(Boolean).join(' ')) : b.e ? [b.e] : [];
   const m = l.filter(Boolean).join(b.tur && b.tur !== 'sira' ? '. ' : ', ') || (b.ogeler && !b.kapali && !b.gizleBos ? b.bos || '' : '');
   return m ? `${b.ad ? b.ad + ': ' : ''}${m}.` : '';
 }
@@ -26,7 +26,7 @@ export function bolgeOku(b) {
 function Oge({ o, en, secili, coklu, yap, sec, sor, don, ek }) {
   const { r } = useTema();
   const basilir = coklu || o.h || o.secenek;
-  const etiket = [secili && 'Seçili', o.pasif && !coklu && 'Oynanmaz', o.e, o.not].filter(Boolean).join(', ');
+  const etiket = [secili && 'Seçili', o.pasif && !coklu && !o.sade && 'Oynanmaz', o.e, o.not].filter(Boolean).join(', ');
   const ic = (
     <View {...GIZLI} style={{ alignItems: 'center', opacity: o.pasif && !coklu ? 0.45 : 1, transform: [{ translateY: secili ? -8 : 0 }] }}>
       <View style={{ borderRadius: 12, borderWidth: 3, borderColor: secili ? r.cini : 'transparent' }}><Gorsel g={o.g} en={en} don={don} /></View>
@@ -52,7 +52,7 @@ function Sira({ b, secim, setSecim, ...p }) {
   const alan = Math.min(width, 700) - ARA.l * 2 - (b.masa || b.istaka ? 24 : 0);
   const okuyucu = useOkuyucu();
   const sigdir = (kac, bosluk) => Math.floor((alan + bosluk) / kac) - bosluk - 7;
-  const en = b.kolon ? Math.min(66, sigdir(b.kolon, 6)) : b.buyuk ? Math.min(84, sigdir(4, 6)) : b.masa ? Math.min(okey ? 54 : n && b.ogeler[0].g && b.ogeler[0].g.t === 'zar' ? 56 : 72, sigdir(Math.max(4, n), 8)) : okey ? Math.min(74, sigdir(b.istaka && !b.el ? 7.6 : 8, 4) / 0.76) : Math.min(74, sigdir(n > 18 ? 8 : n > 12 ? 7 : 6, 4));
+  const en = b.kolon ? Math.min(b.kolon > 4 ? 54 : 66, sigdir(b.kolon, 6)) : b.buyuk ? Math.min(84, sigdir(4, 6)) : b.masa ? Math.min(okey ? 54 : n && b.ogeler[0].g && b.ogeler[0].g.t === 'zar' ? 56 : 72, sigdir(Math.max(4, n), 8)) : okey ? Math.min(74, sigdir(b.istaka && !b.el ? 7.6 : 8, 4) / 0.76) : Math.min(74, sigdir(n > 18 ? 8 : n > 12 ? 7 : 6, 4));
   const ic = b.ogeler.map((o, i) => {
     const y = o.yigin ? <View style={{ paddingRight: o.yigin * 4 }}><Oge o={o} en={en} yap={p.yap} sor={p.sor} ek={p.ek} /></View> : <Oge o={o} en={en} ek={p.ek} secili={secim && secim.includes(o.id)} coklu={b.coklu} yap={p.yap} sor={p.sor} sec={setSecim} don={o.g && o.g.t === 'zar' ? p.hamleNo : undefined} />;
     // Anahtar sıraya bağlı: kart gidince ekran okuyucunun odağı aynı sırada kalır
@@ -290,6 +290,29 @@ function Siralar({ b, yap }) {
   );
 }
 
+// Mangala: üstte rakibin kuyuları (sağdan sola), altta seninkiler; yanlarda hazineler
+function Mangala({ b, yap }) {
+  const { r } = useTema();
+  const { width } = useWindowDimensions();
+  const en = Math.floor((Math.min(width, 620) - ARA.l * 2 - 24) / 8);
+  const taslar = (n) => <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', width: en * 0.7, gap: 1 }}>{Array.from({ length: Math.min(n, 9) }, (_, i) => <View key={i} style={{ width: en * 0.18, height: en * 0.18, borderRadius: en, backgroundColor: '#FFC145' }} />)}</View>;
+  const kuyu = (x, benim) => {
+    const ic = <View {...GIZLI} style={{ alignItems: 'center', justifyContent: 'space-between', width: en - 4, height: en * 2.1, borderRadius: en / 2, paddingVertical: 10, backgroundColor: '#5A3516', borderWidth: 3, borderColor: x.son ? r.cini : x.h ? r.safran : '#5A3516' }}>{taslar(x.n)}<Yazi allowFontScaling={false} agirlik="agir" renk="#fff" stil={{ fontSize: en * 0.4, lineHeight: en * 0.46 }}>{x.n}</Yazi></View>;
+    return x.h ? <Pressable key={x.e} accessible accessibilityRole="button" accessibilityLabel={x.e} onPress={() => yap(x.h)}>{ic}</Pressable> : <View key={x.e} accessible accessibilityLabel={benim ? x.e : `Rakibin ${x.e.replace("kuyu,", "kuyusu,")}`}>{ic}</View>;
+  };
+  const hazine = (n, e) => <View accessible accessibilityLabel={`${e}, ${n} taş`} style={{ width: en - 2, alignSelf: 'stretch', borderRadius: en / 2, backgroundColor: '#5A3516', alignItems: 'center', justifyContent: 'center' }}><Yazi {...GIZLI} allowFontScaling={false} agirlik="agir" renk="#FFC145" stil={{ fontSize: en * 0.55 }}>{n}</Yazi></View>;
+  return (
+    <View style={{ alignSelf: 'center', flexDirection: 'row', gap: 4, padding: 8, borderRadius: 18, backgroundColor: '#8B5A2B' }}>
+      {hazine(b.hz[1], 'Rakibin hazinesi')}
+      <View style={{ gap: 10 }}>
+        <View style={{ flexDirection: 'row', gap: 2 }}>{[...b.rakip].reverse().map((x) => kuyu(x))}</View>
+        <View style={{ flexDirection: 'row', gap: 2 }}>{b.benim.map((x) => kuyu(x, true))}</View>
+      </View>
+      {hazine(b.hz[0], 'Hazinen')}
+    </View>
+  );
+}
+
 function Perler({ b }) {
   const { r } = useTema();
   return <View style={{ backgroundColor: r.ortu, padding: 10, borderRadius: 4, flexDirection: 'row', flexWrap: 'wrap', gap: 12 }}>{b.perler.map((p, i) => <View key={i} accessible accessibilityLabel={p.e}><View {...GIZLI} style={{ flexDirection: 'row', gap: 2 }}>{p.taslar.map((g, j) => (g.t === 'okey' ? <OkeyTas key={j} g={g} en={27} /> : <Gorsel key={j} g={g} en={30} />))}</View></View>)}</View>;
@@ -378,7 +401,7 @@ export default function Bolge({ b, yap, sor, secim, setSecim, hamleNo, ek }) {
   const okuyucu = useOkuyucu();
   const adsiz = ['yol', 'kizma', 'emlak'].includes(b.tur) || (okuyucu && (b.gidis || b.hizli || b.dogrudan || b.katla));
   if (b.gizleBos && !b.ogeler.length) return null;
-  const T = { liste: Liste, tahta: Tahta, tavla: Tavla, dort: Dort, zincir: Zincir, perler: Perler, siralar: Siralar, tombala: TombalaKart, yol: Yol, kizma: Kizma, emlak: Emlak, kelime: Kelime, harfler: Harfler, soru: Soru }[b.tur];
+  const T = { liste: Liste, tahta: Tahta, tavla: Tavla, dort: Dort, zincir: Zincir, perler: Perler, siralar: Siralar, mangala: Mangala, tombala: TombalaKart, yol: Yol, kizma: Kizma, emlak: Emlak, kelime: Kelime, harfler: Harfler, soru: Soru }[b.tur];
   return (
     <View style={{ marginTop: ARA.m }}>
       {b.kapali ? <Tas e={b.ad} etiket={`${b.ad}, ${acik ? 'açık' : 'kapalı'}`} orta={false} bas={() => setAcik(!acik)} durum={{ expanded: acik }} stil={{ marginBottom: acik ? ARA.s : 0 }} /> : adsiz ? null : <BolgeAdi b={b} />}

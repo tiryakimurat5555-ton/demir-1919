@@ -6,6 +6,7 @@ import { Bolum, Girdi, Panel, Satir, Sayfa, SecimSatiri, Tas, Yazi } from '../ar
 import { KisiSimge, OyunSimge } from '../arayuz/gorsel';
 import { OYUNLAR, oyunBul } from '../oyunlar';
 import { cevrimici, sunucu } from '../sunucu';
+import { TURLAR, turnuvaOyunlari } from '../cekirdek/sunucu';
 import { cal } from '../ses/ses';
 import { soyle } from '../ses/anlatici';
 
@@ -23,6 +24,7 @@ export function Salon({ geri, git, istek, tik }) {
         <Satir e="Mesajlar" yan deger={say.yeni ? `${say.yeni} yeni` : 'yeni yok'} bas={() => git('mesajlar')} />
         <Satir e="Arkadaşlar" bas={() => git('arkadaslar')} />
       </> : <Yazi renk={r.soluk} stil={{ marginBottom: ARA.m }}>Genel sohbet, çevrimiçi oyuncular, özel mesajlar ve arkadaşlar uygulama internet sunucusuna bağlanınca burada açılacak.</Yazi>}
+      <Satir e="Turnuva" bas={() => git('turnuva')} />
       <Satir e="Sıralama" son bas={() => git('siralama')} />
     </Sayfa>
   );
@@ -161,6 +163,31 @@ export function Siralama({ geri, git, istek, profil }) {
       {(l || []).map((x, i) => <Satir key={x.ad} simge={<KisiSimge n={x.simge} />} e={`${i + 1}. ${x.ad === profil.ad ? 'Sen' : x.ad}`} deger={oyun ? `${x.puan} galibiyet` : `${x.puan} puan, ${x.seviye}. seviye`} son={i === l.length - 1} bas={cevrimici && x.ad !== profil.ad ? () => git('oyuncu', { ad: x.ad }) : undefined} />)}
       {l && !l.length ? <Yazi renk={r.soluk} stil={{ marginTop: ARA.m }}>{oyun ? 'Bu oyunu henüz kazanan yok.' : 'Henüz puan alan yok.'}</Yazi> : null}
       {!cevrimici ? <Yazi boy="kucuk" renk={r.soluk} stil={{ marginTop: ARA.l }}>Şimdilik yalnız bu telefondaki hesaplar.</Yazi> : null}
+    </Sayfa>
+  );
+}
+
+// Turnuva: üç tur, her turda daha güçlü bir bilgisayar
+export function Turnuva({ geri, git, istek, masa, hataSoyle }) {
+  const { r } = useTema();
+  const [t, setT] = useState(undefined);
+  const yukle = () => istek('turnuva').then((y) => y.tamam && setT(y.veri));
+  useEffect(() => { yukle(); }, []);
+  const kur = async (oyun) => { const y = await istek('turnuvaKur', { oyun }); if (!y.tamam) return hataSoyle(y.hata); await yukle(); };
+  const mac = async () => { const y = await istek('turnuvaMac'); if (!y.tamam) return hataSoyle(y.hata); git('masa'); };
+  if (t === undefined) return <Sayfa ad="Turnuva" geri={geri} />;
+  const surer = t && t.durum === 'suruyor', baskaMasa = masa && !masa.turnuva;
+  return (
+    <Sayfa ad="Turnuva" geri={geri} alt={surer ? <Tas tur="ana" e={masa && masa.turnuva && masa.durum === 'oynaniyor' ? 'Maça dön' : 'Maça çık'} pasif={!!baskaMasa} bas={mac} /> : null}>
+      {surer ? <>
+        <View accessible style={{ flexDirection: 'row', gap: ARA.l, alignItems: 'center' }}><OyunSimge o={oyunBul(t.oyun)} boy={70} /><Yazi agirlik="agir" stil={{ flex: 1 }}>{`${oyunBul(t.oyun).ad} turnuvası, ${t.turAdi.toLocaleLowerCase('tr')}. Rakibin ${t.rakip}.`}</Yazi></View>
+        {baskaMasa ? <Yazi renk={r.safran} stil={{ marginTop: ARA.m }}>Maça çıkmak için önce açık masandan ayrılman ya da onu kaydetmen gerekir.</Yazi> : null}
+        <Bolum ad="Turlar">{TURLAR.map((ad, i) => <Satir key={ad} e={ad} yan deger={i < t.tur ? `${t.rakipler[i]} yenildi` : i === t.tur ? `Sırada ${t.rakipler[i]}` : 'Bekliyor'} son={i === 2} />)}</Bolum>
+      </> : <>
+        {t ? <Yazi agirlik="agir" stil={{ marginBottom: ARA.m }}>{t.durum === 'sampiyon' ? `${oyunBul(t.oyun).ad} turnuvasında şampiyon oldun.${t.kupa > 1 ? ` Toplam ${t.kupa} kupan var.` : ''}` : `${oyunBul(t.oyun).ad} turnuvasında ${t.turAdi.toLocaleLowerCase('tr')} turunda elendin.`}</Yazi> : null}
+        <Yazi>Üç turda üç rakip, her turda daha güçlü. Kaybeden elenir, üçünü de yenen şampiyon olur ve 100 puan alır.</Yazi>
+        <Bolum ad="Yeni turnuva, oyununu seç">{turnuvaOyunlari().map((o, i, l) => <Satir key={o.id} simge={<OyunSimge o={o} boy={38} />} e={o.ad} son={i === l.length - 1} bas={() => kur(o.id)} />)}</Bolum>
+      </>}
     </Sayfa>
   );
 }

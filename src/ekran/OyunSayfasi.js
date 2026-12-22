@@ -18,7 +18,7 @@ export const ayarMetni = (o, ayar) => (o.ayarlar || []).map((s) => `${s.ad}: ${(
 export function KisiSayisi({ masa, istek, hataSoyle, son }) {
   const a = useAyar(), o = oyunBul(masa.oyun);
   const insan = masa.koltuklar.filter((k) => !k.bot).length;
-  if (!masa.kurucu || o.enAz === o.enCok) return null;
+  if (!masa.kurucu || masa.turnuva || o.enAz === o.enCok) return null;
   const l = []; for (let n = Math.max(o.enAz, insan); n <= o.enCok; n++) l.push([n, `${n} kişi`]);
   return <SecimSatiri ad="Kaç kişi oynasın" v={masa.koltuklar.length} secenekler={l} son={son} sec={async (n) => { const y = await istek('kisi', { n, zorluk: a.zorluk }); if (!y.tamam) return hataSoyle(y.hata); ayarYaz({ kisi: { ...a.kisi, [o.id]: n } }); }} />;
 }
@@ -34,14 +34,14 @@ export function Secenekler({ masa, istek, kapat, hataSoyle, bildir }) {
   const satir = (ad, v, sec, degistir, acik) => (acik ? <SecimSatiri key={ad} ad={ad} v={v} secenekler={sec} sec={degistir} /> : <Satir key={ad} e={ad} yan deger={(sec.find((x) => x[0] === v) || [])[1]} />);
   return (
     <Sayfa ad={`${o.ad} seçenekleri`} geri={kapat} geriAd="Masaya dön">
-      {!masa.kurucu ? <Yazi renk={r.soluk}>{`Seçenekleri masayı kuran ${masa.kuran} değiştirebilir.`}</Yazi> : suruyor && (o.ayarlar || []).length ? <Yazi renk={r.soluk}>Oyunun kuralları oyun bitince değiştirilebilir.</Yazi> : null}
+      {!masa.kurucu ? <Yazi renk={r.soluk}>{`Seçenekleri masayı kuran ${masa.kuran} değiştirebilir.`}</Yazi> : masa.turnuva ? <Yazi renk={r.soluk}>Turnuva maçında kurallar değişmez.</Yazi> : suruyor && (o.ayarlar || []).length ? <Yazi renk={r.soluk}>Oyunun kuralları oyun bitince değiştirilebilir.</Yazi> : null}
       {(o.ayarlar || []).length ? <Bolum ad="Oyun" stil={{ marginTop: ARA.s }}>{o.ayarlar.map((s) => satir(s.ad, masa.ayar[s.id], s.secenekler, (v) => oyunAyar(s.id, v), kurallar))}</Bolum> : null}
       <Bolum ad="Masa">
         {!suruyor ? <KisiSayisi {...{ masa, istek, hataSoyle }} /> : null}
         {cevrimici && satir('Kimler oturabilir', masa.acik, [[true, 'Herkes'], [false, 'Yalnız numarayı bilenler']], (v) => yolla({ acik: v }), kurallar)}
         {cevrimici && satir('Sıra süresi', masa.sure, SURE, (v) => yolla({ sure: v }), masa.kurucu)}
         {satir('Bilgisayarın hızı', masa.hiz, HIZ, (v) => { yolla({ hiz: v }); ayarYaz({ hiz: v }); }, masa.kurucu)}
-        {masa.kurucu ? satir('Bilgisayarın gücü', a.zorluk, ZORLUK, (v) => { yolla({ zorluk: v }); ayarYaz({ zorluk: v }); }, true) : null}
+        {masa.kurucu && !masa.turnuva ? satir('Bilgisayarın gücü', a.zorluk, ZORLUK, (v) => { yolla({ zorluk: v }); ayarYaz({ zorluk: v }); }, true) : null}
       </Bolum>
       <View style={{ gap: ARA.s, marginTop: ARA.l }}>
         {masa.kurucu && masa.durum === 'bekliyor' ? <Tas e="Masayı kaydet" bas={async () => { const y = await istek('masaKaydet'); if (!y.tamam) return hataSoyle(y.hata); bildir('Masa kaydedildi'); }} /> : null}

@@ -11,7 +11,10 @@ const karsit = {
   soluk: '#FFFFFF', safran: '#FFE100', safranKoyu: '#9C8A00', cini: '#5CFFFF', ciniKoyu: '#009C9C', nar: '#FF9C9C', narKoyu: '#C22020',
   kirmizi: '#C00000', siyah: '#000000', kareAcik: '#FFFFFF', kareKoyu: '#7A7A7A',
 };
-export const TEMALAR = { murdum, karsit };
+// Mürdümün renk ailesi değişmiş kardeşleri: yalnız zemin tonları farklıdır
+const lacivert = { ...murdum, zemin: '#0F1E38', ortu: '#1C3052', ortuKoyu: '#081226', kenar: '#5F7BA6', soluk: '#C9D6EA', kareKoyu: '#7A93BD' };
+const orman = { ...murdum, zemin: '#10291E', ortu: '#1D3E2F', ortuKoyu: '#081A12', kenar: '#5E8A74', soluk: '#C6DCD0', kareKoyu: '#7FA68F' };
+export const TEMALAR = { murdum, lacivert, orman, karsit };
 export const TUR_RENK = { kart: '#FF9285', tas: '#FFC145', zar: '#5FE0CF', tahta: '#CBB0FF', zeka: '#B4E27C' };
 export const YAZI = { duz: 'AHN400', kalin: 'AHN700', agir: 'AHN800' };
 export const BOY = { kucuk: 15, metin: 17, orta: 20, baslik: 26, dev: 34 };
