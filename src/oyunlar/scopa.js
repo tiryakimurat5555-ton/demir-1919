@@ -89,7 +89,8 @@ export default {
     const hm = benim ? this.hamleler(d, k, b) : [];
     return {
       durum: d.yer.length ? `Yerde ${d.yer.map(kartAdi).join(', ')}` : 'Yer boş',
-      oyuncular: d.puan.map((p, i) => `${p} puan, ${d.alinan[i].length} kart topladı` + (d.scopa[i] ? `, ${d.scopa[i]} scopa` : '')),
+      kisa: d.yer.length ? '' : 'Yer boş',
+      oyuncular: d.puan.map((p, i) => `${p} puan, toplanan ${d.alinan[i].length} kart` + (d.scopa[i] ? `, ${d.scopa[i]} scopa` : '')),
       bolgeler: [
         { ad: 'Yer', tur: 'sira', masa: true, bos: 'Yer boş', ogeler: diz(d.yer, deger).map((c) => ({ id: c, e: kartAdi(c), g: kartG(c) })) },
         { ad: 'Elin', tur: 'sira', el: true, ogeler: diz(d.eller[k], deger).map((c) => {

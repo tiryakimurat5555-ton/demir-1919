@@ -22,7 +22,7 @@ export default {
   ozet: 'Altı zar at, puanı cebine koy ya da riske gir.',
   kurallar: [
     'Altı zar atarsın. Puan veren zarlardan en az birini ayırırsın; sonra kalan zarları yeniden atar ya da biriken puanı alırsın.',
-    'Attığın zarların hiçbiri puan vermezse farkle olursun: o turda birikenlerin hepsi yanar.',
+    'Attığın zarların hiçbiri puan vermezse farkle olursun, yani o turda birikenlerin hepsi yanar.',
     'Tek 1 yüz, tek 5 elli puandır. Üç tane 1 bin, üç tane başka sayı sayının yüz katıdır. Dördüncü, beşinci ve altıncı aynı zar puanı her seferinde ikiye katlar. Birden altıya sıralı ya da üç çift 1500 puandır.',
     'Altı zarın hepsini ayırırsan altısını birden yeniden atabilirsin.',
     'Hedefe ulaşan olunca diğerlerine birer tur daha verilir, en yüksek puan kazanır.',
@@ -50,9 +50,9 @@ export default {
     };
     if (h.k === 'at') {
       d.zar = at(b, d.adet);
-      b.yap(k, `${d.adet} zar attı`, 'zar', `Zarlar ${d.zar.join(', ')}`);
-      b.m.koltuklar.forEach((_, i) => { if (i !== k) b.ozel(i, `Zarlar ${d.zar.join(', ')}.`); });
-      if (!altKumeler(d.zar).length) { b.yap(k, `puan veren zar bulamadı, ${d.birikim} puanı yaktı`, 'ceza', d.birikim ? `Puan veren zar yok, ${d.birikim} puan yandı` : 'Puan veren zar yok, sıran geçti'); gec(); }
+      b.yap(k, `${d.adet} zar attı`, 'zar', `Zarlar ${d.zar.join(', ')}`, 'diger');
+      b.m.koltuklar.forEach((_, i) => { if (i !== k) b.ozel(i, `Zarlar ${d.zar.join(', ')}.`, undefined, true); });
+      if (!altKumeler(d.zar).length) { b.yap(k, d.birikim ? `farkle oldu, ${d.birikim} puanı yandı` : 'farkle oldu', 'ceza', d.birikim ? `Farkle oldun, ${d.birikim} puanın yandı` : 'Farkle oldun, sıran geçti'); gec(); }
       return;
     }
     if (h.k === 'ayir') {
@@ -93,13 +93,14 @@ export default {
     const d = b.d, benim = d.sira === k;
     const eylemler = [];
     if (benim && d.zar) {
-      eylemler.push({ e: 'Seçilenleri ayır', h: { k: 'ayir' }, secimli: true, ana: true });
+      eylemler.push({ e: 'Seçilenleri ayır', h: { k: 'ayir' }, secimli: true, ana: true, puanlar: Object.fromEntries(altKumeler(d.zar).map((x) => [x.i.join(), x.p])) });
       const en = altKumeler(d.zar).sort((x, y) => y.p - x.p || x.i.length - y.i.length)[0];
-      if (en) eylemler.push({ e: `En yüksek puanı ayır: ${en.i.map((i) => d.zar[i]).join(', ')}, ${en.p} puan`, h: { k: 'ayir', sec: en.i } });
+      if (en) eylemler.push({ e: `En yükseği ayır, ${en.p} puan`, etiket: `En yükseği ayır: ${en.i.map((i) => d.zar[i]).join(', ')}, ${en.p} puan`, h: { k: 'ayir', sec: en.i } });
     }
     if (benim && !d.zar) { eylemler.push({ e: `${d.adet} zar at`, h: { k: 'at' }, ana: true }); if (d.birikim) eylemler.push({ e: `${d.birikim} puanı al`, h: { k: 'al' } }); }
     return {
       durum: d.birikim ? `Biriken ${d.birikim} puan` : `${d.puan[k]} puanın var, hedef ${b.ayar.hedef}`,
+      kisa: '',
       oyuncular: d.puan.map((p) => `${p} puan`),
       bolgeler: [{ ad: benim && d.zar ? 'Zarlar, ayıracaklarını seç' : 'Zarlar', tur: 'sira', masa: true, gizleBos: true, bos: `${d.adet} zar atılmayı bekliyor`, coklu: benim && !!d.zar, secAnahtar: `${d.birikim}-${d.adet}-${b.m.hamleNo}`, ogeler: (d.zar || []).map((x, i) => ({ id: i, e: String(x), g: { t: 'zar', d: x } })) }],
       eylemler,

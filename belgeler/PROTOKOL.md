@@ -12,7 +12,7 @@ Oyun motorları, hamle denetimi, bilgisayar rakipler ve gizli bilgi süzgeci (`m
 Gidiş `{no, istek, veri}` · yanıt `{no, tamam:true, veri}` ya da `{no, tamam:false, hata}` · bildirim `{tur, veri}`
 
 Giriş istemeyen istekler: `kayit {ad, parola}`, `giris {ad, parola}`, `surdur {belirtec}`.
-Diğerleri: `cikis ben simge parola hesapSil masalar masam masaKur katil ayril botEkle kaldir baslat{doldur,zorluk} ayarDegis{ayar,sure,hiz,acik} masaKaydet kayitlar kayitAc{id} kayitSil{id} hamle sohbet arkadaslar arkadasEkle arkadasSil engelle engelKaldir sikayet davet siralama{oyun} oyuncular oyuncu{ad} salon salonYaz{m} mesajlar mesajYaz{ad,m} mesajOku{ad} mesajSil{ad} kimden{kimden} izle{id} izleBirak`.
+Diğerleri: `cikis ben simge parola hesapSil masalar masam masaKur katil ayril botEkle kaldir baslat{doldur,zorluk} ayarDegis{ayar,sure,hiz,acik} masaKaydet kayitlar kayitAc{id} kayitSil{id} hamle sohbet arkadaslar arkadasEkle arkadasSil engelle engelKaldir sikayet davet siralama{oyun} oyuncular oyuncu{ad} salon salonYaz{m} mesajlar mesajYaz{ad,m} mesajOku{ad} mesajSil{ad} kimden{kimden} izle{id} izleBirak kisi{n,zorluk}`.
 Bildirimler: `masa` (oyuncuya özel masa görünümü), `profil`, `lobi`, `arkadas`, `davet`, `cikarildin`, `cikarildin_masa`, `baglanti`, `salon` (genel sohbet satırı), `mesaj` (özel mesaj), `arkadasGeldi`.
 
 ## İnternet sunucusu (sunucu/worker.js)

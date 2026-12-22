@@ -28,7 +28,7 @@ export default {
     const gec = () => { d.asama = 'at'; d.zar = 0; d.sira = b.sonraki(k); d.deneme = d.piyon[d.sira].every((x) => x === -1 || x > 39) ? 3 : 1; };
     if (h.k === 'at') {
       d.zar = b.tam(6) + 1;
-      b.yap(k, `${d.zar} attı`, 'zar');
+      b.yap(k, `${d.zar} attı`, 'zar', undefined, 'diger');
       const s = secenekler(b, k, d.zar);
       if (!s.length) { d.deneme--; if (d.zar === 6) { d.deneme = Math.max(1, d.deneme); return; } if (d.deneme > 0) return; b.yap(k, 'oynayacak piyon bulamadı', 'pas'); return gec(); }
       d.asama = 'sec';
@@ -40,7 +40,7 @@ export default {
     p[h.p] = y;
     b.yap(k, x === -1 ? `${h.p + 1}. piyonunu evden çıkardı` : y > 39 ? `${h.p + 1}. piyonunu hedefe soktu` : `${h.p + 1}. piyonunu ${y + 1}. kareye götürdü`, y > 39 ? 'pisti' : 'pul', x === -1 ? `${h.p + 1}. piyonun evden çıktı` : y > 39 ? `${h.p + 1}. piyonun hedefe girdi` : `${h.p + 1}. piyonun ${y + 1}. karede`);
     if (v) { d.piyon[v[0]][v[1]] = -1; b.yap(k, `${b.ad(v[0])} oyuncusunun piyonunu evine gönderdi`, 'saldiri'); }
-    if (p.every((q) => q > 39)) return b.bitir(d.piyon.map((l) => l.reduce((a, q) => a + Math.max(0, q + 1), 0)), { birim: 'kare' });
+    if (p.every((q) => q > 39)) return b.bitir(d.piyon.map((l) => l.reduce((a, q) => a + Math.max(0, q + 1), 0)), { notlar: d.piyon.map((l) => `hedefte ${l.filter((q) => q > 39).length} piyon`) });
     if (d.zar === 6) { d.asama = 'at'; d.deneme = 1; } else gec();
   },
   bot(b, k, z) {
@@ -56,6 +56,7 @@ export default {
     const s = benim && d.asama === 'sec' ? secenekler(b, k, d.zar) : [];
     return {
       durum: d.zar ? `Zar ${d.zar}` : benim ? (d.deneme > 1 ? `Zar at, ${d.deneme} deneme hakkın var` : 'Zar at') : 'Rakip zar atacak',
+      kisa: benim && d.deneme > 1 ? `${d.deneme} deneme hakkın var` : '',
       oyuncular: d.piyon.map((p, i) => `${RENK[renk(b, i)]}, evde ${p.filter((x) => x === -1).length}, yolda ${p.filter((x) => x >= 0 && x < 40).length}, hedefte ${p.filter((x) => x > 39).length}`),
       bolgeler: [
         { ad: 'Tahta', tur: 'kizma', masa: true, zar: d.zar, piyonlar: d.piyon.map((p, i) => ({ renk: renk(b, i), yerler: p.map((x) => (x === -1 ? { ev: true } : x > 39 ? { hedef: x - 40 } : { yol: mutlak(b, i, x) })) })) },

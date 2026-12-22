@@ -11,7 +11,7 @@ function yeni(b) {
   b.yaz(`${d.no + 1}. soru, ${x[0]}. ${x[1]}`, 'zil');
 }
 export default {
-  id: 'bilgi', ad: 'Bilgi Yarışması', tur: 'zeka', enAz: 1, enCok: 8, sure: '10 dakika',
+  id: 'bilgi', ad: 'Bilgi Yarışması', tur: 'zeka', enAz: 2, enCok: 8, sure: '10 dakika',
   ozet: 'Soruyu dinle, doğru şıkkı seç.',
   kurallar: [
     'Herkes aynı soruyu sırayla yanıtlar. Verilen yanıtlar herkes bitirene kadar gizli kalır.',
@@ -31,7 +31,7 @@ export default {
   oyna(b, k, h) {
     const d = b.d, x = SORULAR[d.liste[d.no]];
     d.cevap[k] = h.i;
-    if (b.n > 1) b.yap(k, 'yanıtını verdi', 'tas', `${HARF[h.i]}, ${x[d.sik[h.i]]} dedin`);
+    if (b.n > 1) b.yap(k, 'yanıtını verdi', 'tas', `${HARF[h.i]}, ${x[d.sik[h.i]]} dedin`, 'diger');
     if (d.cevap.some((c) => c < 0)) { d.sira = b.sonraki(k); return; }
     b.yaz(`Doğru yanıt ${HARF[d.sik.indexOf(2)]}, ${x[2]}.`);
     d.cevap.forEach((c, i) => {
@@ -46,6 +46,7 @@ export default {
     const d = b.d, x = SORULAR[d.liste[Math.min(d.no, d.liste.length - 1)]], benim = d.sira === k;
     return {
       durum: `${Math.min(d.no + 1, d.liste.length)}. soru, toplam ${d.liste.length}`,
+      kisa: '',
       oyuncular: d.puan.map((p, i) => `${p} puan, ${d.dogru[i]} doğru` + (d.cevap[i] >= 0 ? ', yanıtladı' : '')),
       bolgeler: [
         { ad: x[0], tur: 'soru', masa: true, e: x[1] },

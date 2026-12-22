@@ -137,6 +137,7 @@ export default {
     const joker = hm.filter((h) => h.r !== undefined);
     return {
       durum: `Yerde ${adi(ust)}` + (ust.r === 4 ? `, renk ${kucukHarf(RENKLER[d.renk])}` : '') + (d.ceza ? `, biriken ceza ${d.ceza} kart` : ''),
+      kisa: d.ceza ? `Biriken ceza ${d.ceza} kart` : '',
       oyuncular: d.eller.map((e, i) => `${e.length} kart` + (+b.ayar.hedef ? `, ${d.puan[i]} puan` : '')),
       bolgeler: [
         { ad: 'Yer', tur: 'sira', masa: true, ogeler: [{ id: 'yer', e: adi(ust), g: { ...g(ust), sec: ust.r === 4 ? d.renk : undefined }, yigin: 2 }] },

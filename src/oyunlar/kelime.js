@@ -24,7 +24,7 @@ function bitti(b) {
   d.sira = b.sonraki(d.sira);
 }
 export default {
-  id: 'kelime', ad: 'Kelime Avı', tur: 'zeka', enAz: 1, enCok: 6, sure: '10 dakika',
+  id: 'kelime', ad: 'Kelime Avı', tur: 'zeka', enAz: 2, enCok: 6, sure: '10 dakika',
   ozet: 'Harfleri bul, kelimeyi herkesten önce söyle.',
   kurallar: [
     'Gizli bir kelimenin konusu ve harf sayısı verilir. Sıran gelince bir harf söylersin.',
@@ -68,7 +68,8 @@ export default {
   gorunum(b, k) {
     const d = b.d, benim = d.sira === k, m = maske(d);
     return {
-      durum: `Konu ${d.konu}. ${m.map((h) => (h === '_' ? 'boş' : h)).join(', ')}`,
+      kisa: '',
+      durum: `Konu ${d.konu}. ${d.kelime.length} harfin ${m.filter((h) => h !== '_').length} tanesi açık`,
       oyuncular: d.puan.map((p) => `${p} puan`),
       bolgeler: [
         { ad: `Kelime, ${d.kelime.length} harf`, tur: 'kelime', masa: true, harfler: m, e: m.map((h) => (h === '_' ? 'boş' : h)).join(', ') },

@@ -14,7 +14,7 @@ const GRUP = ['#8B5A2B', '#1FA3A3', '#D9579B', '#E07B1A', '#C2263C', '#E0C200', 
 export function BolgeAdi({ b, refi }) { return b.ad ? <Yazi ref={refi} agirlik="kalin" baslik stil={{ marginBottom: 6 }}>{b.ad}</Yazi> : null; }
 
 // Seçeneği olan kartın yolları rotorda da durur: panel açmadan oynanır
-const yollar = (o, yap, sor) => (o.h || !o.secenek ? [] : o.secenek.map((s) => ({ e: s.e, bas: () => (s.secenek ? sor({ ad: s.soru || s.e, metin: s.metin, secenek: s.secenek }) : yap(s.h)) })));
+const yollar = (o, yap, sor) => (o.h && o.yan ? o.yan.map((s) => ({ e: s.e, bas: () => yap(s.h) })) : o.h || !o.secenek ? [] : o.secenek.map((s) => ({ e: s.e, bas: () => (s.secenek ? sor({ ad: s.soru || s.e, metin: s.metin, secenek: s.secenek }) : yap(s.h)) })));
 
 // Bölgenin tek cümlelik okunuşu ("Yer: Karo 4, Maça As")
 export function bolgeOku(b) {
@@ -35,10 +35,11 @@ function Oge({ o, en, secili, coklu, yap, sec, sor, don, ek }) {
     </View>
   );
   const rt = rotor([...yollar(o, yap, sor), o.metin && { e: 'Ne işe yarar', bas: () => rotorOku(o.metin) }, ...(ek || [])]);
+  if (o.gizli) return <View {...GIZLI}>{ic}</View>;
   if (!basilir) return <View accessible accessibilityLabel={etiket} {...rt}>{ic}</View>;
   return (
     <Pressable accessible accessibilityRole="button" accessibilityLabel={etiket} accessibilityState={{ selected: !!secili }} hitSlop={3} {...rt}
-      onPress={() => { if (coklu) { cal(secili ? 'birakildi' : 'secildi'); sec(o.id); } else if (o.h) yap(o.h); else { cal('dugme'); sor({ ad: o.soru || o.e, metin: o.metin, secenek: o.secenek }); } }}>{ic}</Pressable>
+      onPress={() => { if (coklu) sec(o.id); else if (o.h) yap(o.h); else { cal('dugme'); sor({ ad: o.soru || o.e, metin: o.metin, secenek: o.secenek }); } }}>{ic}</Pressable>
   );
 }
 
@@ -53,7 +54,7 @@ function Sira({ b, secim, setSecim, ...p }) {
   const sigdir = (kac, bosluk) => Math.floor((alan + bosluk) / kac) - bosluk - 7;
   const en = b.kolon ? Math.min(66, sigdir(b.kolon, 6)) : b.buyuk ? Math.min(84, sigdir(4, 6)) : b.masa ? Math.min(okey ? 54 : n && b.ogeler[0].g && b.ogeler[0].g.t === 'zar' ? 56 : 72, sigdir(Math.max(4, n), 8)) : okey ? Math.min(74, sigdir(b.istaka && !b.el ? 7.6 : 8, 4) / 0.76) : Math.min(74, sigdir(n > 18 ? 8 : n > 12 ? 7 : 6, 4));
   const ic = b.ogeler.map((o, i) => {
-    const y = o.yigin ? <View style={{ paddingRight: o.yigin * 4 }}><Oge o={o} en={en} yap={p.yap} sor={p.sor} ek={p.ek} /></View> : <Oge o={o} en={en} ek={p.ek} secili={secim && secim.includes(o.id)} coklu={b.coklu} yap={p.yap} sor={p.sor} sec={(id) => setSecim((s) => (s.includes(id) ? s.filter((x) => x !== id) : [...s, id]))} don={o.g && o.g.t === 'zar' ? p.hamleNo : undefined} />;
+    const y = o.yigin ? <View style={{ paddingRight: o.yigin * 4 }}><Oge o={o} en={en} yap={p.yap} sor={p.sor} ek={p.ek} /></View> : <Oge o={o} en={en} ek={p.ek} secili={secim && secim.includes(o.id)} coklu={b.coklu} yap={p.yap} sor={p.sor} sec={setSecim} don={o.g && o.g.t === 'zar' ? p.hamleNo : undefined} />;
     // Anahtar sıraya bağlı: kart gidince ekran okuyucunun odağı aynı sırada kalır
     return <View key={i}>{b.masa && o.g && o.g.t !== 'zar' ? <Yerles anahtar={o.id + o.e}>{y}</Yerles> : y}</View>;
   });
@@ -121,6 +122,7 @@ function useIkiAdim(b, yap, sor, adlar) {
   return { kaynak, hedef, secK, git, rot, panel, kaynaklar, okuyucu };
 }
 
+const kare = (id) => 'abcdefgh'[id & 7] + (8 - (id >> 3));
 function Tahta({ b, yap, sor }) {
   const { r } = useTema();
   const { width } = useWindowDimensions();
@@ -131,7 +133,7 @@ function Tahta({ b, yap, sor }) {
   const satirlar = [];
   for (let y = 0; y < b.satir; y++) satirlar.push(b.hucreler.slice(y * b.sutun, (y + 1) * b.sutun));
   return (
-    <TahtaSirasi iki={iki} once={b.hizli && iki.okuyucu ? <HizliAtis b={b} yap={yap} /> : b.dogrudan && b.dogrudan.length && iki.okuyucu ? <Dogrudan l={b.dogrudan} yap={yap} /> : null} incele={!!b.gidis || !!b.hizli || !!b.dogrudan} ad={b.ad}>
+    <TahtaSirasi iki={iki} once={b.hizli && iki.okuyucu ? <HizliAtis b={b} yap={yap} /> : b.dogrudan && b.dogrudan.length && iki.okuyucu ? <Dogrudan l={b.dogrudan} yap={yap} /> : null} incele={!!b.gidis || !!b.hizli || !!b.dogrudan || !!b.katla} ad={b.ad}>
       <View style={{ alignSelf: 'center', borderWidth: 4, borderColor: r.fildisi, borderRadius: 4 }}>
         {satirlar.map((s, y) => (
           <View key={y} style={{ flexDirection: 'row' }}>
@@ -139,12 +141,15 @@ function Tahta({ b, yap, sor }) {
               const hd = iki.hedef.find((x) => x.b === h.id), secili = iki.kaynak === h.id, kay = iki.kaynaklar.includes(h.id);
               const son = b.son && (b.son.a === h.id || b.son.b === h.id);
               const zemin = deniz ? (h.p === 'gemi' ? r.fildisi : h.p === 'yara' ? r.safran : h.p === 'batik' ? r.narKoyu : r.ortu) : secili ? r.cini : son ? r.safran : b.stil === 'reversi' ? '#1E8A55' : h.koyu && b.stil !== 'dama' ? r.kareKoyu : r.kareAcik;
+              // Kenar kareleri koordinatı da yazar: satrançta sol sütun ve alt sıra, denizde sol sütun ve üst sıra
+              const x = s.indexOf(h), i0 = deniz ? (x === 0 ? 'ABCDEFGHIJ'[y] + (y ? '' : '1') : y === 0 ? String(x + 1) : '') : x === 0 && y === b.satir - 1 ? kare(h.id) : x === 0 ? kare(h.id)[1] : y === b.satir - 1 ? kare(h.id)[0] : '';
               const bas = h.h ? () => yap(h.h) : hd ? () => iki.git(hd) : kay ? () => iki.secK(h.id) : undefined;
               return (
                 <Pressable key={h.id} accessible accessibilityLabel={[secili && 'Seçili', hd && 'Gidilebilir', h.e].filter(Boolean).join(', ')} accessibilityRole={bas ? 'button' : undefined} onPress={bas} disabled={!bas} {...(kay ? rotor(iki.rot(h.id)) : null)}
                   style={{ width: en, height: en, backgroundColor: zemin, borderWidth: deniz || b.stil !== 'satranc' ? 0.5 : 0, borderColor: deniz ? r.kenar : r.kareKoyu, alignItems: 'center', justifyContent: 'center' }}>
-                  <View {...GIZLI} style={{ alignItems: 'center', justifyContent: 'center' }}>
+                  <View {...GIZLI} style={{ width: en, height: en, alignItems: 'center', justifyContent: 'center' }}>
                     {deniz ? <DenizIsaret p={h.p} en={en} /> : h.p ? (b.stil !== 'satranc' ? <DamaTas v={h.p} boy={en * 0.94} /> : <SatrancTas v={h.p} boy={en * 0.94} />) : null}
+                    {i0 ? <Yazi allowFontScaling={false} agirlik="kalin" renk={deniz && h.p !== 'gemi' && h.p !== 'yara' ? r.soluk : '#26101F'} stil={{ position: 'absolute', left: 2, top: 0, fontSize: 9, lineHeight: 12 }}>{i0}</Yazi> : null}
                     {hd || (b.stil === 'reversi' && h.h) ? <View style={{ position: 'absolute', width: en * 0.34, height: en * 0.34, borderRadius: en, backgroundColor: r.ciniKoyu, borderWidth: 2, borderColor: '#fff' }} /> : null}
                   </View>
                 </Pressable>
@@ -232,7 +237,9 @@ function Dort({ b, yap }) {
   const { width } = useWindowDimensions();
   const en = Math.floor((Math.min(width, 460) - ARA.l * 2 - 8) / 7);
   return (
-    <View style={{ alignSelf: 'center', flexDirection: 'row', backgroundColor: '#2B62C9', borderRadius: 8, padding: 4 }}>
+    <View style={{ alignSelf: 'center' }}>
+    <View {...GIZLI} style={{ flexDirection: 'row', paddingHorizontal: 4 }}>{b.sutunlar.map((_, c) => <Yazi key={c} boy="kucuk" renk={r.soluk} stil={{ width: en, textAlign: 'center' }}>{c + 1}</Yazi>)}</View>
+    <View style={{ flexDirection: 'row', backgroundColor: '#2B62C9', borderRadius: 8, padding: 4 }}>
       {b.sutunlar.map((s, c) => (
         <Pressable key={c} accessible accessibilityRole={s.h ? 'button' : undefined} accessibilityLabel={s.e} disabled={!s.h} onPress={() => yap(s.h)} style={({ pressed }) => ({ backgroundColor: pressed ? '#5C8CE6' : 'transparent', borderRadius: 6 })}>
           <Svg {...GIZLI} width={en} height={en * 6}>
@@ -240,6 +247,7 @@ function Dort({ b, yap }) {
           </Svg>
         </Pressable>
       ))}
+    </View>
     </View>
   );
 }
@@ -368,7 +376,7 @@ const Soru = ({ b }) => { const { r } = useTema(); return <View style={{ backgro
 export default function Bolge({ b, yap, sor, secim, setSecim, hamleNo, ek }) {
   const [acik, setAcik] = useState(!b.kapali);
   const okuyucu = useOkuyucu();
-  const adsiz = ['yol', 'kizma', 'emlak'].includes(b.tur) || (okuyucu && (b.gidis || b.hizli || b.dogrudan));
+  const adsiz = ['yol', 'kizma', 'emlak'].includes(b.tur) || (okuyucu && (b.gidis || b.hizli || b.dogrudan || b.katla));
   if (b.gizleBos && !b.ogeler.length) return null;
   const T = { liste: Liste, tahta: Tahta, tavla: Tavla, dort: Dort, zincir: Zincir, perler: Perler, siralar: Siralar, tombala: TombalaKart, yol: Yol, kizma: Kizma, emlak: Emlak, kelime: Kelime, harfler: Harfler, soru: Soru }[b.tur];
   return (

@@ -7,7 +7,7 @@ import { ARA, useTema } from '../arayuz/tema';
 import { GIZLI, Girdi, Logo, odakla, Panel, rotor, Satir, Sayfa, Tas, Yazi } from '../arayuz/bilesen';
 import { OyunSimge } from '../arayuz/gorsel';
 import { OBEKLER, oyunBul } from '../oyunlar';
-import { ayarYaz, useAyar } from '../arayuz/ayarlar';
+import { ayarYaz, masaIstegi, useAyar } from '../arayuz/ayarlar';
 import { Kurallar } from './OyunSayfasi';
 import { cevrimici } from '../sunucu';
 import { cal } from '../ses/ses';
@@ -30,7 +30,7 @@ export default function Ana({ masa, git, istek, tik, hataSoyle, bildir }) {
   useEffect(() => { odakla(ref); }, []);
   useEffect(() => { Promise.all([istek('masalar'), istek('kayitlar'), istek('oyuncular'), istek('mesajlar')]).then(([a, b, c, d]) => setSay({ kisi: c.tamam ? c.veri.length : 0, yeni: d.tamam ? d.veri.reduce((t, x) => t + x.yeni, 0) : 0, kurulu: a.tamam ? a.veri.filter((m) => !masa || m.id !== masa.id).length : 0, kayitli: b.tamam ? b.veri.length : 0 })); }, [tik, masa && masa.id]);
   // Rotorda son oynanan oyunlar: ana ekrandan çıkmadan masa kurulur
-  const hizliKur = masa ? null : a.sonOyunlar.filter(oyunBul).map((id) => ({ e: `${oyunBul(id).ad} masası kur`, bas: async () => { const y = await istek('masaKur', { oyun: id, ayar: (a.oyunAyar || {})[id], hiz: a.hiz }); if (!y.tamam) return hataSoyle(y.hata); git('masa'); } }));
+  const hizliKur = masa ? null : a.sonOyunlar.filter(oyunBul).map((id) => ({ e: `${oyunBul(id).ad} masası kur`, bas: async () => { const y = await istek('masaKur', masaIstegi(a, oyunBul(id), cevrimici)); if (!y.tamam) return hataSoyle(y.hata); git('masa'); } }));
   const kaydet = async () => { const y = await istek('masaKaydet'); if (!y.tamam) return hataSoyle(y.hata); bildir('Masa kaydedildi'); };
   const Dugme = ({ ikon, e, ek, bas, ana, eylemler }) => <Tas eylemler={eylemler} tur={ana ? 'ana' : 'koyu'} orta={false} e={e} alt={ek} etiket={ek ? `${e}, ${ek}` : e} bas={bas} simge={<View {...GIZLI} style={{ width: 34, alignItems: 'center' }}><Svg width="28" height="28" viewBox="0 0 24 24">{IKON[ikon](ana ? r.murekkep : r.fildisi)}</Svg></View>} />;
   return (
@@ -64,7 +64,7 @@ export function YeniMasa({ geri, git, istek, masa, hataSoyle, bildir }) {
   const kur = async (id, basla) => {
     if (mesgul.current) return;
     mesgul.current = true;
-    const y = await istek('masaKur', { oyun: id, ayar: (a.oyunAyar || {})[id], hiz: a.hiz });
+    const y = await istek('masaKur', masaIstegi(a, oyunBul(id), cevrimici));
     mesgul.current = false;
     if (!y.tamam) return hataSoyle(y.hata);
     if (basla) {

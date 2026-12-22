@@ -71,5 +71,10 @@ Aynı olay her oyunda aynı sesi çıkarır: sıra sende (la, re), topladın, ce
 - Kartta yalnız kartın kendi yolları (ve çoklu seçimde seçimin eylemleri) bulunur. Oyunun düğmeleri ve okuma eylemleri yalnız durum satırındadır.
 - Süs olan her çizim ekran okuyucudan gizlidir.
 
+- Az önce okunan yinelenmez: rakibin hamlesi okunduktan sonra yalnız "Sıra sende" denir (gorunum.kisa). Sonucu değiştirmeyen ayrıntı ("ortadan taş çekti") okunmaz, Olan bitenler'de durur (sus).
+- Oyuncunun kendi adı ona okunmaz: "Yaman senden kart çekti", "Sen başlıyorsun" (banaGore).
+- Çoklu seçimde her dokunuş sonucu söyler: "Seçildi, 3 seçili", "Seçildi, 200 puan". Düğme de seçimi yazar: "3 kartı As diye at".
+- Oyuncu satırı kişiden bağımsız yazılır ("toplanan 12 kart"), çünkü "Sen" için de aynı metin kullanılır.
+
 ## Dil
 Düğme ne yapıyorsa onu söyler: "Masayı kur", "Elini aç, 104". Aynı işin adı her yerde aynıdır. Hata iletisi neyin olmadığını ve ne yapılacağını söyler, özür dilemez.

@@ -56,7 +56,7 @@ export default {
     let bitti = false;
     if (yeni === 99) { b.yap(k, 'tam 99 yaptı ve turu kazandı', 'elbitti'); diger.forEach((i) => kaybet(b, i, 2)); bitti = true; } else if (yeni > 99) { b.yap(k, '99’u geçti ve turu bitirdi', 'elbitti'); kaybet(b, k, 2); bitti = true; }
     const c = canli(d);
-    if (c.length <= 1) return b.bitir(d.jeton, { birim: 'jeton', guc: d.jeton.map((_, i) => (d.elendi[i] ? d.cikis.indexOf(i) : b.n)) });
+    if (c.length <= 1) return b.bitir(d.jeton, { birim: 'jeton', notlar: d.jeton.map((j, i) => (d.elendi[i] ? 'elenen' : `${j} jeton`)), guc: d.jeton.map((_, i) => (d.elendi[i] ? d.cikis.indexOf(i) : b.n)) });
     if (bitti) { d.turu++; d.baslayan = b.sonraki(d.baslayan); return dagit(b); }
     if (!d.elendi[k]) {
       if (!d.deste.length) { const u = d.atilan.pop(); d.deste = b.karistir(d.atilan); d.atilan = [u]; }
@@ -87,11 +87,11 @@ export default {
     const hm = benim ? this.hamleler(d, k) : [];
     const uz = (h) => { const t = sonuclar(gercek(h.c), d.toplam).find((x) => x[1] === h.s)[0]; return t; };
     return {
-      durum: `Toplam ${d.toplam}`,
+      durum: `Toplam ${d.toplam}`, kisa: '',
       oyuncular: d.jeton.map((j, i) => (d.elendi[i] ? 'elendi' : `${j} jeton`)),
       bolgeler: [
-        { ad: `Yığın, toplam ${d.toplam}`, tur: 'sira', masa: true, bos: 'Yığın boş', ogeler: ust === undefined ? [{ id: 't', e: 'Toplam 0', g: { t: 'pul', d: 0 } }] : [{ id: 'y' + d.atilan.length, e: kartAdi(gercek(ust)), g: kartG(gercek(ust)) }, { id: 't' + d.toplam, e: `Toplam ${d.toplam}`, g: { t: 'pul', d: d.toplam } }] },
-        { ad: 'Elin', tur: 'sira', el: true, bos: 'Elendin', ogeler: diz(d.eller[k], (c) => deger(c)).map((c) => { const s = hm.filter((h) => h.c === c); const o = kartOge(gercek(c)); return { ...o, id: c, h: s.length === 1 ? s[0] : undefined, secenek: s.length > 1 ? s.map((h) => ({ e: `${h.s > 0 ? h.s + ' ekle' : -h.s + ' çıkar'}, toplam ${uz(h)}`, h })) : undefined, soru: kartAdi(gercek(c)), e: o.e + (s.length === 1 ? `, toplam ${uz(s[0])} olur` : '') }; }) },
+        { ad: `Yığın, toplam ${d.toplam}`, tur: 'sira', masa: true, bos: 'Yığın boş', ogeler: ust === undefined ? [{ id: 't', e: 'Toplam 0', g: { t: 'pul', d: 0 } }] : [{ id: 'y' + d.atilan.length, e: kartAdi(gercek(ust)), g: kartG(gercek(ust)) }, { id: 't' + d.toplam, gizli: true, e: `Toplam ${d.toplam}`, g: { t: 'pul', d: d.toplam } }] },
+        { ad: 'Elin', tur: 'sira', el: true, bos: 'Elendin', ogeler: diz(d.eller[k], (c) => deger(c)).map((c) => { const s = hm.filter((h) => h.c === c); const o = kartOge(gercek(c)); return { ...o, id: c, h: s.length === 1 ? s[0] : undefined, secenek: s.length > 1 ? s.map((h) => ({ e: `${h.s > 0 ? h.s + ' ekle' : -h.s + ' çıkar'}, toplam ${uz(h)}`, h })) : undefined, soru: kartAdi(gercek(c)), e: o.e + (s.length ? `, toplam ${s.map(uz).join(' ya da ')} olur` : '') }; }) },
       ],
       bilgi: `${d.turu}. tur. Yön ${d.yon > 0 ? 'ileri' : 'geri'}.`,
     };

@@ -108,7 +108,7 @@ export default {
       return sirayaGec(b, h.h);
     }
     if (c.t === 'hs') y.sinir = true; else { y.engel = c.t; y.yesil = false; }
-    b.ozel(h.h, `Dikkat, sana ${adi(c)} atıldı.`, 'ceza');
+    b.ozel(h.h, c.t === 'hs' ? 'Artık en çok 50 mil gidebilirsin.' : `Durdun, çaresi ${adi({ t: CARE[c.t] })}.`, 'ceza');
     sirayaGec(b, b.sonraki(k));
   },
   bot(b, k, z) {
@@ -138,6 +138,7 @@ export default {
     const durum = (o) => (o.engel ? kucukHarf(K[o.engel][0]) : gider(o) ? 'yolda' : 'yeşil ışık bekliyor') + (o.sinir ? ', hız sınırı var' : '') + (o.koruma.length ? ', korumalar: ' + o.koruma.map((x) => kucukHarf(K[x][0])).join(', ') : '');
     const el = [...d.eller[k]].sort((x, y) => SIRA[sinif(x)] - SIRA[sinif(y)] || (typeof x.t === 'number' ? x.t - y.t : String(x.t) < String(y.t) ? -1 : 1));
     return {
+      kisa: '',
       durum: `${d.o[k].km} mildesin, ${durum(d.o[k])}`,
       oyuncular: d.o.map((o) => `${o.km} mil, ${durum(o)}`),
       bolgeler: [
@@ -148,10 +149,12 @@ export default {
           if (sinif(c) === 'engel') hedefler(b, d, k, c).forEach((h) => s.push({ e: `${b.ad(h)} oyuncusuna at, ${d.o[h].km} milde`, h: { k: 'oyna', c: c.id, h } }));
           else if (oynanir(b, d, k, c)) s.push({ e: 'Oyna', h: { k: 'oyna', c: c.id } });
           const uygun = s.length > 0;
-          s.push({ e: 'Kartı at, oynama', h: { k: 'at', c: c.id } });
-          return { id: c.id, e: adi(c), g: g(c), pasif: !uygun, secenek: s, soru: adi(c) };
+          const at = { e: 'Kartı at, oynama', h: { k: 'at', c: c.id } };
+          // Tek yolu olan kart doğrudan oynanır; atmak rotorda ve alttaki Kart at düğmesinde
+          return s.length === 1 ? { id: c.id, e: adi(c), g: g(c), h: s[0].h, yan: [at] } : { id: c.id, e: adi(c), g: g(c), pasif: !uygun, secenek: [...s, at], soru: adi(c) };
         }) },
       ],
+      eylemler: benim ? [{ e: 'Kart at', soru: 'Hangi kartı atacaksın?', secenek: el.map((c) => ({ e: adi(c), h: { k: 'at', c: c.id } })) }] : [],
       bilgi: `Destede ${d.deste.length} kart var.`,
     };
   },

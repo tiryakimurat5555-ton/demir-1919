@@ -46,7 +46,7 @@ export default {
     d.eller[k] = d.eller[k].filter((c) => !h.sec.includes(c));
     d.yer.push(...h.sec);
     d.son = { k, c: h.sec, d: d.sirali };
-    b.yap(k, `${h.sec.length} kart attı: ${h.sec.length} tane ${DEGERLER[d.sirali]} dedi`, 'kart');
+    b.yap(k, `${h.sec.length} tane ${DEGERLER[d.sirali]} dedi`, 'kart');
     if (!d.eller[k].length) b.yap(k, 'son kartını attı', 'tekkart');
     d.sirali = (d.sirali % 13) + 1;
     d.sira = b.sonraki(k);
@@ -77,14 +77,15 @@ export default {
     if (benim) {
       if (d.son) eylemler.push({ e: `Blöf de, ${b.ad(d.son.k)}`, h: { k: 'blof' } });
       if (bekle) eylemler.push({ e: 'İnanıyorum', h: { k: 'inan' } });
-      else eylemler.push({ e: `Seçilenleri ${DEGERLER[d.sirali]} diye at`, h: { k: 'at' }, secimli: true, ana: true });
+      else eylemler.push({ e: `Seçilenleri ${DEGERLER[d.sirali]} diye at`, h: { k: 'at' }, secimli: true, eSay: `{n} kartı ${DEGERLER[d.sirali]} diye at`, ana: true });
     }
     return {
-      durum: `Sıradaki değer ${DEGERLER[d.sirali]}, yerde ${d.yer.length} kart` + (d.son ? `. ${b.ad(d.son.k)} ${d.son.c.length} tane ${DEGERLER[d.son.d]} dedi` : ''),
+      durum: `Sıradaki değer ${DEGERLER[d.sirali]}, ${d.yer.length ? `yerde ${d.yer.length} kart` : 'yer boş'}` + (d.son ? `. ${d.son.k === k ? '' : b.ad(d.son.k) + ' '}${d.son.c.length} tane ${DEGERLER[d.son.d]} ${d.son.k === k ? 'dedin' : 'dedi'}` : ''),
+      kisa: `Sıradaki değer ${DEGERLER[d.sirali]}`,
       oyuncular: d.eller.map((e) => `${e.length} kart`),
       bolgeler: [
         { ad: 'Yer', tur: 'sira', masa: true, bos: 'Yer boş', ogeler: d.yer.length ? [{ id: 'y', e: `${d.yer.length} kapalı kart`, g: kapali, yigin: Math.min(3, d.yer.length - 1) }] : [] },
-        { ad: 'Elin', tur: 'sira', el: true, coklu: benim && !bekle, ogeler: d.eller[k].map((c) => kartOge(c)) },
+        { ad: 'Elin', tur: 'sira', el: true, coklu: benim && !bekle, enCok: 4, ogeler: d.eller[k].map((c) => kartOge(c)) },
       ],
       eylemler,
     };

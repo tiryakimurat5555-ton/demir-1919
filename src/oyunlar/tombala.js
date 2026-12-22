@@ -71,6 +71,7 @@ export default {
     const kalan = (x) => x.flat().filter((y) => y && !acik.has(y));
     return {
       durum: d.cikan.length ? `Son çıkan ${d.cikan[d.cikan.length - 1]}. Sende kalan ${kalan(kr).length} sayı` : 'Torba hazır',
+      kisa: '',
       oyuncular: d.kartlar.map((x, i) => `${kalan(x).length} sayı kaldı, ${d.puan[i]} puan`),
       bolgeler: [
         { ad: 'Son çıkanlar', tur: 'sira', masa: true, bos: 'Henüz taş çekilmedi', ogeler: d.cikan.slice(-5).reverse().map((s) => ({ id: s, e: String(s), g: { t: 'pul', d: s } })) },

@@ -1,5 +1,6 @@
 import { test, expect } from 'bun:test';
 import { SunucuCekirdegi } from '../src/cekirdek/sunucu';
+import { banaGore } from '../src/cekirdek/masa';
 
 function kur(durum) {
   let n = 1; const is = []; const gelen = {}; let son = null; let saat = 0;
@@ -120,4 +121,14 @@ test('seçenekler, kaydetme, kaldığı yerden sürdürme ve geri dönme', async
   iyi(await s.i('a', 'ayril')); const h = iyi(await s.i('a', 'kayitlar'))[0]; expect(h.durum).toBe('bekliyor');
   const z = iyi(await s.i('a', 'kayitAc', { id: h.id })); expect(z.koltuklar.length).toBe(2); expect(z.ayar.eller).toBe('3'); expect(iyi(await s.i('a', 'kayitlar')).length).toBe(1);
   iyi(await s.i('a', 'kayitSil', { id: h.id })); expect(iyi(await s.i('a', 'kayitlar')).length).toBe(0);
+});
+
+test('kişi sayısı, bilgisayar gücü ve metnin kişiye göre düzelmesi', async () => {
+  const s = kur(); for (const [o, ad] of [['a', 'Murat'], ['b', 'Bahar']]) iyi(await s.i(o, 'kayit', { ad, parola: 'gizli12' }));
+  const m = iyi(await s.i('a', 'masaKur', { oyun: 'renk', kisi: 4, zorluk: 0 })); expect(m.durum).toBe('bekliyor'); expect(m.koltuklar.length).toBe(4);
+  iyi(await s.i('b', 'katil', { id: m.id })); iyi(await s.i('a', 'kisi', { n: 3 })); let g = iyi(await s.i('a', 'masam')); expect(g.koltuklar.map((k) => !!k.bot)).toEqual([false, true, false]);
+  kotu(await s.i('b', 'kisi', { n: 5 })); kotu(await s.i('a', 'kisi', { n: 9 })); iyi(await s.i('a', 'kisi', { n: 2 })); expect(kotu(await s.i('b', 'baslat'))).toContain('kuran');
+  iyi(await s.i('a', 'kisi', { n: 5, zorluk: 1 })); iyi(await s.i('a', 'ayarDegis', { zorluk: 2 })); g = iyi(await s.i('a', 'masam')); expect(g.koltuklar.filter((k) => k.bot).every((k) => k.zorluk === 2)).toBe(true);
+  expect(banaGore('Yaman Murat oyuncusundan kart çekti.', 'Murat')).toBe('Yaman senden kart çekti.'); expect(banaGore('Murat beyaz taşlarla başlıyor.', 'Murat')).toBe('Sen beyaz taşlarla başlıyorsun.');
+  expect(banaGore('2. el. Okey Mavi 5. Murat başlıyor.', 'Murat')).toBe('2. el. Okey Mavi 5. Sen başlıyorsun.'); expect(banaGore('Muratcan Murat_1 Murat oyuncusuna Kaza attı.', 'Murat')).toBe('Muratcan Murat_1 sana Kaza attı.');
 });

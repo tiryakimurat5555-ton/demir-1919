@@ -48,7 +48,7 @@ export default {
   },
   oyna(b, k, h) {
     const d = b.d;
-    if (h.k === 'cek') { const c = d.yigin.pop(); d.eller[k].push(c); d.asama = 'at'; b.yap(k, 'ortadan taş çekti', 'tascek', `${tasAdi(c, d.ok)} çektin`); return; }
+    if (h.k === 'cek') { const c = d.yigin.pop(); d.eller[k].push(c); d.asama = 'at'; b.yap(k, 'ortadan taş çekti', 'tascek', `${tasAdi(c, d.ok)} çektin`, 'diger'); return; }
     if (h.k === 'yerden') { const c = d.atilan[b.sonraki(k, -1)].pop(); d.eller[k].push(c); d.asama = 'at'; b.yap(k, `yerden ${tasAdi(c, d.ok)} aldı`, 'tascek'); return; }
     d.eller[k].splice(d.eller[k].indexOf(h.c), 1);
     if (h.k === 'bitir') {

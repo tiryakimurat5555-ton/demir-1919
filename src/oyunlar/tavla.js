@@ -113,7 +113,7 @@ export default {
     const hd = h.a - h.z;
     const r = 1 - k;
     // Herkese kendi numarasıyla anlat
-    const metin = (kim) => { const n = (x) => (kim === k ? x : 25 - x); return hd < 1 ? `${n(h.a)} hanesinden pul topladı` : h.a === 25 ? `kırığını ${n(hd)} hanesine soktu` : `${n(h.a)} hanesinden ${n(hd)} hanesine oynadı`; };
+    const metin = (kim) => { const n = (x) => (kim === k ? x : 25 - x); return hd < 1 ? `${n(h.a)}. haneden pul topladı` : h.a === 25 ? `kırığını ${n(hd)}. haneye soktu` : `${n(h.a)}. haneden ${n(hd)}. haneye oynadı`; };
     b.m.olaylar.push({ no: ++b.m.no, m: `${b.ad(k)} ${metin(r)}${y.vurdu ? ' ve pul kırdı' : ''}.`, ses: y.vurdu ? 'saldiri' : hd < 1 ? 'topla' : 'pul', kim: k, ozel: { [k]: (metin(k) + (y.vurdu ? ' ve pul kırdı' : '')).replace(/^./, (c) => buyukHarf(c)) + 'n.' } });
     if (d.cik[k] === 15) {
       const mars = d.cik[r] === 0;
@@ -156,8 +156,9 @@ export default {
     const noktalar = [];
     for (let n = 24; n >= 1; n--) { const x = ben(d, k, n), y = rakip(d, k, n); noktalar.push({ n, kim: x ? 0 : y ? 1 : -1, adet: x || y, e: x ? `${n}. hane, ${x} pulun` : y ? `${n}. hane, rakibin ${y} pulu` : `${n}. hane, boş` }); }
     return {
-      durum: d.zar.length ? `Kalan zar ${d.zar.join(', ')}` : benim ? 'Zar atmaya hazırsın' : 'Rakip oynuyor',
-      oyuncular: [0, 1].map((x) => `${+b.ayar.sayi > 1 ? d.sayi[x] + ' sayı, ' : ''}${d.cik[x]} pul topladı, yolu ${pip(x)}` + (d.kirik[x] ? `, ${d.kirik[x]} kırık` : '')),
+      kisa: '',
+      durum: d.zar.length ? `Kalan zar ${d.zar.join(', ')}` : benim ? 'Zar at' : 'Rakip oynuyor',
+      oyuncular: [0, 1].map((x) => `${+b.ayar.sayi > 1 ? d.sayi[x] + ' sayı, ' : ''}toplanan ${d.cik[x]} pul, kalan yol ${pip(x)}` + (d.kirik[x] ? `, ${d.kirik[x]} kırık` : '')),
       bolgeler: [
         { ad: 'Zarlar', tur: 'sira', masa: true, gizleBos: true, bos: 'Zar atılmadı', ogeler: d.zar.map((x, i) => ({ id: i, e: String(x), g: { t: 'zar', d: x } })) },
         { ad: 'Tahta', tur: 'tavla', noktalar, kirik: [d.kirik[k], d.kirik[r]], cik: [d.cik[k], d.cik[r]], gidis: l.map((h) => { const t = h.a - h.z; return { a: h.a, b: Math.max(0, t), h, e: t < 1 ? `Topla, ${h.z} ile` : `${t}. haneye, ${h.z} ile` + (rakip(d, k, t) === 1 ? ', kırar' : ben(d, k, t) === 1 ? ', kapı olur' : ben(d, k, t) ? '' : ', açık kalır') }; }) },

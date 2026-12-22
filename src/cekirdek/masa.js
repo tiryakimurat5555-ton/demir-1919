@@ -8,6 +8,7 @@
 //   dogrula(b,k,h)    (isteğe bağlı) seçimli hamlelerin denetimi: hata metni, '' (geçerli) ya da undefined (listeye bak)
 //   oyna(b,k,h)       hamleyi uygular; b.yap / b.yaz / b.ozel ile duyurur; bitince b.bitir(puanlar)
 //   bot(b,k,zorluk)   bilgisayarın hamlesi
+//                     gorunum.kisa: sıra gelince okunan kısa söz ('' → yalnız "Sıra sende"); az önce okunanı yineleme
 //   gorunum(b,k)      k koltuğunun GÖREBİLECEĞİ her şey (gizli bilgi buraya konmaz)
 import { buyuk } from './dil';
 import { oyunBul } from '../oyunlar';
@@ -32,9 +33,23 @@ function rasgele(m) {
   return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
 }
 
+// Ortak metinde kendi adı geçen oyuncuya göre düzeltir: "Yaman Murat oyuncusundan aldı" → "Yaman senden aldı"
+const harfMi = (c) => !!c && (c.toLowerCase() !== c.toUpperCase() || /[0-9_]/.test(c));
+export function banaGore(metin, ad) {
+  if (!metin || !metin.includes(ad)) return metin;
+  const l = metin.split(ad);
+  let s = l[0];
+  for (let i = 1; i < l.length; i++) s += (harfMi(s[s.length - 1]) || harfMi(l[i][0]) ? ad : '\u0001') + l[i];
+  s = s.replace(/(^|[.!?] )\u0001/g, '$1\u0002\u0001').replace(/\u0001 oyuncusundan/g, 'senden').replace(/\u0001 oyuncusunda/g, 'sende').replace(/\u0001 oyuncusunun/g, 'senin').replace(/\u0001 oyuncusunu/g, 'seni').replace(/\u0001 oyuncusuna/g, 'sana')
+    .replace(/\u0001 ([^.\u0001]*)başlıyor\./g, 'sen $1başlıyorsun.').replace(/\u0001 açıyor/g, 'sen açıyorsun').replace(/\u0001/g, 'sen');
+  return s.replace(/\u0002(.)/g, (_, h) => buyuk(h)); // \u0002: cümle başı
+}
+const eksi = (s) => s && s.replace(/(^|[ (])-(\d)/g, '$1eksi $2');
+
 export function baglam(m) {
-  const olay = (metin, ses, kim, ozel) => {
-    m.olaylar.push({ no: ++m.no, m: metin, ses, kim, ozel });
+  // sus: true → kimseye, 'diger' → yalnız yapanın kendisine okunur; "Olan bitenler" içinde hep durur
+  const olay = (metin, ses, kim, ozel, sus) => {
+    m.olaylar.push({ no: ++m.no, m: metin, ses, kim, ozel, sus });
     if (m.olaylar.length > OLAY_SINIRI) m.olaylar.splice(0, m.olaylar.length - OLAY_SINIRI);
   };
   const b = {
@@ -52,17 +67,19 @@ export function baglam(m) {
     },
     ad: (k) => m.koltuklar[k].ad,
     // Herkese aynı metin
-    yaz: (metin, ses) => olay(buyuk(metin), ses),
-    // "Murat kupa 5 oynadı" / kendisine "Kupa 5 oynadın". Metin -dı ile biten fiille bitmeli.
-    yap: (k, metin, ses, kendine) => olay(`${m.koltuklar[k].ad} ${metin}.`, ses, k, { [k]: buyuk(kendine || metin.replace('sırasını', 'sıranı').replace('filosunu', 'filonu') + 'n') + '.' }),
+    yaz: (metin, ses, ozel) => olay(buyuk(metin), ses, undefined, ozel),
+    // "Murat kupa 5 oynadı" / kendisine "Kupa 5 oynadın". Metin -dı ile biten fiille bitmeli; "geçti ve bitirdi" → "geçtin ve bitirdin"
+    yap: (k, metin, ses, kendine, sus) => olay(`${m.koltuklar[k].ad} ${metin}.`, ses, k, { [k]: buyuk(kendine || metin.replace('sırasını', 'sıranı').replace('filosunu', 'filonu').replace(/([dt][ıiuü])(?= ve |, )/g, '$1n') + 'n') + '.' }, sus),
     // Yalnız bir koltuğun duyacağı bilgi
-    ozel: (k, metin, ses) => olay(null, ses, k, { [k]: metin }),
+    ozel: (k, metin, ses, sus) => olay(null, ses, k, { [k]: metin }, sus),
     sonraki: (k, adim = 1) => (((k + adim) % b.n) + b.n) % b.n,
     // puanlar: koltuk başına sayı; buyukIyi=false ise düşük puan kazanır
-    bitir: (puanlar, { buyukIyi = true, birim = 'puan', takim, guc } = {}) => {
+    bitir: (puanlar, { buyukIyi = true, birim = 'puan', takim, guc, notlar } = {}) => {
       // guc: sıralama puanlardan başka bir ölçüye göreyse (elenme sırası gibi), büyük olan önde
       const g = (x) => (guc ? guc[x.k] : buyukIyi ? x.p : -x.p);
       const sirali = puanlar.map((p, k) => ({ k, p })).sort((x, y) => g(y) - g(x));
+      // notlar: puanı olmayan oyunlarda sonuç satırında yazan söz ("elenen", "son kalan")
+      if (notlar) sirali.forEach((s) => { s.not = notlar[s.k]; });
       let yer = 0;
       sirali.forEach((s, i) => { if (i === 0 || g(s) !== g(sirali[i - 1])) yer = i + 1; s.yer = yer; });
       m.sonuc = { siralama: sirali, birim, takim: !!takim, berabere: sirali.every((s) => s.yer === 1) };
@@ -137,10 +154,10 @@ export function masaGorunumu(m, k) {
     id: m.id, oyun: m.oyun, kuran: m.kuran, acik: m.acik, ayar: m.ayar, durum: m.durum, ben: k, sonuc: m.sonuc,
     hamleNo: m.hamleNo, no: m.no, sohbet: m.sohbet,
     koltuklar: m.koltuklar.map((x) => ({ ad: x.ad, bot: !!x.bot, zorluk: x.zorluk, ayrildi: !!x.ayrildi })),
-    olaylar: m.olaylar.filter((x) => x.m || (x.ozel && x.ozel[k])).map((x) => ({ no: x.no, m: (x.ozel && x.ozel[k]) || x.m, ses: x.ses, ben: x.kim === k })),
+    olaylar: m.olaylar.filter((x) => x.m || (x.ozel && x.ozel[k])).map((x) => ({ no: x.no, m: eksi(banaGore((x.ozel && x.ozel[k]) || x.m, m.koltuklar[k].ad)), ses: x.ses, ben: x.kim === k, sus: x.sus === true || (x.sus === 'diger' && x.kim !== k) || undefined })),
     sira: m.d ? m.d.sira : -1,
   };
-  if (m.d) g.g = oyunBul(m.oyun).gorunum(baglam(m), k);
+  if (m.d) { g.g = oyunBul(m.oyun).gorunum(baglam(m), k); g.g.bilgi = eksi(banaGore(g.g.bilgi, m.koltuklar[k].ad)); }
   return g;
 }
 
@@ -151,7 +168,7 @@ export function izleyiciGorunumu(m) {
   const g = {
     id: m.id, oyun: m.oyun, kuran: m.kuran, acik: m.acik, ayar: m.ayar, durum: m.durum, ben: -1, izleyici: true, sonuc: m.sonuc, hamleNo: m.hamleNo, no: m.no, sohbet: m.sohbet,
     koltuklar: m.koltuklar.map((x) => ({ ad: x.ad, bot: !!x.bot, zorluk: x.zorluk, ayrildi: !!x.ayrildi })),
-    olaylar: m.olaylar.filter((x) => x.m).map((x) => ({ no: x.no, m: x.m, ses: x.ses })), sira: m.d ? m.d.sira : -1,
+    olaylar: m.olaylar.filter((x) => x.m).map((x) => ({ no: x.no, m: eksi(x.m), ses: x.ses, sus: x.sus ? true : undefined })), sira: m.d ? m.d.sira : -1,
   };
   if (m.d) {
     const o = oyunBul(m.oyun), n = m.koltuklar.length, b = baglam(m), v = m.koltuklar.map((_, k) => o.gorunum(b, k));

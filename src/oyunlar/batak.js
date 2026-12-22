@@ -56,7 +56,8 @@ function elBitir(b) {
     d.puan[k] += fark[k];
   }
   const tuttu = t[d.sahip] >= d.teklif;
-  b.yaz(`El bitti. ${b.ad(d.sahip)} ${d.teklif} demişti, ${t[d.sahip]} aldı; ${tuttu ? 'ihaleyi tuttu' : 'battı'}. Puanlar: ` + d.puan.map((p, k) => `${b.ad(k)} ${p}`).join(', ') + '.', 'elbitti');
+  const puanlar = '. Puanlar: ' + d.puan.map((p, k) => `${b.ad(k)} ${p}`).join(', ') + '.';
+  b.yaz(`El bitti. ${b.ad(d.sahip)} ${d.teklif} demişti, ${t[d.sahip]} aldı; ${tuttu ? 'ihaleyi tuttu' : 'battı'}` + puanlar, 'elbitti', { [d.sahip]: `El bitti. ${d.teklif} demiştin, ${t[d.sahip]} aldın; ${tuttu ? 'ihaleyi tuttun' : 'battın'}` + puanlar });
   if (d.el >= +b.ayar.eller) return b.bitir(d.puan, { takim: esli(b) });
   d.el++;
   d.dagitan = b.sonraki(d.dagitan);
@@ -146,15 +147,15 @@ export default {
     const d = b.d;
     const kozAd = d.koz >= 0 ? TURLER[d.koz] : '';
     let durum;
-    if (d.asama === 'ihale') durum = d.sahip >= 0 ? `İhale ${b.ad(d.sahip)} üzerinde, ${d.teklif}` : 'İhale başlıyor, en az 5';
-    else if (d.asama === 'koz') durum = `${b.ad(d.sahip)} koz seçiyor, ihale ${d.teklif}`;
-    else durum = d.yer.length ? 'Yerde ' + d.yer.map((y) => kartAdi(y.c)).join(', ') : 'Yer boş, ilk kart atılacak';
+    if (d.asama === 'ihale') durum = d.sahip >= 0 ? `İhale ${d.sahip === k ? 'sende' : b.ad(d.sahip) + ' oyuncusunda'}, ${d.teklif}` : 'İhale başlıyor, en az 5';
+    else if (d.asama === 'koz') durum = d.sahip === k ? `Kozu seç, ihale ${d.teklif}` : `${b.ad(d.sahip)} koz seçiyor, ihale ${d.teklif}`;
+    else durum = d.yer.length ? 'Yerde ' + d.yer.map((y) => kartAdi(y.c)).join(', ') : d.sira === k ? 'İlk kartı sen at' : 'Yer boş';
     const g = d.asama === 'oyun' && d.sira === k ? gecerli(d, k) : [];
     const eylemler = [];
     if (d.sira === k && d.asama !== 'oyun') for (const h of this.hamleler(d, k)) eylemler.push({ e: h.k === 'pas' ? 'Pas' : h.k === 'soyle' ? `${h.s} de` : `Koz ${TURLER[h.t]}`, h });
     return {
-      durum,
-      oyuncular: [0, 1, 2, 3].map((i) => `${d.puan[i]} puan, ${d.alinan[i]} el aldı` + (d.sahip === i && d.asama !== 'ihale' ? `, ihale ${d.teklif}` : '') + (d.asama === 'ihale' && d.pas[i] ? ', pas' : '')),
+      durum, kisa: d.asama === 'oyun' && d.yer.length ? '' : undefined,
+      oyuncular: [0, 1, 2, 3].map((i) => `${d.puan[i]} puan, ${d.alinan[i]} el` + (d.sahip === i && d.asama !== 'ihale' ? `, ihale ${d.teklif}` : '') + (d.asama === 'ihale' && d.pas[i] ? ', pas' : '')),
       bolgeler: [
         { ad: 'Yer', tur: 'sira', masa: true, bos: 'Yer boş', ogeler: d.yer.map((y) => ({ id: y.c, e: `${b.ad(y.k)}: ${kartAdi(y.c)}`, g: kartG(y.c), alt: b.ad(y.k) })) },
         { ad: 'Elin', tur: 'sira', el: true, ogeler: d.eller[k].map((c) => ({ ...kartOge(c, g.includes(c) ? { k: 'at', c } : undefined), pasif: g.length > 0 && !g.includes(c) })) },

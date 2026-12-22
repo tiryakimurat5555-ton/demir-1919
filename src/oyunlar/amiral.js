@@ -88,7 +88,7 @@ export default {
         if (s) ey.push({ e: d.dik[k] ? 'Yön: aşağı' : 'Yön: sağa', h: { k: 'cevir' } });
         if (ben.length) ey.push({ e: 'Temizle', h: { k: 'temizle' } });
       }
-      return { durum: benim ? (s ? `${s[0]} için başlangıç karesi seç, ${s[1]} kare` : 'Filon dizildi') : 'Rakip filosunu diziyor', oyuncular: d.gemi.map((g, i) => (i === k ? `${g.length} gemi dizdi` : 'diziyor')), bolgeler: [{ ad: 'Senin denizin', tur: 'tahta', stil: 'deniz', satir: 10, sutun: 10, hucreler: benimT }], eylemler: ey };
+      return { durum: benim ? (s ? `${s[0]} için başlangıç karesi seç, ${s[1]} kare` : 'Filon dizildi') : 'Rakip filosunu diziyor', oyuncular: d.gemi.map((g, i) => (i === k ? `yerleşen ${g.length} gemi` : 'gemilerini diziyor')), bolgeler: [{ ad: 'Senin denizin', tur: 'tahta', stil: 'deniz', satir: 10, sutun: 10, hucreler: benimT, hizli: benim && !!s, katla: true }], eylemler: ey };
     }
     const hedef = Array.from({ length: 100 }, (_, c) => {
       const v = d.atis[k].includes(c), g = d.gemi[r].findIndex((x) => x.includes(c));
@@ -97,7 +97,7 @@ export default {
     });
     const kal = d.gemi[r].map((g, i) => (batti(g, d.atis[k]) ? null : `${GEMI[i][0]} ${GEMI[i][1]}`)).filter(Boolean);
     return {
-      durum: `Rakibin ${kal.length} gemisi kaldı`,
+      durum: `Rakibin ${kal.length} gemisi kaldı`, kisa: '',
       oyuncular: [0, 1].map((x) => `${d.gemi[x].filter((g) => !batti(g, d.atis[1 - x])).length} gemi, ${d.atis[x].length} atış`),
       bolgeler: [
         { ad: 'Rakibin denizi', tur: 'tahta', stil: 'deniz', satir: 10, sutun: 10, hucreler: hedef, hizli: benim },

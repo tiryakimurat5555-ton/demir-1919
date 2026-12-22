@@ -59,7 +59,7 @@ export default {
   ],
   ayarlar: [
     { id: 'hedef', ad: 'Hedef', v: '101', secenekler: [['0', 'Tek el'], ['51', '51 puan'], ['101', '101 puan'], ['151', '151 puan']] },
-    { id: 'es', ad: 'Dört kişide eşli', v: 'evet', secenekler: [['evet', 'Eşli'], ['hayir', 'Herkes tek']] },
+    { id: 'es', ad: 'Dört kişiyle oynarken', v: 'evet', secenekler: [['evet', 'Eşli'], ['hayir', 'Herkes tek']] },
   ],
   kur(b) {
     Object.assign(b.d, { el: 1, puan: Array(takimlar(b)).fill(0), baslayan: b.tam(b.n) });
@@ -110,8 +110,8 @@ export default {
     const d = b.d, ust = d.yer[d.yer.length - 1];
     const yer = d.yer.length ? `Yerde ${d.yer.length} kart, üstte ${kartAdi(ust)}` : 'Yer boş';
     return {
-      durum: yer,
-      oyuncular: b.m.koltuklar.map((_, i) => `${d.puan[takim(b, i)]} puan, ${d.toplanan[takim(b, i)].length} kart topladı`),
+      durum: yer, kisa: '',
+      oyuncular: b.m.koltuklar.map((_, i) => `${d.puan[takim(b, i)]} puan, toplanan ${d.toplanan[takim(b, i)].length} kart`),
       bolgeler: [
         { ad: 'Yer', tur: 'sira', masa: true, ogeler: ust === undefined ? [] : [{ id: 'yer', e: yer, g: kartG(ust), yigin: Math.min(3, d.yer.length - 1) }], bos: 'Yer boş' },
         { ad: 'Elin', tur: 'sira', el: true, ogeler: diz(d.eller[k]).map((c) => kartOge(c, { k: 'at', c })) },

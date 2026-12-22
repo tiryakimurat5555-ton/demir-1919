@@ -39,7 +39,7 @@ export default {
     b.yap(kay, 'bir zar kaybetti', 'ceza');
     if (!d.adet[kay]) { d.elenen.push(kay); b.yap(kay, 'elendi', 'ceza'); }
     const kal = d.adet.filter((x) => x).length;
-    if (kal === 1) return b.bitir(b.m.koltuklar.map((_, i) => (d.adet[i] ? b.n : d.elenen.indexOf(i) + 1)), { birim: 'sıra puanı' });
+    if (kal === 1) return b.bitir(b.m.koltuklar.map((_, i) => (d.adet[i] ? b.n : d.elenen.indexOf(i) + 1)), { notlar: d.adet.map((n) => (n ? 'son kalan' : 'elenen')) });
     d.sira = kay;
     turBaslat(b);
   },
@@ -70,7 +70,8 @@ export default {
       }
     }
     return {
-      durum: t ? `${b.ad(t.k)}: ${t.a} tane ${SAYI[t.s]}` : 'İlk iddia bekleniyor',
+      durum: t ? `${t.k === k ? 'Sen' : b.ad(t.k)}: ${t.a} tane ${SAYI[t.s]}` : benim ? 'İlk iddiayı sen söyle' : 'İlk iddia bekleniyor',
+      kisa: t ? '' : 'İlk iddiayı sen söyle',
       oyuncular: d.adet.map((n) => (n ? `${n} zar` : 'elendi')),
       bolgeler: [
         { ad: 'Son iddia', tur: 'sira', masa: true, gizleBos: true, bos: 'Henüz iddia yok', ogeler: t ? [{ id: 't', e: `${t.a} tane ${SAYI[t.s]}`, g: { t: 'zar', d: t.s }, alt: `${t.a} tane` }] : [] },

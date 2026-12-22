@@ -52,6 +52,9 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - 3.0 (22 Aralık, Murat: "Farkle yap. Ayrıca online bir oyun salonunda neler ne özellikler olur araştır ekle uygulamaya"): src/ekran/Salon.js (genel sohbet, çevrimiçi oyuncular,
   özel mesaj, oyuncu profili, sıralama), masa izleme, oyuncu bekleyen masayı önerme, kimler yazabilir ayarı, oyun tamamlama yüzdesi, arkadaş geldi duyurusu; sunucu/worker.js.
   Sunucu yayında DEĞİL: çevrimdışıyken salonda yalnız Sıralama görünür. Çevrimiçi sınama: sunucu/ içinde wrangler dev, tarayıcıda window.__sunucu='ws://localhost:8787/baglan'.
+- 3.1 (22 Aralık, Murat: "Galaktik sunucusunu ortak kullanabiliriz ama şimdilik kalsın. Uygulamayı iyice oturtalım… baştan incele"): kısa anlatım (kisa, sus, banaGore), masada hazır rakip ve
+  "Kaç kişi oynasın", bilgisayar gücü masadakilere de işler, Bin Mil tek dokunuş, Farkle seçim puanı, tahta koordinatları, puansız oyunlarda sonuç sözü (notlar), Bilgi ve Kelime en az 2 kişi.
+  Sunucu ileride Galaktik İmparatorluk'un sunucusuyla ortak olabilir; Murat isteyince.
 
 ## Yayın
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,

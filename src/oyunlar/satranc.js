@@ -113,8 +113,8 @@ export default {
     'Şahı tehdit edilen oyuncu şahını kurtarmak zorundadır; kurtaramazsa mat olur ve kaybeder.',
     'Hamlesi kalmayan ama şah çekilmemiş oyuncu pattır, oyun berabere biter. Aynı konumun üç kez oluşması, elli hamle taş alınmaması ve mat için yetersiz taş da beraberliktir.',
   ],
-  ayarlar: [],
-  kur(b) { Object.assign(b.d, { o: basla(), beyaz: b.tam(2), son: null, gecmis: {}, alinan: [[], []] }); b.d.sira = b.d.beyaz; b.yaz(`${b.ad(b.d.beyaz)} beyaz taşlarla başlıyor.`, 'tas'); },
+  ayarlar: [{ id: 'renk', ad: 'Masayı kuranın rengi', v: 'sans', secenekler: [['sans', 'Şansa'], ['beyaz', 'Beyaz'], ['siyah', 'Siyah']] }],
+  kur(b) { Object.assign(b.d, { o: basla(), beyaz: b.ayar.renk === 'beyaz' ? 0 : b.ayar.renk === 'siyah' ? 1 : b.tam(2), son: null, gecmis: {}, alinan: [[], []] }); b.d.sira = b.d.beyaz; b.yaz(`${b.ad(b.d.beyaz)} beyaz taşlarla başlıyor.`, 'tas'); },
   hamleler: (d) => [...hamleler(d.o).map((h) => ({ k: 'oyna', ...h })), { k: 'cekil' }],
   oyna(b, k, h) {
     const d = b.d, r = 1 - k;
@@ -172,6 +172,7 @@ export default {
     const say = (rr) => TAS.map((a, i) => { const n = i ? o.t.filter((x) => x === i * rr).length : 0; return n && i < 6 ? `${n} ${kucukHarf(a)}` : ''; }).filter(Boolean).join(', ');
     return {
       durum: (sah ? (benim ? 'Şahın tehdit altında. ' : 'Şah çektin. ') : '') + (d.son ? `Son hamle ${kareAdi(d.son.a)} ${kareAdi(d.son.b)}` : 'Oyun başlıyor') + `, sen ${bz ? 'beyazsın' : 'siyahsın'}`,
+      kisa: d.son ? '' : undefined,
       oyuncular: [0, 1].map((x) => (x === d.beyaz ? 'Beyaz' : 'Siyah') + (d.alinan[x].length ? `, aldığı: ${d.alinan[x].map((q) => kucukHarf(TAS[q])).join(', ')}` : '')),
       bolgeler: [{ ad: 'Tahta', tur: 'tahta', stil: 'satranc', satir: 8, sutun: 8, gidis, son: d.son, hucreler: sira.map((c) => ({ id: c, e: o.t[c] ? `${TAS[Math.abs(o.t[c])]}, ${o.t[c] * r > 0 ? 'senin' : 'rakip'}, ${kareAdi(c)}` : `${kareAdi(c)}, boş`, p: o.t[c], koyu: ((c >> 3) + (c & 7)) % 2 === 1, benim: o.t[c] * r > 0, kisa: o.t[c] ? `${TAS[Math.abs(o.t[c])]} ${kareAdi(c)}` : kareAdi(c) })) }],
       eylemler: benim ? [{ e: 'Oyunu bırak', menude: true, h: { k: 'cekil' }, onay: 'Oyunu bırakırsan rakibin kazanır.' }] : [],

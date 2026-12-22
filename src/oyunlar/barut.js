@@ -23,7 +23,7 @@ function cek(b, k, alttan) {
   d.elendi[k] = true; d.cikis.push(k); d.atilan.push(...d.eller[k]); d.eller[k] = [];
   b.yap(k, 'havaya uçtu ve elendi', 'batti');
   const l = canli(d);
-  if (l.length === 1) return b.bitir(d.eller.map((_, i) => (d.elendi[i] ? d.cikis.indexOf(i) + 1 : b.n)), { birim: 'sıra puanı' });
+  if (l.length === 1) return b.bitir(d.eller.map((_, i) => (d.elendi[i] ? d.cikis.indexOf(i) + 1 : b.n)), { notlar: d.eller.map((_, i) => (d.elendi[i] ? 'patlayan' : 'son kalan')) });
   d.sira = ileri(b, k); d.hak = 1;
 }
 // Oynanan kartın etkisi (Dur ile engellenmediyse)
@@ -133,7 +133,8 @@ export default {
     if (benim && d.asama === 'gom') hm.forEach((x) => eylemler.push({ e: x.i === 'alt' ? 'En alta' : x.i === -1 ? 'Rastgele bir yere' : x.i === 0 ? 'En üste' : `Üstten ${x.i + 1}. sıraya`, h: x }));
     const ust = d.atilan[d.atilan.length - 1];
     return {
-      durum: d.asama === 'dur' && h ? `${b.ad(h.kim)} ${h.t === 'cift' ? 'çift' : h.t === 'uclu' ? 'üçlü' : h.t === 'besli' ? 'beşli' : K[h.t][0]} oynadı` + (h.kime !== undefined ? `, hedef ${b.ad(h.kime)}` : '') + (h.engel ? ', Dur dendi' : '') : d.asama === 'gom' ? (benim ? 'Patlayan kediyi desteye nereye koyacaksın?' : 'Patlayan kedi desteye konuyor') : d.asama === 'ver' ? (benim ? `${b.ad(d.isteyen)} için bir kart seç` : 'Rica edilen kart bekleniyor') : `Destede ${d.deste.length} kart, ${canli(d).length - 1} patlayan kedi` + (d.hak > 1 ? `, ${d.hak} tur oynanacak` : ''),
+      durum: d.asama === 'dur' && h ? `${h.kim === k ? '' : b.ad(h.kim) + ' '}${h.t === 'cift' ? 'çift' : h.t === 'uclu' ? 'üçlü' : h.t === 'besli' ? 'beşli' : K[h.t][0]} ${h.kim === k ? 'oynadın' : 'oynadı'}` + (h.kime !== undefined ? `, hedef ${h.kime === k ? 'sensin' : b.ad(h.kime)}` : '') + (h.engel ? ', Dur dendi' : '') : d.asama === 'gom' ? (benim ? 'Patlayan kediyi desteye nereye koyacaksın?' : 'Patlayan kedi desteye konuyor') : d.asama === 'ver' ? (benim ? `${b.ad(d.isteyen)} için bir kart seç` : 'Rica edilen kart bekleniyor') : `Destede ${d.deste.length} kart, ${canli(d).length - 1} patlayan kedi` + (d.hak > 1 ? `, ${d.hak} tur oynanacak` : ''),
+      kisa: benim && d.asama === 'oyna' ? (d.hak > 1 ? `${d.hak} tur oynayacaksın` : '') : undefined,
       oyuncular: d.eller.map((e, i) => (d.elendi[i] ? 'elendi' : `${e.length} kart`)),
       bolgeler: [
         { ad: 'Son oynanan', tur: 'sira', masa: true, bos: 'Henüz kart oynanmadı', ogeler: ust ? [{ id: ust.id, e: ad(ust), g: g(ust) }] : [] },

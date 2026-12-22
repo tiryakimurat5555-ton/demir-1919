@@ -93,6 +93,7 @@ export default {
     const l = benim ? this.hamleler(d, k) : [];
     return {
       durum: u ? `Uçlar ${u[0]} ve ${u[1]}` : 'Yer boş, istediğin taşla başla',
+      kisa: !u ? undefined : l[0] && l[0].k !== 'koy' ? 'Oynayacak taşın yok' : '',
       oyuncular: d.eller.map((e, i) => `${e.length} taş, ${d.puan[i]} puan`),
       bolgeler: [
         { ad: 'Yerdeki dizi', tur: 'zincir', masa: true, bos: 'Yer boş', taslar: d.zincir, e: d.zincir.map((t) => t.join(' ')).join(', ') },

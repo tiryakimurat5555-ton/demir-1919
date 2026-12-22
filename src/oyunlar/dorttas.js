@@ -47,8 +47,9 @@ export default {
     const d = b.d, r = k ? -1 : 1, benim = d.sira === k;
     const sutun = (c) => { const l = []; for (let x = R - 1; x >= 0; x--) { const v = d.t[x * S + c]; if (v) l.push(v * r > 0 ? 'sen' : 'rakip'); } return l; };
     return {
+      kisa: '',
       durum: d.son >= 0 ? `Son taş ${yer(d.son)}` : 'Tahta boş',
-      oyuncular: [0, 1].map((x) => (+b.ayar.oyun > 1 ? `${d.sayi[x]} oyun aldı, ` : '') + `${d.t.filter((v) => v === (x ? -1 : 1)).length} taş`),
+      oyuncular: [0, 1].map((x) => (+b.ayar.oyun > 1 ? `aldığı ${d.sayi[x]} oyun, ` : '') + `${d.t.filter((v) => v === (x ? -1 : 1)).length} taş`),
       bolgeler: [{ ad: 'Sütunlar', tur: 'dort', t: d.t.map((v) => v * r), kazanan: kazanan(d.t), sutunlar: Array.from({ length: S }, (_, c) => { const l = sutun(c); return { e: `${c + 1}. sütun, ${l.length === R ? 'dolu, ' : ''}${l.length ? 'alttan üste ' + l.join(', ') : 'boş'}`, h: benim && l.length < R ? { k: 'at', c } : undefined }; }) }],
     };
   },

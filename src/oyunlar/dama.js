@@ -77,6 +77,7 @@ export default {
     d.son = { a, b: s };
     d.bos = h.al.length || (v === 1 && Math.abs(a - s) >= 8) ? 0 : d.bos + 1;
     const oldu = v === 1 && Math.abs(d.t[s]) === 2;
+    (d.onceki = d.onceki || [null, null])[k] = { a: h.y[0], b: h.y[h.y.length - 1] };
     b.yap(k, `${h.y.map(kareAdi).join(' ')} ${h.al.length ? `ile ${h.al.length} taş aldı` : 'oynadı'}`, h.al.length ? 'topla' : 'tas');
     if (oldu) b.yap(k, 'dama yaptı', 'pisti');
     if (!damaHamleleri(d.t, -r).length) return b.bitir([0, 1].map((x) => (x === k ? 1 : 0)));
@@ -87,11 +88,13 @@ export default {
   bot(b, k, z) {
     const r = k ? -1 : 1, t = b.d.t, l = damaHamleleri(t, r);
     if (l.length === 1 || (z === 0 && b.r() < 0.3)) return hm(b.sec(l));
+    // Bir önceki hamlesini geri almasın, oyun ilerlesin
+    const o = (b.d.onceki || [])[k], geri = (h) => !!o && !h.al.length && h.yol[0] === o.b && h.yol[h.yol.length - 1] === o.a;
     const say = { n: 0, enCok: [200, 2000, 7000][z] };
     let sec = l[0];
     for (let der = 1; der <= [1, 3, 6][z] && !say.bitti; der++) {
       let a = -1e9, s = null;
-      for (const h of l) { const p = -ara(oynat(t, h, r), -r, der - 1, -1e9, -a, say) + b.r() * 3; if (say.bitti) break; if (p > a) { a = p; s = h; } }
+      for (const h of l) { const p = -ara(oynat(t, h, r), -r, der - 1, -1e9, -a, say) + b.r() * 3 - (geri(h) ? 25 : 0); if (say.bitti) break; if (p > a) { a = p; s = h; } }
       if (s && !say.bitti) sec = s;
     }
     return hm(sec);
@@ -103,6 +106,7 @@ export default {
     const say = (x, y) => d.t.filter((v) => v === x * y).length;
     return {
       durum: (l[0] && l[0].al.length ? `${l[0].al.length} taş almak zorundasın. ` : '') + (d.son ? `Son hamle ${kareAdi(d.son.a)} ${kareAdi(d.son.b)}` : 'Oyun başlıyor'),
+      kisa: l[0] && l[0].al.length ? `${l[0].al.length} taş almak zorundasın` : '',
       oyuncular: [0, 1].map((x) => `${say(x ? -1 : 1, 1)} taş, ${say(x ? -1 : 1, 2)} dama`),
       bolgeler: [{ ad: 'Tahta', tur: 'tahta', stil: 'dama', satir: 8, sutun: 8, son: d.son,
         gidis: l.map((h) => ({ a: h.yol[0], b: h.yol[h.yol.length - 1], h: hm(h), e: h.yol.slice(1).map(kareAdi).join(', sonra ') + (h.al.length ? `, ${h.al.length} taş al` : '') })),

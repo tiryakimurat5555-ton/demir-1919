@@ -237,7 +237,18 @@ const ISTEK = {
   },
   masam(_, ben) { const m = this.masasi(ben) || this.izledigi(ben); return m ? this.masaGoster(m, ben) : null; },
   // Masa seçenekleri: oyun sürerken yalnız hız ve süre değişir
-  ayarDegis({ ayar, sure, hiz, acik }, ben) {
+  // Masadaki kişi sayısı: eksikse bilgisayar oturur, fazlaysa son gelen bilgisayarlar kalkar
+  kisi({ n, zorluk }, ben) {
+    const m = this.masaZorunlu(ben), o = oyunBul(m.oyun);
+    if (m.kuranH !== ben) olmaz('Bunu yalnız masayı kuran yapabilir.');
+    if (m.durum === 'oynaniyor') olmaz('Oyun sürerken değiştirilemez.');
+    if (!(n >= o.enAz && n <= o.enCok)) olmaz('Bu oyun o kadar kişiyle oynanmaz.');
+    m.koltuklar = m.koltuklar.filter((k) => !k.ayrildi);
+    while (m.koltuklar.length > n) { const i = m.koltuklar.findLastIndex((k) => k.bot); if (i < 0) olmaz('Masada daha çok oyuncu oturuyor.'); m.koltuklar.splice(i, 1); }
+    while (m.koltuklar.length < n) this.botKoy(m, zorluk);
+    this.masaIlet(m); this.lobiHaber(); this.yaz();
+  },
+  ayarDegis({ ayar, sure, hiz, acik, zorluk }, ben) {
     const m = this.masaZorunlu(ben);
     if (m.kuranH !== ben) olmaz('Seçenekleri yalnız masayı kuran değiştirebilir.');
     if (ayar) {
@@ -247,6 +258,7 @@ const ISTEK = {
     if ([0, 30, 60, 120].includes(sure)) m.sure = sure;
     if (HIZLAR[hiz]) m.hiz = hiz;
     if (typeof acik === 'boolean') m.acik = acik;
+    if ([0, 1, 2].includes(zorluk)) m.koltuklar.forEach((k) => { if (k.bot) k.zorluk = zorluk; });
     if (m.durum === 'oynaniyor') this.zamanla(m);
     this.masaIlet(m); this.lobiHaber(); this.yaz();
   },
@@ -289,7 +301,7 @@ const ISTEK = {
     return this.masaGoster(m, ben);
   },
   kayitSil({ id }, ben) { const x = this.hesaplar[ben]; x.kayitlar = (x.kayitlar || []).filter((k) => k.id !== id); this.yaz(); },
-  masaKur({ oyun, ayar, acik, sure, hiz, bot, zorluk }, ben) {
+  masaKur({ oyun, ayar, acik, sure, hiz, bot, zorluk, kisi }, ben) {
     const o = oyunBul(oyun) || olmaz('Böyle bir oyun yok.');
     if (this.masasi(ben)) olmaz('Zaten bir masadasın. Önce o masadan ayrıl.');
     const a = {};
@@ -303,6 +315,7 @@ const ISTEK = {
     this.izlemeBirak(ben);
     this.masalar[id] = m;
     for (let i = 0; i < (bot || 0) && m.koltuklar.length < o.enCok; i++) this.botKoy(m, zorluk);
+    if (kisi >= o.enAz && kisi <= o.enCok) while (m.koltuklar.length < kisi) this.botKoy(m, zorluk);
     if (bot !== undefined && (m.koltuklar.length >= o.enAz) && bot >= 0) { const e = baslat(m); if (e) { delete this.masalar[id]; olmaz(e); } this.zamanla(m); }
     this.lobiHaber();
     this.yaz();

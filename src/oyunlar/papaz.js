@@ -38,14 +38,14 @@ export default {
     const a = ciftAt(d.eller[k]);
     const x = kartAdi(c);
     b.yap(k, a.length ? `${b.ad(r)} oyuncusundan kart çekti ve bir çift attı` : `${b.ad(r)} oyuncusundan kart çekti`, a.length ? 'topla' : 'cek', a.length ? `${x} çektin, çift oldu ve attın` : `${x} çektin`);
-    b.ozel(r, `Senden ${x} çekildi.`);
+    b.ozel(r, `${x} gitti.`);
     b.karistir(d.eller[k]);
     for (const y of [r, k]) if (!d.eller[y].length && !d.cikis.includes(y)) { d.cikis.push(y); b.yap(y, 'elini bitirdi ve kurtuldu', 'tekkart'); }
     const kalan = d.eller.map((e, i) => (e.length ? i : -1)).filter((i) => i >= 0);
     if (kalan.length <= 1) {
       const p = b.m.koltuklar.map((_, i) => (d.cikis.includes(i) ? b.n - d.cikis.indexOf(i) : 0));
       if (kalan.length) b.yap(kalan[0], 'papazla kaldı', 'ceza');
-      return b.bitir(p);
+      return b.bitir(p, { notlar: d.eller.map((e) => (e.length ? 'papazla kalan' : 'kurtulan')) });
     }
     d.sira = sonrakiDolu(b, k);
   },
@@ -55,7 +55,7 @@ export default {
     const r = d.sira === k ? sonrakiDolu(b, k) : -1;
     return {
       durum: r >= 0 ? `${b.ad(r)} oyuncusundan kart seç` : d.eller[k].some((c) => deger(c) === 13) ? 'Papaz sende' : 'Papaz sende değil',
-      oyuncular: d.eller.map((e) => (e.length ? `${e.length} kart` : 'kurtuldu')),
+      oyuncular: d.eller.map((e) => (e.length ? `${e.length} kart` : 'elini bitirdi')),
       bolgeler: [
         ...(r >= 0 ? [{ ad: `${b.ad(r)}, kapalı kartlar`, tur: 'sira', masa: true, ogeler: d.eller[r].map((_, i) => ({ id: i, e: `Kapalı kart ${i + 1}`, g: kapali, h: { k: 'cek', i } })) }] : []),
         { ad: 'Elin', tur: 'sira', el: r < 0, ogeler: diz(d.eller[k]).map((c) => kartOge(c)), bos: 'Elin bitti, kurtuldun' },
