@@ -32,7 +32,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - src/ses/ses.js: efektler (iPhone düzeltmeleri: sessiz döngü, keepAudioSessionActive, seekTo bekleme; yalnız iOS). src/ses/anlatici.js:
   VoiceOver duyurusu (kuyruklu) ya da expo-speech. Sesler araclar/sesler.py ile kodla üretilir. Simge araclar/simge.py.
 - Çizimler src/arayuz/gorsel.js (SVG). Yeni oyuna CIZ[id] eklenir, sağ altta braille baş harf kendiliğinden gelir.
-- İki parmakla çift dokunma (onMagicTap) ve Durum taşı: tam durum okur. Kart listelerinin anahtarı sıradır (odak kaybolmasın).
+- İki parmakla çift dokunma (onMagicTap) ya da durum satırına dokunma: tam durum okur. Kart listelerinin anahtarı sıradır (odak kaybolmasın).
 
 - src/ses/anlatici.js useOkuyucu(): ekran okuyucuya göre düzen (web'de hep açık sayılır; testte window.__okuyucu=true/false). bilesen.js SecimSatiri tek satır ayar.
   Oyun öbekleri src/oyunlar/index.js OBEKLER. Eylemde `menude: true` → Menü'de durur.
@@ -42,6 +42,8 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 
 - Rotor: bilesen.js `rotor([{e, bas}])`, Tas ve Satir'da `eylemler`. iOS eylemi ADINDAN bulur, ad = anahtar, yinelenmez. Sınamada window.__rotor.
 - 2.1 (22 Aralık, Murat: "Gerekli yerlere rotor eylemleri ekleyebilirsin").
+- 2.2 (22 Aralık, Murat: "Oyunu incele ve gereksiz şeyleri çıkart. Oyun sade kolay olmalı"): Durum düğmesi, rozetler, son oyunlar, masanın son hali, yinelenen düğmeler kalktı;
+  çevrimiçi işler `cevrimici` / insanVar ile gizli. Yeni şey eklerken önce gerekli mi diye bak.
 
 ## Yayın
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,

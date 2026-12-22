@@ -2,11 +2,10 @@
 import React, { useCallback, useEffect, useState } from 'react';
 import { Pressable, View } from 'react-native';
 import { ARA, useTema } from '../arayuz/tema';
-import { AltiNokta, Bolum, GIZLI, Girdi, Panel, Satir, Sayfa, Tas, Yazi } from '../arayuz/bilesen';
+import { Bolum, GIZLI, Girdi, Panel, Satir, Sayfa, Tas, Yazi } from '../arayuz/bilesen';
 import { KISI_AD, KisiSimge, OyunSimge } from '../arayuz/gorsel';
-import { OYUNLAR, oyunBul } from '../oyunlar';
+import { oyunBul } from '../oyunlar';
 import { seviye, seviyePuani } from '../cekirdek/sunucu';
-import { buyukHarf } from '../cekirdek/dil';
 import { cevrimici } from '../sunucu';
 import { cal } from '../ses/ses';
 
@@ -38,10 +37,6 @@ function ArkadasIci({ istek, git, tik, hataSoyle, bildir }) {
   );
 }
 
-export const ROZET = [
-  ['İlk adım', 'Bir oyunu bitir', (p, t) => t.o >= 1], ['İlk zafer', 'Bir oyun kazan', (p, t) => t.k >= 1], ['Meraklı', '5 farklı oyun oyna', (p, t) => t.f >= 5], ['Usta', '25 oyun kazan', (p, t) => t.k >= 25],
-  ['Üçte üç', 'Art arda 3 oyun kazan', (p) => p.enSeri >= 3], ['Gezgin', '12 farklı oyun oyna', (p, t) => t.f >= 12], ['Müdavim', '100 oyun bitir', (p, t) => t.o >= 100], ['Hepsinden', 'Bütün oyunları oyna', (p, t) => t.f >= OYUNLAR.length],
-];
 export const toplamlar = (p) => { const v = Object.values(p.istat); return { o: v.reduce((a, x) => a + x.o, 0), k: v.reduce((a, x) => a + x.k, 0), f: v.length }; };
 
 function ProfilIci({ profil, istek, git, setProfil, bildir }) {
@@ -49,7 +44,6 @@ function ProfilIci({ profil, istek, git, setProfil, bildir }) {
   const [panel, setPanel] = useState(false);
   const t = toplamlar(profil), s = seviye(profil.puan);
   const alt = seviyePuani(s), ust = seviyePuani(s + 1);
-  const kazanilan = ROZET.filter((x) => x[2](profil, t));
   const oy = Object.entries(profil.istat).sort((a, b) => b[1].o - a[1].o);
   return (
     <>
@@ -62,15 +56,9 @@ function ProfilIci({ profil, istek, git, setProfil, bildir }) {
         </View>
       </View>
       <Tas stil={{ marginTop: ARA.l }} e="Simgeni değiştir" etiket={`Simgeni değiştir, şimdiki ${KISI_AD[profil.simge]}`} bas={() => setPanel(true)} />
-      <Bolum ad="Oyunların"><Yazi>{`${t.o} oyun oynadın, ${t.k} oyun kazandın. En uzun galibiyet serin ${profil.enSeri}.`}</Yazi>
+      <Bolum ad="Oyunların"><Yazi>{`${t.o} oyun oynadın, ${t.k} oyun kazandın.`}</Yazi>
         {oy.map(([id, x], i) => <Satir key={id} simge={<OyunSimge o={oyunBul(id)} boy={36} />} e={oyunBul(id).ad} deger={`${x.o} oyun, ${x.k} galibiyet`} son={i === oy.length - 1} />)}
       </Bolum>
-      <Bolum ad={`Rozetler, ${kazanilan.length} / ${ROZET.length}`}>
-        <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: ARA.s }}>
-          {ROZET.map(([ad, ne, f]) => { const v = f(profil, t); return <View key={ad} accessible accessibilityLabel={`${v ? 'Kazanıldı' : 'Kilitli'}, ${ad}, ${ne}`} style={{ width: '48%', padding: 10, borderRadius: 10, backgroundColor: v ? r.fildisi : r.ortu, borderBottomWidth: 4, borderBottomColor: v ? r.safranKoyu : r.kenar }}><View {...GIZLI}><AltiNokta harf={buyukHarf(ad[0])} boy={7} renk={v ? r.murekkep : r.soluk} /><Yazi agirlik="kalin" renk={v ? r.murekkep : r.fildisi} stil={{ marginTop: 6 }}>{ad}</Yazi><Yazi boy="kucuk" renk={v ? r.murekkep : r.soluk}>{ne}</Yazi></View></View>; })}
-        </View>
-      </Bolum>
-      {profil.gecmis.length ? <Bolum ad="Son oyunların">{profil.gecmis.slice(0, 10).map((x, i) => <Satir key={i} e={`${oyunBul(x.oyun).ad}: ${x.berabere ? 'berabere' : x.n === 1 ? 'tamamlandı' : `${x.yer}. oldun`}`} deger={`${x.rakip.length ? x.rakip.join(', ') + ' ile, ' : ''}${x.puan} puan`} son={i === Math.min(9, profil.gecmis.length - 1)} />)}</Bolum> : null}
       <Panel acik={panel} ad="Simgeni seç" kapat={() => setPanel(false)}>
         <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: ARA.m }}>
           {KISI_AD.map((ad, i) => <Pressable key={ad} accessible accessibilityRole="button" accessibilityLabel={(profil.simge === i ? 'Seçili, ' : '') + ad} onPress={async () => { cal('secildi'); const y = await istek('simge', { simge: i }); if (y.tamam) { setProfil(y.veri); setPanel(false); bildir(`Simgen ${ad} oldu`); } }} style={{ padding: 4, borderRadius: 14, borderWidth: 4, borderColor: profil.simge === i ? r.cini : 'transparent' }}><KisiSimge n={i} boy={62} /></Pressable>)}

@@ -10,7 +10,7 @@ import { oyunBul } from '../oyunlar';
 import { cal } from '../ses/ses';
 import { soyle } from '../ses/anlatici';
 import { ayarMetni, Kurallar, Secenekler, ZORLUK } from './OyunSayfasi';
-import { OyunAyarlari } from './Ayarlar';
+import { cevrimici } from '../sunucu';
 import { ayarYaz, useAyar } from '../arayuz/ayarlar';
 
 const HAZIR = ['Merhaba', 'Bol şans', 'Güzel hamle', 'Bir dakika', 'Tebrikler', 'Teşekkürler', 'Bir el daha?', 'Görüşürüz'];
@@ -78,34 +78,40 @@ function Sohbet({ masa, istek, hataSoyle, bildir }) {
   );
 }
 
+// Masada başka insan var mı? Yoksa sohbet, davet gibi düğmeler hiç çıkmaz
+const insanVar = (m) => m.koltuklar.some((k, i) => !k.bot && i !== m.ben);
+
 function Bekleme({ masa, istek, geri, ana, hataSoyle, bildir }) {
   const { r } = useTema();
   const a = useAyar();
   const o = oyunBul(masa.oyun);
   const [panel, setPanel] = useState(null);
   const [ark, setArk] = useState([]);
-  const n = masa.koltuklar.length;
+  const n = masa.koltuklar.length, insan = insanVar(masa);
   const uygun = n >= o.enAz && (!o.sayilar || o.sayilar.includes(n));
   const yap = async (i, v) => { const y = await istek(i, v); if (!y.tamam) hataSoyle(y.hata); return y.tamam; };
   const baslat = async (v) => { if (await yap('baslat', v)) ayarYaz({ sonOyunlar: [o.id, ...a.sonOyunlar.filter((x) => x !== o.id)].slice(0, 6) }); };
-  if (panel === 'secenek') return <Secenekler {...{ masa, istek, hataSoyle, bildir, ana }} kapat={() => setPanel(null)} />;
+  // Tek başınaysan geri dönmek masayı kapatır; başkaları varsa ya da çevrimiçiysen masa açık kalır
+  const acikKal = insan || cevrimici;
+  const kalk = async () => { if (await yap('ayril')) geri(); };
+  if (panel === 'secenek') return <Secenekler {...{ masa, istek, hataSoyle, bildir }} kapat={() => setPanel(null)} />;
   return (
-    <Sayfa ad={o.ad} geri={geri} geriAd="Masayı açık bırak, geri dön" sag={<Tas e="Seçenekler" bas={() => setPanel('secenek')} />} alt={<>
-      {masa.kurucu ? uygun ? <Tas tur="ana" e="Oyunu başlat" bas={() => baslat()} /> : <Tas tur="ana" e={`Bilgisayarla tamamla ve başla`} bas={() => baslat({ doldur: true, zorluk: a.zorluk })} /> : <Yazi>Oyunu {masa.kuran} başlatacak.</Yazi>}
-      {masa.kurucu && n < o.enCok ? <Tas e="Bir bilgisayar oyuncusu ekle" bas={() => yap('botEkle', { zorluk: a.zorluk })} /> : null}
+    <Sayfa ad={o.ad} geri={acikKal ? geri : kalk} geriAd={acikKal ? 'Masayı açık bırak, geri dön' : 'Geri'} sag={<Tas e="Seçenekler" bas={() => setPanel('secenek')} />} alt={<>
+      {masa.kurucu ? uygun ? <Tas tur="ana" e="Oyunu başlat" bas={() => baslat()} /> : <Tas tur="ana" e="Bilgisayarla başla" bas={() => baslat({ doldur: true, zorluk: a.zorluk })} /> : <Yazi>Oyunu {masa.kuran} başlatacak.</Yazi>}
+      {masa.kurucu && n < o.enCok && o.enAz !== o.enCok ? <Tas e="Bilgisayar oyuncusu ekle" bas={() => yap('botEkle', { zorluk: a.zorluk })} /> : null}
     </>}>
       <View style={{ flexDirection: 'row', gap: ARA.l, alignItems: 'center' }}>
         <OyunSimge o={o} boy={70} />
-        <View accessible style={{ flex: 1 }}><Yazi agirlik="agir">{`Masa numarası ${masa.id}`}</Yazi><Yazi boy="kucuk" renk={r.soluk}>{ayarMetni(o, masa.ayar) || o.ozet}</Yazi></View>
+        <View accessible style={{ flex: 1 }}>{cevrimici ? <Yazi agirlik="agir">{`Masa numarası ${masa.id}`}</Yazi> : null}<Yazi>{ayarMetni(o, masa.ayar) || o.ozet}</Yazi></View>
       </View>
       <Bolum ad={`Oturanlar, ${n} / ${o.enCok}`} stil={{ marginTop: ARA.l }}>
         {masa.koltuklar.map((k, i) => <Satir key={i} simge={<KisiSimge n={k.simge} boy={38} />} e={k.ad} yan deger={i === masa.ben ? 'Sen' : k.bot ? `Bilgisayar, ${kucukHarf(ZORLUK[k.zorluk][1])}` : 'Oyuncu'} son={i === n - 1} bas={masa.kurucu && i !== masa.ben ? () => setPanel({ k: i, ad: k.ad }) : undefined} eylemler={i === masa.ben ? null : [masa.kurucu && { e: 'Masadan kaldır', bas: () => yap('kaldir', { k: i }) }, !k.bot && { e: 'Arkadaş ekle', bas: async () => { if (await yap('arkadasEkle', { ad: k.ad })) bildir(`${k.ad} arkadaş listene eklendi`); } }]} />)}
       </Bolum>
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: ARA.s, marginTop: ARA.l }}>
-        <Tas stil={{ flexGrow: 1 }} e="Arkadaş davet et" bas={async () => { const y = await istek('arkadaslar'); setArk(y.tamam ? y.veri.arkadas : []); setPanel('davet'); }} />
-        <Tas stil={{ flexGrow: 1 }} e="Sohbet" bas={() => setPanel('sohbet')} />
+        {cevrimici ? <Tas stil={{ flexGrow: 1 }} e="Arkadaş davet et" bas={async () => { const y = await istek('arkadaslar'); setArk(y.tamam ? y.veri.arkadas : []); setPanel('davet'); }} /> : null}
+        {insan ? <Tas stil={{ flexGrow: 1 }} e="Sohbet" bas={() => setPanel('sohbet')} /> : null}
         <Tas stil={{ flexGrow: 1 }} e="Kurallar" bas={() => setPanel('kural')} />
-        <Tas stil={{ flexGrow: 1 }} tehlike e="Masadan ayrıl" bas={async () => { if (await yap('ayril')) geri(); }} />
+        {acikKal ? <Tas stil={{ flexGrow: 1 }} tehlike e="Masadan ayrıl" bas={kalk} /> : null}
       </View>
       <Panel acik={!!(panel && panel.ad)} ad={panel && panel.ad ? panel.ad : ''} kapat={() => setPanel(null)}>
         <Tas tehlike e="Masadan kaldır" bas={() => { const k = panel.k; setPanel(null); yap('kaldir', { k }); }} />
@@ -119,7 +125,7 @@ function Bekleme({ masa, istek, geri, ana, hataSoyle, bildir }) {
   );
 }
 
-function Oynanis({ masa, istek, geri, ana, hataSoyle, bildir }) {
+function Oynanis({ masa, istek, ana, hataSoyle, bildir }) {
   const { r } = useTema();
   const kenar = useSafeAreaInsets();
   const o = oyunBul(masa.oyun);
@@ -128,19 +134,18 @@ function Oynanis({ masa, istek, geri, ana, hataSoyle, bildir }) {
   const [soru, setSoru] = useState(null);
   const [girdi, setGirdi] = useState('');
   const [secim, setSecim] = useState([]);
-  const [sonHal, setSonHal] = useState(false);
   const [kalan, setKalan] = useState(0);
   const bas = useRef(null), durumRef = useRef(null);
   const benim = masa.durum === 'oynaniyor' && masa.sira === masa.ben;
   const bitti = masa.durum === 'bitti';
-  const tek = masa.koltuklar.length === 1;
+  const tek = masa.koltuklar.length === 1, insan = insanVar(masa);
 
   // Çoklu seçim, seçilebilir bölge değişince sıfırlanır
   const coklu = g.bolgeler.find((b) => b.coklu);
   const cImza = coklu ? (coklu.secAnahtar !== undefined ? String(coklu.secAnahtar) : coklu.ogeler.map((x) => x.id).join()) : '';
   useEffect(() => setSecim([]), [cImza]);
   useEffect(() => { odakla(durumRef, 500); }, []);
-  useEffect(() => { setSonHal(false); if (bitti) odakla(bas, 900); }, [bitti]);
+  useEffect(() => { if (bitti) odakla(bas, 900); }, [bitti]);
   useEffect(() => { if (!masa.sonAn) { setKalan(0); return; } const f = () => setKalan(Math.max(0, Math.ceil((masa.sonAn - Date.now()) / 1000))); f(); const t = setInterval(f, 1000); return () => clearInterval(t); }, [masa.sonAn]);
 
   const yap = useCallback(async (h) => { const y = await istek('hamle', { h, no: masa.hamleNo }); if (!y.tamam) hataSoyle(y.hata); }, [masa.hamleNo]);
@@ -160,21 +165,19 @@ function Oynanis({ masa, istek, geri, ana, hataSoyle, bildir }) {
   const tumu = bitti ? [] : g.eylemler || [];
   const eylemler = tumu.filter((x) => !x.menude);
 
-  // Rotor eylemleri. Az sayıdaysa oyunun düğmeleri eldeki ve yerdeki her kartta, hepsi durum satırında
+  // Rotor eylemleri: oyunun düğmeleri ve okuma durum satırında; kartta yalnız kendi yolları ve seçimle ilgili olanlar
   const elMi = (b) => b.el || b.coklu || b.istaka;
   const oku = (l) => l.map(bolgeOku).filter(Boolean).join(' ');
   const masaMetni = oku(g.bolgeler.filter((b) => !elMi(b))), elMetni = oku(g.bolgeler.filter(elMi));
   const oynar = eylemler.filter((x) => !x.secimli || x.bosOlur || secim.length).map((x) => ({ e: x.e, bas: () => eylem(x) }));
-  const kartta = [...(oynar.length <= 6 ? oynar : []), secim.length ? { e: 'Seçimi temizle', bas: () => { cal('birakildi'); setSecim([]); rotorOku('Seçim temizlendi'); } } : null];
-  const elde = [...kartta, masaMetni ? { e: 'Masayı oku', bas: () => rotorOku(masaMetni) } : null];
+  const kartta = [...(secim.length ? eylemler.filter((x) => x.secimli).map((x) => ({ e: x.e, bas: () => eylem(x) })) : []), secim.length ? { e: 'Seçimi temizle', bas: () => { cal('birakildi'); setSecim([]); rotorOku('Seçim temizlendi'); } } : null];
   const durumda = [...oynar, elMetni ? { e: 'Elini oku', bas: () => rotorOku(elMetni) } : null, masaMetni ? { e: 'Masayı oku', bas: () => rotorOku(masaMetni) } : null,
-    { e: 'Son olanları oku', bas: () => rotorOku(masa.olaylar.slice(-5).map((x) => x.m + '.').join(' ').replace(/\.\./g, '.')) },
     ...(g.duzen && !bitti ? g.duzen.secenekler.filter((x) => x[0] !== g.duzen.v).map(([v, a]) => ({ e: `Diziliş: ${a}`, bas: () => yap({ k: 'duzen', v }) })) : [])];
 
-  if (panel === 'secenek') return <Secenekler {...{ masa, istek, hataSoyle, bildir, ana }} kapat={() => setPanel(null)} />;
+  if (panel === 'secenek') return <Secenekler {...{ masa, istek, hataSoyle, bildir }} kapat={() => setPanel(null)} />;
   return (
     <View onMagicTap={tamDurum} onAccessibilityEscape={() => setPanel('menu')} style={{ flex: 1, backgroundColor: r.zemin, paddingTop: kenar.top }}>
-      <UstSerit kucuk ad={o.ad} geri={geri} geriAd="Oyunu beklet, geri dön" sag={<View style={{ flexDirection: 'row', gap: ARA.s }}>{bitti ? <Tas dar e="Seçenekler" bas={() => setPanel('secenek')} /> : <Tas dar e="Durum" ses={null} bas={tamDurum} />}<Tas dar e="Menü" bas={() => setPanel('menu')} /></View>} />
+      <UstSerit kucuk ad={o.ad} geri={ana} geriAd="Oyunu beklet, ana ekrana dön" sag={bitti ? <Tas e="Seçenekler" bas={() => setPanel('secenek')} /> : <Tas e="Menü" bas={() => setPanel('menu')} />} />
       <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={{ paddingHorizontal: ARA.l, paddingBottom: ARA.xl, width: '100%', maxWidth: 760, alignSelf: 'center' }}>
         {sonuc ? (
           <View>
@@ -185,16 +188,15 @@ function Oynanis({ masa, istek, geri, ana, hataSoyle, bildir }) {
             {sonuc.siralama.map((s, i) => <Satir key={i} simge={<KisiSimge n={masa.koltuklar[s.k].simge} />} e={`${s.yer}. ${s.k === masa.ben ? 'Sen' : masa.koltuklar[s.k].ad}`} deger={o.id === 'satranc' || o.id === 'dama' ? undefined : `${s.p < 0 ? 'eksi ' + -s.p : s.p} ${sonuc.birim}`} son={i === sonuc.siralama.length - 1} />)}
             <View style={{ gap: ARA.s, marginTop: ARA.l }}>
               {masa.kurucu ? <Tas tur="ana" e="Yeniden oyna" bas={async () => { const y = await istek('baslat'); if (!y.tamam) hataSoyle(y.hata); else odakla(durumRef, 500); }} /> : <Yazi>Yeni oyunu {masa.kuran} başlatabilir.</Yazi>}
-              <Tas e="Masanın son hali" etiket={`Masanın son hali, ${sonHal ? 'açık' : 'kapalı'}`} durum={{ expanded: sonHal }} bas={() => setSonHal(!sonHal)} />
               <Tas e="Masadan ayrıl" bas={async () => { await istek('ayril'); ana(); }} />
             </View>
           </View>
         ) : null}
-        {bitti && !sonHal ? null : <>
-        <View ref={durumRef} accessible accessibilityLabel={durumMetni} {...rotor(durumda)} style={{ marginTop: ARA.s, paddingVertical: 10, paddingHorizontal: ARA.m, borderRadius: 4, backgroundColor: benim ? r.safran : r.ortu, minHeight: 58, justifyContent: 'center' }}>
+        {bitti ? null : <>
+        <Pressable ref={durumRef} accessible accessibilityRole="button" accessibilityLabel={durumMetni} onPress={tamDurum} {...rotor(durumda)} style={{ marginTop: ARA.s, paddingVertical: 10, paddingHorizontal: ARA.m, borderRadius: 4, backgroundColor: benim ? r.safran : r.ortu, minHeight: 58, justifyContent: 'center' }}>
           {siraMetni ? <Yazi agirlik="agir" renk={benim ? r.murekkep : r.fildisi}>{siraMetni}{kalan ? `, ${kalan} saniye` : ''}</Yazi> : null}
           <Yazi renk={benim ? r.murekkep : r.fildisi}>{g.durum}</Yazi>
-        </View>
+        </Pressable>
         {tek ? null : <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: ARA.s, marginTop: ARA.m }}>
           {masa.koltuklar.map((k, i) => { const s = masa.sira === i; return (
             <View key={i} accessible accessibilityLabel={`${s ? 'Sırası, ' : ''}${i === masa.ben ? 'Sen' : k.ad}, ${g.oyuncular[i]}`} style={{ width: masa.koltuklar.length === 2 || masa.koltuklar.length === 4 ? '48.6%' : '48.6%', flexGrow: 1, flexDirection: 'row', gap: 8, alignItems: 'center', padding: 6, borderRadius: 10, borderWidth: 2, borderColor: s ? r.safran : r.ortu }}>
@@ -203,7 +205,7 @@ function Oynanis({ masa, istek, geri, ana, hataSoyle, bildir }) {
             </View>
           ); })}
         </View>}
-        {g.bolgeler.map((b, i) => <Bolge key={b.el ? "el" : b.masa ? "masa" : b.istaka ? "per" : b.tur + (b.no || (b.kapali ? "k" : ""))} b={b} yap={yap} sor={setSoru} secim={secim} setSecim={setSecim} hamleNo={masa.hamleNo} ek={elMi(b) ? elde : b.masa ? kartta : null} />)}
+        {g.bolgeler.map((b, i) => <Bolge key={b.el ? "el" : b.masa ? "masa" : b.istaka ? "per" : b.tur + (b.no || (b.kapali ? "k" : ""))} b={b} yap={yap} sor={setSoru} secim={secim} setSecim={setSecim} hamleNo={masa.hamleNo} ek={b.coklu ? kartta : null} />)}
         {g.duzen && !bitti ? <View style={{ marginTop: ARA.s }}><SecimSatiri ad="Taşların dizilişi" v={g.duzen.v} secenekler={g.duzen.secenekler} sec={(v) => yap({ k: 'duzen', v })} son /></View> : null}
         </>}
       </ScrollView>
@@ -222,14 +224,12 @@ function Oynanis({ masa, istek, geri, ana, hataSoyle, bildir }) {
         </> : soru ? soru.secenek.map((s, i) => <Tas key={i} tur="acik" e={s.e} ses={s.secenek ? 'dugme' : null} bas={() => { if (s.secenek) return setSoru({ ad: s.soru || s.e, metin: s.metin, secenek: s.secenek }); setSoru(null); yap(s.h); }} />) : null}
       </Panel>
       <Panel acik={panel === 'menu'} ad="Menü" kapat={() => setPanel(null)} kapatAd="Oyuna dön">
-        <Tas e="Masanın seçenekleri" bas={() => setPanel('secenek')} />
-        {masa.kurucu && !bitti ? <Tas e="Masayı kaydet ve çık" bas={async () => { const y = await istek('masaKaydet'); if (!y.tamam) return hataSoyle(y.hata); setPanel(null); bildir('Masa kaydedildi'); ana(); }} /> : null}
         <Tas e="Olan bitenler" bas={() => setPanel('gecmis')} />
         <Tas e="Kurallar" bas={() => setPanel('kural')} />
-        <Tas e="Sohbet" bas={() => setPanel('sohbet')} />
-        <Tas e="Ses, anlatım ve görünüm" bas={() => setPanel('ayar')} />
-        <Tas e="Oyunu beklet, geri dön" bas={() => { setPanel(null); geri(); }} />
-        {tumu.filter((x) => x.menude).map((x) => <Tas key={x.e} tehlike e={x.e} bas={() => setPanel('birak')} />)}
+        {insan ? <Tas e="Sohbet" bas={() => setPanel('sohbet')} /> : null}
+        <Tas e="Seçenekler" bas={() => setPanel('secenek')} />
+        {masa.kurucu && !bitti ? <Tas e="Masayı kaydet ve çık" bas={async () => { const y = await istek('masaKaydet'); if (!y.tamam) return hataSoyle(y.hata); setPanel(null); bildir('Masa kaydedildi'); ana(); }} /> : null}
+        {!insan ? null : tumu.filter((x) => x.menude).map((x) => <Tas key={x.e} tehlike e={x.e} bas={() => setPanel('birak')} />)}
         <Tas tehlike e="Masadan ayrıl" bas={() => setPanel('ayril')} />
       </Panel>
       <Panel acik={panel === 'birak'} ad="Oyunu bırak" metin="Oyunu bırakırsan rakibin kazanır." kapat={() => setPanel(null)}>
@@ -238,7 +238,6 @@ function Oynanis({ masa, istek, geri, ana, hataSoyle, bildir }) {
       <Panel acik={panel === 'gecmis'} ad="Olan bitenler" kapat={() => setPanel(null)} kapatAd="Kapat">{masa.olaylar.slice(-40).reverse().map((x) => <Satir key={x.no} e={x.m} />)}</Panel>
       <Panel acik={panel === 'kural'} ad={`${o.ad} kuralları`} kapat={() => setPanel(null)} kapatAd="Kapat"><Kurallar o={o} /></Panel>
       <Panel acik={panel === 'sohbet'} ad="Sohbet" kapat={() => setPanel(null)} kapatAd="Kapat"><Sohbet {...{ masa, istek, hataSoyle, bildir }} /></Panel>
-      <Panel acik={panel === 'ayar'} ad="Ses, anlatım ve görünüm" kapat={() => setPanel(null)} kapatAd="Kapat"><OyunAyarlari /></Panel>
       <Panel acik={panel === 'ayril'} ad="Masadan ayrıl" metin={bitti ? undefined : tek ? 'Bu oyun silinir.' : 'Oyun yarım kalır ve sana puan yazılmaz.'} kapat={() => setPanel(null)}>
         <Tas tehlike e="Ayrıl" bas={async () => { setPanel(null); await istek('ayril'); ana(); }} />
       </Panel>

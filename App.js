@@ -39,7 +39,7 @@ function Uygulama() {
     soyle(m);
   }, []);
   const hataSoyle = useCallback((m) => { cal('hata'); bildir(m, true); }, []);
-  const git = useCallback((e, p = {}) => setYigin((y) => (e === 'masa' ? [{ e: 'ana' }, { e: 'masa' }] : [...y, { e, p }])), []);
+  const git = useCallback((e, p = {}) => setYigin((y) => (e === 'masa' ? [{ e: 'ana' }, ...y.filter((x) => x.e === 'yeniMasa'), { e: 'masa' }] : [...y, { e, p }])), []);
   const geri = useCallback(() => setYigin((y) => (y.length > 1 ? y.slice(0, -1) : y)), []);
   const ana = useCallback(() => setYigin([{ e: 'ana' }]), []);
   const cikildi = useCallback((m) => { ayarYaz({ belirtec: null }); setProfil(null); setMasa(null); ana(); if (m) bildir(m); }, []);

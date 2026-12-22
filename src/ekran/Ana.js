@@ -5,9 +5,8 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Svg, { Circle, Path, Rect } from 'react-native-svg';
 import { ARA, useTema } from '../arayuz/tema';
 import { GIZLI, Girdi, Logo, odakla, Panel, rotor, Satir, Sayfa, Tas, Yazi } from '../arayuz/bilesen';
-import { KisiSimge, OyunSimge } from '../arayuz/gorsel';
+import { OyunSimge } from '../arayuz/gorsel';
 import { OBEKLER, obekOyunlari, oyunBul } from '../oyunlar';
-import { seviye } from '../cekirdek/sunucu';
 import { ayarYaz, useAyar } from '../arayuz/ayarlar';
 import { Kurallar } from './OyunSayfasi';
 import { cevrimici } from '../sunucu';
@@ -22,7 +21,7 @@ const IKON = {
 };
 const durumAdi = (d) => (d === 'oynaniyor' ? 'oyun sürüyor' : d === 'bitti' ? 'oyun bitti' : 'oyuncu bekliyor');
 
-export default function Ana({ profil, masa, git, istek, tik, hataSoyle, bildir }) {
+export default function Ana({ masa, git, istek, tik, hataSoyle, bildir }) {
   const { r } = useTema();
   const a = useAyar();
   const kenar = useSafeAreaInsets();
@@ -45,14 +44,9 @@ export default function Ana({ profil, masa, git, istek, tik, hataSoyle, bildir }
         <Dugme ana={!masa} ikon="yeni" e="Yeni masa kur" eylemler={hizliKur} bas={() => git('yeniMasa')} />
         <Dugme ikon="kurulu" e="Kurulu masalar" ek={say.kurulu ? `${say.kurulu} masa` : 'masa yok'} bas={() => git('kurulu')} />
         <Dugme ikon="kayitli" e="Kayıtlı masalar" ek={say.kayitli ? `${say.kayitli} masa` : 'kayıt yok'} bas={() => git('kayitli')} />
-        <Dugme ikon="arkadas" e="Arkadaşlar" bas={() => git('arkadaslar')} />
+        {cevrimici ? <Dugme ikon="arkadas" e="Arkadaşlar" bas={() => git('arkadaslar')} /> : null}
         <Dugme ikon="ayar" e="Ayarlar" bas={() => git('ayarlar')} />
       </View>
-      <View style={{ flex: 1, minHeight: ARA.xl }} />
-      <Pressable accessible accessibilityRole="button" accessibilityLabel={`Profil, ${profil.ad}, ${seviye(profil.puan)}. seviye`} onPress={() => { cal('dugme'); git('profil'); }} style={{ flexDirection: 'row', alignItems: 'center', gap: ARA.m, paddingTop: ARA.m, borderTopWidth: 1, borderTopColor: r.kenar }}>
-        <View {...GIZLI}><KisiSimge n={profil.simge} boy={46} /></View>
-        <View {...GIZLI} style={{ flex: 1 }}><Yazi agirlik="agir">{profil.ad}</Yazi><Yazi boy="kucuk" renk={r.soluk}>{`${seviye(profil.puan)}. seviye, ${profil.puan} puan`}</Yazi></View>
-      </Pressable>
     </ScrollView>
   );
 }
@@ -112,7 +106,7 @@ export function Kurulu({ geri, git, istek, masa, tik, hataSoyle }) {
   const katil = async (id) => { const y = await istek('katil', { id }); if (!y.tamam) return hataSoyle(y.hata); setPanel(false); git('masa'); };
   const diger = l.filter((m) => !masa || m.id !== masa.id);
   return (
-    <Sayfa ad="Kurulu masalar" geri={geri} alt={<Tas e="Masa numarasıyla otur" bas={() => setPanel(true)} />}>
+    <Sayfa ad="Kurulu masalar" geri={geri} alt={cevrimici ? <Tas e="Masa numarasıyla otur" bas={() => setPanel(true)} /> : null}>
       {masa ? <Satir simge={<OyunSimge o={oyunBul(masa.oyun)} boy={42} />} e={`${oyunBul(masa.oyun).ad}, senin masan`} deger={durumAdi(masa.durum)} bas={() => git('masa')} /> : null}
       {diger.map((m, i) => <Satir key={m.id} simge={<OyunSimge o={oyunBul(m.oyun)} boy={42} />} e={oyunBul(m.oyun).ad} deger={m.yerin ? `Yerin duruyor, ${durumAdi(m.durum)}. Masada ${m.adlar.join(', ')}` : `${m.kuran} kurdu, ${m.dolu} / ${m.enCok} kişi`} son={i === diger.length - 1} bas={() => katil(m.id)} />)}
       {!diger.length ? <Yazi renk={r.soluk} stil={{ marginTop: ARA.l }}>{cevrimici ? 'Başka kurulu masa yok. Yeni masa kurarsan başkaları burada görüp katılabilir.' : 'Başka kurulu masa yok. Uygulama internet sunucusuna bağlanınca diğer oyuncuların masaları burada görünecek.'}</Yazi> : null}
