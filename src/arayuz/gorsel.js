@@ -33,7 +33,7 @@ export function Kart({ g, en = 58 }) {
   );
 }
 
-// Renk Kapışması: her rengin kendi şekli vardır
+// Uno: her rengin kendi şekli vardır
 const RK = ['#C2263C', '#E0A200', '#1E8A55', '#2B62C9'];
 const RS = [<Path key="0" d="M12 2 22 21H2Z" />, <Circle key="1" cx="12" cy="12" r="10" />, <Rect key="2" x="3" y="3" width="18" height="18" />, <Path key="3" d="M12 1 23 12 12 23 1 12Z" />];
 export function RenkKart({ g, en = 58 }) {
@@ -114,7 +114,7 @@ export function Kutucuk({ d, k, en = 58 }) {
 const OZ_RENK = ['#A86F00', '#2B62C9', '#1E8A55', '#C2263C', '#6B2E66', '#6A5A66'];
 const OZ = {
   bina0: <Path d="M4 40V16l8 6 12-14 12 14 8-6v24Z" fill="#fff" />, bina1: <Path d="M8 42V22L24 6l16 16v20H28V30h-8v12Z" fill="#fff" />, bina2: <Path d="M6 20 10 8h28l4 12v4H6Zm4 8h28v14H10Z" fill="#fff" />, bina3: <Path d="M8 42V8h7v6h5V8h8v6h5V8h7v34Z" fill="#fff" />, bina4: <Path d="M24 3l6 14 15 1-11 10 3 15-13-8-13 8 3-15L3 18l15-1Z" fill="#fff" />,
-  fici: <><Path d="M12 14h24c5 9 5 18 0 28H12c-5-10-5-19 0-28Z" fill="#fff" /><Path d="M24 14c0-7 6-9 12-7" stroke="#fff" strokeWidth="4" fill="none" /></>, su: <Path d="M8 14h32l-5 28H13Z M12 12a12 9 0 0 1 24 0" fill="#fff" stroke="#fff" strokeWidth="3" />, dur: <Path d="M16 4h16l12 12v16L32 44H16L4 32V16Z" fill="#fff" />,
+  fici: <><Circle cx="21" cy="29" r="15" fill="#fff" /><Path d="M31 18l5-6c3-3 6-2 8 1" stroke="#fff" strokeWidth="4" fill="none" /></>, su: <><Path d="M16 30 38 6M32 30 10 6" stroke="#fff" strokeWidth="5" strokeLinecap="round" /><Circle cx="12" cy="36" r="6" fill="none" stroke="#fff" strokeWidth="4" /><Circle cx="36" cy="36" r="6" fill="none" stroke="#fff" strokeWidth="4" /></>, dur: <Path d="M16 4h16l12 12v16L32 44H16L4 32V16Z" fill="#fff" />,
   saldir: <Path d="M26 2 8 27h12l-4 19 22-27H25Z" fill="#fff" />, hedef: <><Circle cx="24" cy="24" r="17" fill="none" stroke="#fff" strokeWidth="5" /><Circle cx="24" cy="24" r="6" fill="#fff" /></>, atla: <Path d="M6 8l16 16L6 40Zm20 0 16 16-16 16Z" fill="#fff" />, ters: <Path d="M14 6 4 17h8v18h6V17h8Zm20 36 10-11h-8V13h-6v18h-8Z" fill="#fff" />,
   rica: <Path d="M24 42C8 30 4 24 4 16 4 6 18 4 24 14 30 4 44 6 44 16c0 8-4 14-20 26Z" fill="#fff" />, karis: <Path d="M4 14h10l20 20h10M4 34h10l20-20h10" stroke="#fff" strokeWidth="6" fill="none" />, gor: <><Path d="M2 24c10-18 34-18 44 0-10 18-34 18-44 0Z" fill="#fff" /><Circle cx="24" cy="24" r="7" fill="#26101F" /></>, alttan: <Path d="M10 6h28v20H10Zm14 24v10M16 34l8 10 8-10" fill="#fff" stroke="#fff" strokeWidth="4" />,
 };
@@ -153,7 +153,7 @@ export function KmKart({ g, en = 58 }) {
   return (
     <View style={kutu(r, en, en * 1.42, { padding: en * 0.07 })}>
       <View style={{ alignSelf: 'stretch', flex: 1, borderRadius: en * 0.09, backgroundColor: KM[g.s], alignItems: 'center', justifyContent: 'center', borderWidth: g.s === 'koruma' ? 3 : 0, borderColor: '#FFC145' }}>
-        {g.s === 'yol' ? <><T renk="#fff" boy={en * 0.4}>{g.c}</T><T renk="#fff" boy={en * 0.24}>km</T></> : <Svg width={en * 0.6} height={en * 0.6} viewBox="0 0 48 48">{cz}</Svg>}
+        {g.s === 'yol' ? <><T renk="#fff" boy={en * 0.4}>{g.c}</T><T renk="#fff" boy={en * 0.24}>mil</T></> : <Svg width={en * 0.6} height={en * 0.6} viewBox="0 0 48 48">{cz}</Svg>}
       </View>
     </View>
   );
@@ -233,7 +233,7 @@ const CIZ = {
   scopa: <><Path d="M66 6 44 50" stroke="#8B5A2B" strokeWidth="7" strokeLinecap="round" /><Path d="M34 44l22 11-8 36q-22 4-36-10Z" fill="#FFC145" stroke={M} strokeWidth="4" strokeLinejoin="round" />{mini(78, 70, 14, tur(1, 1.1))}</>,
   golf: <>{[0, 1].map((y) => [0, 1, 2].map((x) => <Rect key={`${x}${y}`} x={10 + x * 28} y={12 + y * 40} width="24" height="35" rx="4" fill={(x + y) % 2 ? '#6B2E66' : '#fff'} stroke={M} strokeWidth="3.500" />))}{yz(22, 38, 22, 'P', K)}{yz(78, 38, 22, '3')}{yz(50, 78, 22, 'P')}</>,
   altinci: <>{[0, 1, 2, 3].map((y) => <G key={y}>{Array.from({ length: [5, 3, 4, 2][y] }, (_, x) => <Rect key={x} x={6 + x * 17} y={10 + y * 21} width="14" height="17" rx="3" fill="#fff" stroke={M} strokeWidth="3" />)}</G>)}<Path d="M92 12v14M85 19h14" stroke={K} strokeWidth="5" /></>,
-  barut: <><Path d="M26 34h42c9 16 9 34 0 52H26c-9-18-9-36 0-52Z" fill="#8B5A2B" stroke={M} strokeWidth="4" /><Path d="M21 48h52M21 72h52" stroke={M} strokeWidth="4" /><Path d="M48 34c0-14 12-18 24-14" stroke={M} strokeWidth="4" fill="none" /><Path d="M80 6l3 8 8-2-5 7 6 6-8 0-2 9-5-7-8 3 4-8-6-6 9 0Z" fill="#FFC145" stroke={M} strokeWidth="2" /></>,
+  barut: <><Circle cx="42" cy="60" r="31" fill={M} /><Path d="M27 50c2-7 7-11 13-12" stroke="#fff" strokeWidth="5" strokeLinecap="round" fill="none" /><Path d="M62 36l7-9c4-4 8-4 11-3" stroke="#8B5A2B" strokeWidth="6" fill="none" /><Path d="M84 6l3 8 8-2-5 7 6 6-8 0-2 9-5-7-8 3 4-8-6-6 9 0Z" fill="#FFC145" stroke={M} strokeWidth="2" /></>,
   sehir: <><Path d="M8 88V44h9v8h8v-8h9v44Z" fill="#6B2E66" stroke={M} strokeWidth="3.500" /><Path d="M36 88V32l14-20 14 20v56Z" fill="#FFC145" stroke={M} strokeWidth="3.500" /><Path d="M66 88V52h26v36Z" fill="#1E8A55" stroke={M} strokeWidth="3.500" /><Rect x="45" y="66" width="10" height="22" fill={M} /></>,
   tren: <><Path d="M10 34h42v34H10Z M52 22h34v46H52Z" fill={K} stroke={M} strokeWidth="4" /><Rect x="60" y="30" width="18" height="14" fill="#fff" stroke={M} strokeWidth="3" /><Path d="M18 34V18h12v16" fill={M} />{[22, 42, 66, 80].map((x) => <Circle key={x} cx={x} cy="74" r="10" fill="#fff" stroke={M} strokeWidth="4" />)}</>,
   kutu: <>{[1, 2, 3].map((n, i) => <G key={n}><Rect x={8 + i * 29} y={i === 1 ? 34 : 12} width="26" height="38" rx="4" fill={i === 1 ? '#6B2E66' : '#fff'} stroke={M} strokeWidth="3.500" />{yz(21 + i * 29, i === 1 ? 62 : 40, 26, n, i === 1 ? '#fff' : M)}</G>)}<Rect x="4" y="76" width="92" height="9" rx="4" fill="#8B5A2B" /></>,

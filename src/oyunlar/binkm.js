@@ -1,5 +1,5 @@
 import { kucukHarf } from '../cekirdek/dil';
-// Bin Kilometre: yol, engel ve çare kartlarıyla oynanan yarış.
+// Bin Mil: yol, engel ve çare kartlarıyla oynanan yarış.
 const K = {
   ln: ['Lastik patladı', 3, 'engel'], bz: ['Benzin bitti', 3, 'engel'], kz: ['Kaza', 3, 'engel'], hs: ['Hız sınırı', 4, 'engel'], kr: ['Kırmızı ışık', 5, 'engel'],
   yl: ['Yedek lastik', 6, 'care'], by: ['Benzin', 6, 'care'], tm: ['Tamir', 6, 'care'], ss: ['Sınır sonu', 6, 'care'], ys: ['Yeşil ışık', 14, 'care'],
@@ -8,7 +8,7 @@ const K = {
 const YOL = { 25: 10, 50: 10, 75: 10, 100: 12, 200: 4 };
 const CARE = { ln: 'yl', bz: 'by', kz: 'tm', hs: 'ss', kr: 'ys' };
 const KORUR = { pl: ['ln'], dp: ['bz'], us: ['kz'], on: ['kr', 'hs'] };
-const adi = (c) => (typeof c.t === 'number' ? `${c.t} kilometre` : K[c.t][0]);
+const adi = (c) => (typeof c.t === 'number' ? `${c.t} mil` : K[c.t][0]);
 const sinif = (c) => (typeof c.t === 'number' ? 'yol' : K[c.t][2]);
 const g = (c) => ({ t: 'km', c: c.t, s: sinif(c), ad: adi(c) });
 const korunur = (o, e) => o.koruma.some((x) => KORUR[x].includes(e));
@@ -44,16 +44,16 @@ function koru(b, k, c) {
   if (c.t === 'on') { o.sinir = false; }
 }
 export default {
-  id: 'binkm', ad: 'Bin Kilometre', tur: 'kart', enAz: 2, enCok: 4, sure: '10 dakika',
+  id: 'binkm', ad: 'Bin Mil', tur: 'kart', enAz: 2, enCok: 4, sure: '10 dakika',
   ozet: 'Yola çık, engelleri aş, bitişe ilk sen var.',
   kurallar: [
     'Elinde altı kart olur. Sıran gelince bir kart çeker, bir kart oynar ya da atarsın.',
-    'Yola çıkmak için önce yeşil ışık gerekir. Sonra kilometre kartlarıyla ilerlersin. Bitişe tam sayıyla varmalısın; fazlası oynanamaz. 200 kilometre kartını en çok iki kez kullanabilirsin.',
-    'Rakiplerine engel atabilirsin: lastik patladı, benzin bitti, kaza, kırmızı ışık durdurur; hız sınırı 50 kilometreden büyük kartları engeller.',
+    'Yola çıkmak için önce yeşil ışık gerekir. Sonra mil kartlarıyla ilerlersin. Bitişe tam sayıyla varmalısın; fazlası oynanamaz. 200 mil kartını en çok iki kez kullanabilirsin.',
+    'Rakiplerine engel atabilirsin: lastik patladı, benzin bitti, kaza, kırmızı ışık durdurur; hız sınırı 50 milden büyük kartları engeller.',
     'Her engelin çaresi vardır: yedek lastik, benzin, tamir, yeşil ışık, sınır sonu. Lastik, benzin ve kazadan sonra yola devam için yeniden yeşil ışık gerekir.',
     'Koruma kartları o engele karşı kalıcı koruma sağlar. Geçiş üstünlüğü hem kırmızı ışıktan hem hız sınırından korur ve yeşil ışık gerektirmez. Sana engel atıldığında koruman elindeyse kendiliğinden oynanır ve sıra sana geçer.',
   ],
-  ayarlar: [{ id: 'yol', ad: 'Yol', v: '1000', secenekler: [['500', '500 kilometre'], ['700', '700 kilometre'], ['1000', '1000 kilometre']] }],
+  ayarlar: [{ id: 'yol', ad: 'Yol', v: '1000', secenekler: [['500', '500 mil'], ['700', '700 mil'], ['1000', '1000 mil']] }],
   kur(b) {
     const d = b.d;
     let id = 0;
@@ -64,7 +64,7 @@ export default {
     d.atik = [];
     d.eller = b.m.koltuklar.map(() => d.deste.splice(0, 6));
     d.o = b.m.koltuklar.map(() => ({ km: 0, engel: null, sinir: false, yesil: false, koruma: [], iki: 0 }));
-    b.yaz(`Yarış başlıyor, yol ${b.ayar.yol} kilometre. Altışar kart dağıtıldı.`, 'karistir');
+    b.yaz(`Yarış başlıyor, yol ${b.ayar.yol} mil. Altışar kart dağıtıldı.`, 'karistir');
     sirayaGec(b, b.tam(b.n));
   },
   hamleler(d, k, b) {
@@ -78,14 +78,14 @@ export default {
   },
   oyna(b, k, h) {
     const d = b.d, o = d.o[k];
-    if (b.m.hamleNo > 1200) { b.yaz('Yarış çok uzadı, en çok yol alan kazanıyor.'); return b.bitir(d.o.map((x) => x.km), { birim: 'kilometre' }); }
+    if (b.m.hamleNo > 1200) { b.yaz('Yarış çok uzadı, en çok yol alan kazanıyor.'); return b.bitir(d.o.map((x) => x.km), { birim: 'mil' }); }
     const [c] = d.eller[k].splice(d.eller[k].findIndex((x) => x.id === h.c), 1);
     if (h.k === 'at') { d.atik.push(c); b.yap(k, `${adi(c)} kartını attı`, 'kart'); return sirayaGec(b, b.sonraki(k)); }
     if (typeof c.t === 'number') {
       d.atik.push(c);
       o.km += c.t; if (c.t === 200) o.iki++;
-      b.yap(k, `${c.t} kilometre gitti, toplam ${o.km} yaptı`, 'yol', `${c.t} kilometre gittin, toplam ${o.km}`);
-      if (o.km === +b.ayar.yol) { b.yap(k, 'bitişe vardı', 'elbitti'); return b.bitir(d.o.map((x) => x.km), { birim: 'kilometre' }); }
+      b.yap(k, `${c.t} mil gitti, toplam ${o.km} yaptı`, 'yol', `${c.t} mil gittin, toplam ${o.km}`);
+      if (o.km === +b.ayar.yol) { b.yap(k, 'bitişe vardı', 'elbitti'); return b.bitir(d.o.map((x) => x.km), { birim: 'mil' }); }
       return sirayaGec(b, b.sonraki(k));
     }
     if (sinif(c) === 'koruma') { koru(b, k, c); b.yap(k, `${adi(c)} korumasını açtı`, 'pisti'); return sirayaGec(b, k); }
@@ -138,14 +138,14 @@ export default {
     const durum = (o) => (o.engel ? kucukHarf(K[o.engel][0]) : gider(o) ? 'yolda' : 'yeşil ışık bekliyor') + (o.sinir ? ', hız sınırı var' : '') + (o.koruma.length ? ', korumalar: ' + o.koruma.map((x) => kucukHarf(K[x][0])).join(', ') : '');
     const el = [...d.eller[k]].sort((x, y) => SIRA[sinif(x)] - SIRA[sinif(y)] || (typeof x.t === 'number' ? x.t - y.t : String(x.t) < String(y.t) ? -1 : 1));
     return {
-      durum: `${d.o[k].km} kilometredesin, ${durum(d.o[k])}`,
-      oyuncular: d.o.map((o) => `${o.km} kilometre, ${durum(o)}`),
+      durum: `${d.o[k].km} mildesin, ${durum(d.o[k])}`,
+      oyuncular: d.o.map((o) => `${o.km} mil, ${durum(o)}`),
       bolgeler: [
         { ad: 'Yol', tur: 'yol', masa: true, son: +b.ayar.yol, seritler: d.o.map((o, i) => ({ ad: b.ad(i), km: o.km, dur: !gider(o), ben: i === k })) },
         { ad: 'Elin', tur: 'sira', el: true, ogeler: el.map((c) => {
           if (!benim) return { id: c.id, e: adi(c), g: g(c) };
           const s = [];
-          if (sinif(c) === 'engel') hedefler(b, d, k, c).forEach((h) => s.push({ e: `${b.ad(h)} oyuncusuna at, ${d.o[h].km} kilometrede`, h: { k: 'oyna', c: c.id, h } }));
+          if (sinif(c) === 'engel') hedefler(b, d, k, c).forEach((h) => s.push({ e: `${b.ad(h)} oyuncusuna at, ${d.o[h].km} milde`, h: { k: 'oyna', c: c.id, h } }));
           else if (oynanir(b, d, k, c)) s.push({ e: 'Oyna', h: { k: 'oyna', c: c.id } });
           const uygun = s.length > 0;
           s.push({ e: 'Kartı at, oynama', h: { k: 'at', c: c.id } });

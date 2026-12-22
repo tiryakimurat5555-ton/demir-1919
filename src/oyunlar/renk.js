@@ -1,5 +1,5 @@
 import { kucukHarf } from '../cekirdek/dil';
-// Renk Kapışması: renkli, sayılı kartlarla elini bitirme oyunu.
+// Uno: renkli, sayılı kartlarla elini bitirme oyunu.
 export const RENKLER = ['Kırmızı', 'Sarı', 'Yeşil', 'Mavi'];
 // kart: {r: 0-3 | 4 (joker), d: 0-9 | 'pas' | 'yon' | '+2' | 'renk' | '+4', id}
 const OZEL = { pas: 'Pas', yon: 'Yön değiştir', '+2': 'Artı 2', renk: 'Renk jokeri', '+4': 'Artı 4 jokeri' };
@@ -44,7 +44,7 @@ function elBaslat(b) {
   b.yaz(`${d.el}. el. Yedişer kart dağıtıldı. Yerde ${adi(d.atilan[0])}.`, 'karistir');
 }
 export default {
-  id: 'renk', ad: 'Renk Kapışması', tur: 'kart', enAz: 2, enCok: 8, sure: '10 dakika',
+  id: 'renk', ad: 'Uno', tur: 'kart', enAz: 2, enCok: 8, sure: '10 dakika',
   ozet: 'Rengi ya da sayıyı tuttur, elindeki kartları ilk sen bitir.',
   kurallar: [
     'Herkese yedi kart dağıtılır. Sıran gelince yerdeki kartla aynı renkte ya da aynı sayıda bir kart atarsın.',
@@ -100,7 +100,7 @@ export default {
       d.baslayan = k;
       return elBaslat(b);
     }
-    if (d.eller[k].length === 1) b.yap(k, 'tek karta kaldı', 'tekkart');
+    if (d.eller[k].length === 1) b.yap(k, 'Uno dedi, tek kartı kaldı', 'tekkart', 'Uno dedin, tek kartın kaldı');
     if (c.d === 'yon') { d.yon *= -1; if (b.n === 2) { d.cekilen = null; d.sira = k; } else ileri(); } else if (c.d === 'pas') {
       b.yap(b.sonraki(k, d.yon), 'sırasını kaybetti');
       ileri(2);

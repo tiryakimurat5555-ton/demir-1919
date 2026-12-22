@@ -298,7 +298,7 @@ function Yol({ b }) {
     <View {...GIZLI} style={{ backgroundColor: r.ortu, padding: 12, borderRadius: 4, gap: 10 }}>
       {b.seritler.map((s, i) => (
         <View key={i}>
-          <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}><Yazi boy="kucuk" agirlik="kalin">{s.ad}</Yazi><Yazi boy="kucuk">{s.km} km</Yazi></View>
+          <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}><Yazi boy="kucuk" agirlik="kalin">{s.ad}</Yazi><Yazi boy="kucuk">{s.km} mil</Yazi></View>
           <View style={{ height: 26, backgroundColor: r.ortuKoyu, borderRadius: 3, justifyContent: 'center', borderRightWidth: 6, borderRightColor: r.fildisi }}>
             <View style={{ position: 'absolute', left: 6, right: 6, borderTopWidth: 2, borderStyle: 'dashed', borderColor: r.kenar }} />
             <View style={{ width: `${(s.km / b.son) * 88 + 11}%`, alignItems: 'flex-end' }}>

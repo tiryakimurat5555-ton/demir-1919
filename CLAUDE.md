@@ -19,7 +19,8 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - Yeni ekran, oyun ya da ses eklemeden önce belgeler/TASARIM-DILI.md okunur; renk ve ölçü yalnız src/arayuz/tema.js'ten alınır,
   ekranlar yalnız src/arayuz/bilesen.js bileşenleriyle kurulur.
 - Etikette önce durum ("Seçili, …", "Oynanmaz, …"). Kısa etiket, kullanım ipucu yok.
-- Marka adı kullanma (Uno, Monopoly, Yahtzee, Mille Bornes): kendi adlarımız Renk Kapışması, Emlak Turu, Beş Zar, Bin Kilometre.
+- Oyun adları Murat'ın isteğiyle özgün adlardır: Uno (renk.js), Bin Mil (binkm.js), Exploding Kittens (barut.js), Connect 4 (dorttas.js). Çizimler yine bize özgü kalır, marka çizimi ve logosu kullanılmaz.
+  Bunlar tescilli adlar: mağazaya göndermeden önce Murat'a hatırlat, kendi adlarımız Renk Kapışması, Bin Kilometre, Barut Fıçısı, Dört Taş idi.
 
 ## Yapı
 - src/cekirdek/masa.js: oyun modülü sözleşmesi (dosya başında), olaylar (b.yap → "Defne attı" / "attın"), hamle denetimi, kişiye özel görünüm.
@@ -47,6 +48,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - 2.3 (22 Aralık, Murat: "Basit eylenceli karşılıklı oynanan oyunlar kalsın"): 37 oyundan 19 kaldı, öbek sekmeleri başlık oldu. Çıkan 18 oyun `oyunlar-37-yedek` dalında;
   çizimleri (CIZ) ve bölge türleri (siralar, dogrudan, kolon, tekOge, emlak, yol) arayüzde duruyor, geri eklemek için dosya + index.js satırı yeter.
 - 2.4 (22 Aralık, Murat: "Scopa 99 bin mil geri gelsin"): Scopa, Doksan Dokuz, Bin Kilometre geri geldi, 22 oyun.
+- 2.5 (22 Aralık, Murat: "Oyunları yine kategorilere ayır. Bazı oyunları orjinal ismine getir. Uno gibi mesela"): kategori düğmeleri geri geldi, dört oyunun adı değişti.
 
 ## Yayın
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,

@@ -5,10 +5,11 @@ import tavla from './tavla'; import kizma from './kizma'; import yalanci from '.
 import satranc from './satranc'; import dama from './dama'; import dorttas from './dorttas'; import amiral from './amiral';
 import kelime from './kelime'; import bilgi from './bilgi';
 
-// Yeni masa ekranındaki başlıklar ve altlarındaki sıra: [ad, oyunlar]
+// Yeni masa ekranındaki kategoriler ve içlerindeki sıra: [ad, oyunlar]
 // Yalnız kuralı kısa, karşılıklı ve eğlenceli oyunlar. Çıkarılan 15 oyun `oyunlar-37-yedek` dalında.
 export const OBEKLER = [
-  ['Kart', [pisti, batak, renk, binkm, scopa, doksandokuz, barut, blof, papaz]],
+  ['İskambil', [pisti, batak, scopa, doksandokuz, blof, papaz]],
+  ['Özel kartlar', [renk, binkm, barut]],
   ['Taş', [okey, domino, tombala]],
   ['Zar', [tavla, kizma, yalanci, acgozlu]],
   ['Tahta ve zekâ', [satranc, dama, dorttas, amiral, bilgi, kelime]],

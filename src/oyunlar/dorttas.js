@@ -14,7 +14,7 @@ function ara(t, r, der, a, b) {
 }
 const yer = (i) => `${(i % S) + 1}. sütun ${R - Math.floor(i / S)}. sıra`;
 export default {
-  id: 'dorttas', ad: 'Dört Taş', tur: 'tahta', enAz: 2, enCok: 2, sure: '5 dakika',
+  id: 'dorttas', ad: 'Connect 4', tur: 'tahta', enAz: 2, enCok: 2, sure: '5 dakika',
   ozet: 'Taşlarını düşür, dördünü yan yana getir.',
   kurallar: [
     'Yedi sütunlu, altı sıralı dik bir tahtada oynanır. Bir sütun seçersin, taşın en alttaki boş yere düşer.',

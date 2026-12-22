@@ -44,7 +44,7 @@ durum şeridi → oyuncular → masa → elin → eylemler. 22 oyunun hepsi bu s
   Bir iş ekranda bir kez bulunur, iki ayrı düğmesi olmaz.
 - Ana ekran sekmesiz bir menüdür: Yeni masa kur, Kurulu masalar, Kayıtlı masalar, Ayarlar (çevrimiçiyken Arkadaşlar da). Profil Ayarlar içindedir. Açık masa varsa en üstte "… masana dön".
 - Oyuna dokunmak masayı kurar; ara sayfa yoktur. Seçenekler masanın sağ üstündeki Seçenekler düğmesindedir ve oyun başına hatırlanır.
-- Yeni masa ekranı tek sayfadır: Kart, Taş, Zar, Tahta ve zekâ başlıkları altında bütün oyunlar. Oyun seçimi: kuralı kısa, karşılıklı, eğlenceli.
+- Yeni masa ekranında beş kategori düğmesi vardır: İskambil, Özel kartlar, Taş, Zar, Tahta ve zekâ. Altında yalnız seçili kategorinin oyunları; son kategori hatırlanır. Oyun seçimi: kuralı kısa, karşılıklı, eğlenceli.
 - Üst üste sıralar (Altıncı Alır, trenler, şehirler) `siralar` bölgesidir: her sıra ekran okuyucuda tek öğe, "ad, içerik, sayı" biçiminde okunur.
 - Üstteki bildirim 2 saniyede kalkar, düğmeleri örtmesin.
 - Ayar tek satırdır: solda adı, sağda değeri; basınca seçenekler açılır.
