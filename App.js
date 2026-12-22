@@ -1,55 +1,118 @@
-// Yıldız Akıncısı — Android TV kabuğu. Oyunun kendisi assets/web içinde (three.js ile 3B);
-// derleme sırasında plugins/tv.js onu android/app/src/main/assets/web klasörüne kopyalar.
-import React, { useEffect, useRef } from 'react';
-import { BackHandler, StyleSheet, View } from 'react-native';
+// Masabaşı — görme engelli ve gören oyuncular için kart, taş, zar, tahta ve zekâ oyunları salonu.
+// Tasarım kuralları: belgeler/TASARIM-DILI.md · Yapı: CLAUDE.md
+import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { AppState, BackHandler, View } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
-import { WebView } from 'react-native-webview';
-import * as Speech from 'expo-speech';
+import { useFonts } from 'expo-font';
+import { useKeepAwake } from 'expo-keep-awake';
+import { SafeAreaProvider, useSafeAreaInsets } from 'react-native-safe-area-context';
+import { ayarYaz, ayarYukle, ayarOku, useAyar } from './src/arayuz/ayarlar';
+import { TemaBaglami, TEMALAR } from './src/arayuz/tema';
+import { Bekle, GIZLI, Panel, Tas, Yazi } from './src/arayuz/bilesen';
+import { sunucu } from './src/sunucu';
+import { oyunBul } from './src/oyunlar';
+import { cal, sesHazirla } from './src/ses/ses';
+import { soyle } from './src/ses/anlatici';
+import Giris from './src/ekran/Giris';
+import Ana from './src/ekran/Ana';
+import Masa from './src/ekran/Masa';
+import Ayarlar from './src/ekran/Ayarlar';
+import { OyunSayfasi, OyunSec } from './src/ekran/OyunSayfasi';
 
-const OYUN = 'file:///android_asset/web/index.html';
+const istek = (ad, veri) => sunucu().istek(ad, veri);
+const UyanikKal = () => { useKeepAwake(); return null; };
 
-export default function App() {
-  const web = useRef(null);
+function Uygulama() {
+  const [hazir, setHazir] = useState(false);
+  const [profil, setProfil] = useState(null);
+  const [masa, setMasa] = useState(null);
+  const [tik, setTik] = useState(0);
+  const [davet, setDavet] = useState(null);
+  const [yigin, setYigin] = useState([{ e: 'ana' }]);
+  const [serit, setSerit] = useState(null);
+  const sekme = useRef('oyunlar');
+  const zaman = useRef(null);
 
-  useEffect(() => {
-    const alt = BackHandler.addEventListener('hardwareBackPress', () => {
-      web.current && web.current.injectJavaScript('window.geri && window.geri(); true;');
-      return true;
-    });
-    return () => alt.remove();
+  const bildir = useCallback((m, hata) => {
+    setSerit({ m, hata });
+    clearTimeout(zaman.current);
+    zaman.current = setTimeout(() => setSerit(null), 4000);
+    soyle(m);
+  }, []);
+  const hataSoyle = useCallback((m) => { cal('hata'); bildir(m, true); }, []);
+  const git = useCallback((e, p = {}) => setYigin((y) => (e === 'masa' ? [{ e: 'ana' }, { e: 'masa' }] : [...y, { e, p }])), []);
+  const geri = useCallback(() => setYigin((y) => (y.length > 1 ? y.slice(0, -1) : y)), []);
+  const ana = useCallback(() => setYigin([{ e: 'ana' }]), []);
+  const cikildi = useCallback((m) => { ayarYaz({ belirtec: null }); setProfil(null); setMasa(null); ana(); if (m) bildir(m); }, []);
+  const masaCek = useCallback(async () => { const y = await istek('masam'); if (y.tamam) setMasa(y.veri); }, []);
+  const istekli = useCallback(async (ad, veri) => {
+    const y = await istek(ad, veri);
+    if (y.tamam && ['masaKur', 'katil'].includes(ad)) setMasa(y.veri);
+    if (y.tamam && ad === 'ayril') setMasa(null);
+    return y;
   }, []);
 
-  function mesaj(e) {
-    let v;
-    try { v = JSON.parse(e.nativeEvent.data); } catch (h) { return; }
-    if (v.cik) { Speech.stop(); BackHandler.exitApp(); return; }
-    if (v.soyle) {
-      if (v.kes) Speech.stop();
-      Speech.speak(String(v.soyle), { language: 'tr-TR', rate: 1.05 });
-    }
-  }
+  useEffect(() => {
+    sesHazirla();
+    const birak = sunucu().dinle((tur, veri) => {
+      if (tur === 'masa') setMasa(veri);
+      else if (tur === 'profil') setProfil(veri);
+      else if (tur === 'lobi' || tur === 'arkadas') setTik((x) => x + 1);
+      else if (tur === 'davet') { cal('mesaj'); setDavet(veri); } else if (tur === 'cikarildin') cikildi(veri);
+      else if (tur === 'cikarildin_masa') { setMasa(null); ana(); bildir(veri); } else if (tur === 'baglanti') { if (veri) masaCek(); else bildir('Bağlantı koptu, yeniden bağlanılıyor'); }
+    });
+    (async () => {
+      await ayarYukle();
+      const b = ayarOku().belirtec;
+      if (b) {
+        const y = await istek('surdur', { belirtec: b });
+        if (y.tamam) { setProfil(y.veri.profil); await masaCek(); } else ayarYaz({ belirtec: null });
+      }
+      setHazir(true);
+      cal('acilis', 0.7);
+    })();
+    const ap = AppState.addEventListener('change', (s) => { if (s === 'active') masaCek(); });
+    return () => { birak(); ap.remove(); };
+  }, []);
+  useEffect(() => {
+    const b = BackHandler.addEventListener('hardwareBackPress', () => { if (yigin.length > 1) { geri(); return true; } return false; });
+    return () => b.remove();
+  }, [yigin]);
 
+  if (!hazir) return <View style={{ flex: 1, justifyContent: 'center' }}><Bekle e="Masabaşı açılıyor" /></View>;
+  if (!profil) return <><Giris istek={istek} girildi={async (v, yeni) => { ayarYaz({ belirtec: v.belirtec }); setProfil(v.profil); await masaCek(); bildir(yeni ? `Hoş geldin ${v.profil.ad}` : `Yeniden hoş geldin ${v.profil.ad}`); }} /><Serit s={serit} /></>;
+
+  const ust = yigin[yigin.length - 1];
+  const p = { istek: istekli, git, geri, ana, hataSoyle, bildir, profil, setProfil, masa, tik, ...ust.p };
+  const E = { ana: Ana, oyun: OyunSayfasi, oyunSec: OyunSec, masa: Masa, ayarlar: Ayarlar }[ust.e];
   return (
-    <View style={stil.kap}>
-      <StatusBar hidden />
-      <WebView
-        ref={web}
-        source={{ uri: OYUN }}
-        originWhitelist={['*']}
-        allowFileAccess
-        allowFileAccessFromFileURLs
-        allowUniversalAccessFromFileURLs
-        javaScriptEnabled
-        domStorageEnabled
-        mediaPlaybackRequiresUserAction={false}
-        androidLayerType="hardware"
-        setSupportMultipleWindows={false}
-        overScrollMode="never"
-        onMessage={mesaj}
-        style={stil.kap}
-      />
-    </View>
+    <>
+      <E key={`${yigin.length}${ust.e}${(ust.p && ust.p.id) || ''}`} {...p} cikildi={() => cikildi('Çıkış yapıldı')} sekme={sekme.current} sekmeSakla={(s) => { sekme.current = s; }} />
+      {ust.e === 'masa' ? <UyanikKal /> : null}
+      <Serit s={serit} />
+      <Panel acik={!!davet} ad={davet ? `${davet.kimden} seni ${oyunBul(davet.masa.oyun).ad} masasına çağırıyor` : ''} kapat={() => setDavet(null)} kapatAd="Şimdi değil">
+        <Tas tur="ana" e="Masaya otur" bas={async () => { const y = await istekli('katil', { id: davet.masa.id }); setDavet(null); if (y.tamam) git('masa'); else hataSoyle(y.hata); }} />
+      </Panel>
+    </>
   );
 }
 
-const stil = StyleSheet.create({ kap: { flex: 1, backgroundColor: '#05030f' } });
+function Serit({ s }) {
+  const kenar = useSafeAreaInsets();
+  const r = TEMALAR[useAyar().tema] || TEMALAR.murdum;
+  if (!s) return null;
+  return <View {...GIZLI} pointerEvents="none" style={{ position: 'absolute', left: 16, right: 16, top: kenar.top + 4, padding: 14, borderRadius: 10, backgroundColor: s.hata ? r.nar : r.cini, borderBottomWidth: 4, borderBottomColor: s.hata ? r.narKoyu : r.ciniKoyu }}><Yazi agirlik="kalin" renk="#000">{s.m}</Yazi></View>;
+}
+
+export default function App() {
+  const a = useAyar();
+  const [yazi, hata] = useFonts({
+    AHN400: require('@expo-google-fonts/atkinson-hyperlegible-next/400Regular/AtkinsonHyperlegibleNext_400Regular.ttf'),
+    AHN700: require('@expo-google-fonts/atkinson-hyperlegible-next/700Bold/AtkinsonHyperlegibleNext_700Bold.ttf'),
+    AHN800: require('@expo-google-fonts/atkinson-hyperlegible-next/800ExtraBold/AtkinsonHyperlegibleNext_800ExtraBold.ttf'),
+  });
+  const r = TEMALAR[a.tema] || TEMALAR.murdum;
+  const tema = useMemo(() => ({ r, olcek: a.yazi }), [r, a.yazi]);
+  if (!yazi && !hata) return <View style={{ flex: 1, backgroundColor: r.zemin }} />;
+  return <SafeAreaProvider><TemaBaglami.Provider value={tema}><View style={{ flex: 1, backgroundColor: r.zemin }}><StatusBar style="light" /><Uygulama /></View></TemaBaglami.Provider></SafeAreaProvider>;
+}

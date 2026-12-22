@@ -1,0 +1,56 @@
+import { SORULAR } from '../veri/sorular';
+
+const HARF = ['A', 'B', 'C', 'D'];
+function yeni(b) {
+  const d = b.d;
+  const s = d.liste[d.no];
+  const x = SORULAR[s];
+  d.sik = b.karistir([2, 3, 4, 5]);
+  d.cevap = b.m.koltuklar.map(() => -1);
+  d.sira = d.no % b.n;
+  b.yaz(`${d.no + 1}. soru, ${x[0]}. ${x[1]}`, 'zil');
+}
+export default {
+  id: 'bilgi', ad: 'Bilgi Yarışması', tur: 'zeka', enAz: 1, enCok: 8, sure: '10 dakika',
+  ozet: 'Soruyu dinle, doğru şıkkı seç.',
+  kurallar: [
+    'Herkes aynı soruyu sırayla yanıtlar. Verilen yanıtlar herkes bitirene kadar gizli kalır.',
+    'Doğru yanıt 10 puandır. Art arda bildiğin her soru için 2 puan daha eklenir; bu ek en çok 10 olur.',
+    'Sorular bitince en yüksek puan kazanır.',
+  ],
+  ayarlar: [
+    { id: 'soru', ad: 'Soru sayısı', v: '10', secenekler: [['5', '5 soru'], ['10', '10 soru'], ['20', '20 soru']] },
+    { id: 'konu', ad: 'Konu', v: 'hepsi', secenekler: [['hepsi', 'Karışık'], ['Coğrafya', 'Coğrafya'], ['Tarih', 'Tarih'], ['Bilim', 'Bilim'], ['Sanat', 'Sanat'], ['Spor', 'Spor'], ['Genel kültür', 'Genel kültür']] },
+  ],
+  kur(b) {
+    const h = SORULAR.map((_, i) => i).filter((i) => b.ayar.konu === 'hepsi' || SORULAR[i][0] === b.ayar.konu);
+    Object.assign(b.d, { liste: b.karistir(h).slice(0, +b.ayar.soru), no: 0, puan: b.m.koltuklar.map(() => 0), seri: b.m.koltuklar.map(() => 0), dogru: b.m.koltuklar.map(() => 0) });
+    yeni(b);
+  },
+  hamleler: () => [0, 1, 2, 3].map((i) => ({ k: 'cevap', i })),
+  oyna(b, k, h) {
+    const d = b.d, x = SORULAR[d.liste[d.no]];
+    d.cevap[k] = h.i;
+    if (b.n > 1) b.yap(k, 'yanıtını verdi', 'tas', `${HARF[h.i]}, ${x[d.sik[h.i]]} dedin`);
+    if (d.cevap.some((c) => c < 0)) { d.sira = b.sonraki(k); return; }
+    b.yaz(`Doğru yanıt ${HARF[d.sik.indexOf(2)]}, ${x[2]}.`);
+    d.cevap.forEach((c, i) => {
+      if (d.sik[c] === 2) { const p = 10 + Math.min(10, d.seri[i] * 2); d.seri[i]++; d.dogru[i]++; d.puan[i] += p; b.yap(i, `bildi, ${p} puan aldı`, 'topla'); } else { d.seri[i] = 0; b.yap(i, 'bilemedi', 'ceza'); }
+    });
+    d.no++;
+    if (d.no >= d.liste.length) return b.bitir(d.puan);
+    yeni(b);
+  },
+  bot(b, k, z) { const d = b.d; return { k: 'cevap', i: b.r() < [0.35, 0.55, 0.78][z] ? d.sik.indexOf(2) : b.tam(4) }; },
+  gorunum(b, k) {
+    const d = b.d, x = SORULAR[d.liste[Math.min(d.no, d.liste.length - 1)]], benim = d.sira === k;
+    return {
+      durum: `${Math.min(d.no + 1, d.liste.length)}. soru, toplam ${d.liste.length}`,
+      oyuncular: d.puan.map((p, i) => `${p} puan, ${d.dogru[i]} doğru` + (d.cevap[i] >= 0 ? ', yanıtladı' : '')),
+      bolgeler: [
+        { ad: x[0], tur: 'soru', masa: true, e: x[1] },
+        { ad: 'Şıklar', tur: 'liste', ogeler: d.sik.map((s, i) => ({ id: i, e: `${HARF[i]}. ${x[s]}`, h: benim ? { k: 'cevap', i } : undefined, dolu: d.cevap[k] === i, deger: d.cevap[k] === i ? 'yanıtın' : '' })) },
+      ],
+    };
+  },
+};

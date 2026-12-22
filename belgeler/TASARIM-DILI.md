@@ -1,0 +1,58 @@
+# Masabaşı tasarım dili
+
+Her ekran, oyun ve ses buradaki kurallara uyar. Yeni bir şey eklenirken önce burası okunur; kural yetmiyorsa önce kural yazılır.
+
+## Fikir: altı nokta
+Bir zarın altı yüzü ile dolu bir braille hücresi aynı şekildir: iki sütun, üç satır, altı nokta. Masabaşı'nın işareti budur.
+- Logo, altı noktalı fildişi bir taştır.
+- Her oyunun taşında adının ilk harfi braille ile kabartılır (Okey → o). Süs değildir, okunur.
+- Bekleme göstergesi noktaların sırayla dolmasıdır. Başka dönen simge kullanılmaz.
+Cesur olan tek öğe budur; çevresindeki her şey sakin kalır.
+
+## Renk
+| Ad | Kod | Görevi |
+|---|---|---|
+| mürdüm | #2B1029 | uygulamanın zemini, masa örtüsü |
+| örtü | #3F1B3C | masanın ortası, bölümler |
+| kenar | #7E5579 | ince ayırıcı çizgiler |
+| fildişi | #FFF3DA | taşlar, kartlar, ana yazı |
+| safran | #FFC145 | yalnız "sıra sende" ve ekrandaki tek ana eylem |
+| çini | #5FE0CF | seçili olan, gidilebilen yer |
+| nar | #FF9285 | hata, ceza, tehlike |
+Oyun türlerinin rengi yalnız oyun taşının alt kenarında görünür: kart nar, taş safran, zar çini, tahta leylak, zekâ yaprak yeşili.
+Yazı ile zemin arasındaki karşıtlık en az 7:1. Renk tek başına bilgi taşımaz: şekil, yazı ya da simge de aynı bilgiyi verir
+(renkli kartlarda her rengin ayrı şekli vardır). "Yüksek karşıtlık" teması aynı adları siyah, beyaz ve sarıyla doldurur.
+
+## Yazı
+Tek yazı ailesi: Atkinson Hyperlegible Next. Braille Institute'un az görenler için çizdirdiği, birbirine benzeyen harfleri (I l 1, O 0) ayıran yazıdır.
+Ölçek 15, 17, 20, 26, 34. Başlık 800, düğme ve ad 700, metin 400. Kısa etiketler büyük harfle yazılmaz. Ayarlarda üç yazı boyu vardır.
+
+## Biçim
+- **Taş**: basılabilen her şey. Fildişi ya da örtü renginde, köşesi 10, alt kenarı 4 birim kalın. Basınca aşağı iner. Ana eylem safran taştır; bir ekranda en çok bir tane bulunur.
+- **Satır**: listeler kutu kutu bölünmez; ekran boyunca uzanır, ince çizgiyle ayrılır.
+- **Kart, okey taşı, zar, domino**: gerçek nesne oranında, fildişi, yazıları iri.
+- Gölge, cam efekti, renk geçişi kullanılmaz. Derinliği yalnız taşın alt kenarı verir.
+- Yazılar sola dayalıdır. Dokunma alanı en az 48 birimdir.
+
+## Ekran düzeni
+Üstte geri taşı ve başlık, ortada içerik, altta ekranın eylemleri. Oyun ekranı hep aynı sıradadır:
+durum şeridi → oyuncular → masa → elin → eylemler. 24 oyunun hepsi bu sırayı ve aynı bileşenleri kullanır.
+
+## Hareket
+Yalnız bir şeyin değiştiğini göstermek için: taş basılınca iner, yere düşen kart yerine oturur, zar döner. 200 milisaniyeyi geçmez
+(zar 450). Telefonda hareketi azalt açıksa hiçbiri oynatılmaz.
+
+## Ses
+Sesler masadaki nesnelerin sesidir: kâğıt hışırtısı, taş vuruşu, zarın tahtada sekmesi. Melodili sesler hep re majör beşli dizide ve aynı tınıdadır.
+Aynı olay her oyunda aynı sesi çıkarır: sıra sende (la, re), topladın, ceza, özel başarı, el bitti, oyun bitti. Seslerin listesi araclar/sesler.py içinde.
+
+## Anlatım (ekran okuyucu)
+- Olaylar kısa cümleyle söylenir; oyuncunun kendisi için "attın", başkası için "Defne attı".
+- Etikette önce durum gelir: "Seçili, Kupa 5", "Oynanmaz, Karo 9". Sekmeler: "Oyunlar, seçili, sekme 1 / 4".
+- Etiketler kısadır; üstteki satırda yazan bilgi düğmede yinelenmez. Kullanım ipucu okunmaz.
+- Elden kart çıkınca odak aynı sıradaki karta kalır.
+- İki parmakla çift dokunma (iPhone) ya da Durum taşı oyunun o anki durumunu okur. İki parmakla Z hareketi geri gider.
+- Süs olan her çizim ekran okuyucudan gizlidir.
+
+## Dil
+Düğme ne yapıyorsa onu söyler: "Masayı kur", "Elini aç, 104". Aynı işin adı her yerde aynıdır. Hata iletisi neyin olmadığını ve ne yapılacağını söyler, özür dilemez.

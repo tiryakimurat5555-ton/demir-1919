@@ -1,0 +1,26 @@
+// Olayları kullanıcıya söyler: ekran okuyucu açıksa onun sesiyle, kapalıysa istenirse uygulamanın kendi sesiyle.
+import { AccessibilityInfo, Platform } from 'react-native';
+import * as Speech from 'expo-speech';
+import { ayarOku } from '../arayuz/ayarlar';
+
+let okuyucu = false;
+const dinleyen = new Set();
+AccessibilityInfo.isScreenReaderEnabled().then((v) => { okuyucu = !!v; dinleyen.forEach((f) => f()); }).catch(() => {});
+AccessibilityInfo.addEventListener('screenReaderChanged', (v) => { okuyucu = !!v; if (v) Speech.stop(); dinleyen.forEach((f) => f()); });
+export const okuyucuAcik = () => okuyucu;
+export const okuyucuDinle = (f) => { dinleyen.add(f); return () => dinleyen.delete(f); };
+
+export function soyle(metin, { kes = false } = {}) {
+  if (!metin) return;
+  const a = ayarOku().anlatim;
+  if (a === 'kapali') return;
+  if (okuyucu && a === 'oto') {
+    if (Platform.OS === 'ios') AccessibilityInfo.announceForAccessibilityWithOptions(metin, { queue: !kes });
+    else AccessibilityInfo.announceForAccessibility(metin);
+    return;
+  }
+  if (a !== 'kendi') return;
+  if (kes) Speech.stop();
+  Speech.speak(metin, { language: 'tr-TR', rate: ayarOku().konusma });
+}
+export const sus = () => { Speech.stop(); };

@@ -1,0 +1,182 @@
+// Ortak bileşenler: her ekran yalnız bunlardan kurulur.
+import React, { useEffect, useRef, useState } from 'react';
+import { AccessibilityInfo, Animated, Easing, KeyboardAvoidingView, Modal, Platform, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { ARA, BOY, useTema, YAZI } from './tema';
+import { useAyar } from './ayarlar';
+import { cal } from '../ses/ses';
+
+export const GIZLI = { accessible: false, accessibilityElementsHidden: true, importantForAccessibility: 'no-hide-descendants', 'aria-hidden': true };
+export function odakla(ref, bekle = 350) {
+  setTimeout(() => {
+    try { if (ref.current && AccessibilityInfo.sendAccessibilityEvent) AccessibilityInfo.sendAccessibilityEvent(ref.current, 'focus'); } catch (e) {}
+  }, bekle);
+}
+let azHareket = false;
+AccessibilityInfo.isReduceMotionEnabled().then((v) => { azHareket = v; }).catch(() => {});
+export const hareketAz = () => azHareket;
+
+export const Yazi = React.forwardRef(function Yazi({ boy = 'metin', agirlik = 'duz', renk, stil, baslik, ...p }, ref) {
+  const { r, olcek } = useTema();
+  const b = BOY[boy] * olcek;
+  return <Text ref={ref} accessibilityRole={baslik ? 'header' : undefined} maxFontSizeMultiplier={1.5} {...p} style={[{ color: renk || r.fildisi, fontSize: b, lineHeight: Math.round(b * (b > 24 ? 1.18 : 1.36)), fontFamily: YAZI[agirlik] }, stil]} />;
+});
+
+// Altı nokta: braille hücresi. noktalar 1-6 (sol sütun 1 2 3, sağ sütun 4 5 6)
+export const BRAILLE = { A: '1', B: '12', C: '14', Ç: '16', D: '145', E: '15', F: '124', G: '1245', Ğ: '126', H: '125', I: '35', İ: '24', J: '245', K: '13', L: '123', M: '134', N: '1345', O: '135', Ö: '246', P: '1234', R: '1235', S: '234', Ş: '146', T: '2345', U: '136', Ü: '1256', V: '1236', Y: '13456', Z: '1356' };
+export function AltiNokta({ harf, dolu = harf ? BRAILLE[harf] || '' : '123456', boy = 6, renk, bosRenk = 'transparent' }) {
+  const { r } = useTema();
+  const n = (i) => <View key={i} style={{ width: boy, height: boy, borderRadius: boy, margin: boy * 0.22, backgroundColor: dolu.includes(String(i)) ? renk || r.murekkep : bosRenk }} />;
+  return <View {...GIZLI} style={{ flexDirection: 'row' }}><View>{[1, 2, 3].map(n)}</View><View>{[4, 5, 6].map(n)}</View></View>;
+}
+export function Logo({ boy = 72 }) {
+  const { r } = useTema();
+  return <View {...GIZLI} style={{ width: boy, height: boy * 1.14, borderRadius: boy * 0.16, backgroundColor: r.fildisi, borderBottomWidth: boy * 0.09, borderBottomColor: r.fildisiKoyu, alignItems: 'center', justifyContent: 'center' }}><AltiNokta boy={boy * 0.17} /></View>;
+}
+export function Bekle({ e = 'Bekleniyor' }) {
+  const { r } = useTema();
+  const [a, setA] = useState(1);
+  useEffect(() => { const t = setInterval(() => setA((x) => (x % 6) + 1), 260); return () => clearInterval(t); }, []);
+  return <View accessible accessibilityLabel={e} style={{ padding: ARA.xl, alignItems: 'center' }}><AltiNokta boy={16} dolu={'123456'.slice(0, a)} renk={r.safran} bosRenk={r.ortu} /></View>;
+}
+
+// Taş: basılabilen her şey. tur: ana (safran), acik (fildişi), koyu (örtü)
+export const Tas = React.forwardRef(function Tas({ e, etiket, tur = 'koyu', simge, alt, bas, pasif, secili, tehlike, stil, rol = 'button', ses = 'dugme', orta = true, durum, ...p }, ref) {
+  const { r } = useTema();
+  const y = useRef(new Animated.Value(0)).current;
+  const git = (v) => { if (!hareketAz()) Animated.timing(y, { toValue: v, duration: 70, useNativeDriver: Platform.OS !== 'web' }).start(); };
+  const [zemin, kenar, yazi] = secili ? [r.cini, r.ciniKoyu, r.murekkep] : tur === 'ana' ? [r.safran, r.safranKoyu, r.murekkep] : tur === 'acik' ? [r.fildisi, r.fildisiKoyu, r.murekkep] : [r.ortu, r.kenar, tehlike ? r.nar : r.fildisi];
+  return (
+    <Animated.View style={[{ transform: [{ translateY: y }] }, stil]}>
+      <Pressable ref={ref} accessible accessibilityRole={rol} accessibilityLabel={etiket || e} accessibilityState={{ disabled: !!pasif, ...durum }} disabled={pasif}
+        onPressIn={() => git(3)} onPressOut={() => git(0)} onPress={() => { if (ses) cal(ses); bas && bas(); }}
+        style={[s.tas, { backgroundColor: zemin, borderBottomColor: kenar, justifyContent: orta ? 'center' : 'flex-start', opacity: pasif ? 0.5 : 1, borderWidth: tur === 'koyu' && !secili ? 1 : 0, borderColor: kenar, borderBottomWidth: 4 }]} {...p}>
+        {simge}
+        <View style={{ flexShrink: 1 }}>
+          <Yazi agirlik="kalin" renk={yazi} stil={{ textAlign: orta ? 'center' : 'left' }}>{e}</Yazi>
+          {alt ? <Yazi boy="kucuk" renk={yazi} stil={{ textAlign: orta ? 'center' : 'left' }}>{alt}</Yazi> : null}
+        </View>
+      </Pressable>
+    </Animated.View>
+  );
+});
+
+// Liste satırı
+export function Satir({ e, etiket, deger, yan, bas, simge, son, sag, pasif, durum, rol, ses = 'dugme', eylemler }) {
+  const { r } = useTema();
+  const ic = (
+    <>
+      {simge ? <View {...GIZLI} style={{ marginRight: ARA.m }}>{simge}</View> : null}
+      <View style={{ flex: 1 }}>
+        <Yazi agirlik={deger ? 'kalin' : bas ? 'kalin' : 'duz'}>{e}</Yazi>
+        {deger && !yan ? <Yazi boy="kucuk" renk={r.soluk}>{deger}</Yazi> : null}
+      </View>
+      {deger && yan ? <Yazi agirlik="kalin" renk={bas ? r.cini : r.soluk}>{deger}</Yazi> : null}
+      {sag}
+    </>
+  );
+  const st = [s.satir, { borderBottomColor: r.kenar, borderBottomWidth: son ? 0 : StyleSheet.hairlineWidth, opacity: pasif ? 0.55 : 1 }];
+  const ar = { accessible: true, accessibilityLabel: etiket || [e, deger].filter(Boolean).join(', '), accessibilityState: durum };
+  if (eylemler) { ar.accessibilityActions = eylemler.map((x) => ({ name: x.e, label: x.e })); ar.onAccessibilityAction = (o) => { const x = eylemler.find((q) => q.e === o.nativeEvent.actionName); if (x) x.bas(); }; }
+  return bas ? <Pressable {...ar} accessibilityRole={rol || 'button'} onPress={() => { if (ses) cal(ses); bas(); }} style={({ pressed }) => [st, pressed && { backgroundColor: r.ortu }]}>{ic}</Pressable> : <View {...ar} style={st}>{ic}</View>;
+}
+
+export function Bolum({ ad, children, stil }) {
+  return <View style={[{ marginTop: ARA.xl }, stil]}>{ad ? <Yazi boy="orta" agirlik="agir" baslik stil={{ marginBottom: ARA.s }}>{ad}</Yazi> : null}{children}</View>;
+}
+
+// Seçenek öbeği: yan yana taşlar, biri seçili
+export function Secim({ ad, v, secenekler, sec }) {
+  return (
+    <View style={{ marginTop: ARA.l }}>
+      <Yazi agirlik="kalin" baslik stil={{ marginBottom: ARA.s }}>{ad}</Yazi>
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: ARA.s }}>
+        {secenekler.map(([d, a]) => <Tas key={String(d)} e={a} etiket={(v === d ? 'Seçili, ' : '') + a} secili={v === d} ses="secildi" bas={() => sec(d)} />)}
+      </View>
+    </View>
+  );
+}
+
+export const Girdi = React.forwardRef(function Girdi({ ad, hata, parola, gostersiz, ...p }, ref) {
+  const { r, olcek } = useTema();
+  const [goster, setGoster] = useState(false);
+  const [odak, setOdak] = useState(false);
+  return (
+    <View style={{ marginTop: ARA.l }}>
+      <Yazi {...GIZLI} agirlik="kalin" stil={{ marginBottom: 6 }}>{ad}</Yazi>
+      <TextInput ref={ref} accessibilityLabel={ad} autoCapitalize="none" autoCorrect={false} spellCheck={false} secureTextEntry={parola && !goster} selectionColor={r.safran} maxFontSizeMultiplier={1.5}
+        onFocus={() => setOdak(true)} onBlur={() => setOdak(false)} {...p}
+        style={{ backgroundColor: r.fildisi, color: r.murekkep, fontFamily: YAZI.kalin, fontSize: BOY.orta * olcek, minHeight: 54, borderRadius: 10, paddingHorizontal: ARA.l, borderWidth: 3, borderColor: odak ? r.cini : r.fildisi }} />
+      {parola && !gostersiz ? <Pressable accessibilityRole="switch" accessibilityLabel="Parolayı göster" accessibilityState={{ checked: goster }} onPress={() => setGoster(!goster)} style={{ minHeight: 48, justifyContent: 'center' }}><Yazi renk={r.cini}>{goster ? 'Parolayı gizle' : 'Parolayı göster'}</Yazi></Pressable> : null}
+      {hata ? <Yazi renk={r.nar} accessibilityLiveRegion="polite" stil={{ marginTop: 6 }}>{hata}</Yazi> : null}
+    </View>
+  );
+});
+
+export function UstSerit({ ad, geri, geriAd = 'Geri', sag, baslikRef, kucuk }) {
+  const { r } = useTema();
+  return (
+    <View style={{ flexDirection: 'row', alignItems: 'center', minHeight: 60, paddingHorizontal: ARA.l, gap: ARA.m }}>
+      {geri ? (
+        <Pressable accessibilityRole="button" accessibilityLabel={geriAd} onPress={() => { cal('dugme'); geri(); }} style={{ width: 48, height: 48, borderRadius: 10, backgroundColor: r.ortu, alignItems: 'center', justifyContent: 'center' }}>
+          <View {...GIZLI} style={{ width: 13, height: 13, borderLeftWidth: 4, borderBottomWidth: 4, borderColor: r.fildisi, transform: [{ rotate: '45deg' }], marginLeft: 5 }} />
+        </Pressable>
+      ) : null}
+      <Yazi ref={baslikRef} boy={kucuk ? 'metin' : 'baslik'} agirlik="agir" baslik numberOfLines={2} stil={{ flex: 1 }}>{ad}</Yazi>
+      {sag}
+    </View>
+  );
+}
+
+// Ekran iskeleti: üst şerit, kayan içerik, alttaki eylemler
+export function Sayfa({ ad, geri, geriAd, sag, alt, children, kay = true, odaksiz }) {
+  const { r } = useTema();
+  const kenar = useSafeAreaInsets();
+  const ref = useRef(null);
+  useEffect(() => { if (!odaksiz) odakla(ref); }, []);
+  const ic = kay ? <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={{ paddingHorizontal: ARA.l, paddingBottom: ARA.xl }}>{children}</ScrollView> : children;
+  return (
+    <View onAccessibilityEscape={geri} style={{ flex: 1, backgroundColor: r.zemin, paddingTop: kenar.top }}>
+      <UstSerit ad={ad} geri={geri} geriAd={geriAd} sag={sag} baslikRef={ref} />
+      <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={{ flex: 1 }}>
+        <View style={{ flex: 1 }}>{ic}</View>
+        {alt ? <View style={{ padding: ARA.l, paddingBottom: Math.max(kenar.bottom, ARA.l), gap: ARA.s, borderTopWidth: 1, borderTopColor: r.kenar }}>{alt}</View> : null}
+      </KeyboardAvoidingView>
+    </View>
+  );
+}
+
+// Alttan açılan panel: seçenekler, onay, geçmiş
+export function Panel({ acik, ad, kapat, children, metin, kapatAd = 'Vazgeç' }) {
+  const { r } = useTema();
+  const kenar = useSafeAreaInsets();
+  const ref = useRef(null);
+  useEffect(() => { if (acik) odakla(ref, 450); }, [acik, ad]);
+  return (
+    <Modal visible={!!acik} transparent animationType={hareketAz() ? 'none' : 'slide'} onRequestClose={kapat}>
+      <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={{ flex: 1, justifyContent: 'flex-end', backgroundColor: 'rgba(0,0,0,0.6)' }}>
+        <Pressable {...GIZLI} onPress={kapat} style={{ flex: 1 }} />
+        <View accessibilityViewIsModal onAccessibilityEscape={kapat} style={{ maxHeight: '82%', backgroundColor: r.zemin, borderTopWidth: 4, borderTopColor: r.fildisi, paddingBottom: Math.max(kenar.bottom, ARA.l) }}>
+          <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={{ padding: ARA.l, gap: ARA.s }}>
+            <Yazi ref={ref} boy="orta" agirlik="agir" baslik>{ad}</Yazi>
+            {metin ? <Yazi>{metin}</Yazi> : null}
+            {children}
+            <Tas e={kapatAd} bas={kapat} />
+          </ScrollView>
+        </View>
+      </KeyboardAvoidingView>
+    </Modal>
+  );
+}
+
+// Yere düşen nesnenin yerine oturması
+export function Yerles({ anahtar, children, stil }) {
+  const v = useRef(new Animated.Value(1)).current;
+  useEffect(() => { if (hareketAz()) return; v.setValue(0); Animated.timing(v, { toValue: 1, duration: 190, easing: Easing.out(Easing.quad), useNativeDriver: Platform.OS !== 'web' }).start(); }, [anahtar]);
+  return <Animated.View style={[{ transform: [{ translateY: v.interpolate({ inputRange: [0, 1], outputRange: [-26, 0] }) }, { rotate: v.interpolate({ inputRange: [0, 1], outputRange: ['-7deg', '0deg'] }) }] }, stil]}>{children}</Animated.View>;
+}
+
+const s = StyleSheet.create({
+  tas: { minHeight: 52, borderRadius: 10, paddingHorizontal: 16, paddingVertical: 10, flexDirection: 'row', alignItems: 'center', gap: 10 },
+  satir: { minHeight: 56, paddingVertical: 10, flexDirection: 'row', alignItems: 'center' },
+});
