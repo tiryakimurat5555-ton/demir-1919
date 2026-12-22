@@ -1,14 +1,14 @@
 import pisti from './pisti'; import batak from './batak'; import blof from './blof'; import papaz from './papaz';
-import renk from './renk'; import barut from './barut';
+import renk from './renk'; import doksandokuz from './doksandokuz'; import scopa from './scopa'; import binkm from './binkm'; import barut from './barut';
 import okey from './okey'; import domino from './domino'; import tombala from './tombala';
 import tavla from './tavla'; import kizma from './kizma'; import yalanci from './yalanci'; import acgozlu from './acgozlu';
 import satranc from './satranc'; import dama from './dama'; import dorttas from './dorttas'; import amiral from './amiral';
 import kelime from './kelime'; import bilgi from './bilgi';
 
 // Yeni masa ekranındaki başlıklar ve altlarındaki sıra: [ad, oyunlar]
-// Yalnız kuralı kısa, karşılıklı ve eğlenceli oyunlar. Çıkarılan 18 oyun `oyunlar-37-yedek` dalında.
+// Yalnız kuralı kısa, karşılıklı ve eğlenceli oyunlar. Çıkarılan 15 oyun `oyunlar-37-yedek` dalında.
 export const OBEKLER = [
-  ['Kart', [pisti, batak, renk, barut, blof, papaz]],
+  ['Kart', [pisti, batak, renk, binkm, scopa, doksandokuz, barut, blof, papaz]],
   ['Taş', [okey, domino, tombala]],
   ['Zar', [tavla, kizma, yalanci, acgozlu]],
   ['Tahta ve zekâ', [satranc, dama, dorttas, amiral, bilgi, kelime]],

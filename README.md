@@ -1,8 +1,8 @@
 # Masabaşı
 
-Görme engelli ve gören oyuncuların birlikte oynayacağı oyun salonu: 19 kart, taş, zar, tahta ve zekâ oyunu. Kullanıcı adı ve parolayla hesap, masa kurma, bilgisayar rakipler, sohbet, arkadaşlar, seviye.
+Görme engelli ve gören oyuncuların birlikte oynayacağı oyun salonu: 22 kart, taş, zar, tahta ve zekâ oyunu. Kullanıcı adı ve parolayla hesap, masa kurma, bilgisayar rakipler, sohbet, arkadaşlar, seviye.
 
-Kart: Pişti, Batak, Renk Kapışması, Barut Fıçısı, Blöf, Papaz Kaçtı
+Kart: Pişti, Batak, Renk Kapışması, Bin Kilometre, Scopa, Doksan Dokuz, Barut Fıçısı, Blöf, Papaz Kaçtı
 
 Taş: Okey, Domino, Tombala
 

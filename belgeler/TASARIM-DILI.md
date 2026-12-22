@@ -36,7 +36,7 @@ Tek yazı ailesi: Atkinson Hyperlegible Next. Braille Institute'un az görenler 
 
 ## Ekran düzeni
 Üstte geri taşı ve başlık, ortada içerik, altta ekranın eylemleri. Oyun ekranı hep aynı sıradadır:
-durum şeridi → oyuncular → masa → elin → eylemler. 19 oyunun hepsi bu sırayı ve aynı bileşenleri kullanır.
+durum şeridi → oyuncular → masa → elin → eylemler. 22 oyunun hepsi bu sırayı ve aynı bileşenleri kullanır.
 
 ## Derli toplu ekran
 - Her ekran olabildiğince tek bakışta görülür; kaydırma son çaredir. Uzun metin, uzun liste ve az kullanılan işler panelde ya da kapalı bölümde durur.
