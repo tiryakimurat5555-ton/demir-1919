@@ -16,6 +16,7 @@ import { soyle } from './src/ses/anlatici';
 import Giris from './src/ekran/Giris';
 import Ana, { Kayitli, Kurulu, YeniMasa } from './src/ekran/Ana';
 import { Arkadaslar, Profil } from './src/ekran/Kisiler';
+import { Mesajlar, Oyuncu, Oyuncular, Salon, SalonSohbet, Siralama, Yazisma } from './src/ekran/Salon';
 import Masa from './src/ekran/Masa';
 import Ayarlar from './src/ekran/Ayarlar';
 
@@ -31,6 +32,8 @@ function Uygulama() {
   const [yigin, setYigin] = useState([{ e: 'ana' }]);
   const [serit, setSerit] = useState(null);
   const zaman = useRef(null);
+  const yer = useRef({}); // dinleyicinin göreceği açık ekran
+  yer.current = yigin[yigin.length - 1];
 
   const bildir = useCallback((m, hata) => {
     setSerit({ m, hata });
@@ -46,8 +49,8 @@ function Uygulama() {
   const masaCek = useCallback(async () => { const y = await istek('masam'); if (y.tamam) setMasa(y.veri); }, []);
   const istekli = useCallback(async (ad, veri) => {
     const y = await istek(ad, veri);
-    if (y.tamam && ['masaKur', 'katil', 'kayitAc'].includes(ad)) setMasa(y.veri);
-    if (y.tamam && (ad === 'ayril' || (ad === 'masaKaydet' && y.veri.suruyor))) setMasa(null);
+    if (y.tamam && ['masaKur', 'katil', 'kayitAc', 'izle'].includes(ad)) setMasa(y.veri);
+    if (y.tamam && (ad === 'ayril' || ad === 'izleBirak' || (ad === 'masaKaydet' && y.veri.suruyor))) setMasa(null);
     return y;
   }, []);
 
@@ -57,6 +60,8 @@ function Uygulama() {
       if (tur === 'masa') setMasa(veri);
       else if (tur === 'profil') setProfil(veri);
       else if (tur === 'lobi' || tur === 'arkadas') setTik((x) => x + 1);
+      else if (tur === 'mesaj') { setTik((x) => x + 1); const u = yer.current; if (!(u.e === 'yazisma' && u.p.ad === veri.ad)) { cal('mesaj'); bildir(`${veri.ad} yazdı: ${veri.m}`); } }
+      else if (tur === 'arkadasGeldi') { cal('katildi'); bildir(`${veri} çevrimiçi oldu`); }
       else if (tur === 'davet') { cal('mesaj'); setDavet(veri); } else if (tur === 'cikarildin') cikildi(veri);
       else if (tur === 'cikarildin_masa') { setMasa(null); ana(); bildir(veri); } else if (tur === 'baglanti') { if (veri) masaCek(); else bildir('Bağlantı koptu, yeniden bağlanılıyor'); }
     });
@@ -83,10 +88,10 @@ function Uygulama() {
 
   const ust = yigin[yigin.length - 1];
   const p = { istek: istekli, git, geri, ana, hataSoyle, bildir, profil, setProfil, masa, tik, ...ust.p };
-  const E = { ana: Ana, yeniMasa: YeniMasa, kurulu: Kurulu, kayitli: Kayitli, arkadaslar: Arkadaslar, profil: Profil, masa: Masa, ayarlar: Ayarlar }[ust.e];
+  const E = { ana: Ana, yeniMasa: YeniMasa, kurulu: Kurulu, kayitli: Kayitli, arkadaslar: Arkadaslar, profil: Profil, masa: Masa, ayarlar: Ayarlar, salon: Salon, salonSohbet: SalonSohbet, oyuncular: Oyuncular, mesajlar: Mesajlar, yazisma: Yazisma, oyuncu: Oyuncu, siralama: Siralama }[ust.e];
   return (
     <>
-      <E key={`${yigin.length}${ust.e}${(ust.p && ust.p.id) || ''}`} {...p} cikildi={() => cikildi('Çıkış yapıldı')} />
+      <E key={`${yigin.length}${ust.e}${(ust.p && (ust.p.id || ust.p.ad)) || ''}`} {...p} cikildi={() => cikildi('Çıkış yapıldı')} />
       {ust.e === 'masa' ? <UyanikKal /> : null}
       <Serit s={serit} />
       <Panel acik={!!davet} ad={davet ? `${davet.kimden} seni ${oyunBul(davet.masa.oyun).ad} masasına çağırıyor` : ''} kapat={() => setDavet(null)} kapatAd="Şimdi değil">

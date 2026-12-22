@@ -1,4 +1,4 @@
-// Açgözlü Zar: puan veren zarları ayır, riske gir ya da puanı al.
+// Farkle: puan veren zarları ayır, riske gir ya da puanı al.
 export function zarPuani(z) {
   // Seçilen zarların hepsi puan vermeli; vermiyorsa 0
   if (!z.length) return 0;
@@ -18,11 +18,11 @@ export const altKumeler = (z) => { const l = []; for (let m = 1; m < 1 << z.leng
 const at = (b, n) => Array.from({ length: n }, () => b.tam(6) + 1).sort((x, y) => x - y);
 const PATLAMA = [0, 0.667, 0.444, 0.278, 0.157, 0.077, 0.031];
 export default {
-  id: 'acgozlu', ad: 'Açgözlü Zar', tur: 'zar', enAz: 2, enCok: 6, sure: '10 dakika',
+  id: 'acgozlu', ad: 'Farkle', tur: 'zar', enAz: 2, enCok: 6, sure: '10 dakika',
   ozet: 'Altı zar at, puanı cebine koy ya da riske gir.',
   kurallar: [
     'Altı zar atarsın. Puan veren zarlardan en az birini ayırırsın; sonra kalan zarları yeniden atar ya da biriken puanı alırsın.',
-    'Attığın zarların hiçbiri puan vermezse o turda birikenlerin hepsi yanar.',
+    'Attığın zarların hiçbiri puan vermezse farkle olursun: o turda birikenlerin hepsi yanar.',
     'Tek 1 yüz, tek 5 elli puandır. Üç tane 1 bin, üç tane başka sayı sayının yüz katıdır. Dördüncü, beşinci ve altıncı aynı zar puanı her seferinde ikiye katlar. Birden altıya sıralı ya da üç çift 1500 puandır.',
     'Altı zarın hepsini ayırırsan altısını birden yeniden atabilirsin.',
     'Hedefe ulaşan olunca diğerlerine birer tur daha verilir, en yüksek puan kazanır.',

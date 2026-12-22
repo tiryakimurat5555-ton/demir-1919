@@ -19,8 +19,8 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - Yeni ekran, oyun ya da ses eklemeden önce belgeler/TASARIM-DILI.md okunur; renk ve ölçü yalnız src/arayuz/tema.js'ten alınır,
   ekranlar yalnız src/arayuz/bilesen.js bileşenleriyle kurulur.
 - Etikette önce durum ("Seçili, …", "Oynanmaz, …"). Kısa etiket, kullanım ipucu yok.
-- Oyun adları Murat'ın isteğiyle özgün adlardır: Uno (renk.js), Bin Mil (binkm.js), Exploding Kittens (barut.js), Connect 4 (dorttas.js). Çizimler yine bize özgü kalır, marka çizimi ve logosu kullanılmaz.
-  Bunlar tescilli adlar: mağazaya göndermeden önce Murat'a hatırlat, kendi adlarımız Renk Kapışması, Bin Kilometre, Barut Fıçısı, Dört Taş idi.
+- Oyun adları Murat'ın isteğiyle özgün adlardır: Uno (renk.js), Bin Mil (binkm.js), Exploding Kittens (barut.js), Connect 4 (dorttas.js), Farkle (acgozlu.js). Çizimler yine bize özgü kalır, marka çizimi ve logosu kullanılmaz.
+  Bunlar tescilli adlar: mağazaya göndermeden önce Murat'a hatırlat, kendi adlarımız Renk Kapışması, Bin Kilometre, Barut Fıçısı, Dört Taş, Açgözlü Zar idi.
 
 ## Yapı
 - src/cekirdek/masa.js: oyun modülü sözleşmesi (dosya başında), olaylar (b.yap → "Defne attı" / "attın"), hamle denetimi, kişiye özel görünüm.
@@ -49,6 +49,9 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   çizimleri (CIZ) ve bölge türleri (siralar, dogrudan, kolon, tekOge, emlak, yol) arayüzde duruyor, geri eklemek için dosya + index.js satırı yeter.
 - 2.4 (22 Aralık, Murat: "Scopa 99 bin mil geri gelsin"): Scopa, Doksan Dokuz, Bin Kilometre geri geldi, 22 oyun.
 - 2.5 (22 Aralık, Murat: "Oyunları yine kategorilere ayır. Bazı oyunları orjinal ismine getir. Uno gibi mesela"): kategori düğmeleri geri geldi, dört oyunun adı değişti.
+- 3.0 (22 Aralık, Murat: "Farkle yap. Ayrıca online bir oyun salonunda neler ne özellikler olur araştır ekle uygulamaya"): src/ekran/Salon.js (genel sohbet, çevrimiçi oyuncular,
+  özel mesaj, oyuncu profili, sıralama), masa izleme, oyuncu bekleyen masayı önerme, kimler yazabilir ayarı, oyun tamamlama yüzdesi, arkadaş geldi duyurusu; sunucu/worker.js.
+  Sunucu yayında DEĞİL: çevrimdışıyken salonda yalnız Sıralama görünür. Çevrimiçi sınama: sunucu/ içinde wrangler dev, tarayıcıda window.__sunucu='ws://localhost:8787/baglan'.
 
 ## Yayın
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,

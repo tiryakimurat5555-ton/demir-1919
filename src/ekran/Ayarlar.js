@@ -5,8 +5,9 @@ import { Bolum, Girdi, Panel, Sayfa, Satir, SecimSatiri, Tas, Yazi } from '../ar
 import { ayarYaz, useAyar } from '../arayuz/ayarlar';
 import { cal } from '../ses/ses';
 import { soyle, sus } from '../ses/anlatici';
+import { cevrimici } from '../sunucu';
 
-export const SURUM = '2.5';
+export const SURUM = '3.0';
 function OyunAyarlari() {
   const a = useAyar();
   return (
@@ -21,7 +22,7 @@ function OyunAyarlari() {
   );
 }
 
-export default function Ayarlar({ profil, git, geri, istek, cikildi, hataSoyle, bildir }) {
+export default function Ayarlar({ profil, setProfil, git, geri, istek, cikildi, hataSoyle, bildir }) {
   const { r } = useTema();
   const a = useAyar();
   const [panel, setPanel] = useState(null);
@@ -33,7 +34,7 @@ export default function Ayarlar({ profil, git, geri, istek, cikildi, hataSoyle, 
   return (
     <Sayfa ad="Ayarlar" geri={geri}>
       <OyunAyarlari />
-      <Bolum ad="Hesap"><Satir e="Profil" deger={profil.ad} yan son bas={() => git('profil')} /><View style={{ gap: ARA.s }}>
+      <Bolum ad="Hesap"><Satir e="Profil" deger={profil.ad} yan son={!cevrimici} bas={() => git('profil')} />{cevrimici ? <SecimSatiri ad="Kimler yazabilir ve davet edebilir" v={profil.kimden} secenekler={[['herkes', 'Herkes'], ['arkadas', 'Yalnız arkadaşlarım'], ['kimse', 'Kimse']]} sec={async (kimden) => { const y = await istek('kimden', { kimden }); if (!y.tamam) return hataSoyle(y.hata); setProfil(y.veri); }} son /> : null}<View style={{ gap: ARA.s }}>
         <Tas e="Parolanı değiştir" bas={() => ac('parola')} />
         <Tas e="Çıkış yap" bas={() => ac('cikis')} />
         <Tas tehlike e="Hesabını sil" bas={() => ac('sil')} />

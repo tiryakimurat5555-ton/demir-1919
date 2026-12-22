@@ -12,14 +12,16 @@ Oyun motorları, hamle denetimi, bilgisayar rakipler ve gizli bilgi süzgeci (`m
 Gidiş `{no, istek, veri}` · yanıt `{no, tamam:true, veri}` ya da `{no, tamam:false, hata}` · bildirim `{tur, veri}`
 
 Giriş istemeyen istekler: `kayit {ad, parola}`, `giris {ad, parola}`, `surdur {belirtec}`.
-Diğerleri: `cikis ben simge parola hesapSil masalar masam masaKur katil ayril botEkle kaldir baslat{doldur,zorluk} ayarDegis{ayar,sure,hiz,acik} masaKaydet kayitlar kayitAc{id} kayitSil{id} hamle sohbet arkadaslar arkadasEkle arkadasSil engelle engelKaldir sikayet davet siralama`.
-Bildirimler: `masa` (oyuncuya özel masa görünümü), `profil`, `lobi`, `arkadas`, `davet`, `cikarildin`, `cikarildin_masa`, `baglanti`.
+Diğerleri: `cikis ben simge parola hesapSil masalar masam masaKur katil ayril botEkle kaldir baslat{doldur,zorluk} ayarDegis{ayar,sure,hiz,acik} masaKaydet kayitlar kayitAc{id} kayitSil{id} hamle sohbet arkadaslar arkadasEkle arkadasSil engelle engelKaldir sikayet davet siralama{oyun} oyuncular oyuncu{ad} salon salonYaz{m} mesajlar mesajYaz{ad,m} mesajOku{ad} mesajSil{ad} kimden{kimden} izle{id} izleBirak`.
+Bildirimler: `masa` (oyuncuya özel masa görünümü), `profil`, `lobi`, `arkadas`, `davet`, `cikarildin`, `cikarildin_masa`, `baglanti`, `salon` (genel sohbet satırı), `mesaj` (özel mesaj), `arkadasGeldi`.
 
-## Sunucu kurulurken eklenecekler
-- Parola özeti sunucuda PBKDF2 ya da daha güçlüsüyle alınmalı (yerelde SHA-256 zinciri).
-- Giriş ve kayıt denemelerine, sohbete hız sınırı.
-- Kopan oyuncu için bekleme süresi (şimdi masada kalır; süre açıksa yerine bilgisayar oynar).
-- Belirteçlere son kullanma tarihi; şikâyetler için yönetim ekranı.
+## İnternet sunucusu (sunucu/worker.js)
+Cloudflare Workers + tek Durable Object. Yerelde denendi (wrangler dev, üç tarayıcı); yayında değil. Kurmak için Cloudflare hesabı, `cd sunucu && wrangler deploy`, sonra adres `ayar.js` SUNUCU_ADRESI (wss://…/baglan).
+Hazır olanlar: PBKDF2 parola özeti, giriş denemesi sınırı (dakikada 10), sohbet sınırı (10 saniyede 6), kopan oyuncunun yerine 45 saniye sonra bilgisayar.
+Eksikler: belirteçlere son kullanma tarihi, şikâyetler için yönetim ekranı, telefon bildirimi, turnuva, sesli sohbet.
+
+## İzleyici
+`izleyiciGorunumu` (masa.js) yalnız herkese açık olayları ve bütün koltuklarda aynı görünen bölgeleri verir. Yeni oyunda gizli bilgi, koltuğa göre değişen bölgede kalmalı.
 
 ## Kayıtlı masalar ve geri dönme
 - `masaKaydet` yalnız kurana açıktır, hesap başına en çok 20 kayıt. Oyun sürüyorsa masa kapanır, diğerlerine `cikarildin_masa` gider; `kayitAc` oyunu aynen sürdürür ve kaydı siler. Bekleyen masanın kaydı hazır düzen olarak kalır.

@@ -42,7 +42,7 @@ durum şeridi → oyuncular → masa → elin → eylemler. 22 oyunun hepsi bu s
 - Her ekran olabildiğince tek bakışta görülür; kaydırma son çaredir. Uzun metin, uzun liste ve az kullanılan işler panelde ya da kapalı bölümde durur.
 - Sadelik: işe yaramayacağı anda düğme gösterilmez. Sunucu bağlı değilken arkadaş, davet, masa numarası, sıra süresi; masada başka insan yokken sohbet ve oyunu bırakma çıkmaz.
   Bir iş ekranda bir kez bulunur, iki ayrı düğmesi olmaz.
-- Ana ekran sekmesiz bir menüdür: Yeni masa kur, Kurulu masalar, Kayıtlı masalar, Ayarlar (çevrimiçiyken Arkadaşlar da). Profil Ayarlar içindedir. Açık masa varsa en üstte "… masana dön".
+- Ana ekran sekmesiz bir menüdür: Yeni masa kur, Kurulu masalar, Kayıtlı masalar, Ayarlar ve Oyun salonu. Profil Ayarlar içindedir. Açık masa varsa en üstte "… masana dön".
 - Oyuna dokunmak masayı kurar; ara sayfa yoktur. Seçenekler masanın sağ üstündeki Seçenekler düğmesindedir ve oyun başına hatırlanır.
 - Yeni masa ekranında beş kategori düğmesi vardır: İskambil, Özel kartlar, Taş, Zar, Tahta ve zekâ. Altında yalnız seçili kategorinin oyunları; son kategori hatırlanır. Oyun seçimi: kuralı kısa, karşılıklı, eğlenceli.
 - Üst üste sıralar (Altıncı Alır, trenler, şehirler) `siralar` bölgesidir: her sıra ekran okuyucuda tek öğe, "ad, içerik, sayı" biçiminde okunur.
@@ -50,6 +50,7 @@ durum şeridi → oyuncular → masa → elin → eylemler. 22 oyunun hepsi bu s
 - Ayar tek satırdır: solda adı, sağda değeri; basınca seçenekler açılır.
 - Boş bölge gösterilmez (`gizleBos`). Oyun bitince yalnız sonuç kalır, masanın son hali istenirse açılır.
 - Ekran okuyucu açıkken önce yapılabilecek hamleler gelir; tahtanın kareleri "Tahta üzerinde gez" ile açılır. Kapalıyken tahta öndedir, hamle listesi yalnız taş seçilince çıkar.
+- Oyun salonu: Genel sohbet, Çevrimiçi oyuncular, Mesajlar, Arkadaşlar, Sıralama. Sohbetlerde yazı kutusu üstte, en yeni yazı ilk sırada. Oyuncuyla yapılabilecek her iş tek listeden gelir (kisiEylemleri).
 
 ## Hareket
 Yalnız bir şeyin değiştiğini göstermek için: taş basılınca iner, yere düşen kart yerine oturur, zar döner. 200 milisaniyeyi geçmez

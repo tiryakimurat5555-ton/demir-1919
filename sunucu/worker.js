@@ -1,0 +1,61 @@
+// Masabaşı internet sunucusu: Cloudflare Workers + tek bir Durable Object (oyun salonu).
+// Bütün kurallar uygulamayla aynı dosyada: src/cekirdek/sunucu.js. Burada yalnız bağlantı, kayıt ve parola özeti var.
+import { DurableObject } from 'cloudflare:workers';
+import { SunucuCekirdegi } from '../src/cekirdek/sunucu';
+
+const onalti = (a) => [...new Uint8Array(a)].map((x) => x.toString(16).padStart(2, '0')).join('');
+const rasgeleMetin = () => onalti(crypto.getRandomValues(new Uint8Array(16)));
+async function ozet(parola, tuz) {
+  const y = new TextEncoder();
+  const k = await crypto.subtle.importKey('raw', y.encode(parola), 'PBKDF2', false, ['deriveBits']);
+  return onalti(await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: y.encode(tuz), iterations: 100000 }, k, 256));
+}
+const PARCA = 60; // sikayetler ve salon tek kayıt; hesap, masa ve belirteç ayrı ayrı saklanır
+const GIRIS = new Set(['giris', 'kayit', 'parola', 'hesapSil']);
+
+export class Salon extends DurableObject {
+  constructor(ctx, env) {
+    super(ctx, env);
+    this.bag = new Map(); this.son = new Map(); this.deneme = new Map(); this.sayac = 0;
+    ctx.blockConcurrencyWhile(async () => {
+      const d = { hesaplar: {}, belirtecler: {}, masalar: {}, sikayetler: [], salon: [] };
+      for (const [k, v] of await ctx.storage.list()) { this.son.set(k, v); const [t, ...r] = k.split(':'), id = r.join(':'); if (id) d[t][id] = JSON.parse(v); else d[t] = JSON.parse(v); }
+      this.c = new SunucuCekirdegi({ durum: d, ozet, rasgeleMetin, kopmaBekle: 45, gonder: (o, tur, veri) => this.yolla(o, { tur, veri }), kaydet: (x) => { this.bekleyen = x; if (!this.saat) this.saat = setTimeout(() => this.yaz(), 500); } });
+      this.c.uyan();
+    });
+  }
+  yolla(o, v) { const ws = this.bag.get(o); if (ws) try { ws.send(JSON.stringify(v)); } catch (e) { this.kapat(o); } }
+  // Yalnız değişen kayıtlar yazılır
+  async yaz() {
+    this.saat = null;
+    const d = this.bekleyen, yeni = new Map();
+    for (const t of ['hesaplar', 'belirtecler', 'masalar']) for (const id in d[t]) yeni.set(`${t}:${id}`, JSON.stringify(d[t][id]));
+    for (const t of ['sikayetler', 'salon']) yeni.set(t, JSON.stringify(d[t]));
+    const degisen = [...yeni].filter(([k, v]) => this.son.get(k) !== v), silinen = [...this.son.keys()].filter((k) => !yeni.has(k));
+    this.son = yeni;
+    for (let i = 0; i < degisen.length; i += PARCA) await this.ctx.storage.put(Object.fromEntries(degisen.slice(i, i + PARCA)));
+    for (let i = 0; i < silinen.length; i += PARCA) await this.ctx.storage.delete(silinen.slice(i, i + PARCA));
+  }
+  kapat(o) { if (this.bag.delete(o)) this.c.koptu(o); }
+  // Parola isteyen istekler: bir adresten dakikada en çok 10
+  cokMu(ip) { const an = Date.now(), l = (this.deneme.get(ip) || []).filter((x) => an - x < 60000); l.push(an); this.deneme.set(ip, l); if (this.deneme.size > 5000) this.deneme.clear(); return l.length > 10; }
+  async fetch(req) {
+    if (req.headers.get('Upgrade') !== 'websocket') return new Response('Masabaşı sunucusu çalışıyor.', { headers: { 'content-type': 'text/plain; charset=utf-8' } });
+    const [ist, ws] = Object.values(new WebSocketPair());
+    const o = String(++this.sayac), ip = req.headers.get('CF-Connecting-IP') || '-';
+    ws.accept(); this.bag.set(o, ws);
+    let pencere = 0, sayi = 0;
+    ws.addEventListener('message', async (e) => {
+      if (typeof e.data !== 'string' || e.data.length > 8000) return;
+      const s = Math.floor(Date.now() / 1000); if (s !== pencere) { pencere = s; sayi = 0; } if (++sayi > 40) return;
+      let v; try { v = JSON.parse(e.data); } catch (h) { return; }
+      if (!v || typeof v.istek !== 'string') return;
+      if (GIRIS.has(v.istek) && this.cokMu(ip)) return this.yolla(o, { no: v.no, tamam: false, hata: 'Çok deneme yaptın, bir dakika sonra yeniden dene.' });
+      const y = await this.c.istek(o, v.istek, v.veri);
+      this.yolla(o, { no: v.no, ...y });
+    });
+    ws.addEventListener('close', () => this.kapat(o)); ws.addEventListener('error', () => this.kapat(o));
+    return new Response(null, { status: 101, webSocket: ist });
+  }
+}
+export default { fetch: (req, env) => env.SALON.get(env.SALON.idFromName('ana')).fetch(req) };

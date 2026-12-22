@@ -143,3 +143,20 @@ export function masaGorunumu(m, k) {
   if (m.d) g.g = oyunBul(m.oyun).gorunum(baglam(m), k);
   return g;
 }
+
+// İzleyicinin gördüğü: herkese açık olaylar, oyuncu satırları ve BÜTÜN koltukların aynı gördüğü bölgeler.
+// Bir bölge tek bir koltukta bile farklıysa gizli bilgi taşıyor olabilir, gösterilmez.
+const sade = (x) => (Array.isArray(x) ? x.map(sade) : x && typeof x === 'object' ? Object.fromEntries(Object.entries(x).filter(([k]) => !['h', 'secenek', 'soru', 'pasif', 'dogrudan', 'gidis', 'ben'].includes(k)).map(([k, v]) => [k, sade(v)])) : x);
+export function izleyiciGorunumu(m) {
+  const g = {
+    id: m.id, oyun: m.oyun, kuran: m.kuran, acik: m.acik, ayar: m.ayar, durum: m.durum, ben: -1, izleyici: true, sonuc: m.sonuc, hamleNo: m.hamleNo, no: m.no, sohbet: m.sohbet,
+    koltuklar: m.koltuklar.map((x) => ({ ad: x.ad, bot: !!x.bot, zorluk: x.zorluk, ayrildi: !!x.ayrildi })),
+    olaylar: m.olaylar.filter((x) => x.m).map((x) => ({ no: x.no, m: x.m, ses: x.ses })), sira: m.d ? m.d.sira : -1,
+  };
+  if (m.d) {
+    const o = oyunBul(m.oyun), n = m.koltuklar.length, b = baglam(m), v = m.koltuklar.map((_, k) => o.gorunum(b, k));
+    const ortak = n > 1 ? v[0].bolgeler.filter((x) => !x.el && !x.coklu && !x.istaka).map(sade).filter((x) => { const y = JSON.stringify(x); return v.every((q) => q.bolgeler.some((z) => JSON.stringify(sade(z)) === y)); }) : [];
+    g.g = { durum: v.every((x) => x.durum === v[0].durum) ? v[0].durum : '', oyuncular: v.map((_, k) => v[(k + 1) % n].oyuncular[k]), bolgeler: ortak, eylemler: [] };
+  }
+  return g;
+}

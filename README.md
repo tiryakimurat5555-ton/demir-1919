@@ -8,10 +8,11 @@ Görme engelli ve gören oyuncuların birlikte oynayacağı oyun salonu: 22 kart
 
 Taş: Okey, Domino, Tombala
 
-Zar: Tavla, Kızma Birader, Yalancı Zar, Açgözlü Zar
+Zar: Tavla, Kızma Birader, Yalancı Zar, Farkle
 
 Tahta ve zekâ: Satranç, Dama, Connect 4, Amiral Battı, Bilgi Yarışması, Kelime Avı
 
 - Tasarım dili: [belgeler/TASARIM-DILI.md](belgeler/TASARIM-DILI.md)
 - Sunucu iletişimi: [belgeler/PROTOKOL.md](belgeler/PROTOKOL.md)
+- İnternet sunucusu: [sunucu/worker.js](sunucu/worker.js) (Cloudflare Workers, henüz yayında değil)
 - Testler: `bun test testler`

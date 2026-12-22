@@ -35,7 +35,7 @@ function useOlaylar(masa) {
     const siraGeldi = benim && siraSon.current !== true;
     siraSon.current = benim;
     durumSon.current = masa.durum;
-    if (bitti && masa.sonuc) { const s = masa.sonuc.siralama.find((x) => x.k === masa.ben); sesler.push(masa.sonuc.berabere ? 'bitis' : s && s.yer === 1 ? 'kazandin' : 'kaybettin'); }
+    if (bitti && masa.sonuc) { const s = masa.sonuc.siralama.find((x) => x.k === masa.ben); sesler.push(masa.sonuc.berabere || !s ? 'bitis' : s && s.yer === 1 ? 'kazandin' : 'kaybettin'); }
     sesler.forEach((a, i) => setTimeout(() => cal(a), i * 230));
     if (siraGeldi && masa.koltuklar.length > 1) { setTimeout(() => cal('sira'), sesler.length * 230); parca.push(`Sıra sende. ${masa.g.durum}.`); } else if (ilk && masa.g) parca.push(`${masa.g.durum}.`);
     if (parca.length) soyle(parca.join(' ').replace(/\.\./g, '.'));
@@ -47,7 +47,23 @@ export default function Masa({ masa, istek, geri, ana, hataSoyle, bildir }) {
   useOlaylar(masa);
   if (!masa) return <Sayfa ad="Masa" geri={ana}><Yazi>Şu anda bir masada değilsin.</Yazi><Tas tur="ana" stil={{ marginTop: ARA.l }} e="Oyunlara dön" bas={ana} /></Sayfa>;
   const p = { masa, istek, geri, ana, hataSoyle, bildir };
+  if (masa.izleyici) return <Izleme {...p} />;
   return masa.durum === 'bekliyor' ? <Bekleme {...p} /> : <Oynanis {...p} />;
+}
+
+// İzleyici ekranı: olanlar, oyuncular ve herkese açık bölgeler; hamle ve sohbet yok
+function Izleme({ masa, istek, ana }) {
+  const { r } = useTema();
+  const o = oyunBul(masa.oyun), g = masa.g || { oyuncular: [], bolgeler: [] };
+  const metin = masa.durum === 'oynaniyor' && masa.sira >= 0 ? `Sıra ${masa.koltuklar[masa.sira].ad} oyuncusunda` : masa.durum === 'bitti' ? 'Oyun bitti' : 'Yeni oyun bekleniyor';
+  return (
+    <Sayfa ad={`${o.ad}, izliyorsun`} geri={ana} geriAd="İzlemeyi sürdür, ana ekrana dön" alt={<Tas e="İzlemeyi bırak" bas={async () => { await istek('izleBirak'); ana(); }} />}>
+      <View accessible style={{ padding: ARA.m, borderRadius: 4, backgroundColor: r.ortu }}><Yazi agirlik="agir">{metin}</Yazi>{g.durum ? <Yazi>{g.durum}</Yazi> : null}</View>
+      <Bolum ad="Oyuncular" stil={{ marginTop: ARA.m }}>{masa.koltuklar.map((k, i) => <Satir key={i} simge={<KisiSimge n={k.simge} boy={36} sirada={masa.sira === i} />} e={k.ad} deger={g.oyuncular[i]} son={i === masa.koltuklar.length - 1} />)}</Bolum>
+      {g.bolgeler.map((b, i) => <Bolge key={b.tur + i} b={b} yap={() => {}} sor={() => {}} secim={[]} setSecim={() => {}} hamleNo={masa.hamleNo} />)}
+      <Bolum ad="Olan bitenler">{masa.olaylar.slice(-15).reverse().map((x) => <Satir key={x.no} e={x.m} />)}</Bolum>
+    </Sayfa>
+  );
 }
 
 function Sohbet({ masa, istek, hataSoyle, bildir }) {
@@ -205,6 +221,7 @@ function Oynanis({ masa, istek, ana, hataSoyle, bildir }) {
             </View>
           ); })}
         </View>}
+        {masa.izleyen && masa.izleyen.length ? <Yazi boy="kucuk" renk={r.soluk} stil={{ marginTop: ARA.s }}>{`İzleyen: ${masa.izleyen.join(', ')}`}</Yazi> : null}
         {g.bolgeler.map((b, i) => <Bolge key={b.el ? "el" : b.masa ? "masa" : b.istaka ? "per" : b.tur + (b.no || (b.kapali ? "k" : ""))} b={b} yap={yap} sor={setSoru} secim={secim} setSecim={setSecim} hamleNo={masa.hamleNo} ek={b.coklu ? kartta : null} />)}
         {g.duzen && !bitti ? <View style={{ marginTop: ARA.s }}><SecimSatiri ad="Taşların dizilişi" v={g.duzen.v} secenekler={g.duzen.secenekler} sec={(v) => yap({ k: 'duzen', v })} son /></View> : null}
         </>}
