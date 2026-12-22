@@ -22,6 +22,8 @@ export class SunucuCekirdegi {
     this.hesaplar = (durum && durum.hesaplar) || {};
     this.belirtecler = (durum && durum.belirtecler) || {};
     this.masalar = (durum && durum.masalar) || {};
+    // Listeden çıkarılmış oyunun açık masası sürdürülemez
+    for (const id in this.masalar) if (!oyunBul(this.masalar[id].oyun)) delete this.masalar[id];
     this.sikayetler = (durum && durum.sikayetler) || [];
     this.oturumlar = {}; // oturum → hesap anahtarı
     this.saat = {};
@@ -221,7 +223,7 @@ const ISTEK = {
     if (m.kuranH !== ben) olmaz('Masayı yalnız kuran kaydedebilir.');
     if (m.durum === 'bitti') olmaz('Bu oyun bitti. Yeniden başlatınca kaydedebilirsin.');
     x.kayitlar = x.kayitlar || [];
-    if (x.kayitlar.length >= 20) olmaz('En çok 20 masa kaydedebilirsin. Önce eskilerden birini sil.');
+    if (x.kayitlar.filter((k) => oyunBul(k.m.oyun)).length >= 20) olmaz('En çok 20 masa kaydedebilirsin. Önce eskilerden birini sil.');
     const suruyor = m.durum === 'oynaniyor';
     const kopya = JSON.parse(JSON.stringify(m));
     kopya.sohbet = [];
@@ -235,7 +237,7 @@ const ISTEK = {
     return { suruyor };
   },
   kayitlar(_, ben) {
-    return (this.hesaplar[ben].kayitlar || []).map(({ id, an, m }) => ({ id, an, oyun: m.oyun, durum: m.durum, adlar: m.koltuklar.filter((k) => k.h !== ben).map((k) => k.ad), hamle: m.hamleNo, ayar: m.ayar }));
+    return (this.hesaplar[ben].kayitlar || []).filter((k) => oyunBul(k.m.oyun)).map(({ id, an, m }) => ({ id, an, oyun: m.oyun, durum: m.durum, adlar: m.koltuklar.filter((k) => k.h !== ben).map((k) => k.ad), hamle: m.hamleNo, ayar: m.ayar }));
   },
   kayitAc({ id }, ben) {
     const x = this.hesaplar[ben], i = (x.kayitlar || []).findIndex((k) => k.id === id);

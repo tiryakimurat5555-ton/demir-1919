@@ -36,7 +36,7 @@ Tek yazı ailesi: Atkinson Hyperlegible Next. Braille Institute'un az görenler 
 
 ## Ekran düzeni
 Üstte geri taşı ve başlık, ortada içerik, altta ekranın eylemleri. Oyun ekranı hep aynı sıradadır:
-durum şeridi → oyuncular → masa → elin → eylemler. 37 oyunun hepsi bu sırayı ve aynı bileşenleri kullanır.
+durum şeridi → oyuncular → masa → elin → eylemler. 19 oyunun hepsi bu sırayı ve aynı bileşenleri kullanır.
 
 ## Derli toplu ekran
 - Her ekran olabildiğince tek bakışta görülür; kaydırma son çaredir. Uzun metin, uzun liste ve az kullanılan işler panelde ya da kapalı bölümde durur.
@@ -44,7 +44,7 @@ durum şeridi → oyuncular → masa → elin → eylemler. 37 oyunun hepsi bu s
   Bir iş ekranda bir kez bulunur, iki ayrı düğmesi olmaz.
 - Ana ekran sekmesiz bir menüdür: Yeni masa kur, Kurulu masalar, Kayıtlı masalar, Ayarlar (çevrimiçiyken Arkadaşlar da). Profil Ayarlar içindedir. Açık masa varsa en üstte "… masana dön".
 - Oyuna dokunmak masayı kurar; ara sayfa yoktur. Seçenekler masanın sağ üstündeki Seçenekler düğmesindedir ve oyun başına hatırlanır.
-- Yeni masa ekranı beş öbektir: İskambil, Özel kartlar, Taş, Zar, Tahta ve zekâ. Son öbek hatırlanır.
+- Yeni masa ekranı tek sayfadır: Kart, Taş, Zar, Tahta ve zekâ başlıkları altında bütün oyunlar. Oyun seçimi: kuralı kısa, karşılıklı, eğlenceli.
 - Üst üste sıralar (Altıncı Alır, trenler, şehirler) `siralar` bölgesidir: her sıra ekran okuyucuda tek öğe, "ad, içerik, sayı" biçiminde okunur.
 - Üstteki bildirim 2 saniyede kalkar, düğmeleri örtmesin.
 - Ayar tek satırdır: solda adı, sağda değeri; basınca seçenekler açılır.
@@ -61,7 +61,7 @@ Aynı olay her oyunda aynı sesi çıkarır: sıra sende (la, re), topladın, ce
 
 ## Anlatım (ekran okuyucu)
 - Olaylar kısa cümleyle söylenir; oyuncunun kendisi için "attın", başkası için "Defne attı".
-- Etikette önce durum gelir: "Seçili, Kupa 5", "Oynanmaz, Karo 9". Öbekler: "Seçili, İskambil, 13 oyun".
+- Etikette önce durum gelir: "Seçili, Kupa 5", "Oynanmaz, Karo 9". 
 - Etiketler kısadır; üstteki satırda yazan bilgi düğmede yinelenmez. Kullanım ipucu okunmaz.
 - Elden kart çıkınca odak aynı sıradaki karta kalır.
 - İki parmakla çift dokunma (iPhone) ya da durum satırına dokunmak oyunun o anki durumunu okur. İki parmakla Z hareketi geri gider.

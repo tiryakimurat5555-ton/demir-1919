@@ -44,7 +44,7 @@ function ProfilIci({ profil, istek, git, setProfil, bildir }) {
   const [panel, setPanel] = useState(false);
   const t = toplamlar(profil), s = seviye(profil.puan);
   const alt = seviyePuani(s), ust = seviyePuani(s + 1);
-  const oy = Object.entries(profil.istat).sort((a, b) => b[1].o - a[1].o);
+  const oy = Object.entries(profil.istat).filter(([id]) => oyunBul(id)).sort((a, b) => b[1].o - a[1].o);
   return (
     <>
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: ARA.l, marginTop: ARA.m }}>

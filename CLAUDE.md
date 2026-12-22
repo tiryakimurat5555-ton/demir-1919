@@ -23,7 +23,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 
 ## Yapı
 - src/cekirdek/masa.js: oyun modülü sözleşmesi (dosya başında), olaylar (b.yap → "Defne attı" / "attın"), hamle denetimi, kişiye özel görünüm.
-- src/oyunlar/*.js: 37 oyun; her biri kur, hamleler, dogrula?, serbest?, oyna, bot(0 kolay 1 orta 2 zor), gorunum. index.js listeler.
+- src/oyunlar/*.js: 19 oyun; her biri kur, hamleler, dogrula?, serbest?, oyna, bot(0 kolay 1 orta 2 zor), gorunum. index.js listeler.
   gorunum → {durum, oyuncular[], bolgeler[], eylemler[], bilgi, duzen}. Bölge türleri src/arayuz/bolgeler.js'te:
   sira (coklu, grup, istaka, masa, el, kolon, buyuk, tekOge), siralar (satirlar), tahta dogrudan (tek adımlık hamle listesi), liste, tahta (gidis: kaynak → hedef), tavla, dort, zincir, perler, tombala, yol, kizma, emlak, kelime, harfler, soru.
 - src/cekirdek/sunucu.js: SunucuCekirdegi (hesap, lobi, masa, sohbet, arkadaş, engel, şikâyet, davet, seviye). Telefonda src/sunucu/yerel.js
@@ -44,6 +44,8 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - 2.1 (22 Aralık, Murat: "Gerekli yerlere rotor eylemleri ekleyebilirsin").
 - 2.2 (22 Aralık, Murat: "Oyunu incele ve gereksiz şeyleri çıkart. Oyun sade kolay olmalı"): Durum düğmesi, rozetler, son oyunlar, masanın son hali, yinelenen düğmeler kalktı;
   çevrimiçi işler `cevrimici` / insanVar ile gizli. Yeni şey eklerken önce gerekli mi diye bak.
+- 2.3 (22 Aralık, Murat: "Basit eylenceli karşılıklı oynanan oyunlar kalsın"): 37 oyundan 19 kaldı, öbek sekmeleri başlık oldu. Çıkan 18 oyun `oyunlar-37-yedek` dalında;
+  çizimleri (CIZ) ve bölge türleri (siralar, dogrudan, kolon, tekOge, emlak, yol) arayüzde duruyor, geri eklemek için dosya + index.js satırı yeter.
 
 ## Yayın
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,

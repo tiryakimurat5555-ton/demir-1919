@@ -1,12 +1,9 @@
 import { test, expect } from 'bun:test';
 import { basla, hamleler, hamleYap } from '../src/oyunlar/satranc';
 import { damaHamleleri } from '../src/oyunlar/dama';
-import { elGucu, kiyas } from '../src/oyunlar/poker';
 import { kart } from '../src/cekirdek/kartlar';
 import { elDiz, ciftDiz, okeyTipi } from '../src/cekirdek/okeytas';
-import { kutuPuani } from '../src/oyunlar/beszar';
 import { zarPuani } from '../src/oyunlar/acgozlu';
-import { toplam } from '../src/oyunlar/yirmibir';
 import * as dil from '../src/cekirdek/dil';
 
 const say = (o, d) => { const l = hamleler(o); if (d === 1) return l.length; return l.reduce((a, h) => a + say(hamleYap(o, h), d - 1), 0); };
@@ -30,15 +27,6 @@ test('dama', () => {
   const d = Array(64).fill(0); d[56] = 2; d[24] = -1; d[7] = -1; // dama uzaktan alır, alımdan sonra istediği kareye iner
   expect(damaHamleleri(d, 1).length).toBeGreaterThan(0);
   expect(damaHamleleri(d, 1).every((h) => h.al.length >= 1)).toBe(true);
-});
-test('poker elleri', () => {
-  const g = (...a) => elGucu(a.map(([t, d]) => kart(t, d)));
-  expect(g([0, 1], [0, 2], [0, 3], [0, 4], [0, 5])).toEqual([8, 5]);
-  expect(g([0, 10], [0, 11], [0, 12], [0, 13], [0, 1], [1, 2], [2, 2])).toEqual([8, 14]);
-  expect(g([0, 5], [1, 5], [2, 5], [3, 9], [0, 9], [1, 9], [2, 2])).toEqual([6, 9, 5]);
-  expect(g([0, 1], [1, 2], [2, 3], [3, 4], [0, 5], [1, 13], [2, 13])).toEqual([4, 5]);
-  expect(kiyas(g([0, 2], [1, 2], [2, 9], [3, 9], [0, 1]), g([0, 3], [1, 3], [2, 9], [3, 9], [0, 13]))).toBeLessThan(0);
-  expect(g([0, 7], [1, 7], [2, 7], [3, 7], [0, 1], [1, 1], [2, 1])[0]).toBe(7);
 });
 test('okey perleri', () => {
   const T = (r, n, i = 0) => (r * 13 + n - 1) * 2 + i;
@@ -65,9 +53,7 @@ test('okey perleri', () => {
   }
 });
 test('zar ve kart puanları', () => {
-  expect(kutuPuani([2, 2, 3, 3, 3], 8)).toBe(25); expect(kutuPuani([1, 2, 3, 4, 6], 9)).toBe(30); expect(kutuPuani([2, 3, 4, 5, 6], 10)).toBe(40);
   expect(zarPuani([1, 1, 1])).toBe(1000); expect(zarPuani([1, 5])).toBe(150); expect(zarPuani([2, 2])).toBe(0); expect(zarPuani([4, 4, 4, 4])).toBe(800); expect(zarPuani([1, 2, 3, 4, 5, 6])).toBe(1500);
-  expect(toplam([kart(0, 1), kart(1, 1), kart(2, 9)]).t).toBe(21);
 });
 test('Türkçe ekler', () => {
   expect(dil.nin('Ayşe')).toBe("Ayşe'nin"); expect(dil.e('Murat')).toBe("Murat'a"); expect(dil.den('Murat')).toBe("Murat'tan"); expect(dil.i('Duru')).toBe("Duru'yu");

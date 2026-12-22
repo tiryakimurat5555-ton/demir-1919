@@ -1,16 +1,14 @@
 # Masabaşı
 
-Görme engelli ve gören oyuncuların birlikte oynayacağı oyun salonu: 37 kart, taş, zar, tahta ve zekâ oyunu. Kullanıcı adı ve parolayla hesap, masa kurma, bilgisayar rakipler, sohbet, arkadaşlar, seviye ve rozetler.
+Görme engelli ve gören oyuncuların birlikte oynayacağı oyun salonu: 19 kart, taş, zar, tahta ve zekâ oyunu. Kullanıcı adı ve parolayla hesap, masa kurma, bilgisayar rakipler, sohbet, arkadaşlar, seviye.
 
-İskambil: Batak, King, Pişti, Maça, Kupa Kaçtı, Remi, Teksas Poker, Doksan Dokuz, Scopa, Yirmi Bir, Golf, Blöf, Papaz Kaçtı
+Kart: Pişti, Batak, Renk Kapışması, Barut Fıçısı, Blöf, Papaz Kaçtı
 
-Özel kartlar: Renk Kapışması, Bin Kilometre, Altıncı Alır, Barut Fıçısı, Şehir Kurucuları
+Taş: Okey, Domino, Tombala
 
-Taş: 101 Okey, Okey, Meksika Treni, Domino, Tombala
+Zar: Tavla, Kızma Birader, Yalancı Zar, Açgözlü Zar
 
-Zar: Tavla, Emlak Turu, Beş Zar, Açgözlü Zar, Kutuları Kapat, Yalancı Zar, Kızma Birader
-
-Tahta ve zekâ: Satranç, Dama, Reversi, Amiral Battı, Dört Taş, Kelime Avı, Bilgi Yarışması
+Tahta ve zekâ: Satranç, Dama, Dört Taş, Amiral Battı, Bilgi Yarışması, Kelime Avı
 
 - Tasarım dili: [belgeler/TASARIM-DILI.md](belgeler/TASARIM-DILI.md)
 - Sunucu iletişimi: [belgeler/PROTOKOL.md](belgeler/PROTOKOL.md)
