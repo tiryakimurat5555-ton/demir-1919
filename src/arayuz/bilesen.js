@@ -5,6 +5,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { ARA, BOY, useTema, YAZI } from './tema';
 import { useAyar } from './ayarlar';
 import { cal } from '../ses/ses';
+import { soyle } from '../ses/anlatici';
 
 export const GIZLI = { accessible: false, accessibilityElementsHidden: true, importantForAccessibility: 'no-hide-descendants', 'aria-hidden': true };
 export function odakla(ref, bekle = 350) {
@@ -12,6 +13,19 @@ export function odakla(ref, bekle = 350) {
     try { if (ref.current && AccessibilityInfo.sendAccessibilityEvent) AccessibilityInfo.sendAccessibilityEvent(ref.current, 'focus'); } catch (e) {}
   }, bekle);
 }
+// Rotor eylemleri: [{ e: 'Desteden çek', bas }]. Ekran okuyucuda öğenin üstünde yukarı ya da aşağı kaydırarak seçilir.
+// iPhone eylemi adından bulur; bu yüzden ad hem anahtardır hem de aynı öğede yinelenmez.
+export function rotor(l) {
+  const v = [];
+  (l || []).forEach((x) => { if (!x) return; let e = x.e, n = 1; while (v.some((q) => q.e === e)) e = `${x.e}, ${++n}`; v.push({ e, bas: x.bas }); });
+  if (!v.length) return null;
+  const p = { accessibilityActions: v.map((x) => ({ name: x.e, label: x.e })), onAccessibilityAction: (o) => { const x = v.find((q) => q.e === o.nativeEvent.actionName); if (x) x.bas(); } };
+  // Tarayıcıda rotor yok; sınama için son çizilen eylemler buradan okunur
+  if (typeof window !== 'undefined' && window.__rotor) return { ...p, nativeID: window.__rotor(v) };
+  return p;
+}
+// Rotor eyleminden sonra okunan metin: ekran okuyucu önce kendi sözünü bitirsin
+export const rotorOku = (m) => setTimeout(() => soyle(m, { kes: true }), 250);
 let azHareket = false;
 AccessibilityInfo.isReduceMotionEnabled().then((v) => { azHareket = v; }).catch(() => {});
 export const hareketAz = () => azHareket;
@@ -41,7 +55,7 @@ export function Bekle({ e = 'Bekleniyor' }) {
 }
 
 // Taş: basılabilen her şey. tur: ana (safran), acik (fildişi), koyu (örtü)
-export const Tas = React.forwardRef(function Tas({ e, etiket, tur = 'koyu', simge, alt, bas, pasif, secili, tehlike, stil, rol = 'button', ses = 'dugme', orta = true, dar, durum, ...p }, ref) {
+export const Tas = React.forwardRef(function Tas({ e, etiket, tur = 'koyu', simge, alt, bas, pasif, secili, tehlike, stil, rol = 'button', ses = 'dugme', orta = true, dar, durum, eylemler, ...p }, ref) {
   const { r } = useTema();
   const y = useRef(new Animated.Value(0)).current;
   const git = (v) => { if (!hareketAz()) Animated.timing(y, { toValue: v, duration: 70, useNativeDriver: Platform.OS !== 'web' }).start(); };
@@ -50,7 +64,7 @@ export const Tas = React.forwardRef(function Tas({ e, etiket, tur = 'koyu', simg
     <Animated.View style={[{ transform: [{ translateY: y }] }, stil]}>
       <Pressable ref={ref} accessible accessibilityRole={rol} accessibilityLabel={etiket || e} accessibilityState={{ disabled: !!pasif, ...durum }} disabled={pasif}
         onPressIn={() => git(3)} onPressOut={() => git(0)} onPress={() => { if (ses) cal(ses); bas && bas(); }}
-        style={[s.tas, { backgroundColor: zemin, borderBottomColor: kenar, justifyContent: orta ? 'center' : 'flex-start', opacity: pasif ? 0.5 : 1, borderWidth: tur === 'koyu' && !secili ? 1 : 0, borderColor: kenar, borderBottomWidth: 4, paddingHorizontal: dar ? 9 : 16 }]} {...p}>
+        style={[s.tas, { backgroundColor: zemin, borderBottomColor: kenar, justifyContent: orta ? 'center' : 'flex-start', opacity: pasif ? 0.5 : 1, borderWidth: tur === 'koyu' && !secili ? 1 : 0, borderColor: kenar, borderBottomWidth: 4, paddingHorizontal: dar ? 9 : 16 }]} {...rotor(eylemler)} {...p}>
         {simge}
         <View style={{ flexShrink: 1 }}>
           <Yazi agirlik="kalin" renk={yazi} stil={{ textAlign: orta ? 'center' : 'left' }}>{e}</Yazi>
@@ -77,7 +91,7 @@ export function Satir({ e, etiket, deger, yan, bas, simge, son, sag, pasif, duru
   );
   const st = [s.satir, { borderBottomColor: r.kenar, borderBottomWidth: son ? 0 : StyleSheet.hairlineWidth, opacity: pasif ? 0.55 : 1 }];
   const ar = { accessible: true, accessibilityLabel: etiket || [e, deger].filter(Boolean).join(', '), accessibilityState: durum };
-  if (eylemler) { ar.accessibilityActions = eylemler.map((x) => ({ name: x.e, label: x.e })); ar.onAccessibilityAction = (o) => { const x = eylemler.find((q) => q.e === o.nativeEvent.actionName); if (x) x.bas(); }; }
+  Object.assign(ar, rotor(eylemler));
   return bas ? <Pressable {...ar} accessibilityRole={rol || 'button'} onPress={() => { if (ses) cal(ses); bas(); }} style={({ pressed }) => [st, pressed && { backgroundColor: r.ortu }]}>{ic}</Pressable> : <View {...ar} style={st}>{ic}</View>;
 }
 
@@ -87,7 +101,7 @@ export function SecimSatiri({ ad, v, secenekler, sec, son }) {
   const d = (secenekler.find((x) => x[0] === v) || [])[1];
   return (
     <>
-      <Satir e={ad} deger={d} yan son={son} bas={() => setAcik(true)} />
+      <Satir e={ad} deger={d} yan son={son} bas={() => setAcik(true)} eylemler={secenekler.filter(([x]) => x !== v).map(([x, a]) => ({ e: a, bas: () => { cal('secildi'); sec(x); rotorOku(`${ad}, ${a}`); } }))} />
       <Panel acik={acik} ad={ad} kapat={() => setAcik(false)}>{secenekler.map(([x, a]) => <Tas key={String(x)} e={a} etiket={(x === v ? 'Seçili, ' : '') + a} secili={x === v} ses="secildi" bas={() => { sec(x); setAcik(false); }} />)}</Panel>
     </>
   );

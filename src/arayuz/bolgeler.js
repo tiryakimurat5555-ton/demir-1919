@@ -3,7 +3,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Pressable, ScrollView, useWindowDimensions, View } from 'react-native';
 import Svg, { Circle, G, Path, Rect, Text as SvgText } from 'react-native-svg';
 import { ARA, TUR_RENK, useTema } from './tema';
-import { GIZLI, odakla, Satir, Tas, Yazi, Yerles } from './bilesen';
+import { GIZLI, odakla, rotor, rotorOku, Satir, Tas, Yazi, Yerles } from './bilesen';
 import { DamaTas, Domino, Gorsel, OkeyTas, SatrancTas, Zar } from './gorsel';
 import { cal } from '../ses/ses';
 import { soyle, useOkuyucu } from '../ses/anlatici';
@@ -13,7 +13,17 @@ const GRUP = ['#8B5A2B', '#1FA3A3', '#D9579B', '#E07B1A', '#C2263C', '#E0C200', 
 
 export function BolgeAdi({ b, refi }) { return b.ad ? <Yazi ref={refi} agirlik="kalin" baslik stil={{ marginBottom: 6 }}>{b.ad}</Yazi> : null; }
 
-function Oge({ o, en, secili, coklu, yap, sec, sor, don }) {
+// Seçeneği olan kartın yolları rotorda da durur: panel açmadan oynanır
+const yollar = (o, yap, sor) => (o.h || !o.secenek ? [] : o.secenek.map((s) => ({ e: s.e, bas: () => (s.secenek ? sor({ ad: s.soru || s.e, metin: s.metin, secenek: s.secenek }) : yap(s.h)) })));
+
+// Bölgenin tek cümlelik okunuşu ("Yer: Karo 4, Maça As")
+export function bolgeOku(b) {
+  const l = b.tekOge ? [b.tekOge] : b.satirlar ? b.satirlar.map((x) => x.e) : b.perler ? b.perler.map((x) => x.e) : b.tur === 'tahta' && b.stil !== 'deniz' ? ['senin', 'rakip'].map((k) => { const t = b.hucreler.filter((h) => h.p && h.e.toLocaleLowerCase('tr').includes(k)).map((h) => h.e.split(', ').filter((x) => x.toLocaleLowerCase('tr') !== k).join(' ')); return t.length ? `${k === 'senin' ? 'Senin' : 'Rakibin'}: ${t.join(', ')}` : ''; }) : b.tur === 'tavla' ? b.noktalar.filter((h) => h.adet).map((h) => h.e) : b.tur === 'dort' ? b.sutunlar.map((h) => h.e) : b.tur === 'tahta' || b.tur === 'harfler' || b.kapali ? [] : b.ogeler ? b.ogeler.map((x) => [x.e, x.deger].filter(Boolean).join(' ')) : b.e ? [b.e] : [];
+  const m = l.filter(Boolean).join(b.tur && b.tur !== 'sira' ? '. ' : ', ') || (b.ogeler && !b.kapali && !b.gizleBos ? b.bos || '' : '');
+  return m ? `${b.ad ? b.ad + ': ' : ''}${m}.` : '';
+}
+
+function Oge({ o, en, secili, coklu, yap, sec, sor, don, ek }) {
   const { r } = useTema();
   const basilir = coklu || o.h || o.secenek;
   const etiket = [secili && 'Seçili', o.pasif && !coklu && 'Oynanmaz', o.e, o.not].filter(Boolean).join(', ');
@@ -24,9 +34,10 @@ function Oge({ o, en, secili, coklu, yap, sec, sor, don }) {
       {o.not || o.isaret ? <View style={{ width: 9, height: 9, borderRadius: 9, backgroundColor: r.cini, marginTop: 2 }} /> : null}
     </View>
   );
-  if (!basilir) return <View accessible accessibilityLabel={etiket}>{ic}</View>;
+  const rt = rotor([...yollar(o, yap, sor), o.metin && { e: 'Ne işe yarar', bas: () => rotorOku(o.metin) }, ...(ek || [])]);
+  if (!basilir) return <View accessible accessibilityLabel={etiket} {...rt}>{ic}</View>;
   return (
-    <Pressable accessible accessibilityRole="button" accessibilityLabel={etiket} accessibilityState={{ selected: !!secili }} hitSlop={3}
+    <Pressable accessible accessibilityRole="button" accessibilityLabel={etiket} accessibilityState={{ selected: !!secili }} hitSlop={3} {...rt}
       onPress={() => { if (coklu) { cal(secili ? 'birakildi' : 'secildi'); sec(o.id); } else if (o.h) yap(o.h); else { cal('dugme'); sor({ ad: o.soru || o.e, metin: o.metin, secenek: o.secenek }); } }}>{ic}</Pressable>
   );
 }
@@ -42,7 +53,7 @@ function Sira({ b, secim, setSecim, ...p }) {
   const sigdir = (kac, bosluk) => Math.floor((alan + bosluk) / kac) - bosluk - 7;
   const en = b.kolon ? Math.min(66, sigdir(b.kolon, 6)) : b.buyuk ? Math.min(84, sigdir(4, 6)) : b.masa ? Math.min(okey ? 54 : n && b.ogeler[0].g && b.ogeler[0].g.t === 'zar' ? 56 : 72, sigdir(Math.max(4, n), 8)) : okey ? Math.min(74, sigdir(b.istaka && !b.el ? 7.6 : 8, 4) / 0.76) : Math.min(74, sigdir(n > 18 ? 8 : n > 12 ? 7 : 6, 4));
   const ic = b.ogeler.map((o, i) => {
-    const y = o.yigin ? <View style={{ paddingRight: o.yigin * 4 }}><Oge o={o} en={en} yap={p.yap} sor={p.sor} />{null}</View> : <Oge o={o} en={en} secili={secim && secim.includes(o.id)} coklu={b.coklu} yap={p.yap} sor={p.sor} sec={(id) => setSecim((s) => (s.includes(id) ? s.filter((x) => x !== id) : [...s, id]))} don={o.g && o.g.t === 'zar' ? p.hamleNo : undefined} />;
+    const y = o.yigin ? <View style={{ paddingRight: o.yigin * 4 }}><Oge o={o} en={en} yap={p.yap} sor={p.sor} ek={p.ek} /></View> : <Oge o={o} en={en} ek={p.ek} secili={secim && secim.includes(o.id)} coklu={b.coklu} yap={p.yap} sor={p.sor} sec={(id) => setSecim((s) => (s.includes(id) ? s.filter((x) => x !== id) : [...s, id]))} don={o.g && o.g.t === 'zar' ? p.hamleNo : undefined} />;
     // Anahtar sıraya bağlı: kart gidince ekran okuyucunun odağı aynı sırada kalır
     return <View key={i}>{b.masa && o.g && o.g.t !== 'zar' ? <Yerles anahtar={o.id + o.e}>{y}</Yerles> : y}</View>;
   });
@@ -72,7 +83,7 @@ function Liste({ b, yap, sor }) {
   );
   return b.ogeler.map((o, i) => {
     const isaret = o.renk !== undefined || o.grup !== undefined ? <View style={{ width: 14, height: 34, borderRadius: 3, backgroundColor: o.renk !== undefined ? PIYON[o.renk] : GRUP[o.grup], borderWidth: 1, borderColor: r.fildisi }} /> : null;
-    return <Satir key={i} e={o.e} deger={o.deger} yan={!!o.deger && o.deger.length < 22} simge={isaret} son={i === b.ogeler.length - 1} pasif={false} bas={o.h ? () => yap(o.h) : o.secenek ? () => sor({ ad: o.soru || o.e, secenek: o.secenek }) : undefined} ses={o.h ? null : 'dugme'} />;
+    return <Satir key={i} e={o.e} deger={o.deger} yan={!!o.deger && o.deger.length < 22} simge={isaret} son={i === b.ogeler.length - 1} pasif={false} bas={o.h ? () => yap(o.h) : o.secenek ? () => sor({ ad: o.soru || o.e, secenek: o.secenek }) : undefined} ses={o.h ? null : 'dugme'} eylemler={yollar(o, yap, sor)} />;
   });
 }
 
@@ -90,6 +101,8 @@ function useIkiAdim(b, yap, sor, adlar) {
     setKaynak(a);
     odakla(ref, 250);
   };
+  // Taşın gidebileceği yerler rotorda: taşı seçmeden, tek adımda oynanır
+  const rot = (a) => g.filter((x) => x.a === a).map((x) => ({ e: x.e, bas: () => git(x) }));
   const git = (x) => { setKaynak(null); if (x.h) yap(x.h); else sor({ ad: x.soru, secenek: x.secenek }); };
   const kaynaklar = [...new Set(g.map((x) => x.a))];
   const okuyucu = useOkuyucu();
@@ -98,14 +111,14 @@ function useIkiAdim(b, yap, sor, adlar) {
     <View style={{ marginVertical: ARA.s }}>
       <Yazi ref={ref} agirlik="kalin" baslik stil={{ marginBottom: ARA.s }}>{kaynak === null ? 'Oynayabileceklerin' : `${adlar(kaynak)} nereye?`}</Yazi>
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: ARA.s }}>
-        {kaynak === null ? kaynaklar.map((a, i) => <Tas key={i} e={adlar(a)} ses={null} bas={() => secK(a)} />) : <>
+        {kaynak === null ? kaynaklar.map((a, i) => <Tas key={i} e={adlar(a)} ses={null} eylemler={rot(a)} bas={() => secK(a)} />) : <>
           {hedef.map((x, i) => <Tas key={i} tur="acik" e={x.e} ses={null} bas={() => git(x)} />)}
           <Tas key="v" e="Vazgeç" ses={null} bas={() => { cal('birakildi'); setKaynak(null); odakla(ref, 250); }} />
         </>}
       </View>
     </View>
   ) : null;
-  return { kaynak, hedef, secK, git, panel, kaynaklar, okuyucu };
+  return { kaynak, hedef, secK, git, rot, panel, kaynaklar, okuyucu };
 }
 
 function Tahta({ b, yap, sor }) {
@@ -128,7 +141,7 @@ function Tahta({ b, yap, sor }) {
               const zemin = deniz ? (h.p === 'gemi' ? r.fildisi : h.p === 'yara' ? r.safran : h.p === 'batik' ? r.narKoyu : r.ortu) : secili ? r.cini : son ? r.safran : b.stil === 'reversi' ? '#1E8A55' : h.koyu && b.stil !== 'dama' ? r.kareKoyu : r.kareAcik;
               const bas = h.h ? () => yap(h.h) : hd ? () => iki.git(hd) : kay ? () => iki.secK(h.id) : undefined;
               return (
-                <Pressable key={h.id} accessible accessibilityLabel={[secili && 'Seçili', hd && 'Gidilebilir', h.e].filter(Boolean).join(', ')} accessibilityRole={bas ? 'button' : undefined} onPress={bas} disabled={!bas}
+                <Pressable key={h.id} accessible accessibilityLabel={[secili && 'Seçili', hd && 'Gidilebilir', h.e].filter(Boolean).join(', ')} accessibilityRole={bas ? 'button' : undefined} onPress={bas} disabled={!bas} {...(kay ? rotor(iki.rot(h.id)) : null)}
                   style={{ width: en, height: en, backgroundColor: zemin, borderWidth: deniz || b.stil !== 'satranc' ? 0.5 : 0, borderColor: deniz ? r.kenar : r.kareKoyu, alignItems: 'center', justifyContent: 'center' }}>
                   <View {...GIZLI} style={{ alignItems: 'center', justifyContent: 'center' }}>
                     {deniz ? <DenizIsaret p={h.p} en={en} /> : h.p ? (b.stil !== 'satranc' ? <DamaTas v={h.p} boy={en * 0.94} /> : <SatrancTas v={h.p} boy={en * 0.94} />) : null}
@@ -167,7 +180,7 @@ function HizliAtis({ b, yap }) {
     <View style={{ marginBottom: ARA.l }}>
       <Yazi ref={ref} agirlik="kalin" baslik stil={{ marginBottom: ARA.s }}>{sat === null ? 'Satır seç' : `${H[sat]} satırında sütun seç`}</Yazi>
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 6 }}>
-        {sat === null ? [...H].map((h, y) => <Tas key={y} e={h} ses="secildi" pasif={!acik(y).length} bas={() => { setSat(y); odakla(ref, 250); }} />) : <>
+        {sat === null ? [...H].map((h, y) => <Tas key={y} e={h} ses="secildi" pasif={!acik(y).length} eylemler={acik(y).map((x) => ({ e: `${h} ${(x.id % 10) + 1}`, bas: () => yap(x.h) }))} bas={() => { setSat(y); odakla(ref, 250); }} />) : <>
           {acik(sat).map((h) => <Tas key={h.id} tur="acik" e={String((h.id % 10) + 1)} etiket={`${H[sat]} ${(h.id % 10) + 1}`} ses={null} bas={() => { setSat(null); yap(h.h); odakla(ref, 250); }} />)}
           <Tas key="g" e="Satırı değiştir" bas={() => { setSat(null); odakla(ref, 250); }} />
         </>}
@@ -191,7 +204,7 @@ function Tavla({ b, yap, sor }) {
         const bas = hd ? () => iki.git(hd) : kay ? () => iki.secK(n) : undefined;
         const gos = Math.min(5, x.adet);
         return (
-          <Pressable key={n} accessible accessibilityRole={bas ? 'button' : undefined} accessibilityLabel={[sec && 'Seçili', hd && 'Gidilebilir', x.e].filter(Boolean).join(', ')} onPress={bas} disabled={!bas} style={{ width: en, height: uz, marginLeft: i === 6 ? 14 : 0, backgroundColor: sec ? r.ciniKoyu : 'transparent' }}>
+          <Pressable key={n} accessible accessibilityRole={bas ? 'button' : undefined} accessibilityLabel={[sec && 'Seçili', hd && 'Gidilebilir', x.e].filter(Boolean).join(', ')} onPress={bas} disabled={!bas} {...(kay ? rotor(iki.rot(n)) : null)} style={{ width: en, height: uz, marginLeft: i === 6 ? 14 : 0, backgroundColor: sec ? r.ciniKoyu : 'transparent' }}>
             <Svg {...GIZLI} width={en} height={uz} viewBox={`0 0 ${en} ${uz}`}>
               <Path d={ust ? `M1 0H${en - 1}L${en / 2} ${uz * 0.94}Z` : `M1 ${uz}H${en - 1}L${en / 2} ${uz * 0.06}Z`} fill={hd ? r.cini : n % 2 ? r.kareKoyu : r.kareAcik} />
               {Array.from({ length: gos }, (_, q) => <Circle key={q} cx={en / 2} cy={ust ? en * 0.46 + q * en * 0.84 : uz - en * 0.46 - q * en * 0.84} r={en * 0.43} fill={x.kim === 0 ? '#FFFFFF' : r.siyah} stroke={x.kim === 0 ? r.siyah : '#FFFFFF'} strokeWidth="2" />)}
@@ -352,7 +365,7 @@ function Harfler({ b, yap }) {
 }
 const Soru = ({ b }) => { const { r } = useTema(); return <View style={{ backgroundColor: r.ortu, padding: ARA.l, borderRadius: 4, borderLeftWidth: 6, borderLeftColor: TUR_RENK.zeka }}><Yazi boy="orta" agirlik="kalin">{b.e}</Yazi></View>; };
 
-export default function Bolge({ b, yap, sor, secim, setSecim, hamleNo }) {
+export default function Bolge({ b, yap, sor, secim, setSecim, hamleNo, ek }) {
   const [acik, setAcik] = useState(!b.kapali);
   const okuyucu = useOkuyucu();
   const adsiz = ['yol', 'kizma', 'emlak'].includes(b.tur) || (okuyucu && (b.gidis || b.hizli || b.dogrudan));
@@ -361,7 +374,7 @@ export default function Bolge({ b, yap, sor, secim, setSecim, hamleNo }) {
   return (
     <View style={{ marginTop: ARA.m }}>
       {b.kapali ? <Tas e={b.ad} etiket={`${b.ad}, ${acik ? 'açık' : 'kapalı'}`} orta={false} bas={() => setAcik(!acik)} durum={{ expanded: acik }} stil={{ marginBottom: acik ? ARA.s : 0 }} /> : adsiz ? null : <BolgeAdi b={b} />}
-      {!acik ? null : T ? <T b={b} yap={yap} sor={sor} don={hamleNo} /> : <Sira b={b} yap={yap} sor={sor} secim={secim} setSecim={setSecim} hamleNo={hamleNo} />}
+      {!acik ? null : T ? <T b={b} yap={yap} sor={sor} don={hamleNo} /> : <Sira b={b} yap={yap} sor={sor} secim={secim} setSecim={setSecim} hamleNo={hamleNo} ek={ek} />}
     </View>
   );
 }

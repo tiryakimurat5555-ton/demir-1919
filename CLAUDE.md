@@ -40,6 +40,9 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - 2.0 (22 Aralık, Murat: görme engellilerin en sevdiği oyunları araştır, tam kurallarıyla ekle; ana ekran menü olsun; oyuna dokununca masa kurulsun, sağ üstte Seçenekler):
   13 yeni oyun (kaynak: Playroom ve PlayAural oyun listeleri), 101 Okey tam kural (pagat.com), kayıtlı masalar. Kendi adlarımız: Altıncı Alır, Barut Fıçısı, Şehir Kurucuları.
 
+- Rotor: bilesen.js `rotor([{e, bas}])`, Tas ve Satir'da `eylemler`. iOS eylemi ADINDAN bulur, ad = anahtar, yinelenmez. Sınamada window.__rotor.
+- 2.1 (22 Aralık, Murat: "Gerekli yerlere rotor eylemleri ekleyebilirsin").
+
 ## Yayın
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,
   EXPO_GO_BAGLANTISI satırı. Anahtar yoksa atlar; o zaman Expo iş akışı yayin.yml (mcp workflow_run).

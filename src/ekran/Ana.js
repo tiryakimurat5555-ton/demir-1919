@@ -4,11 +4,12 @@ import { Pressable, ScrollView, useWindowDimensions, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Svg, { Circle, Path, Rect } from 'react-native-svg';
 import { ARA, useTema } from '../arayuz/tema';
-import { GIZLI, Girdi, Logo, odakla, Panel, Satir, Sayfa, Tas, Yazi } from '../arayuz/bilesen';
+import { GIZLI, Girdi, Logo, odakla, Panel, rotor, Satir, Sayfa, Tas, Yazi } from '../arayuz/bilesen';
 import { KisiSimge, OyunSimge } from '../arayuz/gorsel';
 import { OBEKLER, obekOyunlari, oyunBul } from '../oyunlar';
 import { seviye } from '../cekirdek/sunucu';
 import { ayarYaz, useAyar } from '../arayuz/ayarlar';
+import { Kurallar } from './OyunSayfasi';
 import { cevrimici } from '../sunucu';
 import { cal } from '../ses/ses';
 
@@ -21,14 +22,18 @@ const IKON = {
 };
 const durumAdi = (d) => (d === 'oynaniyor' ? 'oyun sürüyor' : d === 'bitti' ? 'oyun bitti' : 'oyuncu bekliyor');
 
-export default function Ana({ profil, masa, git, istek, tik }) {
+export default function Ana({ profil, masa, git, istek, tik, hataSoyle, bildir }) {
   const { r } = useTema();
+  const a = useAyar();
   const kenar = useSafeAreaInsets();
   const ref = useRef(null);
   const [say, setSay] = useState({ kurulu: 0, kayitli: 0 });
   useEffect(() => { odakla(ref); }, []);
   useEffect(() => { Promise.all([istek('masalar'), istek('kayitlar')]).then(([a, b]) => setSay({ kurulu: a.tamam ? a.veri.filter((m) => !masa || m.id !== masa.id).length : 0, kayitli: b.tamam ? b.veri.length : 0 })); }, [tik, masa && masa.id]);
-  const Dugme = ({ ikon, e, ek, bas, ana }) => <Tas tur={ana ? 'ana' : 'koyu'} orta={false} e={e} alt={ek} etiket={ek ? `${e}, ${ek}` : e} bas={bas} simge={<View {...GIZLI} style={{ width: 34, alignItems: 'center' }}><Svg width="28" height="28" viewBox="0 0 24 24">{IKON[ikon](ana ? r.murekkep : r.fildisi)}</Svg></View>} />;
+  // Rotorda son oynanan oyunlar: ana ekrandan çıkmadan masa kurulur
+  const hizliKur = masa ? null : a.sonOyunlar.filter(oyunBul).map((id) => ({ e: `${oyunBul(id).ad} masası kur`, bas: async () => { const y = await istek('masaKur', { oyun: id, ayar: (a.oyunAyar || {})[id], hiz: a.hiz }); if (!y.tamam) return hataSoyle(y.hata); git('masa'); } }));
+  const kaydet = async () => { const y = await istek('masaKaydet'); if (!y.tamam) return hataSoyle(y.hata); bildir('Masa kaydedildi'); };
+  const Dugme = ({ ikon, e, ek, bas, ana, eylemler }) => <Tas eylemler={eylemler} tur={ana ? 'ana' : 'koyu'} orta={false} e={e} alt={ek} etiket={ek ? `${e}, ${ek}` : e} bas={bas} simge={<View {...GIZLI} style={{ width: 34, alignItems: 'center' }}><Svg width="28" height="28" viewBox="0 0 24 24">{IKON[ikon](ana ? r.murekkep : r.fildisi)}</Svg></View>} />;
   return (
     <ScrollView style={{ flex: 1, backgroundColor: r.zemin }} contentContainerStyle={{ flexGrow: 1, paddingTop: kenar.top + ARA.l, paddingBottom: kenar.bottom + ARA.l, paddingHorizontal: ARA.l, width: '100%', maxWidth: 620, alignSelf: 'center' }}>
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: ARA.m, marginBottom: ARA.xl }}>
@@ -36,8 +41,8 @@ export default function Ana({ profil, masa, git, istek, tik }) {
         <Yazi ref={ref} boy="dev" agirlik="agir" baslik stil={{ flex: 1 }}>Masabaşı</Yazi>
       </View>
       <View style={{ gap: ARA.m }}>
-        {masa ? <Tas tur="ana" orta={false} e={`${oyunBul(masa.oyun).ad} masana dön`} alt={durumAdi(masa.durum)} etiket={`${oyunBul(masa.oyun).ad} masana dön, ${durumAdi(masa.durum)}`} simge={<View {...GIZLI}><OyunSimge o={oyunBul(masa.oyun)} boy={34} /></View>} bas={() => git('masa')} /> : null}
-        <Dugme ana={!masa} ikon="yeni" e="Yeni masa kur" bas={() => git('yeniMasa')} />
+        {masa ? <Tas tur="ana" orta={false} e={`${oyunBul(masa.oyun).ad} masana dön`} alt={durumAdi(masa.durum)} etiket={`${oyunBul(masa.oyun).ad} masana dön, ${durumAdi(masa.durum)}`} simge={<View {...GIZLI}><OyunSimge o={oyunBul(masa.oyun)} boy={34} /></View>} bas={() => git('masa')} eylemler={masa.kurucu && masa.durum !== 'bitti' ? [{ e: masa.durum === 'oynaniyor' ? 'Kaydet ve kapat' : 'Masayı kaydet', bas: kaydet }] : null} /> : null}
+        <Dugme ana={!masa} ikon="yeni" e="Yeni masa kur" eylemler={hizliKur} bas={() => git('yeniMasa')} />
         <Dugme ikon="kurulu" e="Kurulu masalar" ek={say.kurulu ? `${say.kurulu} masa` : 'masa yok'} bas={() => git('kurulu')} />
         <Dugme ikon="kayitli" e="Kayıtlı masalar" ek={say.kayitli ? `${say.kayitli} masa` : 'kayıt yok'} bas={() => git('kayitli')} />
         <Dugme ikon="arkadas" e="Arkadaşlar" bas={() => git('arkadaslar')} />
@@ -57,16 +62,21 @@ export function YeniMasa({ geri, git, istek, masa, hataSoyle, bildir }) {
   const { width } = useWindowDimensions();
   const a = useAyar();
   const [soru, setSoru] = useState(null);
+  const [kural, setKural] = useState(null);
   const mesgul = useRef(false);
   const kol = width > 600 ? 6 : 4;
   const en = Math.floor((Math.min(width, 760) - ARA.l * 2 - 10 * (kol - 1)) / kol);
   const obek = OBEKLER.find((x) => x[0] === a.obek) || OBEKLER[0];
-  const kur = async (id) => {
+  const kur = async (id, basla) => {
     if (mesgul.current) return;
     mesgul.current = true;
     const y = await istek('masaKur', { oyun: id, ayar: (a.oyunAyar || {})[id], hiz: a.hiz });
     mesgul.current = false;
     if (!y.tamam) return hataSoyle(y.hata);
+    if (basla) {
+      const z = await istek('baslat', { doldur: true, zorluk: a.zorluk });
+      if (!z.tamam) hataSoyle(z.hata); else ayarYaz({ sonOyunlar: [id, ...a.sonOyunlar.filter((x) => x !== id)].slice(0, 6) });
+    }
     git('masa');
   };
   const sec = (o) => (masa ? setSoru(o) : kur(o.id));
@@ -78,11 +88,12 @@ export function YeniMasa({ geri, git, istek, masa, hataSoyle, bildir }) {
       </View>
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', columnGap: 10, rowGap: 10, marginTop: ARA.l }}>
         {obekOyunlari(obek[0]).map((o) => (
-          <Pressable key={o.id} accessible accessibilityRole="button" accessibilityLabel={o.ad} onPress={() => { cal('dugme'); sec(o); }} style={({ pressed }) => ({ width: en, alignItems: 'center', transform: [{ translateY: pressed ? 3 : 0 }] })}>
+          <Pressable key={o.id} accessible accessibilityRole="button" accessibilityLabel={o.ad} onPress={() => { cal('dugme'); sec(o); }} {...rotor([{ e: 'Bilgisayarla hemen oyna', bas: () => (masa ? setSoru(o) : kur(o.id, true)) }, { e: 'Kurallarını oku', bas: () => setKural(o) }])} style={({ pressed }) => ({ width: en, alignItems: 'center', transform: [{ translateY: pressed ? 3 : 0 }] })}>
             <View {...GIZLI} style={{ alignItems: 'center' }}><OyunSimge o={o} boy={en - 6} /><Yazi boy="kucuk" agirlik="kalin" numberOfLines={2} stil={{ textAlign: 'center', marginTop: 4, fontSize: 14, lineHeight: 17 }}>{o.ad}</Yazi></View>
           </Pressable>
         ))}
       </View>
+      <Panel acik={!!kural} ad={kural ? `${kural.ad} kuralları` : ''} kapat={() => setKural(null)} kapatAd="Kapat">{kural ? <Kurallar o={kural} /> : null}</Panel>
       <Panel acik={!!soru} ad="Zaten bir masan var" metin={masa ? `${oyunBul(masa.oyun).ad} masan açık, ${durumAdi(masa.durum)}.` : ''} kapat={() => setSoru(null)}>
         <Tas tur="ana" e="O masaya dön" bas={() => { setSoru(null); git('masa'); }} />
         {masa && masa.kurucu && masa.durum === 'oynaniyor' ? <Tas e="Onu kaydet, yeni masa kur" bas={() => once('masaKaydet', 'Masa kaydedildi')} /> : null}
@@ -121,14 +132,15 @@ export function Kayitli({ geri, git, istek, masa, hataSoyle, bildir }) {
   const [sec, setSec] = useState(null);
   const yukle = () => istek('kayitlar').then((y) => y.tamam && setL(y.veri));
   useEffect(() => { yukle(); }, []);
-  const ac = async () => { const y = await istek('kayitAc', { id: sec.id }); setSec(null); if (!y.tamam) return hataSoyle(y.hata); git('masa'); };
+  const sil = async (k) => { const y = await istek('kayitSil', { id: k.id }); setSec(null); if (!y.tamam) return hataSoyle(y.hata); bildir('Kayıt silindi'); yukle(); };
+  const ac = async (k) => { const y = await istek('kayitAc', { id: k.id }); setSec(null); if (!y.tamam) return hataSoyle(y.hata); git('masa'); };
   return (
     <Sayfa ad="Kayıtlı masalar" geri={geri}>
-      {(l || []).map((k, i) => <Satir key={k.id} simge={<OyunSimge o={oyunBul(k.oyun)} boy={42} />} e={oyunBul(k.oyun).ad} deger={`${k.durum === 'oynaniyor' ? 'Yarım oyun' : 'Hazır masa'}, ${k.adlar.length ? k.adlar.join(', ') + ' ile, ' : ''}${tarih(k.an)}`} son={i === l.length - 1} bas={() => setSec(k)} />)}
+      {(l || []).map((k, i) => <Satir key={k.id} simge={<OyunSimge o={oyunBul(k.oyun)} boy={42} />} e={oyunBul(k.oyun).ad} deger={`${k.durum === 'oynaniyor' ? 'Yarım oyun' : 'Hazır masa'}, ${k.adlar.length ? k.adlar.join(', ') + ' ile, ' : ''}${tarih(k.an)}`} son={i === l.length - 1} bas={() => setSec(k)} eylemler={[{ e: k.durum === 'oynaniyor' ? 'Oyuna devam et' : 'Masayı aç', bas: () => ac(k) }, { e: 'Kaydı sil', bas: () => sil(k) }]} />)}
       {l && !l.length ? <Yazi renk={r.soluk}>Kayıtlı masan yok. Bir masadayken Menü ya da Seçenekler içinden kaydedebilirsin; yarım kalan oyun kaldığı yerden sürer.</Yazi> : null}
       <Panel acik={!!sec} ad={sec ? oyunBul(sec.oyun).ad : ''} metin={sec ? (masa ? 'Açmak için önce şimdiki masandan ayrılman gerekir.' : sec.durum === 'oynaniyor' ? 'Oyun kaldığı yerden sürecek.' : 'Masa aynı seçeneklerle kurulacak.') : ''} kapat={() => setSec(null)}>
-        <Tas tur="ana" e={sec && sec.durum === 'oynaniyor' ? 'Oyuna devam et' : 'Masayı aç'} pasif={!!masa} bas={ac} />
-        <Tas tehlike e="Kaydı sil" bas={async () => { await istek('kayitSil', { id: sec.id }); setSec(null); bildir('Kayıt silindi'); yukle(); }} />
+        <Tas tur="ana" e={sec && sec.durum === 'oynaniyor' ? 'Oyuna devam et' : 'Masayı aç'} pasif={!!masa} bas={() => ac(sec)} />
+        <Tas tehlike e="Kaydı sil" bas={() => sil(sec)} />
       </Panel>
     </Sayfa>
   );

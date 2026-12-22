@@ -18,17 +18,18 @@ function ArkadasIci({ istek, git, tik, hataSoyle, bildir }) {
   const yukle = useCallback(() => istek('arkadaslar').then((y) => y.tamam && setV(y.veri)), []);
   useEffect(() => { yukle(); }, [tik]);
   const yap = async (i, veri, mesaj) => { const y = await istek(i, veri); if (!y.tamam) return hataSoyle(y.hata); setSecili(null); bildir(mesaj); yukle(); return true; };
+  const katil = async (x) => { const y = await istek('katil', { id: x.masa }); if (!y.tamam) return hataSoyle(y.hata); setSecili(null); git('masa'); };
   return (
     <>
       <Girdi ad="Kullanıcı adıyla ekle" value={ad} onChangeText={setAd} maxLength={16} returnKeyType="done" />
       <Tas stil={{ marginTop: ARA.s }} e="Arkadaş ekle" bas={async () => { if (await yap('arkadasEkle', { ad }, `${ad.trim()} arkadaş listene eklendi`)) setAd(''); }} />
       <Bolum ad={`Arkadaşların, ${v.arkadas.length}`}>
-        {v.arkadas.length ? v.arkadas.map((x, i) => <Satir key={x.ad} simge={<KisiSimge n={x.simge} />} e={x.ad} deger={`${x.cevrimici ? 'Çevrimiçi' : 'Çevrimdışı'}${x.oyun ? `, ${oyunBul(x.oyun).ad} masasında` : ''}, ${x.seviye}. seviye`} son={i === v.arkadas.length - 1} bas={() => setSecili(x)} />) : <Yazi renk={r.soluk}>{cevrimici ? 'Listen boş. Tanıdığın oyuncunun kullanıcı adını yazıp ekle.' : 'Listen boş. Uygulama internet sunucusuna bağlanınca başka telefonlardaki oyuncuları da ekleyebileceksin.'}</Yazi>}
+        {v.arkadas.length ? v.arkadas.map((x, i) => <Satir key={x.ad} simge={<KisiSimge n={x.simge} />} e={x.ad} deger={`${x.cevrimici ? 'Çevrimiçi' : 'Çevrimdışı'}${x.oyun ? `, ${oyunBul(x.oyun).ad} masasında` : ''}, ${x.seviye}. seviye`} son={i === v.arkadas.length - 1} bas={() => setSecili(x)} eylemler={[x.masa && { e: 'Masasına katıl', bas: () => katil(x) }, { e: 'Arkadaşlıktan çıkar', bas: () => yap('arkadasSil', { ad: x.ad }, `${x.ad} listenden çıkarıldı`) }, { e: 'Engelle', bas: () => yap('engelle', { ad: x.ad }, `${x.ad} engellendi`) }]} />) : <Yazi renk={r.soluk}>{cevrimici ? 'Listen boş. Tanıdığın oyuncunun kullanıcı adını yazıp ekle.' : 'Listen boş. Uygulama internet sunucusuna bağlanınca başka telefonlardaki oyuncuları da ekleyebileceksin.'}</Yazi>}
       </Bolum>
       {v.engel.length ? <Bolum ad="Engellediklerin">{v.engel.map((x) => <Satir key={x} e={x} deger="Engeli kaldır" bas={() => yap('engelKaldir', { ad: x }, `${x} için engel kaldırıldı`)} />)}</Bolum> : null}
       <Panel acik={!!secili} ad={secili ? secili.ad : ''} kapat={() => setSecili(null)}>
         {secili ? <>
-          {secili.masa ? <Tas tur="ana" e="Masasına katıl" bas={async () => { const y = await istek('katil', { id: secili.masa }); if (!y.tamam) return hataSoyle(y.hata); setSecili(null); git('masa'); }} /> : null}
+          {secili.masa ? <Tas tur="ana" e="Masasına katıl" bas={() => katil(secili)} /> : null}
           <Tas e="Arkadaşlıktan çıkar" bas={() => yap('arkadasSil', { ad: secili.ad }, `${secili.ad} listenden çıkarıldı`)} />
           <Tas tehlike e="Engelle" bas={() => yap('engelle', { ad: secili.ad }, `${secili.ad} engellendi`)} />
         </> : null}

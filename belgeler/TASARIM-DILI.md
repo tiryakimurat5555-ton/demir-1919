@@ -63,6 +63,9 @@ Aynı olay her oyunda aynı sesi çıkarır: sıra sende (la, re), topladın, ce
 - Etiketler kısadır; üstteki satırda yazan bilgi düğmede yinelenmez. Kullanım ipucu okunmaz.
 - Elden kart çıkınca odak aynı sıradaki karta kalır.
 - İki parmakla çift dokunma (iPhone) ya da Durum taşı oyunun o anki durumunu okur. İki parmakla Z hareketi geri gider.
+- Rotor eylemleri (Eylemler): iki adım isteyen her iş rotorda tek adımdır. Kartın oynanma yolları, taşın gidebileceği yerler, oyunun düğmeleri, ayarın değerleri,
+  listedeki kaydın işleri. Rotordaki her iş ekranda düğme olarak da bulunur; yalnız rotorda duran iş olmaz (okuma eylemleri dışında). Eylem adı düğmenin adıyla aynıdır.
+- Kartlara en çok altı oyun düğmesi eklenir; fazlası yalnız durum satırındadır. Sıra: önce kartın kendi yolları, sonra oyunun düğmeleri, en son okuma.
 - Süs olan her çizim ekran okuyucudan gizlidir.
 
 ## Dil

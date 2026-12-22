@@ -6,7 +6,7 @@ import { ayarYaz, useAyar } from '../arayuz/ayarlar';
 import { cal } from '../ses/ses';
 import { soyle, sus } from '../ses/anlatici';
 
-export const SURUM = '2.0';
+export const SURUM = '2.1';
 export function OyunAyarlari({ satir }) {
   const Secim = satir ? SecimSatiri : SecimTas;
   const a = useAyar();
