@@ -12,7 +12,7 @@ Oyun motorları, hamle denetimi, bilgisayar rakipler ve gizli bilgi süzgeci (`m
 Gidiş `{no, istek, veri}` · yanıt `{no, tamam:true, veri}` ya da `{no, tamam:false, hata}` · bildirim `{tur, veri}`
 
 Giriş istemeyen istekler: `kayit {ad, parola}`, `giris {ad, parola}`, `surdur {belirtec}`.
-Diğerleri: `cikis ben simge parola hesapSil masalar masam masaKur katil ayril botEkle kaldir baslat hamle sohbet arkadaslar arkadasEkle arkadasSil engelle engelKaldir sikayet davet siralama`.
+Diğerleri: `cikis ben simge parola hesapSil masalar masam masaKur katil ayril botEkle kaldir baslat{doldur,zorluk} ayarDegis{ayar,sure,hiz,acik} masaKaydet kayitlar kayitAc{id} kayitSil{id} hamle sohbet arkadaslar arkadasEkle arkadasSil engelle engelKaldir sikayet davet siralama`.
 Bildirimler: `masa` (oyuncuya özel masa görünümü), `profil`, `lobi`, `arkadas`, `davet`, `cikarildin`, `cikarildin_masa`, `baglanti`.
 
 ## Sunucu kurulurken eklenecekler
@@ -20,3 +20,8 @@ Bildirimler: `masa` (oyuncuya özel masa görünümü), `profil`, `lobi`, `arkad
 - Giriş ve kayıt denemelerine, sohbete hız sınırı.
 - Kopan oyuncu için bekleme süresi (şimdi masada kalır; süre açıksa yerine bilgisayar oynar).
 - Belirteçlere son kullanma tarihi; şikâyetler için yönetim ekranı.
+
+## Kayıtlı masalar ve geri dönme
+- `masaKaydet` yalnız kurana açıktır, hesap başına en çok 20 kayıt. Oyun sürüyorsa masa kapanır, diğerlerine `cikarildin_masa` gider; `kayitAc` oyunu aynen sürdürür ve kaydı siler. Bekleyen masanın kaydı hazır düzen olarak kalır.
+- `kayitlar` özet döner, el ve deste içermez.
+- Yarım oyunda koltuğu `ayrildi` olan oyuncu masayı `masalar` listesinde `yerin: true` ile görür ve `katil` ile yerine döner; o arada yerine bilgisayar oynar.

@@ -91,3 +91,33 @@ test('botlar, süre dolması ve kayıttan dönüş', async () => {
   while (iyi(await s2.i('x', 'masam')).durum === 'oynaniyor') expect(s2.don()).toBe(true);
   expect(iyi(await s2.i('x', 'ben')).istat.domino.o).toBe(1);
 });
+
+test('seçenekler, kaydetme, kaldığı yerden sürdürme ve geri dönme', async () => {
+  const s = kur();
+  for (const [o, ad] of [['a', 'Murat'], ['b', 'Bahar']]) iyi(await s.i(o, 'kayit', { ad, parola: 'gizli12' }));
+  const m = iyi(await s.i('a', 'masaKur', { oyun: 'pisti' }));
+  iyi(await s.i('b', 'katil', { id: m.id }));
+  kotu(await s.i('b', 'ayarDegis', { ayar: { hedef: '0' } }));
+  iyi(await s.i('a', 'ayarDegis', { ayar: { hedef: '0', sacma: 1 }, sure: 60, acik: false }));
+  expect(iyi(await s.i('b', 'masam')).ayar.hedef).toBe('0');
+  expect(iyi(await s.i('b', 'masalar')).length).toBe(0);
+  iyi(await s.i('a', 'baslat'));
+  kotu(await s.i('a', 'ayarDegis', { ayar: { hedef: '51' } }));
+  iyi(await s.i('a', 'ayarDegis', { hiz: 'hizli' }));
+  for (let i = 0; i < 5; i++) { const g = iyi(await s.i('a', 'masam')); const o = g.sira === g.ben ? 'a' : 'b'; const w = iyi(await s.i(o, 'masam')); iyi(await s.i(o, 'hamle', { h: w.g.bolgeler[1].ogeler[0].h })); }
+  const once = JSON.stringify(iyi(await s.i('a', 'masam')).g);
+  kotu(await s.i('b', 'masaKaydet'));
+  expect(iyi(await s.i('a', 'masaKaydet')).suruyor).toBe(true);
+  expect(iyi(await s.i('a', 'masam'))).toBe(null); expect(s.gelen.b.some((x) => x[0] === 'cikarildin_masa')).toBe(true);
+  const [k] = iyi(await s.i('a', 'kayitlar')); expect(k.adlar).toEqual(['Bahar']); expect(JSON.stringify(k)).not.toContain('eller');
+  const y = iyi(await s.i('a', 'kayitAc', { id: k.id }));
+  expect(JSON.stringify(y.g)).toBe(once); expect(y.koltuklar[1].ayrildi).toBe(true); expect(iyi(await s.i('a', 'kayitlar')).length).toBe(0);
+  const l = iyi(await s.i('b', 'masalar')); expect(l[0].yerin).toBe(true);
+  expect(iyi(await s.i('b', 'katil', { id: l[0].id })).koltuklar[1].ayrildi).toBe(false);
+  iyi(await s.i('a', 'ayril')); iyi(await s.i('b', 'ayril'));
+  iyi(await s.i('a', 'masaKur', { oyun: 'king', ayar: { oyun: '4' } })); iyi(await s.i('a', 'botEkle', { zorluk: 2 })); iyi(await s.i('a', 'masaKaydet'));
+  iyi(await s.i('a', 'baslat', { doldur: true, zorluk: 0 })); expect(iyi(await s.i('a', 'masam')).koltuklar.length).toBe(4);
+  iyi(await s.i('a', 'ayril')); const h = iyi(await s.i('a', 'kayitlar'))[0]; expect(h.durum).toBe('bekliyor');
+  const z = iyi(await s.i('a', 'kayitAc', { id: h.id })); expect(z.koltuklar.length).toBe(2); expect(z.ayar.oyun).toBe('4'); expect(iyi(await s.i('a', 'kayitlar')).length).toBe(1);
+  iyi(await s.i('a', 'kayitSil', { id: h.id })); expect(iyi(await s.i('a', 'kayitlar')).length).toBe(0);
+});

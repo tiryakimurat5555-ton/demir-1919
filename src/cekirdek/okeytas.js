@@ -11,7 +11,11 @@ export const tasAdi = (id, ok) => (jokerMi(id, ok) ? `Okey` : id >= 104 ? 'Sahte
 export const tasG = (id, ok) => ({ t: 'okey', r: id >= 104 ? 4 : Math.floor(tipi(id) / 13), d: id >= 104 ? 0 : (tipi(id) % 13) + 1, ok: jokerMi(id, ok) });
 
 // Bir başlangıç tipinden kurulabilecek perler: {tur, tipler:[tip|-1 (joker)], bas, deger}
-function perler(say, joker, i, cb) {
+// kural: {puan(konum 1..14, grup mu), perJoker: per başına en çok joker, ustAs: 13'ten sonra 1 gelir mi}
+export const OKEY_KURAL = { puan: (x) => (x === 14 ? 1 : x), perJoker: 9, ustAs: true };
+export const YUZBIR_KURAL = { ...OKEY_KURAL, ustAs: false };
+function perler(say, jokerler, i, cb, kr) {
+  const joker = Math.min(jokerler, kr.perJoker), tepe = kr.ustAs ? 14 : 13;
   const renk = Math.floor(i / 13), n = (i % 13) + 1;
   // Aynı sayı, farklı renk
   const yuk = [];
@@ -19,39 +23,39 @@ function perler(say, joker, i, cb) {
   for (let m = 0; m < 1 << yuk.length; m++) {
     const s = [i];
     for (let x = 0; x < yuk.length; x++) if (m & (1 << x)) s.push(yuk[x]);
-    for (let j = 0; j <= joker && s.length + j <= 4; j++) if (s.length + j >= 3) cb({ tur: 'grup', sayi: n, tipler: [...s, ...Array(j).fill(-1)], deger: n * (s.length + j) }, s, j);
+    for (let j = 0; j <= joker && s.length + j <= 4; j++) if (s.length + j >= 3) cb({ tur: 'grup', sayi: n, tipler: [...s, ...Array(j).fill(-1)], deger: kr.puan(n, true) * (s.length + j) }, s, j);
   }
   // Aynı renk, ardışık sayı
   const dene = (bas, ilkJ) => {
     const yuru = (x, tipler, gercek, j, deger) => {
       if (tipler.length >= 3) cb({ tur: 'seri', renk, bas, tipler, deger }, gercek, j);
-      if (x > 14) return;
+      if (x > tepe) return;
       const t = x === 14 ? renk * 13 : renk * 13 + x - 1;
-      const v = x === 14 ? 1 : x;
+      const v = kr.puan(x);
       if (say[t] - (t === i ? 1 : 0) > 0 && !(x === 14 && gercek.includes(t))) yuru(x + 1, [...tipler, t], [...gercek, t], j, deger + v);
       if (j < joker) yuru(x + 1, [...tipler, -1], gercek, j + 1, deger + v);
     };
-    let d = n;
-    for (let x = bas; x < n; x++) d += x;
+    let d = kr.puan(n);
+    for (let x = bas; x < n; x++) d += kr.puan(x);
     yuru(n + 1, [...Array(ilkJ).fill(-1), i], [i], ilkJ, d);
   };
   dene(n, 0);
   if (n >= 12) for (let j = 1; j <= joker; j++) dene(n - j, j);
-  if (n === 1) {
+  if (n === 1 && kr.ustAs) {
     // 1'in 13'ten sonra geldiği seri: ... 12 13 1
     const geri = (x, tipler, gercek, j, deger) => {
       if (tipler.length >= 3) cb({ tur: 'seri', renk, bas: x + 1, tipler, deger }, gercek, j);
       if (x < 2) return;
       const t = renk * 13 + x - 1;
-      if (say[t]) geri(x - 1, [t, ...tipler], [t, ...gercek], j, deger + x);
-      if (j < joker) geri(x - 1, [-1, ...tipler], gercek, j + 1, deger + x);
+      if (say[t]) geri(x - 1, [t, ...tipler], [t, ...gercek], j, deger + kr.puan(x));
+      if (j < joker) geri(x - 1, [-1, ...tipler], gercek, j + 1, deger + kr.puan(x));
     };
-    geri(13, [i], [i], 0, 1);
+    geri(13, [i], [i], 0, kr.puan(14));
   }
 }
 
 // En iyi per dizilişi. mod 'adet': en çok taş; 'deger': en yüksek sayı toplamı. sart: mutlaka kullanılacak tip.
-export function enIyiDizilis(tipler, joker, mod = 'adet', sart = -1) {
+export function enIyiDizilis(tipler, joker, mod = 'adet', sart = -1, kr = OKEY_KURAL) {
   const say = Array(52).fill(0);
   tipler.forEach((t) => say[t]++);
   const bellek = new Map();
@@ -71,7 +75,7 @@ export function enIyiDizilis(tipler, joker, mod = 'adet', sart = -1) {
       gercek.forEach((t) => say[t]++);
       const puan = alt + (mod === 'adet' ? p.tipler.length + p.deger / 10000 : p.deger + p.tipler.length / 1000) + (sartli ? 5000 : 0);
       if (puan > en[0]) en = [puan, { p, gercek, kj, sartli }];
-    });
+    }, kr);
     bellek.set(anahtar, en);
     return en;
   };
@@ -90,11 +94,11 @@ export function enIyiDizilis(tipler, joker, mod = 'adet', sart = -1) {
 }
 
 // Eldeki taş kimliklerini perlere dağıtır: {perler:[{...,idler}], kalan:[id]}
-export function elDiz(el, ok, mod = 'adet', sartId = -1) {
+export function elDiz(el, ok, mod = 'adet', sartId = -1, kr = OKEY_KURAL) {
   const jok = el.filter((x) => jokerMi(x, ok));
   const nor = el.filter((x) => !jokerMi(x, ok));
   const sart = sartId >= 0 && !jokerMi(sartId, ok) ? etkin(sartId, ok) : -1;
-  const p = enIyiDizilis(nor.map((x) => etkin(x, ok)), jok.length, mod, sart);
+  const p = enIyiDizilis(nor.map((x) => etkin(x, ok)), jok.length, mod, sart, kr);
   const kalan = [...nor].sort((a, b) => (a === sartId ? -1 : b === sartId ? 1 : 0));
   const j = [...jok];
   const cikti = p.map((x) => ({

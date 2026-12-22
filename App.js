@@ -14,10 +14,10 @@ import { oyunBul } from './src/oyunlar';
 import { cal, sesHazirla } from './src/ses/ses';
 import { soyle } from './src/ses/anlatici';
 import Giris from './src/ekran/Giris';
-import Ana from './src/ekran/Ana';
+import Ana, { Kayitli, Kurulu, YeniMasa } from './src/ekran/Ana';
+import { Arkadaslar, Profil } from './src/ekran/Kisiler';
 import Masa from './src/ekran/Masa';
 import Ayarlar from './src/ekran/Ayarlar';
-import { OyunSayfasi, OyunSec } from './src/ekran/OyunSayfasi';
 
 const istek = (ad, veri) => sunucu().istek(ad, veri);
 const UyanikKal = () => { useKeepAwake(); return null; };
@@ -30,13 +30,12 @@ function Uygulama() {
   const [davet, setDavet] = useState(null);
   const [yigin, setYigin] = useState([{ e: 'ana' }]);
   const [serit, setSerit] = useState(null);
-  const sekme = useRef('oyunlar');
   const zaman = useRef(null);
 
   const bildir = useCallback((m, hata) => {
     setSerit({ m, hata });
     clearTimeout(zaman.current);
-    zaman.current = setTimeout(() => setSerit(null), 4000);
+    zaman.current = setTimeout(() => setSerit(null), hata ? 4500 : 2200);
     soyle(m);
   }, []);
   const hataSoyle = useCallback((m) => { cal('hata'); bildir(m, true); }, []);
@@ -47,8 +46,8 @@ function Uygulama() {
   const masaCek = useCallback(async () => { const y = await istek('masam'); if (y.tamam) setMasa(y.veri); }, []);
   const istekli = useCallback(async (ad, veri) => {
     const y = await istek(ad, veri);
-    if (y.tamam && ['masaKur', 'katil'].includes(ad)) setMasa(y.veri);
-    if (y.tamam && ad === 'ayril') setMasa(null);
+    if (y.tamam && ['masaKur', 'katil', 'kayitAc'].includes(ad)) setMasa(y.veri);
+    if (y.tamam && (ad === 'ayril' || (ad === 'masaKaydet' && y.veri.suruyor))) setMasa(null);
     return y;
   }, []);
 
@@ -84,10 +83,10 @@ function Uygulama() {
 
   const ust = yigin[yigin.length - 1];
   const p = { istek: istekli, git, geri, ana, hataSoyle, bildir, profil, setProfil, masa, tik, ...ust.p };
-  const E = { ana: Ana, oyun: OyunSayfasi, oyunSec: OyunSec, masa: Masa, ayarlar: Ayarlar }[ust.e];
+  const E = { ana: Ana, yeniMasa: YeniMasa, kurulu: Kurulu, kayitli: Kayitli, arkadaslar: Arkadaslar, profil: Profil, masa: Masa, ayarlar: Ayarlar }[ust.e];
   return (
     <>
-      <E key={`${yigin.length}${ust.e}${(ust.p && ust.p.id) || ''}`} {...p} cikildi={() => cikildi('Çıkış yapıldı')} sekme={sekme.current} sekmeSakla={(s) => { sekme.current = s; }} />
+      <E key={`${yigin.length}${ust.e}${(ust.p && ust.p.id) || ''}`} {...p} cikildi={() => cikildi('Çıkış yapıldı')} />
       {ust.e === 'masa' ? <UyanikKal /> : null}
       <Serit s={serit} />
       <Panel acik={!!davet} ad={davet ? `${davet.kimden} seni ${oyunBul(davet.masa.oyun).ad} masasına çağırıyor` : ''} kapat={() => setDavet(null)} kapatAd="Şimdi değil">

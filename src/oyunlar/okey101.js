@@ -1,6 +1,8 @@
-import { etkin, okeyTipi, jokerMi, tasAdi, tipAdi, elDiz, ciftDiz, yakinlik, RENK } from '../cekirdek/okeytas';
+import { etkin, okeyTipi, jokerMi, tasAdi, tipAdi, elDiz as elDizTemel, ciftDiz, yakinlik, RENK, YUZBIR_KURAL } from '../cekirdek/okeytas';
 import { tasOge, siraliEl, DUZEN } from './okey';
 
+const elDiz = (el, ok, mod, sart) => elDizTemel(el, ok, mod, sart, YUZBIR_KURAL);
+const es = (b, k) => (b.ayar.es === 'evet' ? (k + 2) % 4 : -1);
 const topla = (p) => p.reduce((a, x) => a + x.deger, 0);
 const sayisi = (id, ok) => (jokerMi(id, ok) ? 101 : (etkin(id, ok) % 13) + 1);
 const elToplam = (el, ok) => el.reduce((a, x) => a + sayisi(x, ok), 0);
@@ -19,6 +21,8 @@ function elBaslat(b) {
   d.ciftEsik = 5;
   d.asama = 'at';
   d.zorunlu = -1;
+  d.ek = [0, 0, 0, 0];
+  d.elden = false;
   b.yaz(`${d.el}. el. Gösterge ${tipAdi(Math.floor(d.gosterge / 2))}, okey ${tipAdi(d.ok)}. ${b.ad(d.sira)} başlıyor.`, 'taskaristir');
 }
 // Eldeki en değerli açılış. En az bir taş atmak için elde kalmalı.
@@ -39,66 +43,92 @@ function ciftAcilis(el, ok, zorunlu) {
 const uyar = (p, id, ok) => {
   if (p.tur === 'cift') return false;
   const son = p.bas + p.idler.length - 1;
-  if (jokerMi(id, ok)) return p.tur === 'grup' ? p.idler.length < 4 : son < 14 || p.bas > 1;
+  if (jokerMi(id, ok)) return p.tur === 'grup' ? p.idler.length < 4 : son < 13 || p.bas > 1;
   const t = etkin(id, ok), r = Math.floor(t / 13), n = (t % 13) + 1;
   if (p.tur === 'grup') return n === p.sayi && p.idler.length < 4 && !p.idler.some((x) => !jokerMi(x, ok) && Math.floor(etkin(x, ok) / 13) === r);
-  return r === p.renk && ((son < 13 && n === son + 1) || (son === 13 && n === 1) || (p.bas > 1 && n === p.bas - 1));
+  return r === p.renk && ((son < 13 && n === son + 1) || (p.bas > 1 && n === p.bas - 1));
 };
 function isle(p, id, ok) {
   if (p.tur === 'grup') { p.idler.push(id); return; }
   const son = p.bas + p.idler.length - 1;
   const n = (etkin(id, ok) % 13) + 1;
-  if (jokerMi(id, ok) ? son < 14 : (son < 13 && n === son + 1) || (son === 13 && n === 1)) p.idler.push(id); else { p.idler.unshift(id); p.bas--; }
+  if (jokerMi(id, ok) ? son < 13 : son < 13 && n === son + 1) p.idler.push(id); else { p.idler.unshift(id); p.bas--; }
 }
 const perAdi = (p, ok) => (p.tur === 'cift' ? `Çift ${tasAdi(p.idler.find((x) => !jokerMi(x, ok)) ?? p.idler[0], ok)}` : p.tur === 'grup' ? `${p.idler.length} tane ${p.sayi}` : `${RENK[p.renk]} ${p.bas}'den ${p.bas + p.idler.length - 1 === 14 ? '1' : p.bas + p.idler.length - 1}'e`.replace(/(\d+)'den (\d+)'e/, '$1 ile $2 arası'));
 function alinir(d, k, b) {
   const s = d.atilan[b.sonraki(k, -1)];
   if (!s.length) return false;
   const c = s[s.length - 1];
+  if (jokerMi(c, d.ok)) return false;
   if (d.acti[k]) {
     if (d.masa.some((p) => uyar(p, c, d.ok))) return true;
     if (d.acti[k] === 'cift') return ciftAcilis([...d.eller[k], c], d.ok, c).length > 0;
     return acilis([...d.eller[k], c], d.ok, c).perler.length > 0;
   }
-  return acilis([...d.eller[k], c], d.ok, c).deger >= d.esik || ciftAcilis([...d.eller[k], c], d.ok, c).length >= d.ciftEsik;
+  const a = acilis([...d.eller[k], c], d.ok, c);
+  return a.deger >= d.esik || ciftAcilis([...d.eller[k], c], d.ok, c).length >= d.ciftEsik;
 }
+const eksi = (x) => (x < 0 ? 'eksi ' + -x : `${x}`);
+// k biten koltuk; taş biterse k = -1. Bitiş türü ve son taş cezaları katlar.
 function elBitir(b, k, okeyle) {
-  const d = b.d;
-  const kat = okeyle ? 2 : 1;
-  const c = d.eller.map((el, i) => {
-    if (i === k) return -101 * kat;
-    if (!d.acti[i]) return 202 * kat;
-    return elToplam(el, d.ok) * kat * (d.acti[i] === 'cift' ? 2 : 1);
-  });
+  const d = b.d, ok = d.ok;
+  let c;
+  if (k < 0) {
+    c = d.eller.map((el) => el.filter((x) => jokerMi(x, ok)).length * 101);
+    b.yaz('Kimse bitiremedi. Yalnız elde kalan okeyler ceza yazılır, aynı oyuncu yeniden dağıtır.');
+  } else {
+    const cift = d.acti[k] === 'cift';
+    const kat = (cift ? 2 : 1) * (okeyle ? 2 : 1);
+    c = d.eller.map((el, i) => {
+      if (i === k) return -101 * (d.elden ? (okeyle ? 4 : 2) : kat);
+      if (i === es(b, k)) return 0;
+      if (d.elden) return okeyle ? 808 : 404;
+      if (!d.acti[i]) return kat > 1 ? 404 : 202;
+      return elToplam(el, ok) * kat * (d.acti[i] === 'cift' ? 2 : 1);
+    });
+  }
+  c = c.map((x, i) => x + d.ek[i]);
   d.puan = d.puan.map((p, i) => p + c[i]);
-  b.yaz('El bitti. ' + c.map((x, i) => `${b.ad(i)} ${x < 0 ? 'eksi ' + -x : x}, toplam ${d.puan[i] < 0 ? 'eksi ' + -d.puan[i] : d.puan[i]}`).join('. ') + '.', 'elbitti');
-  if (d.el >= +b.ayar.eller) return b.bitir(d.puan, { buyukIyi: false, birim: 'ceza puanı' });
-  d.el++;
-  d.dagitan = b.sonraki(d.dagitan);
+  b.yaz('El bitti. ' + c.map((x, i) => `${b.ad(i)} ${eksi(x)}` + (d.ek[i] ? `, ${d.ek[i]} taş cezası dahil` : '') + `, toplam ${eksi(d.puan[i])}`).join('. ') + '.', 'elbitti');
+  if (d.el >= +b.ayar.eller) {
+    const t = d.puan.map((p, i) => (es(b, i) >= 0 ? p + d.puan[es(b, i)] : p));
+    if (es(b, 0) >= 0) b.yaz(`Eşlerin toplamı: ${b.ad(0)} ve ${b.ad(2)} ${eksi(t[0])}, ${b.ad(1)} ve ${b.ad(3)} ${eksi(t[1])}.`);
+    return b.bitir(t, { buyukIyi: false, birim: 'ceza puanı', takim: es(b, 0) >= 0 });
+  }
+  if (k >= 0 || ++d.bos >= 3) { d.el++; d.bos = 0; d.dagitan = b.sonraki(d.dagitan); }
   elBaslat(b);
 }
 export default {
   id: 'okey101', ad: '101 Okey', tur: 'tas', enAz: 4, enCok: 4, sure: '25 dakika',
   ozet: 'En az 101 ile elini aç, taşlarını işle, cezasız bitir.',
   kurallar: [
-    'Başlayan 22, diğerleri 21 taş alır. Göstergenin bir büyüğü okeydir ve her taşın yerine geçer.',
-    'Perlerinin sayı toplamı en az 101 olunca elini açabilirsin. Beş çiftle de açılır. Katlamalı oyunda her açılış öncekinden yüksek olmalıdır.',
-    'Açtıktan sonra yeni perler koyabilir, masadaki perlere taş işleyebilirsin.',
-    'Solundaki oyuncunun attığı taşı ancak o turda kullanabileceksen alırsın: onunla elini açar, per kurar ya da işlersin.',
-    'Son taşını atarak biten eksi 101 yazar. Elini açanlar kalan taşlarının toplamını, açamayanlar 202 ceza yazar. Okey atarak bitilirse hepsi ikiye katlanır. Çiftle açanın kalan taşları iki kat sayılır, elde kalan okey 101’dir.',
-    'Eller bitince en düşük ceza puanı olan kazanır.',
+    'Başlayan 22, diğerleri 21 taş alır. Göstergenin bir büyüğü okeydir ve her taşın yerine geçer. Sahte okey, okey olan taşın kendi değerini taşır.',
+    'Per, aynı renkten en az üç ardışık sayı ya da aynı sayının üç dört ayrı rengidir. 1 yalnız başta kullanılır; 12, 13, 1 olmaz.',
+    'Perlerinin sayı toplamı en az 101 olunca elini açabilirsin. En az beş çiftle de açılır. Per ve çift aynı elde karışmaz. Katlamalı oyunda her açılış öncekinden yüksek olmalıdır.',
+    'Açtıktan sonra yeni per koyabilir, masadaki bütün perlere taş işleyebilirsin. Çiftle açan yeni çift koyar ve başkalarının perlerine işler. Masaya konan okey geri alınmaz.',
+    'Solundaki oyuncunun attığı taşı ancak o turda kullanabileceksen alırsın.',
+    'Her tur bir taş atarak biter; son taş da atılır.',
+    'İşlek taş, yani masadaki bir pere uyan taş atmak 101 cezadır. Okey atmak da 101 cezadır. İkisi de bitirirken atılırsa ceza yazılmaz.',
+    'Perle biten eksi 101 yazar. Elini açanlar kalan taşlarının toplamını, çiftle açanlar iki katını, açamayanlar 202 yazar. Elde kalan okey 101 sayılır.',
+    'Çiftle ya da okey atarak bitilirse her şey ikiye katlanır, açamayanlar 404 yazar; ikisi birden olursa açanların cezası dörde katlanır.',
+    'Kimse açmamışken bütün taşlarını tek seferde açıp biten eksi 202, diğerleri 404 yazar; okey atarak olursa eksi 404 ve 808.',
+    'Taşlar biterse kimseye taş cezası yazılmaz, yalnız elde kalan her okey 101 ceza olur ve aynı oyuncu yeniden dağıtır.',
+    'Eşli oyunda karşılıklı oturanlar ortaktır: eşi biten ceza yazmaz, sonda eşlerin puanları toplanır. En düşük toplam kazanır.',
   ],
   ayarlar: [
-    { id: 'eller', ad: 'El sayısı', v: '3', secenekler: [['1', '1 el'], ['3', '3 el'], ['5', '5 el'], ['9', '9 el']] },
+    { id: 'eller', ad: 'El sayısı', v: '3', secenekler: [['1', '1 el'], ['3', '3 el'], ['5', '5 el'], ['9', '9 el'], ['11', '11 el']] },
+    { id: 'es', ad: 'Oyun türü', v: 'hayir', secenekler: [['hayir', 'Tek'], ['evet', 'Eşli']] },
     { id: 'kat', ad: 'Açılış', v: 'duz', secenekler: [['duz', 'Katlamasız'], ['kat', 'Katlamalı']] },
+    { id: 'islek', ad: 'İşlek taş cezası', v: 'evet', secenekler: [['evet', 'Var'], ['hayir', 'Yok']] },
   ],
-  kur(b) { Object.assign(b.d, { el: 1, puan: [0, 0, 0, 0], dagitan: b.tam(4), duzen: ['per', 'per', 'per', 'per'] }); elBaslat(b); },
+  kur(b) { Object.assign(b.d, { el: 1, puan: [0, 0, 0, 0], dagitan: b.tam(4), bos: 0, duzen: ['per', 'per', 'per', 'per'] }); elBaslat(b); },
   serbest(b, k, h) { if (h.k === 'duzen' && DUZEN.some((x) => x[0] === h.v)) { b.d.duzen[k] = h.v; return true; } return false; },
   hamleler(d, k, b) {
     if (d.asama === 'cek') return [...(d.yigin.length ? [{ k: 'cek' }] : []), ...(alinir(d, k, b) ? [{ k: 'yerden' }] : [])];
     const l = [], el = d.eller[k], ok = d.ok;
     if (!d.acti[k]) {
-      if (acilis(el, ok, d.zorunlu).deger >= d.esik) l.push({ k: 'ac' });
+      const a = acilis(el, ok, d.zorunlu);
+      if (a.deger >= d.esik || (a.perler.length && el.length === 22 && a.perler.reduce((t, p) => t + p.idler.length, 0) === 21)) l.push({ k: 'ac' });
       if (ciftAcilis(el, ok, d.zorunlu).length >= d.ciftEsik) l.push({ k: 'cift' });
     } else if (el.length > 1) {
       if (d.acti[k] === 'seri' && acilis(el, ok, -1).perler.length) l.push({ k: 'ac' });
@@ -118,7 +148,9 @@ export default {
       let a = acilis(d.eller[k], ok, d.zorunlu);
       if (!a.perler.length) a = acilis(d.eller[k], ok, -1);
       const ilk = !d.acti[k];
+      const once = d.eller[k].length, kimseYok = !d.masa.length;
       a.perler.forEach((p) => { d.masa.push({ tur: p.tur, bas: p.bas, renk: p.renk, sayi: p.sayi, idler: p.idler, k }); kullan(p.idler); });
+      if (ilk && kimseYok && once === 22 && d.eller[k].length === 1) d.elden = true;
       const m = a.perler.map((p) => perAdi(p, ok)).join(', ');
       if (ilk) { d.acti[k] = 'seri'; if (b.ayar.kat === 'kat') d.esik = a.deger + 1; b.yap(k, `${m} perleriyle, ${a.deger} ile elini açtı`, 'pisti', `${m}. Elini ${a.deger} ile açtın`); } else b.yap(k, `yeni per koydu: ${m} açtı`, 'topla', `Yeni per koydun: ${m}`);
       return;
@@ -137,6 +169,10 @@ export default {
     d.eller[k].splice(d.eller[k].indexOf(h.c), 1);
     d.atilan[k].push(h.c);
     b.yap(k, `${tasAdi(h.c, ok)} attı`, 'tas');
+    if (d.eller[k].length) {
+      if (jokerMi(h.c, ok)) { d.ek[k] += 101; b.yap(k, 'okey attığı için 101 ceza yedi', 'ceza', 'Okey attın, 101 ceza yedin'); } else if (b.ayar.islek === 'evet' && d.masa.some((p) => uyar(p, h.c, ok))) { d.ek[k] += 101; b.yap(k, 'işlek taş attığı için 101 ceza yedi', 'ceza', 'Attığın taş işlekti, 101 ceza yedin'); }
+      d.elden = false;
+    }
     if (!d.eller[k].length) { b.yap(k, jokerMi(h.c, ok) ? 'okey atarak bitti' : 'taşlarını bitirdi', 'tekkart', jokerMi(h.c, ok) ? 'Okey atarak bitirdin' : undefined); return elBitir(b, k, jokerMi(h.c, ok)); }
     d.sira = b.sonraki(k);
     d.asama = 'cek';
@@ -152,10 +188,12 @@ export default {
     if (is.length) return is.find((h) => h.c === d.zorunlu) || is[0];
     if (!bul('at')) return l[0];
     const el = d.eller[k];
-    if (d.acti[k]) { const a = el.filter((x) => !jokerMi(x, ok)); return { k: 'at', c: a.length ? a.reduce((x, y) => (sayisi(y, ok) > sayisi(x, ok) ? y : x)) : el[0] }; }
+    const islek = (x) => b.ayar.islek === 'evet' && z > 0 && d.masa.some((p) => uyar(p, x, ok));
+    if (d.acti[k]) { const t = el.filter((x) => !jokerMi(x, ok)), a = t.some((x) => !islek(x)) ? t.filter((x) => !islek(x)) : t; return { k: 'at', c: a.length ? a.reduce((x, y) => (sayisi(y, ok) > sayisi(x, ok) ? y : x)) : el[0] }; }
     const cf = ciftDiz(el, ok);
-    const kalan = (cf.ciftler.length >= 5 ? cf.kalan : elDiz(el, ok, 'deger').kalan).filter((x) => !jokerMi(x, ok));
-    if (!kalan.length) return { k: 'at', c: el.filter((x) => !jokerMi(x, ok)).reduce((x, y) => (sayisi(y, ok) < sayisi(x, ok) ? y : x)) };
+    let kalan = (cf.ciftler.length >= 5 ? cf.kalan : elDiz(el, ok, 'deger').kalan).filter((x) => !jokerMi(x, ok));
+    if (kalan.some((x) => !islek(x))) kalan = kalan.filter((x) => !islek(x));
+    if (!kalan.length) return { k: 'at', c: (el.some((x) => !jokerMi(x, ok) && !islek(x)) ? el.filter((x) => !jokerMi(x, ok) && !islek(x)) : el.filter((x) => !jokerMi(x, ok))).reduce((x, y) => (sayisi(y, ok) < sayisi(x, ok) ? y : x)) };
     const y = yakinlik(kalan, ok).map((p, i) => p + sayisi(kalan[i], ok) * (z > 0 ? 0.12 : 0) + (z === 0 ? b.r() * 4 : 0));
     return { k: 'at', c: kalan[y.indexOf(Math.min(...y))] };
   },
@@ -167,7 +205,7 @@ export default {
     const oge = (c, ek = {}) => {
       const s = hm.filter((h) => h.c === c && h.k === 'isle').map((h) => ({ e: `${perAdi(d.masa[h.p], ok)} perine işle`, h }));
       const a = hm.find((h) => h.c === c && h.k === 'at');
-      if (!s.length) return tasOge(c, ok, a, { ...ek, pasif: at && !a });
+      if (!s.length) return tasOge(c, ok, a, { ...ek, pasif: at && !a, not: a && el.length > 1 && jokerMi(c, ok) ? 'atarsan 101 ceza' : a && !d.acti[k] && b.ayar.islek === 'evet' && d.masa.some((p) => uyar(p, c, ok)) ? 'işlek, atarsan 101 ceza' : undefined });
       if (a) s.push({ e: 'Taşı at', h: a });
       return tasOge(c, ok, undefined, { ...ek, secenek: s, soru: tasAdi(c, ok), not: 'işlenebilir' });
     };
@@ -188,7 +226,7 @@ export default {
     }
     return {
       durum: benim ? (at ? (d.zorunlu >= 0 && !hm.some((h) => h.k === 'at') ? `Önce yerden aldığın ${tasAdi(d.zorunlu, ok)} taşını kullan` : 'Bir taş at') : 'Taş al') : d.acti[k] ? 'Elin açık' : `Perlerin toplam ${topla(z.perler)}, ${cf.length} çiftin var`,
-      oyuncular: d.puan.map((p, i) => `${p < 0 ? 'eksi ' + -p : p} ceza, ${d.eller[i].length} taş` + (d.acti[i] ? (d.acti[i] === 'cift' ? ', çiftle açtı' : ', eli açık') : '')),
+      oyuncular: d.puan.map((p, i) => `${p < 0 ? 'eksi ' + -p : p} ceza, ${d.eller[i].length} taş` + (d.acti[i] ? (d.acti[i] === 'cift' ? ', çiftle açtı' : ', eli açık') : '') + (d.ek[i] ? `, bu el ${d.ek[i]} taş cezası` : '')),
       bolgeler: [
         { ad: 'Masa', tur: 'sira', masa: true, ogeler: [
           tasOge(d.gosterge, ok, undefined, { e: `Gösterge ${tipAdi(Math.floor(d.gosterge / 2))}`, alt: 'Gösterge' }),

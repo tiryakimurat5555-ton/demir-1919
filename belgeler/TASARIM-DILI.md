@@ -36,11 +36,15 @@ Tek yazı ailesi: Atkinson Hyperlegible Next. Braille Institute'un az görenler 
 
 ## Ekran düzeni
 Üstte geri taşı ve başlık, ortada içerik, altta ekranın eylemleri. Oyun ekranı hep aynı sıradadır:
-durum şeridi → oyuncular → masa → elin → eylemler. 24 oyunun hepsi bu sırayı ve aynı bileşenleri kullanır.
+durum şeridi → oyuncular → masa → elin → eylemler. 37 oyunun hepsi bu sırayı ve aynı bileşenleri kullanır.
 
 ## Derli toplu ekran
 - Her ekran olabildiğince tek bakışta görülür; kaydırma son çaredir. Uzun metin, uzun liste ve az kullanılan işler panelde ya da kapalı bölümde durur.
-- Oyunlar sekmesi dört öbektir: Kart, Taş, Zar, Tahta ve zekâ. Bir öbekte en çok dokuz oyun bulunur, son öbek hatırlanır.
+- Ana ekran sekmesiz bir menüdür: Yeni masa kur, Kurulu masalar, Kayıtlı masalar, Arkadaşlar, Ayarlar, en altta profil. Açık masa varsa en üstte "… masana dön".
+- Oyuna dokunmak masayı kurar; ara sayfa yoktur. Seçenekler masanın sağ üstündeki Seçenekler düğmesindedir ve oyun başına hatırlanır.
+- Yeni masa ekranı beş öbektir: İskambil, Özel kartlar, Taş, Zar, Tahta ve zekâ. Son öbek hatırlanır.
+- Üst üste sıralar (Altıncı Alır, trenler, şehirler) `siralar` bölgesidir: her sıra ekran okuyucuda tek öğe, "ad, içerik, sayı" biçiminde okunur.
+- Üstteki bildirim 2 saniyede kalkar, düğmeleri örtmesin.
 - Ayar tek satırdır: solda adı, sağda değeri; basınca seçenekler açılır.
 - Boş bölge gösterilmez (`gizleBos`). Oyun bitince yalnız sonuç kalır, masanın son hali istenirse açılır.
 - Ekran okuyucu açıkken önce yapılabilecek hamleler gelir; tahtanın kareleri "Tahta üzerinde gez" ile açılır. Kapalıyken tahta öndedir, hamle listesi yalnız taş seçilince çıkar.
@@ -55,7 +59,7 @@ Aynı olay her oyunda aynı sesi çıkarır: sıra sende (la, re), topladın, ce
 
 ## Anlatım (ekran okuyucu)
 - Olaylar kısa cümleyle söylenir; oyuncunun kendisi için "attın", başkası için "Defne attı".
-- Etikette önce durum gelir: "Seçili, Kupa 5", "Oynanmaz, Karo 9". Sekmeler: "Oyunlar, seçili, sekme 1 / 4".
+- Etikette önce durum gelir: "Seçili, Kupa 5", "Oynanmaz, Karo 9". Öbekler: "Seçili, İskambil, 13 oyun".
 - Etiketler kısadır; üstteki satırda yazan bilgi düğmede yinelenmez. Kullanım ipucu okunmaz.
 - Elden kart çıkınca odak aynı sıradaki karta kalır.
 - İki parmakla çift dokunma (iPhone) ya da Durum taşı oyunun o anki durumunu okur. İki parmakla Z hareketi geri gider.

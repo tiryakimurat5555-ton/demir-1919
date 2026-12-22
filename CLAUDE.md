@@ -18,17 +18,17 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 ## Kurallar
 - Yeni ekran, oyun ya da ses eklemeden önce belgeler/TASARIM-DILI.md okunur; renk ve ölçü yalnız src/arayuz/tema.js'ten alınır,
   ekranlar yalnız src/arayuz/bilesen.js bileşenleriyle kurulur.
-- Etikette önce durum ("Seçili, …", "Oynanmaz, …"); sekme "Oyunlar, seçili, sekme 1 / 4". Kısa etiket, kullanım ipucu yok.
+- Etikette önce durum ("Seçili, …", "Oynanmaz, …"). Kısa etiket, kullanım ipucu yok.
 - Marka adı kullanma (Uno, Monopoly, Yahtzee, Mille Bornes): kendi adlarımız Renk Kapışması, Emlak Turu, Beş Zar, Bin Kilometre.
 
 ## Yapı
 - src/cekirdek/masa.js: oyun modülü sözleşmesi (dosya başında), olaylar (b.yap → "Defne attı" / "attın"), hamle denetimi, kişiye özel görünüm.
-- src/oyunlar/*.js: 24 oyun; her biri kur, hamleler, dogrula?, serbest?, oyna, bot(0 kolay 1 orta 2 zor), gorunum. index.js listeler.
+- src/oyunlar/*.js: 37 oyun; her biri kur, hamleler, dogrula?, serbest?, oyna, bot(0 kolay 1 orta 2 zor), gorunum. index.js listeler.
   gorunum → {durum, oyuncular[], bolgeler[], eylemler[], bilgi, duzen}. Bölge türleri src/arayuz/bolgeler.js'te:
-  sira (coklu, grup, istaka, masa, el), liste, tahta (gidis: kaynak → hedef), tavla, dort, zincir, perler, tombala, yol, kizma, emlak, kelime, harfler, soru.
+  sira (coklu, grup, istaka, masa, el, kolon, buyuk, tekOge), siralar (satirlar), tahta dogrudan (tek adımlık hamle listesi), liste, tahta (gidis: kaynak → hedef), tavla, dort, zincir, perler, tombala, yol, kizma, emlak, kelime, harfler, soru.
 - src/cekirdek/sunucu.js: SunucuCekirdegi (hesap, lobi, masa, sohbet, arkadaş, engel, şikâyet, davet, seviye). Telefonda src/sunucu/yerel.js
   sarar; internet için src/sunucu/uzak.js + ayar.js SUNUCU_ADRESI. Ayrıntı belgeler/PROTOKOL.md.
-- src/ekran: Giris, Ana (4 sekme), OyunSayfasi, Masa (Bekleme, Oynanis, Sohbet), Ayarlar. App.js: ekran yığını, bildirimler.
+- src/ekran: Giris, Ana (ana menü; YeniMasa, Kurulu, Kayitli), Kisiler (Arkadaslar, Profil), OyunSayfasi (Kurallar, Secenekler), Masa (Bekleme, Oynanis, Sohbet), Ayarlar. App.js: ekran yığını, bildirimler.
 - src/ses/ses.js: efektler (iPhone düzeltmeleri: sessiz döngü, keepAudioSessionActive, seekTo bekleme; yalnız iOS). src/ses/anlatici.js:
   VoiceOver duyurusu (kuyruklu) ya da expo-speech. Sesler araclar/sesler.py ile kodla üretilir. Simge araclar/simge.py.
 - Çizimler src/arayuz/gorsel.js (SVG). Yeni oyuna CIZ[id] eklenir, sağ altta braille baş harf kendiliğinden gelir.
@@ -36,7 +36,9 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 
 - src/ses/anlatici.js useOkuyucu(): ekran okuyucuya göre düzen (web'de hep açık sayılır; testte window.__okuyucu=true/false). bilesen.js SecimSatiri tek satır ayar.
   Oyun öbekleri src/oyunlar/index.js OBEKLER. Eylemde `menude: true` → Menü'de durur.
-- 1.1 (22 Aralık, Murat: "Oyunları derli toplu hale getir"): öbekler, kısa oyun sayfası, tek ekrana sığan oyunlar.
+- 1.1 (22 Aralık, Murat: "Oyunları derli toplu hale getir"): öbekler, tek ekrana sığan oyunlar.
+- 2.0 (22 Aralık, Murat: görme engellilerin en sevdiği oyunları araştır, tam kurallarıyla ekle; ana ekran menü olsun; oyuna dokununca masa kurulsun, sağ üstte Seçenekler):
+  13 yeni oyun (kaynak: Playroom ve PlayAural oyun listeleri), 101 Okey tam kural (pagat.com), kayıtlı masalar. Kendi adlarımız: Altıncı Alır, Barut Fıçısı, Şehir Kurucuları.
 
 ## Yayın
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,

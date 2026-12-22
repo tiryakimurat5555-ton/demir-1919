@@ -1,13 +1,14 @@
 import React, { useState } from 'react';
 import { Platform, View } from 'react-native';
 import { ARA, useTema } from '../arayuz/tema';
-import { Bolum, Girdi, Panel, Sayfa, Secim, Tas, Yazi } from '../arayuz/bilesen';
+import { Bolum, Girdi, Panel, Sayfa, Secim as SecimTas, SecimSatiri, Tas, Yazi } from '../arayuz/bilesen';
 import { ayarYaz, useAyar } from '../arayuz/ayarlar';
 import { cal } from '../ses/ses';
 import { soyle, sus } from '../ses/anlatici';
 
-export const SURUM = '1.1';
-export function OyunAyarlari() {
+export const SURUM = '2.0';
+export function OyunAyarlari({ satir }) {
+  const Secim = satir ? SecimSatiri : SecimTas;
   const a = useAyar();
   return (
     <>
@@ -15,8 +16,6 @@ export function OyunAyarlari() {
       <Secim ad="Titreşim" v={a.titresim} secenekler={[[true, 'Açık'], [false, 'Kapalı']]} sec={(titresim) => ayarYaz({ titresim })} />
       <Secim ad="Anlatım" v={a.anlatim} secenekler={[['oto', Platform.OS === 'ios' ? 'VoiceOver ile' : 'TalkBack ile'], ['kendi', 'Uygulamanın sesi'], ['kapali', 'Kapalı']]} sec={(anlatim) => { sus(); ayarYaz({ anlatim }); setTimeout(() => soyle('Oyun olayları böyle okunacak'), 400); }} />
       {a.anlatim === 'kendi' ? <Secim ad="Konuşma hızı" v={a.konusma} secenekler={[[0.8, 'Yavaş'], [1, 'Normal'], [1.25, 'Hızlı'], [1.6, 'Çok hızlı']]} sec={(konusma) => { ayarYaz({ konusma }); soyle('Konuşma hızı böyle olacak', { kes: true }); }} /> : null}
-      <Secim ad="Bilgisayarın oynama hızı" v={a.hiz} secenekler={[['yavas', 'Yavaş'], ['normal', 'Normal'], ['hizli', 'Hızlı']]} sec={(hiz) => ayarYaz({ hiz })} />
-      <Yazi boy="kucuk" stil={{ marginTop: 6 }}>Oynama hızı, yeni kurulan masalarda geçerli olur.</Yazi>
       <Secim ad="Yazı boyu" v={a.yazi} secenekler={[[1, 'Normal'], [1.18, 'Büyük'], [1.36, 'Çok büyük']]} sec={(yazi) => ayarYaz({ yazi })} />
       <Secim ad="Görünüm" v={a.tema} secenekler={[['murdum', 'Mürdüm'], ['karsit', 'Yüksek karşıtlık']]} sec={(tema) => ayarYaz({ tema })} />
     </>
@@ -34,7 +33,7 @@ export default function Ayarlar({ geri, istek, cikildi, hataSoyle, bildir }) {
   const sorun = (h) => { setHata(h); cal('hata'); soyle(h); };
   return (
     <Sayfa ad="Ayarlar" geri={geri}>
-      <OyunAyarlari />
+      <OyunAyarlari satir />
       <Bolum ad="Hesap"><View style={{ gap: ARA.s }}>
         <Tas e="Parolanı değiştir" bas={() => ac('parola')} />
         <Tas e="Çıkış yap" bas={() => ac('cikis')} />

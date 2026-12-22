@@ -1,54 +1,43 @@
+// Kurallar ve masanın seçenekleri
 import React, { useState } from 'react';
 import { View } from 'react-native';
 import { ARA, useTema } from '../arayuz/tema';
-import { Bolum, Panel, Satir, Sayfa, SecimSatiri, Tas, Yazi } from '../arayuz/bilesen';
-import { OyunSimge } from '../arayuz/gorsel';
-import { OBEKLER, obekOyunlari, oyunBul } from '../oyunlar';
+import { Bolum, Panel, Sayfa, SecimSatiri, Satir, Tas, Yazi } from '../arayuz/bilesen';
+import { oyunBul } from '../oyunlar';
 import { ayarYaz, useAyar } from '../arayuz/ayarlar';
 
 export const ZORLUK = [[0, 'Kolay'], [1, 'Orta'], [2, 'Zor']];
+const HIZ = [['yavas', 'Yavaş'], ['normal', 'Normal'], ['hizli', 'Hızlı']];
+const SURE = [[0, 'Süresiz'], [30, '30 saniye'], [60, '1 dakika'], [120, '2 dakika']];
 export const kisi = (o) => (o.enAz === o.enCok ? `${o.enAz} kişi` : `${o.enAz} ile ${o.enCok} kişi`);
-export const Kurallar = ({ o }) => o.kurallar.map((k, i) => <Yazi key={i} stil={{ marginBottom: ARA.m }}>{k}</Yazi>);
+export const Kurallar = ({ o }) => <>{<Yazi agirlik="kalin" stil={{ marginBottom: ARA.m }}>{`${o.ozet} ${kisi(o)}, yaklaşık ${o.sure}.`}</Yazi>}{o.kurallar.map((k, i) => <Yazi key={i} stil={{ marginBottom: ARA.m }}>{k}</Yazi>)}</>;
+export const ayarMetni = (o, ayar) => (o.ayarlar || []).map((s) => `${s.ad}: ${(s.secenekler.find((x) => x[0] === ayar[s.id]) || [])[1]}`).join('. ');
 
-// Oyun tanıtımı ve hızlı başlatma
-export function OyunSayfasi({ id, geri, git, istek, hataSoyle, masa }) {
+export function Secenekler({ masa, istek, kapat, hataSoyle, bildir, ana }) {
   const { r } = useTema();
-  const o = oyunBul(id);
+  const o = oyunBul(masa.oyun);
   const a = useAyar();
-  const sayilar = o.sayilar || Array.from({ length: o.enCok - o.enAz + 1 }, (_, i) => o.enAz + i);
-  const [n, setN] = useState(sayilar.includes(2) ? 2 : sayilar.includes(4) ? 4 : sayilar[0]);
-  const [ayar, setAyar] = useState(() => Object.fromEntries((o.ayarlar || []).map((s) => [s.id, s.v])));
-  const [mesgul, setMesgul] = useState(false);
   const [kural, setKural] = useState(false);
-  const kur = async (hizli) => {
-    if (mesgul) return;
-    setMesgul(true);
-    const y = await istek('masaKur', { oyun: id, ayar, hiz: a.hiz, ...(hizli ? { bot: n - 1, zorluk: a.zorluk, acik: false } : { acik: true }) });
-    setMesgul(false);
-    if (!y.tamam) return hataSoyle(y.hata);
-    ayarYaz({ sonOyunlar: [id, ...a.sonOyunlar.filter((x) => x !== id)].slice(0, 6) });
-    git('masa');
-  };
+  const suruyor = masa.durum === 'oynaniyor';
+  const kurallar = masa.kurucu && !suruyor;
+  const yolla = async (v) => { const y = await istek('ayarDegis', v); if (!y.tamam) hataSoyle(y.hata); };
+  const oyunAyar = (id, v) => { yolla({ ayar: { [id]: v } }); ayarYaz({ oyunAyar: { ...a.oyunAyar, [o.id]: { ...masa.ayar, [id]: v } } }); };
+  const satir = (ad, v, sec, degistir, acik) => (acik ? <SecimSatiri key={ad} ad={ad} v={v} secenekler={sec} sec={degistir} /> : <Satir key={ad} e={ad} yan deger={(sec.find((x) => x[0] === v) || [])[1]} />);
   return (
-    <Sayfa ad={o.ad} geri={geri} alt={masa ? <Tas tur="ana" e={`${oyunBul(masa.oyun).ad} masana dön`} bas={() => git('masa')} /> : <>
-      <Tas tur="ana" e={n === 1 ? 'Tek başına başla' : 'Bilgisayara karşı başla'} pasif={mesgul} bas={() => kur(true)} />
-      <Tas e="Masa kur, oyuncu bekle" pasif={mesgul} bas={() => kur(false)} />
-    </>}>
-      <View style={{ flexDirection: 'row', gap: ARA.l, alignItems: 'center' }}>
-        <OyunSimge o={o} boy={96} />
-        <View accessible style={{ flex: 1 }}><Yazi agirlik="kalin">{o.ozet}</Yazi><Yazi renk={r.soluk} stil={{ marginTop: 4 }}>{`${kisi(o)}, yaklaşık ${o.sure}`}</Yazi></View>
+    <Sayfa ad={`${o.ad} seçenekleri`} geri={kapat} geriAd="Masaya dön">
+      {!masa.kurucu ? <Yazi renk={r.soluk}>{`Seçenekleri masayı kuran ${masa.kuran} değiştirebilir.`}</Yazi> : suruyor && (o.ayarlar || []).length ? <Yazi renk={r.soluk}>Oyunun kuralları oyun bitince değiştirilebilir.</Yazi> : null}
+      {(o.ayarlar || []).length ? <Bolum ad="Oyun" stil={{ marginTop: ARA.s }}>{o.ayarlar.map((s) => satir(s.ad, masa.ayar[s.id], s.secenekler, (v) => oyunAyar(s.id, v), kurallar))}</Bolum> : null}
+      <Bolum ad="Masa">
+        {satir('Kimler oturabilir', masa.acik, [[true, 'Herkes'], [false, 'Yalnız numarayı bilenler']], (v) => yolla({ acik: v }), kurallar)}
+        {satir('Sıra süresi', masa.sure, SURE, (v) => yolla({ sure: v }), masa.kurucu)}
+        {satir('Bilgisayarın hızı', masa.hiz, HIZ, (v) => { yolla({ hiz: v }); ayarYaz({ hiz: v }); }, masa.kurucu)}
+        {!suruyor ? satir('Eklenecek bilgisayarın gücü', a.zorluk, ZORLUK, (v) => ayarYaz({ zorluk: v }), masa.kurucu) : null}
+      </Bolum>
+      <View style={{ gap: ARA.s, marginTop: ARA.l }}>
+        <Tas e="Kuralları oku" bas={() => setKural(true)} />
+        {masa.kurucu && masa.durum !== 'bitti' ? <Tas e={suruyor ? 'Masayı kaydet ve çık' : 'Masayı kaydet'} bas={async () => { const y = await istek('masaKaydet'); if (!y.tamam) return hataSoyle(y.hata); bildir('Masa kaydedildi'); if (y.veri.suruyor) ana(); }} /> : null}
       </View>
-      <View style={{ marginTop: ARA.l }}>
-      {sayilar.length > 1 ? <SecimSatiri ad="Kişi sayısı" v={n} secenekler={sayilar.map((x) => [x, x === 1 ? 'Tek başına' : `${x} kişi`])} sec={setN} /> : null}
-      {n > 1 ? <SecimSatiri ad="Bilgisayarın gücü" v={a.zorluk} secenekler={ZORLUK} sec={(zorluk) => ayarYaz({ zorluk })} /> : null}
-      {(o.ayarlar || []).map((s) => <SecimSatiri key={s.id} ad={s.ad} v={ayar[s.id]} secenekler={s.secenekler} sec={(v) => setAyar({ ...ayar, [s.id]: v })} />)}
-      </View>
-      <Tas stil={{ marginTop: ARA.l }} e="Nasıl oynanır" bas={() => setKural(true)} />
-      <Panel acik={kural} ad={`${o.ad} nasıl oynanır`} kapat={() => setKural(false)} kapatAd="Kapat"><Kurallar o={o} /></Panel>
+      <Panel acik={kural} ad={`${o.ad} kuralları`} kapat={() => setKural(false)} kapatAd="Kapat"><Kurallar o={o} /></Panel>
     </Sayfa>
   );
-}
-
-export function OyunSec({ geri, git }) {
-  return <Sayfa ad="Hangi oyun?" geri={geri}>{OBEKLER.map(([id, ad]) => <Bolum key={id} ad={ad}>{obekOyunlari(id).map((o, i, l) => <Satir key={o.id} simge={<OyunSimge o={o} boy={36} />} e={o.ad} son={i === l.length - 1} bas={() => git('oyun', { id: o.id })} />)}</Bolum>)}</Sayfa>;
 }

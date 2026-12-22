@@ -59,10 +59,12 @@ export function baglam(m) {
     ozel: (k, metin, ses) => olay(null, ses, k, { [k]: metin }),
     sonraki: (k, adim = 1) => (((k + adim) % b.n) + b.n) % b.n,
     // puanlar: koltuk başına sayı; buyukIyi=false ise düşük puan kazanır
-    bitir: (puanlar, { buyukIyi = true, birim = 'puan', takim } = {}) => {
-      const sirali = puanlar.map((p, k) => ({ k, p })).sort((x, y) => (buyukIyi ? y.p - x.p : x.p - y.p));
+    bitir: (puanlar, { buyukIyi = true, birim = 'puan', takim, guc } = {}) => {
+      // guc: sıralama puanlardan başka bir ölçüye göreyse (elenme sırası gibi), büyük olan önde
+      const g = (x) => (guc ? guc[x.k] : buyukIyi ? x.p : -x.p);
+      const sirali = puanlar.map((p, k) => ({ k, p })).sort((x, y) => g(y) - g(x));
       let yer = 0;
-      sirali.forEach((s, i) => { if (i === 0 || s.p !== sirali[i - 1].p) yer = i + 1; s.yer = yer; });
+      sirali.forEach((s, i) => { if (i === 0 || g(s) !== g(sirali[i - 1])) yer = i + 1; s.yer = yer; });
       m.sonuc = { siralama: sirali, birim, takim: !!takim, berabere: sirali.every((s) => s.yer === 1) };
       m.durum = 'bitti';
       m.d.sira = -1;
