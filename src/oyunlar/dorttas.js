@@ -27,7 +27,7 @@ export default {
   oyna(b, k, h) {
     const d = b.d, i = dus(d.t, h.c);
     d.t[i] = k ? -1 : 1; d.son = i;
-    b.yap(k, `${h.c + 1}. sütuna oynadı, ${R - Math.floor(i / S)}. sıraya düşürdü`, 'dus', `${h.c + 1}. sütuna oynadın, taş ${R - Math.floor(i / S)}. sıraya düştü`);
+    b.yap(k, `${h.c + 1}. sütuna oynadı`, 'dus');
     const w = kazanan(d.t);
     if (w || d.t.every((x) => x)) {
       if (w) { d.sayi[k]++; b.yap(k, 'dört taşı yan yana getirdi', 'elbitti'); } else b.yaz('Tahta doldu, bu oyun berabere.');

@@ -4,12 +4,12 @@ import { createContext, useContext } from 'react';
 const murdum = {
   zemin: '#2B1029', ortu: '#3F1B3C', ortuKoyu: '#1E0A1D', kenar: '#7E5579', fildisi: '#FFF3DA', fildisiKoyu: '#CDB58C', murekkep: '#26101F',
   soluk: '#DCC3D6', safran: '#FFC145', safranKoyu: '#B97A0B', cini: '#5FE0CF', ciniKoyu: '#1F8F82', nar: '#FF9285', narKoyu: '#B3402F',
-  kirmizi: '#B3152C', siyah: '#26101F', kareAcik: '#EBD3A6', kareKoyu: '#A8708F',
+  kirmizi: '#B3152C', siyah: '#26101F', kareAcik: '#EBD3A6', kareKoyu: '#A8708F', deniz: '#173A5E', denizCizgi: '#4A7BA8',
 };
 const karsit = {
   zemin: '#000000', ortu: '#161616', ortuKoyu: '#000000', kenar: '#FFFFFF', fildisi: '#FFFFFF', fildisiKoyu: '#9A9A9A', murekkep: '#000000',
   soluk: '#FFFFFF', safran: '#FFE100', safranKoyu: '#9C8A00', cini: '#5CFFFF', ciniKoyu: '#009C9C', nar: '#FF9C9C', narKoyu: '#C22020',
-  kirmizi: '#C00000', siyah: '#000000', kareAcik: '#FFFFFF', kareKoyu: '#7A7A7A',
+  kirmizi: '#C00000', siyah: '#000000', kareAcik: '#FFFFFF', kareKoyu: '#7A7A7A', deniz: '#000000', denizCizgi: '#FFFFFF',
 };
 // Mürdümün renk ailesi değişmiş kardeşleri: yalnız zemin tonları farklıdır
 const lacivert = { ...murdum, zemin: '#0F1E38', ortu: '#1C3052', ortuKoyu: '#081226', kenar: '#5F7BA6', soluk: '#C9D6EA', kareKoyu: '#7A93BD' };

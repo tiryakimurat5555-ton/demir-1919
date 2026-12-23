@@ -161,8 +161,7 @@ export default {
       oyuncuKisa: [0, 1].map((x) => (d.kirik[x] ? `${d.kirik[x]} kırık` : d.cik[x] ? `${d.cik[x]} pul` : `yol ${pip(x)}`)),
       oyuncular: [0, 1].map((x) => `${+b.ayar.sayi > 1 ? d.sayi[x] + ' sayı, ' : ''}toplanan ${d.cik[x]} pul, kalan yol ${pip(x)}` + (d.kirik[x] ? `, ${d.kirik[x]} kırık` : '')),
       bolgeler: [
-        { ad: 'Zarlar', tur: 'sira', masa: true, gizleBos: true, bos: 'Zar atılmadı', ogeler: d.zar.map((x, i) => ({ id: i, e: String(x), g: { t: 'zar', d: x } })) },
-        { ad: 'Tahta', tur: 'tavla', noktalar, kirik: [d.kirik[k], d.kirik[r]], cik: [d.cik[k], d.cik[r]], gidis: l.map((h) => { const t = h.a - h.z; return { a: h.a, b: Math.max(0, t), h, e: t < 1 ? `Topla, ${h.z} ile` : `${t}. haneye, ${h.z} ile` + (rakip(d, k, t) === 1 ? ', kırar' : ben(d, k, t) === 1 ? ', kapı olur' : ben(d, k, t) ? '' : ', açık kalır') }; }) },
+        { ad: 'Tahta', tur: 'tavla', noktalar, zar: d.zar, kirik: [d.kirik[k], d.kirik[r]], cik: [d.cik[k], d.cik[r]], gidis: l.map((h) => { const t = h.a - h.z; return { a: h.a, b: Math.max(0, t), h, e: t < 1 ? `Topla, ${h.z} ile` : `${t}. haneye, ${h.z} ile` + (rakip(d, k, t) === 1 ? ', kırar' : ben(d, k, t) === 1 ? ', kapı olur' : ben(d, k, t) ? '' : ', açık kalır') }; }) },
       ],
       eylemler: benim && d.asama === 'at' ? [{ e: 'Zar at', h: { k: 'at' }, ana: true }] : [],
     };

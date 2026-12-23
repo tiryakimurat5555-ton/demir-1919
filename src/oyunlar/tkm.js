@@ -1,5 +1,6 @@
 // Taş Kâğıt Makas: iki oyuncu gizlice seçer, birlikte açılır.
 const AD = ['Taş', 'Kâğıt', 'Makas'], S = ['tas', 'kagit', 'su'], RENK = [5, 1, 3];
+const K = ['taş', 'kâğıt', 'makas'];
 const YENER = ['makası kırar', 'taşı sarar', 'kâğıdı keser'];
 export default {
   id: 'tkm', ad: 'Taş Kâğıt Makas', tur: 'zeka', enAz: 2, enCok: 2, sure: '2 dakika', ipucuYok: true,
@@ -19,8 +20,8 @@ export default {
     const [x, y] = d.sec;
     d.son = [x, y]; [0, 1].forEach((i) => { d.gecmis[i].push(d.sec[i]); d.gecmis[i] = d.gecmis[i].slice(-12); }); d.sec = [-1, -1];
     const w = x === y ? -1 : (x - y + 3) % 3 === 1 ? 0 : 1;
-    [0, 1].forEach((i) => b.ozel(i, `Sen ${AD[d.son[i]]}, ${b.ad(1 - i)} ${AD[d.son[1 - i]]}.`, 'kart'));
-    if (w < 0) b.yaz('Berabere, yeniden.', 'pas'); else { d.puan[w]++; b.yap(w, `turu aldı, ${AD[d.son[w]]} ${YENER[d.son[w]]}. ${b.ad(0)} ${d.puan[0]}, ${b.ad(1)} ${d.puan[1]}`, 'topla', `${AD[d.son[w]]} ${YENER[d.son[w]]}, turu aldın. ${b.ad(0)} ${d.puan[0]}, ${b.ad(1)} ${d.puan[1]}`); }
+    [0, 1].forEach((i) => b.ozel(i, `Sen ${K[d.son[i]]}, ${b.ad(1 - i)} ${K[d.son[1 - i]]}.`, 'kart'));
+    if (w < 0) b.yaz('Berabere, yeniden.', 'pas'); else { d.puan[w]++; b.yap(w, `turu aldı, ${K[d.son[w]]} ${YENER[d.son[w]]}. ${b.ad(0)} ${d.puan[0]}, ${b.ad(1)} ${d.puan[1]}`, 'topla', `${AD[d.son[w]]} ${YENER[d.son[w]]}, turu aldın. ${b.ad(0)} ${d.puan[0]}, ${b.ad(1)} ${d.puan[1]}`); }
     if (w >= 0 && d.puan[w] >= +b.ayar.tur) return b.bitir(d.puan, { birim: 'tur' });
     d.sira = 0;
   },

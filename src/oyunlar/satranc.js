@@ -1,6 +1,7 @@
 import { kucukHarf, buyukHarf } from '../cekirdek/dil';
 // Tahta 0..63; 0 = a8, 63 = h1. Taş: 1 piyon 2 at 3 fil 4 kale 5 vezir 6 şah; beyaz +, siyah -.
 const TAS = ['', 'Piyon', 'At', 'Fil', 'Kale', 'Vezir', 'Şah'];
+const SENIN = ['', 'piyonun', 'atın', 'filin', 'kalen', 'vezirin', 'şahın'];
 const DEG = [0, 100, 320, 330, 500, 900, 20000];
 export const kareAdi = (c) => 'abcdefgh'[c % 8] + (8 - (c >> 3));
 const AT = [[-2, -1], [-2, 1], [-1, -2], [-1, 2], [1, -2], [1, 2], [2, -1], [2, 1]];
@@ -174,7 +175,7 @@ export default {
       durum: (sah ? (benim ? 'Şahın tehdit altında. ' : 'Şah çektin. ') : '') + (d.son ? `Son hamle ${kareAdi(d.son.a)} ${kareAdi(d.son.b)}` : 'Oyun başlıyor')  + (d.son ? '' : `, sen ${bz ? 'beyazsın' : 'siyahsın'}`),
       kisa: d.son ? '' : undefined,
       oyuncular: [0, 1].map((x) => (x === d.beyaz ? 'Beyaz' : 'Siyah') + (d.alinan[x].length ? `, aldığı: ${d.alinan[x].map((q) => kucukHarf(TAS[q])).join(', ')}` : '')),
-      bolgeler: [{ ad: 'Tahta', tur: 'tahta', stil: 'satranc', satir: 8, sutun: 8, gidis, son: d.son, hucreler: sira.map((c) => ({ id: c, e: o.t[c] ? `${TAS[Math.abs(o.t[c])]}, ${o.t[c] * r > 0 ? 'senin' : 'rakip'}, ${kareAdi(c)}` : `${kareAdi(c)}, boş`, p: o.t[c], koyu: ((c >> 3) + (c & 7)) % 2 === 1, benim: o.t[c] * r > 0, kisa: o.t[c] ? `${TAS[Math.abs(o.t[c])]} ${kareAdi(c)}` : kareAdi(c) })) }],
+      bolgeler: [{ ad: 'Tahta', tur: 'tahta', stil: 'satranc', satir: 8, sutun: 8, gidis, son: d.son, hucreler: sira.map((c) => ({ id: c, e: o.t[c] ? `${kareAdi(c)}, ${o.t[c] * r > 0 ? SENIN[Math.abs(o.t[c])] : `rakip ${kucukHarf(TAS[Math.abs(o.t[c])])}`}` : `${kareAdi(c)}, boş`, p: o.t[c], koyu: ((c >> 3) + (c & 7)) % 2 === 1, benim: o.t[c] * r > 0, kisa: o.t[c] ? `${TAS[Math.abs(o.t[c])]} ${kareAdi(c)}` : kareAdi(c) })) }],
       eylemler: benim ? [{ e: 'Oyunu bırak', menude: true, h: { k: 'cekil' }, onay: 'Oyunu bırakırsan rakibin kazanır.' }] : [],
       bilgi: `Senin taşların ${say(r) || 'yalnız şah'}. Rakibin ${say(-r) || 'yalnız şah'}.`,
     };

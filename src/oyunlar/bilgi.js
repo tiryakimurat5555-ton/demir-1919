@@ -50,7 +50,7 @@ export default {
       oyuncular: d.puan.map((p, i) => `${p} puan, ${d.dogru[i]} doğru` + (d.cevap[i] >= 0 ? ', yanıtladı' : '')),
       bolgeler: [
         { ad: x[0], tur: 'soru', masa: true, adsiz: true, e: x[1] },
-        { ad: 'Şıklar', tur: 'liste', adsiz: true, ogeler: d.sik.map((s, i) => ({ id: i, e: `${HARF[i]}. ${x[s]}`, h: benim ? { k: 'cevap', i } : undefined, dolu: d.cevap[k] === i, deger: d.cevap[k] === i ? 'yanıtın' : '' })) },
+        { ad: 'Şıklar', tur: 'liste', adsiz: true, sik: true, ogeler: d.sik.map((s, i) => ({ id: i, e: `${HARF[i]}. ${x[s]}`, h: benim ? { k: 'cevap', i } : undefined, dolu: d.cevap[k] === i, deger: d.cevap[k] === i ? 'yanıtın' : '' })) },
       ],
     };
   },

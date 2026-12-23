@@ -103,6 +103,7 @@ export class SunucuCekirdegi {
     g.kurucu = m.kuranH === h;
     const o = oyunBul(m.oyun), yalniz = !m.turnuva && m.koltuklar.filter((q) => !q.bot).length === 1;
     g.turnuva = m.turnuva || undefined;
+    g.kazanc = m.durum === 'bitti' && k >= 0 ? m.koltuklar[k].kazanc : 0;
     g.ipucuVar = yalniz && !o.ipucuYok && k >= 0;
     g.geriVar = yalniz && !!(m.geri && m.geri.length) && m.durum === 'oynaniyor';
     g.sure = m.sure; g.hiz = m.hiz; g.sonAn = m.sonAn || 0;
@@ -158,9 +159,11 @@ export class SunucuCekirdegi {
       const s = m.sonuc.siralama.find((q) => q.k === i);
       const kazandi = s.yer === 1 && !m.sonuc.berabere && m.koltuklar.length > 1;
       const p = (kazandi ? 30 : m.sonuc.berabere ? 15 : 10) * (insan > 1 ? 2 : 1);
+      const once = x.puan;
       x.puan += p;
       this.gunlukIsle(x, m, kazandi);
       if (m.turnuva) this.turnuvaIsle(x, m, kazandi);
+      k.kazanc = x.puan - once;
       const t = (x.istat[m.oyun] = x.istat[m.oyun] || { o: 0, k: 0 });
       t.o++; if (kazandi) t.k++;
       x.seri = kazandi ? x.seri + 1 : 0;

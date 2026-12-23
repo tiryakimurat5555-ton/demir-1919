@@ -64,6 +64,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - 6.0 / 6.1 (23 Aralık): Murat GameBoard kaydını yazısız gönderdi; 6.0'da her şeyi ona benzettik, YANLIŞTI. Murat: "tasarımımızı tamamen buna benzet diye göndermedim… Satranç gibi tahta oyunlarında tahtanın tamamen
   ekranda gözükmesini istedim. Farkle seçeneklerini gör diye gönderdim. Kendi tasarım dilimizde devam edebilirsin." 6.1: 5.0 düzeni geri geldi; tahtalar okuyucuda da tümüyle ekranda, "üzerinde gez" kalktı;
   Farkle hazır hamleler (parcalar), giriş barajı ve en az alınacak puan ayarları.
+- 7.0 (23 Aralık, Murat: "Oyunları iyice güzelleştir. Kusursuz hale getir"): iri kartlar, resimli kartlar, tavla ortası, mavi deniz ve gemi gövdeleri, taş görünümlü şıklar, kısa tahta okunuşu, sonuçta alınan puan (masa.kazanc).
 
 ## Yayın
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,

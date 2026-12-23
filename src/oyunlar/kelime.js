@@ -72,7 +72,7 @@ export default {
       durum: `${d.konu}, ${d.kelime.length} harf`,
       oyuncular: d.puan.map((p) => `${p} puan`),
       bolgeler: [
-        { ad: `Kelime, ${d.kelime.length} harf`, tur: 'kelime', masa: true, adsiz: true, harfler: m, e: m.map((h) => (h === '_' ? 'boş' : h)).join(', ') },
+        { ad: `Kelime, ${d.kelime.length} harf`, tur: 'kelime', masa: true, adsiz: true, harfler: m, e: m.join('').match(/_+|[^_]/g).map((h) => (h[0] === '_' ? (h.length > 1 ? `${h.length} boş` : 'boş') : h)).join(', ') },
         { ad: 'Harfler', tur: 'harfler', adsiz: true, ogeler: ALFABE.map((h) => ({ id: h, e: d.acik.includes(h) ? `Var, ${h}` : d.yok.includes(h) ? `Yok, ${h}` : h, harf: h, v: d.acik.includes(h) ? 'var' : d.yok.includes(h) ? 'yok' : '', h: benim && !d.acik.includes(h) && !d.yok.includes(h) ? { k: 'harf', h } : undefined })) },
       ],
       eylemler: benim ? [{ e: 'Kelimeyi söyle', girdi: 'Kelime', alan: 'v', h: { k: 'tahmin' } }] : [],

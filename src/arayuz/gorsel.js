@@ -19,21 +19,28 @@ const KISA = ['', 'A', '2', '3', '4', '5', '6', '7', '8', '9', '10', 'V', 'K', '
 const kutu = (r, en, boy, ek) => ({ width: en, height: boy, borderRadius: en * 0.14, backgroundColor: r.fildisi, borderBottomWidth: Math.max(3, en * 0.06), borderBottomColor: r.fildisiKoyu, alignItems: 'center', justifyContent: 'center', overflow: 'hidden', ...ek });
 const T = ({ children, renk, boy, stil }) => <Yazi allowFontScaling={false} agirlik="agir" renk={renk} stil={[{ fontSize: boy, lineHeight: boy * 1.12 }, stil]}>{children}</Yazi>;
 
+// Papaz, Kız, Vale: kendi çizimimiz, sade büstler
+const RESIMLI = {
+  13: (f) => <><Path d="M6 72c0-17 10-24 24-24s24 7 24 24Z" fill={f} /><Path d="M24 48h12v24H24Z" fill="#fff" /><Circle cx="30" cy="31" r="12" fill="#F0C8A0" /><Path d="M18 31c0 17 5 22 12 22s12-5 12-22c-3 6-7 7-12 7s-9-1-12-7Z" fill="#fff" stroke="#26101F" strokeWidth="1.500" /><Path d="M15 21V6l8 7 7-10 7 10 8-7v15Z" fill="#FFC145" stroke="#26101F" strokeWidth="2" strokeLinejoin="round" /><Circle cx="25.500" cy="29" r="1.700" fill="#26101F" /><Circle cx="34.500" cy="29" r="1.700" fill="#26101F" /></>,
+  12: (f) => <><Path d="M14 56V30c0-12 7-18 16-18s16 6 16 18v26Z" fill="#6B3A1E" /><Path d="M6 72c0-17 10-22 24-22s24 5 24 22Z" fill={f} /><Path d="M22 50l8 10 8-10-8-3Z" fill="#fff" /><Circle cx="30" cy="33" r="11.500" fill="#F0C8A0" /><Path d="M17 20 15 9l8 5 7-10 7 10 8-5-2 11c-8-3-18-3-26 0Z" fill="#FFC145" stroke="#26101F" strokeWidth="2" strokeLinejoin="round" /><Circle cx="25.500" cy="32" r="1.700" fill="#26101F" /><Circle cx="34.500" cy="32" r="1.700" fill="#26101F" /><Path d="M26 38.500c2.500 2 5.500 2 8 0" stroke="#B3152C" strokeWidth="2" fill="none" strokeLinecap="round" /></>,
+  11: (f) => <><Path d="M6 72c0-17 10-23 24-23s24 6 24 23Z" fill={f} /><Path d="M20 50h20l-10 12Z" fill="#fff" /><Path d="M17 40V26h26v14c-2-6-4-8-6-9H23c-2 1-4 3-6 9Z" fill="#8A5A2B" /><Circle cx="30" cy="34" r="11.500" fill="#F0C8A0" /><Path d="M15 25c0-12 7-17 16-17 9 0 14 6 14 14 0 2-1 3-2 3Z" fill={f} stroke="#26101F" strokeWidth="2" strokeLinejoin="round" /><Path d="M41 14C45 5 51 3 55 4c0 6-5 11-13 13Z" fill="#FFC145" stroke="#26101F" strokeWidth="1.500" /><Circle cx="25.500" cy="33" r="1.700" fill="#26101F" /><Circle cx="34.500" cy="33" r="1.700" fill="#26101F" /><Path d="M27 40h6" stroke="#26101F" strokeWidth="2" strokeLinecap="round" /></>,
+};
 export function Kart({ g, en = 58 }) {
   const { r } = useTema();
   const boy = en * 1.42;
   if (g.ters) return <View style={kutu(r, en, boy, { backgroundColor: '#6B2E66', borderBottomColor: r.kenar, borderWidth: 3, borderColor: r.fildisi })}><AltiNokta boy={en * 0.12} renk={r.fildisi} /></View>;
-  const renk = g.s === 1 || g.s === 2 ? r.kirmizi : r.siyah;
+  const renk = g.s === 1 || g.s === 2 ? r.kirmizi : r.siyah, resimli = g.d > 10;
   return (
     <View style={kutu(r, en, boy)}>
-      <T renk={renk} boy={en * 0.5} stil={{ position: 'absolute', left: en * 0.11, top: en * 0.05, letterSpacing: g.d === 10 ? -2 : 0 }}>{KISA[g.d]}</T>
-      <View style={{ position: 'absolute', right: en * 0.1, bottom: en * 0.1 }}><TurSimge s={g.s} boy={en * (g.d > 10 || g.d === 1 ? 0.62 : 0.52)} /></View>
-      {g.d > 10 ? <Svg style={{ position: 'absolute', right: en * 0.12, top: en * 0.13 }} width={en * 0.32} height={en * 0.32} viewBox="0 0 24 24"><Path d={g.d === 13 ? 'M2 20V7l5 5 5-9 5 9 5-5v13Z' : g.d === 12 ? 'M3 20 2 9l6 5 4-9 4 9 6-5-1 11ZM12 1.500a2 2 0 1 1 0 4 2 2 0 0 1 0-4Z' : 'M4 20c0-9 3-15 8-17 5 2 8 8 8 17Zm5-6h6v2H9Z'} fill={renk} /></Svg> : null}
+      <T renk={renk} boy={en * 0.5} stil={{ position: 'absolute', left: en * 0.1, top: en * 0.04, letterSpacing: g.d === 10 ? -2 : 0 }}>{KISA[g.d]}</T>
+      {resimli ? <>
+        <View style={{ position: 'absolute', left: en * 0.09, top: en * 0.62 }}><TurSimge s={g.s} boy={en * 0.36} /></View>
+        <View style={{ position: 'absolute', right: en * 0.05, bottom: 0, overflow: 'hidden', borderBottomRightRadius: en * 0.1 }}><Svg width={en * 0.66} height={en * 0.8} viewBox="0 0 60 72">{RESIMLI[g.d](renk)}</Svg></View>
+      </> : <View style={{ position: 'absolute', right: en * 0.1, bottom: en * 0.1 }}><TurSimge s={g.s} boy={en * (g.d === 1 ? 0.74 : 0.56)} /></View>}
     </View>
   );
 }
 
-// Uno: her rengin kendi şekli vardır
 const RK = ['#C2263C', '#E0A200', '#1E8A55', '#2B62C9'];
 const RS = [<Path key="0" d="M12 2 22 21H2Z" />, <Circle key="1" cx="12" cy="12" r="10" />, <Rect key="2" x="3" y="3" width="18" height="18" />, <Path key="3" d="M12 1 23 12 12 23 1 12Z" />];
 export function RenkKart({ g, en = 58 }) {
@@ -104,7 +111,7 @@ export function SayiKart({ d, c, en = 58 }) {
 }
 export function NumaraKart({ d, en = 58 }) {
   const { r } = useTema();
-  return <View style={kutu(r, en, en * 1.1, { backgroundColor: '#6B2E66', borderBottomColor: r.ortuKoyu })}><T renk="#fff" boy={en * 0.46}>{d}</T></View>;
+  return <View style={kutu(r, en, en, { borderRadius: en * 0.2, backgroundColor: '#6B2E66', borderBottomColor: r.ortuKoyu })}><T renk="#fff" boy={en * 0.46}>{d}</T></View>;
 }
 export function JokerKart({ en = 58 }) {
   const { r } = useTema();
@@ -181,7 +188,7 @@ export function SatrancTas({ v, boy }) {
 export function DamaTas({ v, boy }) {
   const { r } = useTema();
   const b = v > 0;
-  return <Svg width={boy} height={boy} viewBox="0 0 45 45"><Circle cx="22.500" cy="24" r="17" fill={b ? '#C9B79A' : '#000'} /><Circle cx="22.500" cy="21" r="17" fill={b ? '#FFFFFF' : r.siyah} stroke={b ? r.siyah : '#FFFFFF'} strokeWidth="2" />{Math.abs(v) === 2 ? <Path d="M11 28V15l6 5 5.500-9 5.500 9 6-5v13Z" fill={r.safran} stroke={r.siyah} strokeWidth="1.500" /> : <Circle cx="22.500" cy="21" r="9" fill="none" stroke={b ? r.siyah : '#FFFFFF'} strokeWidth="1.500" />}</Svg>;
+  return <Svg width={boy} height={boy} viewBox="0 0 45 45"><Circle cx="22.500" cy="24" r="17" fill={b ? '#C9B79A' : '#000'} /><Circle cx="22.500" cy="21" r="17" fill={b ? '#FFFFFF' : r.siyah} stroke={b ? r.siyah : '#FFFFFF'} strokeWidth="2" />{Math.abs(v) === 2 ? <Path d="M11 28V15l6 5 5.500-9 5.500 9 6-5v13Z" fill={r.safran} stroke={r.siyah} strokeWidth="1.500" /> : <><Circle cx="22.500" cy="21" r="12" fill="none" stroke={b ? '#C9B79A' : '#7E6A78'} strokeWidth="2" /><Circle cx="22.500" cy="21" r="6" fill={b ? '#E9DCC3' : '#4A3644'} /></>}</Svg>;
 }
 
 export function Gorsel({ g, en, don }) {

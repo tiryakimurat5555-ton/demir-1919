@@ -41,6 +41,9 @@ Bir bilgi ekranda bir kez okunur:
 - Oyuncular tek duraktır: "Sen 14 puan. Deniz 12 puan". Kişi başına tek bilgi (`oyuncuKisa`, yoksa `oyuncular` metninin ilk parçası); dokununca ayrıntılarıyla okunur.
 - Yerdeki kart, zar, dizi yalnız çizimdir, ekran okuyucu atlar (sessizMi); bilgisi durum satırında bulunmak zorundadır. Boşsa çizilmez.
 - Bölüm başlığı yalnız ekranda birden çok bölüm varsa yazılır (Okey: Perlerin, Kalan taşların). "Yer", "Elin" yazılmaz.
+- Elin kartları ekrana sığan en büyük ölçüdedir (elEni): az kart iri, çok kart küçük; oyun kaydırma istemez. Papaz, Kız, Vale kendi büstlerimizdir (gorsel.js RESIMLI).
+- Yer boşken masa kesik çizgili boş bir yuva gösterir, ekran zıplamaz. Tavlada zarlar ve kırık pullar tahtanın ortasındaki çubuktadır.
+- Tahta karesinde önce yer, sonra taş okunur: "a2, piyonun", "a7, rakip piyon". Boş harfler toplanır: "3 boş, A".
 - Aynı kartlar tek duraktır: "100 mil, 2 tane". Seyrek kullanılan ayar (taşların dizilişi) Menü'dedir.
 
 ## Derli toplu ekran

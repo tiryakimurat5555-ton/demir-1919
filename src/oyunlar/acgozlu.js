@@ -1,4 +1,5 @@
 // Farkle: puan veren zarları ayır, riske gir ya da puanı al.
+import { kucukHarf } from '../cekirdek/dil';
 export function zarPuani(z) {
   // Seçilen zarların hepsi puan vermeli; vermiyorsa 0
   if (!z.length) return 0;
@@ -70,7 +71,7 @@ export default {
       d.zar = d.zar.filter((_, i) => !x.i.includes(i));
       const hepsi = !d.zar.length;
       if (hepsi) { d.zar = null; d.adet = 6; }
-      b.yap(k, `${x.e} ayırdı, birikimi ${d.birikim}`, 'topla', `Biriken ${d.birikim}${hepsi ? '. Altı zar yeniden senin' : ''}`);
+      b.yap(k, `${kucukHarf(x.e)} ayırdı, birikimi ${d.birikim}`, 'topla', `Biriken ${d.birikim}${hepsi ? '. Altı zar yeniden senin' : ''}`);
       return;
     }
     d.puan[k] += d.birikim;
