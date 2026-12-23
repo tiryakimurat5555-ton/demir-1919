@@ -59,6 +59,8 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   günün oyunu, turnuva (Oyun salonu içinde), kutlama.js, lacivert ve orman renkleri, 284 soru, 550 kelime. Oyun bayrakları: `geriAl`, `ipucuYok`; öğede `sade` → "Oynanmaz" denmez.
 - 4.1 (23 Aralık, Murat: "Oyunları botlar ile defalarca oyna ve hataları düzelt"): testler/karma.test.js (rastgele + bilgisayar partileri, N=300 OYUN=okey ile çoğaltılır) ve duzeltme.test.js.
   Dama ve satrançta kök aramanın penceresi şans payı kadar geniş olmalı (yoksa zor bilgisayar kötü oynar). Scopa tek denk kart kuralı, okeyde çift bitiş puanı, dominoda kilit eşitliği düzeldi.
+- 5.0 (23 Aralık, Murat: "Oyun ekranları çok karışık"): sade oyun ekranı; kurallar TASARIM-DILI "Ekran düzeni"nde. Oyuncular tek satır, masa bölgesi sessiz, başlıklar yalnız çok bölümde,
+  aynı kartlar tek öğe (barut, binkm), Amiral'de filo hazır dizili gelir, diziliş Menü'de.
 
 ## Yayın
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,

@@ -155,6 +155,7 @@ export default {
     if (d.sira === k && d.asama !== 'oyun') for (const h of this.hamleler(d, k)) eylemler.push({ e: h.k === 'pas' ? 'Pas' : h.k === 'soyle' ? `${h.s} de` : `Koz ${TURLER[h.t]}`, h });
     return {
       durum, kisa: d.asama === 'oyun' && d.yer.length ? '' : undefined,
+      oyuncuKisa: [0, 1, 2, 3].map((i) => (d.asama === 'ihale' ? (d.pas[i] ? 'pas' : `${d.puan[i]} puan`) : `${d.alinan[i]} el${d.sahip === i ? `, ihale ${d.teklif}` : ''}`)),
       oyuncular: [0, 1, 2, 3].map((i) => `${d.puan[i]} puan, ${d.alinan[i]} el` + (d.sahip === i && d.asama !== 'ihale' ? `, ihale ${d.teklif}` : '') + (d.asama === 'ihale' && d.pas[i] ? ', pas' : '')),
       bolgeler: [
         { ad: 'Yer', tur: 'sira', masa: true, bos: 'Yer boş', ogeler: d.yer.map((y) => ({ id: y.c, e: `${b.ad(y.k)}: ${kartAdi(y.c)}`, g: kartG(y.c), alt: b.ad(y.k) })) },

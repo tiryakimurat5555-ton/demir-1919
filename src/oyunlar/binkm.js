@@ -138,24 +138,27 @@ export default {
     const d = b.d, benim = d.sira === k;
     const durum = (o) => (o.engel ? kucukHarf(K[o.engel][0]) : gider(o) ? 'yolda' : 'yeşil ışık bekliyor') + (o.sinir ? ', hız sınırı var' : '') + (o.koruma.length ? ', korumalar: ' + o.koruma.map((x) => kucukHarf(K[x][0])).join(', ') : '');
     const el = [...d.eller[k]].sort((x, y) => SIRA[sinif(x)] - SIRA[sinif(y)] || (typeof x.t === 'number' ? x.t - y.t : String(x.t) < String(y.t) ? -1 : 1));
+    const tek = el.filter((c, i) => el.findIndex((x) => x.t === c.t) === i); // aynı kartlar tek durak
     return {
       kisa: '',
       durum: `${d.o[k].km} mildesin, ${durum(d.o[k])}`,
+      oyuncuKisa: d.o.map((o) => `${o.km} mil${o.engel ? ', durdu' : ''}`),
       oyuncular: d.o.map((o) => `${o.km} mil, ${durum(o)}`),
       bolgeler: [
         { ad: 'Yol', tur: 'yol', masa: true, son: +b.ayar.yol, seritler: d.o.map((o, i) => ({ ad: b.ad(i), km: o.km, dur: !gider(o), ben: i === k })) },
-        { ad: 'Elin', tur: 'sira', el: true, ogeler: el.map((c) => {
-          if (!benim) return { id: c.id, e: adi(c), g: g(c) };
+        { ad: 'Elin', tur: 'sira', el: true, ogeler: tek.map((c) => {
+          const kac = el.filter((x) => x.t === c.t).length, ort = { id: c.id, g: g(c), e: adi(c) + (kac > 1 ? `, ${kac} tane` : ''), ...(kac > 1 ? { yigin: kac - 1, alt: `${kac} tane` } : {}) };
+          if (!benim) return ort;
           const s = [];
           if (sinif(c) === 'engel') hedefler(b, d, k, c).forEach((h) => s.push({ e: `${b.ad(h)} oyuncusuna at, ${d.o[h].km} milde`, h: { k: 'oyna', c: c.id, h } }));
           else if (oynanir(b, d, k, c)) s.push({ e: 'Oyna', h: { k: 'oyna', c: c.id } });
           const uygun = s.length > 0;
           const at = { e: 'Kartı at, oynama', h: { k: 'at', c: c.id } };
           // Tek yolu olan kart doğrudan oynanır; atmak rotorda ve alttaki Kart at düğmesinde
-          return s.length === 1 ? { id: c.id, e: adi(c), g: g(c), h: s[0].h, yan: [at] } : { id: c.id, e: adi(c), g: g(c), pasif: !uygun, secenek: [...s, at], soru: adi(c) };
+          return s.length === 1 ? { ...ort, h: s[0].h, yan: [at] } : { ...ort, pasif: !uygun, secenek: [...s, at], soru: adi(c) };
         }) },
       ],
-      eylemler: benim ? [{ e: 'Kart at', soru: 'Hangi kartı atacaksın?', secenek: el.map((c) => ({ e: adi(c), h: { k: 'at', c: c.id } })) }] : [],
+      eylemler: benim ? [{ e: 'Kart at', soru: 'Hangi kartı atacaksın?', secenek: tek.map((c) => ({ e: adi(c), h: { k: 'at', c: c.id } })) }] : [],
       bilgi: `Destede ${d.deste.length} kart var.`,
     };
   },

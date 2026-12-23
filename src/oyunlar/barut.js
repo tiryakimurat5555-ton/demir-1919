@@ -138,14 +138,15 @@ export default {
       oyuncular: d.eller.map((e, i) => (d.elendi[i] ? 'elendi' : `${e.length} kart`)),
       bolgeler: [
         { ad: 'Son oynanan', tur: 'sira', masa: true, bos: 'Henüz kart oynanmadı', ogeler: ust ? [{ id: ust.id, e: ad(ust), g: g(ust) }] : [] },
-        { ad: 'Elin', tur: 'sira', el: true, bos: d.elendi[k] ? 'Elendin' : 'Elin boş', ogeler: el.map((c) => {
-          if (d.asama === 'ver' && benim) return { id: c.id, e: ad(c), g: g(c), h: { k: 'ver', c: c.id } };
+        { ad: 'Elin', tur: 'sira', el: true, bos: d.elendi[k] ? 'Elendin' : 'Elin boş', ogeler: el.filter((c, i) => el.findIndex((x) => x.t === c.t) === i).map((c) => {
+          const kac = el.filter((x) => x.t === c.t).length, say = kac > 1 ? { yigin: kac - 1, alt: `${kac} tane`, e: `${ad(c)}, ${kac} tane` } : { e: ad(c) };
+          if (d.asama === 'ver' && benim) return { id: c.id, g: g(c), h: { k: 'ver', c: c.id }, ...say };
           const s = [], bnm = hm.filter((x) => x.t === c.t);
           bnm.filter((x) => x.k === 'oyna').forEach((x) => s.push({ e: x.kime === undefined ? 'Oyna' : `${b.ad(x.kime)} oyuncusuna oyna`, h: x }));
           bnm.filter((x) => x.k === 'cift').forEach((x) => s.push({ e: `İki tane at, ${b.ad(x.kime)} oyuncusundan rastgele kart al`, h: x }));
           const u = bnm.filter((x) => x.k === 'uclu');
           [...new Set(u.map((x) => x.kime))].forEach((i) => s.push({ e: `Üç tane at, ${b.ad(i)} oyuncusundan kart iste`, soru: 'Hangi kart?', secenek: u.filter((x) => x.kime === i).map((x) => ({ e: K[x.iste][0], h: x })) }));
-          return { id: c.id, e: ad(c), g: g(c), secenek: s.length ? s : undefined, soru: ad(c), metin: K[c.t][1], pasif: benim && d.asama === 'oyna' && !s.length };
+          return { id: c.id, g: g(c), ...say, secenek: s.length ? s : undefined, soru: ad(c), metin: K[c.t][1], pasif: benim && d.asama === 'oyna' && !s.length };
         }) },
       ],
       eylemler,

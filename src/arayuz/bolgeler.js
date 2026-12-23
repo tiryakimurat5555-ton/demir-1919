@@ -300,15 +300,17 @@ function Mangala({ b, yap }) {
     const ic = <View {...GIZLI} style={{ alignItems: 'center', justifyContent: 'space-between', width: en - 4, height: en * 2.1, borderRadius: en / 2, paddingVertical: 10, backgroundColor: '#5A3516', borderWidth: 3, borderColor: x.son ? r.cini : x.h ? r.safran : '#5A3516' }}>{taslar(x.n)}<Yazi allowFontScaling={false} agirlik="agir" renk="#fff" stil={{ fontSize: en * 0.4, lineHeight: en * 0.46 }}>{x.n}</Yazi></View>;
     return x.h ? <Pressable key={x.e} accessible accessibilityRole="button" accessibilityLabel={x.e} onPress={() => yap(x.h)}>{ic}</Pressable> : <View key={x.e} accessible accessibilityLabel={benim ? x.e : `Rakibin ${x.e.replace("kuyu,", "kuyusu,")}`}>{ic}</View>;
   };
-  const hazine = (n, e) => <View accessible accessibilityLabel={`${e}, ${n} taş`} style={{ width: en - 2, alignSelf: 'stretch', borderRadius: en / 2, backgroundColor: '#5A3516', alignItems: 'center', justifyContent: 'center' }}><Yazi {...GIZLI} allowFontScaling={false} agirlik="agir" renk="#FFC145" stil={{ fontSize: en * 0.55 }}>{n}</Yazi></View>;
+  const okuyucu = useOkuyucu();
+  // Hazineler durum satırında okunur; rakibin kuyuları tek cümledir
+  const hazine = (n) => <View {...GIZLI} style={{ width: en - 2, alignSelf: 'stretch', borderRadius: en / 2, backgroundColor: '#5A3516', alignItems: 'center', justifyContent: 'center' }}><Yazi {...GIZLI} allowFontScaling={false} agirlik="agir" renk="#FFC145" stil={{ fontSize: en * 0.55 }}>{n}</Yazi></View>;
   return (
     <View style={{ alignSelf: 'center', flexDirection: 'row', gap: 4, padding: 8, borderRadius: 18, backgroundColor: '#8B5A2B' }}>
-      {hazine(b.hz[1], 'Rakibin hazinesi')}
+      {hazine(b.hz[1])}
       <View style={{ gap: 10 }}>
-        <View style={{ flexDirection: 'row', gap: 2 }}>{[...b.rakip].reverse().map((x) => kuyu(x))}</View>
+        <View {...(okuyucu ? { accessible: true, accessibilityLabel: `Rakibin kuyuları, birden altıya: ${b.rakip.map((x) => x.n).join(', ')}` } : null)}><View {...(okuyucu ? GIZLI : null)} style={{ flexDirection: 'row', gap: 2 }}>{[...b.rakip].reverse().map((x) => kuyu(x))}</View></View>
         <View style={{ flexDirection: 'row', gap: 2 }}>{b.benim.map((x) => kuyu(x, true))}</View>
       </View>
-      {hazine(b.hz[0], 'Hazinen')}
+      {hazine(b.hz[0])}
     </View>
   );
 }
@@ -396,14 +398,19 @@ function Harfler({ b, yap }) {
 }
 const Soru = ({ b }) => { const { r } = useTema(); return <View style={{ backgroundColor: r.ortu, padding: ARA.l, borderRadius: 4, borderLeftWidth: 6, borderLeftColor: TUR_RENK.zeka }}><Yazi boy="orta" agirlik="kalin">{b.e}</Yazi></View>; };
 
-export default function Bolge({ b, yap, sor, secim, setSecim, hamleNo, ek }) {
+// Ekran okuyucunun atladığı bölge: yalnız gösteren masa (yerdeki kart, zar, dizi). İçindeki bilgi durum satırında okunur.
+const basilirMi = (x) => x.h || x.secenek;
+export const sessizMi = (b) => !!b.masa && !b.coklu && (b.tur === 'zincir' || (b.tur === 'sira' && !b.ogeler.some(basilirMi)));
+
+export default function Bolge({ b, yap, sor, secim, setSecim, hamleNo, ek, tekBolge, izleyici }) {
   const [acik, setAcik] = useState(!b.kapali);
   const okuyucu = useOkuyucu();
-  const adsiz = ['yol', 'kizma', 'emlak'].includes(b.tur) || (okuyucu && (b.gidis || b.hizli || b.dogrudan || b.katla));
-  if (b.gizleBos && !b.ogeler.length) return null;
+  const sessiz = !izleyici && sessizMi(b);
+  const adsiz = tekBolge || sessiz || b.adsiz || ['yol', 'kizma', 'emlak'].includes(b.tur) || (okuyucu && (b.gidis || b.hizli || b.dogrudan || b.katla));
+  if ((b.gizleBos || sessiz) && !(b.ogeler || b.taslar).length) return null;
   const T = { liste: Liste, tahta: Tahta, tavla: Tavla, dort: Dort, zincir: Zincir, perler: Perler, siralar: Siralar, mangala: Mangala, tombala: TombalaKart, yol: Yol, kizma: Kizma, emlak: Emlak, kelime: Kelime, harfler: Harfler, soru: Soru }[b.tur];
   return (
-    <View style={{ marginTop: ARA.m }}>
+    <View {...(sessiz ? GIZLI : null)} style={{ marginTop: ARA.m }}>
       {b.kapali ? <Tas e={b.ad} etiket={`${b.ad}, ${acik ? 'açık' : 'kapalı'}`} orta={false} bas={() => setAcik(!acik)} durum={{ expanded: acik }} stil={{ marginBottom: acik ? ARA.s : 0 }} /> : adsiz ? null : <BolgeAdi b={b} />}
       {!acik ? null : T ? <T b={b} yap={yap} sor={sor} don={hamleNo} /> : <Sira b={b} yap={yap} sor={sor} secim={secim} setSecim={setSecim} hamleNo={hamleNo} ek={ek} />}
     </View>

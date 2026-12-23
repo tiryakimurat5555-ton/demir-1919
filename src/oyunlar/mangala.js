@@ -72,7 +72,8 @@ export default {
     const kuyu = (x, i) => { const n = d.t[i + x * 7], h = benim && x === k && n ? { k: 'oyna', i } : undefined; return { n, h, son: d.son === i + x * 7, e: `${i + 1}. kuyu${x === k ? 'n' : ''}, ${n ? n + ' taş' : 'boş'}${h ? sonuc(i) : ''}` }; };
     return {
       kisa: '',
-      durum: `Hazinende ${d.t[HZ[k]]}, rakipte ${d.t[HZ[r]]} taş`,
+      durum: `Hazinende ${d.t[HZ[k]]} taş, rakipte ${d.t[HZ[r]]}`,
+      oyuncuKisa: [0, 1].map((x) => (+b.ayar.el > 1 ? `${d.sayi[x]} el` : '')),
       oyuncular: [0, 1].map((x) => `hazinede ${d.t[HZ[x]]} taş` + (+b.ayar.el > 1 ? `, aldığı ${d.sayi[x]} el` : '')),
       bolgeler: [{ ad: 'Kuyular', tur: 'mangala', masa: true, benim: [0, 1, 2, 3, 4, 5].map((i) => kuyu(k, i)), rakip: [0, 1, 2, 3, 4, 5].map((i) => kuyu(r, i)), hz: [d.t[HZ[k]], d.t[HZ[r]]] }],
     };

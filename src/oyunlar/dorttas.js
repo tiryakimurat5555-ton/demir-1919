@@ -49,6 +49,7 @@ export default {
     return {
       kisa: '',
       durum: d.son >= 0 ? `Son taş ${yer(d.son)}` : 'Tahta boş',
+      oyuncuKisa: [0, 1].map((x) => (+b.ayar.oyun > 1 ? `${d.sayi[x]} oyun` : '')),
       oyuncular: [0, 1].map((x) => (+b.ayar.oyun > 1 ? `aldığı ${d.sayi[x]} oyun, ` : '') + `${d.t.filter((v) => v === (x ? -1 : 1)).length} taş`),
       bolgeler: [{ ad: 'Sütunlar', tur: 'dort', t: d.t.map((v) => v * r), kazanan: kazanan(d.t), sutunlar: Array.from({ length: S }, (_, c) => { const l = sutun(c); return { kisa: `${c + 1}. sütun`, e: `${c + 1}. sütun, ${l.length === R ? 'dolu, ' : ''}${l.length ? 'alttan üste ' + l.join(', ') : 'boş'}`, h: benim && l.length < R ? { k: 'at', c } : undefined }; }) }],
     };

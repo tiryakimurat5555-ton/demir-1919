@@ -69,11 +69,11 @@ export default {
     const d = b.d, benim = d.sira === k, m = maske(d);
     return {
       kisa: '',
-      durum: `Konu ${d.konu}. ${d.kelime.length} harfin ${m.filter((h) => h !== '_').length} tanesi açık`,
+      durum: `${d.konu}, ${d.kelime.length} harf`,
       oyuncular: d.puan.map((p) => `${p} puan`),
       bolgeler: [
-        { ad: `Kelime, ${d.kelime.length} harf`, tur: 'kelime', masa: true, harfler: m, e: m.map((h) => (h === '_' ? 'boş' : h)).join(', ') },
-        { ad: 'Harfler', tur: 'harfler', ogeler: ALFABE.map((h) => ({ id: h, e: d.acik.includes(h) ? `Var, ${h}` : d.yok.includes(h) ? `Yok, ${h}` : h, harf: h, v: d.acik.includes(h) ? 'var' : d.yok.includes(h) ? 'yok' : '', h: benim && !d.acik.includes(h) && !d.yok.includes(h) ? { k: 'harf', h } : undefined })) },
+        { ad: `Kelime, ${d.kelime.length} harf`, tur: 'kelime', masa: true, adsiz: true, harfler: m, e: m.map((h) => (h === '_' ? 'boş' : h)).join(', ') },
+        { ad: 'Harfler', tur: 'harfler', adsiz: true, ogeler: ALFABE.map((h) => ({ id: h, e: d.acik.includes(h) ? `Var, ${h}` : d.yok.includes(h) ? `Yok, ${h}` : h, harf: h, v: d.acik.includes(h) ? 'var' : d.yok.includes(h) ? 'yok' : '', h: benim && !d.acik.includes(h) && !d.yok.includes(h) ? { k: 'harf', h } : undefined })) },
       ],
       eylemler: benim ? [{ e: 'Kelimeyi söyle', girdi: 'Kelime', alan: 'v', h: { k: 'tahmin' } }] : [],
       bilgi: `${d.tur}. kelime, toplam ${b.ayar.kelime}.` + (d.yok.length ? ` Olmayan harfler ${d.yok.join(', ')}.` : ''),

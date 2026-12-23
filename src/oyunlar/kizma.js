@@ -57,6 +57,7 @@ export default {
     return {
       durum: benim && d.asama === 'at' ? (d.zar === 6 ? 'Altı attın, yeniden at' : d.deneme > 1 ? `Zar at, ${d.deneme} deneme hakkın var` : 'Zar at') : d.zar ? `Zar ${d.zar}` : 'Rakip zar atacak',
       kisa: benim && d.asama === 'at' && d.zar === 6 ? 'Yeniden at' : benim && d.deneme > 1 ? `${d.deneme} deneme hakkın var` : '',
+      oyuncuKisa: d.piyon.map((p) => `hedefte ${p.filter((x) => x > 39).length}`),
       oyuncular: d.piyon.map((p, i) => `${RENK[renk(b, i)]}, evde ${p.filter((x) => x === -1).length}, yolda ${p.filter((x) => x >= 0 && x < 40).length}, hedefte ${p.filter((x) => x > 39).length}`),
       bolgeler: [
         { ad: 'Tahta', tur: 'kizma', masa: true, zar: d.zar, piyonlar: d.piyon.map((p, i) => ({ renk: renk(b, i), yerler: p.map((x) => (x === -1 ? { ev: true } : x > 39 ? { hedef: x - 40 } : { yol: mutlak(b, i, x) })) })) },

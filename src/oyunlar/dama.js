@@ -108,6 +108,7 @@ export default {
     return {
       durum: (l[0] && l[0].al.length ? `${l[0].al.length} taş almak zorundasın. ` : '') + (d.son ? `Son hamle ${kareAdi(d.son.a)} ${kareAdi(d.son.b)}` : 'Oyun başlıyor'),
       kisa: l[0] && l[0].al.length ? `${l[0].al.length} taş almak zorundasın` : '',
+      oyuncuKisa: [0, 1].map((x) => `${say(x ? -1 : 1, 1)} taş${say(x ? -1 : 1, 2) ? `, ${say(x ? -1 : 1, 2)} dama` : ''}`),
       oyuncular: [0, 1].map((x) => `${say(x ? -1 : 1, 1)} taş, ${say(x ? -1 : 1, 2)} dama`),
       bolgeler: [{ ad: 'Tahta', tur: 'tahta', stil: 'dama', satir: 8, sutun: 8, son: d.son,
         gidis: l.map((h) => ({ a: h.yol[0], b: h.yol[h.yol.length - 1], h: hm(h), e: h.yol.slice(1).map(kareAdi).join(', sonra ') + (h.al.length ? `, ${h.al.length} taş al` : '') })),

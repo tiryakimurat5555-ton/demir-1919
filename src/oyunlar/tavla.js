@@ -158,6 +158,7 @@ export default {
     return {
       kisa: '',
       durum: d.zar.length ? `Kalan zar ${d.zar.join(', ')}` : benim ? 'Zar at' : 'Rakip oynuyor',
+      oyuncuKisa: [0, 1].map((x) => (d.kirik[x] ? `${d.kirik[x]} kırık` : d.cik[x] ? `${d.cik[x]} pul` : `yol ${pip(x)}`)),
       oyuncular: [0, 1].map((x) => `${+b.ayar.sayi > 1 ? d.sayi[x] + ' sayı, ' : ''}toplanan ${d.cik[x]} pul, kalan yol ${pip(x)}` + (d.kirik[x] ? `, ${d.kirik[x]} kırık` : '')),
       bolgeler: [
         { ad: 'Zarlar', tur: 'sira', masa: true, gizleBos: true, bos: 'Zar atılmadı', ogeler: d.zar.map((x, i) => ({ id: i, e: String(x), g: { t: 'zar', d: x } })) },

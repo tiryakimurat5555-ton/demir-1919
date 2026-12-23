@@ -45,12 +45,12 @@ export default {
   gorunum(b, k) {
     const d = b.d, x = SORULAR[d.liste[Math.min(d.no, d.liste.length - 1)]], benim = d.sira === k;
     return {
-      durum: `${Math.min(d.no + 1, d.liste.length)}. soru, toplam ${d.liste.length}`,
+      durum: `${x[0]}, ${Math.min(d.no + 1, d.liste.length)}. soru, toplam ${d.liste.length}`,
       kisa: '',
       oyuncular: d.puan.map((p, i) => `${p} puan, ${d.dogru[i]} doğru` + (d.cevap[i] >= 0 ? ', yanıtladı' : '')),
       bolgeler: [
-        { ad: x[0], tur: 'soru', masa: true, e: x[1] },
-        { ad: 'Şıklar', tur: 'liste', ogeler: d.sik.map((s, i) => ({ id: i, e: `${HARF[i]}. ${x[s]}`, h: benim ? { k: 'cevap', i } : undefined, dolu: d.cevap[k] === i, deger: d.cevap[k] === i ? 'yanıtın' : '' })) },
+        { ad: x[0], tur: 'soru', masa: true, adsiz: true, e: x[1] },
+        { ad: 'Şıklar', tur: 'liste', adsiz: true, ogeler: d.sik.map((s, i) => ({ id: i, e: `${HARF[i]}. ${x[s]}`, h: benim ? { k: 'cevap', i } : undefined, dolu: d.cevap[k] === i, deger: d.cevap[k] === i ? 'yanıtın' : '' })) },
       ],
     };
   },

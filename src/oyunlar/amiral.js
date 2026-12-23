@@ -20,13 +20,13 @@ export default {
     'Rakibin beş gemisini ilk batıran kazanır.',
   ],
   ayarlar: [{ id: 'tekrar', ad: 'İsabette yeniden atış', v: 'evet', secenekler: [['evet', 'Var'], ['hayir', 'Yok']] }],
-  kur(b) { Object.assign(b.d, { asama: 'diz', gemi: [[], []], atis: [[], []], dik: [false, false], sira: 0 }); b.yaz('Filolar diziliyor.', 'su'); },
+  kur(b) { Object.assign(b.d, { asama: 'diz', gemi: [rasgeleDiz(b), rasgeleDiz(b)], atis: [[], []], dik: [false, false], sira: 0 }); b.yaz('Filolar rastgele dizildi.', 'su'); },
   hamleler(d, k) {
     if (d.asama === 'diz') {
       const l = [], g = d.gemi[k];
       if (g.length === 5) l.push({ k: 'hazir' });
       l.push({ k: 'rasgele' });
-      if (g.length) l.push({ k: 'temizle' });
+      if (g.length === 5) l.push({ k: 'temizle' });
       if (g.length < 5) { l.push({ k: 'cevir' }); for (let c = 0; c < 100; c++) if (sigar(g, hucreler(c, GEMI[g.length][1], d.dik[k]))) l.push({ k: 'koy', c }); }
       return l;
     }
@@ -84,11 +84,11 @@ export default {
       const ey = [];
       if (benim) {
         if (!s) ey.push({ e: 'Filom hazır', h: { k: 'hazir' }, ana: true });
-        ey.push({ e: ben.length ? 'Yeniden rastgele diz' : 'Rastgele diz', h: { k: 'rasgele' }, ana: !!s && !ben.length });
+        ey.push({ e: s ? 'Rastgele diz' : 'Başka diz', h: { k: 'rasgele' } });
         if (s) ey.push({ e: d.dik[k] ? 'Yön: aşağı' : 'Yön: sağa', h: { k: 'cevir' } });
-        if (ben.length) ey.push({ e: 'Temizle', h: { k: 'temizle' } });
+        else ey.push({ e: 'Kendim dizeceğim', h: { k: 'temizle' } });
       }
-      return { durum: benim ? (s ? `${s[0]} için başlangıç karesi seç, ${s[1]} kare` : 'Filon dizildi') : 'Rakip filosunu diziyor', oyuncular: d.gemi.map((g, i) => (i === k ? `yerleşen ${g.length} gemi` : 'gemilerini diziyor')), bolgeler: [{ ad: 'Senin denizin', tur: 'tahta', stil: 'deniz', satir: 10, sutun: 10, hucreler: benimT, hizli: benim && !!s, katla: true }], eylemler: ey };
+      return { durum: benim ? (s ? `${s[0]}, ${s[1]} kare, yerini seç` : 'Filon hazır') : 'Rakip filosunu diziyor', oyuncuKisa: ['', ''], oyuncular: d.gemi.map((g, i) => (i === k ? `yerleşen ${g.length} gemi` : 'gemilerini diziyor')), bolgeler: [{ ad: 'Senin denizin', tur: 'tahta', stil: 'deniz', satir: 10, sutun: 10, hucreler: benimT, hizli: benim && !!s, katla: true }], eylemler: ey };
     }
     const hedef = Array.from({ length: 100 }, (_, c) => {
       const v = d.atis[k].includes(c), g = d.gemi[r].findIndex((x) => x.includes(c));

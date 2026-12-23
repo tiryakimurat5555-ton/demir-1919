@@ -24,9 +24,11 @@ for (const o of OYUNLAR.filter((x) => !SEC || SEC.split(',').includes(x.id))) te
         const ras = kip === 2 || (kip === 1 && k === 0);
         if (ras) {
           const l = o.hamleler(m.d, k, baglam(m)), g = masaGorunumu(m, k).g, eh = ek(g), sec = (g.eylemler || []).some((x) => x.secimli || x.girdi);
-          const set = new Set(eh.map(kanon));
+          // Aynı kartlar ekranda tek öğedir: kart numarası yerine türü karşılaştırılır
+          const tr = (h) => (['barut', 'binkm'].includes(o.id) && h.c !== undefined ? { ...h, c: m.d.eller[k].find((x) => x.id === h.c).t } : h);
+          const set = new Set(eh.map((h) => kanon(tr(h))));
           if (!l.length && !sec) { say(o.id, 'hamle yok'); break; }
-          if (!sec) for (const h of l) if (o.id !== 'yalanci' && !set.has(kanon(h))) say(o.id, 'ekranda yok: ' + Object.keys(h).join() + ' ' + h.k + ' ' + g.durum.replace(/\d+/g, '#'));
+          if (!sec) for (const h of l) if (o.id !== 'yalanci' && !set.has(kanon(tr(h)))) say(o.id, 'ekranda yok: ' + Object.keys(h).join() + ' ' + h.k + ' ' + g.durum.replace(/\d+/g, '#'));
           const h = (eh.length && R(4)) || !l.length ? eh[R(eh.length)] : l[R(l.length)];
           if (h) { const y = hamleYap(m, k, h); if (y) { say(o.id, `reddedildi ${h.k} ${y}`); botHamlesi(m); } } else botHamlesi(m);
         } else botHamlesi(m);
