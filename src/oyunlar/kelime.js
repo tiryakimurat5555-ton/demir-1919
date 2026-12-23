@@ -3,7 +3,7 @@ import { KONULAR } from '../veri/kelimeler';
 
 export const ALFABE = 'ABCÇDEFGĞHIİJKLMNOÖPRSŞTUÜVYZ'.split('');
 const SIK = 'AEİNRLIKDMYUTSBOÜŞZGÇHVĞCÖPFJ'.split('');
-const buy = (s) => buyukHarf(String(s)).replace(/[^A-ZÇĞİÖŞÜI]/g, '').replace(/Â/g, 'A');
+const buy = (s) => buyukHarf(String(s)).replace(/Â/g, 'A').replace(/Î/g, 'İ').replace(/Û/g, 'U').replace(/[^A-ZÇĞİÖŞÜI]/g, '');
 const TUM = Object.entries(KONULAR).flatMap(([konu, l]) => l.split(' ').map((w) => ({ konu, w: buy(w) })));
 const uyar = (w, d) => w.length === d.kelime.length && [...w].every((h, i) => (d.acik.includes(d.kelime[i]) ? h === d.kelime[i] : !d.acik.includes(h) && !d.yok.includes(h)));
 function yeni(b) {
@@ -49,7 +49,7 @@ export default {
     const n = [...d.kelime].filter((x) => x === h.h).length;
     if (n) {
       d.acik.push(h.h); d.puan[k] += n * 10;
-      const yerler = [...d.kelime].map((x, i) => (x === h.h ? i + 1 : 0)).filter(Boolean).join(' ve ');
+      const yerler = [...d.kelime].map((x, i) => (x === h.h ? i + 1 : 0)).filter(Boolean).join(', ').replace(/, (\d+)$/, ' ve $1');
       b.yap(k, `${h.h} harfini buldu, ${yerler}. harf`, 'topla', `${h.h} var, ${yerler}. harf`);
       if (!maske(d).includes('_')) return bitti(b);
     } else { d.yok.push(h.h); b.yap(k, `${h.h} dedi, yok`, 'iska', `${h.h} yok`); d.sira = b.sonraki(k); }

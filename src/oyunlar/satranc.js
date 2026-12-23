@@ -111,10 +111,10 @@ export default {
     'Piyon düz ilerler, çapraz alır; ilk hamlesinde iki kare gidebilir. At L biçiminde, fil çapraz, kale düz, vezir her yöne gider. Şah bir kare gider.',
     'Rok, geçerken alma ve piyonun son satırda vezir, kale, fil ya da ata dönüşmesi vardır.',
     'Şahı tehdit edilen oyuncu şahını kurtarmak zorundadır; kurtaramazsa mat olur ve kaybeder.',
-    'Hamlesi kalmayan ama şah çekilmemiş oyuncu pattır, oyun berabere biter. Aynı konumun üç kez oluşması, elli hamle taş alınmaması ve mat için yetersiz taş da beraberliktir.',
+    'Hamlesi kalmayan ama şah çekilmemiş oyuncu pattır, oyun berabere biter. Aynı konumun üç kez oluşması, elli hamle boyunca taş alınmaması ve piyon sürülmemesi ve mat için yetersiz taş da beraberliktir.',
   ],
   ayarlar: [{ id: 'renk', ad: 'Masayı kuranın rengi', v: 'sans', secenekler: [['sans', 'Şansa'], ['beyaz', 'Beyaz'], ['siyah', 'Siyah']] }],
-  kur(b) { Object.assign(b.d, { o: basla(), beyaz: b.ayar.renk === 'beyaz' ? 0 : b.ayar.renk === 'siyah' ? 1 : b.tam(2), son: null, gecmis: {}, alinan: [[], []] }); b.d.sira = b.d.beyaz; b.yaz(`${b.ad(b.d.beyaz)} beyaz taşlarla başlıyor.`, 'tas'); },
+  kur(b) { Object.assign(b.d, { o: basla(), beyaz: b.ayar.renk === 'beyaz' ? 0 : b.ayar.renk === 'siyah' ? 1 : b.tam(2), son: null, gecmis: { [imza(basla())]: 1 }, alinan: [[], []] }); b.d.sira = b.d.beyaz; b.yaz(`${b.ad(b.d.beyaz)} beyaz taşlarla başlıyor.`, 'tas'); },
   hamleler: (d) => [...hamleler(d.o).map((h) => ({ k: 'oyna', ...h })), { k: 'cekil' }],
   oyna(b, k, h) {
     const d = b.d, r = 1 - k;
@@ -146,7 +146,7 @@ export default {
       const yeni = [];
       for (const [, h] of sira) {
         const y = hamleYap(o, h);
-        const p = -ara(y, der - 1, -1e9, -a, say) + b.r() * 8 - (b.d.gecmis[imza(y)] || 0) * 60;
+        const p = -ara(y, der - 1, -1e9, 8 - a, say) + b.r() * 8 - (b.d.gecmis[imza(y)] || 0) * 60;
         if (say.bitti) break;
         yeni.push([p, h]);
         if (p > a) { a = p; dSec = h; }

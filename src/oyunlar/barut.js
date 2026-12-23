@@ -77,7 +77,7 @@ export default {
   hamleler(d, k, b) {
     if (d.asama === 'dur') return [{ k: 'gecsin' }, { k: 'dur' }];
     if (d.asama === 'ver') return d.eller[k].map((c) => ({ k: 'ver', c: c.id }));
-    if (d.asama === 'gom') return [0, 1, 2, 3, 4].filter((i) => i <= d.deste.length).map((i) => ({ k: 'gom', i })).concat(d.deste.length > 5 ? [{ k: 'gom', i: -1 }] : [], [{ k: 'gom', i: 'alt' }]);
+    if (d.asama === 'gom') return [0, 1, 2, 3, 4].filter((i) => !i || i < d.deste.length).map((i) => ({ k: 'gom', i })).concat(d.deste.length > 5 ? [{ k: 'gom', i: -1 }] : [], d.deste.length ? [{ k: 'gom', i: 'alt' }] : []);
     const l = [{ k: 'cek' }], rk = canli(d).filter((i) => i !== k), el = d.eller[k], say = {};
     el.forEach((c) => { say[c.t] = (say[c.t] || 0) + 1; });
     const dolu = rk.filter((i) => d.eller[i].length);
@@ -103,9 +103,9 @@ export default {
   },
   bot(b, k, z) {
     const d = b.d, l = this.hamleler(d, k, b), el = d.eller[k];
-    if (d.asama === 'dur') { const h = d.bekleyen; const bana = h.kime === k || (h.t === 'saldir' && ileri(b, h.kim) === k); return { k: (h.engel ? h.kim === k : bana || (z > 1 && b.r() < 0.12)) && b.r() < [0.4, 0.75, 0.9][z] ? 'dur' : 'gecsin' }; }
+    if (d.asama === 'dur') { const h = d.bekleyen; const bana = h.kime === k || (h.t === 'saldir' && ileri(b, h.kim) === k); return { k: (h.engel ? h.kim === k : bana) && b.r() < [0.4, 0.75, 0.9][z] ? 'dur' : 'gecsin' }; }
     if (d.asama === 'ver') { const dg = (c) => (kedi(c.t) ? 0 : c.t === 'su' ? 9 : c.t === 'dur' ? 6 : 3); return { k: 'ver', c: [...el].sort((x, y) => dg(x) - dg(y))[0].id }; }
-    if (d.asama === 'gom') return z > 0 ? { k: 'gom', i: b.r() < 0.6 ? 0 : 1 } : b.sec(l);
+    if (d.asama === 'gom') return z > 0 ? { k: 'gom', i: b.r() < 0.6 || d.deste.length < 2 ? 0 : 1 } : b.sec(l);
     const fk = canli(d).length - 1, ris = fk / d.deste.length;
     const ust = d.deste[d.deste.length - 1], bil = (d.gorulen[k] || []).includes(ust.id);
     const tehlike = bil ? (ust.t === 'fici' ? 1 : 0) : ris;

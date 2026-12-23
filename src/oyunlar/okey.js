@@ -12,7 +12,9 @@ export const bitisler = (el, ok) => {
   if (el.length !== 15) return [];
   if (elDiz(el, ok).kalan.length > 1 && ciftDiz(el, ok).ciftler.length < 7) return [];
   const g = new Set();
-  return el.filter((x) => { const a = jokerMi(x, ok) ? -5 : etkin(x, ok); if (g.has(a)) return false; g.add(a); return biter(el.filter((y) => y !== x), ok); });
+  const cift = (x) => ciftDiz(el.filter((y) => y !== x), ok).ciftler.length === 7;
+  // Çok puan getiren bitiş önce: okey atarak ya da çiftle
+  return el.filter((x) => { const a = jokerMi(x, ok) ? -5 : etkin(x, ok); if (g.has(a)) return false; g.add(a); return biter(el.filter((y) => y !== x), ok); }).map((x) => [x, jokerMi(x, ok) || cift(x) ? 0 : 1]).sort((x, y) => x[1] - y[1]).map((x) => x[0]);
 };
 function elBaslat(b) {
   const d = b.d;
@@ -52,7 +54,7 @@ export default {
     if (h.k === 'yerden') { const c = d.atilan[b.sonraki(k, -1)].pop(); d.eller[k].push(c); d.asama = 'at'; b.yap(k, `yerden ${tasAdi(c, d.ok)} aldı`, 'tascek'); return; }
     d.eller[k].splice(d.eller[k].indexOf(h.c), 1);
     if (h.k === 'bitir') {
-      const cift = elDiz(d.eller[k], d.ok).kalan.length > 0;
+      const cift = ciftDiz(d.eller[k], d.ok).ciftler.length === 7;
       const okeyle = jokerMi(h.c, d.ok);
       const c = cift || okeyle ? 4 : 2;
       b.yap(k, `${okeyle ? 'okey atarak' : cift ? 'çiftle' : tasAdi(h.c, d.ok) + ' atarak'} bitti`, 'elbitti', `${okeyle ? 'Okey atarak' : cift ? 'Çiftle' : tasAdi(h.c, d.ok) + ' atarak'} bitirdin`);
@@ -87,7 +89,7 @@ export default {
       return { k: 'cek' };
     }
     const bt = bitisler(el, ok);
-    if (bt.length) return { k: 'bitir', c: bt.find((x) => jokerMi(x, ok)) ?? bt[0] };
+    if (bt.length) return { k: 'bitir', c: bt[0] };
     const cf = ciftDiz(el, ok);
     const kalan = cf.ciftler.length >= 5 ? cf.kalan : elDiz(el, ok).kalan;
     const gor = {};

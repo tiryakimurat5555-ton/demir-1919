@@ -57,6 +57,8 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   Sunucu ileride Galaktik İmparatorluk'un sunucusuyla ortak olabilir; Murat isteyince.
 - 4.0 (22 Aralık, Murat: "Uygulamayı her açıdan geliştir genişlet"): Mangala, Hafıza, Taş Kâğıt Makas; İpucu (masa.js ipucu, hamleAdi), Hamleni geri al (oyunda `geriAl: true`),
   günün oyunu, turnuva (Oyun salonu içinde), kutlama.js, lacivert ve orman renkleri, 284 soru, 550 kelime. Oyun bayrakları: `geriAl`, `ipucuYok`; öğede `sade` → "Oynanmaz" denmez.
+- 4.1 (23 Aralık, Murat: "Oyunları botlar ile defalarca oyna ve hataları düzelt"): testler/karma.test.js (rastgele + bilgisayar partileri, N=300 OYUN=okey ile çoğaltılır) ve duzeltme.test.js.
+  Dama ve satrançta kök aramanın penceresi şans payı kadar geniş olmalı (yoksa zor bilgisayar kötü oynar). Scopa tek denk kart kuralı, okeyde çift bitiş puanı, dominoda kilit eşitliği düzeldi.
 
 ## Yayın
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,

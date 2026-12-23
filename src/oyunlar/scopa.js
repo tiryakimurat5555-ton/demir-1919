@@ -8,7 +8,9 @@ export function alimlar(yer, c, escoba) {
   const l = [];
   const ara = (i, t, s) => { if (t === hedef && s.length) { l.push(s); return; } if (i >= yer.length || t > hedef) return; ara(i + 1, t + deger(yer[i]), [...s, yer[i]]); ara(i + 1, t, s); };
   ara(0, 0, []);
-  return l;
+  // Scopa kuralı: tek başına denk kart varsa toplam yapılamaz, o alınır
+  const tek = l.filter((x) => x.length === 1);
+  return !escoba && tek.length ? tek : l;
 }
 function dagit(b) {
   const d = b.d;
@@ -46,8 +48,8 @@ export default {
   ozet: 'Yerdeki kartları değerleriyle topla, masayı süpür.',
   kurallar: [
     'İtalyan oyunudur, astan 10’a kadar kırk kartla oynanır; as 1 sayılır. Yere dört kart açılır, herkese üçer kart dağıtılır. Kartlar bitince yeniden dağıtılır.',
-    'Attığın kart yerdeki bir karta ya da toplamı ona eşit birkaç karta denkse onları alırsın. Birden çok yol varsa seçersin. Denk kart yoksa kartın yerde kalır.',
-    'Yerdeki bütün kartları tek seferde alırsan scopa olur, 1 puan.',
+    'Attığın kart yerdeki bir karta ya da toplamı ona eşit birkaç karta denkse onları alırsın. Tek başına denk kart varken toplam yapılmaz. Birden çok yol varsa seçersin. Denk kart yoksa kartın yerde kalır.',
+    'Yerdeki bütün kartları tek seferde alırsan scopa olur, 1 puan. Elin en son atılan kartıyla scopa olmaz.',
     'Deste bitince sayılır: en çok kart 1, en çok karo 1, en çok yedili 1, karo yedili 1 puan. Eşitlikte kimse almaz. Yerde kalanlar son alana gider.',
     'Escoba türünde attığın kart ile aldıkların toplam 15 etmelidir. Ters oyunda her puan rakiplere yazılır, yani toplamamaya çalışırsın.',
     'Hedefe ulaşan, en yakın rakibinden en az iki puan öndeyse kazanır; değilse oyun sürer.',
@@ -66,7 +68,8 @@ export default {
       d.yer = d.yer.filter((c) => !h.al.includes(c));
       d.alinan[k].push(h.c, ...h.al); d.sonAlan = k;
       b.yap(k, `${kartAdi(h.c)} ile ${ve(h.al.map(kartAdi))} aldı`, 'topla');
-      if (!d.yer.length) { d.scopa[k]++; b.yap(k, 'scopa yaptı', 'pisti'); }
+      const sonEl = d.deste.length < b.n && d.eller.every((e) => !e.length);
+      if (!d.yer.length && !sonEl) { d.scopa[k]++; b.yap(k, 'scopa yaptı', 'pisti'); }
     } else { d.yer.push(h.c); b.yap(k, `${kartAdi(h.c)} attı`, 'kart'); }
     d.sira = b.sonraki(k);
     if (d.eller.every((e) => !e.length)) { if (d.deste.length >= b.n) dagit(b); else elBitir(b); }

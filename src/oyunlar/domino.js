@@ -34,7 +34,7 @@ export default {
   kurallar: [
     'Herkese yedi taş dağıtılır. Sıran gelince yerdeki dizinin iki ucundan birine, sayısı uyan bir taş koyarsın.',
     'Uyan taşın yoksa depodan çekersin. Depo boşsa sıran geçer.',
-    'Taşlarını ilk bitiren, rakiplerin elinde kalan noktaların toplamını puan olarak alır. Kimse oynayamazsa elinde en az nokta olan alır.',
+    'Taşlarını ilk bitiren, rakiplerin elinde kalan noktaların toplamını puan olarak alır. Kimse oynayamazsa elinde en az nokta olan alır; eşitse el yinelenir.',
     'Hedef puana ilk ulaşan kazanır.',
   ],
   ayarlar: [{ id: 'hedef', ad: 'Hedef', v: '50', secenekler: [['1', 'Tek el'], ['50', '50 puan'], ['100', '100 puan']] }],
@@ -60,6 +60,7 @@ export default {
         const p = d.eller.map(puan);
         const en = Math.min(...p);
         b.yaz('Oyun kilitlendi, elinde en az nokta olan kazanıyor.', 'ceza');
+        if (p.filter((x) => x === en).length > 1) { b.yaz('En az nokta eşit çıktı, bu eli kimse almadı.'); d.el++; return elBaslat(b); }
         return elBitir(b, p.indexOf(en));
       }
       d.sira = b.sonraki(k);

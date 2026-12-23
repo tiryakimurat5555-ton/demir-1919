@@ -51,7 +51,7 @@ export default {
     'Yola çıkmak için önce yeşil ışık gerekir. Sonra mil kartlarıyla ilerlersin. Bitişe tam sayıyla varmalısın; fazlası oynanamaz. 200 mil kartını en çok iki kez kullanabilirsin.',
     'Rakiplerine engel atabilirsin: lastik patladı, benzin bitti, kaza, kırmızı ışık durdurur; hız sınırı 50 milden büyük kartları engeller.',
     'Her engelin çaresi vardır: yedek lastik, benzin, tamir, yeşil ışık, sınır sonu. Lastik, benzin ve kazadan sonra yola devam için yeniden yeşil ışık gerekir.',
-    'Koruma kartları o engele karşı kalıcı koruma sağlar. Geçiş üstünlüğü hem kırmızı ışıktan hem hız sınırından korur ve yeşil ışık gerektirmez. Sana engel atıldığında koruman elindeyse kendiliğinden oynanır ve sıra sana geçer.',
+    'Koruma kartları o engele karşı kalıcı koruma sağlar. Geçiş üstünlüğü hem kırmızı ışıktan hem hız sınırından korur ve yeşil ışık gerektirmez. Engelin sürerken oynadığın koruma onu da kaldırır ve hemen yola devam edersin. Sana engel atıldığında koruman elindeyse kendiliğinden oynanır ve sıra sana geçer.',
   ],
   ayarlar: [{ id: 'yol', ad: 'Yol', v: '1000', secenekler: [['500', '500 mil'], ['700', '700 mil'], ['1000', '1000 mil']] }],
   kur(b) {
@@ -104,7 +104,8 @@ export default {
       d.eller[h.h].splice(d.eller[h.h].indexOf(kr), 1);
       koru(b, h.h, kr);
       b.yap(h.h, `${adi(kr)} ile engeli boşa çıkardı`, 'pisti');
-      cek(b, h.h);
+      const yeni = cek(b, h.h);
+      if (yeni) b.ozel(h.h, `${adi(yeni)} çektin.`, 'cek');
       return sirayaGec(b, h.h);
     }
     if (c.t === 'hs') y.sinir = true; else { y.engel = c.t; y.yesil = false; }

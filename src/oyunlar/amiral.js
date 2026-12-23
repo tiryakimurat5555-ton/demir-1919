@@ -44,7 +44,7 @@ export default {
     const i = d.gemi[r].findIndex((g) => g.includes(h.c));
     if (i < 0) { b.yap(k, `${ad(h.c)} karesine attı, ıska`, 'iska', `${ad(h.c)}, ıska`); d.sira = r; return; }
     const bat = batti(d.gemi[r][i], d.atis[k]);
-    b.yap(k, bat ? `${ad(h.c)} karesinde ${GEMI[i][0]} batırdı` : `${ad(h.c)} karesinde isabet aldı`, bat ? 'batti' : 'isabet', bat ? `${ad(h.c)}, isabet. ${GEMI[i][0]} battı` : `${ad(h.c)}, isabet`);
+    b.yap(k, bat ? `${ad(h.c)} karesinde ${GEMI[i][0]} batırdı` : `${ad(h.c)} karesini vurdu`, bat ? 'batti' : 'isabet', bat ? `${ad(h.c)}, isabet. ${GEMI[i][0]} battı` : `${ad(h.c)}, isabet`);
     if (d.gemi[r].every((g) => batti(g, d.atis[k]))) { const p = [0, 1].map((x) => d.gemi[1 - x].filter((g) => batti(g, d.atis[x])).length); return b.bitir(p, { birim: 'gemi' }); }
     if (b.ayar.tekrar !== 'evet') d.sira = r;
   },

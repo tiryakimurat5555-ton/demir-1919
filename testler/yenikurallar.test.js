@@ -19,7 +19,7 @@ test('doksan dokuz: kart değerleri ve jetonlar', () => {
   [k, m] = dene(10, kart(0, 11)); expect(m.d.sira).toBe((k + 2) % 3);
 });
 test('scopa ve escoba alımları', () => {
-  expect(alimlar([kart(0, 7), kart(1, 3), kart(2, 4)], kart(3, 7), false).length).toBe(2);
+  expect(alimlar([kart(0, 7), kart(1, 3), kart(2, 4)], kart(3, 7), false)).toEqual([[kart(0, 7)]]);
   expect(alimlar([kart(0, 9), kart(1, 4), kart(2, 5)], kart(3, 6), true).length).toBe(2);
 });
 test('barut: Dur, Dur ile bozulur; susuz fıçı eler', () => {

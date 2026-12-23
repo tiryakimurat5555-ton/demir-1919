@@ -64,7 +64,7 @@ export default {
     'Taşlar bir kare ileri ya da yana gider; geri ve çapraz gitmez. Yanındaki rakip taşın arkası boşsa üstünden atlayıp onu alır.',
     'Alma zorunludur ve en çok taş alınan yol seçilmelidir. Art arda almalar tek hamlede yapılır.',
     'Son satıra ulaşan taş dama olur; düz yönlerde istediği kadar gider ve uzaktan alabilir.',
-    'Rakibin taşlarını bitiren ya da hamlesiz bırakan kazanır. Kırk hamle boyunca taş alınmaz ve taş ilerlemezse oyun berabere biter.',
+    'Rakibin taşlarını bitiren ya da hamlesiz bırakan kazanır. Kırk hamle boyunca taş alınmaz ve taş ilerlemezse oyun berabere biter. İki tarafta da tek dama kalırsa yine beraberedir.',
   ],
   ayarlar: [],
   kur(b) { const t = Array(64).fill(0); for (let i = 8; i < 24; i++) t[i] = -1; for (let i = 40; i < 56; i++) t[i] = 1; Object.assign(b.d, { t, bos: 0, son: null, sira: b.tam(2) }); b.yaz(`${b.ad(b.d.sira)} başlıyor.`, 'tas'); },
@@ -82,7 +82,7 @@ export default {
     if (oldu) b.yap(k, 'dama yaptı', 'pisti');
     if (!damaHamleleri(d.t, -r).length) return b.bitir([0, 1].map((x) => (x === k ? 1 : 0)));
     const say = (x) => d.t.filter((y) => y * x > 0);
-    if (d.bos >= 80 || (say(1).length === 1 && say(-1).length === 1 && Math.abs(say(1)[0]) === 2 && Math.abs(say(-1)[0]) === 2)) return b.bitir([0.5, 0.5]);
+    if (d.bos >= 80 || (say(1).length === 1 && say(-1).length === 1 && Math.abs(say(1)[0]) === 2 && Math.abs(say(-1)[0]) === 2 && !damaHamleleri(d.t, -r)[0].al.length)) return b.bitir([0.5, 0.5]);
     d.sira = 1 - k;
   },
   bot(b, k, z) {
@@ -94,7 +94,8 @@ export default {
     let sec = l[0];
     for (let der = 1; der <= [1, 3, 6][z] && !say.bitti; der++) {
       let a = -1e9, s = null;
-      for (const h of l) { const p = -ara(oynat(t, h, r), -r, der - 1, -1e9, -a, say) + b.r() * 3 - (geri(h) ? 25 : 0); if (say.bitti) break; if (p > a) { a = p; s = h; } }
+      // Pencere şans payı kadar geniş: yoksa elenen kötü hamle, şans payıyla en iyiyi geçer
+      for (const h of l) { const p = -ara(oynat(t, h, r), -r, der - 1, -1e9, 3 - a, say) + b.r() * 3 - (geri(h) ? 25 : 0); if (say.bitti) break; if (p > a) { a = p; s = h; } }
       if (s && !say.bitti) sec = s;
     }
     return hm(sec);

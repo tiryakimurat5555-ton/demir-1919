@@ -122,7 +122,7 @@ export default {
     const d = b.d, el = d.eller[k];
     if (d.asama === 'ihale') {
       let [g] = enIyiKoz(el);
-      if (esli(b)) g += 2.2;
+      if (esli(b)) g += d.sahip >= 0 && d.sahip % 2 === k % 2 ? 0.5 : 2.2; // ihale eşindeyse kolay kolay yükseltme
       const s = Math.max(5, d.teklif + 1);
       return Math.floor(g + (z === 0 ? b.r() * 2 - 1 : 0.3)) >= s ? { k: 'soyle', s } : { k: 'pas' };
     }
