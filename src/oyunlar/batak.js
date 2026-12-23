@@ -198,6 +198,8 @@ export default {
     const eylemler = [];
     if (gom) eylemler.push({ e: 'Seçilenleri göm', eSay: '{n} kartı göm', h: { k: 'gom' }, secimli: true, ana: true });
     else if (d.sira === k && d.asama !== 'oyun') for (const h of this.hamleler(d, k, b)) eylemler.push({ e: h.k === 'pas' ? 'Pas' : h.k === 'soyle' ? `${h.s} de` : `Koz ${TURLER[h.t]}`, h });
+    // Sayılar çoksa ilk altısı düğme olur, gerisi tek düğmenin içinde açılır
+    if (eylemler.length > 8) { const say = eylemler.filter((x) => x.h.k === 'soyle').slice(6); eylemler.splice(eylemler.length - say.length, say.length, { e: 'Daha çok', soru: 'Kaç el?', secenek: say }); }
     const sz = (i) => (mc ? (soz[i] ? `, sözü ${soz[i]}` : '') : d.sahip === i && d.asama !== 'ihale' ? `, ihale ${d.teklif}` : '');
     return {
       durum, kisa: d.asama === 'oyun' && d.yer.length ? '' : undefined,

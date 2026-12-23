@@ -5,6 +5,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { ARA, BOY, useTema, YAZI } from './tema';
 import { useAyar } from './ayarlar';
 import { cal } from '../ses/ses';
+import { isRunningInExpoGo } from 'expo';
 import { soyle } from '../ses/anlatici';
 
 export const GIZLI = { accessible: false, accessibilityElementsHidden: true, importantForAccessibility: 'no-hide-descendants', 'aria-hidden': true };
@@ -151,6 +152,8 @@ export const Girdi = React.forwardRef(function Girdi({ ad, hata, parola, gosters
   );
 });
 
+// Expo Go sağ üste kendi yuvarlak düğmesini koyar; sağdaki düğmemiz altında kalmasın. Kurulan uygulamada bu boşluk yoktur
+const EXPO_GO = Platform.OS === 'ios' && isRunningInExpoGo();
 export function UstSerit({ ad, geri, geriAd = 'Geri', sag, baslikRef, kucuk }) {
   const { r } = useTema();
   return (
@@ -162,6 +165,7 @@ export function UstSerit({ ad, geri, geriAd = 'Geri', sag, baslikRef, kucuk }) {
       ) : null}
       <Yazi ref={baslikRef} boy={kucuk ? 'metin' : 'baslik'} agirlik="agir" baslik numberOfLines={2} stil={{ flex: 1 }}>{ad}</Yazi>
       {sag}
+      {sag && EXPO_GO ? <View style={{ width: 34 }} /> : null}
     </View>
   );
 }

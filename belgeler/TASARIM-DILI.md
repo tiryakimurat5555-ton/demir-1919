@@ -50,6 +50,10 @@ Bir bilgi ekranda bir kez okunur:
 - Elin ve yerdeki kartlar ortalanır, sıralar dengeli bölünür (5 kart: 3 + 2). Istakadaki okey taşları sola dayalıdır.
 - Oyuncular eşit sütunlardadır: 2 ve 4 kişi ikişer; 3, 5, 6 kişi üçer ve bilgisi adının altında; 7, 8 kişi dörder.
 
+## Anlatım kesilmesin
+- Bir öğe sıra değişince silinip yeniden kurulmaz: aynı anahtar, aynı bileşen (Pressable) kalır; yalnız etiketi ve rolü değişir. Yoksa VoiceOver odağı yeni öğeye düşürür, onu baştan okur ve o anki sözü keser.
+- Oyun olayları `olaySoyle` ile söylenir (300 ms bekler, yeni oyunda 1000 ms). Oyun başlarken odak elle taşınmaz.
+
 ## Derli toplu ekran
 - Yan yana düğmeler hep eş genişliktedir (`Izgara`): kısa adlar dörder, uzunlar ikişer, tek kalan sırayı doldurur. Ana eylem (safran) hep en altta ve en sondadır; oyun içinde, masada ve sonuçta aynı yerdedir.
 - Hesap, ayar ve salon işleri satırdır; satırların içinde düğme bulunmaz. Oyunlar her yerde aynı taş ızgarasıyla gösterilir (`OyunIzgara`), sütun sayısı sıraları dolduracak biçimde seçilir.

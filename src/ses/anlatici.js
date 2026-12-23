@@ -14,6 +14,14 @@ export const okuyucuDinle = (f) => { dinleyen.add(f); return () => dinleyen.dele
 // Ekran okuyucu açıkken hamle listeleri öne gelir, büyük tahtalar isteğe bağlı açılır
 export const useOkuyucu = () => useSyncExternalStore(okuyucuDinle, () => (typeof window !== 'undefined' && window.__okuyucu !== undefined ? window.__okuyucu : okuyucu), () => false);
 
+// Oyun olayları için: ekran değişince VoiceOver önce üstünde durduğu öğeyi okur ve araya giren sözü keser.
+// Bu yüzden olaylar kısa bir süre bekletilir, sonra sırayla kuyruğa girer. 'bekle' yeni ekranda daha uzundur.
+let acilis = 0;
+export function olaySoyle(metin, bekle = 300) {
+  if (!okuyucu || ayarOku().anlatim !== 'oto') return soyle(metin);
+  acilis = Math.max(acilis, Date.now() + bekle);
+  setTimeout(() => soyle(metin), acilis - Date.now());
+}
 export function soyle(metin, { kes = false } = {}) {
   if (!metin) return;
   const a = ayarOku().anlatim;

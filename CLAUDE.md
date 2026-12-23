@@ -71,6 +71,9 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   Varsayılan değişenler: Uno üst üste ekleme kapalı ve artı 4 itirazı var, Exploding Kittens özgün deste, Scopa primiera, tavla vur kaç yasak. testler/turler.test.js (Chess960 ve çapraz dama hamle sayıları bilinen değerlerle).
 - 8.1 (23 Aralık, Murat: "Ekranları derli toplu hale getir güzelce"): masa boşluğu doldurur, elin altta, eş genişlikte düğmeler (Izgara), oyuncu sütunları, OyunIzgara, BosEkran, menü ikonları src/arayuz/ikon.js.
   Sınama: 390x800 ve 375x647, yazı boyu 1 ve 1.36, 2 ile 8 kişi. Bilinen: çok büyük yazıda dört kişilik Kızma Birader biraz kayar.
+- 8.2 (23 Aralık, Murat yazısız ekran kaydı gönderdi: 8.1'de iPhone + VoiceOver ile Pişti). Kayıttan duyulan: sıra gelince elindeki kart yeniden okunup "Sıra sende"yi kesiyor, açılış anlatımı yutuluyor.
+  Nedeni View ↔ Pressable değişimi (yeniden kurulma) idi; düzeltildi. Sınama: /tmp/s/kalici.py mantığı, yani sıra değişince DOM öğeleri yerinde kalıyor mu. Expo Go'nun mavi düğmesi Menü'nün üstüne geliyordu; Expo Go'da sağa boşluk.
+  Yazısız kayıtta ses ve görüntüden kanıtlı hatayı düzelt, tasarımı değiştirme. Ses yazıya dökme: sherpa-onnx + GitHub sürümündeki whisper turbo modeli çalışıyor.
 
 ## Yayın
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,

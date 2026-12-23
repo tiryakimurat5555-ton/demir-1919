@@ -9,7 +9,7 @@ import Kutlama from '../arayuz/kutlama';
 import Bolge, { bolgeOku, sessizMi } from '../arayuz/bolgeler';
 import { oyunBul } from '../oyunlar';
 import { cal } from '../ses/ses';
-import { soyle } from '../ses/anlatici';
+import { olaySoyle, soyle } from '../ses/anlatici';
 import { ayarMetni, KisiSayisi, Kurallar, Secenekler, ZORLUK } from './OyunSayfasi';
 import { cevrimici } from '../sunucu';
 import { ayarYaz, useAyar } from '../arayuz/ayarlar';
@@ -34,12 +34,14 @@ function useOlaylar(masa) {
     const bitti = masa.durum === 'bitti' && durumSon.current === 'oynaniyor';
     const benim = masa.durum === 'oynaniyor' && masa.sira === masa.ben;
     const siraGeldi = benim && siraSon.current !== true;
+    // Oyun yeni başladıysa basılan düğme kaybolmuştur: ekran okuyucu yerleşsin, açılış ondan sonra anlatılsın
+    const basladi = !ilk && masa.durum === 'oynaniyor' && durumSon.current !== 'oynaniyor';
     siraSon.current = benim;
     durumSon.current = masa.durum;
     if (bitti && masa.sonuc) { const s = masa.sonuc.siralama.find((x) => x.k === masa.ben); sesler.push(masa.sonuc.berabere || !s ? 'bitis' : s && s.yer === 1 ? 'kazandin' : 'kaybettin'); }
     sesler.forEach((a, i) => setTimeout(() => cal(a), i * 230));
     if (siraGeldi && masa.koltuklar.length > 1) { setTimeout(() => cal('sira'), sesler.length * 230); { const k = yeni.length && masa.g.kisa !== undefined ? masa.g.kisa : masa.g.durum; parca.push(k ? `Sıra sende. ${k}.` : 'Sıra sende.'); } } else if (ilk && masa.g) parca.push(`${masa.g.durum}.`);
-    if (parca.length) soyle(parca.join(' ').replace(/\.\./g, '.'));
+    if (parca.length) olaySoyle(parca.join(' ').replace(/\.\./g, '.'), basladi || ilk ? 1000 : 300);
   }, [masa]);
 }
 
@@ -163,7 +165,7 @@ function Oynanis({ masa, istek, git, ana, hataSoyle, bildir }) {
   useEffect(() => setSecim([]), [cImza]);
   // Panel açıkken oyun ilerlediyse (süre doldu, oyun bitti) eski seçenekler kapanır
   useEffect(() => setSoru(null), [masa.hamleNo]);
-  useEffect(() => { odakla(durumRef, 500); }, []);
+  useEffect(() => { if (masa.hamleNo) odakla(durumRef, 500); }, []); // yarım kalan oyuna dönünce; yeni oyunda açılış anlatımı yeter
   useEffect(() => { if (bitti) odakla(bas, 900); }, [bitti]);
   useEffect(() => { if (!masa.sonAn) { setKalan(0); return; } const f = () => setKalan(Math.max(0, Math.ceil((masa.sonAn - Date.now()) / 1000))); f(); const t = setInterval(f, 1000); return () => clearInterval(t); }, [masa.sonAn]);
 
@@ -249,7 +251,7 @@ function Oynanis({ masa, istek, git, ana, hataSoyle, bildir }) {
       {sonuc ? (
         <View style={{ gap: ARA.s, padding: ARA.l, paddingBottom: Math.max(kenar.bottom, ARA.l), borderTopWidth: 1, borderTopColor: r.kenar }}>
           {masa.turnuva ? null : <Tas e="Masadan ayrıl" bas={async () => { await istek('ayril'); ana(); }} />}
-          {masa.turnuva && !sonuc.berabere ? <Tas tur="ana" e="Turnuvaya dön" bas={async () => { await istek('ayril'); ana(); git('turnuva'); }} /> : masa.kurucu ? <Tas tur="ana" e="Yeniden oyna" bas={async () => { const y = await istek('baslat'); if (!y.tamam) hataSoyle(y.hata); else odakla(durumRef, 500); }} /> : <Yazi>Yeni oyunu {masa.kuran} başlatabilir.</Yazi>}
+          {masa.turnuva && !sonuc.berabere ? <Tas tur="ana" e="Turnuvaya dön" bas={async () => { await istek('ayril'); ana(); git('turnuva'); }} /> : masa.kurucu ? <Tas tur="ana" e="Yeniden oyna" bas={async () => { const y = await istek('baslat'); if (!y.tamam) hataSoyle(y.hata); }} /> : <Yazi>Yeni oyunu {masa.kuran} başlatabilir.</Yazi>}
         </View>
       ) : eylemler.length ? (
         <View style={{ maxHeight: '38%', borderTopWidth: 1, borderTopColor: r.kenar }}>
