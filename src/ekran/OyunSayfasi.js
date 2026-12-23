@@ -1,8 +1,8 @@
 // Kurallar ve masanın seçenekleri
-import React from 'react';
+import React, { useState } from 'react';
 import { View } from 'react-native';
 import { ARA, useTema } from '../arayuz/tema';
-import { Bolum, Sayfa, SecimSatiri, Satir, Tas, Yazi } from '../arayuz/bilesen';
+import { Bolum, Panel, Sayfa, SecimSatiri, Satir, Tas, Yazi } from '../arayuz/bilesen';
 import { oyunBul } from '../oyunlar';
 import { ayarYaz, useAyar } from '../arayuz/ayarlar';
 import { cevrimici } from '../sunucu';
@@ -27,6 +27,7 @@ export function Secenekler({ masa, istek, kapat, hataSoyle, bildir }) {
   const { r } = useTema();
   const o = oyunBul(masa.oyun);
   const a = useAyar();
+  const [kural, setKural] = useState(false);
   const suruyor = masa.durum === 'oynaniyor';
   const kurallar = masa.kurucu && !suruyor;
   const yolla = async (v) => { const y = await istek('ayarDegis', v); if (!y.tamam) hataSoyle(y.hata); };
@@ -44,8 +45,10 @@ export function Secenekler({ masa, istek, kapat, hataSoyle, bildir }) {
         {masa.kurucu && !masa.turnuva ? satir('Bilgisayarın gücü', a.zorluk, ZORLUK, (v) => { yolla({ zorluk: v }); ayarYaz({ zorluk: v }); }, true) : null}
       </Bolum>
       <View style={{ gap: ARA.s, marginTop: ARA.l }}>
-        {masa.kurucu && masa.durum === 'bekliyor' ? <Tas e="Masayı kaydet" bas={async () => { const y = await istek('masaKaydet'); if (!y.tamam) return hataSoyle(y.hata); bildir('Masa kaydedildi'); }} /> : null}
+        <Tas orta={false} e="Kurallar" bas={() => setKural(true)} />
+        {masa.kurucu && masa.durum === 'bekliyor' ? <Tas orta={false} e="Masayı kaydet" bas={async () => { const y = await istek('masaKaydet'); if (!y.tamam) return hataSoyle(y.hata); bildir('Masa kaydedildi'); }} /> : null}
       </View>
+      <Panel acik={kural} ad={`${o.ad} kuralları`} kapat={() => setKural(false)} kapatAd="Kapat"><Kurallar o={o} /></Panel>
     </Sayfa>
   );
 }

@@ -49,12 +49,15 @@ Bir bilgi ekranda bir kez okunur:
   Bir iş ekranda bir kez bulunur, iki ayrı düğmesi olmaz.
 - Ana ekran sekmesiz bir menüdür: Yeni masa kur, Günün oyunu, Kurulu masalar, Kayıtlı masalar, Ayarlar ve Oyun salonu. Profil Ayarlar içindedir. Açık masa varsa en üstte "… masana dön".
 - Oyuna dokunmak masayı kurar; ara sayfa yoktur. Seçenekler masanın sağ üstündeki Seçenekler düğmesindedir ve oyun başına hatırlanır.
-- Yeni masa ekranında beş kategori düğmesi vardır: İskambil, Özel kartlar, Taş, Zar, Tahta ve zekâ. Altında yalnız seçili kategorinin oyunları; son kategori hatırlanır. Oyun seçimi: kuralı kısa, karşılıklı, eğlenceli.
+- Yeni masa ekranı tek listedir: üstte Kategori satırı (Tümü, İskambil, Özel kartlar, Taş, Zar, Tahta ve zekâ), altında abece sırasıyla oyunlar.
+- Bekleyen masada yalnız Oyunu başlat, oturanlar ve sağ üstte Seçenekler vardır; kurallar, kişi sayısı, kaydetme Seçenekler içindedir.
 - Üst üste sıralar (Altıncı Alır, trenler, şehirler) `siralar` bölgesidir: her sıra ekran okuyucuda tek öğe, "ad, içerik, sayı" biçiminde okunur.
 - Üstteki bildirim 2 saniyede kalkar, düğmeleri örtmesin.
 - Ayar tek satırdır: solda adı, sağda değeri; basınca seçenekler açılır.
 - Boş bölge gösterilmez (`gizleBos`). Oyun bitince yalnız sonuç kalır, masanın son hali istenirse açılır.
-- Ekran okuyucu açıkken önce yapılabilecek hamleler gelir; tahtanın kareleri "Tahta üzerinde gez" ile açılır. Kapalıyken tahta öndedir, hamle listesi yalnız taş seçilince çıkar.
+- Ekran okuyucu açıkken oyun ekranı alt alta tek listedir (örnek: Murat'ın gönderdiği GameBoard kaydı): durum, oyunun düğmeleri, kartların. Her biri ekran boyunca uzanan bir satırdır; oynanabilen kartlar önce gelir,
+  altta ayrı düğme çubuğu yoktur. Seçim isteyen düğme elin altındadır. Mümkünse seçim yerine hazır hamle listelenir ("Tek 1, 100 puan"). Kapalıyken kartlar yan yana, düğmeler alttadır.
+- Satranç ve damada tahta doğrudan ekrandadır; taş seçilince gidebileceği yerler üstte listelenir. Tavlada önce oynanacak haneler, tahta "Tahta üzerinde gez" ile.
 - İpucu ve Hamleni geri al: Menü'nün ilk iki düğmesi ve durum satırının rotor eylemi; yalnız bilgisayara karşı. İpucu bildirimle görünür ve okunur.
 - Kazanınca Kutlama (src/arayuz/kutlama.js) bir kez renkli nokta döker; ekran okuyucu görmez, hareketi azalt açıksa çizilmez.
 - Oyun salonu: Turnuva (çevrimdışı da vardır), Genel sohbet, Çevrimiçi oyuncular, Mesajlar, Arkadaşlar, Sıralama. Sohbetlerde yazı kutusu üstte, en yeni yazı ilk sırada. Oyuncuyla yapılabilecek her iş tek listeden gelir (kisiEylemleri).

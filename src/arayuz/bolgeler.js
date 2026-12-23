@@ -23,11 +23,16 @@ export function bolgeOku(b) {
   return m ? `${b.ad ? b.ad + ': ' : ''}${m}.` : '';
 }
 
-function Oge({ o, en, secili, coklu, yap, sec, sor, don, ek }) {
+function Oge({ o, en, secili, coklu, yap, sec, sor, don, ek, satir }) {
   const { r } = useTema();
   const basilir = coklu || o.h || o.secenek;
   const etiket = [secili && 'Seçili', o.pasif && !coklu && !o.sade && 'Oynanmaz', o.e, o.not].filter(Boolean).join(', ');
-  const ic = (
+  // Ekran okuyucuda her kart, ekran boyunca uzanan bir satırdır
+  const ic = satir ? (
+    <View {...GIZLI} style={{ flexDirection: 'row', alignItems: 'center', gap: ARA.m, minHeight: 52, paddingHorizontal: ARA.m, paddingVertical: 4, borderRadius: 10, backgroundColor: r.ortu, borderWidth: secili ? 3 : 1, borderColor: secili ? r.cini : r.kenar, opacity: o.pasif && !coklu ? 0.5 : 1 }}>
+      <Gorsel g={o.g} en={28} /><Yazi agirlik="kalin" stil={{ flex: 1 }}>{[o.e, o.not].filter(Boolean).join(', ')}</Yazi>
+    </View>
+  ) : (
     <View {...GIZLI} style={{ alignItems: 'center', opacity: o.pasif && !coklu ? 0.45 : 1, transform: [{ translateY: secili ? -8 : 0 }] }}>
       <View style={{ borderRadius: 12, borderWidth: 3, borderColor: secili ? r.cini : 'transparent' }}><Gorsel g={o.g} en={en} don={don} /></View>
       {o.alt ? <Yazi boy="kucuk" numberOfLines={1}>{o.alt}</Yazi> : null}
@@ -43,6 +48,7 @@ function Oge({ o, en, secili, coklu, yap, sec, sor, don, ek }) {
   );
 }
 
+const basilirMi = (x) => x.h || x.secenek;
 function Sira({ b, secim, setSecim, ...p }) {
   const { r } = useTema();
   const { width } = useWindowDimensions();
@@ -59,6 +65,11 @@ function Sira({ b, secim, setSecim, ...p }) {
     return <View key={i}>{b.masa && o.g && o.g.t !== 'zar' ? <Yerles anahtar={o.id + o.e}>{y}</Yerles> : y}</View>;
   });
   // Tek öğe: ekran okuyucuda bütün bölge bir cümleyle okunur (yalnız bilgi veren bölgeler)
+  if (okuyucu && n && !b.tekOge && !b.kolon && (!b.masa || b.ogeler.some(basilirMi))) {
+    // Oynanabilenler önce gelir
+    const l = b.ogeler.some((o) => o.grup !== undefined) || b.coklu ? b.ogeler : [...b.ogeler.filter((o) => !o.pasif), ...b.ogeler.filter((o) => o.pasif)];
+    return <View style={{ gap: 6 }}>{l.map((o, i) => <Oge key={i} satir o={o} ek={p.ek} secili={secim && secim.includes(o.id)} coklu={b.coklu} yap={p.yap} sor={p.sor} sec={setSecim} />)}</View>;
+  }
   if (b.tekOge && okuyucu) return <View accessible accessibilityLabel={b.tekOge}><View {...GIZLI} style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 6 }}>{ic}</View></View>;
   if (b.kolon && n) return <View style={{ alignSelf: 'center', gap: 6 }}>{Array.from({ length: Math.ceil(n / b.kolon) }, (_, y) => <View key={y} style={{ flexDirection: 'row', gap: 6 }}>{ic.slice(y * b.kolon, (y + 1) * b.kolon)}</View>)}</View>;
   // Perler satır sonunda bölünmesin
@@ -111,7 +122,7 @@ function useIkiAdim(b, yap, sor, adlar) {
   const panel = g.length && (okuyucu || kaynak !== null || kaynaklar.includes(25)) ? (
     <View style={{ marginVertical: ARA.s }}>
       <Yazi ref={ref} agirlik="kalin" baslik stil={{ marginBottom: ARA.s }}>{kaynak === null ? 'Oynayabileceklerin' : `${adlar(kaynak)} nereye?`}</Yazi>
-      <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: ARA.s }}>
+      <View style={okuyucu ? { gap: 6 } : { flexDirection: 'row', flexWrap: 'wrap', gap: ARA.s }}>
         {kaynak === null ? kaynaklar.map((a, i) => <Tas key={i} e={adlar(a)} ses={null} eylemler={rot(a)} bas={() => secK(a)} />) : <>
           {hedef.map((x, i) => <Tas key={i} tur="acik" e={x.e} ses={null} bas={() => git(x)} />)}
           <Tas key="v" e="Vazgeç" ses={null} bas={() => { cal('birakildi'); setKaynak(null); odakla(ref, 250); }} />
@@ -133,7 +144,7 @@ function Tahta({ b, yap, sor }) {
   const satirlar = [];
   for (let y = 0; y < b.satir; y++) satirlar.push(b.hucreler.slice(y * b.sutun, (y + 1) * b.sutun));
   return (
-    <TahtaSirasi iki={iki} once={b.hizli && iki.okuyucu ? <HizliAtis b={b} yap={yap} /> : b.dogrudan && b.dogrudan.length && iki.okuyucu ? <Dogrudan l={b.dogrudan} yap={yap} /> : null} incele={!!b.gidis || !!b.hizli || !!b.dogrudan || !!b.katla} ad={b.ad}>
+    <TahtaSirasi iki={iki} once={b.hizli && iki.okuyucu ? <HizliAtis b={b} yap={yap} /> : b.dogrudan && b.dogrudan.length && iki.okuyucu ? <Dogrudan l={b.dogrudan} yap={yap} /> : null} tahtaOnde={!!b.gidis} incele={!!b.gidis || !!b.hizli || !!b.dogrudan || !!b.katla} ad={b.ad}>
       <View style={{ alignSelf: 'center', borderWidth: 4, borderColor: r.fildisi, borderRadius: 4 }}>
         {satirlar.map((s, y) => (
           <View key={y} style={{ flexDirection: 'row' }}>
@@ -162,9 +173,11 @@ function Tahta({ b, yap, sor }) {
   );
 }
 // Ekran okuyucuda önce hamleler, tahta istenince; görenlerde önce tahta
-function TahtaSirasi({ iki, once, incele, ad, children }) {
+function TahtaSirasi({ iki, once, incele, tahtaOnde, ad, children }) {
   const [acik, setAcik] = useState(false);
   if (!iki.okuyucu || !incele) return <>{children}{iki.panel}</>;
+  // Satranç ve dama: tahta doğrudan ekrandadır; taş seçilince gidebileceği yerler üstte listelenir
+  if (tahtaOnde) return <>{iki.kaynak !== null ? iki.panel : null}{children}</>;
   const e = `${ad} üzerinde gez`;
   return <>{once}{iki.panel}<Tas e={e} etiket={`${e}, ${acik ? 'açık' : 'kapalı'}`} bas={() => setAcik(!acik)} durum={{ expanded: acik }} stil={{ marginVertical: ARA.s }} />{acik ? children : null}</>;
 }
@@ -399,7 +412,6 @@ function Harfler({ b, yap }) {
 const Soru = ({ b }) => { const { r } = useTema(); return <View style={{ backgroundColor: r.ortu, padding: ARA.l, borderRadius: 4, borderLeftWidth: 6, borderLeftColor: TUR_RENK.zeka }}><Yazi boy="orta" agirlik="kalin">{b.e}</Yazi></View>; };
 
 // Ekran okuyucunun atladığı bölge: yalnız gösteren masa (yerdeki kart, zar, dizi). İçindeki bilgi durum satırında okunur.
-const basilirMi = (x) => x.h || x.secenek;
 export const sessizMi = (b) => !!b.masa && !b.coklu && (b.tur === 'zincir' || (b.tur === 'sira' && !b.ogeler.some(basilirMi)));
 
 export default function Bolge({ b, yap, sor, secim, setSecim, hamleNo, ek, tekBolge, izleyici }) {

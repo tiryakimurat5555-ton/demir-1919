@@ -4,6 +4,7 @@ import { oyunBul } from '../src/oyunlar';
 import { yeniMasa, baslat, hamleYap, baglam } from '../src/cekirdek/masa';
 import { alimlar } from '../src/oyunlar/scopa';
 import { bitisler } from '../src/oyunlar/okey';
+import { parcalar } from '../src/oyunlar/acgozlu';
 import { kart } from '../src/cekirdek/kartlar';
 const masa = (oyun, n, ayar) => { const m = yeniMasa({ id: 'x', oyun, kuran: 'a', ayar, tohum: 5 }); m.koltuklar = Array.from({ length: n }, (_, i) => ({ ad: 'ABCDEF'[i], bot: true, zorluk: 1 })); expect(baslat(m)).toBe(''); return m; };
 
@@ -46,4 +47,12 @@ test('Exploding Kittens: deste boşken kedi yalnız üste konur', () => {
 });
 test('Kelime Avı: şapkalı yazılan harf kaybolmaz', () => {
   const m = masa('kelime', 2, {}); m.d.kelime = 'KAĞIT'; m.d.sira = 0; expect(hamleYap(m, 0, { k: 'tahmin', v: 'kâğıt' })).toBe(''); expect(m.d.puan[0]).toBe(80);
+});
+test('Farkle: puanlı parçalar hazır hamle olarak gelir, ayırdıkça birikir', () => {
+  expect(parcalar([1, 2, 4, 4, 4, 5]).map((x) => `${x.e} ${x.p}`)).toEqual(['Üç tane 4 400', 'Tek 1 100', 'Tek 5 50']);
+  expect(parcalar([1, 2, 3, 4, 5, 6])[0].e).toBe('Birden altıya sıralı'); expect(parcalar([2, 2, 3, 3, 4, 4])[0].e).toBe('Üç çift'); expect(parcalar([2, 3, 4, 6])).toEqual([]);
+  const m = masa('acgozlu', 2, {}), d = m.d; d.sira = 0; d.zar = [1, 2, 4, 4, 4, 5];
+  expect(hamleYap(m, 0, { k: 'al' })).not.toBe(''); expect(hamleYap(m, 0, { k: 'at' })).not.toBe('');
+  expect(hamleYap(m, 0, { k: 'ayir', sec: [2, 3, 4] })).toBe(''); expect(hamleYap(m, 0, { k: 'ayir', sec: [0] })).toBe(''); expect(d.zar).toEqual([2, 5]);
+  expect(hamleYap(m, 0, { k: 'al' })).toBe(''); expect(d.puan[0]).toBe(500); expect(d.sira).toBe(1);
 });
