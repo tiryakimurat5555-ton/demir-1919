@@ -161,6 +161,8 @@ function Oynanis({ masa, istek, git, ana, hataSoyle, bildir }) {
   const coklu = g.bolgeler.find((b) => b.coklu);
   const cImza = coklu ? (coklu.secAnahtar !== undefined ? String(coklu.secAnahtar) : coklu.ogeler.map((x) => x.id).join()) : '';
   useEffect(() => setSecim([]), [cImza]);
+  // Panel açıkken oyun ilerlediyse (süre doldu, oyun bitti) eski seçenekler kapanır
+  useEffect(() => setSoru(null), [masa.hamleNo]);
   useEffect(() => { odakla(durumRef, 500); }, []);
   useEffect(() => { if (bitti) odakla(bas, 900); }, [bitti]);
   useEffect(() => { if (!masa.sonAn) { setKalan(0); return; } const f = () => setKalan(Math.max(0, Math.ceil((masa.sonAn - Date.now()) / 1000))); f(); const t = setInterval(f, 1000); return () => clearInterval(t); }, [masa.sonAn]);
