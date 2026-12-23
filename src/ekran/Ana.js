@@ -1,15 +1,16 @@
 // Ana menü, yeni masa, kurulu masalar ve kayıtlı masalar
 import React, { useEffect, useRef, useState } from 'react';
-import { ScrollView, View } from 'react-native';
+import { Pressable, ScrollView, useWindowDimensions, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Svg, { Circle, Path, Rect } from 'react-native-svg';
 import { ARA, useTema } from '../arayuz/tema';
-import { GIZLI, Girdi, Logo, odakla, Panel, Satir, Sayfa, SecimSatiri, Tas, Yazi } from '../arayuz/bilesen';
+import { GIZLI, Girdi, Logo, odakla, Panel, rotor, Satir, Sayfa, Tas, Yazi } from '../arayuz/bilesen';
 import { OyunSimge } from '../arayuz/gorsel';
-import { OBEKLER, OYUNLAR, oyunBul } from '../oyunlar';
+import { OBEKLER, oyunBul } from '../oyunlar';
 import { ayarYaz, masaIstegi, useAyar } from '../arayuz/ayarlar';
 import { Kurallar } from './OyunSayfasi';
 import { cevrimici } from '../sunucu';
+import { cal } from '../ses/ses';
 
 const IKON = {
   yeni: (c) => <><Rect x="3" y="3" width="18" height="18" rx="4" fill="none" stroke={c} strokeWidth="2.400" /><Path d="M12 7.500v9M7.500 12h9" stroke={c} strokeWidth="2.800" strokeLinecap="round" /></>,
@@ -58,12 +59,14 @@ export default function Ana({ masa, git, istek, tik, hataSoyle, bildir }) {
 
 // Oyuna dokununca masa kurulur; seçenekler masada ayarlanır
 export function YeniMasa({ geri, git, istek, masa, hataSoyle, bildir }) {
+  const { width } = useWindowDimensions();
   const a = useAyar();
   const [soru, setSoru] = useState(null);
   const [kural, setKural] = useState(null);
   const mesgul = useRef(false);
-  // Tek liste, abece sırasıyla; kategori seçilirse yalnız onlar
-  const obek = OBEKLER.find((x) => x[0] === a.kategori), liste = obek ? obek[1] : [...OYUNLAR].sort((x, y) => x.ad.localeCompare(y.ad, 'tr'));
+  const kol = width > 600 ? 6 : 4;
+  const en = Math.floor((Math.min(width, 760) - ARA.l * 2 - 10 * (kol - 1)) / kol);
+  const obek = OBEKLER.find((x) => x[0] === a.obek) || OBEKLER[0];
   const kur = async (id, basla) => {
     if (mesgul.current) return;
     mesgul.current = true;
@@ -87,8 +90,16 @@ export function YeniMasa({ geri, git, istek, masa, hataSoyle, bildir }) {
   const once = async (i, m) => { const y = await istek(i); if (!y.tamam) return hataSoyle(y.hata); if (m) bildir(m); const o = soru; setSoru(null); kur(o.id); };
   return (
     <Sayfa ad="Yeni masa" geri={geri}>
-      <SecimSatiri ad="Kategori" v={obek ? obek[0] : ''} secenekler={[['', 'Tümü'], ...OBEKLER.map(([ad]) => [ad, ad])]} sec={(v) => ayarYaz({ kategori: v })} />
-      {liste.map((o, i) => <Satir key={o.id} simge={<OyunSimge o={o} boy={40} />} e={o.ad} son={i === liste.length - 1} bas={() => sec(o)} eylemler={[{ e: 'Bilgisayarla hemen oyna', bas: () => (masa && !masa.izleyici ? setSoru(o) : kur(o.id, true)) }, { e: 'Kurallarını oku', bas: () => setKural(o) }]} />)}
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 6, marginBottom: ARA.l }}>
+        {OBEKLER.map(([ad, l]) => <Tas key={ad} e={ad} etiket={`${ad === obek[0] ? 'Seçili, ' : ''}${ad}, ${l.length} oyun`} secili={ad === obek[0]} ses="secildi" dar stil={{ flexGrow: 1, flexBasis: '30%' }} bas={() => ayarYaz({ obek: ad })} />)}
+      </View>
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap', columnGap: 10, rowGap: 10 }}>
+        {obek[1].map((o) => (
+          <Pressable key={o.id} accessible accessibilityRole="button" accessibilityLabel={o.ad} onPress={() => { cal('dugme'); sec(o); }} {...rotor([{ e: 'Bilgisayarla hemen oyna', bas: () => (masa && !masa.izleyici ? setSoru(o) : kur(o.id, true)) }, { e: 'Kurallarını oku', bas: () => setKural(o) }])} style={({ pressed }) => ({ width: en, alignItems: 'center', transform: [{ translateY: pressed ? 3 : 0 }] })}>
+            <View {...GIZLI} style={{ alignItems: 'center' }}><OyunSimge o={o} boy={en - 6} /><Yazi boy="kucuk" agirlik="kalin" numberOfLines={2} stil={{ textAlign: 'center', marginTop: 4, fontSize: 14, lineHeight: 17 }}>{o.ad}</Yazi></View>
+          </Pressable>
+        ))}
+      </View>
       <Panel acik={!!kural} ad={kural ? `${kural.ad} kuralları` : ''} kapat={() => setKural(null)} kapatAd="Kapat">{kural ? <Kurallar o={kural} /> : null}</Panel>
       <Panel acik={!!acikMasa} ad={acikMasa ? `Oyuncu bekleyen ${acikMasa.o.ad} masası var` : ''} kapat={() => setAcikMasa(null)}>
         {acikMasa ? acikMasa.l.slice(0, 5).map((m, i) => <Tas key={m.id} tur={i ? 'koyu' : 'ana'} e={`${m.kuran} masasına otur, ${m.dolu} / ${m.enCok} kişi`} bas={() => otur(m.id)} />) : null}

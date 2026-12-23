@@ -56,3 +56,8 @@ test('Farkle: puanlı parçalar hazır hamle olarak gelir, ayırdıkça birikir'
   expect(hamleYap(m, 0, { k: 'ayir', sec: [2, 3, 4] })).toBe(''); expect(hamleYap(m, 0, { k: 'ayir', sec: [0] })).toBe(''); expect(d.zar).toEqual([2, 5]);
   expect(hamleYap(m, 0, { k: 'al' })).toBe(''); expect(d.puan[0]).toBe(500); expect(d.sira).toBe(1);
 });
+test('Farkle: giriş barajı ve en az alınacak puan', () => {
+  const m = masa('acgozlu', 2, { giris: '500', enaz: '200' }), d = m.d; Object.assign(d, { sira: 0, zar: null, birikim: 450, ayrildi: true, adet: 3 });
+  expect(hamleYap(m, 0, { k: 'al' })).not.toBe(''); d.birikim = 500; expect(hamleYap(m, 0, { k: 'al' })).toBe('');
+  Object.assign(d, { sira: 0, zar: null, birikim: 150, ayrildi: true }); expect(hamleYap(m, 0, { k: 'al' })).not.toBe(''); d.birikim = 200; expect(hamleYap(m, 0, { k: 'al' })).toBe(''); expect(d.puan[0]).toBe(700);
+});

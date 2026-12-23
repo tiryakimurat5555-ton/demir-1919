@@ -61,8 +61,9 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   Dama ve satrançta kök aramanın penceresi şans payı kadar geniş olmalı (yoksa zor bilgisayar kötü oynar). Scopa tek denk kart kuralı, okeyde çift bitiş puanı, dominoda kilit eşitliği düzeldi.
 - 5.0 (23 Aralık, Murat: "Oyun ekranları çok karışık"): sade oyun ekranı; kurallar TASARIM-DILI "Ekran düzeni"nde. Oyuncular tek satır, masa bölgesi sessiz, başlıklar yalnız çok bölümde,
   aynı kartlar tek öğe (barut, binkm), Amiral'de filo hazır dizili gelir, diziliş Menü'de.
-- 6.0 (23 Aralık, Murat GameBoard uygulamasının ekran kaydını gönderdi, yazı yazmadı; sade düzeni örnek aldık, çizim ve metin alınmadı): ekran okuyucuda her şey alt alta satır, Farkle'da hazır hamle listesi (parcalar),
-  bekleyen masada yalnız Oyunu başlat, oyun listesi tek liste (ayar `kategori`), satranç ve damada tahta doğrudan.
+- 6.0 / 6.1 (23 Aralık): Murat GameBoard kaydını yazısız gönderdi; 6.0'da her şeyi ona benzettik, YANLIŞTI. Murat: "tasarımımızı tamamen buna benzet diye göndermedim… Satranç gibi tahta oyunlarında tahtanın tamamen
+  ekranda gözükmesini istedim. Farkle seçeneklerini gör diye gönderdim. Kendi tasarım dilimizde devam edebilirsin." 6.1: 5.0 düzeni geri geldi; tahtalar okuyucuda da tümüyle ekranda, "üzerinde gez" kalktı;
+  Farkle hazır hamleler (parcalar), giriş barajı ve en az alınacak puan ayarları.
 
 ## Yayın
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,

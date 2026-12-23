@@ -3,7 +3,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { Pressable, ScrollView, useWindowDimensions, View } from 'react-native';
 import Svg, { Circle, G, Path, Rect, Text as SvgText } from 'react-native-svg';
 import { ARA, TUR_RENK, useTema } from './tema';
-import { GIZLI, odakla, rotor, rotorOku, Satir, Tas, Yazi, Yerles } from './bilesen';
+import { GIZLI, rotor, rotorOku, Satir, Tas, Yazi, Yerles } from './bilesen';
 import { DamaTas, Domino, Gorsel, OkeyTas, SatrancTas, Zar } from './gorsel';
 import { cal } from '../ses/ses';
 import { soyle, useOkuyucu } from '../ses/anlatici';
@@ -23,16 +23,11 @@ export function bolgeOku(b) {
   return m ? `${b.ad ? b.ad + ': ' : ''}${m}.` : '';
 }
 
-function Oge({ o, en, secili, coklu, yap, sec, sor, don, ek, satir }) {
+function Oge({ o, en, secili, coklu, yap, sec, sor, don, ek }) {
   const { r } = useTema();
   const basilir = coklu || o.h || o.secenek;
   const etiket = [secili && 'Seçili', o.pasif && !coklu && !o.sade && 'Oynanmaz', o.e, o.not].filter(Boolean).join(', ');
-  // Ekran okuyucuda her kart, ekran boyunca uzanan bir satırdır
-  const ic = satir ? (
-    <View {...GIZLI} style={{ flexDirection: 'row', alignItems: 'center', gap: ARA.m, minHeight: 52, paddingHorizontal: ARA.m, paddingVertical: 4, borderRadius: 10, backgroundColor: r.ortu, borderWidth: secili ? 3 : 1, borderColor: secili ? r.cini : r.kenar, opacity: o.pasif && !coklu ? 0.5 : 1 }}>
-      <Gorsel g={o.g} en={28} /><Yazi agirlik="kalin" stil={{ flex: 1 }}>{[o.e, o.not].filter(Boolean).join(', ')}</Yazi>
-    </View>
-  ) : (
+  const ic = (
     <View {...GIZLI} style={{ alignItems: 'center', opacity: o.pasif && !coklu ? 0.45 : 1, transform: [{ translateY: secili ? -8 : 0 }] }}>
       <View style={{ borderRadius: 12, borderWidth: 3, borderColor: secili ? r.cini : 'transparent' }}><Gorsel g={o.g} en={en} don={don} /></View>
       {o.alt ? <Yazi boy="kucuk" numberOfLines={1}>{o.alt}</Yazi> : null}
@@ -48,7 +43,6 @@ function Oge({ o, en, secili, coklu, yap, sec, sor, don, ek, satir }) {
   );
 }
 
-const basilirMi = (x) => x.h || x.secenek;
 function Sira({ b, secim, setSecim, ...p }) {
   const { r } = useTema();
   const { width } = useWindowDimensions();
@@ -65,11 +59,6 @@ function Sira({ b, secim, setSecim, ...p }) {
     return <View key={i}>{b.masa && o.g && o.g.t !== 'zar' ? <Yerles anahtar={o.id + o.e}>{y}</Yerles> : y}</View>;
   });
   // Tek öğe: ekran okuyucuda bütün bölge bir cümleyle okunur (yalnız bilgi veren bölgeler)
-  if (okuyucu && n && !b.tekOge && !b.kolon && (!b.masa || b.ogeler.some(basilirMi))) {
-    // Oynanabilenler önce gelir
-    const l = b.ogeler.some((o) => o.grup !== undefined) || b.coklu ? b.ogeler : [...b.ogeler.filter((o) => !o.pasif), ...b.ogeler.filter((o) => o.pasif)];
-    return <View style={{ gap: 6 }}>{l.map((o, i) => <Oge key={i} satir o={o} ek={p.ek} secili={secim && secim.includes(o.id)} coklu={b.coklu} yap={p.yap} sor={p.sor} sec={setSecim} />)}</View>;
-  }
   if (b.tekOge && okuyucu) return <View accessible accessibilityLabel={b.tekOge}><View {...GIZLI} style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 6 }}>{ic}</View></View>;
   if (b.kolon && n) return <View style={{ alignSelf: 'center', gap: 6 }}>{Array.from({ length: Math.ceil(n / b.kolon) }, (_, y) => <View key={y} style={{ flexDirection: 'row', gap: 6 }}>{ic.slice(y * b.kolon, (y + 1) * b.kolon)}</View>)}</View>;
   // Perler satır sonunda bölünmesin
@@ -102,7 +91,6 @@ function Liste({ b, yap, sor }) {
 // Kaynak seç, sonra hedef seç (satranç, dama, tavla)
 function useIkiAdim(b, yap, sor, adlar) {
   const [kaynak, setKaynak] = useState(null);
-  const ref = useRef(null);
   const g = b.gidis || [];
   const imza = JSON.stringify(g.map((x) => [x.a, x.b]));
   useEffect(() => setKaynak(null), [imza]);
@@ -111,40 +99,40 @@ function useIkiAdim(b, yap, sor, adlar) {
     if (kaynak === a) { cal('birakildi'); setKaynak(null); soyle('Seçim kaldırıldı', { kes: true }); return; }
     cal('secildi');
     setKaynak(a);
-    odakla(ref, 250);
+    rotorOku(`Seçildi. Gidebileceği yerler: ${g.filter((x) => x.a === a).map((x) => x.e).join('; ')}`);
   };
   // Taşın gidebileceği yerler rotorda: taşı seçmeden, tek adımda oynanır
   const rot = (a) => g.filter((x) => x.a === a).map((x) => ({ e: x.e, bas: () => git(x) }));
   const git = (x) => { setKaynak(null); if (x.h) yap(x.h); else sor({ ad: x.soru, secenek: x.secenek }); };
   const kaynaklar = [...new Set(g.map((x) => x.a))];
-  const okuyucu = useOkuyucu();
-  // Ekran okuyucu kapalıyken tahtaya dokunmak yeter; liste yalnız taş seçilince ya da kırık pul varken çıkar
-  const panel = g.length && (okuyucu || kaynak !== null || kaynaklar.includes(25)) ? (
+  // Tahta hep ekrandadır, hamle tahtadan yapılır; liste yalnız taş seçilince ya da kırık pul varken altında çıkar
+  const panel = g.length && (kaynak !== null || kaynaklar.includes(25)) ? (
     <View style={{ marginVertical: ARA.s }}>
-      <Yazi ref={ref} agirlik="kalin" baslik stil={{ marginBottom: ARA.s }}>{kaynak === null ? 'Oynayabileceklerin' : `${adlar(kaynak)} nereye?`}</Yazi>
-      <View style={okuyucu ? { gap: 6 } : { flexDirection: 'row', flexWrap: 'wrap', gap: ARA.s }}>
+      <Yazi agirlik="kalin" baslik stil={{ marginBottom: ARA.s }}>{kaynak === null ? 'Oynayabileceklerin' : `${adlar(kaynak)} nereye?`}</Yazi>
+      <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: ARA.s }}>
         {kaynak === null ? kaynaklar.map((a, i) => <Tas key={i} e={adlar(a)} ses={null} eylemler={rot(a)} bas={() => secK(a)} />) : <>
           {hedef.map((x, i) => <Tas key={i} tur="acik" e={x.e} ses={null} bas={() => git(x)} />)}
-          <Tas key="v" e="Vazgeç" ses={null} bas={() => { cal('birakildi'); setKaynak(null); odakla(ref, 250); }} />
+          <Tas key="v" e="Vazgeç" ses={null} bas={() => { cal('birakildi'); setKaynak(null); }} />
         </>}
       </View>
     </View>
   ) : null;
-  return { kaynak, hedef, secK, git, rot, panel, kaynaklar, okuyucu };
+  return { kaynak, hedef, secK, git, rot, panel, kaynaklar };
 }
 
 const kare = (id) => 'abcdefgh'[id & 7] + (8 - (id >> 3));
 function Tahta({ b, yap, sor }) {
   const { r } = useTema();
-  const { width } = useWindowDimensions();
+  const { width, height } = useWindowDimensions();
   const deniz = b.stil === 'deniz';
-  const en = Math.floor((Math.min(width, 520) - ARA.l * 2 - 8) / b.sutun);
+  // Tahta kaydırmadan tümüyle görünsün: enine ve boyuna sığan ölçü
+  const en = Math.floor(Math.min((Math.min(width, 520) - ARA.l * 2 - 8) / b.sutun, Math.max(200, height - (deniz ? 430 : 340)) / b.satir));
   const kisa = (id) => (b.hucreler.find((h) => h.id === id) || {}).kisa || '';
   const iki = useIkiAdim(b, yap, sor, kisa);
   const satirlar = [];
   for (let y = 0; y < b.satir; y++) satirlar.push(b.hucreler.slice(y * b.sutun, (y + 1) * b.sutun));
   return (
-    <TahtaSirasi iki={iki} once={b.hizli && iki.okuyucu ? <HizliAtis b={b} yap={yap} /> : b.dogrudan && b.dogrudan.length && iki.okuyucu ? <Dogrudan l={b.dogrudan} yap={yap} /> : null} tahtaOnde={!!b.gidis} incele={!!b.gidis || !!b.hizli || !!b.dogrudan || !!b.katla} ad={b.ad}>
+    <>
       <View style={{ alignSelf: 'center', borderWidth: 4, borderColor: r.fildisi, borderRadius: 4 }}>
         {satirlar.map((s, y) => (
           <View key={y} style={{ flexDirection: 'row' }}>
@@ -169,44 +157,15 @@ function Tahta({ b, yap, sor }) {
           </View>
         ))}
       </View>
-    </TahtaSirasi>
+      {iki.panel}
+    </>
   );
-}
-// Ekran okuyucuda önce hamleler, tahta istenince; görenlerde önce tahta
-function TahtaSirasi({ iki, once, incele, tahtaOnde, ad, children }) {
-  const [acik, setAcik] = useState(false);
-  if (!iki.okuyucu || !incele) return <>{children}{iki.panel}</>;
-  // Satranç ve dama: tahta doğrudan ekrandadır; taş seçilince gidebileceği yerler üstte listelenir
-  if (tahtaOnde) return <>{iki.kaynak !== null ? iki.panel : null}{children}</>;
-  const e = `${ad} üzerinde gez`;
-  return <>{once}{iki.panel}<Tas e={e} etiket={`${e}, ${acik ? 'açık' : 'kapalı'}`} bas={() => setAcik(!acik)} durum={{ expanded: acik }} stil={{ marginVertical: ARA.s }} />{acik ? children : null}</>;
 }
 function DenizIsaret({ p, en }) {
   const { r } = useTema();
   const m = r.murekkep;
   return <Svg width={en * 0.7} height={en * 0.7} viewBox="0 0 24 24">{p === 'iska' ? <Circle cx="12" cy="12" r="4.500" fill="none" stroke={r.soluk} strokeWidth="3" /> : p === 'yara' ? <Path d="M4 4 20 20M20 4 4 20" stroke={m} strokeWidth="5" /> : p === 'batik' ? <Path d="M4 4 20 20M20 4 4 20" stroke="#fff" strokeWidth="5" /> : p === 'gemi' ? <Circle cx="12" cy="12" r="5" fill={m} /> : null}</Svg>;
 }
-// Tek adımlık hamlelerin listesi
-const Dogrudan = ({ l, yap }) => <View style={{ marginVertical: ARA.s }}><Yazi agirlik="kalin" baslik stil={{ marginBottom: ARA.s }}>Oynayabileceklerin</Yazi><View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: ARA.s }}>{l.map((x, i) => <Tas key={i} tur="acik" e={x.e} ses={null} bas={() => yap(x.h)} />)}</View></View>;
-// Satır harfi, sonra sütun sayısı seçerek atış
-function HizliAtis({ b, yap }) {
-  const [sat, setSat] = useState(null);
-  const ref = useRef(null);
-  const H = 'ABCDEFGHIJ';
-  const acik = (y) => b.hucreler.filter((h) => Math.floor(h.id / 10) === y && h.h);
-  return (
-    <View style={{ marginBottom: ARA.l }}>
-      <Yazi ref={ref} agirlik="kalin" baslik stil={{ marginBottom: ARA.s }}>{sat === null ? 'Satır seç' : `${H[sat]} satırında sütun seç`}</Yazi>
-      <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 6 }}>
-        {sat === null ? [...H].map((h, y) => <Tas key={y} e={h} ses="secildi" pasif={!acik(y).length} eylemler={acik(y).map((x) => ({ e: `${h} ${(x.id % 10) + 1}`, bas: () => yap(x.h) }))} bas={() => { setSat(y); odakla(ref, 250); }} />) : <>
-          {acik(sat).map((h) => <Tas key={h.id} tur="acik" e={String((h.id % 10) + 1)} etiket={`${H[sat]} ${(h.id % 10) + 1}`} ses={null} bas={() => { setSat(null); yap(h.h); odakla(ref, 250); }} />)}
-          <Tas key="g" e="Satırı değiştir" bas={() => { setSat(null); odakla(ref, 250); }} />
-        </>}
-      </View>
-    </View>
-  );
-}
-
 function Tavla({ b, yap, sor }) {
   const { r } = useTema();
   const { width } = useWindowDimensions();
@@ -235,12 +194,13 @@ function Tavla({ b, yap, sor }) {
   );
   const ust = Array.from({ length: 12 }, (_, i) => 13 + i), alt = Array.from({ length: 12 }, (_, i) => 12 - i);
   return (
-    <TahtaSirasi iki={iki} incele ad="Tahta">
+    <>
       <View style={{ alignSelf: 'center', backgroundColor: r.ortuKoyu, borderWidth: 5, borderColor: '#8B5A2B', borderRadius: 6 }}>
         {satir(ust, true)}<View style={{ height: 16 }} />{satir(alt, false)}
       </View>
       <Yazi boy="kucuk" renk={r.soluk} stil={{ marginTop: 6 }}>{`Kırık: sen ${b.kirik[0]}, rakip ${b.kirik[1]}. Toplanan: sen ${b.cik[0]}, rakip ${b.cik[1]}.`}</Yazi>
-    </TahtaSirasi>
+      {iki.panel}
+    </>
   );
 }
 const SayiYaz = ({ x, y, t, f, b }) => <SvgText x={x} y={y} fontSize={b} fontWeight="800" textAnchor="middle" fill={f}>{t}</SvgText>;
@@ -412,13 +372,14 @@ function Harfler({ b, yap }) {
 const Soru = ({ b }) => { const { r } = useTema(); return <View style={{ backgroundColor: r.ortu, padding: ARA.l, borderRadius: 4, borderLeftWidth: 6, borderLeftColor: TUR_RENK.zeka }}><Yazi boy="orta" agirlik="kalin">{b.e}</Yazi></View>; };
 
 // Ekran okuyucunun atladığı bölge: yalnız gösteren masa (yerdeki kart, zar, dizi). İçindeki bilgi durum satırında okunur.
+const basilirMi = (x) => x.h || x.secenek;
 export const sessizMi = (b) => !!b.masa && !b.coklu && (b.tur === 'zincir' || (b.tur === 'sira' && !b.ogeler.some(basilirMi)));
 
 export default function Bolge({ b, yap, sor, secim, setSecim, hamleNo, ek, tekBolge, izleyici }) {
   const [acik, setAcik] = useState(!b.kapali);
   const okuyucu = useOkuyucu();
   const sessiz = !izleyici && sessizMi(b);
-  const adsiz = tekBolge || sessiz || b.adsiz || ['yol', 'kizma', 'emlak'].includes(b.tur) || (okuyucu && (b.gidis || b.hizli || b.dogrudan || b.katla));
+  const adsiz = tekBolge || sessiz || b.adsiz || ['yol', 'kizma', 'emlak'].includes(b.tur);
   if ((b.gizleBos || sessiz) && !(b.ogeler || b.taslar).length) return null;
   const T = { liste: Liste, tahta: Tahta, tavla: Tavla, dort: Dort, zincir: Zincir, perler: Perler, siralar: Siralar, mangala: Mangala, tombala: TombalaKart, yol: Yol, kizma: Kizma, emlak: Emlak, kelime: Kelime, harfler: Harfler, soru: Soru }[b.tur];
   return (

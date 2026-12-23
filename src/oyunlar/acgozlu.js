@@ -36,13 +36,18 @@ export default {
     'Attığın zarların hiçbiri puan vermezse farkle olursun, yani o turda birikenlerin hepsi yanar.',
     'Tek 1 yüz, tek 5 elli puandır. Üç tane 1 bin, üç tane başka sayı sayının yüz katıdır. Dördüncü, beşinci ve altıncı aynı zar puanı her seferinde ikiye katlar. Birden altıya sıralı ya da üç çift 1500 puandır.',
     'Altı zarın hepsini ayırırsan altısını birden yeniden atabilirsin.',
+    'Seçeneklerden giriş barajı konursa ilk puanını almak için o kadar biriktirmen gerekir. En az alınacak puan konursa her turda ona ulaşmadan duramazsın.',
     'Hedefe ulaşan olunca diğerlerine birer tur daha verilir, en yüksek puan kazanır.',
   ],
-  ayarlar: [{ id: 'hedef', ad: 'Hedef', v: '5000', secenekler: [['3000', '3000 puan'], ['5000', '5000 puan'], ['10000', '10000 puan']] }],
+  ayarlar: [{ id: 'hedef', ad: 'Hedef', v: '5000', secenekler: [['3000', '3000 puan'], ['5000', '5000 puan'], ['10000', '10000 puan']] },
+    { id: 'giris', ad: 'Oyuna giriş barajı', v: '0', secenekler: [['0', 'Yok'], ['300', '300 puan'], ['500', '500 puan'], ['1000', '1000 puan']] },
+    { id: 'enaz', ad: 'En az alınacak puan', v: '0', secenekler: [['0', 'Yok'], ['200', '200 puan'], ['300', '300 puan'], ['500', '500 puan']] }],
+  // Almak için gereken puan: ilk alışta giriş barajı, sonra en az alınacak puan
+  sinir: (b, k) => Math.max(+(b.ayar.enaz || 0), b.d.puan[k] ? 0 : +(b.ayar.giris || 0)),
   kur(b) { Object.assign(b.d, { puan: b.m.koltuklar.map(() => 0), zar: null, adet: 6, birikim: 0, ayrildi: false, son: -1, sira: b.tam(b.n) }); b.yaz(`${b.ad(b.d.sira)} başlıyor.`, 'zar'); },
-  hamleler(d) {
+  hamleler(d, k, b) {
     const l = d.zar ? parcalar(d.zar).map((x) => ({ k: 'ayir', sec: x.i })) : [];
-    return !d.zar || d.ayrildi ? [...l, { k: 'at' }, ...(d.birikim ? [{ k: 'al' }] : [])] : l;
+    return !d.zar || d.ayrildi ? [...l, { k: 'at' }, ...(d.birikim && d.birikim >= this.sinir(b, k) ? [{ k: 'al' }] : [])] : l;
   },
   oyna(b, k, h) {
     const d = b.d;
@@ -87,6 +92,7 @@ export default {
     if (!d.birikim) return { k: 'at' };
     const hedef = +b.ayar.hedef, en = Math.max(...d.puan);
     if (d.son >= 0 && d.puan[k] + d.birikim <= en) return { k: 'at' };
+    if (d.birikim < this.sinir(b, k)) return { k: 'at' };
     const al = () => (l.length ? ayir(l[0]) : { k: 'al' }); // almadan önce kalan puanlı zar da toplanır
     if (d.puan[k] + d.birikim >= hedef) return al();
     const kazanc = [0, 25, 50, 85, 130, 210, 380][adet];
@@ -97,9 +103,10 @@ export default {
   gorunum(b, k) {
     const d = b.d, benim = d.sira === k;
     const adet = d.zar ? d.zar.length : d.adet;
-    const eylemler = !benim ? [] : this.hamleler(d).map((h) => (h.k === 'at' ? { e: `${adet} zar at`, h, ana: true } : h.k === 'al' ? { e: `${d.birikim} puanı al`, h } : (() => { const x = parcalar(d.zar).find((q) => q.i.join() === h.sec.join()); return { e: `${x.e}, ${x.p} puan`, h }; })()));
+    const eylemler = !benim ? [] : this.hamleler(d, k, b).map((h) => (h.k === 'at' ? { e: `${adet} zar at`, h, ana: true } : h.k === 'al' ? { e: `${d.birikim} puanı al`, h } : (() => { const x = parcalar(d.zar).find((q) => q.i.join() === h.sec.join()); return { e: `${x.e}, ${x.p} puan`, h }; })()));
+    const sn = this.sinir(b, k), gerek = benim && d.birikim && d.birikim < sn ? `, almak için ${sn} gerek` : '';
     return {
-      durum: d.zar ? `Zarlar ${d.zar.join(', ')}${d.birikim ? `. Biriken ${d.birikim}` : ''}` : d.birikim ? `Biriken ${d.birikim} puan` : `${d.puan[k]} puanın var, hedef ${b.ayar.hedef}`,
+      durum: d.zar ? `Zarlar ${d.zar.join(', ')}${d.birikim ? `. Biriken ${d.birikim}${gerek}` : ''}` : d.birikim ? `Biriken ${d.birikim} puan${gerek}` : `${d.puan[k]} puanın var, hedef ${b.ayar.hedef}`,
       kisa: '',
       oyuncular: d.puan.map((p) => `${p} puan`),
       bolgeler: [{ ad: 'Zarlar', tur: 'sira', masa: true, gizleBos: true, ogeler: (d.zar || []).map((x, i) => ({ id: i, e: String(x), g: { t: 'zar', d: x } })) }],

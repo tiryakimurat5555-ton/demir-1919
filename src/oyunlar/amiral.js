@@ -100,7 +100,7 @@ export default {
       durum: `Rakibin ${kal.length} gemisi kaldı`, kisa: '',
       oyuncular: [0, 1].map((x) => `${d.gemi[x].filter((g) => !batti(g, d.atis[1 - x])).length} gemi, ${d.atis[x].length} atış`),
       bolgeler: [
-        { ad: 'Rakibin denizi', tur: 'tahta', stil: 'deniz', satir: 10, sutun: 10, hucreler: hedef, hizli: benim },
+        { ad: 'Rakibin denizi', tur: 'tahta', stil: 'deniz', satir: 10, sutun: 10, hucreler: hedef },
         { ad: 'Senin denizin', tur: 'tahta', stil: 'deniz', satir: 10, sutun: 10, hucreler: benimT, kapali: true },
       ],
       bilgi: `Rakibin kalan gemileri: ${kal.join(', ')}.`,
