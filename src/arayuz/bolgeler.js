@@ -157,6 +157,7 @@ function Tahta({ b, yap, sor }) {
               // Kenar kareleri koordinatı da yazar: satrançta sol sütun ve alt sıra, denizde sol sütun ve üst sıra
               const x = s.indexOf(h), i0 = deniz ? (x === 0 ? 'ABCDEFGHIJ'[y] + (y ? '' : '1') : y === 0 ? String(x + 1) : '') : x === 0 && y === b.satir - 1 ? kare(h.id) : x === 0 ? kare(h.id)[1] : y === b.satir - 1 ? kare(h.id)[0] : '';
               const bas = h.h ? () => yap(h.h) : hd ? () => iki.git(hd) : kay ? () => iki.secK(h.id) : undefined;
+              if (h.yok) return <View key={h.id} {...GIZLI} style={{ width: en, height: en, backgroundColor: zemin }}>{i0 ? <Yazi allowFontScaling={false} agirlik="kalin" renk="#26101F" stil={{ position: 'absolute', left: 2, top: 0, fontSize: 9, lineHeight: 12 }}>{i0}</Yazi> : null}</View>;
               return (
                 <Pressable key={h.id} accessible accessibilityLabel={[secili && 'Seçili', hd && 'Gidilebilir', h.e].filter(Boolean).join(', ')} accessibilityRole={bas ? 'button' : undefined} onPress={bas} disabled={!bas} {...(kay ? rotor(iki.rot(h.id)) : null)}
                   style={{ width: en, height: en, backgroundColor: zemin, borderWidth: deniz || b.stil !== 'satranc' ? 0.5 : 0, borderColor: deniz ? r.denizCizgi : r.kareKoyu, alignItems: 'center', justifyContent: 'center' }}>
@@ -205,7 +206,7 @@ function Tavla({ b, yap, sor, don }) {
           <Pressable key={n} accessible accessibilityRole={bas ? 'button' : undefined} accessibilityLabel={[sec && 'Seçili', hd && 'Gidilebilir', x.e].filter(Boolean).join(', ')} onPress={bas} disabled={!bas} {...(kay ? rotor(iki.rot(n)) : null)} style={{ width: en, height: uz, marginLeft: i === 6 ? 14 : 0, backgroundColor: sec ? r.ciniKoyu : 'transparent' }}>
             <Svg {...GIZLI} width={en} height={uz} viewBox={`0 0 ${en} ${uz}`}>
               <Path d={ust ? `M1 0H${en - 1}L${en / 2} ${uz * 0.94}Z` : `M1 ${uz}H${en - 1}L${en / 2} ${uz * 0.06}Z`} fill={hd ? r.cini : n % 2 ? r.kareKoyu : r.kareAcik} />
-              {Array.from({ length: gos }, (_, q) => { const cy = ust ? en * 0.46 + q * en * 0.84 : uz - en * 0.46 - q * en * 0.84, bz = x.kim === 0; return <G key={q}><Circle cx={en / 2} cy={cy} r={en * 0.43} fill={bz ? '#FFFFFF' : r.siyah} stroke={bz ? r.siyah : '#FFFFFF'} strokeWidth="2" /><Circle cx={en / 2} cy={cy} r={en * 0.24} fill="none" stroke={bz ? '#C9B79A' : '#8F7C8A'} strokeWidth="2" /></G>; })}
+              {Array.from({ length: gos }, (_, q) => { const cy = ust ? en * 0.46 + q * en * 0.84 : uz - en * 0.46 - q * en * 0.84, bz = x.kim === 0; return <G key={q}><Circle cx={en / 2} cy={cy} r={en * 0.43} fill={bz ? '#FFFFFF' : r.siyah} stroke={bz ? r.siyah : '#FFFFFF'} strokeWidth="2" /><Circle cx={en / 2} cy={cy} r={en * 0.24} fill="none" stroke={bz ? '#C9B79A' : '#8F7C8A'} strokeWidth="2" />{x.esir && q === 0 ? <Circle cx={en / 2} cy={cy} r={en * 0.17} fill={bz ? r.siyah : '#FFFFFF'} stroke={r.nar} strokeWidth="2" /> : null}</G>; })}
               {x.adet > 5 ? <SayiYaz x={en / 2} y={(ust ? en * 0.46 : uz - en * 0.46) + en * 0.18} t={x.adet} f={x.kim === 0 ? '#000' : '#fff'} b={en * 0.5} /> : null}
             </Svg>
           </Pressable>
@@ -242,7 +243,7 @@ function Dort({ b, yap }) {
     <View {...GIZLI} style={{ flexDirection: 'row', paddingHorizontal: 4 }}>{b.sutunlar.map((_, c) => <Yazi key={c} boy="kucuk" renk={r.soluk} stil={{ width: en, textAlign: 'center' }}>{c + 1}</Yazi>)}</View>
     <View style={{ flexDirection: 'row', backgroundColor: '#2B62C9', borderRadius: 8, padding: 4 }}>
       {b.sutunlar.map((s, c) => (
-        <Pressable key={c} accessible accessibilityRole={s.h ? 'button' : undefined} accessibilityLabel={s.e} disabled={!s.h} onPress={() => yap(s.h)} style={({ pressed }) => ({ backgroundColor: pressed ? '#5C8CE6' : 'transparent', borderRadius: 6 })}>
+        <Pressable key={c} accessible accessibilityRole={s.h ? 'button' : undefined} accessibilityLabel={s.e} disabled={!s.h} onPress={() => yap(s.h)} {...rotor((s.yan || []).map((x) => ({ e: x.e, bas: () => yap(x.h) })))} style={({ pressed }) => ({ backgroundColor: pressed ? '#5C8CE6' : 'transparent', borderRadius: 6 })}>
           <Svg {...GIZLI} width={en} height={en * 6}>
             {Array.from({ length: 6 }, (_, y) => { const i = y * 7 + c, v = b.t[i]; const k = b.kazanan && b.kazanan.includes(i); return <G key={y}><Circle cx={en / 2} cy={en * (y + 0.5)} r={en * 0.41} fill={v > 0 ? r.safran : v < 0 ? '#C2263C' : r.zemin} stroke={k ? '#fff' : 'none'} strokeWidth="4" />{v < 0 ? <Circle cx={en / 2} cy={en * (y + 0.5)} r={en * 0.17} fill="#fff" /> : null}</G>; })}
           </Svg>
@@ -323,7 +324,7 @@ function Perler({ b }) {
 
 function TombalaKart({ b }) {
   const { r } = useTema();
-  return <View style={{ backgroundColor: r.fildisi, borderRadius: 8, padding: 5 }}>{b.satirlar.map((s, i) => <View key={i} accessible accessibilityLabel={s.e} style={{ flexDirection: 'row' }}>{s.s.map((x, j) => <View {...GIZLI} key={j} style={{ flex: 1, height: 44, margin: 1.5, borderRadius: 5, alignItems: 'center', justifyContent: 'center', backgroundColor: !x.s ? r.kareAcik : x.acik ? r.murekkep : '#fff' }}>{x.s ? <Yazi allowFontScaling={false} agirlik="agir" renk={x.acik ? r.safran : r.murekkep} stil={{ fontSize: 17, textDecorationLine: x.acik ? 'line-through' : 'none' }}>{x.s}</Yazi> : null}</View>)}</View>)}</View>;
+  return <View style={{ backgroundColor: r.fildisi, borderRadius: 8, padding: 5 }}>{b.satirlar.map((s, i) => <View key={i} accessible accessibilityLabel={s.e} style={{ flexDirection: 'row' }}>{s.s.map((x, j) => <View {...GIZLI} key={j} style={{ flex: 1, height: b.kac > 2 ? 28 : b.kac > 1 ? 36 : 44, margin: 1.5, borderRadius: 5, alignItems: 'center', justifyContent: 'center', backgroundColor: !x.s ? r.kareAcik : x.acik ? r.murekkep : '#fff' }}>{x.s ? <Yazi allowFontScaling={false} agirlik="agir" renk={x.acik ? r.safran : r.murekkep} stil={{ fontSize: 17, textDecorationLine: x.acik ? 'line-through' : 'none' }}>{x.s}</Yazi> : null}</View>)}</View>)}</View>;
 }
 
 function Yol({ b }) {
@@ -352,7 +353,7 @@ const KEV = [[1, 1], [8, 1], [8, 8], [1, 8]];
 function Kizma({ b, don }) {
   const { r } = useTema();
   const { width, height } = useEkran();
-  const boy = Math.min(width - ARA.l * 2, 420, Math.max(210, height - 414));
+  const boy = Math.min(width - ARA.l * 2, 420, Math.max(210, height - 426));
   const piyon = (x, y, f, k) => <G key={k}><Path d={`M${x - 0.3} ${y + 0.38}h.6l-.18-.5h-.24Z`} fill={f} stroke="#000" strokeWidth=".06" /><Circle cx={x} cy={y - 0.14} r=".25" fill={f} stroke="#000" strokeWidth=".06" /></G>;
   return (
     <View {...GIZLI} style={{ alignItems: 'center' }}>

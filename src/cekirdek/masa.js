@@ -2,7 +2,7 @@
 // Saf JavaScript'tir; telefonda da sunucuda da aynı dosya çalışır. Masa düz bir JSON nesnesidir.
 //
 // Oyun modülü sözleşmesi:
-//   id, ad, tur, ozet, kurallar[], enAz, enCok, sayilar?, ayarlar[]
+//   id, ad, tur, ozet, kurallar[], cesitler? [[ad, metin]], enAz, enCok, kisi? (önerilen sayı), sayilar?, ayarlar[] (goster?(ayar, n): türe göre gizlenir)
 //   kur(b)            b.d içine başlangıç durumunu yazar; b.d.sira sıradaki koltuk
 //   hamleler(d,k,b)   k koltuğunun yapabileceği hamleler (düz nesneler)
 //   dogrula(b,k,h)    (isteğe bağlı) seçimli hamlelerin denetimi: hata metni, '' (geçerli) ya da undefined (listeye bak)

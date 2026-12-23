@@ -24,6 +24,8 @@ function kartYap(b) {
     return k;
   }
 }
+// Eski kayıtlarda oyuncunun tek kartı doğrudan duruyordu
+const kartlari = (x) => (typeof x[0][0] === 'number' ? [x] : x);
 const ODUL = ['birinci çinko', 'ikinci çinko', 'tombala'];
 const PUAN = [1, 2, 5];
 export default {
@@ -35,12 +37,13 @@ export default {
     'Bir satırı ilk dolduran birinci çinkoyu, iki satırı ilk dolduran ikinci çinkoyu, bütün kartı ilk dolduran tombalayı yapar.',
     'Birinci çinko 1, ikinci çinko 2, tombala 5 puandır. Aynı anda yapanların hepsi puan alır.',
   ],
-  ayarlar: [{ id: 'tur', ad: 'Oyun sayısı', v: '1', secenekler: [['1', '1 oyun'], ['3', '3 oyun'], ['5', '5 oyun']] }],
+  cesitler: [['Birkaç kartla oynama', 'Herkes iki ya da üç kart alabilir. Her kart ayrı sayılır, hangi kartında önce dolarsa ödülü onunla alırsın.']],
+  ayarlar: [{ id: 'kart', ad: 'Kişi başına kart', v: '1', secenekler: [['1', '1 kart'], ['2', '2 kart'], ['3', '3 kart']] }, { id: 'tur', ad: 'Oyun sayısı', v: '1', secenekler: [['1', '1 oyun'], ['3', '3 oyun'], ['5', '5 oyun']] }],
   yeni(b) {
     const d = b.d;
     d.torba = b.karistir(Array.from({ length: 90 }, (_, i) => i + 1));
     d.cikan = [];
-    d.kartlar = b.m.koltuklar.map(() => kartYap(b));
+    d.kartlar = b.m.koltuklar.map(() => Array.from({ length: +(b.ayar.kart || 1) }, () => kartYap(b)));
     d.odul = 0;
     b.yaz(`${d.oyunNo}. oyun. Kartlar dağıtıldı, torbada 90 taş var.`, 'taskaristir');
   },
@@ -52,8 +55,8 @@ export default {
     d.cikan.push(s);
     b.yap(k, `${s} çekti`, 'tascek');
     const acik = new Set(d.cikan);
-    d.kartlar.forEach((kr, i) => { if (kr.flat().includes(s)) { const kal = kr.flat().filter((x) => x && !acik.has(x)).length; b.ozel(i, `${s} sende var, ${kal} sayı kaldı.`, 'zil'); } });
-    const dolu = d.kartlar.map((kr) => kr.filter((r) => r.every((x) => !x || acik.has(x))).length);
+    d.kartlar.forEach((q, i) => kartlari(q).forEach((kr, kn, tum) => { if (kr.flat().includes(s)) { const kal = kr.flat().filter((x) => x && !acik.has(x)).length; b.ozel(i, `${s} ${tum.length > 1 ? `${kn + 1}. kartında` : 'sende'} var, ${kal} sayı kaldı.`, 'zil'); } }));
+    const dolu = d.kartlar.map((q) => Math.max(...kartlari(q).map((kr) => kr.filter((r) => r.every((x) => !x || acik.has(x))).length)));
     while (d.odul < 3 && dolu.some((x) => x > d.odul)) {
       dolu.forEach((x, i) => { if (x > d.odul) { d.puan[i] += PUAN[d.odul]; b.yap(i, `${ODUL[d.odul]} yaptı`, 'pisti'); } });
       d.odul++;
@@ -67,15 +70,15 @@ export default {
   },
   bot: () => ({ k: 'cek' }),
   gorunum(b, k) {
-    const d = b.d, acik = new Set(d.cikan), kr = d.kartlar[k];
+    const d = b.d, acik = new Set(d.cikan), kler = kartlari(d.kartlar[k]);
     const kalan = (x) => x.flat().filter((y) => y && !acik.has(y));
     return {
       durum: d.cikan.length ? `Son çıkan ${d.cikan[d.cikan.length - 1]}` : 'Torba hazır',
       kisa: '',
-      oyuncular: d.kartlar.map((x, i) => `${kalan(x).length} sayı kaldı, ${d.puan[i]} puan`),
+      oyuncular: d.kartlar.map((x, i) => `${Math.min(...kartlari(x).map((q) => kalan(q).length))} sayı kaldı, ${d.puan[i]} puan`),
       bolgeler: [
         { ad: 'Son çıkanlar', tur: 'sira', masa: true, bos: 'Henüz taş çekilmedi', ogeler: d.cikan.slice(-5).reverse().map((s) => ({ id: s, e: String(s), g: { t: 'pul', d: s } })) },
-        { ad: 'Kartın', tur: 'tombala', satirlar: kr.map((r, i) => ({ e: `${i + 1}. satır, ${kalan([r]).length ? 'kalan: ' + kalan([r]).join(', ') : 'doldu'}`, s: r.map((x) => ({ s: x, acik: acik.has(x) })) })) },
+        ...kler.map((kr, kn) => ({ ad: kler.length > 1 ? `${kn + 1}. kartın` : 'Kartın', tur: 'tombala', kac: kler.length, satirlar: kr.map((r, i) => ({ e: `${i + 1}. satır, ${kalan([r]).length ? 'kalan: ' + kalan([r]).join(', ') : 'doldu'}`, s: r.map((x) => ({ s: x, acik: acik.has(x) })) })) })),
       ],
       eylemler: d.sira === k ? [{ e: 'Taş çek', h: { k: 'cek' }, ana: true }] : [],
       bilgi: `Torbada ${d.torba.length} taş var. Sıradaki ödül ${ODUL[d.odul] || 'yok'}.`,

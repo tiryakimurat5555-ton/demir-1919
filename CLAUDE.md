@@ -65,6 +65,10 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   ekranda gözükmesini istedim. Farkle seçeneklerini gör diye gönderdim. Kendi tasarım dilimizde devam edebilirsin." 6.1: 5.0 düzeni geri geldi; tahtalar okuyucuda da tümüyle ekranda, "üzerinde gez" kalktı;
   Farkle hazır hamleler (parcalar), giriş barajı ve en az alınacak puan ayarları.
 - 7.0 (23 Aralık, Murat: "Oyunları iyice güzelleştir. Kusursuz hale getir"): iri kartlar, resimli kartlar, tavla ortası, mavi deniz ve gemi gövdeleri, taş görünümlü şıklar, kısa tahta okunuşu, sonuçta alınan puan (masa.kazanc).
+- 8.0 (23 Aralık, Murat: "Tek tek oyunların gerçek kurallarını ve versionlarını detaylıca araştırıp oyunlara ekle"): 25 oyuna gerçek kurallar ve türler; kurallar sayfasında "Çeşitler" (oyunda `cesitler`),
+  türe göre gizlenen seçenek (`goster(ayar, n)`), önerilen kişi sayısı (`kisi`). Kaynaklar: pagat (pişti, scopa, okey, domino), bkgm (tavla, gülbahar), MEB mangala turnuva kuralları, Vikipedi (uno, mille bornes, türk daması,
+  kızma birader), Exploding Kittens kural kâğıtları. Kaynaksız, yaygın bilgiyle yazılanlar: gömmeli batakta gömü sırası ve en az ihale, koz maça puanı, klasik 99 kart değerleri, hapis tavlası, kâğıt filosu, perudo. Murat düzeltirse ona uy.
+  Varsayılan değişenler: Uno üst üste ekleme kapalı ve artı 4 itirazı var, Exploding Kittens özgün deste, Scopa primiera, tavla vur kaç yasak. testler/turler.test.js (Chess960 ve çapraz dama hamle sayıları bilinen değerlerle).
 
 ## Yayın
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,
@@ -73,6 +77,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - Paket adı com.murat5561.masabasi (mağaza kaydı henüz yok).
 
 ## Test
+- Tür ekranları: seçenekleri oyunAyar ile yükleyip 390x800 ve 375x647'de bak.
 - `bun test testler` (N=oyun başına parti): bilgisayarlar birbirine karşı oynar; ekrandaki her hamlenin geçerliliği, metinlerde boşluk,
   satranç hamle sayıları, okey per çözücü kaba kuvvetle, iki oyunculu sunucu, gizli kart sızması.
 - Görsel: `npx expo export --platform web --output-dir /tmp/web`, http.server, Playwright + /usr/bin/google-chrome, 390x844.

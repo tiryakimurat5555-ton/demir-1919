@@ -118,7 +118,7 @@ function Bekleme({ masa, istek, geri, ana, hataSoyle, bildir }) {
     </>}>
       <View style={{ flexDirection: 'row', gap: ARA.l, alignItems: 'center' }}>
         <OyunSimge o={o} boy={70} />
-        <View accessible style={{ flex: 1 }}>{cevrimici ? <Yazi agirlik="agir">{`Masa numarası ${masa.id}`}</Yazi> : null}<Yazi>{ayarMetni(o, masa.ayar) || o.ozet}</Yazi></View>
+        <View accessible style={{ flex: 1 }}>{cevrimici ? <Yazi agirlik="agir">{`Masa numarası ${masa.id}`}</Yazi> : null}<Yazi>{ayarMetni(o, masa.ayar, n) || o.ozet}</Yazi></View>
       </View>
       <Bolum ad={`Oturanlar, ${n} / ${o.enCok}`} stil={{ marginTop: ARA.l }}>
         {masa.koltuklar.map((k, i) => <Satir key={i} simge={<KisiSimge n={k.simge} boy={38} />} e={k.ad} yan deger={i === masa.ben ? 'Sen' : k.bot ? `Bilgisayar, ${kucukHarf(ZORLUK[k.zorluk][1])}` : 'Oyuncu'} son={i === n - 1} bas={masa.kurucu && i !== masa.ben && !k.bot ? () => setPanel({ k: i, ad: k.ad }) : undefined} eylemler={i === masa.ben ? null : [masa.kurucu && !k.bot && { e: 'Masadan kaldır', bas: () => yap('kaldir', { k: i }) }, !k.bot && { e: 'Arkadaş ekle', bas: async () => { if (await yap('arkadasEkle', { ad: k.ad })) bildir(`${k.ad} arkadaş listene eklendi`); } }]} />)}

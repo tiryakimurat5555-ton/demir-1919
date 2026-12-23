@@ -10,9 +10,9 @@ function yeni(b) {
   const d = b.d;
   let s;
   do s = b.sec(TUM); while (d.cikan.includes(s.w));
-  Object.assign(d, { kelime: s.w, konu: s.konu, acik: [], yok: [], yanlis: [] });
+  Object.assign(d, { kelime: s.w, konu: s.konu, acik: b.ayar.ilk === 'acik' ? [s.w[0]] : [], yok: [], yanlis: [] });
   d.cikan.push(s.w);
-  b.yaz(`${d.tur}. kelime. Konu ${s.konu}, ${s.w.length} harf.`, 'karistir');
+  b.yaz(`${d.tur}. kelime. Konu ${s.konu}, ${s.w.length} harf${b.ayar.ilk === 'acik' ? `, ${s.w[0]} ile başlıyor` : ''}.`, 'karistir');
 }
 const maske = (d) => [...d.kelime].map((h) => (d.acik.includes(h) ? h : '_'));
 function bitti(b) {
@@ -32,7 +32,8 @@ export default {
     'Kelimeyi bildiğini düşünüyorsan yazarsın. Doğruysa 30 puan ve açılmamış her harf için 10 puan alırsın. Yanlışsa 20 puan kaybeder, sıranı verirsin.',
     'Bütün kelimeler bitince en yüksek puan kazanır.',
   ],
-  ayarlar: [{ id: 'kelime', ad: 'Kelime sayısı', v: '5', secenekler: [['3', '3 kelime'], ['5', '5 kelime'], ['10', '10 kelime']] }],
+  cesitler: [['İlk harf açık', 'Kelimenin ilk harfi, geçtiği her yerde baştan açık gelir. Kısa oyun için iyidir.']],
+  ayarlar: [{ id: 'ilk', ad: 'İlk harf', v: 'kapali', secenekler: [['kapali', 'Kapalı'], ['acik', 'Açık başlar']] }, { id: 'kelime', ad: 'Kelime sayısı', v: '5', secenekler: [['3', '3 kelime'], ['5', '5 kelime'], ['10', '10 kelime']] }],
   kur(b) { Object.assign(b.d, { tur: 1, puan: b.m.koltuklar.map(() => 0), cikan: [], sira: b.tam(b.n) }); yeni(b); },
   hamleler: (d) => ALFABE.filter((h) => !d.acik.includes(h) && !d.yok.includes(h)).map((h) => ({ k: 'harf', h })),
   dogrula(b, k, h) { if (h.k !== 'tahmin') return undefined; const w = buy(h.v || ''); if (!w) return 'Önce kelimeyi yaz.'; return w.length === b.d.kelime.length ? '' : `Kelime ${b.d.kelime.length} harfli, yazdığın ${w.length} harfli.`; },

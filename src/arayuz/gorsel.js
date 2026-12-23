@@ -130,8 +130,13 @@ const OZ = {
   saldir: <Path d="M26 2 8 27h12l-4 19 22-27H25Z" fill="#fff" />, hedef: <><Circle cx="24" cy="24" r="17" fill="none" stroke="#fff" strokeWidth="5" /><Circle cx="24" cy="24" r="6" fill="#fff" /></>, atla: <Path d="M6 8l16 16L6 40Zm20 0 16 16-16 16Z" fill="#fff" />, ters: <Path d="M14 6 4 17h8v18h6V17h8Zm20 36 10-11h-8V13h-6v18h-8Z" fill="#fff" />,
   rica: <Path d="M24 42C8 30 4 24 4 16 4 6 18 4 24 14 30 4 44 6 44 16c0 8-4 14-20 26Z" fill="#fff" />, karis: <Path d="M4 14h10l20 20h10M4 34h10l20-20h10" stroke="#fff" strokeWidth="6" fill="none" />, gor: <><Path d="M2 24c10-18 34-18 44 0-10 18-34 18-44 0Z" fill="#fff" /><Circle cx="24" cy="24" r="7" fill="#26101F" /></>, alttan: <Path d="M10 6h28v20H10Zm14 24v10M16 34l8 10 8-10" fill="#fff" stroke="#fff" strokeWidth="4" />,
 };
+Object.assign(OZ, {
+  kuyu: <><Path d="M8 24h32v18H8Z" fill="#fff" /><Path d="M8 32h32M20 24v8M30 32v10M16 32v10" stroke="#A86F00" strokeWidth="2" /><Path d="M12 24V10M36 24V10M6 11 24 3l18 8" stroke="#fff" strokeWidth="4" fill="none" /></>,
+  kertenkele: <><Path d="M40 8c-6-4-12 0-12 6v14c0 6-4 9-9 9-6 0-9-4-9-8" stroke="#fff" strokeWidth="6" strokeLinecap="round" fill="none" /><Path d="M28 16l-9-5M29 27l-10-4M30 16l9 4M30 28l9 4" stroke="#fff" strokeWidth="3.500" strokeLinecap="round" /><Circle cx="38" cy="8" r="1.800" fill="#26101F" /></>,
+  selam: <Path d="M14 44V30L7 22c-2-3 1-5 4-3l5 4-3-15c0-3 4-3 5 0l3 13 1-15c1-3 5-3 5 0v15l5-13c1-3 5-2 4 1l-3 14 6-9c2-2 5 0 4 2L36 34l-3 10Z" fill="#fff" />,
+});
 const kedi = (f) => <><Path d="M8 6l9 8h14l9-8v24c0 9-7 14-16 14S8 39 8 30Z" fill="#fff" /><Circle cx="18" cy="25" r="3" fill="#26101F" /><Circle cx="30" cy="25" r="3" fill="#26101F" />{f}</>;
-Object.assign(OZ, { k1: kedi(<Path d="M20 14v7M24 14v9M28 14v7" stroke="#26101F" strokeWidth="2.500" />), k2: kedi(<Path d="M8 34h8M8 39h8M40 34h-8M40 39h-8" stroke="#26101F" strokeWidth="2" />), k3: kedi(<Path d="M20 33q4 5 8 0" stroke="#26101F" strokeWidth="3" fill="none" />), k4: kedi(<Rect x="13" y="20" width="22" height="9" fill="#26101F" opacity=".35" />) });
+Object.assign(OZ, { k5: kedi(<><Circle cx="16" cy="40" r="2.500" fill="#2B62C9" /><Circle cx="24" cy="42" r="2.500" fill="#2B62C9" /><Circle cx="32" cy="40" r="2.500" fill="#2B62C9" /></>), k1: kedi(<Path d="M20 14v7M24 14v9M28 14v7" stroke="#26101F" strokeWidth="2.500" />), k2: kedi(<Path d="M8 34h8M8 39h8M40 34h-8M40 39h-8" stroke="#26101F" strokeWidth="2" />), k3: kedi(<Path d="M20 33q4 5 8 0" stroke="#26101F" strokeWidth="3" fill="none" />), k4: kedi(<Rect x="13" y="20" width="22" height="9" fill="#26101F" opacity=".35" />) });
 export function OzelKart({ g, en = 62 }) {
   const { r } = useTema();
   return (

@@ -2,12 +2,19 @@ const RENK = ['Kırmızı', 'Mavi', 'Sarı', 'Yeşil'];
 const renk = (b, k) => (b.n === 2 ? k * 2 : k);
 const mutlak = (b, k, p) => (p + 10 * renk(b, k)) % 40;
 function secenekler(b, k, z) {
-  const p = b.d.piyon[k], son = 39 + p.length;
-  return p.map((x, i) => {
-    if (x === -1) return z === 6 && !p.includes(0) ? i : -1;
+  const p = b.d.piyon[k], son = 39 + p.length, cik = z === 6 || (b.ayar.cikis === '61' && z === 1);
+  const l = p.map((x, i) => {
+    if (x === -1) return cik && !p.includes(0) ? i : -1;
     const y = x + z;
+    // Hedefte piyon piyonun üstünden atlayamaz
+    for (let q = Math.max(40, x + 1); q < y; q++) if (p.includes(q)) return -1;
     return y <= son && !p.includes(y) ? i : -1;
   }).filter((i) => i >= 0).filter((i, s, a) => p[i] !== -1 || a.findIndex((j) => p[j] === -1) === s);
+  // Öncelik: evden çıkarma, sonra çıkış karesini boşaltma, sonra (seçilmişse) zorunlu kırma
+  const cikan = l.filter((i) => p[i] === -1); if (cikan.length) return cikan;
+  if (p.includes(-1)) { const bas = l.filter((i) => p[i] === 0); if (bas.length) return bas; }
+  if (b.ayar.zorunlu === 'evet') { const v = l.filter((i) => vurulacak(b, k, p[i] + z)); if (v.length) return v; }
+  return l;
 }
 const vurulacak = (b, k, y) => { if (y > 39) return null; const m = mutlak(b, k, y); for (let r = 0; r < b.n; r++) if (r !== k) { const i = b.d.piyon[r].findIndex((x) => x >= 0 && x < 40 && mutlak(b, r, x) === m); if (i >= 0) return [r, i]; } return null; };
 const yer = (x) => (x === -1 ? 'evde' : x > 39 ? `hedefte ${x - 39}. sırada` : `yolda ${x + 1}. karede`);
@@ -15,12 +22,16 @@ export default {
   id: 'kizma', ad: 'Kızma Birader', tur: 'zar', enAz: 2, enCok: 4, sure: '15 dakika',
   ozet: 'Altı at, evden çık, turu tamamla.',
   kurallar: [
-    'Piyonunu evden çıkarmak için altı atman gerekir. Bütün piyonların evde ya da hedefteyken üç kez deneyebilirsin.',
-    'Yol kırk karedir. Turu tamamlayan piyon hedefe girer; hedefe tam sayıyla yerleşir.',
+    'Piyonunu evden çıkarmak için altı atman gerekir. Bütün piyonların evde ya da hedefteyken üç kez deneyebilirsin. Altı atınca evde piyonun varsa çıkarmak zorundasın. Çıkış karesinde duran piyonun, evde başka piyon varken ilk fırsatta ilerlemek zorundadır.',
+    'Yol kırk karedir. Turu tamamlayan piyon hedefe girer; hedefe tam sayıyla yerleşir ve oradaki piyonların üstünden atlayamaz.',
     'Rakip piyonun bulunduğu kareye gelirsen o piyon evine döner. Kendi piyonunun üstüne gelemezsin.',
     'Altı atan bir kez daha atar. Bütün piyonlarını hedefe ilk sokan kazanır.',
   ],
-  ayarlar: [{ id: 'piyon', ad: 'Piyon sayısı', v: '4', secenekler: [['2', '2 piyon'], ['4', '4 piyon']] }],
+  cesitler: [
+    ['Bir ile de çıkma', 'Piyon evden altı ya da birle çıkar. Yeniden atma hakkını yalnız altı verir.'],
+    ['Zorunlu kırma', 'Rakip piyonu evine gönderebiliyorsan başka piyon oynayamazsın.'],
+  ],
+  ayarlar: [{ id: 'cikis', ad: 'Evden çıkaran zar', v: '6', secenekler: [['6', 'Yalnız altı'], ['61', 'Altı ve bir']] }, { id: 'zorunlu', ad: 'Rakip piyonu kırmak', v: 'hayir', secenekler: [['hayir', 'İsteğe bağlı'], ['evet', 'Zorunlu']] }, { id: 'piyon', ad: 'Piyon sayısı', v: '4', secenekler: [['2', '2 piyon'], ['4', '4 piyon']] }],
   kur(b) { Object.assign(b.d, { piyon: b.m.koltuklar.map(() => Array(+b.ayar.piyon).fill(-1)), zar: 0, asama: 'at', deneme: 3, sira: b.tam(b.n) }); b.yaz(`${b.ad(b.d.sira)} başlıyor.`, 'zar'); },
   hamleler(d, k, b) { return d.asama === 'at' ? [{ k: 'at' }] : secenekler(b, k, d.zar).map((p) => ({ k: 'oyna', p })); },
   oyna(b, k, h) {

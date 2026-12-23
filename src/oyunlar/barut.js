@@ -1,11 +1,14 @@
+import { buyuk } from '../cekirdek/dil';
 // Exploding Kittens: sırayla kart çekilir, patlayan kediyi çeken Kurtar kartı yoksa elenir.
 const K = {
   fici: ['Patlayan kedi', 'Kurtar kartın yoksa elenirsin', 0], su: ['Kurtar', 'Patlayan kediden kurtarır', 3], dur: ['Dur', 'Son oynanan kartı boşa çıkarır', 4],
   saldir: ['Saldırı', 'Çekmeden sıranı bitirir, sonraki iki tur oynar', 0], hedef: ['Hedefli saldırı', 'Saldırıyı istediğine yollarsın', 0], atla: ['Atla', 'Çekmeden bir turunu bitirir', 2], ters: ['Ters', 'Çekmeden bir turunu bitirir, yönü çevirir', 2],
   rica: ['Rica', 'Seçtiğin oyuncu sana bir kartını verir', 1], karis: ['Karıştır', 'Desteyi karıştırır', 1], gor: ['Kehanet', 'Destenin üstündeki üç kartı görürsün', 4], alttan: ['Alttan çek', 'Sıranı destenin altından çekerek bitirir', 3],
+  k5: ['Boncuk', 'Tek başına etkisi yok, aynılarıyla oynanır', 5],
   k1: ['Tekir', 'Tek başına etkisi yok, aynılarıyla oynanır', 5], k2: ['Sarman', 'Tek başına etkisi yok, aynılarıyla oynanır', 5], k3: ['Pamuk', 'Tek başına etkisi yok, aynılarıyla oynanır', 5], k4: ['Duman', 'Tek başına etkisi yok, aynılarıyla oynanır', 5],
 };
-const SAYI = { su: 6, dur: 5, saldir: 4, hedef: 2, atla: 4, ters: 3, rica: 4, karis: 4, gor: 5, alttan: 3, k1: 4, k2: 4, k3: 4, k4: 4 };
+const SAYI = { su: 6, dur: 5, saldir: 4, hedef: 2, atla: 4, ters: 3, rica: 4, karis: 4, gor: 5, alttan: 3, k1: 4, k2: 4, k3: 4, k4: 4, k5: 4 };
+const EK = ['hedef', 'ters', 'alttan']; // yalnız genişletilmiş destede
 const SIRA = Object.keys(K);
 const ad = (c) => K[c.t][0];
 const g = (c) => ({ t: 'ozel', ad: K[c.t][0], renk: K[c.t][2], s: c.t });
@@ -13,7 +16,7 @@ const canli = (d) => d.eller.map((_, i) => i).filter((i) => !d.elendi[i]);
 const ileri = (b, k) => { let x = k; do x = b.sonraki(x, b.d.yon); while (b.d.elendi[x]); return x; };
 const kedi = (t) => /^k\d$/.test(t);
 const HEDEFLI = ['rica', 'hedef'];
-function turBitir(b, k) { const d = b.d; d.hak--; if (d.hak > 0) { b.ozel(k, `${d.hak} turun daha var.`); return; } d.sira = ileri(b, k); d.hak = 1; }
+function turBitir(b, k) { const d = b.d; d.hak--; if (d.hak > 0) { b.ozel(k, `${d.hak} turun daha var.`); return; } d.sira = ileri(b, k); d.hak = 1; d.saldiri = false; }
 function cek(b, k, alttan) {
   const d = b.d, c = alttan ? d.deste.shift() : d.deste.pop();
   if (c.t !== 'fici') { d.eller[k].push(c); b.yap(k, `kart çekti, destede ${d.deste.length} kart kaldı`, 'cek', `${ad(c)} çektin, destede ${d.deste.length} kart kaldı`); return turBitir(b, k); }
@@ -24,7 +27,7 @@ function cek(b, k, alttan) {
   b.yap(k, 'havaya uçtu ve elendi', 'batti');
   const l = canli(d);
   if (l.length === 1) return b.bitir(d.eller.map((_, i) => (d.elendi[i] ? d.cikis.indexOf(i) + 1 : b.n)), { notlar: d.eller.map((_, i) => (d.elendi[i] ? 'patlayan' : 'son kalan')) });
-  d.sira = ileri(b, k); d.hak = 1;
+  d.sira = ileri(b, k); d.hak = 1; d.saldiri = false;
 }
 // Oynanan kartın etkisi (Dur ile engellenmediyse)
 function uygula(b) {
@@ -33,8 +36,8 @@ function uygula(b) {
   if (h.engel) { b.yaz('Kartın etkisi olmadı.'); return; }
   const cal = () => { const l = d.eller[h.kime]; if (!l.length) return; const [c] = l.splice(b.tam(l.length), 1); d.eller[k].push(c); b.yap(k, `${b.ad(h.kime)} oyuncusundan bir kart aldı`, 'cek', `${ad(c)} aldın`); b.ozel(h.kime, `Senden ${ad(c)} alındı.`, 'ceza'); };
   switch (h.t) {
-    case 'saldir': d.sira = ileri(b, k); d.hak = (d.hak > 1 ? d.hak : 0) + 2; b.yap(d.sira, `${d.hak} tur oynayacak`, 'saldiri', `Sana saldırıldı, ${d.hak} tur oynayacaksın`); break;
-    case 'hedef': d.sira = h.kime; d.hak = (d.hak > 1 ? d.hak : 0) + 2; b.yap(d.sira, `${d.hak} tur oynayacak`, 'saldiri', `Sana saldırıldı, ${d.hak} tur oynayacaksın`); break;
+    case 'saldir': d.sira = ileri(b, k); d.hak = (d.saldiri ? d.hak : 0) + 2; d.saldiri = true; b.yap(d.sira, `${d.hak} tur oynayacak`, 'saldiri', `Sana saldırıldı, ${d.hak} tur oynayacaksın`); break;
+    case 'hedef': d.sira = h.kime; d.hak = (d.saldiri ? d.hak : 0) + 2; d.saldiri = true; b.yap(d.sira, `${d.hak} tur oynayacak`, 'saldiri', `Sana saldırıldı, ${d.hak} tur oynayacaksın`); break;
     case 'atla': turBitir(b, k); break;
     case 'ters': d.yon *= -1; turBitir(b, k); break;
     case 'karis': b.karistir(d.deste); d.gorulen = {}; b.yaz('Deste karıştırıldı.', 'karistir'); break;
@@ -53,25 +56,33 @@ export default {
   id: 'barut', ad: 'Exploding Kittens', tur: 'kart', enAz: 2, enCok: 6, sure: '10 dakika',
   ozet: 'Patlayan kediyi çekme, çekersen Kurtar kartını oyna. Son kalan kazanır.',
   kurallar: [
-    'Herkese bir Kurtar kartı ve yedi kart verilir. Desteye oyuncu sayısından bir eksik patlayan kedi konup karıştırılır.',
+    'Herkese bir Kurtar kartı ve yedi kart verilir. Desteye en çok iki Kurtar daha ve oyuncu sayısından bir eksik patlayan kedi konup karıştırılır.',
     'Sıran gelince istediğin kadar kart oynar, sonra desteden bir kart çekerek turunu bitirirsin.',
     'Patlayan kedi çeken, Kurtar kartı varsa kurtulur ve kediyi destenin istediği yerine gizlice koyar. Kartı yoksa elenir.',
-    'Saldırı: çekmeden sıranı bitirir, sonraki oyuncu iki tur oynar; saldırılar birikir. Hedefli saldırıda oyuncuyu sen seçersin. Atla: bir turunu çekmeden bitirir. Ters: aynısını yapar ve yönü çevirir.',
-    'Rica: seçtiğin oyuncu sana istediği bir kartını verir. Karıştır: desteyi karıştırır. Kehanet: üstteki üç kartı görürsün. Alttan çek: turunu destenin altından çekerek bitirirsin.',
+    'Saldırı: çekmeden sıranı bitirir, sonraki oyuncu iki tur oynar; saldırıya saldırıyla karşılık verirsen kalan turların da eklenerek sonrakine geçer. Atla: bir turunu çekmeden bitirir.',
+    'Rica: seçtiğin oyuncu sana istediği bir kartını verir. Karıştır: desteyi karıştırır. Kehanet: üstteki üç kartı görürsün.',
     'Dur: başka birinin oynadığı kartı boşa çıkarır. Bir Dur, başka bir Dur ile bozulabilir. Patlayan kediye karşı işe yaramaz.',
     'Aynı karttan iki tane oynayan bir rakipten rastgele kart çalar. Üç tane oynayan istediği kartın adını söyler, rakipte varsa alır. Beş ayrı kart oynayan atılanlardan istediği kartı alır.',
     'Son kalan kazanır.',
   ],
-  ayarlar: [],
+  cesitler: [
+    ['Genişletilmiş deste', 'Üç kart daha eklenir. Hedefli saldırı: kimin iki tur oynayacağını sen seçersin. Ters: bir turunu çekmeden bitirir ve yönü çevirir. Alttan çek: turunu destenin altından çekerek bitirirsin.'],
+    ['Kısa oyun', 'Destenin üçte biri rastgele çıkarılır, hangi kartların çıktığını kimse bilmez. İki ve üç kişi için önerilir.'],
+  ],
+  ayarlar: [
+    { id: 'kart', ad: 'Deste', v: 'ozgun', secenekler: [['ozgun', 'Özgün deste'], ['genis', 'Genişletilmiş deste']] },
+    { id: 'boy', ad: 'Oyun', v: 'tam', secenekler: [['tam', 'Tam deste'], ['kisa', 'Kısa oyun']] },
+  ],
   kur(b) {
     const d = b.d, ds = [];
     let id = 0;
-    for (const t in SAYI) if (t !== 'su') for (let i = 0; i < SAYI[t]; i++) ds.push({ id: id++, t });
+    for (const t in SAYI) if (t !== 'su' && (b.ayar.kart === 'genis' || !EK.includes(t))) for (let i = 0; i < SAYI[t]; i++) ds.push({ id: id++, t });
     b.karistir(ds);
     d.eller = b.m.koltuklar.map(() => [...ds.splice(0, 7), { id: id++, t: 'su' }]);
-    for (let i = 0; i < Math.max(2, SAYI.su + 1 - b.n); i++) ds.push({ id: id++, t: 'su' });
+    if (b.ayar.boy === 'kisa') ds.length = Math.ceil(ds.length * 2 / 3);
+    for (let i = 0; i < Math.min(2, SAYI.su - b.n); i++) ds.push({ id: id++, t: 'su' });
     for (let i = 0; i < b.n - 1; i++) ds.push({ id: id++, t: 'fici' });
-    Object.assign(d, { deste: b.karistir(ds), atilan: [], elendi: b.m.koltuklar.map(() => false), cikis: [], yon: 1, hak: 1, asama: 'oyna', gorulen: {}, bekleyen: null, sira: b.tam(b.n) });
+    Object.assign(d, { deste: b.karistir(ds), atilan: [], elendi: b.m.koltuklar.map(() => false), cikis: [], yon: 1, hak: 1, saldiri: false, asama: 'oyna', gorulen: {}, bekleyen: null, sira: b.tam(b.n) });
     b.yaz(`Destede ${ds.length} kart, içinde ${b.n - 1} patlayan kedi var.`, 'karistir');
   },
   hamleler(d, k, b) {
@@ -133,7 +144,7 @@ export default {
     if (benim && d.asama === 'gom') hm.forEach((x) => eylemler.push({ e: x.i === 'alt' ? 'En alta' : x.i === -1 ? 'Rastgele bir yere' : x.i === 0 ? 'En üste' : `Üstten ${x.i + 1}. sıraya`, h: x }));
     const ust = d.atilan[d.atilan.length - 1];
     return {
-      durum: d.asama === 'dur' && h ? `${h.kim === k ? '' : b.ad(h.kim) + ' '}${h.t === 'cift' ? 'çift' : h.t === 'uclu' ? 'üçlü' : h.t === 'besli' ? 'beşli' : K[h.t][0]} ${h.kim === k ? 'oynadın' : 'oynadı'}` + (h.kime !== undefined ? `, hedef ${h.kime === k ? 'sensin' : b.ad(h.kime)}` : '') + (h.engel ? ', Dur dendi' : '') : d.asama === 'gom' ? (benim ? 'Patlayan kediyi desteye nereye koyacaksın?' : 'Patlayan kedi desteye konuyor') : d.asama === 'ver' ? (benim ? `${b.ad(d.isteyen)} için bir kart seç` : 'Rica edilen kart bekleniyor') : `Destede ${d.deste.length} kart, ${canli(d).length - 1} patlayan kedi` + (d.hak > 1 ? `, ${d.hak} tur oynanacak` : ''),
+      durum: d.asama === 'dur' && h ? buyuk(`${h.kim === k ? '' : b.ad(h.kim) + ' '}${h.t === 'cift' ? 'çift' : h.t === 'uclu' ? 'üçlü' : h.t === 'besli' ? 'beşli' : K[h.t][0]} ${h.kim === k ? 'oynadın' : 'oynadı'}` + (h.kime !== undefined ? `, hedef ${h.kime === k ? 'sensin' : b.ad(h.kime)}` : '') + (h.engel ? ', Dur dendi' : '')) : d.asama === 'gom' ? (benim ? 'Patlayan kediyi desteye nereye koyacaksın?' : 'Patlayan kedi desteye konuyor') : d.asama === 'ver' ? (benim ? `${b.ad(d.isteyen)} için bir kart seç` : 'Rica edilen kart bekleniyor') : `Destede ${d.deste.length} kart, ${canli(d).length - 1} patlayan kedi` + (d.hak > 1 ? `, ${d.hak} tur oynanacak` : ''),
       kisa: benim && d.asama === 'oyna' ? (d.hak > 1 ? `${d.hak} tur oynayacaksın` : '') : undefined,
       oyuncular: d.eller.map((e, i) => (d.elendi[i] ? 'elendi' : `${e.length} kart`)),
       bolgeler: [

@@ -11,8 +11,11 @@ export const ZORLUK = [[0, 'Kolay'], [1, 'Orta'], [2, 'Zor']];
 const HIZ = [['yavas', 'Yavaş'], ['normal', 'Normal'], ['hizli', 'Hızlı']];
 const SURE = [[0, 'Süresiz'], [30, '30 saniye'], [60, '1 dakika'], [120, '2 dakika']];
 export const kisi = (o) => (o.enAz === o.enCok ? `${o.enAz} kişi` : `${o.enAz} ile ${o.enCok} kişi`);
-export const Kurallar = ({ o }) => <>{<Yazi agirlik="kalin" stil={{ marginBottom: ARA.m }}>{`${o.ozet} ${kisi(o)}, yaklaşık ${o.sure}.`}</Yazi>}{o.kurallar.map((k, i) => <Yazi key={i} stil={{ marginBottom: ARA.m }}>{k}</Yazi>)}</>;
-export const ayarMetni = (o, ayar) => (o.ayarlar || []).map((s) => `${s.ad}: ${(s.secenekler.find((x) => x[0] === ayar[s.id]) || [])[1]}`).join('. ');
+export const Kurallar = ({ o }) => <>{<Yazi agirlik="kalin" stil={{ marginBottom: ARA.m }}>{`${o.ozet} ${kisi(o)}, yaklaşık ${o.sure}.`}</Yazi>}{o.kurallar.map((k, i) => <Yazi key={i} stil={{ marginBottom: ARA.m }}>{k}</Yazi>)}{(o.cesitler || []).length ? <Bolum ad="Çeşitler" stil={{ marginTop: ARA.s }}>{o.cesitler.map(([ad, m]) => <Yazi key={ad} stil={{ marginBottom: ARA.m }}><Yazi agirlik="kalin">{ad}. </Yazi>{m}</Yazi>)}</Bolum> : null}</>;
+// Seçilen türde işe yaramayan seçenekler gösterilmez
+export const gorunenAyarlar = (o, ayar, n) => (o.ayarlar || []).filter((s) => !s.goster || s.goster(ayar, n));
+// Özet: ilk seçenek (çoğunda tür) ve yalnız değiştirilmiş olanlar
+export const ayarMetni = (o, ayar, n) => gorunenAyarlar(o, ayar, n).filter((s, i) => !i || ayar[s.id] !== s.v).map((s) => `${s.ad}: ${(s.secenekler.find((x) => x[0] === ayar[s.id]) || [])[1]}`).join('. ');
 
 // Kaç kişi oynanacağı; oyun başına hatırlanır
 export function KisiSayisi({ masa, istek, hataSoyle, son }) {
@@ -35,7 +38,7 @@ export function Secenekler({ masa, istek, kapat, hataSoyle, bildir }) {
   return (
     <Sayfa ad={`${o.ad} seçenekleri`} geri={kapat} geriAd="Masaya dön">
       {!masa.kurucu ? <Yazi renk={r.soluk}>{`Seçenekleri masayı kuran ${masa.kuran} değiştirebilir.`}</Yazi> : masa.turnuva ? <Yazi renk={r.soluk}>Turnuva maçında kurallar değişmez.</Yazi> : suruyor && (o.ayarlar || []).length ? <Yazi renk={r.soluk}>Oyunun kuralları oyun bitince değiştirilebilir.</Yazi> : null}
-      {(o.ayarlar || []).length ? <Bolum ad="Oyun" stil={{ marginTop: ARA.s }}>{o.ayarlar.map((s) => satir(s.ad, masa.ayar[s.id], s.secenekler, (v) => oyunAyar(s.id, v), kurallar))}</Bolum> : null}
+      {(o.ayarlar || []).length ? <Bolum ad="Oyun" stil={{ marginTop: ARA.s }}>{gorunenAyarlar(o, masa.ayar, masa.koltuklar.length).map((s) => satir(s.ad, masa.ayar[s.id], s.secenekler, (v) => oyunAyar(s.id, v), kurallar))}</Bolum> : null}
       <Bolum ad="Masa">
         {!suruyor ? <KisiSayisi {...{ masa, istek, hataSoyle }} /> : null}
         {cevrimici && satir('Kimler oturabilir', masa.acik, [[true, 'Herkes'], [false, 'Yalnız numarayı bilenler']], (v) => yolla({ acik: v }), kurallar)}

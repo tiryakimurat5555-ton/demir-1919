@@ -10,7 +10,8 @@ export default {
     'Rakiplerin açtığı kartları da dinle, yerlerini aklında tut.',
     'Kartlar bitince en çok eş bulan kazanır.',
   ],
-  ayarlar: [{ id: 'kart', ad: 'Kart sayısı', v: '16', secenekler: [['12', '12 kart'], ['16', '16 kart'], ['24', '24 kart']] }],
+  cesitler: [['Eş bulunca sıra geçer', 'Küçüklerle oynarken kullanılır: eş bulan kartları alır ama yeniden oynamaz, herkes sırayla dener.']],
+  ayarlar: [{ id: 'tekrar', ad: 'Eş bulan', v: 'evet', secenekler: [['evet', 'Yeniden oynar'], ['hayir', 'Sırayı verir']] }, { id: 'kart', ad: 'Kart sayısı', v: '16', secenekler: [['12', '12 kart'], ['16', '16 kart'], ['24', '24 kart']] }],
   kur(b) {
     const n = +b.ayar.kart / 2, r = b.karistir(RESIM.map((_, i) => i)).slice(0, n);
     Object.assign(b.d, { kart: b.karistir([...r, ...r]), kim: Array(n * 2).fill(-1), acik: [], gorulen: [], puan: b.m.koltuklar.map(() => 0), sira: b.tam(b.n) });
@@ -28,7 +29,7 @@ export default {
     if (d.kart[x] === d.kart[y]) {
       d.kim[x] = d.kim[y] = k; d.puan[k]++; kapat(d);
       b.yap(k, `eşini buldu, ${d.puan[k]} eşi oldu`, 'pisti', `Eşini buldun, ${d.puan[k]} eşin oldu`);
-      if (d.kim.every((q) => q >= 0)) b.bitir(d.puan, { birim: 'eş' });
+      if (d.kim.every((q) => q >= 0)) b.bitir(d.puan, { birim: 'eş' }); else if (b.ayar.tekrar === 'hayir') d.sira = b.sonraki(k);
     } else { b.yaz('Eş değil.', 'iska'); d.sira = b.sonraki(k); }
   },
   bot(b, k, z) {

@@ -402,7 +402,7 @@ const ISTEK = {
     m.geri = [];
     if (m.durum === 'oynaniyor') olmaz('Oyun zaten sürüyor.');
     m.koltuklar = m.koltuklar.filter((k) => !k.ayrildi);
-    if (doldur) { const o = oyunBul(m.oyun); while (m.koltuklar.length < o.enAz || (o.sayilar && !o.sayilar.includes(m.koltuklar.length))) this.botKoy(m, zorluk); }
+    if (doldur) { const o = oyunBul(m.oyun); while (m.koltuklar.length < (o.kisi || o.enAz) || (o.sayilar && !o.sayilar.includes(m.koltuklar.length))) this.botKoy(m, zorluk); }
     const e = baslat(m);
     if (e) olmaz(e);
     m.islendi = false;

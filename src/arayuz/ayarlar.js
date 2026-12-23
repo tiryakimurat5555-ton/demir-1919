@@ -20,4 +20,4 @@ const abone = (f) => { dinleyen.add(f); return () => dinleyen.delete(f); };
 export const useAyar = () => useSyncExternalStore(abone, ayarOku, ayarOku);
 
 // Yeni masa isteği: oyunun son seçenekleri ve kişi sayısıyla. Tek başına oynarken rakipler hazır oturur.
-export const masaIstegi = (a, o, cevrimici) => ({ oyun: o.id, ayar: (a.oyunAyar || {})[o.id], hiz: a.hiz, zorluk: a.zorluk, kisi: cevrimici ? undefined : (a.kisi || {})[o.id] || o.enAz });
+export const masaIstegi = (a, o, cevrimici) => ({ oyun: o.id, ayar: (a.oyunAyar || {})[o.id], hiz: a.hiz, zorluk: a.zorluk, kisi: cevrimici ? undefined : (a.kisi || {})[o.id] || o.kisi || o.enAz });

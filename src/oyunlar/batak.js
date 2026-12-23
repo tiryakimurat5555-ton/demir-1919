@@ -1,14 +1,23 @@
 import { kucukHarf } from '../cekirdek/dil';
-import { deste, deger, tur, kartAdi, kartOge, kartG, diz, guc, TURLER } from '../cekirdek/kartlar';
+import { deste, tur, kartAdi, kartOge, kartG, diz, guc, TURLER } from '../cekirdek/kartlar';
 
-const esli = (b) => b.ayar.es === 'evet';
+const MACA = 3;
+const turu = (b) => b.ayar.tur || (b.ayar.es === 'evet' ? 'esli' : 'tek');
+const maca = (b) => turu(b) === 'maca';
+const esli = (b) => turu(b) === 'esli' && b.n === 4;
+const gommeli = (b) => b.n === 3 && !maca(b);
+const enAzIhale = (b) => +(b.ayar.enaz || 5);
+const herkes = (b) => Array.from({ length: b.n }, (_, k) => k);
 function elBaslat(b) {
-  const d = b.d;
-  const ds = b.karistir(deste());
-  d.eller = [0, 1, 2, 3].map((k) => diz(ds.slice(k * 13, k * 13 + 13)));
-  Object.assign(d, { asama: 'ihale', teklif: 4, sahip: -1, pas: [false, false, false, false], koz: -1, patladi: false, yer: [], alinan: [0, 0, 0, 0], cikan: [], son: [] });
+  const d = b.d, n = b.n;
+  // Üç kişi: gömmelide 16'şar kart ve dört gömü, koz maçada sinek 2 çıkar ve 17'şer kart
+  const ds = b.karistir(deste().filter((c) => !(n === 3 && maca(b) && c === 1)));
+  const adet = n === 4 ? 13 : maca(b) ? 17 : 16;
+  d.eller = herkes(b).map((k) => diz(ds.slice(k * adet, k * adet + adet)));
+  d.gomu = gommeli(b) ? ds.slice(48) : [];
+  Object.assign(d, { asama: maca(b) ? 'soz' : 'ihale', teklif: enAzIhale(b) - 1, sahip: -1, pas: Array(n).fill(false), soz: Array(n).fill(0), koz: maca(b) ? MACA : -1, patladi: false, yer: [], alinan: Array(n).fill(0), cikan: [], son: [], adet });
   d.sira = b.sonraki(d.dagitan);
-  b.yaz(`${d.el}. el dağıtıldı. İhaleyi ${b.ad(d.sira)} açıyor.`, 'karistir');
+  b.yaz(`${d.el}. el dağıtıldı. ${maca(b) ? `Koz maça. İlk sözü ${b.ad(d.sira)} söylüyor.` : `İhaleyi ${b.ad(d.sira)} açıyor.`}`, 'karistir');
 }
 export function gecerli(d, k) {
   const el = d.eller[k];
@@ -45,71 +54,100 @@ function kozGucu(el, t) {
   return p;
 }
 const enIyiKoz = (el) => [0, 1, 2, 3].map((t) => [kozGucu(el, t), t]).sort((a, b) => b[0] - a[0])[0];
+// Gömülecek dört kart: koz dışından, as ve papaz olmayan, kısa türlerin küçükleri
+const gomulecek = (el) => { const [, kz] = enIyiKoz(el), boy = (c) => el.filter((x) => tur(x) === tur(c)).length; const ag = (c) => (tur(c) === kz ? 100 : 0) + (guc(c) > 12 ? 50 : 0) + boy(c) * 3 + guc(c); return [...el].sort((x, y) => ag(x) - ag(y)).slice(0, 4); };
 function elBitir(b) {
   const d = b.d;
-  const t = esli(b) ? [0, 1, 0, 1].map((x, i) => d.alinan[i] + d.alinan[(i + 2) % 4]) : d.alinan;
-  const fark = [0, 0, 0, 0];
-  for (let k = 0; k < 4; k++) {
-    const ihaleci = k === d.sahip || (esli(b) && k % 2 === d.sahip % 2);
-    if (ihaleci) fark[k] = t[k] >= d.teklif ? t[k] : -d.teklif;
-    else fark[k] = t[k] === 0 ? -d.teklif : t[k];
-    d.puan[k] += fark[k];
+  const puanlar = () => 'Puanlar: ' + d.puan.map((p, k) => `${b.ad(k)} ${p}`).join(', ') + '.';
+  if (maca(b)) {
+    d.alinan.forEach((a, k) => { const s = d.soz[k], tut = a >= s; d.puan[k] += tut ? s * 10 + a - s : -s * 10; b.yap(k, `${s} demişti, ${a} aldı, ${tut ? 'tuttu' : 'battı'}`, tut ? undefined : 'ceza', `${s} demiştin, ${a} aldın, ${tut ? 'tuttun' : 'battın'}`); });
+    b.yaz('El bitti. ' + puanlar(), 'elbitti');
+  } else {
+    const t = esli(b) ? d.alinan.map((x, i) => x + d.alinan[(i + 2) % 4]) : d.alinan;
+    for (const k of herkes(b)) {
+      const ihaleci = k === d.sahip || (esli(b) && k % 2 === d.sahip % 2);
+      if (ihaleci) d.puan[k] += t[k] >= d.teklif ? t[k] : -d.teklif;
+      else d.puan[k] += t[k] === 0 && b.ayar.yan !== 'hayir' ? -d.teklif : t[k];
+    }
+    const tuttu = t[d.sahip] >= d.teklif;
+    b.yaz(`El bitti. ${b.ad(d.sahip)} ${d.teklif} demişti, ${t[d.sahip]} aldı; ${tuttu ? 'ihaleyi tuttu' : 'battı'}. ` + puanlar(), 'elbitti', { [d.sahip]: `El bitti. ${d.teklif} demiştin, ${t[d.sahip]} aldın; ${tuttu ? 'ihaleyi tuttun' : 'battın'}. ` + puanlar() });
   }
-  const tuttu = t[d.sahip] >= d.teklif;
-  const puanlar = '. Puanlar: ' + d.puan.map((p, k) => `${b.ad(k)} ${p}`).join(', ') + '.';
-  b.yaz(`El bitti. ${b.ad(d.sahip)} ${d.teklif} demişti, ${t[d.sahip]} aldı; ${tuttu ? 'ihaleyi tuttu' : 'battı'}` + puanlar, 'elbitti', { [d.sahip]: `El bitti. ${d.teklif} demiştin, ${t[d.sahip]} aldın; ${tuttu ? 'ihaleyi tuttun' : 'battın'}` + puanlar });
   if (d.el >= +b.ayar.eller) return b.bitir(d.puan, { takim: esli(b) });
   d.el++;
   d.dagitan = b.sonraki(d.dagitan);
   elBaslat(b);
 }
 export default {
-  id: 'batak', ad: 'Batak', tur: 'kart', enAz: 4, enCok: 4, sure: '15 dakika',
+  id: 'batak', ad: 'Batak', tur: 'kart', enAz: 3, enCok: 4, kisi: 4, sure: '15 dakika',
   ozet: 'İhaleyi al, kozu seç, söylediğin kadar el topla.',
   kurallar: [
-    'Herkese 13 kart dağıtılır. Sırayla kaç el alabileceğini söylersin; en az 5. Daha yüksek söyleyemeyen pas der. Kimse söylemezse ihale 4 ile dağıtana kalır.',
+    'Dört kişiye on üçer kart dağıtılır. Sırayla kaç el alabileceğini söylersin. Daha yüksek söyleyemeyen pas der. Kimse söylemezse ihale, en az sayının bir eksiğiyle dağıtana kalır.',
     'İhaleyi alan kozu seçer ve ilk kartı atar.',
-    'Yere atılan türden kartın varsa onu atmak ve elinden geliyorsa büyütmek zorundasın. O türden yoksa koz atarsın. Koz da yoksa istediğini atarsın.',
+    'Yere atılan türden kartın varsa onu atmak ve elinden geliyorsa büyütmek zorundasın. O türden yoksa koz atarsın. Yerde koz varsa daha büyüğünü atmaya çalışırsın. Koz da yoksa istediğini atarsın.',
     'Koz bir kez oynanana kadar elde başka tür varken koz çıkılamaz.',
-    'İhaleyi alan sözünü tutarsa aldığı el kadar puan yazar, tutamazsa söylediği kadar eksi yazar. Diğerleri aldıkları el kadar puan alır; hiç el alamayan ihale kadar eksi yazar.',
-    'Eşli oyunda karşılıklı oturanlar ortaktır, aldıkları eller toplanır.',
+    'İhaleyi alan sözünü tutarsa aldığı el kadar puan yazar, tutamazsa söylediği kadar eksi yazar. Diğerleri aldıkları el kadar puan alır. Yan batma açıksa hiç el alamayan da ihale kadar eksi yazar.',
+  ],
+  cesitler: [
+    ['Eşli', 'Dört kişiyle oynanır. Karşılıklı oturanlar ortaktır, aldıkları eller toplanır.'],
+    ['Koz maça', 'İhale yoktur, koz hep maçadır. Herkes kaç el alacağını söyler. Tutan, söylediğinin on katını ve her fazla el için 1 puan alır. Tutamayan söylediğinin on katını kaybeder.'],
+    ['Gömmeli', 'Üç kişiyle oynanır. Herkese on altı kart dağıtılır, dört kart gömü kalır. İhaleyi alan gömüyü alır, elinden dört kart gömer, sonra kozu seçer.'],
   ],
   ayarlar: [
+    { id: 'tur', ad: 'Oyun türü', v: 'tek', secenekler: [['tek', 'İhaleli, herkes tek'], ['esli', 'İhaleli, eşli'], ['maca', 'Koz maça']] },
     { id: 'eller', ad: 'El sayısı', v: '5', secenekler: [['3', '3 el'], ['5', '5 el'], ['9', '9 el'], ['11', '11 el']] },
-    { id: 'es', ad: 'Oyun türü', v: 'hayir', secenekler: [['hayir', 'Tek'], ['evet', 'Eşli']] },
+    { id: 'enaz', ad: 'İhale en az', v: '5', secenekler: [['5', '5'], ['6', '6'], ['7', '7'], ['8', '8']], goster: (a) => a.tur !== 'maca' },
+    { id: 'yan', ad: 'Hiç el alamayan', v: 'evet', secenekler: [['evet', 'Batar'], ['hayir', 'Batmaz']], goster: (a) => a.tur !== 'maca' },
   ],
-  kur(b) { Object.assign(b.d, { el: 1, puan: [0, 0, 0, 0], dagitan: b.tam(4) }); elBaslat(b); },
-  hamleler(d, k) {
+  kur(b) { Object.assign(b.d, { el: 1, puan: Array(b.n).fill(0), dagitan: b.tam(b.n) }); elBaslat(b); },
+  hamleler(d, k, b) {
+    const enCok = d.adet || 13;
+    if (d.asama === 'soz') return Array.from({ length: enCok }, (_, i) => ({ k: 'soyle', s: i + 1 }));
     if (d.asama === 'ihale') {
       const l = [{ k: 'pas' }];
-      for (let s = Math.max(5, d.teklif + 1); s <= 13; s++) l.push({ k: 'soyle', s });
+      for (let s = d.teklif + 1; s <= enCok; s++) l.push({ k: 'soyle', s });
       return l;
     }
+    if (d.asama === 'gom') return [{ k: 'gom', sec: gomulecek(d.eller[k]) }];
     if (d.asama === 'koz') return [0, 1, 2, 3].map((t) => ({ k: 'koz', t }));
     return gecerli(d, k).map((c) => ({ k: 'at', c }));
   },
+  dogrula(b, k, h) {
+    if (h.k !== 'gom') return undefined;
+    const s = h.sec;
+    if (b.d.asama !== 'gom') return 'Bu hamle şu anda yapılamaz.';
+    if (!Array.isArray(s) || s.length !== 4 || new Set(s).size !== 4) return 'Gömmek için dört kart seç.';
+    return s.every((c) => b.d.eller[k].includes(c)) ? '' : 'Bu kartlar elinde yok.';
+  },
   oyna(b, k, h) {
     const d = b.d;
+    if (d.asama === 'soz') {
+      d.soz[k] = h.s; b.yap(k, `${h.s} dedi`, 'teklif');
+      d.sira = b.sonraki(k);
+      if (d.soz.every((x) => x)) { d.asama = 'oyun'; b.yaz(`İlk kartı ${b.ad(d.sira)} atıyor.`, 'ihale'); }
+      return;
+    }
     if (d.asama === 'ihale') {
       if (h.k === 'pas') { d.pas[k] = true; b.yap(k, 'pas dedi', 'pas'); } else { d.teklif = h.s; d.sahip = k; b.yap(k, `${h.s} dedi`, 'teklif'); }
-      const kalan = [0, 1, 2, 3].filter((x) => !d.pas[x]);
-      if (!kalan.length || (kalan.length === 1 && d.sahip >= 0) || d.teklif === 13) {
-        if (d.sahip < 0) { d.sahip = d.dagitan; d.teklif = 4; }
+      const kalan = herkes(b).filter((x) => !d.pas[x]);
+      if (!kalan.length || (kalan.length === 1 && d.sahip >= 0) || d.teklif === d.adet) {
+        if (d.sahip < 0) d.sahip = d.dagitan;
         d.asama = 'koz';
         d.sira = d.sahip;
         b.yap(d.sahip, `ihaleyi ${d.teklif} ile aldı`, 'ihale');
+        if (d.gomu && d.gomu.length) { d.eller[d.sahip] = diz([...d.eller[d.sahip], ...d.gomu]); b.ozel(d.sahip, `Gömüden ${d.gomu.map(kartAdi).join(', ')} geldi.`, 'dagit'); d.gomu = []; d.asama = 'gom'; }
         return;
       }
       do d.sira = b.sonraki(d.sira); while (d.pas[d.sira]);
       return;
     }
+    if (d.asama === 'gom') { d.eller[k] = d.eller[k].filter((c) => !h.sec.includes(c)); d.cikan.push(...h.sec); d.asama = 'koz'; b.yap(k, 'dört kart gömdü', 'kart'); return; }
     if (d.asama === 'koz') { d.koz = h.t; d.asama = 'oyun'; b.yap(k, `kozu ${kucukHarf(TURLER[h.t])} seçti`, 'ihale'); return; }
     d.eller[k].splice(d.eller[k].indexOf(h.c), 1);
     d.yer.push({ k, c: h.c });
     d.cikan.push(h.c);
     if (tur(h.c) === d.koz && !d.patladi) { d.patladi = true; }
     b.yap(k, `${kartAdi(h.c)} attı`, 'kart');
-    if (d.yer.length < 4) { d.sira = b.sonraki(k); return; }
+    if (d.yer.length < b.n) { d.sira = b.sonraki(k); return; }
     const w = kazanan(d);
     d.alinan[w.k]++;
     d.son = d.yer;
@@ -120,11 +158,14 @@ export default {
   },
   bot(b, k, z) {
     const d = b.d, el = d.eller[k];
+    if (d.asama === 'soz') return { k: 'soyle', s: Math.max(1, Math.min(d.adet, Math.floor(kozGucu(el, MACA) * (b.n === 3 ? 1.15 : 0.95) + (z === 0 ? b.r() * 3 - 1.5 : 0.2)))) };
+    if (d.asama === 'gom') return { k: 'gom', sec: gomulecek(el) };
     if (d.asama === 'ihale') {
       let [g] = enIyiKoz(el);
+      if (b.n === 3) g += 1.2; // gömü eli güçlendirir
       if (esli(b)) g += d.sahip >= 0 && d.sahip % 2 === k % 2 ? 0.5 : 2.2; // ihale eşindeyse kolay kolay yükseltme
-      const s = Math.max(5, d.teklif + 1);
-      return Math.floor(g + (z === 0 ? b.r() * 2 - 1 : 0.3)) >= s ? { k: 'soyle', s } : { k: 'pas' };
+      const s = d.teklif + 1;
+      return s <= d.adet && Math.floor(g + (z === 0 ? b.r() * 2 - 1 : 0.3)) >= s ? { k: 'soyle', s } : { k: 'pas' };
     }
     if (d.asama === 'koz') return { k: 'koz', t: enIyiKoz(el)[1] };
     const l = gecerli(d, k);
@@ -137,32 +178,37 @@ export default {
       if (s.length) return { k: 'at', c: s[0] };
       return { k: 'at', c: art[0] };
     }
-    const w = kazanan(d);
-    if (esli(b) && w.k % 2 === k % 2 && d.yer.length === 3) return { k: 'at', c: art[0] };
+    const w = kazanan(d), sonuncu = d.yer.length === b.n - 1;
+    if (esli(b) && w.k % 2 === k % 2 && sonuncu) return { k: 'at', c: art[0] };
     const alan = art.filter((c) => { const e = { yer: [...d.yer, { k, c }], koz: d.koz }; return kazanan(e).k === k; });
     if (!alan.length) return { k: 'at', c: art[0] };
-    return { k: 'at', c: d.yer.length === 3 ? alan[0] : tur(alan[0]) === d.koz ? alan[0] : alan[alan.length - 1] };
+    return { k: 'at', c: sonuncu ? alan[0] : tur(alan[0]) === d.koz ? alan[0] : alan[alan.length - 1] };
   },
   gorunum(b, k) {
-    const d = b.d;
-    const kozAd = d.koz >= 0 ? TURLER[d.koz] : '';
+    const d = b.d, mc = maca(b), hepsi = herkes(b);
+    const soz = d.soz || [];
     let durum;
-    if (d.asama === 'ihale') durum = d.sahip >= 0 ? `İhale ${d.sahip === k ? 'sende' : b.ad(d.sahip) + ' oyuncusunda'}, ${d.teklif}` : 'İhale başlıyor, en az 5';
+    if (d.asama === 'soz') durum = d.sira === k ? 'Kaç el alacaksın?' : 'Sözler söyleniyor, koz maça';
+    else if (d.asama === 'ihale') durum = d.sahip >= 0 ? `İhale ${d.sahip === k ? 'sende' : b.ad(d.sahip) + ' oyuncusunda'}, ${d.teklif}` : `İhale başlıyor, en az ${d.teklif + 1}`;
+    else if (d.asama === 'gom') durum = d.sahip === k ? 'Gömmek için dört kart seç' : `${b.ad(d.sahip)} kart gömüyor`;
     else if (d.asama === 'koz') durum = d.sahip === k ? `Kozu seç, ihale ${d.teklif}` : `${b.ad(d.sahip)} koz seçiyor, ihale ${d.teklif}`;
     else durum = d.yer.length ? 'Yerde ' + d.yer.map((y) => kartAdi(y.c)).join(', ') : d.sira === k ? 'İlk kartı sen at' : 'Yer boş';
     const g = d.asama === 'oyun' && d.sira === k ? gecerli(d, k) : [];
+    const gom = d.asama === 'gom' && d.sira === k;
     const eylemler = [];
-    if (d.sira === k && d.asama !== 'oyun') for (const h of this.hamleler(d, k)) eylemler.push({ e: h.k === 'pas' ? 'Pas' : h.k === 'soyle' ? `${h.s} de` : `Koz ${TURLER[h.t]}`, h });
+    if (gom) eylemler.push({ e: 'Seçilenleri göm', eSay: '{n} kartı göm', h: { k: 'gom' }, secimli: true, ana: true });
+    else if (d.sira === k && d.asama !== 'oyun') for (const h of this.hamleler(d, k, b)) eylemler.push({ e: h.k === 'pas' ? 'Pas' : h.k === 'soyle' ? `${h.s} de` : `Koz ${TURLER[h.t]}`, h });
+    const sz = (i) => (mc ? (soz[i] ? `, sözü ${soz[i]}` : '') : d.sahip === i && d.asama !== 'ihale' ? `, ihale ${d.teklif}` : '');
     return {
       durum, kisa: d.asama === 'oyun' && d.yer.length ? '' : undefined,
-      oyuncuKisa: [0, 1, 2, 3].map((i) => (d.asama === 'ihale' ? (d.pas[i] ? 'pas' : `${d.puan[i]} puan`) : `${d.alinan[i]} el${d.sahip === i ? `, ihale ${d.teklif}` : ''}`)),
-      oyuncular: [0, 1, 2, 3].map((i) => `${d.puan[i]} puan, ${d.alinan[i]} el` + (d.sahip === i && d.asama !== 'ihale' ? `, ihale ${d.teklif}` : '') + (d.asama === 'ihale' && d.pas[i] ? ', pas' : '')),
+      oyuncuKisa: hepsi.map((i) => (d.asama === 'ihale' ? (d.pas[i] ? 'pas' : `${d.puan[i]} puan`) : mc && soz[i] ? `${d.alinan[i]} el, söz ${soz[i]}` : `${d.alinan[i]} el${d.sahip === i ? `, ihale ${d.teklif}` : ''}`)),
+      oyuncular: hepsi.map((i) => `${d.puan[i]} puan, ${d.alinan[i]} el` + sz(i) + (d.asama === 'ihale' && d.pas[i] ? ', pas' : '')),
       bolgeler: [
         { ad: 'Yer', tur: 'sira', masa: true, bos: 'Yer boş', ogeler: d.yer.map((y) => ({ id: y.c, e: `${b.ad(y.k)}: ${kartAdi(y.c)}`, g: kartG(y.c), alt: b.ad(y.k) })) },
-        { ad: 'Elin', tur: 'sira', el: true, ogeler: d.eller[k].map((c) => ({ ...kartOge(c, g.includes(c) ? { k: 'at', c } : undefined), pasif: g.length > 0 && !g.includes(c) })) },
+        { ad: 'Elin', tur: 'sira', el: true, ...(gom ? { coklu: true, enCok: 4 } : {}), ogeler: d.eller[k].map((c) => ({ ...kartOge(c, g.includes(c) ? { k: 'at', c } : undefined), pasif: g.length > 0 && !g.includes(c) })) },
       ],
       eylemler,
-      bilgi: (kozAd ? `Koz ${kozAd}. İhale ${b.ad(d.sahip)}, ${d.teklif}. ` : '') + `${d.el}. el, toplam ${b.ayar.eller}.` + (d.son.length ? ` Önceki el: ${d.son.map((y) => b.ad(y.k) + ' ' + kartAdi(y.c)).join(', ')}.` : ''),
+      bilgi: (mc ? 'Koz maça. ' : d.koz >= 0 ? `Koz ${kucukHarf(TURLER[d.koz])}. İhale ${b.ad(d.sahip)}, ${d.teklif}. ` : '') + `${d.el}. el, toplam ${b.ayar.eller}.` + (d.son.length ? ` Önceki el: ${d.son.map((y) => b.ad(y.k) + ' ' + kartAdi(y.c)).join(', ')}.` : ''),
     };
   },
 };

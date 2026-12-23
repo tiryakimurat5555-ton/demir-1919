@@ -16,6 +16,18 @@ export const bitisler = (el, ok) => {
   // Çok puan getiren bitiş önce: okey atarak ya da çiftle
   return el.filter((x) => { const a = jokerMi(x, ok) ? -5 : etkin(x, ok); if (g.has(a)) return false; g.add(a); return biter(el.filter((y) => y !== x), ok); }).map((x) => [x, jokerMi(x, ok) || cift(x) ? 0 : 1]).sort((x, y) => x[1] - y[1]).map((x) => x[0]);
 };
+const esli = (b) => b.ayar.es === 'evet';
+const rakipler = (b, k) => [0, 1, 2, 3].filter((i) => (esli(b) ? i % 2 !== k % 2 : i !== k));
+// Göstergenin eşi elinde olan, ilk taşını almadan önce gösterir
+const gosterebilir = (b, k) => { const d = b.d; return b.ayar.gosterge !== 'hayir' && !!(d.gost || [])[k] && d.eller[k].some((x) => x < 104 && Math.floor(x / 2) === Math.floor(d.gosterge / 2)); };
+const puanBitir = (b) => b.bitir(b.d.puan, { takim: esli(b) });
+// Bu taşı atarak bitince rakiplerden düşecek puan
+function bitisPuani(b, k, c) {
+  const d = b.d, el = d.eller[k].filter((x) => x !== c), cift = ciftDiz(el, d.ok).ciftler.length === 7, okeyle = jokerMi(c, d.ok);
+  const tekRenk = b.ayar.renkli === 'evet' && new Set(el.filter((x) => !jokerMi(x, d.ok)).map((x) => Math.floor(etkin(x, d.ok) / 13))).size === 1;
+  return { cift, okeyle, tekRenk, p: (cift || okeyle ? 4 : 2) * (tekRenk ? 2 : 1) };
+}
+const iyiBitis = (b, k) => bitisler(b.d.eller[k], b.d.ok).map((c) => [bitisPuani(b, k, c).p, c]).sort((x, y) => y[0] - x[0]).map((x) => x[1]);
 function elBaslat(b) {
   const d = b.d;
   const t = b.karistir(Array.from({ length: 106 }, (_, i) => i));
@@ -26,7 +38,7 @@ function elBaslat(b) {
   d.eller = [0, 1, 2, 3].map((k) => t.splice(0, k === d.sira ? 15 : 14));
   d.yigin = t;
   d.atilan = [[], [], [], []];
-  d.asama = 'at';
+  d.asama = 'at'; d.gost = [true, true, true, true];
   b.yaz(`${d.el}. el. Gösterge ${tipAdi(Math.floor(d.gosterge / 2))}, okey ${tipAdi(d.ok)}. ${b.ad(d.sira)} başlıyor.`, 'taskaristir');
 }
 export default {
@@ -37,30 +49,47 @@ export default {
     'Başlayan 15, diğerleri 14 taş alır. Sıran gelince ortadan ya da solundaki oyuncunun attığı taştan birini alır, sonra bir taş atarsın.',
     'Eldeki 14 taşın hepsini perlere ayırınca bitersin. Per, aynı renkten en az üç ardışık sayı ya da aynı sayının üç dört ayrı rengidir. 12, 13, 1 olur; 13, 1, 2 olmaz. Yedi çiftle de bitilir.',
     'Bitebilecek durumdayken Bitir düğmesi çıkar. Taşlarını perlere, renge ya da sayıya göre dizdirebilirsin.',
-    'Herkes aynı puanla başlar. Normal bitişte rakipler 2, okey atarak ya da çiftle bitişte 4 puan kaybeder. Puanı biten olunca ya da eller tamamlanınca en yüksek puan kazanır.',
+    'Herkes aynı puanla başlar. Normal bitişte rakipler 2, okey atarak ya da çiftle bitişte 4 puan kaybeder. Bir oyuncunun puanı bitince en yüksek puan kazanır. Ortadaki taşlar biterse el puansız kapanır.',
+    'Göstergenin eşi sendeyse ilk taşını almadan önce gösterebilirsin; rakipler 1 puan kaybeder.',
+  ],
+  cesitler: [
+    ['Renkli okey', 'Bütün taşları aynı renkten olan bitişte rakiplerin kaybettiği puan iki katına çıkar: 4, okey atarak ya da çiftle biterse 8.'],
+    ['Eşli', 'Karşılıklı oturanlar ortaktır. Biri bitince ya da gösterge gösterince yalnız karşı takım puan kaybeder.'],
   ],
   ayarlar: [
     { id: 'puan', ad: 'Başlangıç puanı', v: '10', secenekler: [['2', 'Tek el'], ['10', '10 puan'], ['20', '20 puan']] },
+    { id: 'es', ad: 'Oyun türü', v: 'hayir', secenekler: [['hayir', 'Herkes tek'], ['evet', 'Eşli']] },
+    { id: 'gosterge', ad: 'Gösterge gösterme', v: 'evet', secenekler: [['evet', 'Var'], ['hayir', 'Yok']] },
+    { id: 'renkli', ad: 'Renkli okey', v: 'hayir', secenekler: [['hayir', 'Kapalı'], ['evet', 'Açık']] },
   ],
   kur(b) { Object.assign(b.d, { el: 1, puan: Array(4).fill(+b.ayar.puan), dagitan: b.tam(4), duzen: ['per', 'per', 'per', 'per'] }); elBaslat(b); },
   serbest(b, k, h) { if (h.k === 'duzen' && DUZEN.some((x) => x[0] === h.v)) { b.d.duzen[k] = h.v; return true; } return false; },
   hamleler(d, k, b) {
-    if (d.asama === 'cek') { const sol = d.atilan[b.sonraki(k, -1)]; return [{ k: 'cek' }, ...(sol.length ? [{ k: 'yerden' }] : [])]; }
-    return [...bitisler(d.eller[k], d.ok).map((c) => ({ k: 'bitir', c })), ...d.eller[k].map((c) => ({ k: 'at', c }))];
+    const gs = gosterebilir(b, k) ? [{ k: 'goster' }] : [];
+    if (d.asama === 'cek') { const sol = d.atilan[b.sonraki(k, -1)]; return [{ k: 'cek' }, ...(sol.length ? [{ k: 'yerden' }] : []), ...gs]; }
+    return [...bitisler(d.eller[k], d.ok).map((c) => ({ k: 'bitir', c })), ...d.eller[k].map((c) => ({ k: 'at', c })), ...gs];
   },
   oyna(b, k, h) {
     const d = b.d;
+    if (d.gost) d.gost[k] = false;
+    if (h.k === 'goster') {
+      b.yap(k, `göstergeyi gösterdi, ${tipAdi(Math.floor(d.gosterge / 2))}`, 'pisti');
+      rakipler(b, k).forEach((i) => { d.puan[i]--; });
+      b.yaz(`Rakiplerden 1 puan düştü. ${d.puan.map((p, i) => `${b.ad(i)} ${p}`).join(', ')}.`);
+      if (d.puan.some((p) => p <= 0)) puanBitir(b);
+      return;
+    }
     if (h.k === 'cek') { const c = d.yigin.pop(); d.eller[k].push(c); d.asama = 'at'; b.yap(k, 'ortadan taş çekti', 'tascek', `${tasAdi(c, d.ok)} çektin`, 'diger'); return; }
     if (h.k === 'yerden') { const c = d.atilan[b.sonraki(k, -1)].pop(); d.eller[k].push(c); d.asama = 'at'; b.yap(k, `yerden ${tasAdi(c, d.ok)} aldı`, 'tascek'); return; }
+    const son = h.k === 'bitir' ? bitisPuani(b, k, h.c) : null;
     d.eller[k].splice(d.eller[k].indexOf(h.c), 1);
-    if (h.k === 'bitir') {
-      const cift = ciftDiz(d.eller[k], d.ok).ciftler.length === 7;
-      const okeyle = jokerMi(h.c, d.ok);
-      const c = cift || okeyle ? 4 : 2;
+    if (son) {
+      const { cift, okeyle, tekRenk, p: c } = son;
       b.yap(k, `${okeyle ? 'okey atarak' : cift ? 'çiftle' : tasAdi(h.c, d.ok) + ' atarak'} bitti`, 'elbitti', `${okeyle ? 'Okey atarak' : cift ? 'Çiftle' : tasAdi(h.c, d.ok) + ' atarak'} bitirdin`);
-      d.puan = d.puan.map((p, i) => (i === k ? p : p - c));
+      if (tekRenk) b.yaz('Bütün taşlar aynı renk, puan iki katı.');
+      rakipler(b, k).forEach((i) => { d.puan[i] -= c; });
       b.yaz(`Rakiplerden ${c} puan düştü. ` + d.puan.map((p, i) => `${b.ad(i)} ${p}`).join(', ') + '.');
-      if (d.puan.some((p) => p <= 0)) return b.bitir(d.puan);
+      if (d.puan.some((p) => p <= 0)) return puanBitir(b);
       d.el++; d.dagitan = b.sonraki(d.dagitan);
       return elBaslat(b);
     }
@@ -68,7 +97,7 @@ export default {
     b.yap(k, `${tasAdi(h.c, d.ok)} attı`, 'tas');
     if (!d.yigin.length) {
       b.yaz('Ortada taş kalmadı, el berabere bitti.', 'elbitti');
-      if (d.el >= 30) return b.bitir(d.puan);
+      if (d.el >= 30) return puanBitir(b);
       d.el++; d.dagitan = b.sonraki(d.dagitan);
       return elBaslat(b);
     }
@@ -77,6 +106,7 @@ export default {
   },
   bot(b, k, z) {
     const d = b.d, el = d.eller[k], ok = d.ok;
+    if (gosterebilir(b, k)) return { k: 'goster' };
     if (d.asama === 'cek') {
       const sol = d.atilan[b.sonraki(k, -1)];
       if (sol.length && (z > 0 || b.r() < 0.4)) {
@@ -88,7 +118,7 @@ export default {
       }
       return { k: 'cek' };
     }
-    const bt = bitisler(el, ok);
+    const bt = iyiBitis(b, k);
     if (bt.length) return { k: 'bitir', c: bt[0] };
     const cf = ciftDiz(el, ok);
     const kalan = cf.ciftler.length >= 5 ? cf.kalan : elDiz(el, ok).kalan;
@@ -116,11 +146,12 @@ export default {
       ];
     } else elB = [{ ad: 'Istakan', tur: 'sira', el: true, istaka: true, ogeler: siraliEl(el, ok, d.duzen[k]).map((x) => oge(x)) }];
     const eylemler = [];
+    if (benim && gosterebilir(b, k)) eylemler.push({ e: 'Göstergeyi göster', h: { k: 'goster' } });
     if (benim && d.asama === 'cek') {
       eylemler.push({ e: 'Ortadan çek', h: { k: 'cek' }, ana: true });
       if (solT.length) eylemler.push({ e: `Yerden ${tasAdi(solT[solT.length - 1], ok)} al`, h: { k: 'yerden' } });
     }
-    if (at) bitisler(el, ok).slice(0, 2).forEach((c) => eylemler.push({ e: `Bitir, ${tasAdi(c, ok)} at`, h: { k: 'bitir', c }, ana: true }));
+    if (at) iyiBitis(b, k).slice(0, 2).forEach((c) => eylemler.push({ e: `Bitir, ${tasAdi(c, ok)} at`, h: { k: 'bitir', c }, ana: true }));
     return {
       durum: benim ? (at ? 'Bir taş at' : 'Taş al') : `Ortada ${d.yigin.length} taş`,
       oyuncular: d.puan.map((p) => `${p} puan`),
