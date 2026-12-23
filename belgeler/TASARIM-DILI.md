@@ -46,11 +46,18 @@ Bir bilgi ekranda bir kez okunur:
 - Tahta karesinde önce yer, sonra taş okunur: "a2, piyonun", "a7, rakip piyon". Boş harfler toplanır: "3 boş, A".
 - Aynı kartlar tek duraktır: "100 mil, 2 tane". Seyrek kullanılan ayar (taşların dizilişi) Menü'dedir.
 
+- Oyun ekranı baştan sona doludur, boş yarı kalmaz: durum üstte, masa örtüsü ortada boşluğu doldurur (Bolge `buyur`), elin hep altta, düğmelerin hemen üstündedir. Tahtalar boşluğun ortasında durur.
+- Elin ve yerdeki kartlar ortalanır, sıralar dengeli bölünür (5 kart: 3 + 2). Istakadaki okey taşları sola dayalıdır.
+- Oyuncular eşit sütunlardadır: 2 ve 4 kişi ikişer; 3, 5, 6 kişi üçer ve bilgisi adının altında; 7, 8 kişi dörder.
+
 ## Derli toplu ekran
+- Yan yana düğmeler hep eş genişliktedir (`Izgara`): kısa adlar dörder, uzunlar ikişer, tek kalan sırayı doldurur. Ana eylem (safran) hep en altta ve en sondadır; oyun içinde, masada ve sonuçta aynı yerdedir.
+- Hesap, ayar ve salon işleri satırdır; satırların içinde düğme bulunmaz. Oyunlar her yerde aynı taş ızgarasıyla gösterilir (`OyunIzgara`), sütun sayısı sıraları dolduracak biçimde seçilir.
+- Boş ekran tek başına yazı değildir: çizim, bir cümle ve yapılacak iş (`BosEkran`).
 - Her ekran olabildiğince tek bakışta görülür; kaydırma son çaredir. Uzun metin, uzun liste ve az kullanılan işler panelde ya da kapalı bölümde durur.
 - Sadelik: işe yaramayacağı anda düğme gösterilmez. Sunucu bağlı değilken arkadaş, davet, masa numarası, sıra süresi; masada başka insan yokken sohbet ve oyunu bırakma çıkmaz.
   Bir iş ekranda bir kez bulunur, iki ayrı düğmesi olmaz.
-- Ana ekran sekmesiz bir menüdür: Yeni masa kur, Günün oyunu, Kurulu masalar, Kayıtlı masalar, Ayarlar ve Oyun salonu. Profil Ayarlar içindedir. Açık masa varsa en üstte "… masana dön".
+- Ana ekran sekmesiz bir menüdür: Yeni masa kur ve Günün oyunu boydan boya; altında ikişerli eş kutularda Kurulu masalar, Kayıtlı masalar, Oyun salonu, Ayarlar. Profil Ayarlar içindedir. Açık masa varsa en üstte "… masana dön".
 - Oyuna dokunmak masayı kurar; ara sayfa yoktur. Seçenekler masanın sağ üstündeki Seçenekler düğmesindedir ve oyun başına hatırlanır.
 - Yeni masa ekranında beş kategori düğmesi vardır: İskambil, Özel kartlar, Taş, Zar, Tahta ve zekâ. Altında yalnız seçili kategorinin oyunları; son kategori hatırlanır. Oyun seçimi: kuralı kısa, karşılıklı, eğlenceli.
 - Üst üste sıralar (Altıncı Alır, trenler, şehirler) `siralar` bölgesidir: her sıra ekran okuyucuda tek öğe, "ad, içerik, sayı" biçiminde okunur.

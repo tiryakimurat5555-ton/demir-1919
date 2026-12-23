@@ -47,7 +47,7 @@ function Oge({ o, en, secili, coklu, yap, sec, sor, don, ek }) {
   );
 }
 
-function Sira({ b, secim, setSecim, ...p }) {
+function Sira({ b, secim, setSecim, elSay, ...p }) {
   const { r } = useTema();
   const { width, height } = useEkran();
   const okey = b.ogeler[0] && b.ogeler[0].g && b.ogeler[0].g.t === 'okey';
@@ -65,20 +65,23 @@ function Sira({ b, secim, setSecim, ...p }) {
     for (let kol = bas; kol <= 9; kol++) { e = Math.min(b.buyuk ? 116 : 92, sigdir(kol, 4) / enk); if (Math.ceil(n / kol) * (e * oran + 14) <= pay) break; }
     return e;
   };
-  const en = b.kolon ? Math.min(b.kolon > 4 ? 56 : 82, sigdir(b.kolon, 6), (height - 380) / Math.ceil(n / b.kolon) / 1.1 - 12) : b.masa ? Math.min(okey ? 60 : tur === 'zar' ? 56 : 76, sigdir(Math.max(4, n), 8)) : elEni();
+  const en = b.kolon ? Math.min(b.kolon > 4 ? 56 : 82, sigdir(b.kolon, 6), (height - 380) / Math.ceil(n / b.kolon) / 1.1 - 12) : b.masa ? Math.min(...(elSay > 8 || height < 700 ? [okey ? 60 : tur === 'zar' ? 56 : 76] : [okey ? 60 : tur === 'zar' ? 68 : elSay > 4 ? 88 : 104]), sigdir(Math.max(elSay > 4 ? 3.5 : 3, n), 8)) : elEni();
+  // Elin kartları ortalanır ve sıralara dengeli bölünür (5 kart: 3 + 2)
+  const hucre = en * (tur === 'okey' ? 0.76 : tur === 'domino' ? 0.7 : 1) + 11 + (b.ogeler.some((o) => o.yigin) ? 4 : 0), sigan = Math.max(1, Math.floor((alan + 4) / hucre));
+  const elde = !b.masa && !b.istaka && !b.kolon && n, enCokEn = elde ? Math.ceil(n / Math.ceil(n / sigan)) * hucre + hucre * 0.4 : undefined;
   const ic = b.ogeler.map((o, i) => {
     const y = o.yigin ? <View style={{ paddingRight: 4 }}><Oge o={o} en={en} yap={p.yap} sor={p.sor} ek={p.ek} /></View> : <Oge o={o} en={en} ek={p.ek} secili={secim && secim.includes(o.id)} coklu={b.coklu} yap={p.yap} sor={p.sor} sec={setSecim} don={o.g && o.g.t === 'zar' ? p.hamleNo : undefined} />;
     // Anahtar sıraya bağlı: kart gidince ekran okuyucunun odağı aynı sırada kalır
     return <View key={i}>{b.masa && o.g && o.g.t !== 'zar' ? <Yerles anahtar={o.id + o.e}>{y}</Yerles> : y}</View>;
   });
   // Tek öğe: ekran okuyucuda bütün bölge bir cümleyle okunur (yalnız bilgi veren bölgeler)
-  if (b.tekOge && okuyucu) return <View accessible accessibilityLabel={b.tekOge}><View {...GIZLI} style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 6 }}>{ic}</View></View>;
+  if (b.tekOge && okuyucu) return <View accessible accessibilityLabel={b.tekOge}><View {...GIZLI} style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: 6 }}>{ic}</View></View>;
   if (b.kolon && n) return <View style={{ alignSelf: 'center', gap: 6 }}>{Array.from({ length: Math.ceil(n / b.kolon) }, (_, y) => <View key={y} style={{ flexDirection: 'row', gap: 6 }}>{ic.slice(y * b.kolon, (y + 1) * b.kolon)}</View>)}</View>;
   // Perler satır sonunda bölünmesin
   const gruplu = n && b.ogeler[0].grup !== undefined ? b.ogeler.reduce((a, o, i) => { (a[o.grup] = a[o.grup] || []).push(ic[i]); return a; }, []) : null;
   return (
     <View style={b.masa ? { backgroundColor: r.ortu, padding: 8, borderRadius: 4, minHeight: 56, justifyContent: 'center' } : b.istaka ? { borderBottomWidth: 8, borderBottomColor: '#8B5A2B', paddingBottom: 4 } : null}>
-      {n ? <View style={{ flexDirection: 'row', flexWrap: 'wrap', columnGap: gruplu ? 14 : b.masa ? 8 : 4, rowGap: b.masa ? 8 : 4, alignItems: b.masa ? 'center' : 'flex-start', justifyContent: b.masa ? 'center' : 'flex-start' }}>{gruplu ? gruplu.map((g, i) => <View key={i} style={{ flexDirection: 'row', gap: 1 }}>{g}</View>) : ic}</View> : b.masa ? <View style={{ alignSelf: 'center', margin: 3, width: en, height: okey ? en : en * 1.42, borderRadius: en * 0.14, borderWidth: 2, borderStyle: 'dashed', borderColor: r.kenar }} /> : <Yazi renk={r.soluk}>{b.bos || 'Boş'}</Yazi>}
+      {n ? <View style={{ ...(elde ? { alignSelf: 'center', maxWidth: enCokEn } : {}), flexDirection: 'row', flexWrap: 'wrap', columnGap: gruplu ? 14 : b.masa ? 8 : 4, rowGap: b.masa ? 8 : 4, alignItems: b.masa ? 'center' : 'flex-start', justifyContent: b.masa || elde ? 'center' : 'flex-start' }}>{gruplu ? gruplu.map((g, i) => <View key={i} style={{ flexDirection: 'row', gap: 1 }}>{g}</View>) : ic}</View> : b.masa ? <View style={{ alignSelf: 'center', margin: 3, width: en, height: okey || b.kare ? en : en * 1.42, borderRadius: en * 0.14, borderWidth: 2, borderStyle: 'dashed', borderColor: r.kenar }} /> : <Yazi renk={r.soluk}>{b.bos || 'Boş'}</Yazi>}
     </View>
   );
 }
@@ -328,13 +331,13 @@ function TombalaKart({ b }) {
 }
 
 function Yol({ b }) {
-  const { r } = useTema();
+  const { r } = useTema(), sik = b.seritler.length > 2; // kalabalıkta ad şeridin yanında durur, mil üstteki oyuncularda yazar
   return (
-    <View {...GIZLI} style={{ backgroundColor: r.ortu, padding: 12, borderRadius: 4, gap: 10 }}>
+    <View {...GIZLI} style={{ backgroundColor: r.ortu, padding: 12, borderRadius: 4, gap: sik ? 8 : 10 }}>
       {b.seritler.map((s, i) => (
-        <View key={i}>
-          <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}><Yazi boy="kucuk" agirlik="kalin">{s.ben ? 'Sen' : s.ad}</Yazi><Yazi boy="kucuk">{s.km} mil</Yazi></View>
-          <View style={{ height: 26, backgroundColor: r.ortuKoyu, borderRadius: 3, justifyContent: 'center', borderRightWidth: 6, borderRightColor: r.fildisi }}>
+        <View key={i} style={sik ? { flexDirection: 'row', alignItems: 'center' } : null}>
+          <View style={sik ? { width: 76 } : { flexDirection: 'row', justifyContent: 'space-between' }}><Yazi boy="kucuk" agirlik="kalin" numberOfLines={1}>{s.ben ? 'Sen' : s.ad}</Yazi>{sik ? null : <Yazi boy="kucuk">{s.km} mil</Yazi>}</View>
+          <View style={{ height: 26, ...(sik ? { flex: 1 } : {}), backgroundColor: r.ortuKoyu, borderRadius: 3, justifyContent: 'center', borderRightWidth: 6, borderRightColor: r.fildisi }}>
             <View style={{ position: 'absolute', left: 6, right: 6, borderTopWidth: 2, borderStyle: 'dashed', borderColor: r.kenar }} />
             <View style={{ width: `${(s.km / b.son) * 88 + 11}%`, alignItems: 'flex-end' }}>
               <Svg width="34" height="20" viewBox="0 0 34 20"><Path d="M1 14V9l6-1 5-6h11l5 6 5 1v5Z" fill={s.ben ? r.safran : r.fildisi} /><Circle cx="9" cy="15" r="4.500" fill="#000" stroke={r.fildisi} strokeWidth="1.500" /><Circle cx="25" cy="15" r="4.500" fill="#000" stroke={r.fildisi} strokeWidth="1.500" />{s.dur ? <Rect x="14" y="3" width="6" height="6" fill="#C2263C" /> : null}</Svg>
@@ -396,7 +399,7 @@ function Kelime({ b }) {
 }
 function Harfler({ b, yap }) {
   const { r } = useTema();
-  return <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 5 }}>{b.ogeler.map((o) => { const v = o.v; return <Pressable key={o.id} accessible accessibilityRole={o.h ? 'button' : undefined} accessibilityLabel={o.e} disabled={!o.h} onPress={() => yap(o.h)} style={({ pressed }) => ({ width: '12.7%', height: 48, borderRadius: 8, alignItems: 'center', justifyContent: 'center', backgroundColor: v === 'var' ? r.cini : v === 'yok' ? r.zemin : r.fildisi, borderWidth: v === 'yok' ? 1 : 0, borderColor: r.kenar, borderBottomWidth: v === 'yok' ? 1 : 4, borderBottomColor: v === 'var' ? r.ciniKoyu : v === 'yok' ? r.kenar : r.fildisiKoyu, transform: [{ translateY: pressed ? 3 : 0 }] })}><Yazi {...GIZLI} allowFontScaling={false} agirlik="agir" renk={v === 'yok' ? r.soluk : r.murekkep} stil={{ fontSize: 21, textDecorationLine: v === 'yok' ? 'line-through' : 'none' }}>{o.harf}</Yazi></Pressable>; })}</View>;
+  return <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: 5 }}>{b.ogeler.map((o) => { const v = o.v; return <Pressable key={o.id} accessible accessibilityRole={o.h ? 'button' : undefined} accessibilityLabel={o.e} disabled={!o.h} onPress={() => yap(o.h)} style={({ pressed }) => ({ width: '12.7%', height: 48, borderRadius: 8, alignItems: 'center', justifyContent: 'center', backgroundColor: v === 'var' ? r.cini : v === 'yok' ? r.zemin : r.fildisi, borderWidth: v === 'yok' ? 1 : 0, borderColor: r.kenar, borderBottomWidth: v === 'yok' ? 1 : 4, borderBottomColor: v === 'var' ? r.ciniKoyu : v === 'yok' ? r.kenar : r.fildisiKoyu, transform: [{ translateY: pressed ? 3 : 0 }] })}><Yazi {...GIZLI} allowFontScaling={false} agirlik="agir" renk={v === 'yok' ? r.soluk : r.murekkep} stil={{ fontSize: 21, textDecorationLine: v === 'yok' ? 'line-through' : 'none' }}>{o.harf}</Yazi></Pressable>; })}</View>;
 }
 const Soru = ({ b }) => { const { r } = useTema(); return <View style={{ backgroundColor: r.ortu, padding: ARA.l, borderRadius: 4, borderLeftWidth: 6, borderLeftColor: TUR_RENK.zeka }}><Yazi boy="orta" agirlik="kalin">{b.e}</Yazi></View>; };
 
@@ -404,17 +407,21 @@ const Soru = ({ b }) => { const { r } = useTema(); return <View style={{ backgro
 const basilirMi = (x) => x.h || x.secenek;
 export const sessizMi = (b) => !!b.masa && !b.coklu && (b.tur === 'zincir' || (b.tur === 'sira' && !b.ogeler.some(basilirMi)));
 
-export default function Bolge({ b, yap, sor, secim, setSecim, hamleNo, ek, tekBolge, izleyici }) {
+// Masa ekranın ortasını doldurur: kart ve taş oyunlarında örtü uzar, tahtalar boşluğun ortasında durur; elin hep alttadır
+const ORTU = ['zincir', 'yol', 'kelime'], TAHTA = ['tahta', 'tavla', 'dort', 'mangala', 'kizma'];
+export default function Bolge({ b, elSay, yap, sor, secim, setSecim, hamleNo, ek, tekBolge, izleyici }) {
   const [acik, setAcik] = useState(!b.kapali);
   const okuyucu = useOkuyucu();
   const sessiz = !izleyici && sessizMi(b);
   const adsiz = tekBolge || sessiz || b.adsiz || ['yol', 'kizma', 'emlak'].includes(b.tur);
   if (b.gizleBos && !(b.ogeler || b.taslar).length) return null;
   const T = { liste: Liste, tahta: Tahta, tavla: Tavla, dort: Dort, zincir: Zincir, perler: Perler, siralar: Siralar, mangala: Mangala, tombala: TombalaKart, yol: Yol, kizma: Kizma, emlak: Emlak, kelime: Kelime, harfler: Harfler, soru: Soru }[b.tur];
+  const { r } = useTema(), ortu = !izleyici && ((b.masa && !TAHTA.includes(b.tur)) || ORTU.includes(b.tur)), buyur = ortu || (!izleyici && !b.kapali && (TAHTA.includes(b.tur) || b.kolon));
   return (
-    <View {...(sessiz ? GIZLI : null)} style={{ marginTop: ARA.m }}>
-      {b.kapali ? <Tas e={b.ad} etiket={`${b.ad}, ${acik ? 'açık' : 'kapalı'}`} orta={false} bas={() => setAcik(!acik)} durum={{ expanded: acik }} stil={{ marginBottom: acik ? ARA.s : 0 }} /> : adsiz ? null : <BolgeAdi b={b} />}
-      {!acik ? null : T ? <T b={b} yap={yap} sor={sor} don={hamleNo} /> : <Sira b={b} yap={yap} sor={sor} secim={secim} setSecim={setSecim} hamleNo={hamleNo} ek={ek} />}
+    <View {...(sessiz ? GIZLI : null)} style={{ marginTop: ARA.m, ...(buyur ? { flexGrow: 1, justifyContent: 'center' } : {}), ...(ortu ? { backgroundColor: r.ortu, borderRadius: 4 } : {}) }}>
+      {b.kapali ? <Tas e={b.ad} etiket={`${b.ad}, ${acik ? 'açık' : 'kapalı'}`} orta={false} bas={() => setAcik(!acik)} durum={{ expanded: acik }} stil={{ marginBottom: acik ? ARA.s : 0 }} /> : adsiz ? null : ortu ? <View style={{ position: 'absolute', left: ARA.m, top: ARA.s }}><BolgeAdi b={b} /></View> : <BolgeAdi b={b} />}
+      {ortu && !adsiz ? <View style={{ height: 34 }} /> : null}
+      {!acik ? null : T ? <T b={b} yap={yap} sor={sor} don={hamleNo} /> : <Sira b={b} yap={yap} sor={sor} secim={secim} setSecim={setSecim} hamleNo={hamleNo} ek={ek} elSay={elSay || 0} />}
     </View>
   );
 }

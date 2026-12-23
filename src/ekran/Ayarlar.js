@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Platform, View } from 'react-native';
+import { Platform } from 'react-native';
 import { ARA, useTema } from '../arayuz/tema';
 import { Bolum, Girdi, Panel, Sayfa, Satir, SecimSatiri, Tas, Yazi } from '../arayuz/bilesen';
 import { ayarYaz, useAyar } from '../arayuz/ayarlar';
@@ -7,17 +7,21 @@ import { cal } from '../ses/ses';
 import { soyle, sus } from '../ses/anlatici';
 import { cevrimici } from '../sunucu';
 
-export const SURUM = '8.0';
+export const SURUM = '8.1';
 function OyunAyarlari() {
   const a = useAyar();
   return (
     <>
+      <Bolum ad="Ses ve anlatım" stil={{ marginTop: ARA.s }}>
       <SecimSatiri ad="Efekt sesleri" v={a.ses} secenekler={[[0, 'Kapalı'], [0.35, 'Kısık'], [0.8, 'Normal'], [1, 'Yüksek']]} sec={(ses) => { ayarYaz({ ses }); cal('zar'); }} />
       <SecimSatiri ad="Titreşim" v={a.titresim} secenekler={[[true, 'Açık'], [false, 'Kapalı']]} sec={(titresim) => ayarYaz({ titresim })} />
-      <SecimSatiri ad="Anlatım" v={a.anlatim} secenekler={[['oto', Platform.OS === 'ios' ? 'VoiceOver ile' : 'TalkBack ile'], ['kendi', 'Uygulamanın sesi'], ['kapali', 'Kapalı']]} sec={(anlatim) => { sus(); ayarYaz({ anlatim }); setTimeout(() => soyle('Oyun olayları böyle okunacak'), 400); }} />
-      {a.anlatim === 'kendi' ? <SecimSatiri ad="Konuşma hızı" v={a.konusma} secenekler={[[0.8, 'Yavaş'], [1, 'Normal'], [1.25, 'Hızlı'], [1.6, 'Çok hızlı']]} sec={(konusma) => { ayarYaz({ konusma }); soyle('Konuşma hızı böyle olacak', { kes: true }); }} /> : null}
+      <SecimSatiri son={a.anlatim !== 'kendi'} ad="Anlatım" v={a.anlatim} secenekler={[['oto', Platform.OS === 'ios' ? 'VoiceOver ile' : 'TalkBack ile'], ['kendi', 'Uygulamanın sesi'], ['kapali', 'Kapalı']]} sec={(anlatim) => { sus(); ayarYaz({ anlatim }); setTimeout(() => soyle('Oyun olayları böyle okunacak'), 400); }} />
+      {a.anlatim === 'kendi' ? <SecimSatiri son ad="Konuşma hızı" v={a.konusma} secenekler={[[0.8, 'Yavaş'], [1, 'Normal'], [1.25, 'Hızlı'], [1.6, 'Çok hızlı']]} sec={(konusma) => { ayarYaz({ konusma }); soyle('Konuşma hızı böyle olacak', { kes: true }); }} /> : null}
+      </Bolum>
+      <Bolum ad="Görünüm" stil={{ marginTop: ARA.l }}>
       <SecimSatiri ad="Yazı boyu" v={a.yazi} secenekler={[[1, 'Normal'], [1.18, 'Büyük'], [1.36, 'Çok büyük']]} sec={(yazi) => ayarYaz({ yazi })} />
-      <SecimSatiri ad="Görünüm" v={a.tema} secenekler={[['murdum', 'Mürdüm'], ['lacivert', 'Lacivert'], ['orman', 'Orman yeşili'], ['karsit', 'Yüksek karşıtlık']]} sec={(tema) => ayarYaz({ tema })} />
+      <SecimSatiri son ad="Renkler" v={a.tema} secenekler={[['murdum', 'Mürdüm'], ['lacivert', 'Lacivert'], ['orman', 'Orman yeşili'], ['karsit', 'Yüksek karşıtlık']]} sec={(tema) => ayarYaz({ tema })} />
+      </Bolum>
     </>
   );
 }
@@ -34,12 +38,14 @@ export default function Ayarlar({ profil, setProfil, git, geri, istek, cikildi, 
   return (
     <Sayfa ad="Ayarlar" geri={geri}>
       <OyunAyarlari />
-      <Bolum ad="Hesap"><Satir e="Profil" deger={profil.ad} yan son={!cevrimici} bas={() => git('profil')} />{cevrimici ? <SecimSatiri ad="Kimler yazabilir ve davet edebilir" v={profil.kimden} secenekler={[['herkes', 'Herkes'], ['arkadas', 'Yalnız arkadaşlarım'], ['kimse', 'Kimse']]} sec={async (kimden) => { const y = await istek('kimden', { kimden }); if (!y.tamam) return hataSoyle(y.hata); setProfil(y.veri); }} son /> : null}<View style={{ gap: ARA.s }}>
-        <Tas e="Parolanı değiştir" bas={() => ac('parola')} />
-        <Tas e="Çıkış yap" bas={() => ac('cikis')} />
-        <Tas tehlike e="Hesabını sil" bas={() => ac('sil')} />
-      </View></Bolum>
-      <Bolum ad="Hakkında"><Yazi>{`Masabaşı ${SURUM}. Yapımcı: Murat. Yazı tipi Atkinson Hyperlegible Next, Braille Institute.`}</Yazi></Bolum>
+      <Bolum ad="Hesap" stil={{ marginTop: ARA.l }}>
+        <Satir e="Profil" deger={profil.ad} yan bas={() => git('profil')} />
+        {cevrimici ? <SecimSatiri ad="Kimler yazabilir ve davet edebilir" v={profil.kimden} secenekler={[['herkes', 'Herkes'], ['arkadas', 'Yalnız arkadaşlarım'], ['kimse', 'Kimse']]} sec={async (kimden) => { const y = await istek('kimden', { kimden }); if (!y.tamam) return hataSoyle(y.hata); setProfil(y.veri); }} /> : null}
+        <Satir e="Parolanı değiştir" bas={() => ac('parola')} />
+        <Satir e="Çıkış yap" bas={() => ac('cikis')} />
+        <Satir tehlike e="Hesabını sil" son bas={() => ac('sil')} />
+      </Bolum>
+      <Yazi boy="kucuk" renk={r.soluk} stil={{ marginTop: ARA.m }}>{`Masabaşı ${SURUM}. Yapımcı: Murat. Yazı tipi Atkinson Hyperlegible Next, Braille Institute.`}</Yazi>
       <Panel acik={panel === 'parola'} ad="Parolanı değiştir" kapat={() => ac(null)}>
         <Girdi ad="Şu anki parola" parola value={p1} onChangeText={setP1} textContentType="password" />
         <Girdi ad="Yeni parola" parola value={p2} onChangeText={setP2} textContentType="newPassword" hata={hata} />

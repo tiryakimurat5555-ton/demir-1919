@@ -55,16 +55,16 @@ export function Bekle({ e = 'Bekleniyor' }) {
 }
 
 // Taş: basılabilen her şey. tur: ana (safran), acik (fildişi), koyu (örtü)
-export const Tas = React.forwardRef(function Tas({ e, etiket, tur = 'koyu', simge, alt, bas, pasif, secili, tehlike, stil, rol = 'button', ses = 'dugme', orta = true, dar, durum, eylemler, ...p }, ref) {
+export const Tas = React.forwardRef(function Tas({ e, etiket, tur = 'koyu', simge, alt, bas, pasif, secili, tehlike, stil, rol = 'button', ses = 'dugme', orta = true, dar, dik, dolgu, durum, eylemler, ...p }, ref) {
   const { r } = useTema();
   const y = useRef(new Animated.Value(0)).current;
   const git = (v) => { if (!hareketAz()) Animated.timing(y, { toValue: v, duration: 70, useNativeDriver: Platform.OS !== 'web' }).start(); };
   const [zemin, kenar, yazi] = secili ? [r.cini, r.ciniKoyu, r.murekkep] : tur === 'ana' ? [r.safran, r.safranKoyu, r.murekkep] : tur === 'acik' ? [r.fildisi, r.fildisiKoyu, r.murekkep] : [r.ortu, r.kenar, tehlike ? r.nar : r.fildisi];
   return (
-    <Animated.View style={[{ transform: [{ translateY: y }] }, stil]}>
+    <Animated.View style={[{ transform: [{ translateY: y }] }, dolgu && { flexGrow: 1 }, stil]}>
       <Pressable ref={ref} accessible accessibilityRole={rol} accessibilityLabel={etiket || e} accessibilityState={{ disabled: !!pasif, ...durum }} disabled={pasif}
         onPressIn={() => git(3)} onPressOut={() => git(0)} onPress={() => { if (ses) cal(ses); bas && bas(); }}
-        style={[s.tas, { backgroundColor: zemin, borderBottomColor: kenar, justifyContent: orta ? 'center' : 'flex-start', opacity: pasif ? 0.5 : 1, borderWidth: tur === 'koyu' && !secili ? 1 : 0, borderColor: kenar, borderBottomWidth: 4, paddingHorizontal: dar ? 9 : 16 }]} {...rotor(eylemler)} {...p}>
+        style={[s.tas, { backgroundColor: zemin, borderBottomColor: kenar, justifyContent: orta ? 'center' : 'flex-start', opacity: pasif ? 0.5 : 1, borderWidth: tur === 'koyu' && !secili ? 1 : 0, borderColor: kenar, borderBottomWidth: 4, paddingHorizontal: dar ? 4 : 16 }, dolgu && { flexGrow: 1 }, dik && { flexDirection: 'column', justifyContent: 'center', minHeight: 116, gap: 6 }]} {...rotor(eylemler)} {...p}>
         {simge}
         <View style={{ flexShrink: 1 }}>
           <Yazi agirlik="kalin" renk={yazi} stil={{ textAlign: orta ? 'center' : 'left' }}>{e}</Yazi>
@@ -76,13 +76,13 @@ export const Tas = React.forwardRef(function Tas({ e, etiket, tur = 'koyu', simg
 });
 
 // Liste satırı
-export function Satir({ e, etiket, deger, yan, bas, simge, son, sag, pasif, durum, rol, ses = 'dugme', eylemler }) {
+export function Satir({ e, etiket, deger, yan, tehlike, bas, simge, son, sag, pasif, durum, rol, ses = 'dugme', eylemler }) {
   const { r } = useTema();
   const ic = (
     <>
       {simge ? <View {...GIZLI} style={{ marginRight: ARA.m }}>{simge}</View> : null}
       <View style={{ flex: 1 }}>
-        <Yazi agirlik={deger ? 'kalin' : bas ? 'kalin' : 'duz'}>{e}</Yazi>
+        <Yazi agirlik={deger ? 'kalin' : bas ? 'kalin' : 'duz'} renk={tehlike ? r.nar : undefined}>{e}</Yazi>
         {deger && !yan ? <Yazi boy="kucuk" renk={r.soluk}>{deger}</Yazi> : null}
       </View>
       {deger && yan ? <Yazi agirlik="kalin" renk={bas ? r.cini : r.soluk}>{deger}</Yazi> : null}
@@ -105,6 +105,18 @@ export function SecimSatiri({ ad, v, secenekler, sec, son }) {
       <Panel acik={acik} ad={ad} kapat={() => setAcik(false)}>{secenekler.map(([x, a]) => <Tas key={String(x)} e={a} etiket={(x === v ? 'Seçili, ' : '') + a} secili={x === v} ses="secildi" bas={() => { sec(x); setAcik(false); }} />)}</Panel>
     </>
   );
+}
+
+// Eş genişlikte düğme sıraları: 'kol' bir sıraya en çok kaç düğme; sıralar dengeli bölünür (5 → 3 + 2), tek kalan sırayı doldurur
+export function Izgara({ kol = 2, children, stil }) {
+  const l = React.Children.toArray(children).filter(Boolean), sat = Math.ceil(l.length / kol) || 1, sira = [];
+  for (let i = 0, k = 0; i < sat; i++) { const n = Math.ceil((l.length - k) / (sat - i)); sira.push(l.slice(k, k + n)); k += n; }
+  return <View style={[{ gap: ARA.s }, stil]}>{sira.map((s, i) => <View key={i} style={{ flexDirection: 'row', gap: ARA.s }}>{s.map((x) => <View key={x.key} style={{ flex: 1 }}>{React.cloneElement(x, { dolgu: true })}</View>)}</View>)}</View>;
+}
+// Boş ekran: ne olduğunu söyleyen yazı ve yapılacak iş
+export function BosEkran({ simge, metin, children }) {
+  const { r } = useTema();
+  return <View style={{ alignItems: 'center', paddingVertical: ARA.xl, gap: ARA.l }}>{simge ? <View {...GIZLI}>{simge}</View> : null}<Yazi renk={r.soluk} stil={{ textAlign: 'center', maxWidth: 320 }}>{metin}</Yazi>{children ? <View style={{ alignSelf: 'stretch' }}>{children}</View> : null}</View>;
 }
 
 export function Bolum({ ad, children, stil }) {

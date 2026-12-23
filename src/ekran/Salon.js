@@ -1,6 +1,9 @@
 // Oyun salonu: genel sohbet, çevrimiçi oyuncular, özel mesajlar, sıralama
 import React, { useCallback, useEffect, useState } from 'react';
 import { View } from 'react-native';
+import Svg from 'react-native-svg';
+import { IKON } from '../arayuz/ikon';
+import { OyunIzgara } from './OyunSayfasi';
 import { ARA, useTema } from '../arayuz/tema';
 import { Bolum, Girdi, Panel, Satir, Sayfa, SecimSatiri, Tas, Yazi } from '../arayuz/bilesen';
 import { KisiSimge, OyunSimge } from '../arayuz/gorsel';
@@ -16,16 +19,18 @@ export function Salon({ geri, git, istek, tik }) {
   const { r } = useTema();
   const [say, setSay] = useState({ kisi: 0, yeni: 0 });
   useEffect(() => { if (cevrimici) Promise.all([istek('oyuncular'), istek('mesajlar')]).then(([a, b]) => setSay({ kisi: a.tamam ? a.veri.length : 0, yeni: b.tamam ? b.veri.reduce((t, x) => t + x.yeni, 0) : 0 })); }, [tik]);
+  const ikon = (a) => <Svg width="30" height="30" viewBox="0 0 24 24">{IKON[a](r.fildisi)}</Svg>;
   return (
     <Sayfa ad="Oyun salonu" geri={geri}>
       {cevrimici ? <>
-        <Satir e="Genel sohbet" bas={() => git('salonSohbet')} />
-        <Satir e="Çevrimiçi oyuncular" yan deger={String(say.kisi)} bas={() => git('oyuncular')} />
-        <Satir e="Mesajlar" yan deger={say.yeni ? `${say.yeni} yeni` : 'yeni yok'} bas={() => git('mesajlar')} />
-        <Satir e="Arkadaşlar" bas={() => git('arkadaslar')} />
-      </> : <Yazi renk={r.soluk} stil={{ marginBottom: ARA.m }}>Genel sohbet, çevrimiçi oyuncular, özel mesajlar ve arkadaşlar uygulama internet sunucusuna bağlanınca burada açılacak.</Yazi>}
-      <Satir e="Turnuva" bas={() => git('turnuva')} />
-      <Satir e="Sıralama" son bas={() => git('siralama')} />
+        <Satir simge={ikon('sohbet')} e="Genel sohbet" bas={() => git('salonSohbet')} />
+        <Satir simge={ikon('oyuncu')} e="Çevrimiçi oyuncular" yan deger={String(say.kisi)} bas={() => git('oyuncular')} />
+        <Satir simge={ikon('mesaj')} e="Mesajlar" yan deger={say.yeni ? `${say.yeni} yeni` : 'yeni yok'} bas={() => git('mesajlar')} />
+        <Satir simge={ikon('arkadas')} e="Arkadaşlar" bas={() => git('arkadaslar')} />
+      </> : null}
+      <Satir simge={ikon('kupa')} e="Turnuva" deger="Üç rakibi yen, 100 puan al" bas={() => git('turnuva')} />
+      <Satir simge={ikon('sirala')} e="Sıralama" deger="Puanlar ve galibiyetler" son bas={() => git('siralama')} />
+      {cevrimici ? null : <Yazi renk={r.soluk} stil={{ marginTop: ARA.l }}>Genel sohbet, çevrimiçi oyuncular, özel mesajlar ve arkadaşlar uygulama internet sunucusuna bağlanınca burada açılacak.</Yazi>}
     </Sayfa>
   );
 }
@@ -186,7 +191,7 @@ export function Turnuva({ geri, git, istek, masa, hataSoyle }) {
       </> : <>
         {t ? <Yazi agirlik="agir" stil={{ marginBottom: ARA.m }}>{t.durum === 'sampiyon' ? `${oyunBul(t.oyun).ad} turnuvasında şampiyon oldun.${t.kupa > 1 ? ` Toplam ${t.kupa} kupan var.` : ''}` : `${oyunBul(t.oyun).ad} turnuvasında ${t.turAdi.toLocaleLowerCase('tr')} turunda elendin.`}</Yazi> : null}
         <Yazi>Üç turda üç rakip, her turda daha güçlü. Kaybeden elenir, üçünü de yenen şampiyon olur ve 100 puan alır.</Yazi>
-        <Bolum ad="Yeni turnuva, oyununu seç">{turnuvaOyunlari().map((o, i, l) => <Satir key={o.id} simge={<OyunSimge o={o} boy={38} />} e={o.ad} son={i === l.length - 1} bas={() => kur(o.id)} />)}</Bolum>
+        <Bolum ad="Yeni turnuva, oyununu seç"><OyunIzgara oyunlar={turnuvaOyunlari()} sec={(o) => kur(o.id)} /></Bolum>
       </>}
     </Sayfa>
   );

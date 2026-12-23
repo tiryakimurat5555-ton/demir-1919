@@ -69,6 +69,8 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   türe göre gizlenen seçenek (`goster(ayar, n)`), önerilen kişi sayısı (`kisi`). Kaynaklar: pagat (pişti, scopa, okey, domino), bkgm (tavla, gülbahar), MEB mangala turnuva kuralları, Vikipedi (uno, mille bornes, türk daması,
   kızma birader), Exploding Kittens kural kâğıtları. Kaynaksız, yaygın bilgiyle yazılanlar: gömmeli batakta gömü sırası ve en az ihale, koz maça puanı, klasik 99 kart değerleri, hapis tavlası, kâğıt filosu, perudo. Murat düzeltirse ona uy.
   Varsayılan değişenler: Uno üst üste ekleme kapalı ve artı 4 itirazı var, Exploding Kittens özgün deste, Scopa primiera, tavla vur kaç yasak. testler/turler.test.js (Chess960 ve çapraz dama hamle sayıları bilinen değerlerle).
+- 8.1 (23 Aralık, Murat: "Ekranları derli toplu hale getir güzelce"): masa boşluğu doldurur, elin altta, eş genişlikte düğmeler (Izgara), oyuncu sütunları, OyunIzgara, BosEkran, menü ikonları src/arayuz/ikon.js.
+  Sınama: 390x800 ve 375x647, yazı boyu 1 ve 1.36, 2 ile 8 kişi. Bilinen: çok büyük yazıda dört kişilik Kızma Birader biraz kayar.
 
 ## Yayın
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,
