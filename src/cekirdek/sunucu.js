@@ -174,6 +174,8 @@ export class SunucuCekirdegi {
     this.oturumlar[oturum] = h;
     const b = this.rasgeleMetin();
     this.belirtecler[b] = h;
+    // Hesap başına son 5 oturum anahtarı geçerlidir
+    Object.keys(this.belirtecler).filter((x) => this.belirtecler[x] === h).slice(0, -5).forEach((x) => delete this.belirtecler[x]);
     this.yaz();
     this.baglandi(h, yeni);
     return { belirtec: b, profil: this.profil(h) };

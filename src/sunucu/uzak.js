@@ -2,13 +2,14 @@
 // İleti biçimi: gidiş {no, istek, veri} · yanıt {no, tamam, veri|hata} · bildirim {tur, veri}
 export class UzakSunucu {
   constructor(adres, { surdur } = {}) {
-    this.adres = adres; this.surdur = surdur;
+    this.adresler = [].concat(adres); this.sira = 0; this.surdur = surdur; // ilk adrese ulaşılamazsa sıradaki denenir
     this.no = 0; this.bekleyen = {}; this.dinleyen = new Set(); this.deneme = 0; this.kuyruk = [];
     this.baglan();
   }
   baglan() {
-    const ws = (this.ws = new WebSocket(this.adres));
+    const ws = (this.ws = new WebSocket(this.adresler[this.sira % this.adresler.length]));
     ws.onopen = async () => {
+      ws.acildi = true;
       this.deneme = 0; this.sonSes = Date.now();
       // Yoklama: sessizce kopan bağlantıyı iki taraf da yarım dakikada fark etsin
       clearInterval(this.nabiz);
@@ -29,9 +30,10 @@ export class UzakSunucu {
     ws.onclose = () => {
       if (this.ws !== ws) return;
       clearInterval(this.nabiz);
-      Object.values(this.bekleyen).forEach((f) => f({ tamam: false, hata: 'Bağlantı koptu, yeniden bağlanılıyor.' }));
+      Object.values(this.bekleyen).forEach((f) => f({ tamam: false, ag: true, hata: 'Bağlantı koptu, yeniden bağlanılıyor.' }));
       this.bekleyen = {};
-      this.haber('baglanti', false);
+      // Aynı kopma bir kez duyurulur, sonraki başarısız denemeler sessizdir
+      if (ws.acildi) this.haber('baglanti', false); else this.sira++;
       setTimeout(() => this.baglan(), Math.min(15000, 1000 * 2 ** this.deneme++));
     };
     ws.onerror = () => {};
@@ -41,7 +43,7 @@ export class UzakSunucu {
       const no = ++this.no;
       this.bekleyen[no] = coz;
       this.ws.send(JSON.stringify({ no, istek, veri }));
-      setTimeout(() => { if (this.bekleyen[no]) { delete this.bekleyen[no]; coz({ tamam: false, hata: 'Sunucu yanıt vermedi, yeniden dene.' }); } }, 12000);
+      setTimeout(() => { if (this.bekleyen[no]) { delete this.bekleyen[no]; coz({ tamam: false, ag: true, hata: 'Sunucu yanıt vermedi, yeniden dene.' }); } }, 12000);
     });
   }
   istek(ad, veri) {
@@ -49,9 +51,11 @@ export class UzakSunucu {
     return new Promise((coz) => {
       const f = () => this.gonder(ad, veri).then(coz);
       this.kuyruk.push(f);
-      setTimeout(() => { if (this.kuyruk.includes(f)) { this.kuyruk = this.kuyruk.filter((x) => x !== f); coz({ tamam: false, hata: 'İnternet bağlantısı yok.' }); } }, 8000);
+      setTimeout(() => { if (this.kuyruk.includes(f)) { this.kuyruk = this.kuyruk.filter((x) => x !== f); coz({ tamam: false, ag: true, hata: 'İnternet bağlantısı yok.' }); } }, 8000);
     });
   }
+  // Uygulama öne gelince: arka planda kopmuş bağlantı beklenmeden yenilenir
+  uyan() { if (this.ws.readyState === 1 && Date.now() - this.sonSes > 15000) this.ws.close(); }
   dinle(f) { this.dinleyen.add(f); return () => this.dinleyen.delete(f); }
   haber(tur, veri) { this.dinleyen.forEach((f) => f(tur, veri)); }
 }

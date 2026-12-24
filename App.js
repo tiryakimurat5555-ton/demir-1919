@@ -80,13 +80,16 @@ function Uygulama() {
       await ayarYukle();
       const b = ayarOku().belirtec;
       if (b) {
-        const y = await istek('surdur', { belirtec: b });
+        // İnternet yokken hesaptan çıkılmaz, bağlanana dek denenir
+        let y = await istek('surdur', { belirtec: b });
+        if (y.ag) { setHazir('ag'); soyle('Sunucuya bağlanılamıyor. İnternetini kontrol et, denemeye devam ediyorum.'); }
+        while (y.ag) { await new Promise((c) => setTimeout(c, 4000)); y = await istek('surdur', { belirtec: b }); }
         if (y.tamam) { setProfil(y.veri.profil); if (await masaCek()) git('masa'); } else ayarYaz({ belirtec: null });
       }
       setHazir(true);
       cal('acilis', 0.7);
     })();
-    const ap = AppState.addEventListener('change', (s) => { if (s === 'active') masaCek(); });
+    const ap = AppState.addEventListener('change', (s) => { if (s !== 'active') return; if (sunucu().uyan) sunucu().uyan(); masaCek(); });
     return () => { birak(); ap.remove(); };
   }, []);
   useEffect(() => {
@@ -96,6 +99,7 @@ function Uygulama() {
 
   useEffect(() => { if (profil) istek('sayilar').then((y) => y.tamam && setSay(y.veri)); }, [tik, yigin, !profil]);
 
+  if (hazir === 'ag') return <View style={{ flex: 1, justifyContent: 'center' }}><Bekle e="Sunucuya bağlanılamıyor, yeniden deneniyor" /></View>;
   if (!hazir) return <View style={{ flex: 1, justifyContent: 'center' }}><Bekle e="Masabaşı açılıyor" /></View>;
   if (!profil) return <><Giris istek={istek} girildi={async (v, yeni) => { ayarYaz({ belirtec: v.belirtec }); setProfil(v.profil); if (await masaCek()) git('masa'); bildir(yeni ? `Hoş geldin ${v.profil.ad}` : `Yeniden hoş geldin ${v.profil.ad}`); }} /><Serit s={serit} /></>;
 
