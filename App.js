@@ -29,6 +29,7 @@ function Uygulama() {
   const [masa, setMasa] = useState(null);
   const [tik, setTik] = useState(0);
   const [davet, setDavet] = useState(null);
+  const [cagri, setCagri] = useState(null); // kayıtlı oyuna çağrı
   const [yigin, setYigin] = useState([{ e: 'ana' }]);
   const [serit, setSerit] = useState(null);
   const zaman = useRef(null);
@@ -49,7 +50,8 @@ function Uygulama() {
   const masaCek = useCallback(async () => { const y = await istek('masam'); if (y.tamam) setMasa(y.veri); }, []);
   const istekli = useCallback(async (ad, veri) => {
     const y = await istek(ad, veri);
-    if (y.tamam && ['masaKur', 'katil', 'kayitAc', 'izle', 'turnuvaMac'].includes(ad)) setMasa(y.veri);
+    if (y.tamam && ['masaKur', 'katil', 'kayitAc', 'izle', 'turnuvaMac'].includes(ad) && !y.veri.cagri) setMasa(y.veri);
+    if (y.tamam && ad === 'katil' && y.veri.izleyici) bildir('Oyunda boş yer yok, izliyorsun. Masayı kuran seni bir botun yerine geçirebilir.');
     if (y.tamam && (ad === 'ayril' || ad === 'izleBirak' || (ad === 'masaKaydet' && y.veri.suruyor))) setMasa(null);
     return y;
   }, []);
@@ -62,6 +64,9 @@ function Uygulama() {
       else if (tur === 'lobi' || tur === 'arkadas') setTik((x) => x + 1);
       else if (tur === 'mesaj') { setTik((x) => x + 1); const u = yer.current; if (!(u.e === 'yazisma' && u.p.ad === veri.ad)) { cal('mesaj'); bildir(`${veri.ad} yazdı: ${veri.m}`); } }
       else if (tur === 'arkadasGeldi') { cal('katildi'); bildir(`${veri} çevrimiçi oldu`); }
+      else if (tur === 'duyuru') { cal('mesaj'); bildir(veri); setTik((x) => x + 1); }
+      else if (tur === 'kayitCagri') { cal('mesaj'); setCagri(veri); } else if (tur === 'kayitCagriKapan') setCagri((x) => (x && x.id === veri ? null : x));
+      else if (tur === 'masayaGit') { setCagri(null); setMasa(veri); git('masa'); }
       else if (tur === 'davet') { cal('mesaj'); setDavet(veri); } else if (tur === 'cikarildin') cikildi(veri);
       else if (tur === 'cikarildin_masa') { setMasa(null); ana(); bildir(veri); } else if (tur === 'baglanti') { if (veri) masaCek(); else bildir('Bağlantı koptu, yeniden bağlanılıyor'); }
     });
@@ -86,6 +91,7 @@ function Uygulama() {
   if (!hazir) return <View style={{ flex: 1, justifyContent: 'center' }}><Bekle e="Masabaşı açılıyor" /></View>;
   if (!profil) return <><Giris istek={istek} girildi={async (v, yeni) => { ayarYaz({ belirtec: v.belirtec }); setProfil(v.profil); await masaCek(); bildir(yeni ? `Hoş geldin ${v.profil.ad}` : `Yeniden hoş geldin ${v.profil.ad}`); }} /><Serit s={serit} /></>;
 
+  const cevapla = async (cevap) => { const c = cagri; setCagri(null); const y = await istek('kayitCevap', { id: c.id, cevap }); if (!y.tamam) return hataSoyle(y.hata); if (cevap === 'ayril') { bildir('Kayıtlı oyundan ayrıldın, kayıt silindi'); setTik((x) => x + 1); } };
   const ust = yigin[yigin.length - 1];
   const p = { istek: istekli, git, geri, ana, hataSoyle, bildir, profil, setProfil, masa, tik, ...ust.p };
   const E = { ana: Ana, yeniMasa: YeniMasa, kategori: Kategori, kurulu: Kurulu, kayitli: Kayitli, arkadaslar: Arkadaslar, profil: Profil, masa: Masa, ayarlar: Ayarlar, salon: Salon, salonSohbet: SalonSohbet, oyuncular: Oyuncular, mesajlar: Mesajlar, yazisma: Yazisma, oyuncu: Oyuncu, siralama: Siralama, turnuva: Turnuva }[ust.e];
@@ -96,6 +102,10 @@ function Uygulama() {
       <Serit s={serit} />
       <Panel acik={!!davet} ad={davet ? `${davet.kimden} seni ${oyunBul(davet.masa.oyun).ad} masasına çağırıyor` : ''} kapat={() => setDavet(null)} kapatAd="Şimdi değil">
         <Tas tur="ana" e="Masaya otur" bas={async () => { const y = await istekli('katil', { id: davet.masa.id }); setDavet(null); if (y.tamam) git('masa'); else hataSoyle(y.hata); }} />
+      </Panel>
+      <Panel acik={!!cagri} ad={cagri ? `${cagri.kimden} kayıtlı ${oyunBul(cagri.oyun).ad} oyununuza devam etmek istiyor` : ''} kapat={() => cevapla('simdiDegil')} kapatAd="Şimdi değil">
+        <Tas tur="ana" e="Katıl" bas={() => cevapla('katil')} />
+        <Tas tehlike e="Kayıtlı oyundan ayrıl" bas={() => cevapla('ayril')} />
       </Panel>
     </>
   );

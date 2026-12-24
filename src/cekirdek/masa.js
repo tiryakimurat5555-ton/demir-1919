@@ -176,7 +176,7 @@ export function masaGorunumu(m, k) {
   const g = {
     id: m.id, oyun: m.oyun, kuran: m.kuran, acik: m.acik, ayar: m.ayar, durum: m.durum, ben: k, sonuc: m.sonuc,
     hamleNo: m.hamleNo, no: m.no, sohbet: m.sohbet,
-    koltuklar: m.koltuklar.map((x) => ({ ad: x.ad, bot: !!x.bot, zorluk: x.zorluk, ayrildi: !!x.ayrildi })),
+    koltuklar: m.koltuklar.map((x) => ({ ad: x.ad, bot: !!x.bot, ayrildi: !!x.ayrildi })),
     olaylar: m.olaylar.filter((x) => x.m || (x.ozel && x.ozel[k])).map((x) => ({ no: x.no, m: eksi(banaGore((x.ozel && x.ozel[k]) || x.m, m.koltuklar[k].ad)), ses: x.ses, ben: x.kim === k, sus: x.sus === true || (x.sus === 'diger' && x.kim !== k) || undefined })),
     sira: m.d ? m.d.sira : -1,
   };
@@ -190,7 +190,7 @@ const sade = (x) => (Array.isArray(x) ? x.map(sade) : x && typeof x === 'object'
 export function izleyiciGorunumu(m) {
   const g = {
     id: m.id, oyun: m.oyun, kuran: m.kuran, acik: m.acik, ayar: m.ayar, durum: m.durum, ben: -1, izleyici: true, sonuc: m.sonuc, hamleNo: m.hamleNo, no: m.no, sohbet: m.sohbet,
-    koltuklar: m.koltuklar.map((x) => ({ ad: x.ad, bot: !!x.bot, zorluk: x.zorluk, ayrildi: !!x.ayrildi })),
+    koltuklar: m.koltuklar.map((x) => ({ ad: x.ad, bot: !!x.bot, ayrildi: !!x.ayrildi })),
     olaylar: m.olaylar.filter((x) => x.m).map((x) => ({ no: x.no, m: eksi(x.m), ses: x.ses, sus: x.sus ? true : undefined })), sira: m.d ? m.d.sira : -1,
   };
   if (m.d) {

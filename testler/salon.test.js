@@ -41,7 +41,7 @@ test('arkadaş geldi duyurusu', async () => {
 });
 test('izleme, yarım bırakma ve kopan oyuncu', async () => {
   const s = kur({ kopmaBekle: 45 }); await uc(s);
-  const m = iyi(await s.i('a', 'masaKur', { oyun: 'pisti', ayar: { hedef: '0' } })); iyi(await s.i('b', 'katil', { id: m.id })); kotu(await s.i('c', 'izle', { id: m.id }));
+  const m = iyi(await s.i('a', 'masaKur', { oyun: 'pisti', ayar: { hedef: '0' } })); iyi(await s.i('b', 'katil', { id: m.id })); 
   iyi(await s.i('a', 'baslat')); const l = iyi(await s.i('c', 'masalar')); expect(l[0].durum).toBe('oynaniyor');
   const g = iyi(await s.i('c', 'izle', { id: m.id })); expect(g.izleyici).toBe(true); expect(g.g.bolgeler.some((x) => x.el)).toBe(false); kotu(await s.i('c', 'hamle', { h: { k: 'at' } })); kotu(await s.i('c', 'sohbet', { m: 'ipucu' }));
   expect(iyi(await s.i('a', 'masam')).izleyen).toEqual(['Cenk']);

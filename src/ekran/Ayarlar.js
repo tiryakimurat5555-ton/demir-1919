@@ -7,14 +7,15 @@ import { cal } from '../ses/ses';
 import { soyle, sus } from '../ses/anlatici';
 import { cevrimici } from '../sunucu';
 
-export const SURUM = '8.5';
-function OyunAyarlari() {
+export const SURUM = '9.0';
+function OyunAyarlari({ istek }) {
   const a = useAyar();
   return (
     <>
       <Bolum ad="Ses ve anlatım" stil={{ marginTop: ARA.s }}>
       <SecimSatiri ad="Efekt sesleri" v={a.ses} secenekler={[[0, 'Kapalı'], [0.35, 'Kısık'], [0.8, 'Normal'], [1, 'Yüksek']]} sec={(ses) => { ayarYaz({ ses }); cal('zar'); }} />
       <SecimSatiri ad="Titreşim" v={a.titresim} secenekler={[[true, 'Açık'], [false, 'Kapalı']]} sec={(titresim) => ayarYaz({ titresim })} />
+      <SecimSatiri ad="Oyun hızı" v={a.hiz} secenekler={[['yavas', 'Yavaş'], ['normal', 'Normal'], ['hizli', 'Hızlı']]} sec={(hiz) => { ayarYaz({ hiz }); istek('ayarDegis', { hiz }); }} />
       <SecimSatiri son={a.anlatim !== 'kendi'} ad="Anlatım" v={a.anlatim} secenekler={[['oto', Platform.OS === 'ios' ? 'VoiceOver ile' : 'TalkBack ile'], ['kendi', 'Uygulamanın sesi'], ['kapali', 'Kapalı']]} sec={(anlatim) => { sus(); ayarYaz({ anlatim }); setTimeout(() => soyle('Oyun olayları böyle okunacak'), 400); }} />
       {a.anlatim === 'kendi' ? <SecimSatiri son ad="Konuşma hızı" v={a.konusma} secenekler={[[0.8, 'Yavaş'], [1, 'Normal'], [1.25, 'Hızlı'], [1.6, 'Çok hızlı']]} sec={(konusma) => { ayarYaz({ konusma }); soyle('Konuşma hızı böyle olacak', { kes: true }); }} /> : null}
       </Bolum>
@@ -37,7 +38,7 @@ export default function Ayarlar({ profil, setProfil, git, geri, istek, cikildi, 
   const sorun = (h) => { setHata(h); cal('hata'); soyle(h); };
   return (
     <Sayfa ad="Ayarlar" geri={geri}>
-      <OyunAyarlari />
+      <OyunAyarlari istek={istek} />
       <Bolum ad="Hesap" stil={{ marginTop: ARA.l }}>
         <Satir e="Profil" deger={profil.ad} yan bas={() => git('profil')} />
         {cevrimici ? <SecimSatiri ad="Kimler yazabilir ve davet edebilir" v={profil.kimden} secenekler={[['herkes', 'Herkes'], ['arkadas', 'Yalnız arkadaşlarım'], ['kimse', 'Kimse']]} sec={async (kimden) => { const y = await istek('kimden', { kimden }); if (!y.tamam) return hataSoyle(y.hata); setProfil(y.veri); }} /> : null}

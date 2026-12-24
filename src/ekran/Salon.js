@@ -38,7 +38,7 @@ export function Salon({ geri, git, istek, tik }) {
 // Bir oyuncuyla yapılabilecekler: hem rotorda hem panelde aynı liste
 export function kisiEylemleri(x, { istek, git, masa, hataSoyle, bildir, bitti }) {
   const yap = async (i, v, m) => { const y = await istek(i, v); if (!y.tamam) return hataSoyle(y.hata); if (m) bildir(m); bitti && bitti(); return true; };
-  const masamda = masa && !masa.izleyici && masa.durum === 'bekliyor';
+  const masamda = masa && !masa.izleyici && !masa.turnuva;
   return [
     x.masa && !masa && { e: 'Masasına otur', bas: async () => { if (await yap('katil', { id: x.masa })) git('masa'); } },
     x.izle && !masa && { e: 'Oyununu izle', bas: async () => { if (await yap('izle', { id: x.izle })) git('masa'); } },

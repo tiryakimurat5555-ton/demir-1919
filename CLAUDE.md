@@ -78,6 +78,9 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - 8.4 (24 Aralık, Murat: "Bu ekranlar da listeli olsun. Bir kategoriye tıkladığımızda oyun listesi açılsın… Yeni ekranda açılsın"): Yeni masa = kategori listesi, `Kategori` ekranı = oyun listesi; masada bekleme düğmeleri ve turnuva seçimi de liste.
 - 8.5 (24 Aralık, Murat yazısız ekran kaydı gönderdi: 8.4'te iPhone + VoiceOver ile Farkle). Kayıtta: basılan düğme kaybolunca odak "Geri"ye sıçrıyor, "700 puan aldın, toplam…" ve zarlar yarıda kesiliyor;
   düğmeler her hamlede yer değiştiriyor. Odak durum satırına taşınıyor, düğme yerleri sabit. Öğrenilen: durum satırında odak dururken etiket değişse de VoiceOver yeniden okumuyor.
+- 9.0 (24 Aralık, Murat'ın masa tarifi): masa boş kurulur, listeye düşer; Oyunu başlat oyuncu yetmeden soluk; bot Menü'den, gücü rastgele ve gizli ("zeka seviyeleri isminde yazmayacak"); masa ayarında bot hızı/gücü yok
+  (Oyun hızı Ayarlar'da). Menü SOL üstte (Murat "sol üstteki menü" dedi), geri taşının yerinde. Gizli/açık masa, masadan at (oyunda yerine bot), oyuncu yerleri, ortak kayıtlı masa ve çağrı (Katıl, Şimdi değil, Kayıtlı oyundan ayrıl).
+  Sunucu kuralları testler/masa.test.js. `kisi` isteği ve "Kaç kişi oynasın" kalktı.
 
 ## Yayın
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,

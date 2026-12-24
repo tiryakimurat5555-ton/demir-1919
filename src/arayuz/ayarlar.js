@@ -3,7 +3,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { useSyncExternalStore } from 'react';
 
 const ANAHTAR = 'masabasi.ayarlar.v1';
-export const VARSAYILAN = { tema: 'murdum', yazi: 1, ses: 0.8, titresim: true, anlatim: 'oto', konusma: 1, hiz: 'normal', zorluk: 1, sonOyunlar: [], oyunAyar: {}, kisi: {}, belirtec: null };
+export const VARSAYILAN = { tema: 'murdum', yazi: 1, ses: 0.8, titresim: true, anlatim: 'oto', konusma: 1, hiz: 'normal', sonOyunlar: [], oyunAyar: {}, belirtec: null };
 let ayar = VARSAYILAN;
 const dinleyen = new Set();
 export const ayarOku = () => ayar;
@@ -19,5 +19,5 @@ export function ayarYaz(p) {
 const abone = (f) => { dinleyen.add(f); return () => dinleyen.delete(f); };
 export const useAyar = () => useSyncExternalStore(abone, ayarOku, ayarOku);
 
-// Yeni masa isteği: oyunun son seçenekleri ve kişi sayısıyla. Tek başına oynarken rakipler hazır oturur.
-export const masaIstegi = (a, o, cevrimici) => ({ oyun: o.id, ayar: (a.oyunAyar || {})[o.id], hiz: a.hiz, zorluk: a.zorluk, kisi: cevrimici ? undefined : (a.kisi || {})[o.id] || o.kisi || o.enAz });
+// Yeni masa isteği: oyunun son seçenekleriyle, masada yalnız kuran oturur; botlar masadan eklenir
+export const masaIstegi = (a, o) => ({ oyun: o.id, ayar: (a.oyunAyar || {})[o.id], hiz: a.hiz });

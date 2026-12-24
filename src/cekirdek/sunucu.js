@@ -21,7 +21,7 @@ const yazi = (m) => String(m || '').replace(/\s+/g, ' ').trim().slice(0, 200) ||
 export class SunucuCekirdegi {
   // ozet(parola, tuz) → Promise<metin>; kaydet(durum) kalıcı kayıt; rasgeleMetin() kimlik üretir
   constructor({ ozet, kaydet, gonder, rasgeleMetin, simdi = () => Date.now(), sonra = (f, ms) => setTimeout(f, ms), iptal = (i) => clearTimeout(i), kopmaBekle = 0, durum }) {
-    // kopmaBekle: bağlantısı kopan oyuncunun sırası gelince kaç saniye beklenip yerine bilgisayar oynasın (0: hep beklenir)
+    // kopmaBekle: bağlantısı kopan oyuncunun sırası gelince kaç saniye beklenip yerine bot oynasın (0: hep beklenir)
     Object.assign(this, { ozet, kaydet, gonder, rasgeleMetin, simdi, sonra, iptal, kopmaBekle });
     this.salon = (durum && durum.salon) || [];
     this.hiz = {}; this.cikis = {};
@@ -33,6 +33,7 @@ export class SunucuCekirdegi {
     this.sikayetler = (durum && durum.sikayetler) || [];
     this.oturumlar = {}; // oturum → hesap anahtarı
     this.saat = {};
+    this.cagrilar = {}; // kayıtlı oyuna çağrılar: yalnız bellekte durur, cevap gelince ya da süre dolunca silinir
   }
 
   dok() { return { hesaplar: this.hesaplar, belirtecler: this.belirtecler, masalar: this.masalar, sikayetler: this.sikayetler, salon: this.salon }; }
@@ -61,6 +62,7 @@ export class SunucuCekirdegi {
     if (!h) return;
     this.cikis[h] = this.simdi();
     this.izlemeBirak(h);
+    for (const c of Object.values(this.cagrilar)) if (c.isteyen === h || c.oyuncular.includes(h)) this.cagriBitir(c, `${this.hesaplar[h] ? this.hesaplar[h].ad : 'Oyuncu'} çevrimdışı oldu, kayıtlı masa açılmadı.`);
     this.arkadasaHaber(h); this.lobiHaber();
     const m = this.masasi(h); if (m) this.zamanla(m);
   }
@@ -139,7 +141,7 @@ export class SunucuCekirdegi {
     if (!bot) m.sonAn = this.simdi() + bekle;
     this.saat[m.id] = this.sonra(() => {
       if (!this.masalar[m.id] || m.durum !== 'oynaniyor') return;
-      if (!bot) { m.olaylar.push({ no: ++m.no, m: kopuk ? `${s.ad} bağlantısı koptuğu için yerine bilgisayar oynadı.` : `${s.ad} süresini doldurdu, yerine bilgisayar oynadı.`, ses: 'ceza', ozel: { [m.d.sira]: 'Süren doldu, yerine bilgisayar oynadı.' } }); }
+      if (!bot) { m.olaylar.push({ no: ++m.no, m: kopuk ? `${s.ad} bağlantısı koptuğu için yerine bot oynadı.` : `${s.ad} süresini doldurdu, yerine bot oynadı.`, ses: 'ceza', ozel: { [m.d.sira]: 'Süren doldu, yerine bot oynadı.' } }); }
       try { botHamlesi(m); } catch (e) { console.warn('bot', m.oyun, e); }
       this.hamleSonrasi(m);
     }, bekle);
@@ -195,7 +197,7 @@ export class SunucuCekirdegi {
     const i = this.koltugu(m, h);
     if (m.turnuva && m.durum === 'oynaniyor') { const t = this.hesaplar[h].turnuva; if (t) t.durum = 'elendi'; }
     if (m.durum === 'oynaniyor' && m.koltuklar.some((k) => k.h && k.h !== h && !k.ayrildi)) this.hesaplar[h].yarim = (this.hesaplar[h].yarim || 0) + 1;
-    if (m.durum === 'oynaniyor') { m.koltuklar[i].ayrildi = true; m.olaylar.push({ no: ++m.no, m: `${m.koltuklar[i].ad} masadan ayrıldı, yerine bilgisayar oynuyor.`, ses: 'ayrildi' }); } else { m.koltuklar.splice(i, 1); }
+    if (m.durum === 'oynaniyor') { m.koltuklar[i].ayrildi = true; m.olaylar.push({ no: ++m.no, m: `${m.koltuklar[i].ad} masadan ayrıldı, yerine bot oynuyor.`, ses: 'ayrildi' }); } else if (m.durum === 'bitti') m.koltuklar[i].ayrildi = true; /* sonuç ekranı bozulmasın */ else m.koltuklar.splice(i, 1);
     const insan = m.koltuklar.filter((k) => k.h && !k.ayrildi);
     if (!insan.length) this.masaSil(m, 'İzlediğin masa kapandı.'); else {
       if (m.kuranH === h) { m.kuranH = insan[0].h; m.kuran = insan[0].ad; }
@@ -204,6 +206,50 @@ export class SunucuCekirdegi {
     }
     this.lobiHaber();
     this.yaz();
+  }
+  kuranMi(ben) { const m = this.masaZorunlu(ben); if (m.kuranH !== ben) olmaz('Bunu yalnız masayı kuran yapabilir.'); if (m.turnuva) olmaz('Turnuva maçında masa değiştirilemez.'); return m; }
+  // Biten oyunun masasını yeniden oyuncu bekler duruma getirir
+  bekleyeDon(m) { if (m.durum !== 'bitti') return; m.koltuklar = m.koltuklar.filter((k) => !k.ayrildi); Object.assign(m, { durum: 'bekliyor', sonuc: null, geri: [], islendi: false }); delete m.d; }
+  sayiUygun(m) { const o = oyunBul(m.oyun), n = m.koltuklar.length; return n >= o.enAz && n <= o.enCok && (!o.sayilar || o.sayilar.includes(n)); }
+  masaDegisti(m, soz, ses) { if (soz) m.olaylar.push({ no: ++m.no, m: soz, ses }); if (m.durum === 'oynaniyor') { m.geri = []; this.zamanla(m); } this.masaIlet(m); this.lobiHaber(); this.yaz(); }
+  // Yer yoksa ya da oyun sürüyorsa gelen oyuncu izleyici olur; masayı kuran onu bir botun yerine geçirebilir
+  izleyiciOl(m, h) {
+    if (m.izleyen && m.izleyen.includes(h)) return this.masaGoster(m, h);
+    this.izlemeBirak(h);
+    m.izleyen = [...(m.izleyen || []), h].slice(-30);
+    this.masaDegisti(m, `${this.hesaplar[h].ad} masaya izleyici olarak geldi.`, 'katildi');
+    return this.masaGoster(m, h);
+  }
+  // ---- kayıtlı masalar: kuranın hesabında durur, oyundaki gerçek oyuncuların hepsi listesinde görür
+  kayittakiler(k) { return k.m.koltuklar.filter((q) => q.h && !q.ayrildi && this.hesaplar[q.h]).map((q) => q.h); }
+  kayitBul(id, ben) {
+    for (const sahip in this.hesaplar) { const k = (this.hesaplar[sahip].kayitlar || []).find((x) => x.id === id); if (k && oyunBul(k.m.oyun) && (sahip === ben || this.kayittakiler(k).includes(ben))) return { sahip, k }; }
+    return olmaz('Bu kayıt bulunamadı.');
+  }
+  kayitCikar(sahip, id) { const x = this.hesaplar[sahip]; if (x) x.kayitlar = (x.kayitlar || []).filter((k) => k.id !== id); }
+  // Oyuncu şu an masaya çekilebilir mi? Değilse nedenini döner
+  mesgul(h) {
+    const ad = this.hesaplar[h].ad;
+    return !this.cevrimici(h) ? `${ad} şu anda çevrimiçi değil. Masa ancak o da buradayken açılır.` : this.masasi(h) ? `${ad} başka bir masada oturuyor. O masadan kalkınca yeniden dene.` : this.izledigi(h) ? `${ad} başka bir masayı izliyor. İzlemeyi bırakınca yeniden dene.` : '';
+  }
+  cagriBitir(c, soz, kim) {
+    this.iptal(c.saat); delete this.cagrilar[c.id];
+    for (const h of c.oyuncular) this.ilet(h, 'kayitCagriKapan', c.id);
+    if (soz) for (const h of [c.isteyen, ...c.kabul]) if (h !== kim) this.ilet(h, 'duyuru', soz);
+  }
+  kayitMasasi(sahip, k, isteyen) {
+    const m = JSON.parse(JSON.stringify(k.m)), gelen = [isteyen, ...this.kayittakiler(k)];
+    // Yarım oyun açılınca kayıttan çıkar; eski hazır masa düzenleri durur
+    if (m.durum === 'oynaniyor') this.kayitCikar(sahip, k.id);
+    while (this.masalar[m.id]) m.id = String(1000 + (parseInt(this.rasgeleMetin().slice(0, 8), 16) % 9000));
+    if (!gelen.includes(m.kuranH)) m.kuranH = isteyen;
+    m.kuran = this.hesaplar[m.kuranH].ad; m.sonAn = 0; m.izleyen = [];
+    m.koltuklar.forEach((q) => { if (!q.h) return; const x = this.hesaplar[q.h]; if (x && gelen.includes(q.h)) { q.ad = x.ad; q.simge = x.simge; q.ayrildi = false; } else q.ayrildi = true; });
+    m.olaylar.push({ no: ++m.no, m: m.durum === 'oynaniyor' ? 'Kayıtlı oyun kaldığı yerden sürüyor.' : 'Kayıtlı masa açıldı.' });
+    this.masalar[m.id] = m;
+    for (const h of gelen) this.izlemeBirak(h);
+    this.zamanla(m); this.lobiHaber(); this.yaz();
+    return m;
   }
   // Kayıttan dönünce yarım kalan masaların saatini yeniden kurar
   uyan() { for (const id in this.masalar) this.masalar[id].izleyen = []; for (const id in this.masalar) this.zamanla(this.masalar[id]); }
@@ -253,6 +299,7 @@ const ISTEK = {
     const m = this.masasi(ben);
     if (m) this.masadanCik(m, ben);
     this.izlemeBirak(ben);
+    for (const c of Object.values(this.cagrilar)) if (c.isteyen === ben || c.oyuncular.includes(ben)) this.cagriBitir(c, `${x.ad} çevrimdışı oldu, kayıtlı masa açılmadı.`);
     delete this.hesaplar[ben];
     this.salon = this.salon.filter((s) => s.h !== ben);
     for (const h in this.hesaplar) if (this.hesaplar[h].mesaj) delete this.hesaplar[h].mesaj[ben];
@@ -263,24 +310,13 @@ const ISTEK = {
   },
   masalar(_, ben) {
     const eng = this.hesaplar[ben].engel;
-    return Object.values(this.masalar).filter((m) => !eng.includes(m.kuranH) && ((m.acik && m.durum !== 'bitti') || this.bosYeri(m, ben) >= 0)).map((m) => ({ ...this.masaOzeti(m), yerin: this.bosYeri(m, ben) >= 0 }));
+    return Object.values(this.masalar).filter((m) => !eng.includes(m.kuranH) && !(m.atilan || []).includes(ben) && ((m.acik && m.durum !== 'bitti') || (m.kuranH === ben && this.koltugu(m, ben) >= 0) || (m.durum === 'oynaniyor' && this.bosYeri(m, ben) >= 0))).map((m) => ({ ...this.masaOzeti(m), yerin: m.durum === 'oynaniyor' && this.bosYeri(m, ben) >= 0 }));
   },
   masam(_, ben) { const m = this.masasi(ben) || this.izledigi(ben); return m ? this.masaGoster(m, ben) : null; },
   // Masa seçenekleri: oyun sürerken yalnız hız ve süre değişir
-  // Masadaki kişi sayısı: eksikse bilgisayar oturur, fazlaysa son gelen bilgisayarlar kalkar
-  kisi({ n, zorluk }, ben) {
-    const m = this.masaZorunlu(ben), o = oyunBul(m.oyun);
-    if (m.kuranH !== ben) olmaz('Bunu yalnız masayı kuran yapabilir.');
-    if (m.durum === 'oynaniyor') olmaz('Oyun sürerken değiştirilemez.');
-    if (!(n >= o.enAz && n <= o.enCok)) olmaz('Bu oyun o kadar kişiyle oynanmaz.');
-    m.koltuklar = m.koltuklar.filter((k) => !k.ayrildi);
-    while (m.koltuklar.length > n) { const i = m.koltuklar.findLastIndex((k) => k.bot); if (i < 0) olmaz('Masada daha çok oyuncu oturuyor.'); m.koltuklar.splice(i, 1); }
-    while (m.koltuklar.length < n) this.botKoy(m, zorluk);
-    this.masaIlet(m); this.lobiHaber(); this.yaz();
-  },
-  ayarDegis({ ayar, sure, hiz, acik, zorluk }, ben) {
+  ayarDegis({ ayar, sure, hiz, acik }, ben) {
     const m = this.masaZorunlu(ben);
-    if (m.turnuva && (ayar || zorluk !== undefined)) olmaz('Turnuva maçında kurallar değişmez.');
+    if (m.turnuva && ayar) olmaz('Turnuva maçında kurallar değişmez.');
     if (m.kuranH !== ben) olmaz('Seçenekleri yalnız masayı kuran değiştirebilir.');
     if (ayar) {
       if (m.durum === 'oynaniyor') olmaz('Oyunun kuralları oyun sürerken değiştirilemez.');
@@ -289,51 +325,71 @@ const ISTEK = {
     if ([0, 30, 60, 120].includes(sure)) m.sure = sure;
     if (HIZLAR[hiz]) m.hiz = hiz;
     if (typeof acik === 'boolean') m.acik = acik;
-    if ([0, 1, 2].includes(zorluk)) m.koltuklar.forEach((k) => { if (k.bot) k.zorluk = zorluk; });
     if (m.durum === 'oynaniyor') this.zamanla(m);
     this.masaIlet(m); this.lobiHaber(); this.yaz();
   },
-  // Masayı olduğu gibi saklar. Oyun sürüyorsa kaydeden masadan kalkar, sonra kaldığı yerden açar.
+  // Süren oyunu saklar ve masayı kapatır; oyuncuların hepsi kayıtlı masalarında görür
   masaKaydet(_, ben) {
     const m = this.masaZorunlu(ben), x = this.hesaplar[ben];
     if (m.kuranH !== ben) olmaz('Masayı yalnız kuran kaydedebilir.');
     if (m.turnuva) olmaz('Turnuva maçı kaydedilmez. Bekletip sonra sürdürebilirsin.');
     if (m.durum === 'bitti') olmaz('Bu oyun bitti. Yeniden başlatınca kaydedebilirsin.');
+    if (m.durum !== 'oynaniyor') olmaz('Masa oyun başladıktan sonra kaydedilebilir.');
     x.kayitlar = x.kayitlar || [];
     if (x.kayitlar.filter((k) => oyunBul(k.m.oyun)).length >= 20) olmaz('En çok 20 masa kaydedebilirsin. Önce eskilerden birini sil.');
-    const suruyor = m.durum === 'oynaniyor';
     const kopya = JSON.parse(JSON.stringify(m));
     kopya.sohbet = []; kopya.izleyen = [];
-    if (!suruyor) kopya.koltuklar = kopya.koltuklar.filter((k) => k.bot || k.h === ben);
     x.kayitlar.unshift({ id: this.rasgeleMetin().slice(0, 12), an: this.simdi(), m: kopya });
-    if (suruyor) {
-      m.koltuklar.forEach((k) => { if (k.h && k.h !== ben && !k.ayrildi) this.ilet(k.h, 'cikarildin_masa', `${x.ad} masayı kaydedip kapattı.`); });
-      this.masaSil(m, 'İzlediğin masa kaydedilip kapatıldı.'); this.lobiHaber();
-    }
+    m.koltuklar.forEach((k) => { if (k.h && k.h !== ben && !k.ayrildi) this.ilet(k.h, 'cikarildin_masa', `${x.ad} masayı kaydetti. Oyun Kayıtlı masalar listende.`); });
+    this.masaSil(m, 'İzlediğin masa kaydedilip kapatıldı.'); this.lobiHaber();
     this.yaz();
-    return { suruyor };
+    return { suruyor: true };
   },
   kayitlar(_, ben) {
-    return (this.hesaplar[ben].kayitlar || []).filter((k) => oyunBul(k.m.oyun)).map(({ id, an, m }) => ({ id, an, oyun: m.oyun, durum: m.durum, adlar: m.koltuklar.filter((k) => k.h !== ben).map((k) => k.ad), hamle: m.hamleNo, ayar: m.ayar }));
+    const l = [];
+    for (const sahip in this.hesaplar) for (const k of this.hesaplar[sahip].kayitlar || []) if (oyunBul(k.m.oyun) && (sahip === ben || this.kayittakiler(k).includes(ben))) l.push(k);
+    return l.sort((a, b) => b.an - a.an).map((k) => ({ id: k.id, an: k.an, oyun: k.m.oyun, durum: k.m.durum, adlar: k.m.koltuklar.filter((q) => q.h !== ben).map((q) => q.ad), ortak: this.kayittakiler(k).filter((h) => h !== ben).map((h) => this.hesaplar[h].ad), hamle: k.m.hamleNo, ayar: k.m.ayar }));
   },
+  // Kayıtta başka gerçek oyuncu varsa önce ona sorulur: {cagri, sorulan} döner, masa herkes katılınca açılır
   kayitAc({ id }, ben) {
-    const x = this.hesaplar[ben], i = (x.kayitlar || []).findIndex((k) => k.id === id);
-    if (i < 0) olmaz('Bu kayıt bulunamadı.');
+    const { sahip, k } = this.kayitBul(id, ben);
     if (this.masasi(ben)) olmaz('Zaten bir masadasın. Önce o masadan ayrıl.');
-    const m = JSON.parse(JSON.stringify(x.kayitlar[i].m));
-    this.izlemeBirak(ben);
-    // Yarım oyun açılınca kayıttan çıkar; hazır masa düzeni durur, yeniden kullanılabilir
-    if (m.durum === 'oynaniyor') x.kayitlar.splice(i, 1);
-    while (this.masalar[m.id]) m.id = String(1000 + (parseInt(this.rasgeleMetin().slice(0, 8), 16) % 9000));
-    m.kuranH = ben; m.kuran = x.ad; m.sonAn = 0;
-    m.koltuklar.forEach((k) => { if (k.h === ben) { k.ad = x.ad; k.simge = x.simge; k.ayrildi = false; } else if (k.h) k.ayrildi = true; });
-    m.olaylar.push({ no: ++m.no, m: m.durum === 'oynaniyor' ? 'Kayıtlı oyun kaldığı yerden sürüyor.' : 'Kayıtlı masa açıldı.' });
-    this.masalar[m.id] = m;
-    this.zamanla(m); this.lobiHaber(); this.yaz();
-    return this.masaGoster(m, ben);
+    const diger = this.kayittakiler(k).filter((h) => h !== ben);
+    if (!diger.length) return this.masaGoster(this.kayitMasasi(sahip, k, ben), ben);
+    if (Object.values(this.cagrilar).some((c) => c.kayit === id)) olmaz('Bu oyun için zaten bir çağrı var, cevap bekleniyor.');
+    for (const h of diger) { if (this.engelli(ben, h)) olmaz(`${this.hesaplar[h].ad} ile bu oyun açılamaz.`); const n = this.mesgul(h); if (n) olmaz(n); }
+    this.hizSinir(ben);
+    const c = { id: this.rasgeleMetin().slice(0, 12), kayit: id, isteyen: ben, oyuncular: diger, kabul: [] };
+    this.cagrilar[c.id] = c;
+    c.saat = this.sonra(() => { if (this.cagrilar[c.id]) this.cagriBitir(c, `${c.oyuncular.filter((h) => !c.kabul.includes(h)).map((h) => this.hesaplar[h].ad).join(' ve ')} cevap vermedi, kayıtlı masa açılmadı.`); }, 60000);
+    for (const h of diger) this.ilet(h, 'kayitCagri', { id: c.id, kimden: this.hesaplar[ben].ad, oyun: k.m.oyun });
+    return { cagri: c.id, sorulan: diger.map((h) => this.hesaplar[h].ad) };
   },
-  kayitSil({ id }, ben) { const x = this.hesaplar[ben]; x.kayitlar = (x.kayitlar || []).filter((k) => k.id !== id); this.yaz(); },
-  masaKur({ oyun, ayar, acik, sure, hiz, bot, zorluk, kisi }, ben) {
+  // cevap: 'katil' | 'simdiDegil' | 'ayril' (ayrılınca kayıt silinir)
+  kayitCevap({ id, cevap }, ben) {
+    const c = this.cagrilar[id];
+    if (!c || !c.oyuncular.includes(ben)) olmaz('Bu çağrının süresi dolmuş.');
+    const ad = this.hesaplar[ben].ad;
+    if (cevap === 'ayril') return void ISTEK.kayitSil.call(this, { id: c.kayit }, ben);
+    if (cevap !== 'katil') return void this.cagriBitir(c, `${ad} şimdi oynayamıyor. Kayıtlı oyununuz duruyor.`, ben);
+    if (this.masasi(ben) || this.izledigi(ben)) olmaz('Önce bulunduğun masadan ayrıl.');
+    if (!c.kabul.includes(ben)) c.kabul.push(ben);
+    if (c.kabul.length < c.oyuncular.length) return;
+    const { sahip, k } = this.kayitBul(c.kayit, ben);
+    for (const h of [c.isteyen, ...c.oyuncular]) { const n = this.mesgul(h); if (n) return void this.cagriBitir(c, n); }
+    this.cagriBitir(c);
+    const m = this.kayitMasasi(sahip, k, c.isteyen);
+    for (const h of [c.isteyen, ...c.oyuncular]) this.ilet(h, 'masayaGit', this.masaGoster(m, h));
+  },
+  // Kaydı siler. Ortak kayıtta bu "kayıtlı oyundan ayrıl" demektir, ötekilere haber gider
+  kayitSil({ id }, ben) {
+    const { sahip, k } = this.kayitBul(id, ben), ad = this.hesaplar[ben].ad;
+    for (const c of Object.values(this.cagrilar)) if (c.kayit === id) this.cagriBitir(c);
+    this.kayitCikar(sahip, id);
+    for (const h of this.kayittakiler(k)) if (h !== ben) { this.ilet(h, 'duyuru', `${ad} kayıtlı ${oyunBul(k.m.oyun).ad} oyununuzdan ayrıldı, kayıtlı masa silindi.`); this.ilet(h, 'lobi', null); }
+    this.yaz();
+  },
+  masaKur({ oyun, ayar, acik, sure, hiz, bot }, ben) {
     const o = oyunBul(oyun) || olmaz('Böyle bir oyun yok.');
     if (this.masasi(ben)) olmaz('Zaten bir masadasın. Önce o masadan ayrıl.');
     const a = {};
@@ -346,8 +402,7 @@ const ISTEK = {
     m.koltuklar.push({ ad: x.ad, h: ben, simge: x.simge });
     this.izlemeBirak(ben);
     this.masalar[id] = m;
-    for (let i = 0; i < (bot || 0) && m.koltuklar.length < o.enCok; i++) this.botKoy(m, zorluk);
-    if (kisi >= o.enAz && kisi <= o.enCok) while (m.koltuklar.length < kisi) this.botKoy(m, zorluk);
+    for (let i = 0; i < (bot || 0) && m.koltuklar.length < o.enCok; i++) this.botKoy(m);
     if (bot !== undefined && (m.koltuklar.length >= o.enAz) && bot >= 0) { const e = baslat(m); if (e) { delete this.masalar[id]; olmaz(e); } this.zamanla(m); }
     this.lobiHaber();
     this.yaz();
@@ -356,17 +411,19 @@ const ISTEK = {
   katil({ id }, ben) {
     const m = this.masalar[String(id || '').trim()] || olmaz('Bu numarada bir masa yok.');
     if (this.masasi(ben)) olmaz('Zaten bir masadasın. Önce o masadan ayrıl.');
-    this.izlemeBirak(ben);
+    if ((m.atilan || []).includes(ben)) olmaz('Bu masaya katılamazsın.');
     const yer = this.bosYeri(m, ben);
-    if (yer >= 0) {
+    if (yer >= 0 && m.durum === 'oynaniyor') {
+      this.izlemeBirak(ben);
       m.koltuklar[yer].ayrildi = false;
       m.olaylar.push({ no: ++m.no, m: `${m.koltuklar[yer].ad} masaya geri döndü.`, ses: 'katildi' });
       this.zamanla(m); this.masaIlet(m); this.lobiHaber(); this.yaz();
       return this.masaGoster(m, ben);
     }
-    if (m.durum !== 'bekliyor') olmaz('Bu masada oyun başlamış.');
     if (this.hesaplar[m.kuranH] && this.hesaplar[m.kuranH].engel.includes(ben)) olmaz('Bu masaya katılamazsın.');
-    if (m.koltuklar.length >= oyunBul(m.oyun).enCok) olmaz('Masa dolu.');
+    if (m.turnuva) olmaz('Turnuva maçına katılamazsın.');
+    if (m.durum !== 'bekliyor' || m.koltuklar.length >= oyunBul(m.oyun).enCok) return this.izleyiciOl(m, ben);
+    this.izlemeBirak(ben);
     const x = this.hesaplar[ben];
     m.koltuklar.push({ ad: x.ad, h: ben, simge: x.simge });
     m.olaylar.push({ no: ++m.no, m: `${x.ad} masaya oturdu.`, ses: 'katildi' });
@@ -374,38 +431,71 @@ const ISTEK = {
     return this.masaGoster(m, ben);
   },
   ayril(_, ben) { this.masadanCik(this.masaZorunlu(ben), ben); },
-  botEkle({ zorluk }, ben) {
-    const m = this.masaZorunlu(ben);
-    if (m.kuranH !== ben) olmaz('Bunu yalnız masayı kuran yapabilir.');
-    if (m.durum === 'oynaniyor') olmaz('Oyun sürerken değiştirilemez.');
+  // Botun gücü rastgeledir ve kimseye söylenmez
+  botEkle(_, ben) {
+    const m = this.kuranMi(ben);
+    if (m.durum === 'oynaniyor') olmaz('Oyun sürerken bot eklenemez.');
+    this.bekleyeDon(m);
     if (m.koltuklar.length >= oyunBul(m.oyun).enCok) olmaz('Masa dolu.');
-    const k = this.botKoy(m, zorluk);
-    m.olaylar.push({ no: ++m.no, m: `Bilgisayar oyuncusu ${k.ad} masaya oturdu.`, ses: 'katildi' });
-    this.masaIlet(m); this.lobiHaber(); this.yaz();
+    this.masaDegisti(m, `Bot ${this.botKoy(m).ad} masaya oturdu.`, 'katildi');
   },
-  kaldir({ k }, ben) {
-    const m = this.masaZorunlu(ben);
-    if (m.kuranH !== ben) olmaz('Bunu yalnız masayı kuran yapabilir.');
-    if (m.durum === 'oynaniyor') olmaz('Oyun sürerken değiştirilemez.');
+  // Masadan atma: k koltuk, ad izleyici. Oyun sürerken atılan oyuncunun yerine bot oturur
+  kaldir({ k, ad }, ben) {
+    const m = this.kuranMi(ben), at = (h) => { m.atilan = [...(m.atilan || []), h]; this.ilet(h, 'cikarildin_masa', 'Masayı kuran seni masadan çıkardı.'); };
+    if (ad !== undefined) {
+      const h = kucuk(ad); if (!(m.izleyen || []).includes(h)) olmaz('Bu oyuncu artık masada değil.');
+      m.izleyen = m.izleyen.filter((q) => q !== h); at(h);
+      return this.masaDegisti(m, `${this.hesaplar[h].ad} masadan çıkarıldı.`, 'ayrildi');
+    }
     const x = m.koltuklar[k];
     if (!x || x.h === ben) olmaz('Bu koltuk boşaltılamaz.');
-    m.koltuklar.splice(k, 1);
-    m.olaylar.push({ no: ++m.no, m: `${x.ad} masadan kalktı.`, ses: 'ayrildi' });
-    if (x.h) this.ilet(x.h, 'cikarildin_masa', 'Masayı kuran seni masadan kaldırdı.');
-    this.masaIlet(m); this.lobiHaber(); this.yaz();
+    if (m.durum === 'oynaniyor') {
+      if (x.bot) olmaz('Oyun sürerken bot çıkarılamaz. Yerine gerçek bir oyuncu geçirebilirsin.');
+      const b = (m.koltuklar[k] = this.botYap(m)); if (!x.ayrildi) at(x.h);
+      return this.masaDegisti(m, `${x.ad} masadan çıkarıldı, yerine Bot ${b.ad} oturdu.`, 'ayrildi');
+    }
+    this.bekleyeDon(m);
+    m.koltuklar = m.koltuklar.filter((q) => q !== x);
+    if (x.h && !x.ayrildi) at(x.h);
+    this.masaDegisti(m, `${x.bot ? 'Bot ' : ''}${x.ad} masadan çıkarıldı.`, 'ayrildi');
   },
-  // doldur: eksik koltuklara bilgisayar oturtup başlatır
-  baslat({ doldur, zorluk } = {}, ben) {
+  // Yer değiştirme: ad verilirse izleyen oyuncu k koltuğundaki botun yerine geçer; k2 verilirse iki koltuk yer değiştirir
+  yerDegis({ k, k2, ad }, ben) {
+    const m = this.kuranMi(ben), x = m.koltuklar[k];
+    if (!x) olmaz('Bu koltuk artık yok.');
+    if (ad !== undefined) {
+      const h = kucuk(ad), y = this.hesaplar[h];
+      if (!(m.izleyen || []).includes(h)) olmaz('Bu oyuncu artık masada değil.');
+      if (!x.bot && !x.ayrildi) olmaz('Bu koltukta gerçek bir oyuncu oturuyor.');
+      const yeni = { ad: y.ad, h, simge: y.simge };
+      if (m.durum === 'bitti') { x.ayrildi = false; this.bekleyeDon(m); }
+      m.koltuklar[m.koltuklar.indexOf(x)] = yeni;
+      m.izleyen = m.izleyen.filter((q) => q !== h);
+      return this.masaDegisti(m, `${y.ad} ${x.bot ? 'Bot ' : ''}${x.ad} yerine oyuna girdi.`, 'katildi');
+    }
+    if (m.durum === 'oynaniyor') olmaz('Oyun sürerken oyuncular yer değiştiremez.');
+    const y = m.koltuklar[k2];
+    if (!y || x === y) olmaz('Bu koltuk artık yok.');
+    this.bekleyeDon(m);
+    const i = m.koltuklar.indexOf(x), j = m.koltuklar.indexOf(y);
+    if (i < 0 || j < 0) olmaz('Bu koltuk artık yok.');
+    [m.koltuklar[i], m.koltuklar[j]] = [y, x];
+    this.masaDegisti(m, `${x.ad} ile ${y.ad} yer değiştirdi.`, 'katildi');
+  },
+  // doldur: eksik koltuklara bot oturtup başlatır
+  baslat({ doldur } = {}, ben) {
     const m = this.masaZorunlu(ben);
     if (m.kuranH !== ben) olmaz('Oyunu yalnız masayı kuran başlatabilir.');
     if (m.turnuva && m.durum === 'bitti' && !m.sonuc.berabere) olmaz('Bu turnuva maçı bitti.');
-    m.geri = [];
     if (m.durum === 'oynaniyor') olmaz('Oyun zaten sürüyor.');
-    m.koltuklar = m.koltuklar.filter((k) => !k.ayrildi);
-    if (doldur) { const o = oyunBul(m.oyun); while (m.koltuklar.length < (o.kisi || o.enAz) || (o.sayilar && !o.sayilar.includes(m.koltuklar.length))) this.botKoy(m, zorluk); }
+    const bitti = m.durum === 'bitti';
+    this.bekleyeDon(m);
+    if (doldur) { const o = oyunBul(m.oyun); while (m.koltuklar.length < (o.kisi || o.enAz) || (o.sayilar && !o.sayilar.includes(m.koltuklar.length))) this.botKoy(m); }
+    // Biten oyundan kalkanlar oldu: masa yeniden oyuncu bekler
+    if (bitti && !this.sayiUygun(m)) return this.masaDegisti(m, 'Yeni oyun için masada yeterli oyuncu yok.', 'ayrildi');
     const e = baslat(m);
     if (e) olmaz(e);
-    m.islendi = false;
+    m.geri = []; m.islendi = false;
     this.lobiHaber();
     this.hamleSonrasi(m);
   },
@@ -494,6 +584,7 @@ const ISTEK = {
     if (!this.hesaplar[h] || !this.cevrimici(h)) olmaz('Bu oyuncu şu anda çevrimiçi değil.');
     if (!this.ulasir(ben, h)) olmaz('Bu oyuncu davet almak istemiyor.');
     this.hizSinir(ben);
+    m.atilan = (m.atilan || []).filter((q) => q !== h);
     this.ilet(h, 'davet', { kimden: this.hesaplar[ben].ad, masa: this.masaOzeti(m) });
   },
   // ---- salon
@@ -544,26 +635,23 @@ const ISTEK = {
     const m = this.masalar[String(id || '').trim()] || olmaz('Bu numarada bir masa yok.');
     if (this.masasi(ben)) olmaz('Zaten bir masadasın. Önce o masadan ayrıl.');
     if (!m.acik || (this.hesaplar[m.kuranH] && this.engelli(ben, m.kuranH))) olmaz('Bu masa izlenemez.');
-    if (m.durum !== 'oynaniyor') olmaz('Bu masada süren bir oyun yok.');
-    if (m.koltuklar.length < 2) olmaz('Tek kişilik oyun izlenemez.');
-    this.izlemeBirak(ben);
-    m.izleyen = [...(m.izleyen || []), ben].slice(-30);
-    this.masaIlet(m);
-    return this.masaGoster(m, ben);
+    if ((m.atilan || []).includes(ben)) olmaz('Bu masa izlenemez.');
+    return this.izleyiciOl(m, ben);
   },
   izleBirak(_, ben) { this.izlemeBirak(ben); },
   siralama({ oyun }) {
     return Object.values(this.hesaplar).map((x) => ({ ad: x.ad, simge: x.simge, puan: oyun ? ((x.istat[oyun] || {}).k || 0) : x.puan, seviye: seviye(x.puan) })).filter((x) => x.puan > 0).sort((a, b) => b.puan - a.puan).slice(0, 50);
   },
 };
-SunucuCekirdegi.prototype.botKoy = function (m, zorluk) {
+SunucuCekirdegi.prototype.botYap = function (m) {
+  const sayi = () => parseInt(this.rasgeleMetin().slice(0, 8), 16);
   const dolu = new Set(m.koltuklar.map((k) => kucuk(k.ad)));
   const bos = BOT_ADLARI.filter((a) => !dolu.has(kucuk(a)));
-  const ad = bos[parseInt(this.rasgeleMetin().slice(0, 8), 16) % bos.length];
-  const k = { ad, bot: true, zorluk: [0, 1, 2].includes(zorluk) ? zorluk : 1, simge: BOT_ADLARI.indexOf(ad) % 12 };
+  const ad = bos[sayi() % bos.length];
+  const k = { ad, bot: true, zorluk: sayi() % 3, simge: BOT_ADLARI.indexOf(ad) % 12 };
   while (m.koltuklar.length < 12 && m.koltuklar.some((x) => x.simge === k.simge)) k.simge = (k.simge + 1) % 12;
-  m.koltuklar.push(k);
   return k;
 };
+SunucuCekirdegi.prototype.botKoy = function (m) { const k = this.botYap(m); m.koltuklar.push(k); return k; };
 export const ISTEKLER = Object.keys(ISTEK);
 export const OYUN_SAYISI = OYUNLAR.length;

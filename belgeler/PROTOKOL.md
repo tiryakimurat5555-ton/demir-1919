@@ -12,8 +12,8 @@ Oyun motorları, hamle denetimi, bilgisayar rakipler ve gizli bilgi süzgeci (`m
 Gidiş `{no, istek, veri}` · yanıt `{no, tamam:true, veri}` ya da `{no, tamam:false, hata}` · bildirim `{tur, veri}`
 
 Giriş istemeyen istekler: `kayit {ad, parola}`, `giris {ad, parola}`, `surdur {belirtec}`.
-Diğerleri: `cikis ben simge parola hesapSil masalar masam masaKur katil ayril botEkle kaldir baslat{doldur,zorluk} ayarDegis{ayar,sure,hiz,acik} masaKaydet kayitlar kayitAc{id} kayitSil{id} hamle sohbet arkadaslar arkadasEkle arkadasSil engelle engelKaldir sikayet davet siralama{oyun} oyuncular oyuncu{ad} salon salonYaz{m} mesajlar mesajYaz{ad,m} mesajOku{ad} mesajSil{ad} kimden{kimden} izle{id} izleBirak kisi{n,zorluk} ipucu geriAl gunluk turnuva turnuvaKur{oyun} turnuvaMac`.
-Bildirimler: `masa` (oyuncuya özel masa görünümü), `profil`, `lobi`, `arkadas`, `davet`, `cikarildin`, `cikarildin_masa`, `baglanti`, `salon` (genel sohbet satırı), `mesaj` (özel mesaj), `arkadasGeldi`.
+Diğerleri: `cikis ben simge parola hesapSil masalar masam masaKur katil ayril botEkle kaldir{k|ad} yerDegis{k,ad|k2} baslat{doldur} ayarDegis{ayar,sure,hiz,acik} masaKaydet kayitlar kayitAc{id} kayitCevap{id,cevap} kayitSil{id} hamle sohbet arkadaslar arkadasEkle arkadasSil engelle engelKaldir sikayet davet siralama{oyun} oyuncular oyuncu{ad} salon salonYaz{m} mesajlar mesajYaz{ad,m} mesajOku{ad} mesajSil{ad} kimden{kimden} izle{id} izleBirak ipucu geriAl gunluk turnuva turnuvaKur{oyun} turnuvaMac`.
+Bildirimler: `masa` (oyuncuya özel masa görünümü), `profil`, `lobi`, `arkadas`, `davet`, `cikarildin`, `cikarildin_masa`, `baglanti`, `salon` (genel sohbet satırı), `mesaj` (özel mesaj), `arkadasGeldi`, `duyuru` (söylenecek metin), `kayitCagri` {id, kimden, oyun}, `kayitCagriKapan` id, `masayaGit` (masa görünümü).
 
 ## İnternet sunucusu (sunucu/worker.js)
 Cloudflare Workers + tek Durable Object. Yerelde denendi (wrangler dev, üç tarayıcı); yayında değil. Kurmak için Cloudflare hesabı, `cd sunucu && wrangler deploy`, sonra adres `ayar.js` SUNUCU_ADRESI (wss://…/baglan).
@@ -26,6 +26,9 @@ Eksikler: belirteçlere son kullanma tarihi, şikâyetler için yönetim ekranı
 ## Kayıtlı masalar ve geri dönme
 - `ipucu` (metin döner) ve `geriAl` yalnız tek insanlı, turnuva olmayan masada; oyunda `ipucuYok` ya da `geriAl` bayrağına bakılır.
 - `gunluk` → {oyun, tamam, seri}; gün Türkiye saatiyle değişir, ilk galibiyet 50 puan. `turnuva` → {oyun, tur, rakipler, durum: suruyor|elendi|sampiyon, turAdi, rakip, kupa} ya da null; maç sürerken ayrılan elenir, berabere yinelenir, kaydedilmez.
-- `masaKaydet` yalnız kurana açıktır, hesap başına en çok 20 kayıt. Oyun sürüyorsa masa kapanır, diğerlerine `cikarildin_masa` gider; `kayitAc` oyunu aynen sürdürür ve kaydı siler. Bekleyen masanın kaydı hazır düzen olarak kalır.
+- `masaKaydet` yalnız kurana ve süren oyuna açıktır, hesap başına en çok 20 kayıt. Masa kapanır, diğerlerine `cikarildin_masa` gider. Kayıt kuranın hesabında durur, oyundaki gerçek oyuncuların hepsi `kayitlar`da görür (`ortak`: öteki gerçek oyuncular).
+- `kayitAc`: ortak yoksa masayı açar. Varsa ötekiler çevrimiçi ve boşta (masada değil, izlemiyor) olmalı; onlara `kayitCagri` gider, isteyene {cagri, sorulan} döner. `kayitCevap` katil → herkes katılınca `masayaGit`; simdiDegil → isteyene `duyuru`; ayril → kayıt silinir, `duyuru`. 60 saniyede cevap gelmezse düşer.
+- Masa yönetimi (yalnız kuran): `botEkle` (güç rastgele, görünüme hiç yazılmaz), `kaldir` (oyun sürerken yerine bot oturur, atılan davet edilmeden dönemez), `yerDegis` (izleyen bir botun yerine geçer; oyun sürmüyorsa iki koltuk yer değiştirir), `ayarDegis{acik}` (gizli masa listede çıkmaz, izlenmez; numarayla girilir).
+- `katil`: yer yoksa ya da oyun sürüyorsa oyuncu izleyici olur (dönen görünümde `izleyici: true`).
 - `kayitlar` özet döner, el ve deste içermez.
 - Yarım oyunda koltuğu `ayrildi` olan oyuncu masayı `masalar` listesinde `yerin: true` ile görür ve `katil` ile yerine döner; o arada yerine bilgisayar oynar.

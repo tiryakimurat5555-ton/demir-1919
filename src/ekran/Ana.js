@@ -22,12 +22,12 @@ export default function Ana({ masa, git, istek, tik, hataSoyle, bildir }) {
   const ref = useRef(null);
   const [say, setSay] = useState({ kurulu: 0, kayitli: 0, kisi: 0, yeni: 0, gun: null });
   useEffect(() => { odakla(ref); }, []);
-  useEffect(() => { Promise.all([istek('masalar'), istek('kayitlar'), istek('oyuncular'), istek('mesajlar'), istek('gunluk')]).then(([a, b, c, d, e]) => setSay({ gun: e.tamam ? e.veri : null, kisi: c.tamam ? c.veri.length : 0, yeni: d.tamam ? d.veri.reduce((t, x) => t + x.yeni, 0) : 0, kurulu: a.tamam ? a.veri.filter((m) => !masa || m.id !== masa.id).length : 0, kayitli: b.tamam ? b.veri.length : 0 })); }, [tik, masa && masa.id]);
+  useEffect(() => { Promise.all([istek('masalar'), istek('kayitlar'), istek('oyuncular'), istek('mesajlar'), istek('gunluk')]).then(([a, b, c, d, e]) => setSay({ gun: e.tamam ? e.veri : null, kisi: c.tamam ? c.veri.length : 0, yeni: d.tamam ? d.veri.reduce((t, x) => t + x.yeni, 0) : 0, kurulu: a.tamam ? a.veri.filter((m) => !masa || m.id !== masa.id).length + (masa && !masa.izleyici ? 1 : 0) : 0, kayitli: b.tamam ? b.veri.length : 0 })); }, [tik, masa && masa.id]);
   // Rotorda son oynanan oyunlar: ana ekrandan çıkmadan masa kurulur
-  const hizliKur = masa ? null : a.sonOyunlar.filter(oyunBul).map((id) => ({ e: `${oyunBul(id).ad} masası kur`, bas: async () => { const y = await istek('masaKur', masaIstegi(a, oyunBul(id), cevrimici)); if (!y.tamam) return hataSoyle(y.hata); git('masa'); } }));
+  const hizliKur = masa ? null : a.sonOyunlar.filter(oyunBul).map((id) => ({ e: `${oyunBul(id).ad} masası kur`, bas: async () => { const y = await istek('masaKur', masaIstegi(a, oyunBul(id))); if (!y.tamam) return hataSoyle(y.hata); git('masa'); } }));
   const gunBas = async () => {
     if (masa && !masa.izleyici) return hataSoyle(`Önce ${oyunBul(masa.oyun).ad} masanı bitir, kaydet ya da ondan ayrıl.`);
-    const y = await istek('masaKur', masaIstegi(a, oyunBul(say.gun.oyun), cevrimici)); if (!y.tamam) return hataSoyle(y.hata); git('masa');
+    const y = await istek('masaKur', masaIstegi(a, oyunBul(say.gun.oyun))); if (!y.tamam) return hataSoyle(y.hata); git('masa');
   };
   const kaydet = async () => { const y = await istek('masaKaydet'); if (!y.tamam) return hataSoyle(y.hata); bildir('Masa kaydedildi'); };
   // Ana ekran tek sütun listedir: her satır bir iş; sayı yalnız varsa yazılır
@@ -39,7 +39,7 @@ export default function Ana({ masa, git, istek, tik, hataSoyle, bildir }) {
         <Yazi ref={ref} boy="dev" agirlik="agir" baslik stil={{ flex: 1 }}>Masabaşı</Yazi>
       </View>
       <View>
-        {masa ? <Satir e={`${oyunBul(masa.oyun).ad} ${masa.izleyici ? 'izlemeye' : 'masana'} dön`} deger={durumAdi(masa.durum)} simge={<OyunSimge o={oyunBul(masa.oyun)} boy={34} />} bas={() => git('masa')} eylemler={masa.kurucu && masa.durum !== 'bitti' ? [{ e: masa.durum === 'oynaniyor' ? 'Kaydet ve kapat' : 'Masayı kaydet', bas: kaydet }] : null} /> : null}
+        {masa ? <Satir e={`${oyunBul(masa.oyun).ad} ${masa.izleyici ? 'izlemeye' : 'masana'} dön`} deger={durumAdi(masa.durum)} simge={<OyunSimge o={oyunBul(masa.oyun)} boy={34} />} bas={() => git('masa')} eylemler={masa.kurucu && !masa.turnuva && masa.durum === 'oynaniyor' ? [{ e: 'Masayı kaydet', bas: kaydet }] : null} /> : null}
         {satir('yeni', 'Yeni masa kur', () => git('yeniMasa'), { on: true, eylemler: hizliKur })}
         {say.gun && oyunBul(say.gun.oyun) ? satir('gun', `Günün oyunu: ${oyunBul(say.gun.oyun).ad}`, gunBas, { ek: (say.gun.tamam ? 'bugün kazandın' : 'kazanırsan 50 puan') + (say.gun.seri > 1 ? `, ${say.gun.seri} gün üst üste` : '') }) : null}
         {satir('kurulu', 'Kurulu masalar', () => git('kurulu'), { yan: true, ek: say.kurulu ? `${say.kurulu} masa` : null })}
@@ -66,11 +66,11 @@ export function Kategori({ ad, turnuva, geri, git, istek, masa, hataSoyle, bildi
   const kur = async (id, basla) => {
     if (mesgul.current) return;
     mesgul.current = true;
-    const y = await istek('masaKur', masaIstegi(a, oyunBul(id), cevrimici));
+    const y = await istek('masaKur', masaIstegi(a, oyunBul(id)));
     mesgul.current = false;
     if (!y.tamam) return hataSoyle(y.hata);
     if (basla) {
-      const z = await istek('baslat', { doldur: true, zorluk: a.zorluk });
+      const z = await istek('baslat', { doldur: true });
       if (!z.tamam) hataSoyle(z.hata); else ayarYaz({ sonOyunlar: [id, ...a.sonOyunlar.filter((x) => x !== id)].slice(0, 6) });
     }
     git('masa');
@@ -87,7 +87,7 @@ export function Kategori({ ad, turnuva, geri, git, istek, masa, hataSoyle, bildi
   const once = async (i, m) => { const y = await istek(i); if (!y.tamam) return hataSoyle(y.hata); if (m) bildir(m); const o = soru; setSoru(null); kur(o.id); };
   return (
     <Sayfa ad={ad} geri={geri}>
-      <OyunListesi oyunlar={oyunlar} sec={sec} eylemler={(o) => [!turnuva && { e: 'Bilgisayarla hemen oyna', bas: () => (masa && !masa.izleyici ? setSoru(o) : kur(o.id, true)) }, { e: 'Kurallarını oku', bas: () => setKural(o) }]} />
+      <OyunListesi oyunlar={oyunlar} sec={sec} eylemler={(o) => [!turnuva && { e: 'Botla hemen oyna', bas: () => (masa && !masa.izleyici ? setSoru(o) : kur(o.id, true)) }, { e: 'Kurallarını oku', bas: () => setKural(o) }]} />
       <Panel acik={!!kural} ad={kural ? `${kural.ad} kuralları` : ''} kapat={() => setKural(null)} kapatAd="Kapat">{kural ? <Kurallar o={kural} /> : null}</Panel>
       <Panel acik={!!acikMasa} ad={acikMasa ? `Oyuncu bekleyen ${acikMasa.o.ad} masası var` : ''} kapat={() => setAcikMasa(null)}>
         {acikMasa ? acikMasa.l.slice(0, 5).map((m, i) => <Tas key={m.id} tur={i ? 'koyu' : 'ana'} e={`${m.kuran} masasına otur, ${m.dolu} / ${m.enCok} kişi`} bas={() => otur(m.id)} />) : null}
@@ -110,12 +110,12 @@ export function Kurulu({ geri, git, istek, masa, tik, hataSoyle }) {
   useEffect(() => { istek('masalar').then((y) => y.tamam && setL(y.veri)); }, [tik, masa && masa.id]);
   const katil = async (id) => { const y = await istek('katil', { id }); if (!y.tamam) return hataSoyle(y.hata); setPanel(false); git('masa'); };
   const izle = async (id) => { const y = await istek('izle', { id }); if (!y.tamam) return hataSoyle(y.hata); git('masa'); };
-  const suren = (m) => m.durum === 'oynaniyor' && !m.yerin;
+  const suren = (m) => m.durum === 'oynaniyor' && !m.yerin, izlenir = (m) => suren(m) || (!m.yerin && m.dolu >= m.enCok);
   const diger = l.filter((m) => !masa || m.id !== masa.id).sort((x, y) => suren(x) - suren(y));
   return (
     <Sayfa ad="Kurulu masalar" geri={geri} alt={cevrimici ? <Tas e="Masa numarasıyla otur" bas={() => setPanel(true)} /> : null}>
-      {masa ? <Satir simge={<OyunSimge o={oyunBul(masa.oyun)} boy={42} />} e={`${oyunBul(masa.oyun).ad}, ${masa.izleyici ? 'izliyorsun' : 'senin masan'}`} deger={durumAdi(masa.durum)} bas={() => git('masa')} /> : null}
-      {diger.map((m, i) => <Satir key={m.id} simge={<OyunSimge o={oyunBul(m.oyun)} boy={42} />} e={oyunBul(m.oyun).ad} deger={m.yerin ? `Yerin duruyor, ${durumAdi(m.durum)}. Masada ${m.adlar.join(', ')}` : suren(m) ? `İzle, oyun sürüyor. Masada ${m.adlar.join(', ')}` : `${m.kuran} kurdu, ${m.dolu} / ${m.enCok} kişi`} son={i === diger.length - 1} bas={() => (suren(m) ? izle(m.id) : katil(m.id))} />)}
+      {masa ? <Satir simge={<OyunSimge o={oyunBul(masa.oyun)} boy={42} />} e={`${oyunBul(masa.oyun).ad}, ${masa.izleyici ? 'izliyorsun' : 'senin masan'}`} deger={`${masa.acik ? '' : 'Gizli, '}${durumAdi(masa.durum)}, ${masa.koltuklar.length} / ${oyunBul(masa.oyun).enCok} kişi`} bas={() => git('masa')} /> : null}
+      {diger.map((m, i) => <Satir key={m.id} simge={<OyunSimge o={oyunBul(m.oyun)} boy={42} />} e={oyunBul(m.oyun).ad} deger={m.yerin ? `Yerin duruyor, ${durumAdi(m.durum)}. Masada ${m.adlar.join(', ')}` : izlenir(m) ? `İzle, ${suren(m) ? 'oyun sürüyor' : 'masa dolu'}. Masada ${m.adlar.join(', ')}` : `${m.kuran} kurdu, ${m.dolu} / ${m.enCok} kişi`} son={i === diger.length - 1} bas={() => (izlenir(m) ? izle(m.id) : katil(m.id))} />)}
       {!diger.length ? <BosEkran simge={<Svg width="64" height="64" viewBox="0 0 24 24">{IKON.kurulu(r.kenar)}</Svg>} metin={cevrimici ? 'Başka kurulu masa yok. Yeni masa kurarsan başkaları burada görüp katılabilir.' : 'Başka kurulu masa yok. Uygulama internet sunucusuna bağlanınca diğer oyuncuların masaları burada görünecek.'}>{masa ? null : <Tas tur="ana" e="Yeni masa kur" bas={() => git('yeniMasa')} />}</BosEkran> : null}
       <Panel acik={panel} ad="Masa numarası" kapat={() => setPanel(false)}>
         <Girdi ad="Numara" value={no} onChangeText={setNo} keyboardType="number-pad" maxLength={4} />
@@ -127,21 +127,24 @@ export function Kurulu({ geri, git, istek, masa, tik, hataSoyle }) {
 
 const AY = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
 const tarih = (an) => { const d = new Date(an), i = (x) => String(x).padStart(2, '0'); return `${d.getDate()} ${AY[d.getMonth()]} ${i(d.getHours())}.${i(d.getMinutes())}`; };
-export function Kayitli({ geri, git, istek, masa, hataSoyle, bildir }) {
+// Dokununca oyun kaldığı yerden sürer. Kayıtta başka gerçek oyuncu varsa önce ona sorulur (kayitCagri)
+export function Kayitli({ geri, git, istek, masa, tik, hataSoyle, bildir }) {
   const { r } = useTema();
   const [l, setL] = useState(null);
-  const [sec, setSec] = useState(null);
+  const [sil, setSil] = useState(null); // 'liste' ya da silinecek kayıt
   const yukle = () => istek('kayitlar').then((y) => y.tamam && setL(y.veri));
-  useEffect(() => { yukle(); }, []);
-  const sil = async (k) => { const y = await istek('kayitSil', { id: k.id }); setSec(null); if (!y.tamam) return hataSoyle(y.hata); bildir('Kayıt silindi'); yukle(); };
-  const ac = async (k) => { const y = await istek('kayitAc', { id: k.id }); setSec(null); if (!y.tamam) return hataSoyle(y.hata); git('masa'); };
+  useEffect(() => { yukle(); }, [tik]);
+  const silAd = (k) => (k.ortak.length ? 'Kayıtlı oyundan ayrıl' : 'Kaydı sil');
+  const kaldir = async (k) => { const y = await istek('kayitSil', { id: k.id }); setSil(null); if (!y.tamam) return hataSoyle(y.hata); bildir(k.ortak.length ? 'Kayıtlı oyundan ayrıldın, kayıt silindi' : 'Kayıt silindi'); yukle(); };
+  const ac = async (k) => { const y = await istek('kayitAc', { id: k.id }); if (!y.tamam) return hataSoyle(y.hata); if (y.veri.cagri) return bildir(`${y.veri.sorulan.join(' ve ')} oyuncusuna soruldu. Katılınca masa açılacak.`); git('masa'); };
+  const alt = (k) => `${k.adlar.length ? k.adlar.join(', ') + ' ile, ' : ''}${tarih(k.an)}`;
   return (
-    <Sayfa ad="Kayıtlı masalar" geri={geri}>
-      {(l || []).map((k, i) => <Satir key={k.id} simge={<OyunSimge o={oyunBul(k.oyun)} boy={42} />} e={oyunBul(k.oyun).ad} deger={`${k.durum === 'oynaniyor' ? 'Yarım oyun' : 'Hazır masa'}, ${k.adlar.length ? k.adlar.join(', ') + ' ile, ' : ''}${tarih(k.an)}`} son={i === l.length - 1} bas={() => setSec(k)} eylemler={[{ e: k.durum === 'oynaniyor' ? 'Oyuna devam et' : 'Masayı aç', bas: () => ac(k) }, { e: 'Kaydı sil', bas: () => sil(k) }]} />)}
-      {l && !l.length ? <BosEkran simge={<Svg width="64" height="64" viewBox="0 0 24 24">{IKON.kayitli(r.kenar)}</Svg>} metin="Kayıtlı masan yok. Bir masadayken Menü ya da Seçenekler içinden kaydedebilirsin; yarım kalan oyun kaldığı yerden sürer.">{masa ? null : <Tas tur="ana" e="Yeni masa kur" bas={() => git('yeniMasa')} />}</BosEkran> : null}
-      <Panel acik={!!sec} ad={sec ? oyunBul(sec.oyun).ad : ''} metin={sec ? (masa ? 'Açmak için önce şimdiki masandan ayrılman gerekir.' : sec.durum === 'oynaniyor' ? 'Oyun kaldığı yerden sürecek.' : 'Masa aynı seçeneklerle kurulacak.') : ''} kapat={() => setSec(null)}>
-        <Tas tur="ana" e={sec && sec.durum === 'oynaniyor' ? 'Oyuna devam et' : 'Masayı aç'} pasif={!!masa} bas={() => ac(sec)} />
-        <Tas tehlike e="Kaydı sil" bas={() => sil(sec)} />
+    <Sayfa ad="Kayıtlı masalar" geri={geri} alt={l && l.length ? <Tas e="Kayıt sil" bas={() => setSil('liste')} /> : null}>
+      {(l || []).map((k, i) => <Satir key={k.id} simge={<OyunSimge o={oyunBul(k.oyun)} boy={42} />} e={oyunBul(k.oyun).ad} deger={alt(k)} son={i === l.length - 1} bas={() => ac(k)} eylemler={[{ e: silAd(k), bas: () => setSil(k) }]} />)}
+      {l && !l.length ? <BosEkran simge={<Svg width="64" height="64" viewBox="0 0 24 24">{IKON.kayitli(r.kenar)}</Svg>} metin="Kayıtlı masan yok. Oyun sürerken Menü'den masayı kaydedebilirsin; oyun kaldığı yerden sürer.">{masa ? null : <Tas tur="ana" e="Yeni masa kur" bas={() => git('yeniMasa')} />}</BosEkran> : null}
+      <Panel acik={sil === 'liste'} ad="Hangi kayıt silinsin?" kapat={() => setSil(null)}><View>{(l || []).map((k) => <Satir key={k.id} tehlike e={oyunBul(k.oyun).ad} deger={alt(k)} bas={() => setSil(k)} />)}</View></Panel>
+      <Panel acik={!!sil && sil !== 'liste'} ad={sil && sil.id ? `${oyunBul(sil.oyun).ad} kaydı silinsin mi?` : ''} metin={sil && sil.id && sil.ortak.length ? `Kayıt ${sil.ortak.join(' ve ')} için de silinir, ona haber gider.` : undefined} kapat={() => setSil(null)}>
+        <Tas tehlike e={sil && sil.id ? silAd(sil) : ''} bas={() => kaldir(sil)} />
       </Panel>
     </Sayfa>
   );

@@ -154,11 +154,12 @@ export const Girdi = React.forwardRef(function Girdi({ ad, hata, parola, gosters
 
 // Expo Go sağ üste kendi yuvarlak düğmesini koyar; sağdaki düğmemiz altında kalmasın. Kurulan uygulamada bu boşluk yoktur
 const EXPO_GO = Platform.OS === 'ios' && isRunningInExpoGo();
-export function UstSerit({ ad, geri, geriAd = 'Geri', sag, baslikRef, kucuk }) {
+export function UstSerit({ sol, ad, geri, geriAd = 'Geri', sag, baslikRef, kucuk }) {
   const { r } = useTema();
   return (
     <View style={{ flexDirection: 'row', alignItems: 'center', minHeight: 60, paddingHorizontal: ARA.l, gap: ARA.m }}>
-      {geri ? (
+      {sol}
+      {geri && !sol ? (
         <Pressable accessibilityRole="button" accessibilityLabel={geriAd} onPress={() => { cal('dugme'); geri(); }} style={{ width: 48, height: 48, borderRadius: 10, backgroundColor: r.ortu, alignItems: 'center', justifyContent: 'center' }}>
           <View {...GIZLI} style={{ width: 13, height: 13, borderLeftWidth: 4, borderBottomWidth: 4, borderColor: r.fildisi, transform: [{ rotate: '45deg' }], marginLeft: 5 }} />
         </Pressable>
@@ -171,7 +172,7 @@ export function UstSerit({ ad, geri, geriAd = 'Geri', sag, baslikRef, kucuk }) {
 }
 
 // Ekran iskeleti: üst şerit, kayan içerik, alttaki eylemler
-export function Sayfa({ ad, geri, geriAd, sag, alt, children, kay = true, odaksiz }) {
+export function Sayfa({ sol, ad, geri, geriAd, sag, alt, children, kay = true, odaksiz }) {
   const { r } = useTema();
   const kenar = useSafeAreaInsets();
   const ref = useRef(null);
@@ -179,7 +180,7 @@ export function Sayfa({ ad, geri, geriAd, sag, alt, children, kay = true, odaksi
   const ic = kay ? <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={{ paddingHorizontal: ARA.l, paddingBottom: ARA.xl }}>{children}</ScrollView> : children;
   return (
     <View onAccessibilityEscape={geri} style={{ flex: 1, backgroundColor: r.zemin, paddingTop: kenar.top }}>
-      <UstSerit ad={ad} geri={geri} geriAd={geriAd} sag={sag} baslikRef={ref} />
+      <UstSerit sol={sol} ad={ad} geri={geri} geriAd={geriAd} sag={sag} baslikRef={ref} />
       <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={{ flex: 1 }}>
         <View style={{ flex: 1 }}>{ic}</View>
         {alt ? <View style={{ padding: ARA.l, paddingBottom: Math.max(kenar.bottom, ARA.l), gap: ARA.s, borderTopWidth: 1, borderTopColor: r.kenar }}>{alt}</View> : null}
