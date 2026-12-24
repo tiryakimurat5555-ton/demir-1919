@@ -98,6 +98,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - src/cekirdek, src/oyunlar ya da sunucu/ değişince SUNUCU DA YÜKLENMELİ, uygulama güncellemesinden ÖNCE; eski uygulama sürümü yeni sunucuyla çalışır kalmalı (istek adlarını silme).
 - Her yükleme bağlantıları birkaç saniye koparır, masalar kalır. Oyuncu verisi canlıdır: alan silen ya da yeniden adlandıran değişiklikte eski kayıtları taşı.
 - Canlı sınama hesapları `sinama_a/b/c` + 3-5 harf; yarım kalanlar sunucu açılışında silinir. Tarayıcıda yerel kip: window.__sunucu='yerel'; wrangler dev: 'ws://localhost:8787/baglan'.
+- Mail gönderimi KAPALI. Murat (24 Aralık): galaktikimparatorluk.com üzerinden açılmayacak; bu oyunun kendi alan adı alınınca onun üzerinden açılacak. O zamana kadar "Parolamı unuttum" maili gitmez.
 
 ## Yayın
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,
