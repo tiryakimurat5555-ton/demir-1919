@@ -13,7 +13,7 @@ export class UzakSunucu {
       this.deneme = 0; this.sonSes = Date.now();
       // Yoklama: sessizce kopan bağlantıyı iki taraf da yarım dakikada fark etsin
       clearInterval(this.nabiz);
-      this.nabiz = setInterval(() => { if (Date.now() - this.sonSes > 35000) return ws.close(); try { ws.send('ping'); } catch (e) {} }, 10000);
+      this.nabiz = setInterval(() => { if (Date.now() - this.sonSes > 35000) return ws.kes(); try { ws.send('ping'); } catch (e) {} }, 10000);
       this.haber('baglanti', true);
       // Kopup yeniden bağlanınca oturumu kendiliğinden sürdür
       const b = this.surdur && (await this.surdur());
@@ -22,13 +22,18 @@ export class UzakSunucu {
       k.forEach((f) => f());
     };
     ws.onmessage = (e) => {
+      if (bitti) return;
       this.sonSes = Date.now();
       if (e.data === 'pong') return;
       let v; try { v = JSON.parse(e.data); } catch (h) { return; }
       if (v.no && this.bekleyen[v.no]) { this.bekleyen[v.no](v); delete this.bekleyen[v.no]; } else if (v.tur) this.haber(v.tur, v.veri);
     };
+    // Kapanış cevabı gecikebilir; bir kez çalışır, kendimiz kapatınca beklenmez (ws.kes)
+    let bitti = false;
+    ws.kes = () => { ws.onclose(); try { ws.close(); } catch (e) {} };
     ws.onclose = () => {
-      if (this.ws !== ws) return;
+      if (bitti) return;
+      bitti = true;
       clearInterval(this.nabiz);
       Object.values(this.bekleyen).forEach((f) => f({ tamam: false, ag: true, hata: 'Bağlantı koptu, yeniden bağlanılıyor.' }));
       this.bekleyen = {};
@@ -55,7 +60,7 @@ export class UzakSunucu {
     });
   }
   // Uygulama öne gelince: arka planda kopmuş bağlantı beklenmeden yenilenir
-  uyan() { if (this.ws.readyState === 1 && Date.now() - this.sonSes > 15000) this.ws.close(); }
+  uyan() { if (this.ws.readyState === 1 && Date.now() - this.sonSes > 15000) this.ws.kes(); }
   dinle(f) { this.dinleyen.add(f); return () => this.dinleyen.delete(f); }
   haber(tur, veri) { this.dinleyen.forEach((f) => f(tur, veri)); }
 }
