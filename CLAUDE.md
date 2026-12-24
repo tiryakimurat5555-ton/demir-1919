@@ -84,6 +84,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - 9.1 (24 Aralık, Murat: "Sol üst derken yanlış söylemişim. Oyunla alakalı seçenekler sağ üstteki seçenekler düğmesinde olacak. Sol üste menü düğmesine başka şeyler ekleyeceğiz. Uygulamanın kendi seçenekleri yani"):
   sağ üst Seçenekler = oyun ve masa (MasaSecenekleri), sol üst Menü = uygulama (UygulamaMenusu: Ana ekrana dön, Oyun salonu, Ayarlar). Menü'ye başka ne geleceğini Murat söyleyecek.
 - 9.2 (24 Aralık, Murat): Seçenekler düğmesinin rotoru; masadayken ana ekrana dönmek yok ("Masadan ayrıl diyip ayrılacak"); iki kişilik masada yer değiştirme yok; Menü geri düğmesi olmayan her sayfada ("her şekilde ulaşılması gereken seçenekler koyacağız").
+- 9.3 (24 Aralık, Murat): kopan oyuncu kuralları: bekleyen masa 10 dakikada kapanır, oyunda 45 saniyede yerine bot geçer, dönünce bot gider (PROTOKOL.md "Bağlantısı kopan oyuncu"). Herkes koparsa oyunun bekleyip kayda taşınması benim ekim.
 
 ## Yayın
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,

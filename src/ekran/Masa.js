@@ -200,7 +200,7 @@ function Bekleme({ masa, istek, git, ana, hataSoyle, bildir }) {
         <View accessible style={{ flex: 1 }}><Yazi agirlik="agir">{`${masa.acik ? 'Açık masa' : 'Gizli masa'}, numarası ${masa.id}`}</Yazi><Yazi>{ayarMetni(o, masa.ayar, n) || o.ozet}</Yazi></View>
       </View>
       <Bolum ad={`Oturanlar, ${n} / ${o.enCok}`} stil={{ marginTop: ARA.l }}>
-        {masa.koltuklar.map((k, i) => <Satir key={i} simge={<KisiSimge n={k.simge} boy={38} />} e={k.ad} yan deger={i === masa.ben ? 'Sen' : k.bot ? 'Bot' : 'Oyuncu'} son={i === n - 1} eylemler={i === masa.ben ? null : [masa.kurucu && { e: 'Masadan at', bas: () => yap('kaldir', { k: i }) }, !k.bot && { e: 'Arkadaş ekle', bas: async () => { if (await yap('arkadasEkle', { ad: k.ad })) bildir(`${k.ad} arkadaş listene eklendi`); } }]} />)}
+        {masa.koltuklar.map((k, i) => <Satir key={i} simge={<KisiSimge n={k.simge} boy={38} />} e={k.ad} yan deger={i === masa.ben ? 'Sen' : k.bot ? 'Bot' : k.kopuk ? 'Bağlantısı koptu' : 'Oyuncu'} son={i === n - 1} eylemler={i === masa.ben ? null : [masa.kurucu && { e: 'Masadan at', bas: () => yap('kaldir', { k: i }) }, !k.bot && { e: 'Arkadaş ekle', bas: async () => { if (await yap('arkadasEkle', { ad: k.ad })) bildir(`${k.ad} arkadaş listene eklendi`); } }]} />)}
       </Bolum>
       {masa.izleyen && masa.izleyen.length ? <Yazi renk={r.soluk} stil={{ marginTop: ARA.m }}>{`İzleyen: ${masa.izleyen.join(', ')}`}</Yazi> : null}
       <MasaSecenekleri {...{ masa, istek, ana, hataSoyle, bildir, panel, setPanel }} kapatAd="Masaya dön" />

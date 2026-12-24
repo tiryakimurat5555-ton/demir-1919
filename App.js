@@ -69,6 +69,8 @@ function Uygulama() {
       else if (tur === 'masayaGit') { setCagri(null); setMasa(veri); git('masa'); }
       else if (tur === 'davet') { cal('mesaj'); setDavet(veri); } else if (tur === 'cikarildin') cikildi(veri);
       else if (tur === 'cikarildin_masa') { setMasa(null); ana(); bildir(veri); } else if (tur === 'baglanti') { if (veri) masaCek(); else bildir('Bağlantı koptu, yeniden bağlanılıyor'); }
+      // Biz yokken masa kapandıysa masa ekranında kalınmaz
+      else if (tur === 'surdu') istek('masam').then((y) => { if (!y.tamam) return; setMasa(y.veri); if (!y.veri && yer.current.e === 'masa') { ana(); bildir('Uzun süre bağlanamadığın için masan kapandı'); } });
     });
     (async () => {
       await ayarYukle();

@@ -36,6 +36,8 @@ export class Salon extends DurableObject {
     for (let i = 0; i < degisen.length; i += PARCA) await this.ctx.storage.put(Object.fromEntries(degisen.slice(i, i + PARCA)));
     for (let i = 0; i < silinen.length; i += PARCA) await this.ctx.storage.delete(silinen.slice(i, i + PARCA));
   }
+  // 35 saniyedir sesi çıkmayan bağlantı kopmuş sayılır (uygulama 10 saniyede bir ping yollar)
+  yokla() { const an = Date.now(); for (const [o, ws] of this.bag) if (an - ws.sonSes > 35000) { try { ws.close(1001, 'sessiz'); } catch (e) {} this.kapat(o); } if (!this.bag.size) { clearInterval(this.nabiz); this.nabiz = null; } }
   kapat(o) { if (this.bag.delete(o)) this.c.koptu(o); }
   // Parola isteyen istekler: bir adresten dakikada en çok 10
   cokMu(ip) { const an = Date.now(), l = (this.deneme.get(ip) || []).filter((x) => an - x < 60000); l.push(an); this.deneme.set(ip, l); if (this.deneme.size > 5000) this.deneme.clear(); return l.length > 10; }
@@ -43,9 +45,12 @@ export class Salon extends DurableObject {
     if (req.headers.get('Upgrade') !== 'websocket') return new Response('Masabaşı sunucusu çalışıyor.', { headers: { 'content-type': 'text/plain; charset=utf-8' } });
     const [ist, ws] = Object.values(new WebSocketPair());
     const o = String(++this.sayac), ip = req.headers.get('CF-Connecting-IP') || '-';
-    ws.accept(); this.bag.set(o, ws);
+    ws.accept(); ws.sonSes = Date.now(); this.bag.set(o, ws);
+    if (!this.nabiz) this.nabiz = setInterval(() => this.yokla(), 10000);
     let pencere = 0, sayi = 0;
     ws.addEventListener('message', async (e) => {
+      ws.sonSes = Date.now();
+      if (e.data === 'ping') return ws.send('pong');
       if (typeof e.data !== 'string' || e.data.length > 8000) return;
       const s = Math.floor(Date.now() / 1000); if (s !== pencere) { pencere = s; sayi = 0; } if (++sayi > 40) return;
       let v; try { v = JSON.parse(e.data); } catch (h) { return; }

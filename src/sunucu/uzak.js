@@ -9,19 +9,26 @@ export class UzakSunucu {
   baglan() {
     const ws = (this.ws = new WebSocket(this.adres));
     ws.onopen = async () => {
-      this.deneme = 0;
+      this.deneme = 0; this.sonSes = Date.now();
+      // Yoklama: sessizce kopan bağlantıyı iki taraf da yarım dakikada fark etsin
+      clearInterval(this.nabiz);
+      this.nabiz = setInterval(() => { if (Date.now() - this.sonSes > 35000) return ws.close(); try { ws.send('ping'); } catch (e) {} }, 10000);
       this.haber('baglanti', true);
       // Kopup yeniden bağlanınca oturumu kendiliğinden sürdür
       const b = this.surdur && (await this.surdur());
-      if (b) await this.gonder('surdur', { belirtec: b });
+      if (b && (await this.gonder('surdur', { belirtec: b })).tamam) this.haber('surdu', null);
       const k = this.kuyruk; this.kuyruk = [];
       k.forEach((f) => f());
     };
     ws.onmessage = (e) => {
+      this.sonSes = Date.now();
+      if (e.data === 'pong') return;
       let v; try { v = JSON.parse(e.data); } catch (h) { return; }
       if (v.no && this.bekleyen[v.no]) { this.bekleyen[v.no](v); delete this.bekleyen[v.no]; } else if (v.tur) this.haber(v.tur, v.veri);
     };
     ws.onclose = () => {
+      if (this.ws !== ws) return;
+      clearInterval(this.nabiz);
       Object.values(this.bekleyen).forEach((f) => f({ tamam: false, hata: 'Bağlantı koptu, yeniden bağlanılıyor.' }));
       this.bekleyen = {};
       this.haber('baglanti', false);

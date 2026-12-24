@@ -17,7 +17,7 @@ Bildirimler: `masa` (oyuncuya özel masa görünümü), `profil`, `lobi`, `arkad
 
 ## İnternet sunucusu (sunucu/worker.js)
 Cloudflare Workers + tek Durable Object. Yerelde denendi (wrangler dev, üç tarayıcı); yayında değil. Kurmak için Cloudflare hesabı, `cd sunucu && wrangler deploy`, sonra adres `ayar.js` SUNUCU_ADRESI (wss://…/baglan).
-Hazır olanlar: PBKDF2 parola özeti, giriş denemesi sınırı (dakikada 10), sohbet sınırı (10 saniyede 6), kopan oyuncunun yerine 45 saniye sonra bilgisayar.
+Hazır olanlar: PBKDF2 parola özeti, giriş denemesi sınırı (dakikada 10), sohbet sınırı (10 saniyede 6), kopan oyuncu (aşağıda).
 Eksikler: belirteçlere son kullanma tarihi, şikâyetler için yönetim ekranı, telefon bildirimi, turnuva, sesli sohbet.
 
 ## İzleyici
@@ -32,3 +32,10 @@ Eksikler: belirteçlere son kullanma tarihi, şikâyetler için yönetim ekranı
 - `katil`: yer yoksa ya da oyun sürüyorsa oyuncu izleyici olur (dönen görünümde `izleyici: true`).
 - `kayitlar` özet döner, el ve deste içermez.
 - Yarım oyunda koltuğu `ayrildi` olan oyuncu masayı `masalar` listesinde `yerin: true` ile görür ve `katil` ile yerine döner; o arada yerine bilgisayar oynar.
+
+## Bağlantısı kopan oyuncu (`kopanlar`)
+- Masa bağlı oyuncusu kalmayınca listeden hemen kalkar.
+- Oyun beklerken ya da bitince: 10 dakika dönmeyen masadan kalkar, boş kalan masa silinir, kuran gittiyse masa bağlı oyuncuya geçer.
+- Oyun sürerken, masada bağlı başka oyuncu varsa: 45 saniye sonra yerine bot oynar (`vekil`), dönünce yerini geri alır. Kimse bağlı değilse oyun bekler, 10 dakika sonra kayıtlı masalara taşınır; dönünce `duyuru` gider. Turnuva maçı bekler.
+- Kopma anı koltukta (`kopAn`) saklanır, sunucu yeniden başlasa da süre işler. Telefon içi sunucuda (kopmaBekle 0) bunların hiçbiri yoktur.
+- Yoklama: uygulama 10 saniyede bir `ping` yollar, sunucu `pong` döner; 35 saniye ses çıkmazsa bağlantı kopmuş sayılır, 45 saniye bundan sonra işler. Yeniden bağlanınca uygulama içi `surdu` bildirimi masayı tazeler.

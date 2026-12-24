@@ -45,8 +45,8 @@ test('izleme, yarım bırakma ve kopan oyuncu', async () => {
   iyi(await s.i('a', 'baslat')); const l = iyi(await s.i('c', 'masalar')); expect(l[0].durum).toBe('oynaniyor');
   const g = iyi(await s.i('c', 'izle', { id: m.id })); expect(g.izleyici).toBe(true); expect(g.g.bolgeler.some((x) => x.el)).toBe(false); kotu(await s.i('c', 'hamle', { h: { k: 'at' } })); kotu(await s.i('c', 'sohbet', { m: 'ipucu' }));
   expect(iyi(await s.i('a', 'masam')).izleyen).toEqual(['Cenk']);
-  const sira = iyi(await s.i('a', 'masam')).sira === 0 ? 'a' : 'b'; s.koptu(sira); const is = s.isler.filter(Boolean).pop(); expect(is.ms).toBe(45000); is.f();
-  expect(iyi(await s.i('c', 'masam')).olaylar.some((x) => x.m.includes('bağlantısı koptuğu'))).toBe(true);
+  const sira = iyi(await s.i('a', 'masam')).sira === 0 ? 'a' : 'b'; s.koptu(sira); const is = s.isler.filter(Boolean).pop(); expect(is.ms).toBe(45000); s.ilerle(45000); is.f();
+  expect(iyi(await s.i('c', 'masam')).olaylar.some((x) => x.m.includes('yerine bot oynuyor'))).toBe(true);
   iyi(await s.i(sira, 'giris', { ad: sira === 'a' ? 'Murat' : 'Bahar', parola: 'gizli12' })); iyi(await s.i('a', 'ayril')); expect(iyi(await s.i('a', 'ben')).yarim).toBe(1);
   iyi(await s.i('b', 'ayril')); expect(iyi(await s.i('b', 'ben')).yarim).toBe(0); expect(tur(s, 'c', 'cikarildin_masa').length).toBe(1); expect(iyi(await s.i('c', 'masam'))).toBe(null);
 });
