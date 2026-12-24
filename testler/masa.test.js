@@ -28,6 +28,9 @@ test('gizli masa listede görünmez, numarayla girilir', async () => {
   expect(iyi(await s.i('b', 'masalar'))).toEqual([]); kotu(await s.i('b', 'izle', { id: m.id })); expect(iyi(await s.i('a', 'masalar')).length).toBe(1);
   expect(iyi(await s.i('b', 'katil', { id: m.id })).izleyici).toBe(undefined); iyi(await s.i('a', 'baslat')); iyi(await s.i('a', 'ayarDegis', { acik: true })); expect(iyi(await s.i('c', 'masalar')).length).toBe(1);
 });
+test('oyuncuları çevrimdışı olan masa listelenmez', async () => {
+  const s = await kur(); iyi(await s.i('a', 'masaKur', { oyun: 'pisti' })); expect(iyi(await s.i('b', 'masalar')).length).toBe(1); s.koptu('a'); expect(iyi(await s.i('b', 'masalar'))).toEqual([]);
+});
 test('oyun sürerken gelen oyuncu izler, botun yerine geçer; atılanın yerine bot oturur', async () => {
   for (const o of OYUNLAR.filter((x) => x.enCok > 1)) {
     const s = await kur(), m = iyi(await s.i('a', 'masaKur', { oyun: o.id })); iyi(await s.i('a', 'baslat', { doldur: true }));

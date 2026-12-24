@@ -47,7 +47,7 @@ function Uygulama() {
   const geri = useCallback(() => setYigin((y) => (y.length > 1 ? y.slice(0, -1) : y)), []);
   const ana = useCallback(() => setYigin([{ e: 'ana' }]), []);
   const cikildi = useCallback((m) => { ayarYaz({ belirtec: null }); setProfil(null); setMasa(null); ana(); if (m) bildir(m); }, []);
-  const masaCek = useCallback(async () => { const y = await istek('masam'); if (y.tamam) setMasa(y.veri); }, []);
+  const masaCek = useCallback(async () => { const y = await istek('masam'); if (y.tamam) setMasa(y.veri); return y.tamam && y.veri; }, []);
   const istekli = useCallback(async (ad, veri) => {
     const y = await istek(ad, veri);
     if (y.tamam && ['masaKur', 'katil', 'kayitAc', 'izle', 'turnuvaMac'].includes(ad) && !y.veri.cagri) setMasa(y.veri);
@@ -75,7 +75,7 @@ function Uygulama() {
       const b = ayarOku().belirtec;
       if (b) {
         const y = await istek('surdur', { belirtec: b });
-        if (y.tamam) { setProfil(y.veri.profil); await masaCek(); } else ayarYaz({ belirtec: null });
+        if (y.tamam) { setProfil(y.veri.profil); if (await masaCek()) git('masa'); } else ayarYaz({ belirtec: null });
       }
       setHazir(true);
       cal('acilis', 0.7);
@@ -84,12 +84,12 @@ function Uygulama() {
     return () => { birak(); ap.remove(); };
   }, []);
   useEffect(() => {
-    const b = BackHandler.addEventListener('hardwareBackPress', () => { if (yigin.length > 1) { geri(); return true; } return false; });
+    const b = BackHandler.addEventListener('hardwareBackPress', () => { if (yer.current.e === 'masa') return true; /* masadan yalnız Masadan ayrıl ile çıkılır */ if (yigin.length > 1) { geri(); return true; } return false; });
     return () => b.remove();
   }, [yigin]);
 
   if (!hazir) return <View style={{ flex: 1, justifyContent: 'center' }}><Bekle e="Masabaşı açılıyor" /></View>;
-  if (!profil) return <><Giris istek={istek} girildi={async (v, yeni) => { ayarYaz({ belirtec: v.belirtec }); setProfil(v.profil); await masaCek(); bildir(yeni ? `Hoş geldin ${v.profil.ad}` : `Yeniden hoş geldin ${v.profil.ad}`); }} /><Serit s={serit} /></>;
+  if (!profil) return <><Giris istek={istek} girildi={async (v, yeni) => { ayarYaz({ belirtec: v.belirtec }); setProfil(v.profil); if (await masaCek()) git('masa'); bildir(yeni ? `Hoş geldin ${v.profil.ad}` : `Yeniden hoş geldin ${v.profil.ad}`); }} /><Serit s={serit} /></>;
 
   const cevapla = async (cevap) => { const c = cagri; setCagri(null); const y = await istek('kayitCevap', { id: c.id, cevap }); if (!y.tamam) return hataSoyle(y.hata); if (cevap === 'ayril') { bildir('Kayıtlı oyundan ayrıldın, kayıt silindi'); setTik((x) => x + 1); } };
   const ust = yigin[yigin.length - 1];

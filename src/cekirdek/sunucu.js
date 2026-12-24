@@ -310,7 +310,7 @@ const ISTEK = {
   },
   masalar(_, ben) {
     const eng = this.hesaplar[ben].engel;
-    return Object.values(this.masalar).filter((m) => !eng.includes(m.kuranH) && !(m.atilan || []).includes(ben) && ((m.acik && m.durum !== 'bitti') || (m.kuranH === ben && this.koltugu(m, ben) >= 0) || (m.durum === 'oynaniyor' && this.bosYeri(m, ben) >= 0))).map((m) => ({ ...this.masaOzeti(m), yerin: m.durum === 'oynaniyor' && this.bosYeri(m, ben) >= 0 }));
+    return Object.values(this.masalar).filter((m) => !eng.includes(m.kuranH) && !(m.atilan || []).includes(ben) && ((m.acik && m.durum !== 'bitti' && m.koltuklar.some((k) => k.h && !k.ayrildi && this.cevrimici(k.h))) || (m.kuranH === ben && this.koltugu(m, ben) >= 0) || (m.durum === 'oynaniyor' && this.bosYeri(m, ben) >= 0))).map((m) => ({ ...this.masaOzeti(m), yerin: m.durum === 'oynaniyor' && this.bosYeri(m, ben) >= 0 }));
   },
   masam(_, ben) { const m = this.masasi(ben) || this.izledigi(ben); return m ? this.masaGoster(m, ben) : null; },
   // Masa seçenekleri: oyun sürerken yalnız hız ve süre değişir
@@ -332,7 +332,7 @@ const ISTEK = {
   masaKaydet(_, ben) {
     const m = this.masaZorunlu(ben), x = this.hesaplar[ben];
     if (m.kuranH !== ben) olmaz('Masayı yalnız kuran kaydedebilir.');
-    if (m.turnuva) olmaz('Turnuva maçı kaydedilmez. Bekletip sonra sürdürebilirsin.');
+    if (m.turnuva) olmaz('Turnuva maçı kaydedilmez.');
     if (m.durum === 'bitti') olmaz('Bu oyun bitti. Yeniden başlatınca kaydedebilirsin.');
     if (m.durum !== 'oynaniyor') olmaz('Masa oyun başladıktan sonra kaydedilebilir.');
     x.kayitlar = x.kayitlar || [];

@@ -83,6 +83,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   Sunucu kuralları testler/masa.test.js. `kisi` isteği ve "Kaç kişi oynasın" kalktı.
 - 9.1 (24 Aralık, Murat: "Sol üst derken yanlış söylemişim. Oyunla alakalı seçenekler sağ üstteki seçenekler düğmesinde olacak. Sol üste menü düğmesine başka şeyler ekleyeceğiz. Uygulamanın kendi seçenekleri yani"):
   sağ üst Seçenekler = oyun ve masa (MasaSecenekleri), sol üst Menü = uygulama (UygulamaMenusu: Ana ekrana dön, Oyun salonu, Ayarlar). Menü'ye başka ne geleceğini Murat söyleyecek.
+- 9.2 (24 Aralık, Murat): Seçenekler düğmesinin rotoru; masadayken ana ekrana dönmek yok ("Masadan ayrıl diyip ayrılacak"); iki kişilik masada yer değiştirme yok; Menü geri düğmesi olmayan her sayfada ("her şekilde ulaşılması gereken seçenekler koyacağız").
 
 ## Yayın
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,
