@@ -20,6 +20,8 @@ export class Salon extends DurableObject {
     ctx.blockConcurrencyWhile(async () => {
       const d = { hesaplar: {}, belirtecler: {}, masalar: {}, sikayetler: [], salon: [] };
       for (const [k, v] of await ctx.storage.list()) { this.son.set(k, v); const [t, ...r] = k.split(':'), id = r.join(':'); if (id) d[t][id] = JSON.parse(v); else d[t] = JSON.parse(v); }
+      // Yükleme denemesinden (Deneme deposu, masabasi-sunucu.yml) yarım kalan sınama hesapları açılışta silinir
+      for (const h in d.hesaplar) if (/^sinama_[abc][a-z0-9]{3,5}$/.test(h)) { delete d.hesaplar[h]; for (const b in d.belirtecler) if (d.belirtecler[b] === h) delete d.belirtecler[b]; for (const m in d.masalar) if (d.masalar[m].kuranH === h) delete d.masalar[m]; }
       this.c = new SunucuCekirdegi({ durum: d, ozet, rasgeleMetin, kopmaBekle: 45, gonder: (o, tur, veri) => this.yolla(o, { tur, veri }), kaydet: (x) => { this.bekleyen = x; if (!this.saat) this.saat = setTimeout(() => this.yaz(), 500); } });
       this.c.uyan();
     });
