@@ -8,7 +8,7 @@ o dalda iş akışı yalnız main'i dinler, güncellenecekse tetikleyiciye bu da
 ## Murat ile çalışma
 - Yalnız iPhone'u var; kodu elle düzenleyemez. Dosyaları ben yazar, gönderirim. Kendisinin yapacağı adımlarda doğrudan bağlantı ver.
 - Görme engelli (VoiceOver). Görsel tutarlılığı ben denetlerim. Arayüz, kod adları, yorumlar Türkçe.
-- Diğer projeler (kayip-okyanus, TaslarPro, Deneme, meyve-oyunu) ayrıdır; dokunma. Expo derlemesini sormadan başlatma.
+- Diğer projeler (kayip-okyanus, TaslarPro, Deneme, meyve-oyunu) ayrıdır; dokunma (tek istisna: Deneme'nin masabasi-sunucu dalı). Expo derlemesini sormadan başlatma.
 - Denenmemiş özelliği çalışıyor diye sunma: web'de denendi ile telefonda denendi ayrı şeylerdir.
 
 ## Murat'ın isteği (22 Aralık)
@@ -51,7 +51,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - 2.5 (22 Aralık, Murat: "Oyunları yine kategorilere ayır. Bazı oyunları orjinal ismine getir. Uno gibi mesela"): kategori düğmeleri geri geldi, dört oyunun adı değişti.
 - 3.0 (22 Aralık, Murat: "Farkle yap. Ayrıca online bir oyun salonunda neler ne özellikler olur araştır ekle uygulamaya"): src/ekran/Salon.js (genel sohbet, çevrimiçi oyuncular,
   özel mesaj, oyuncu profili, sıralama), masa izleme, oyuncu bekleyen masayı önerme, kimler yazabilir ayarı, oyun tamamlama yüzdesi, arkadaş geldi duyurusu; sunucu/worker.js.
-  Sunucu yayında DEĞİL: çevrimdışıyken salonda yalnız Sıralama görünür. Çevrimiçi sınama: sunucu/ içinde wrangler dev, tarayıcıda window.__sunucu='ws://localhost:8787/baglan'.
+  (O sırada sunucu yayında değildi, 11.0'da açıldı.) Çevrimdışıyken salonda yalnız Sıralama görünür. Çevrimiçi sınama: sunucu/ içinde wrangler dev, tarayıcıda window.__sunucu='ws://localhost:8787/baglan'.
 - 3.1 (22 Aralık, Murat: "Galaktik sunucusunu ortak kullanabiliriz ama şimdilik kalsın. Uygulamayı iyice oturtalım… baştan incele"): kısa anlatım (kisa, sus, banaGore), masada hazır rakip ve
   "Kaç kişi oynasın", bilgisayar gücü masadakilere de işler, Bin Mil tek dokunuş, Farkle seçim puanı, tahta koordinatları, puansız oyunlarda sonuç sözü (notlar), Bilgi ve Kelime en az 2 kişi.
   Sunucu ileride Galaktik İmparatorluk'un sunucusuyla ortak olabilir; Murat isteyince.
@@ -87,6 +87,14 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - 9.3 (24 Aralık, Murat): kopan oyuncu kuralları: bekleyen masa 10 dakikada kapanır, oyunda 45 saniyede yerine bot geçer, dönünce bot gider (PROTOKOL.md "Bağlantısı kopan oyuncu"). Herkes koparsa oyunun bekleyip kayda taşınması benim ekim.
 - 10.0 (24 Aralık, Murat): alt sekmeler ve alt sekmeleri, karşılıklı arkadaşlık istekleri, profil sayfası ve Profilini düzenle (doğum tarihi, cinsiyet, ülke), Menü'de Online oyuncular, oyuncu rotoru. "Oyun salonu" ekranı kalktı.
   Yaş gizliliği kuralı benim ekim (PROTOKOL.md). testler/kisiler.test.js.
+- 11.0 (24 Aralık, Murat: "Prism ve galaktik aynı sunucuyu kullanacak, bu oyunumuz da kullanamaz mı", "Ayrı bir alan adı alırız ilerleyen zamanlarda"): İNTERNET SUNUCUSU YAYINDA. Uygulama artık hep internetle çalışır.
+
+## Sunucu
+- Galaktik'in Cloudflare hesabında ayrı Worker `masabasi`, ayrı Durable Object. Adresler src/sunucu/ayar.js (önce alan adı, sonra workers.dev yedeği); Murat yeni alan adı alınca başa eklenir.
+- Yükleme: özel Deneme deposunun `masabasi-sunucu` dalında surum.txt'ye bu deponun commit'i yazılır → iş akışı yükler, iki sınama hesabıyla canlı dener, siler. O depoda BAŞKA DALA DOKUNMA.
+- src/cekirdek, src/oyunlar ya da sunucu/ değişince SUNUCU DA YÜKLENMELİ, uygulama güncellemesinden ÖNCE; eski uygulama sürümü yeni sunucuyla çalışır kalmalı (istek adlarını silme).
+- Her yükleme bağlantıları birkaç saniye koparır, masalar kalır. Oyuncu verisi canlıdır: alan silen ya da yeniden adlandıran değişiklikte eski kayıtları taşı.
+- Canlı sınama hesapları `sinama_a/b/c` + 3-5 harf; yarım kalanlar sunucu açılışında silinir. Tarayıcıda yerel kip: window.__sunucu='yerel'; wrangler dev: 'ws://localhost:8787/baglan'.
 
 ## Yayın
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,

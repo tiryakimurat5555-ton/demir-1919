@@ -2,8 +2,8 @@
 
 Uygulama yalnız `sunucu().istek(ad, veri)` ve `sunucu().dinle(f)` kullanır. Arkasında iki seçenek vardır:
 
-- **YerelSunucu** (şimdiki): `src/cekirdek/sunucu.js` telefonun içinde çalışır, kayıt AsyncStorage'dadır.
-- **UzakSunucu**: `src/sunucu/ayar.js` içindeki `SUNUCU_ADRESI` doldurulunca aynı istekler WebSocket ile gider.
+- **YerelSunucu** (sınama, `window.__sunucu='yerel'`): `src/cekirdek/sunucu.js` telefonun içinde çalışır, kayıt AsyncStorage'dadır.
+- **UzakSunucu**: `src/sunucu/ayar.js` içindeki `SUNUCU_ADRESI` listesindeki adrese aynı istekler WebSocket ile gider (yayındaki hâl).
 
 İnternet sunucusu kurarken aynı `SunucuCekirdegi` sınıfı kullanılır: her bağlantıya bir oturum kimliği ver, gelen iletiyi `istek(oturum, ad, veri)` ile işle, `gonder(oturum, tur, veri)` çağrısını o bağlantıya yaz, bağlantı kapanınca `koptu(oturum)`.
 Oyun motorları, hamle denetimi, bilgisayar rakipler ve gizli bilgi süzgeci (`masaGorunumu`) çekirdeğin içindedir; istemci başkasının elini hiçbir zaman almaz.
@@ -16,9 +16,9 @@ Diğerleri: `cikis ben simge parola hesapSil masalar masam masaKur katil ayril b
 Bildirimler: `masa` (oyuncuya özel masa görünümü), `profil`, `lobi`, `arkadas`, `davet`, `cikarildin`, `cikarildin_masa`, `baglanti`, `salon` (genel sohbet satırı), `mesaj` (özel mesaj), `arkadasGeldi`, `duyuru` (söylenecek metin), `kayitCagri` {id, kimden, oyun}, `kayitCagriKapan` id, `masayaGit` (masa görünümü).
 
 ## İnternet sunucusu (sunucu/worker.js)
-Cloudflare Workers + tek Durable Object. Yerelde denendi (wrangler dev, üç tarayıcı); yayında değil. Kurmak için Cloudflare hesabı, `cd sunucu && wrangler deploy`, sonra adres `ayar.js` SUNUCU_ADRESI (wss://…/baglan).
+Cloudflare Workers + tek Durable Object. 24 Aralık 2026'dan beri yayında (CLAUDE.md "Sunucu").
 Hazır olanlar: PBKDF2 parola özeti, giriş denemesi sınırı (dakikada 10), sohbet sınırı (10 saniyede 6), kopan oyuncu (aşağıda).
-Eksikler: belirteçlere son kullanma tarihi, şikâyetler için yönetim ekranı, telefon bildirimi, turnuva, sesli sohbet.
+Eksikler: belirteçlere son kullanma tarihi (hesap başına son 5 geçerli), şikâyetler için yönetim ekranı, telefon bildirimi, turnuva, sesli sohbet.
 
 ## İzleyici
 `izleyiciGorunumu` (masa.js) yalnız herkese açık olayları ve bütün koltuklarda aynı görünen bölgeleri verir. Yeni oyunda gizli bilgi, koltuğa göre değişen bölgede kalmalı.
