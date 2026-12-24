@@ -90,6 +90,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - 11.0 (24 Aralık, Murat: "Prism ve galaktik aynı sunucuyu kullanacak, bu oyunumuz da kullanamaz mı", "Ayrı bir alan adı alırız ilerleyen zamanlarda"): İNTERNET SUNUCUSU YAYINDA. Uygulama artık hep internetle çalışır.
 - 11.1 (24 Aralık, Murat: "Kayıt ekranında şifreni unutursan mail adresin gerekli diyerek mail adresi istesek?"): isteğe bağlı mail, Parolamı unuttum (PROTOKOL.md). testler/mail.test.js.
 - 11.2 (24 Aralık, Murat kayıt ekranının görüntüsünü yazısız gönderdi; adı "Murat-Tiryaki" idi): kullanıcı adında tire serbest. iPhone, parola yazılırken klavyeyi ve parola kutusunu ekran görüntüsünde boş gösterir, hata sanma.
+- 11.3 (24 Aralık, Murat: "klavye kapanmıyor ve sonraki alanlara ilerlemek bu şekilde zor olur"): klavyenin üstünde Sonraki kutu ve Klavyeyi kapat (TASARIM-DILI "Yazı kutuları").
 
 ## Sunucu
 - Galaktik'in Cloudflare hesabında ayrı Worker `masabasi`, ayrı Durable Object. Adresler src/sunucu/ayar.js (önce alan adı, sonra workers.dev yedeği); Murat yeni alan adı alınca başa eklenir.

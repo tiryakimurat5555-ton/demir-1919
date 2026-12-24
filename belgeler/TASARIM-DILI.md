@@ -105,3 +105,8 @@ Aynı olay her oyunda aynı sesi çıkarır: sıra sende (la, re), topladın, ce
 
 ## Dil
 Düğme ne yapıyorsa onu söyler: "Masayı kur", "Elini aç, 104". Aynı işin adı her yerde aynıdır. Hata iletisi neyin olmadığını ve ne yapılacağını söyler, özür dilemez.
+
+## Yazı kutuları
+- Yazı kutusu yalnız `Girdi` ile konur ve `Sayfa`, `Panel` ya da `YaziAlani` içinde durur. Biri yazılırken klavyenin hemen üstünde "Sonraki kutu" (altında kutu varsa) ve "Klavyeyi kapat" çıkar.
+- Klavyenin bitti tuşu alttaki kutuya geçer, son kutuda işi yapar ya da klavyeyi kapatır; bunun için ekranda ayrıca kod yazılmaz.
+- İki parmakla geri hareketi önce klavyeyi kapatır, klavye kapalıysa geri gider. Yazılan kutu kendiliğinden yukarı kayar.

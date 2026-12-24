@@ -1,6 +1,6 @@
 // Ortak bileşenler: her ekran yalnız bunlardan kurulur.
-import React, { useEffect, useRef, useState } from 'react';
-import { AccessibilityInfo, Animated, Easing, KeyboardAvoidingView, Modal, Platform, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
+import React, { createContext, useContext, useEffect, useReducer, useRef, useState } from 'react';
+import { AccessibilityInfo, Animated, Easing, Keyboard, KeyboardAvoidingView, Modal, Platform, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { ARA, BOY, useTema, YAZI } from './tema';
 import { useAyar } from './ayarlar';
@@ -139,15 +139,58 @@ export function Secim({ ad, v, secenekler, sec }) {
   );
 }
 
-export const Girdi = React.forwardRef(function Girdi({ ad, hata, parola, gostersiz, ...p }, ref) {
+// ---- Yazı kutuları ve klavye
+// Bir ekrandaki kutular aynı kümededir. Biri yazılırken klavyenin hemen üstünde "Sonraki kutu" ve "Klavyeyi kapat" durur
+// (sayı klavyesinde bitti tuşu yoktur, ekran okuyucuyla boşluğa dokunup klavye kapatılamaz).
+const Kume = createContext(null);
+const kumeYap = () => {
+  const k = { alanlar: [], odak: null, kay: null, f: new Set() };
+  k.haber = () => k.f.forEach((f) => f());
+  k.sonraki = (a) => k.alanlar[k.alanlar.indexOf(a) + 1];
+  k.ilerle = (a) => { const b = k.sonraki(a); if (!b || !b.current) return; b.current.focus(); odakla(b, 300); };
+  k.kapat = () => { const a = k.odak; if (!a) return; if (a.current) a.current.blur(); Keyboard.dismiss(); odakla(a, 400); };
+  // Yazılan kutu klavyenin arkasında kalmasın, altındaki kutu da görünsün
+  k.goster = (a) => setTimeout(() => { try { const ic = k.kay && k.kay.getInnerViewRef && k.kay.getInnerViewRef(); if (ic && k.odak === a) a.current.measureLayout(ic, (x, y) => k.kay.scrollTo({ y: Math.max(0, y - 60), animated: !hareketAz() }), () => {}); } catch (e) {} }, 350);
+  return k;
+};
+const useKume = () => { const k = useContext(Kume), [, tazele] = useReducer((n) => n + 1, 0); useEffect(() => { if (!k) return; k.f.add(tazele); tazele(); return () => { k.f.delete(tazele); }; }, [k]); return k; };
+// Önce klavyeyi kapatır, klavye kapalıysa asıl işi yapar: iki parmakla geri hareketi ve panelin dışına dokunma
+const klavyeOnce = (f) => f && (() => { if (Keyboard.isVisible && Keyboard.isVisible()) Keyboard.dismiss(); else f(); });
+const KlavyeCubugu = () => {
+  const { r } = useTema(), k = useKume();
+  if (!k || !k.odak) return null;
+  return (
+    <View style={{ flexDirection: 'row', justifyContent: 'flex-end', gap: ARA.s, paddingHorizontal: ARA.l, paddingVertical: ARA.s, borderTopWidth: 1, borderTopColor: r.kenar, backgroundColor: r.ortuKoyu }}>
+      {k.sonraki(k.odak) ? <Tas dar={12} stil={{ flex: 1 }} orta e="Sonraki kutu" bas={() => k.ilerle(k.odak)} /> : null}
+      <Tas dar={12} stil={{ flex: 1 }} orta e="Klavyeyi kapat" bas={k.kapat} />
+    </View>
+  );
+};
+// Yazı kutusu olabilecek her ekranın gövdesi: klavye açılınca küçülür, çubuğu altına koyar
+export function YaziAlani({ children, style, kacis, cubuk = true }) {
+  const k = useRef(null); if (!k.current) k.current = kumeYap();
+  return <Kume.Provider value={k.current}><KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={style} onAccessibilityEscape={klavyeOnce(kacis)}>{children}{cubuk ? <KlavyeCubugu /> : null}</KeyboardAvoidingView></Kume.Provider>;
+}
+export const Kaydir = React.forwardRef(function Kaydir(p, ref) {
+  const k = useContext(Kume);
+  return <ScrollView keyboardShouldPersistTaps="handled" keyboardDismissMode={Platform.OS === 'web' ? 'none' : 'on-drag'} {...p} ref={(x) => { if (k) k.kay = x; if (typeof ref === 'function') ref(x); else if (ref) ref.current = x; }} />;
+});
+
+export const Girdi = React.forwardRef(function Girdi({ ad, hata, parola, gostersiz, onFocus, onBlur, ...p }, ref) {
   const { r, olcek } = useTema();
   const [goster, setGoster] = useState(false);
   const [odak, setOdak] = useState(false);
+  const ben = useRef(null), k = useKume();
+  useEffect(() => { if (!k) return; k.alanlar.push(ben); k.haber(); return () => { k.alanlar = k.alanlar.filter((x) => x !== ben); if (k.odak === ben) k.odak = null; k.haber(); }; }, [k]);
+  // Klavyenin bitti tuşu: altında kutu varsa ona geçer, son kutuda ekranın işini yapar ya da klavyeyi kapatır
+  const devam = k && !p.onSubmitEditing && k.sonraki(ben);
   return (
     <View style={{ marginTop: ARA.l }}>
       <Yazi {...GIZLI} agirlik="kalin" stil={{ marginBottom: 6 }}>{ad}</Yazi>
-      <TextInput ref={ref} accessibilityLabel={ad} autoCapitalize="none" autoCorrect={false} spellCheck={false} secureTextEntry={parola && !goster} selectionColor={r.safran} maxFontSizeMultiplier={1.5}
-        onFocus={() => setOdak(true)} onBlur={() => setOdak(false)} {...p}
+      <TextInput ref={(x) => { ben.current = x; if (typeof ref === 'function') ref(x); else if (ref) ref.current = x; }} accessibilityLabel={ad} autoCapitalize="none" autoCorrect={false} spellCheck={false} secureTextEntry={parola && !goster} selectionColor={r.safran} maxFontSizeMultiplier={1.5}
+        returnKeyType={devam ? 'next' : 'done'} submitBehavior={devam ? 'submit' : undefined} onSubmitEditing={devam ? () => k.ilerle(ben) : undefined} {...p}
+        onFocus={(e) => { setOdak(true); if (k) { k.odak = ben; k.haber(); k.goster(ben); } onFocus && onFocus(e); }}
+        onBlur={(e) => { setOdak(false); if (k) setTimeout(() => { if (k.odak === ben && !(ben.current && ben.current.isFocused && ben.current.isFocused())) { k.odak = null; k.haber(); } }, 250); onBlur && onBlur(e); }}
         style={{ backgroundColor: r.fildisi, color: r.murekkep, fontFamily: YAZI.kalin, fontSize: BOY.orta * olcek, minHeight: 54, borderRadius: 10, paddingHorizontal: ARA.l, borderWidth: 3, borderColor: odak ? r.cini : r.fildisi }} />
       {parola && !gostersiz ? <Pressable accessibilityRole="switch" accessibilityLabel="Parolayı göster" accessibilityState={{ checked: goster }} onPress={() => setGoster(!goster)} style={{ minHeight: 48, justifyContent: 'center' }}><Yazi renk={r.cini}>{goster ? 'Parolayı gizle' : 'Parolayı göster'}</Yazi></Pressable> : null}
       {hata ? <Yazi renk={r.nar} accessibilityLiveRegion="polite" stil={{ marginTop: 6 }}>{hata}</Yazi> : null}
@@ -180,14 +223,14 @@ export function Sayfa({ sol, ad, geri, geriAd, sag, alt, children, kay = true, o
   const kenar = useSafeAreaInsets();
   const ref = useRef(null);
   useEffect(() => { if (!odaksiz) odakla(ref); }, []);
-  const ic = kay ? <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={{ paddingHorizontal: ARA.l, paddingBottom: ARA.xl }}>{children}</ScrollView> : children;
+  const ic = kay ? <Kaydir contentContainerStyle={{ paddingHorizontal: ARA.l, paddingBottom: ARA.xl }}>{children}</Kaydir> : children;
   return (
-    <View onAccessibilityEscape={geri} style={{ flex: 1, backgroundColor: r.zemin, paddingTop: kenar.top }}>
+    <View onAccessibilityEscape={klavyeOnce(geri)} style={{ flex: 1, backgroundColor: r.zemin, paddingTop: kenar.top }}>
       <UstSerit sol={sol} ad={ad} geri={geri} geriAd={geriAd} sag={sag} baslikRef={ref} />
-      <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={{ flex: 1 }}>
+      <YaziAlani style={{ flex: 1 }}>
         <View style={{ flex: 1 }}>{ic}</View>
         {alt ? <View style={{ padding: ARA.l, paddingBottom: Math.max(kenar.bottom, ARA.l), gap: ARA.s, borderTopWidth: 1, borderTopColor: r.kenar }}>{alt}</View> : null}
-      </KeyboardAvoidingView>
+      </YaziAlani>
     </View>
   );
 }
@@ -200,17 +243,18 @@ export function Panel({ acik, ad, kapat, children, metin, kapatAd = 'Vazgeç' })
   useEffect(() => { if (acik) odakla(ref, 450); }, [acik, ad]);
   return (
     <Modal visible={!!acik} transparent animationType={hareketAz() ? 'none' : 'slide'} onRequestClose={kapat}>
-      <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={{ flex: 1, justifyContent: 'flex-end', backgroundColor: 'rgba(0,0,0,0.6)' }}>
-        <Pressable {...GIZLI} onPress={kapat} style={{ flex: 1 }} />
-        <View accessibilityViewIsModal onAccessibilityEscape={kapat} style={{ maxHeight: '82%', backgroundColor: r.zemin, borderTopWidth: 4, borderTopColor: r.fildisi, paddingBottom: Math.max(kenar.bottom, ARA.l) }}>
-          <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={{ padding: ARA.l, gap: ARA.s }}>
+      <YaziAlani cubuk={false} style={{ flex: 1, justifyContent: 'flex-end', backgroundColor: 'rgba(0,0,0,0.6)' }}>
+        <Pressable {...GIZLI} onPress={klavyeOnce(kapat)} style={{ flex: 1 }} />
+        <View accessibilityViewIsModal onAccessibilityEscape={klavyeOnce(kapat)} style={{ maxHeight: '82%', backgroundColor: r.zemin, borderTopWidth: 4, borderTopColor: r.fildisi, paddingBottom: Math.max(kenar.bottom, ARA.l) }}>
+          <Kaydir contentContainerStyle={{ padding: ARA.l, gap: ARA.s }}>
             <Yazi ref={ref} boy="orta" agirlik="agir" baslik>{ad}</Yazi>
             {metin ? <Yazi>{metin}</Yazi> : null}
             {children}
             <Tas e={kapatAd} bas={kapat} />
-          </ScrollView>
+          </Kaydir>
+          <KlavyeCubugu />
         </View>
-      </KeyboardAvoidingView>
+      </YaziAlani>
     </Modal>
   );
 }

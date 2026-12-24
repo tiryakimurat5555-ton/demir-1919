@@ -1,8 +1,8 @@
 import React, { useRef, useState } from 'react';
-import { ScrollView, View, KeyboardAvoidingView, Platform } from 'react-native';
+import { View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { ARA, useTema } from '../arayuz/tema';
-import { Girdi, Logo, odakla, Tas, Yazi } from '../arayuz/bilesen';
+import { Girdi, Kaydir, Logo, odakla, Tas, Yazi, YaziAlani } from '../arayuz/bilesen';
 import { cal } from '../ses/ses';
 import { soyle } from '../ses/anlatici';
 
@@ -18,7 +18,7 @@ export default function Giris({ istek, girildi }) {
   const [kod, setKod] = useState('');
   const [hata, setHata] = useState('');
   const [mesgul, setMesgul] = useState(false);
-  const bas = useRef(null), pr = useRef(null), pr2 = useRef(null);
+  const bas = useRef(null);
   const git = (k) => { setKip(k); setHata(''); setP(''); setP2(''); setKod(''); odakla(bas); };
   const sorun = (h) => { setHata(h); cal('hata'); soyle(h); };
   const gonder = async () => {
@@ -37,8 +37,8 @@ export default function Giris({ istek, girildi }) {
     girildi(y.veri, kip === 'kayit');
   };
   return (
-    <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={{ flex: 1, backgroundColor: r.zemin }} onAccessibilityEscape={kip === 'sec' ? undefined : () => git(kip === 'kod' ? 'unuttum' : kip === 'unuttum' ? 'giris' : 'sec')}>
-      <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={{ flexGrow: 1, justifyContent: kip === 'sec' ? 'space-between' : 'flex-start', paddingTop: kenar.top + ARA.xl, paddingBottom: kenar.bottom + ARA.xl, paddingHorizontal: ARA.xl }}>
+    <YaziAlani style={{ flex: 1, backgroundColor: r.zemin }} kacis={kip === 'sec' ? undefined : () => git(kip === 'kod' ? 'unuttum' : kip === 'unuttum' ? 'giris' : 'sec')}>
+      <Kaydir contentContainerStyle={{ flexGrow: 1, justifyContent: kip === 'sec' ? 'space-between' : 'flex-start', paddingTop: kenar.top + ARA.xl, paddingBottom: kenar.bottom + ARA.xl, paddingHorizontal: ARA.xl }}>
         {kip === 'sec' ? <>
           <View style={{ paddingTop: 40 }}>
             <Logo boy={116} />
@@ -63,12 +63,12 @@ export default function Giris({ istek, girildi }) {
           </View>
         </> : <>
           <Yazi ref={bas} boy="dev" agirlik="agir" baslik>{kip === 'kayit' ? 'Hesap oluştur' : 'Giriş yap'}</Yazi>
-          <Girdi ad="Kullanıcı adı" value={ad} onChangeText={setAd} textContentType="username" autoComplete="username" returnKeyType="next" maxLength={16} submitBehavior="submit" onSubmitEditing={() => pr.current && pr.current.focus()} />
+          <Girdi ad="Kullanıcı adı" value={ad} onChangeText={setAd} textContentType="username" autoComplete="username" maxLength={16} />
           {kip === 'kayit' ? <Yazi boy="kucuk" renk={r.soluk} stil={{ marginTop: 6 }}>3 ile 16 karakter. Harf, rakam, tire ve alt çizgi.</Yazi> : null}
-          <Girdi ref={pr} ad="Parola" parola value={p} onChangeText={setP} textContentType={kip === 'kayit' ? 'newPassword' : 'password'} autoComplete={kip === 'kayit' ? 'new-password' : 'current-password'} returnKeyType={kip === 'kayit' ? 'next' : 'go'} submitBehavior="submit" onSubmitEditing={() => (kip === 'kayit' ? pr2.current && pr2.current.focus() : gonder())} />
+          <Girdi ad="Parola" parola value={p} onChangeText={setP} textContentType={kip === 'kayit' ? 'newPassword' : 'password'} autoComplete={kip === 'kayit' ? 'new-password' : 'current-password'} {...(kip === 'giris' ? { returnKeyType: 'go', onSubmitEditing: gonder } : null)} />
           {kip === 'kayit' ? <>
             <Yazi boy="kucuk" renk={r.soluk}>En az 6 karakter.</Yazi>
-            <Girdi ref={pr2} ad="Parola, yeniden" parola gostersiz value={p2} onChangeText={setP2} textContentType="newPassword" returnKeyType="done" />
+            <Girdi ad="Parola, yeniden" parola gostersiz value={p2} onChangeText={setP2} textContentType="newPassword" />
             <Girdi ad="Mail adresi, isteğe bağlı" value={mail} onChangeText={setMail} keyboardType="email-address" textContentType="emailAddress" autoComplete="email" maxLength={100} returnKeyType="go" onSubmitEditing={gonder} />
             <Yazi boy="kucuk" renk={r.soluk} stil={{ marginTop: 6 }}>Parolanı unutursan mail adresin gerekli. Yazmazsan unutulan parola kurtarılamaz. Kimseye gösterilmez.</Yazi>
           </> : null}
@@ -79,7 +79,7 @@ export default function Giris({ istek, girildi }) {
             <Tas e="Geri" bas={() => git('sec')} />
           </View>
         </>}
-      </ScrollView>
-    </KeyboardAvoidingView>
+      </Kaydir>
+    </YaziAlani>
   );
 }

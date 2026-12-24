@@ -69,7 +69,7 @@ export function ArkadasIci(p) {
   return (
     <>
       <AltSekmeler l={BOLUM.map(([k, a]) => [k, a, v && k !== 'engel' && v[k].length])} v={alt} sec={setAlt} />
-      {alt === 'arkadas' ? <><Girdi ad="Kullanıcı adıyla ekle" value={ad} onChangeText={setAd} maxLength={16} returnKeyType="done" /><Tas stil={{ marginTop: ARA.s, marginBottom: ARA.m }} e="Arkadaşlık isteği gönder" bas={ekle} /></> : null}
+      {alt === 'arkadas' ? <><Girdi ad="Kullanıcı adıyla ekle" value={ad} onChangeText={setAd} maxLength={16} /><Tas stil={{ marginTop: ARA.s, marginBottom: ARA.m }} e="Arkadaşlık isteği gönder" bas={ekle} /></> : null}
       {l.map((x, i) => (x.engel ? <Satir key={x.ad} e={x.ad} son={i === l.length - 1} yan deger="Engeli kaldır" bas={async () => { const y = await istek('engelKaldir', { ad: x.ad }); if (!y.tamam) return hataSoyle(y.hata); bildir(`${x.ad} için engel kaldırıldı`); yukle(); }} />
         : <KisiSatiri key={x.ad} x={x} p={p} bitti={yukle} son={i === l.length - 1} alt={alt === 'arkadas' ? [x.cevrimici ? 'Çevrimiçi' : 'Çevrimdışı', nerede(x)].filter(Boolean).join(', ') : `${x.seviye}. seviye`} />))}
       {v && !l.length ? <Bos ikon="arkadas" metin={BOS[alt]} /> : null}

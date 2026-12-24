@@ -1,11 +1,11 @@
 // Uygulamanın kökü: altta dört sekme, solda üstte Menü. Sekme değişince ekran okuyucu sekmenin üstünde kalır
 import React, { useEffect, useRef, useState } from 'react';
-import { KeyboardAvoidingView, Platform, Pressable, ScrollView, View } from 'react-native';
+import { Pressable, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Svg from 'react-native-svg';
 import { IKON } from '../arayuz/ikon';
 import { ARA, useTema } from '../arayuz/tema';
-import { GIZLI, Logo, odakla, Sayfa, Yazi } from '../arayuz/bilesen';
+import { GIZLI, Kaydir, Logo, odakla, Sayfa, Yazi, YaziAlani } from '../arayuz/bilesen';
 import { cal } from '../ses/ses';
 import { MenuDugmesi, UygulamaMenusu } from './Menu';
 import AnaIci from './Ana';
@@ -30,11 +30,11 @@ export default function Sekmeler(p) {
         <Yazi ref={ref} boy="baslik" agirlik="agir" baslik numberOfLines={1} adjustsFontSizeToFit stil={{ flex: 1, minWidth: 0 }}>{baslik || ad}</Yazi>
         {k === 'oyun' ? <Logo boy={44} /> : null}
       </View>
-      <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined} style={{ flex: 1 }}>
-        <ScrollView ref={kay} keyboardShouldPersistTaps="handled" contentContainerStyle={{ padding: ARA.l, paddingTop: ARA.m, width: '100%', maxWidth: 620, alignSelf: 'center' }}>
+      <YaziAlani style={{ flex: 1 }}>
+        <Kaydir ref={kay} contentContainerStyle={{ padding: ARA.l, paddingTop: ARA.m, width: '100%', maxWidth: 620, alignSelf: 'center' }}>
           <Ic key={k} {...p} alt={yer[k]} setAlt={(a) => setYer({ ...yer, [k]: a })} />
-        </ScrollView>
-      </KeyboardAvoidingView>
+        </Kaydir>
+      </YaziAlani>
       <View style={{ flexDirection: 'row', borderTopWidth: 2, borderTopColor: r.kenar, backgroundColor: r.ortuKoyu, paddingBottom: kenar.bottom }}>
         {SEKME.map(([x, e, ikon]) => { const s = x === k, renk = s ? r.cini : r.soluk; return (
           <Pressable key={x} accessible accessibilityRole="button" accessibilityLabel={`${s ? 'Seçili, ' : ''}${e}${sayi[x] ? `, ${sayi[x]}` : ''}`} onPress={() => sec(x)} style={{ flex: 1, alignItems: 'center', justifyContent: 'center', minHeight: 62, paddingVertical: 6, borderTopWidth: 4, borderTopColor: s ? r.cini : 'transparent' }}>
