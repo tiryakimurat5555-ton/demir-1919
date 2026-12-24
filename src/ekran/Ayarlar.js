@@ -7,7 +7,7 @@ import { cal } from '../ses/ses';
 import { soyle, sus } from '../ses/anlatici';
 import { cevrimici } from '../sunucu';
 
-export const SURUM = '9.3';
+export const SURUM = '10.0';
 function OyunAyarlari({ istek }) {
   const a = useAyar();
   return (
@@ -40,7 +40,6 @@ export default function Ayarlar({ profil, setProfil, git, geri, istek, cikildi, 
     <Sayfa ad="Ayarlar" geri={geri}>
       <OyunAyarlari istek={istek} />
       <Bolum ad="Hesap" stil={{ marginTop: ARA.l }}>
-        <Satir e="Profil" deger={profil.ad} yan bas={() => git('profil')} />
         {cevrimici ? <SecimSatiri ad="Kimler yazabilir ve davet edebilir" v={profil.kimden} secenekler={[['herkes', 'Herkes'], ['arkadas', 'Yalnız arkadaşlarım'], ['kimse', 'Kimse']]} sec={async (kimden) => { const y = await istek('kimden', { kimden }); if (!y.tamam) return hataSoyle(y.hata); setProfil(y.veri); }} /> : null}
         <Satir e="Parolanı değiştir" bas={() => ac('parola')} />
         <Satir e="Çıkış yap" bas={() => ac('cikis')} />

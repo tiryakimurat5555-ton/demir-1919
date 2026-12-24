@@ -14,9 +14,10 @@ import { oyunBul } from './src/oyunlar';
 import { cal, sesHazirla } from './src/ses/ses';
 import { soyle } from './src/ses/anlatici';
 import Giris from './src/ekran/Giris';
-import Ana, { Kategori, Kayitli, Kurulu, YeniMasa } from './src/ekran/Ana';
-import { Arkadaslar, Profil } from './src/ekran/Kisiler';
-import { Mesajlar, Oyuncu, Oyuncular, Salon, SalonSohbet, Siralama, Turnuva, Yazisma } from './src/ekran/Salon';
+import { Kategori, Kayitli, Kurulu, YeniMasa } from './src/ekran/Ana';
+import Sekmeler, { Arkadaslar, Mesajlar } from './src/ekran/Sekmeler';
+import { Oyuncu, Oyuncular, ProfilDuzenle } from './src/ekran/Kisiler';
+import { Siralama, Turnuva, Yazisma } from './src/ekran/Salon';
 import Masa from './src/ekran/Masa';
 import Ayarlar from './src/ekran/Ayarlar';
 
@@ -29,6 +30,8 @@ function Uygulama() {
   const [masa, setMasa] = useState(null);
   const [tik, setTik] = useState(0);
   const [davet, setDavet] = useState(null);
+  const [sekme, setSekme] = useState({ sekme: 'oyun', mesaj: 'ozel', arkadas: 'arkadas', profil: 'bilgi' });
+  const [say, setSay] = useState({ mesaj: 0, gelen: 0, kisi: 0 }); // sekmelerdeki sayılar
   const [cagri, setCagri] = useState(null); // kayıtlı oyuna çağrı
   const [yigin, setYigin] = useState([{ e: 'ana' }]);
   const [serit, setSerit] = useState(null);
@@ -45,7 +48,7 @@ function Uygulama() {
   const hataSoyle = useCallback((m) => { cal('hata'); bildir(m, true); }, []);
   const git = useCallback((e, p = {}) => setYigin((y) => (e === 'masa' ? [{ e: 'ana' }, ...y.filter((x) => ['yeniMasa', 'kategori', 'turnuva'].includes(x.e)), { e: 'masa' }] : [...y, { e, p }])), []);
   const geri = useCallback(() => setYigin((y) => (y.length > 1 ? y.slice(0, -1) : y)), []);
-  const ana = useCallback(() => setYigin([{ e: 'ana' }]), []);
+  const ana = useCallback(() => { setYigin([{ e: 'ana' }]); setSekme((s) => ({ ...s, sekme: 'oyun' })); }, []);
   const cikildi = useCallback((m) => { ayarYaz({ belirtec: null }); setProfil(null); setMasa(null); ana(); if (m) bildir(m); }, []);
   const masaCek = useCallback(async () => { const y = await istek('masam'); if (y.tamam) setMasa(y.veri); return y.tamam && y.veri; }, []);
   const istekli = useCallback(async (ad, veri) => {
@@ -63,6 +66,7 @@ function Uygulama() {
       else if (tur === 'profil') setProfil(veri);
       else if (tur === 'lobi' || tur === 'arkadas') setTik((x) => x + 1);
       else if (tur === 'mesaj') { setTik((x) => x + 1); const u = yer.current; if (!(u.e === 'yazisma' && u.p.ad === veri.ad)) { cal('mesaj'); bildir(`${veri.ad} yazdı: ${veri.m}`); } }
+      else if (tur === 'arkadasIstegi') { cal('mesaj'); setTik((x) => x + 1); bildir(`${veri} sana arkadaşlık isteği gönderdi`); }
       else if (tur === 'arkadasGeldi') { cal('katildi'); bildir(`${veri} çevrimiçi oldu`); }
       else if (tur === 'duyuru') { cal('mesaj'); bildir(veri); setTik((x) => x + 1); }
       else if (tur === 'kayitCagri') { cal('mesaj'); setCagri(veri); } else if (tur === 'kayitCagriKapan') setCagri((x) => (x && x.id === veri ? null : x));
@@ -90,13 +94,15 @@ function Uygulama() {
     return () => b.remove();
   }, [yigin]);
 
+  useEffect(() => { if (profil) istek('sayilar').then((y) => y.tamam && setSay(y.veri)); }, [tik, yigin, !profil]);
+
   if (!hazir) return <View style={{ flex: 1, justifyContent: 'center' }}><Bekle e="Masabaşı açılıyor" /></View>;
   if (!profil) return <><Giris istek={istek} girildi={async (v, yeni) => { ayarYaz({ belirtec: v.belirtec }); setProfil(v.profil); if (await masaCek()) git('masa'); bildir(yeni ? `Hoş geldin ${v.profil.ad}` : `Yeniden hoş geldin ${v.profil.ad}`); }} /><Serit s={serit} /></>;
 
   const cevapla = async (cevap) => { const c = cagri; setCagri(null); const y = await istek('kayitCevap', { id: c.id, cevap }); if (!y.tamam) return hataSoyle(y.hata); if (cevap === 'ayril') { bildir('Kayıtlı oyundan ayrıldın, kayıt silindi'); setTik((x) => x + 1); } };
   const ust = yigin[yigin.length - 1];
-  const p = { istek: istekli, git, geri, ana, hataSoyle, bildir, profil, setProfil, masa, tik, ...ust.p };
-  const E = { ana: Ana, yeniMasa: YeniMasa, kategori: Kategori, kurulu: Kurulu, kayitli: Kayitli, arkadaslar: Arkadaslar, profil: Profil, masa: Masa, ayarlar: Ayarlar, salon: Salon, salonSohbet: SalonSohbet, oyuncular: Oyuncular, mesajlar: Mesajlar, yazisma: Yazisma, oyuncu: Oyuncu, siralama: Siralama, turnuva: Turnuva }[ust.e];
+  const p = { istek: istekli, git, geri, ana, hataSoyle, bildir, profil, setProfil, masa, tik, say, yer: sekme, setYer: setSekme, ...ust.p };
+  const E = { ana: Sekmeler, yeniMasa: YeniMasa, kategori: Kategori, kurulu: Kurulu, kayitli: Kayitli, arkadaslar: Arkadaslar, mesajlar: Mesajlar, yazisma: Yazisma, oyuncular: Oyuncular, oyuncu: Oyuncu, profilDuzenle: ProfilDuzenle, masa: Masa, ayarlar: Ayarlar, siralama: Siralama, turnuva: Turnuva }[ust.e];
   return (
     <>
       <E key={`${yigin.length}${ust.e}${(ust.p && (ust.p.id || ust.p.ad)) || ''}`} {...p} cikildi={() => cikildi('Çıkış yapıldı')} />

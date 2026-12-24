@@ -76,6 +76,9 @@ export const Tas = React.forwardRef(function Tas({ e, etiket, tur = 'koyu', simg
   );
 });
 
+// Sekmenin üstündeki alt sekmeler: ikişerli eş düğmeler. l: [anahtar, ad, sayı]
+export const AltSekmeler = ({ l, v, sec }) => <Izgara stil={{ marginBottom: ARA.l }}>{l.map(([k, ad, n]) => <Tas key={k} dar={8} e={n ? `${ad}, ${n}` : ad} etiket={`${k === v ? 'Seçili, ' : ''}${ad}${n ? `, ${n}` : ''}`} secili={k === v} ses="secildi" bas={() => sec(k)} />)}</Izgara>;
+
 // Liste satırı
 export function Satir({ e, etiket, deger, yan, tehlike, bas, simge, son, sag, pasif, durum, rol, ses = 'dugme', eylemler }) {
   const { r } = useTema();

@@ -3,6 +3,7 @@
 // orada çok oturumla çalışacak. Bağlantı türünü bilmez: istek(oturum, ad, veri) alır, gonder(oturum, tur, veri) ile iletir.
 import { kucukHarf } from './dil';
 import { oyunBul, OYUNLAR } from '../oyunlar';
+import { ulkeAdi } from '../veri/ulkeler';
 import { yeniMasa, baslat, hamleYap, botHamlesi, masaGorunumu, izleyiciGorunumu, ipucu } from './masa';
 
 export const BOT_ADLARI = ['Defne', 'Kerem', 'Nehir', 'Aras', 'Zeynep', 'Toprak', 'Leyla', 'Ozan', 'İpek', 'Deniz', 'Selim', 'Yaman'];
@@ -27,6 +28,7 @@ export class SunucuCekirdegi {
     this.salon = (durum && durum.salon) || [];
     this.hiz = {}; this.cikis = {};
     this.hesaplar = (durum && durum.hesaplar) || {};
+    for (const x of Object.values(this.hesaplar)) { x.gelen = x.gelen || []; x.giden = x.giden || []; }
     this.belirtecler = (durum && durum.belirtecler) || {};
     this.masalar = (durum && durum.masalar) || {};
     // Listeden çıkarılmış oyunun açık masası sürdürülemez
@@ -133,8 +135,13 @@ export class SunucuCekirdegi {
   // ---- yardımcılar
   profil(h) {
     const x = this.hesaplar[h];
-    return { ad: x.ad, simge: x.simge, puan: x.puan, seviye: seviye(x.puan), istat: x.istat, gecmis: x.gecmis, seri: x.seri, enSeri: x.enSeri, kayit: x.kayit, yarim: x.yarim || 0, kimden: x.kimden || 'herkes', kupa: x.kupa || 0 };
+    return { ad: x.ad, simge: x.simge, puan: x.puan, seviye: seviye(x.puan), istat: x.istat, gecmis: x.gecmis, seri: x.seri, enSeri: x.enSeri, kayit: x.kayit, yarim: x.yarim || 0, kimden: x.kimden || 'herkes', kupa: x.kupa || 0, bilgi: { dogum: null, cinsiyet: null, ulke: null, ...x.bilgi } };
   }
+  iliski(ben, h) { const x = this.hesaplar[ben]; return { arkadas: x.arkadas.includes(h), giden: x.giden.includes(h), gelen: x.gelen.includes(h), engel: x.engel.includes(h) }; }
+  yas(x) { const d = x.bilgi && x.bilgi.dogum; if (!d) return null; const [y, a, g] = d.split('-').map(Number), t = new Date(this.simdi() + 3 * 3600000); return t.getUTCFullYear() - y - (t.getUTCMonth() + 1 < a || (t.getUTCMonth() + 1 === a && t.getUTCDate() < g) ? 1 : 0); }
+  // İki hesap arasındaki istekleri ve arkadaşlığı siler
+  bagKopar(a, b) { for (const [p, q] of [[a, b], [b, a]]) for (const l of ['arkadas', 'gelen', 'giden']) this.hesaplar[p][l] = this.hesaplar[p][l].filter((x) => x !== q); }
+  arkadasYap(a, b) { this.bagKopar(a, b); this.hesaplar[a].arkadas.push(b); this.hesaplar[b].arkadas.push(a); }
   cevrimici(h) { return Object.values(this.oturumlar).includes(h); }
   ilet(h, tur, veri) { for (const o in this.oturumlar) if (this.oturumlar[o] === h) this.gonder(o, tur, veri); }
   arkadasaHaber(h) { for (const x in this.hesaplar) if (this.hesaplar[x].arkadas.includes(h)) this.ilet(x, 'arkadas', null); }
@@ -303,7 +310,7 @@ export class SunucuCekirdegi {
 }
 
 const ACIK = new Set(['kayit', 'giris', 'surdur']);
-const bosHesap = (ad, tuz, ozet, an) => ({ ad, tuz, ozet, kayit: an, simge: 0, puan: 0, istat: {}, gecmis: [], arkadas: [], engel: [], seri: 0, enSeri: 0 });
+const bosHesap = (ad, tuz, ozet, an) => ({ ad, tuz, ozet, kayit: an, simge: 0, puan: 0, istat: {}, gecmis: [], arkadas: [], gelen: [], giden: [], engel: [], seri: 0, enSeri: 0 });
 
 const ISTEK = {
   async kayit({ ad, parola }, _, oturum) {
@@ -351,7 +358,7 @@ const ISTEK = {
     this.salon = this.salon.filter((s) => s.h !== ben);
     for (const h in this.hesaplar) if (this.hesaplar[h].mesaj) delete this.hesaplar[h].mesaj[ben];
     for (const b in this.belirtecler) if (this.belirtecler[b] === ben) delete this.belirtecler[b];
-    for (const h in this.hesaplar) for (const l of ['arkadas', 'engel']) this.hesaplar[h][l] = this.hesaplar[h][l].filter((q) => q !== ben);
+    for (const h in this.hesaplar) for (const l of ['arkadas', 'gelen', 'giden', 'engel']) this.hesaplar[h][l] = this.hesaplar[h][l].filter((q) => q !== ben);
     delete this.oturumlar[oturum];
     this.yaz();
   },
@@ -602,25 +609,57 @@ const ISTEK = {
   arkadaslar(_, ben) {
     const x = this.hesaplar[ben];
     const g = (h) => { const m = this.masasi(h); return { ad: this.hesaplar[h].ad, simge: this.hesaplar[h].simge, seviye: seviye(this.hesaplar[h].puan), cevrimici: this.cevrimici(h), masa: m && m.durum === 'bekliyor' && m.acik ? m.id : null, izle: m && m.durum === 'oynaniyor' && m.acik ? m.id : null, oyun: m ? m.oyun : null }; };
-    return { arkadas: x.arkadas.map(g), engel: x.engel.map((h) => this.hesaplar[h].ad) };
+    const sirali = (l) => l.filter((h) => this.hesaplar[h]).map(g).sort((a, b) => a.ad.localeCompare(b.ad, 'tr'));
+    return { arkadas: sirali(x.arkadas).sort((a, b) => b.cevrimici - a.cevrimici), gelen: sirali(x.gelen), giden: sirali(x.giden), engel: x.engel.map((h) => this.hesaplar[h].ad) };
   },
+  // Arkadaşlık karşılıklıdır: istek gider, kabul edilince iki listeye de yazılır. Karşı taraf zaten istemişse hemen arkadaş olunur
   arkadasEkle({ ad }, ben) {
-    const h = kucuk(ad);
+    const h = kucuk(ad), x = this.hesaplar[ben], y = this.hesaplar[h];
     if (!h) olmaz('Önce kullanıcı adını yaz.');
     if (h === ben) olmaz('Kendini arkadaş ekleyemezsin.');
-    if (!this.hesaplar[h]) olmaz('Bu adda bir oyuncu bulunamadı.');
-    const x = this.hesaplar[ben];
-    if (x.arkadas.includes(h)) olmaz('Bu oyuncu zaten arkadaş listende.');
-    x.arkadas.push(h); x.engel = x.engel.filter((q) => q !== h);
-    this.yaz();
+    if (!y) olmaz('Bu adda bir oyuncu bulunamadı.');
+    if (x.arkadas.includes(h)) olmaz('Bu oyuncu zaten arkadaşın.');
+    if (x.engel.includes(h)) olmaz('Bu oyuncuyu engelledin. Önce engeli kaldır.');
+    if (x.gelen.includes(h)) { ISTEK.istekCevap.call(this, { ad, kabul: true }, ben); return { arkadas: true }; }
+    if (x.giden.includes(h)) olmaz('Bu oyuncuya zaten istek gönderdin, cevabı bekleniyor.');
+    if (y.engel.includes(ben) || y.kimden === 'kimse') olmaz('Bu oyuncu arkadaşlık isteği almıyor.');
+    if (x.giden.length >= 50) olmaz('Cevap bekleyen çok isteğin var. Önce bazılarını geri çek.');
+    this.hizSinir(ben);
+    x.giden.push(h); y.gelen.push(ben);
+    this.ilet(h, 'arkadasIstegi', x.ad); this.yaz();
+    return { arkadas: false };
   },
-  arkadasSil({ ad }, ben) { const x = this.hesaplar[ben]; x.arkadas = x.arkadas.filter((q) => q !== kucuk(ad)); this.yaz(); },
+  istekCevap({ ad, kabul }, ben) {
+    const h = kucuk(ad), x = this.hesaplar[ben];
+    if (!x.gelen.includes(h) || !this.hesaplar[h]) olmaz('Bu istek artık yok.');
+    if (kabul) { this.arkadasYap(ben, h); this.ilet(h, 'duyuru', `${x.ad} arkadaşlık isteğini kabul etti`); } else this.bagKopar(ben, h);
+    this.ilet(h, 'arkadas', null); this.yaz();
+  },
+  istekGeri({ ad }, ben) { const h = kucuk(ad); if (!this.hesaplar[ben].giden.includes(h)) olmaz('Bu istek artık yok.'); this.bagKopar(ben, h); this.ilet(h, 'arkadas', null); this.yaz(); },
+  arkadasSil({ ad }, ben) { const h = kucuk(ad); if (!this.hesaplar[h]) olmaz('Bu oyuncu bulunamadı.'); this.bagKopar(ben, h); this.ilet(h, 'arkadas', null); this.yaz(); },
   engelle({ ad }, ben) {
     const h = kucuk(ad), x = this.hesaplar[ben];
     if (!this.hesaplar[h] || h === ben) olmaz('Bu oyuncu engellenemez.');
     if (!x.engel.includes(h)) x.engel.push(h);
-    x.arkadas = x.arkadas.filter((q) => q !== h);
+    this.bagKopar(ben, h); this.ilet(h, 'arkadas', null);
     this.yaz();
+  },
+  // Sekmelerdeki ve Menü'deki sayılar
+  sayilar(_, ben) { const x = this.hesaplar[ben]; return { mesaj: Object.entries(x.mesaj || {}).reduce((t, [h, k]) => t + (this.hesaplar[h] && !x.engel.includes(h) ? k.yeni : 0), 0), gelen: x.gelen.length, kisi: ISTEK.oyuncular.call(this, {}, ben).length }; },
+  // İsteğe bağlı profil bilgileri; null siler
+  profilDuzenle(v, ben) {
+    const b = { ...this.hesaplar[ben].bilgi };
+    if (v.dogum !== undefined) {
+      if (v.dogum !== null) {
+        const m = /^(\d{4})-(\d\d)-(\d\d)$/.exec(v.dogum), t = m && new Date(Date.UTC(+m[1], m[2] - 1, +m[3]));
+        if (!m || t.getUTCMonth() !== m[2] - 1 || t.getUTCDate() !== +m[3] || +m[1] < 1900 || t.getTime() > this.simdi()) olmaz('Bu tarih geçerli değil. Günü, ayı ve yılı kontrol et.');
+      }
+      b.dogum = v.dogum;
+    }
+    if (v.cinsiyet !== undefined) { if (![null, 'kadin', 'erkek'].includes(v.cinsiyet)) olmaz('Böyle bir seçenek yok.'); b.cinsiyet = v.cinsiyet; }
+    if (v.ulke !== undefined) { if (v.ulke !== null && !ulkeAdi(v.ulke)) olmaz('Bu ülke listede yok.'); b.ulke = v.ulke; }
+    this.hesaplar[ben].bilgi = b; this.yaz();
+    return this.profil(ben);
   },
   engelKaldir({ ad }, ben) { const x = this.hesaplar[ben]; x.engel = x.engel.filter((q) => q !== kucuk(ad)); this.yaz(); },
   sikayet({ ad, neden }, ben) { if (!this.hesaplar[kucuk(ad)]) olmaz('Bu oyuncu bulunamadı.'); this.sikayetler.push({ kim: ben, kime: kucuk(ad), neden: String(neden || '').slice(0, 200), an: this.simdi() }); this.yaz(); },
@@ -637,15 +676,15 @@ const ISTEK = {
   oyuncular(_, ben) {
     return [...new Set(Object.values(this.oturumlar))].filter((h) => h !== ben && this.hesaplar[h] && !this.engelli(ben, h)).map((h) => {
       const x = this.hesaplar[h], m = this.masasi(h);
-      return { ad: x.ad, simge: x.simge, seviye: seviye(x.puan), arkadas: this.hesaplar[ben].arkadas.includes(h), oyun: m ? m.oyun : null, masa: m && m.durum === 'bekliyor' && m.acik ? m.id : null, izle: m && m.durum === 'oynaniyor' && m.acik ? m.id : null };
-    }).sort((a, b) => b.arkadas - a.arkadas || a.ad.localeCompare(b.ad, 'tr'));
+      return { ad: x.ad, simge: x.simge, seviye: seviye(x.puan), ...this.iliski(ben, h), oyun: m ? m.oyun : null, masa: m && m.durum === 'bekliyor' && m.acik ? m.id : null, izle: m && m.durum === 'oynaniyor' && m.acik ? m.id : null };
+    }).sort((a, b) => a.ad.localeCompare(b.ad, 'tr'));
   },
-  salon(_, ben) { return this.salon.filter((s) => s.h === ben || (this.hesaplar[s.h] && !this.engelli(ben, s.h))).map((s) => ({ no: s.no, ad: s.ad, m: s.m, an: s.an, ben: s.h === ben })); },
+  salon(_, ben) { return this.salon.filter((s) => s.h === ben || (this.hesaplar[s.h] && !this.engelli(ben, s.h))).map((s) => ({ no: s.no, ad: s.ad, m: s.m, an: s.an, ben: s.h === ben, ...this.iliski(ben, s.h) })); },
   salonYaz({ m: metin }, ben) {
     metin = yazi(metin); this.hizSinir(ben);
     const s = { no: (this.salon.length ? this.salon[this.salon.length - 1].no : 0) + 1, h: ben, ad: this.hesaplar[ben].ad, m: metin, an: this.simdi() };
     this.salon.push(s); if (this.salon.length > 100) this.salon.shift();
-    for (const h of new Set(Object.values(this.oturumlar))) if (h === ben || !this.engelli(ben, h)) this.ilet(h, 'salon', { no: s.no, ad: s.ad, m: s.m, an: s.an, ben: h === ben });
+    for (const h of new Set(Object.values(this.oturumlar))) if (h === ben || !this.engelli(ben, h)) this.ilet(h, 'salon', { no: s.no, ad: s.ad, m: s.m, an: s.an, ben: h === ben, ...this.iliski(h, ben) });
     this.yaz();
   },
   // Özel mesajlar: karşıdaki çevrimdışıysa da kalır, girince okur
@@ -674,7 +713,9 @@ const ISTEK = {
   oyuncu({ ad }, ben) {
     const h = kucuk(ad), x = this.hesaplar[h];
     if (!x || x.engel.includes(ben)) olmaz('Bu oyuncu bulunamadı.');
-    return { ad: x.ad, simge: x.simge, seviye: seviye(x.puan), puan: x.puan, istat: x.istat, yarim: x.yarim || 0, cevrimici: this.cevrimici(h), arkadas: this.hesaplar[ben].arkadas.includes(h), engel: this.hesaplar[ben].engel.includes(h) };
+    // Yaşı yalnız arkadaşları görür; 18 yaşından küçüğün yaşı kimseye gitmez
+    const m = this.masasi(h), y = this.yas(x), yasi = y !== null && y >= 18 && this.hesaplar[ben].arkadas.includes(h) ? y : null;
+    return { ad: x.ad, simge: x.simge, seviye: seviye(x.puan), puan: x.puan, istat: x.istat, yarim: x.yarim || 0, cevrimici: this.cevrimici(h), ...this.iliski(ben, h), kayit: x.kayit, cinsiyet: (x.bilgi && x.bilgi.cinsiyet) || null, ulke: (x.bilgi && x.bilgi.ulke) || null, yas: yasi, masa: m && m.durum === 'bekliyor' && m.acik ? m.id : null, izle: m && m.durum === 'oynaniyor' && m.acik ? m.id : null };
   },
   izle({ id }, ben) {
     const m = this.masalar[String(id || '').trim()] || olmaz('Bu numarada bir masa yok.');

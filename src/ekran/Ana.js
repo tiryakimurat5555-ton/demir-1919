@@ -1,30 +1,26 @@
 // Ana menü, yeni masa, kurulu masalar ve kayıtlı masalar
 import React, { useEffect, useRef, useState } from 'react';
-import { ScrollView, View } from 'react-native';
-import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { View } from 'react-native';
 import Svg from 'react-native-svg';
 import { IKON } from '../arayuz/ikon';
 import { ARA, useTema } from '../arayuz/tema';
-import { BosEkran, GIZLI, Girdi, Logo, odakla, Panel, Satir, Sayfa, Tas, Yazi } from '../arayuz/bilesen';
+import { BosEkran, Girdi, Panel, Satir, Sayfa, Tas } from '../arayuz/bilesen';
 import { OyunSimge } from '../arayuz/gorsel';
 import { OBEKLER, oyunBul } from '../oyunlar';
 import { ayarYaz, masaIstegi, useAyar } from '../arayuz/ayarlar';
+import { AY } from './Kisiler';
 import { KategoriListesi, Kurallar, OyunListesi } from './OyunSayfasi';
-import { MenuDugmesi, UygulamaMenusu } from './Menu';
 import { cevrimici } from '../sunucu';
 import { turnuvaOyunlari } from '../cekirdek/sunucu';
 
 const durumAdi = (d) => (d === 'oynaniyor' ? 'oyun sürüyor' : d === 'bitti' ? 'oyun bitti' : 'oyuncu bekliyor');
 
-export default function Ana({ git, istek, tik, hataSoyle }) {
+// Oyunlar sekmesinin içi
+export default function AnaIci({ git, istek, tik, hataSoyle }) {
   const { r } = useTema();
   const a = useAyar();
-  const kenar = useSafeAreaInsets();
-  const ref = useRef(null);
-  const [menu, setMenu] = useState(false);
-  const [say, setSay] = useState({ kurulu: 0, kayitli: 0, kisi: 0, yeni: 0, gun: null });
-  useEffect(() => { odakla(ref); }, []);
-  useEffect(() => { Promise.all([istek('masalar'), istek('kayitlar'), istek('oyuncular'), istek('mesajlar'), istek('gunluk')]).then(([a, b, c, d, e]) => setSay({ gun: e.tamam ? e.veri : null, kisi: c.tamam ? c.veri.length : 0, yeni: d.tamam ? d.veri.reduce((t, x) => t + x.yeni, 0) : 0, kurulu: a.tamam ? a.veri.length : 0, kayitli: b.tamam ? b.veri.length : 0 })); }, [tik]);
+  const [say, setSay] = useState({ kurulu: 0, kayitli: 0, gun: null });
+  useEffect(() => { Promise.all([istek('masalar'), istek('kayitlar'), istek('gunluk')]).then(([a, b, e]) => setSay({ gun: e.tamam ? e.veri : null, kurulu: a.tamam ? a.veri.length : 0, kayitli: b.tamam ? b.veri.length : 0 })); }, [tik]);
   // Rotorda son oynanan oyunlar: ana ekrandan çıkmadan masa kurulur
   const hizliKur = a.sonOyunlar.filter(oyunBul).map((id) => ({ e: `${oyunBul(id).ad} masası kur`, bas: async () => { const y = await istek('masaKur', masaIstegi(a, oyunBul(id))); if (!y.tamam) return hataSoyle(y.hata); git('masa'); } }));
   const gunBas = async () => {
@@ -33,22 +29,15 @@ export default function Ana({ git, istek, tik, hataSoyle }) {
   // Ana ekran tek sütun listedir: her satır bir iş; sayı yalnız varsa yazılır
   const satir = (ikon, e, bas, p = {}) => <Satir key={ikon} e={e} bas={bas} simge={<View style={{ width: 34, alignItems: 'center' }}><Svg width="30" height="30" viewBox="0 0 24 24">{IKON[ikon](p.on ? r.safran : r.fildisi)}</Svg></View>} deger={p.ek || undefined} yan={p.yan} eylemler={p.eylemler} son={p.son} />;
   return (
-    <ScrollView style={{ flex: 1, backgroundColor: r.zemin }} contentContainerStyle={{ flexGrow: 1, paddingTop: kenar.top + ARA.l, paddingBottom: kenar.bottom + ARA.l, paddingHorizontal: ARA.l, width: '100%', maxWidth: 620, alignSelf: 'center' }}>
-      <View style={{ flexDirection: 'row', alignItems: 'center', gap: ARA.m, marginBottom: ARA.xl }}>
-        <MenuDugmesi ac={() => setMenu(true)} />
-        <Yazi ref={ref} boy="baslik" agirlik="agir" baslik numberOfLines={1} adjustsFontSizeToFit stil={{ flex: 1, minWidth: 0 }}>Masabaşı</Yazi>
-        <Logo boy={48} />
-      </View>
       <View>
         {satir('yeni', 'Yeni masa kur', () => git('yeniMasa'), { on: true, eylemler: hizliKur })}
         {say.gun && oyunBul(say.gun.oyun) ? satir('gun', `Günün oyunu: ${oyunBul(say.gun.oyun).ad}`, gunBas, { ek: (say.gun.tamam ? 'bugün kazandın' : 'kazanırsan 50 puan') + (say.gun.seri > 1 ? `, ${say.gun.seri} gün üst üste` : '') }) : null}
         {satir('kurulu', 'Kurulu masalar', () => git('kurulu'), { yan: true, ek: say.kurulu ? `${say.kurulu} masa` : null })}
         {satir('kayitli', 'Kayıtlı masalar', () => git('kayitli'), { yan: true, ek: say.kayitli ? `${say.kayitli} masa` : null })}
-        {satir('arkadas', 'Oyun salonu', () => git('salon'), { ek: !cevrimici ? null : say.yeni ? `${say.yeni} yeni mesaj` : `${say.kisi} kişi çevrimiçi` })}
+        {satir('kupa', 'Turnuva', () => git('turnuva'))}
+        {satir('sirala', 'Sıralama', () => git('siralama'))}
         {satir('ayar', 'Ayarlar', () => git('ayarlar'), { son: true })}
       </View>
-      <UygulamaMenusu acik={menu} kapat={() => setMenu(false)} git={git} />
-    </ScrollView>
   );
 }
 
@@ -117,7 +106,6 @@ export function Kurulu({ geri, git, istek, tik, hataSoyle }) {
   );
 }
 
-const AY = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
 const tarih = (an) => { const d = new Date(an), i = (x) => String(x).padStart(2, '0'); return `${d.getDate()} ${AY[d.getMonth()]} ${i(d.getHours())}.${i(d.getMinutes())}`; };
 // Dokununca oyun kaldığı yerden sürer. Kayıtta başka gerçek oyuncu varsa önce ona sorulur (kayitCagri)
 export function Kayitli({ geri, git, istek, tik, hataSoyle, bildir }) {

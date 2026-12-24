@@ -29,7 +29,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   sira (coklu, grup, istaka, masa, el, kolon, buyuk, tekOge), siralar (satirlar), tahta dogrudan (tek adımlık hamle listesi), mangala (benim, rakip, hz), liste, tahta (gidis: kaynak → hedef), tavla, dort, zincir, perler, tombala, yol, kizma, emlak, kelime, harfler, soru.
 - src/cekirdek/sunucu.js: SunucuCekirdegi (hesap, lobi, masa, sohbet, arkadaş, engel, şikâyet, davet, seviye). Telefonda src/sunucu/yerel.js
   sarar; internet için src/sunucu/uzak.js + ayar.js SUNUCU_ADRESI. Ayrıntı belgeler/PROTOKOL.md.
-- src/ekran: Giris, Ana (ana menü; YeniMasa, Kurulu, Kayitli), Kisiler (Arkadaslar, Profil), OyunSayfasi (Kurallar, Secenekler), Masa (Bekleme, Oynanis, Sohbet), Ayarlar. App.js: ekran yığını, bildirimler.
+- src/ekran: Giris, Sekmeler (kök, alt sekmeler), Menu (sol üst), Ana (Oyunlar sekmesi; YeniMasa, Kurulu, Kayitli), Kisiler (arkadaşlar, online oyuncular, profiller, kisiEylemleri), Salon (mesajlar, genel sohbet, sıralama, turnuva), OyunSayfasi (Kurallar, Secenekler), Masa (Bekleme, Oynanis, Sohbet), Ayarlar. App.js: ekran yığını, bildirimler.
 - src/ses/ses.js: efektler (iPhone düzeltmeleri: sessiz döngü, keepAudioSessionActive, seekTo bekleme; yalnız iOS). src/ses/anlatici.js:
   VoiceOver duyurusu (kuyruklu) ya da expo-speech. Sesler araclar/sesler.py ile kodla üretilir. Simge araclar/simge.py.
 - Çizimler src/arayuz/gorsel.js (SVG). Yeni oyuna CIZ[id] eklenir, sağ altta braille baş harf kendiliğinden gelir.
@@ -85,6 +85,8 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   sağ üst Seçenekler = oyun ve masa (MasaSecenekleri), sol üst Menü = uygulama (UygulamaMenusu: Ana ekrana dön, Oyun salonu, Ayarlar). Menü'ye başka ne geleceğini Murat söyleyecek.
 - 9.2 (24 Aralık, Murat): Seçenekler düğmesinin rotoru; masadayken ana ekrana dönmek yok ("Masadan ayrıl diyip ayrılacak"); iki kişilik masada yer değiştirme yok; Menü geri düğmesi olmayan her sayfada ("her şekilde ulaşılması gereken seçenekler koyacağız").
 - 9.3 (24 Aralık, Murat): kopan oyuncu kuralları: bekleyen masa 10 dakikada kapanır, oyunda 45 saniyede yerine bot geçer, dönünce bot gider (PROTOKOL.md "Bağlantısı kopan oyuncu"). Herkes koparsa oyunun bekleyip kayda taşınması benim ekim.
+- 10.0 (24 Aralık, Murat): alt sekmeler ve alt sekmeleri, karşılıklı arkadaşlık istekleri, profil sayfası ve Profilini düzenle (doğum tarihi, cinsiyet, ülke), Menü'de Online oyuncular, oyuncu rotoru. "Oyun salonu" ekranı kalktı.
+  Yaş gizliliği kuralı benim ekim (PROTOKOL.md). testler/kisiler.test.js.
 
 ## Yayın
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,

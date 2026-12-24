@@ -12,7 +12,7 @@ Oyun motorları, hamle denetimi, bilgisayar rakipler ve gizli bilgi süzgeci (`m
 Gidiş `{no, istek, veri}` · yanıt `{no, tamam:true, veri}` ya da `{no, tamam:false, hata}` · bildirim `{tur, veri}`
 
 Giriş istemeyen istekler: `kayit {ad, parola}`, `giris {ad, parola}`, `surdur {belirtec}`.
-Diğerleri: `cikis ben simge parola hesapSil masalar masam masaKur katil ayril botEkle kaldir{k|ad} yerDegis{k,ad|k2} baslat{doldur} ayarDegis{ayar,sure,hiz,acik} masaKaydet kayitlar kayitAc{id} kayitCevap{id,cevap} kayitSil{id} hamle sohbet arkadaslar arkadasEkle arkadasSil engelle engelKaldir sikayet davet siralama{oyun} oyuncular oyuncu{ad} salon salonYaz{m} mesajlar mesajYaz{ad,m} mesajOku{ad} mesajSil{ad} kimden{kimden} izle{id} izleBirak ipucu geriAl gunluk turnuva turnuvaKur{oyun} turnuvaMac`.
+Diğerleri: `cikis ben simge parola hesapSil masalar masam masaKur katil ayril botEkle kaldir{k|ad} yerDegis{k,ad|k2} baslat{doldur} ayarDegis{ayar,sure,hiz,acik} masaKaydet kayitlar kayitAc{id} kayitCevap{id,cevap} kayitSil{id} hamle sohbet arkadaslar arkadasEkle arkadasSil istekCevap{ad,kabul} istekGeri{ad} engelle engelKaldir sayilar profilDuzenle{dogum,cinsiyet,ulke} sikayet davet siralama{oyun} oyuncular oyuncu{ad} salon salonYaz{m} mesajlar mesajYaz{ad,m} mesajOku{ad} mesajSil{ad} kimden{kimden} izle{id} izleBirak ipucu geriAl gunluk turnuva turnuvaKur{oyun} turnuvaMac`.
 Bildirimler: `masa` (oyuncuya özel masa görünümü), `profil`, `lobi`, `arkadas`, `davet`, `cikarildin`, `cikarildin_masa`, `baglanti`, `salon` (genel sohbet satırı), `mesaj` (özel mesaj), `arkadasGeldi`, `duyuru` (söylenecek metin), `kayitCagri` {id, kimden, oyun}, `kayitCagriKapan` id, `masayaGit` (masa görünümü).
 
 ## İnternet sunucusu (sunucu/worker.js)
@@ -39,3 +39,8 @@ Eksikler: belirteçlere son kullanma tarihi, şikâyetler için yönetim ekranı
 - Oyun sürerken, masada bağlı başka oyuncu varsa: 45 saniye sonra yerine bot oynar (`vekil`), dönünce yerini geri alır. Kimse bağlı değilse oyun bekler, 10 dakika sonra kayıtlı masalara taşınır; dönünce `duyuru` gider. Turnuva maçı bekler.
 - Kopma anı koltukta (`kopAn`) saklanır, sunucu yeniden başlasa da süre işler. Telefon içi sunucuda (kopmaBekle 0) bunların hiçbiri yoktur.
 - Yoklama: uygulama 10 saniyede bir `ping` yollar, sunucu `pong` döner; 35 saniye ses çıkmazsa bağlantı kopmuş sayılır, 45 saniye bundan sonra işler. Yeniden bağlanınca uygulama içi `surdu` bildirimi masayı tazeler.
+
+## Arkadaşlık ve profil
+- Arkadaşlık karşılıklıdır: `arkadasEkle` istek yollar (karşıya `arkadasIstegi`), `istekCevap` kabul edince iki listeye yazılır. Karşı taraf zaten istemişse hemen arkadaş olunur (`{arkadas: true}`). Çıkarma ve engelleme iki taraftan da siler.
+- `arkadaslar` → {arkadas, gelen, giden, engel}; `sayilar` → {mesaj, gelen, kisi}; `oyuncular` alfabetiktir.
+- Profil bilgisi isteğe bağlıdır (`hesap.bilgi`). Doğum tarihi hiç kimseye gitmez; `oyuncu` yanıtında `yas` yalnız arkadaşa ve yalnız 18 yaş ve üstü için döner.

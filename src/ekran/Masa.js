@@ -51,11 +51,11 @@ function useOlaylar(masa) {
   }, [masa]);
 }
 
-export default function Masa({ masa, istek, git, geri, ana, hataSoyle, bildir }) {
+export default function Masa({ masa, istek, git, geri, ana, say, hataSoyle, bildir }) {
   const { r } = useTema();
   useOlaylar(masa);
   if (!masa) return <Sayfa ad="Masa" geri={ana}><Yazi>Şu anda bir masada değilsin.</Yazi><Tas tur="ana" stil={{ marginTop: ARA.l }} e="Oyunlara dön" bas={ana} /></Sayfa>;
-  const p = { masa, istek, git, geri, ana, hataSoyle, bildir };
+  const p = { masa, istek, git, geri, ana, say, hataSoyle, bildir };
   if (masa.izleyici) return <Izleme {...p} />;
   return masa.durum === 'bekliyor' ? <Bekleme {...p} /> : <Oynanis {...p} />;
 }
@@ -82,7 +82,7 @@ function Sohbet({ masa, istek, hataSoyle, bildir }) {
   const yolla = async (x) => { const y = await istek('sohbet', { m: x }); if (!y.tamam) return hataSoyle(y.hata); setM(''); cal('mesaj'); };
   const is = async (i, v, m) => { const y = await istek(i, v); y.tamam ? bildir(m) : hataSoyle(y.hata); setKisi(null); };
   const kisiEylem = (ad) => [
-    { e: 'Arkadaş ekle', bas: () => is('arkadasEkle', { ad }, `${ad} arkadaş listene eklendi`) },
+    { e: 'Arkadaş olarak ekle', bas: () => is('arkadasEkle', { ad }, `${ad} oyuncusuna istek gönderildi`) },
     { e: 'Şikâyet et', bas: () => is('sikayet', { ad, neden: 'sohbet' }, 'Şikâyetin kaydedildi') },
     { e: 'Engelle, mesajlarını gösterme', bas: () => is('engelle', { ad }, `${ad} engellendi`) },
   ];
@@ -179,7 +179,7 @@ function MasaSecenekleri({ masa, istek, ana, hataSoyle, bildir, panel, setPanel,
   );
 }
 
-function Bekleme({ masa, istek, git, ana, hataSoyle, bildir }) {
+function Bekleme({ masa, istek, git, ana, say, hataSoyle, bildir }) {
   const { r } = useTema();
   const a = useAyar();
   const o = oyunBul(masa.oyun);
@@ -200,16 +200,16 @@ function Bekleme({ masa, istek, git, ana, hataSoyle, bildir }) {
         <View accessible style={{ flex: 1 }}><Yazi agirlik="agir">{`${masa.acik ? 'Açık masa' : 'Gizli masa'}, numarası ${masa.id}`}</Yazi><Yazi>{ayarMetni(o, masa.ayar, n) || o.ozet}</Yazi></View>
       </View>
       <Bolum ad={`Oturanlar, ${n} / ${o.enCok}`} stil={{ marginTop: ARA.l }}>
-        {masa.koltuklar.map((k, i) => <Satir key={i} simge={<KisiSimge n={k.simge} boy={38} />} e={k.ad} yan deger={i === masa.ben ? 'Sen' : k.bot ? 'Bot' : k.kopuk ? 'Bağlantısı koptu' : 'Oyuncu'} son={i === n - 1} eylemler={i === masa.ben ? null : [masa.kurucu && { e: 'Masadan at', bas: () => yap('kaldir', { k: i }) }, !k.bot && { e: 'Arkadaş ekle', bas: async () => { if (await yap('arkadasEkle', { ad: k.ad })) bildir(`${k.ad} arkadaş listene eklendi`); } }]} />)}
+        {masa.koltuklar.map((k, i) => <Satir key={i} simge={<KisiSimge n={k.simge} boy={38} />} e={k.ad} yan deger={i === masa.ben ? 'Sen' : k.bot ? 'Bot' : k.kopuk ? 'Bağlantısı koptu' : 'Oyuncu'} son={i === n - 1} bas={k.bot || i === masa.ben ? undefined : () => git('oyuncu', { ad: k.ad })} eylemler={i === masa.ben ? null : [masa.kurucu && { e: 'Masadan at', bas: () => yap('kaldir', { k: i }) }, !k.bot && { e: 'Mesaj gönder', bas: () => git('yazisma', { ad: k.ad }) }, !k.bot && { e: 'Arkadaş olarak ekle', bas: async () => { if (await yap('arkadasEkle', { ad: k.ad })) bildir(`${k.ad} oyuncusuna istek gönderildi`); } }, !k.bot && { e: 'Profilini gör', bas: () => git('oyuncu', { ad: k.ad }) }]} />)}
       </Bolum>
       {masa.izleyen && masa.izleyen.length ? <Yazi renk={r.soluk} stil={{ marginTop: ARA.m }}>{`İzleyen: ${masa.izleyen.join(', ')}`}</Yazi> : null}
       <MasaSecenekleri {...{ masa, istek, ana, hataSoyle, bildir, panel, setPanel }} kapatAd="Masaya dön" />
-      <UygulamaMenusu acik={panel === 'menu'} kapat={() => setPanel(null)} git={git} kapatAd="Masaya dön" />
+      <UygulamaMenusu acik={panel === 'menu'} kapat={() => setPanel(null)} git={git} masada say={say} kapatAd="Masaya dön" />
     </Sayfa>
   );
 }
 
-function Oynanis({ masa, istek, git, ana, hataSoyle, bildir }) {
+function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
   const { r } = useTema();
   const kenar = useSafeAreaInsets();
   const o = oyunBul(masa.oyun);
@@ -343,7 +343,7 @@ function Oynanis({ masa, istek, git, ana, hataSoyle, bildir }) {
           <Tas tur="ana" e="Söyle" ses={null} bas={() => { setSoru(null); yap({ ...soru.girdi.h, [soru.girdi.alan]: girdi }); }} />
         </> : soru ? soru.secenek.map((s, i) => <Tas key={i} tur="acik" e={s.e} ses={s.secenek ? 'dugme' : null} bas={() => { if (s.secenek) return setSoru({ ad: s.soru || s.e, metin: s.metin, secenek: s.secenek }); setSoru(null); yap(s.h); }} />) : null}
       </Panel>
-      <UygulamaMenusu acik={panel === 'menu'} kapat={() => setPanel(null)} git={git} kapatAd={bitti ? 'Kapat' : 'Oyuna dön'} />
+      <UygulamaMenusu acik={panel === 'menu'} kapat={() => setPanel(null)} git={git} masada say={say} kapatAd={bitti ? 'Kapat' : 'Oyuna dön'} />
       <MasaSecenekleri {...{ masa, istek, ana, hataSoyle, bildir, panel, setPanel }} kapatAd={bitti ? 'Kapat' : 'Oyuna dön'} oyunEylem={birak} ust={<>
         {g.duzen && !bitti ? <SecimSatiri ad="Taşların dizilişi" v={g.duzen.v} secenekler={g.duzen.secenekler} sec={(v) => yap({ k: 'duzen', v })} /> : null}
         {yardim.map((x) => <Satir key={x.e} e={x.e} bas={() => { setPanel(null); setTimeout(x.bas, 400); }} />)}

@@ -71,7 +71,7 @@ test('arkadaş, davet, engel', async () => {
   const s = kur();
   for (const [o, ad] of [['a', 'Murat'], ['b', 'Bahar']]) iyi(await s.i(o, 'kayit', { ad, parola: 'gizli12' }));
   kotu(await s.i('a', 'arkadasEkle', { ad: 'yok' }));
-  iyi(await s.i('a', 'arkadasEkle', { ad: 'bahar' }));
+  iyi(await s.i('a', 'arkadasEkle', { ad: 'bahar' })); iyi(await s.i('b', 'istekCevap', { ad: 'Murat', kabul: true }));
   expect(iyi(await s.i('a', 'arkadaslar')).arkadas[0].cevrimici).toBe(true);
   iyi(await s.i('a', 'masaKur', { oyun: 'tavla' }));
   iyi(await s.i('a', 'davet', { ad: 'Bahar' }));

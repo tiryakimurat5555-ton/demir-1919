@@ -31,11 +31,11 @@ test('özel mesaj: çevrimdışına kalır, okununca sıfırlanır, izin ayarı'
   expect(iyi(await s.i('b', 'mesajlar'))[0]).toMatchObject({ ad: 'Murat', yeni: 1, son: 'Akşam oynayalım', benden: false });
   expect(iyi(await s.i('b', 'mesajOku', { ad: 'Murat' })).length).toBe(1); expect(iyi(await s.i('b', 'mesajlar'))[0].yeni).toBe(0);
   iyi(await s.i('b', 'kimden', { kimden: 'arkadas' })); kotu(await s.i('a', 'mesajYaz', { ad: 'Bahar', m: 'selam' }));
-  iyi(await s.i('b', 'arkadasEkle', { ad: 'Murat' })); iyi(await s.i('a', 'mesajYaz', { ad: 'Bahar', m: 'selam' })); expect(tur(s, 'b', 'mesaj').length).toBe(1);
+  iyi(await s.i('b', 'arkadasEkle', { ad: 'Murat' })); iyi(await s.i('a', 'istekCevap', { ad: 'Bahar', kabul: true })); iyi(await s.i('a', 'mesajYaz', { ad: 'Bahar', m: 'selam' })); expect(tur(s, 'b', 'mesaj').length).toBe(1);
   iyi(await s.i('a', 'hesapSil', { parola: 'gizli12' })); expect(iyi(await s.i('b', 'mesajlar'))).toEqual([]);
 });
 test('arkadaş geldi duyurusu', async () => {
-  const s = kur(); await uc(s); iyi(await s.i('a', 'arkadasEkle', { ad: 'Bahar' })); s.koptu('b'); s.ilerle(5000);
+  const s = kur(); await uc(s); iyi(await s.i('a', 'arkadasEkle', { ad: 'Bahar' })); iyi(await s.i('b', 'istekCevap', { ad: 'Murat', kabul: true })); s.koptu('b'); s.ilerle(5000);
   iyi(await s.i('b', 'giris', { ad: 'Bahar', parola: 'gizli12' })); expect(tur(s, 'a', 'arkadasGeldi')).toEqual([]);
   s.koptu('b'); s.ilerle(200000); iyi(await s.i('b', 'giris', { ad: 'Bahar', parola: 'gizli12' })); expect(tur(s, 'a', 'arkadasGeldi')).toEqual(['Bahar']);
 });

@@ -61,12 +61,13 @@ Bir bilgi ekranda bir kez okunur:
 - Hesap, ayar ve salon işleri satırdır; satırların içinde düğme bulunmaz. Oyunlar her yerde alt alta listedir (`KategoriListesi`, `OyunListesi`): solda küçük oyun çizimi, sağında adı.
 - Boş ekran tek başına yazı değildir: çizim, bir cümle ve yapılacak iş (`BosEkran`).
 - Her ekran olabildiğince tek bakışta görülür; kaydırma son çaredir. Uzun metin, uzun liste ve az kullanılan işler panelde ya da kapalı bölümde durur.
-- Sadelik: işe yaramayacağı anda düğme gösterilmez. Sunucu bağlı değilken arkadaş, davet, masa numarası, sıra süresi; masada başka insan yokken sohbet ve oyunu bırakma çıkmaz.
+- Sadelik: işe yaramayacağı anda düğme gösterilmez. Sunucu bağlı değilken davet, masa numarası, sıra süresi; masada başka insan yokken sohbet ve oyunu bırakma çıkmaz.
   Bir iş ekranda bir kez bulunur, iki ayrı düğmesi olmaz.
-- Ana ekran sekmesiz bir menüdür: alt alta tek sütun liste (`Satir`, solda ikon): Yeni masa kur, Günün oyunu, Kurulu masalar, Kayıtlı masalar, Oyun salonu, Ayarlar. Oyun içi Menü ve Seçenekler de aynı biçimde listedir; kutu ve yan yana düğme kullanılmaz (Murat'ın isteği). Profil Ayarlar içindedir. Sol üstünde Menü durur.
+- Uygulamanın kökünde altta dört sekme vardır (`Sekmeler.js`): Oyunlar, Mesajlar, Arkadaşlar, Profil. Seçili sekme "Seçili, …" diye okunur, bekleyen varsa sayısı eklenir. Sekmenin içinde üstte alt sekmeler (`AltSekmeler`, ikişerli eş düğme): Mesajlar'da Özel mesajlar ve Genel sohbet; Arkadaşlar'da Arkadaşlarım, Gelen istekler, Gönderilen istekler, Engellenenler; Profil'de Bilgilerim ve Oyunlarım. Sekme değişince odak sekmede kalır.
+- Oyunlar sekmesi alt alta tek sütun listedir (`Satir`, solda ikon): Yeni masa kur, Günün oyunu, Kurulu masalar, Kayıtlı masalar, Turnuva, Sıralama, Ayarlar. Oyun içi Menü ve Seçenekler de aynı biçimde listedir; kutu ve yan yana düğme kullanılmaz (Murat'ın isteği). Sol üstünde Menü durur.
 - Oyuna dokunmak masayı kurar; ara sayfa yoktur. Masada yalnız kuran oturur ve masa Kurulu masalar listesine düşer. "Oyunu başlat" hep görünür, oyuncu yetmezken soluktur ve üstünde kaç kişi gerektiği yazar. Bot Seçenekler'den eklenir; gücü rastgeledir, hiçbir yerde yazmaz. Yanında yalnız "Bot" yazar, "bilgisayar" denmez.
 - Masada iki düğme vardır (beklerken, oyunda, sonuçta aynı): sağ üstte Seçenekler oyunla ve masayla ilgili her işi (`MasaSecenekleri`), sol üstte Menü uygulamanın kendi işlerini (`UygulamaMenusu`) alt alta listeler. Oyunun kuralları Seçenekler içindeki Oyun ayarları satırındadır ve oyun başına hatırlanır. Masadayken ana ekrana dönülmez: masadan yalnız Seçenekler içindeki Masadan ayrıl ile çıkılır, uygulama yeniden açılınca masaya gelinir. Seçenekler düğmesinin rotorunda Bot ekle, Masayı gizli yap, Masadan ayrıl vardır.
-- Menü geri taşı olmayan her ekranda sol üsttedir (ana ekran, masa); her yerden ulaşılması gereken işler oraya konur (src/ekran/Menu.js).
+- Menü geri taşı olmayan her ekranda sol üsttedir (sekmeler, masa); her yerden ulaşılması gereken işler oraya konur (src/ekran/Menu.js).
 - Yeni masa ekranı beş satırlık kategori listesidir: İskambil, Özel kartlar, Taş, Zar, Tahta ve zekâ. Dokununca o kategorinin oyun listesi yeni ekranda açılır; geri kategorilere döner. Turnuva da oyunu aynı yoldan seçtirir. Oyun seçimi: kuralı kısa, karşılıklı, eğlenceli.
 - Üst üste sıralar (Altıncı Alır, trenler, şehirler) `siralar` bölgesidir: her sıra ekran okuyucuda tek öğe, "ad, içerik, sayı" biçiminde okunur.
 - Üstteki bildirim 2 saniyede kalkar, düğmeleri örtmesin.
@@ -76,7 +77,7 @@ Bir bilgi ekranda bir kez okunur:
 - Mümkünse seçim yaptırmak yerine hazır hamle verilir (Farkle: "Tek 1, 100 puan").
 - İpucu ve Hamleni geri al: Seçenekler'in ilk satırları ve durum satırının rotor eylemi; yalnız botlara karşı. İpucu bildirimle görünür ve okunur.
 - Kazanınca Kutlama (src/arayuz/kutlama.js) bir kez renkli nokta döker; ekran okuyucu görmez, hareketi azalt açıksa çizilmez.
-- Oyun salonu: Turnuva (çevrimdışı da vardır), Genel sohbet, Çevrimiçi oyuncular, Mesajlar, Arkadaşlar, Sıralama. Sohbetlerde yazı kutusu üstte, en yeni yazı ilk sırada. Oyuncuyla yapılabilecek her iş tek listeden gelir (kisiEylemleri).
+- Menü'de Online oyuncular (alfabetik) ve Ayarlar vardır; masada sekmeler olmadığı için Mesajlar ve Arkadaşlar da eklenir. Oyuncu satırına dokunmak profilini açar, rotorda yapılabilecekler vardır. Sohbetlerde yazı kutusu üstte, en yeni yazı ilk sırada. Oyuncuyla yapılabilecek her iş tek listeden gelir (kisiEylemleri).
 
 ## Hareket
 Yalnız bir şeyin değiştiğini göstermek için: taş basılınca iner, yere düşen kart yerine oturur, zar döner. 200 milisaniyeyi geçmez

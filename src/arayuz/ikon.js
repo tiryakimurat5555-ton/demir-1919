@@ -3,6 +3,7 @@ import React from 'react';
 import { Circle, Path, Rect } from 'react-native-svg';
 
 export const IKON = {
+  oyun: (c) => <><Rect x="3" y="3" width="18" height="18" rx="4" fill="none" stroke={c} strokeWidth="2.400" /><Circle cx="8.500" cy="8.500" r="1.900" fill={c} /><Circle cx="12" cy="12" r="1.900" fill={c} /><Circle cx="15.500" cy="15.500" r="1.900" fill={c} /></>,
   sohbet: (c) => <Path d="M3 4h18v13H10l-5 4v-4H3Z" fill="none" stroke={c} strokeWidth="2.400" strokeLinejoin="round" />,
   mesaj: (c) => <><Rect x="2" y="5" width="20" height="14" rx="2" fill="none" stroke={c} strokeWidth="2.400" /><Path d="M3 7l9 7 9-7" fill="none" stroke={c} strokeWidth="2.400" /></>,
   oyuncu: (c) => <><Circle cx="12" cy="8" r="4.500" fill={c} /><Path d="M3 21c0-6 4-8 9-8s9 2 9 8Z" fill={c} /></>,
