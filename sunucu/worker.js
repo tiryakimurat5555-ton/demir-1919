@@ -59,7 +59,7 @@ export class Salon extends DurableObject {
       const y = await this.c.istek(o, v.istek, v.veri);
       this.yolla(o, { no: v.no, ...y });
     });
-    ws.addEventListener('close', () => this.kapat(o)); ws.addEventListener('error', () => this.kapat(o));
+    ws.addEventListener('close', () => { try { ws.close(1000); } catch (e) {} this.kapat(o); }); ws.addEventListener('error', () => this.kapat(o));
     return new Response(null, { status: 101, webSocket: ist });
   }
 }
