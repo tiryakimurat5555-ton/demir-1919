@@ -11,7 +11,7 @@ async function ozet(parola, tuz) {
   return onalti(await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: y.encode(tuz), iterations: 100000 }, k, 256));
 }
 const PARCA = 60; // sikayetler ve salon tek kayıt; hesap, masa ve belirteç ayrı ayrı saklanır
-const GIRIS = new Set(['giris', 'kayit', 'parola', 'hesapSil']);
+const GIRIS = new Set(['giris', 'kayit', 'parola', 'hesapSil', 'parolaKodu', 'parolaSifirla', 'mailDegis']);
 
 export class Salon extends DurableObject {
   constructor(ctx, env) {
@@ -22,7 +22,7 @@ export class Salon extends DurableObject {
       for (const [k, v] of await ctx.storage.list()) { this.son.set(k, v); const [t, ...r] = k.split(':'), id = r.join(':'); if (id) d[t][id] = JSON.parse(v); else d[t] = JSON.parse(v); }
       // Yükleme denemesinden (Deneme deposu, masabasi-sunucu.yml) yarım kalan sınama hesapları açılışta silinir
       for (const h in d.hesaplar) if (/^sinama_[abc][a-z0-9]{3,5}$/.test(h)) { delete d.hesaplar[h]; for (const b in d.belirtecler) if (d.belirtecler[b] === h) delete d.belirtecler[b]; for (const m in d.masalar) if (d.masalar[m].kuranH === h) delete d.masalar[m]; }
-      this.c = new SunucuCekirdegi({ durum: d, ozet, rasgeleMetin, kopmaBekle: 45, gonder: (o, tur, veri) => this.yolla(o, { tur, veri }), kaydet: (x) => { this.bekleyen = x; if (!this.saat) this.saat = setTimeout(() => this.yaz(), 500); } });
+      this.c = new SunucuCekirdegi({ durum: d, ozet, rasgeleMetin, kopmaBekle: 45, mailGonder: env.EMAIL ? ({ kime, konu, metin }) => env.EMAIL.send({ to: kime, from: { email: 'masabasi@galaktikimparatorluk.com', name: 'Masabaşı' }, subject: konu, text: metin }) : null, gonder: (o, tur, veri) => this.yolla(o, { tur, veri }), kaydet: (x) => { this.bekleyen = x; if (!this.saat) this.saat = setTimeout(() => this.yaz(), 500); } });
       this.c.uyan();
     });
   }

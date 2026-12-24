@@ -44,3 +44,8 @@ Eksikler: belirteçlere son kullanma tarihi (hesap başına son 5 geçerli), şi
 - Arkadaşlık karşılıklıdır: `arkadasEkle` istek yollar (karşıya `arkadasIstegi`), `istekCevap` kabul edince iki listeye yazılır. Karşı taraf zaten istemişse hemen arkadaş olunur (`{arkadas: true}`). Çıkarma ve engelleme iki taraftan da siler.
 - `arkadaslar` → {arkadas, gelen, giden, engel}; `sayilar` → {mesaj, gelen, kisi}; `oyuncular` alfabetiktir.
 - Profil bilgisi isteğe bağlıdır (`hesap.bilgi`). Doğum tarihi hiç kimseye gitmez; `oyuncu` yanıtında `yas` yalnız arkadaşa ve yalnız 18 yaş ve üstü için döner.
+
+## Mail ve parola yenileme
+- `kayit` isteğe bağlı `mail` alır, `mailDegis {mail, parola}` değiştirir (boş siler). Adres yalnız sahibinin `profil` görünümündedir, doğrulanmaz.
+- `parolaKodu {kim}` (ad ya da mail) → `{talep}`; altı rakamlı kod maile gider, saatte 3 kod. Mail ile sorulunca hesap olup olmadığı söylenmez. `parolaSifirla {talep, kod, yeni}`: 15 dakika, 5 deneme; başarılıysa bütün eski oturumlar düşer, yeni oturum açılır. Kodun yalnız özeti saklanır.
+- Gönderim: worker.js `env.EMAIL` (Cloudflare Email Sending, planda ayda 3000 mail). Alan adı değişince wrangler.toml ve worker.js'teki gönderen adresi de değişir.

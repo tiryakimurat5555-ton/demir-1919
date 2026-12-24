@@ -17,3 +17,8 @@ new_sqlite_classes = ["Salon"]
 
 [observability]
 enabled = true
+
+# Parola yenileme kodları. Gönderen alan adı Cloudflare panelinde Email Sending'e eklenmiş olmalı
+[[send_email]]
+name = "EMAIL"
+allowed_sender_addresses = ["masabasi@galaktikimparatorluk.com"]

@@ -22,9 +22,9 @@ const yazi = (m) => String(m || '').replace(/\s+/g, ' ').trim().slice(0, 200) ||
 
 export class SunucuCekirdegi {
   // ozet(parola, tuz) → Promise<metin>; kaydet(durum) kalıcı kayıt; rasgeleMetin() kimlik üretir
-  constructor({ ozet, kaydet, gonder, rasgeleMetin, simdi = () => Date.now(), sonra = (f, ms) => setTimeout(f, ms), iptal = (i) => clearTimeout(i), kopmaBekle = 0, durum }) {
+  constructor({ ozet, kaydet, gonder, rasgeleMetin, simdi = () => Date.now(), sonra = (f, ms) => setTimeout(f, ms), iptal = (i) => clearTimeout(i), kopmaBekle = 0, durum, mailGonder = null }) {
     // kopmaBekle: süren oyunda bağlantısı kopanın yerine kaç saniye sonra bot geçsin (0: telefon içi sunucu, kopma yoktur)
-    Object.assign(this, { ozet, kaydet, gonder, rasgeleMetin, simdi, sonra, iptal, kopmaBekle });
+    Object.assign(this, { ozet, kaydet, gonder, rasgeleMetin, simdi, sonra, iptal, kopmaBekle, mailGonder }); // mailGonder({kime, konu, metin}) → Promise; yoksa mail yollanamaz
     this.salon = (durum && durum.salon) || [];
     this.hiz = {}; this.cikis = {};
     this.hesaplar = (durum && durum.hesaplar) || {};
@@ -135,7 +135,7 @@ export class SunucuCekirdegi {
   // ---- yardımcılar
   profil(h) {
     const x = this.hesaplar[h];
-    return { ad: x.ad, simge: x.simge, puan: x.puan, seviye: seviye(x.puan), istat: x.istat, gecmis: x.gecmis, seri: x.seri, enSeri: x.enSeri, kayit: x.kayit, yarim: x.yarim || 0, kimden: x.kimden || 'herkes', kupa: x.kupa || 0, bilgi: { dogum: null, cinsiyet: null, ulke: null, ...x.bilgi } };
+    return { ad: x.ad, simge: x.simge, puan: x.puan, seviye: seviye(x.puan), istat: x.istat, gecmis: x.gecmis, seri: x.seri, enSeri: x.enSeri, kayit: x.kayit, yarim: x.yarim || 0, kimden: x.kimden || 'herkes', kupa: x.kupa || 0, mail: x.mail || null, bilgi: { dogum: null, cinsiyet: null, ulke: null, ...x.bilgi } };
   }
   iliski(ben, h) { const x = this.hesaplar[ben]; return { arkadas: x.arkadas.includes(h), giden: x.giden.includes(h), gelen: x.gelen.includes(h), engel: x.engel.includes(h) }; }
   yas(x) { const d = x.bilgi && x.bilgi.dogum; if (!d) return null; const [y, a, g] = d.split('-').map(Number), t = new Date(this.simdi() + 3 * 3600000); return t.getUTCFullYear() - y - (t.getUTCMonth() + 1 < a || (t.getUTCMonth() + 1 === a && t.getUTCDate() < g) ? 1 : 0); }
@@ -180,6 +180,7 @@ export class SunucuCekirdegi {
     this.baglandi(h, yeni);
     return { belirtec: b, profil: this.profil(h) };
   }
+  mailDenetle(m) { m = String(m || '').trim().toLowerCase(); if (!m) return null; if (m.length > 100 || !/^[^\s@,;<>"]+@[a-z0-9.-]+\.[a-z]{2,}$/.test(m)) olmaz('Mail adresi doğru görünmüyor. Kontrol et ya da boş bırak.'); return m; }
   parolaDenetle(p) { if (typeof p !== 'string' || p.length < 6) olmaz('Parola en az 6 karakter olmalı.'); if (p.length > 64) olmaz('Parola en çok 64 karakter olabilir.'); }
 
   // ---- masa akışı
@@ -311,25 +312,71 @@ export class SunucuCekirdegi {
   uyan() { for (const id in this.masalar) this.masalar[id].izleyen = []; for (const id in this.masalar) this.zamanla(this.masalar[id]); }
 }
 
-const ACIK = new Set(['kayit', 'giris', 'surdur']);
+const ACIK = new Set(['kayit', 'giris', 'surdur', 'parolaKodu', 'parolaSifirla']);
 const bosHesap = (ad, tuz, ozet, an) => ({ ad, tuz, ozet, kayit: an, simge: 0, puan: 0, istat: {}, gecmis: [], arkadas: [], gelen: [], giden: [], engel: [], seri: 0, enSeri: 0 });
 
 const ISTEK = {
-  async kayit({ ad, parola }, _, oturum) {
+  async kayit({ ad, parola, mail }, _, oturum) {
     ad = String(ad || '').trim();
     if (!AD_KURALI.test(ad)) olmaz('Kullanıcı adı 3 ile 16 karakter olmalı; harf, rakam ve alt çizgi kullanabilirsin.');
     this.parolaDenetle(parola);
+    mail = this.mailDenetle(mail);
     if (this.hesaplar[kucuk(ad)]) olmaz('Bu kullanıcı adı alınmış, başka bir ad dene.');
     const tuz = this.rasgeleMetin();
     const o = await this.ozet(parola, tuz);
     if (this.hesaplar[kucuk(ad)]) olmaz('Bu kullanıcı adı alınmış, başka bir ad dene.');
     this.hesaplar[kucuk(ad)] = bosHesap(ad, tuz, o, this.simdi());
+    if (mail) this.hesaplar[kucuk(ad)].mail = mail;
     return this.oturumAc(kucuk(ad), oturum);
   },
   async giris({ ad, parola }, _, oturum) {
     const h = kucuk(ad), x = this.hesaplar[h];
     if (!x || (await this.ozet(String(parola || ''), x.tuz)) !== x.ozet) olmaz('Kullanıcı adı ya da parola yanlış.');
     return this.oturumAc(h, oturum);
+  },
+  // Parola unutma: kod kayıtlı maile gider, 15 dakika ve 5 deneme geçerlidir. kim: kullanıcı adı ya da mail adresi
+  async parolaKodu({ kim }) {
+    const s = String(kim || '').trim(), mailMi = s.includes('@');
+    if (!s) olmaz('Kullanıcı adını ya da mail adresini yaz.');
+    if (!this.mailGonder) olmaz('Şu anda mail gönderilemiyor.');
+    const l = mailMi ? Object.keys(this.hesaplar).filter((h) => this.hesaplar[h].mail === s.toLowerCase()).slice(0, 5) : [kucuk(s)];
+    if (!mailMi && !this.hesaplar[l[0]]) olmaz('Bu adda bir hesap yok.');
+    if (!mailMi && !this.hesaplar[l[0]].mail) olmaz('Bu hesaba mail adresi eklenmemiş, parola yenilenemez.');
+    const talep = this.rasgeleMetin(), an = this.simdi();
+    for (const h of l) {
+      const x = this.hesaplar[h];
+      x.kodAn = (x.kodAn || []).filter((t) => an - t < 3600000);
+      if (x.kodAn.length >= 3) { if (mailMi) continue; olmaz('Bu hesaba son bir saatte üç kod gönderildi. Biraz sonra yeniden dene.'); }
+      const kod = String(parseInt(this.rasgeleMetin().slice(0, 12), 16) % 1000000).padStart(6, '0');
+      x.kodAn.push(an);
+      x.sifirla = { talep, an, deneme: 0, ozet: await this.ozet(kod, talep) };
+      this.yaz();
+      try { await this.mailGonder({ kime: x.mail, konu: `Masabaşı parola kodun: ${kod}`, metin: `Merhaba ${x.ad},\n\nMasabaşı parolanı yenilemek için kodun: ${kod}\n\nKod 15 dakika geçerli. Uygulamada kodu ve yeni parolanı yaz.\n\nBunu sen istemediysen bu maili silmen yeterli, parolan değişmez.` }); } catch (e) { console.warn('mail', e); delete x.sifirla; this.yaz(); olmaz('Mail şu anda gönderilemedi. Biraz sonra yeniden dene.'); }
+    }
+    return { talep };
+  },
+  async parolaSifirla({ talep, kod, yeni }, _, oturum) {
+    this.parolaDenetle(yeni);
+    const l = Object.keys(this.hesaplar).filter((h) => { const q = this.hesaplar[h].sifirla; return q && talep && q.talep === talep && this.simdi() - q.an < 900000 && q.deneme < 5; });
+    if (!l.length) olmaz('Kodun süresi doldu ya da çok deneme yapıldı. Yeni kod iste.');
+    l.forEach((h) => { this.hesaplar[h].sifirla.deneme++; });
+    this.yaz();
+    const o = await this.ozet(String(kod || '').replace(/\D/g, ''), talep), h = l.find((q) => this.hesaplar[q] && this.hesaplar[q].sifirla && this.hesaplar[q].sifirla.ozet === o);
+    if (!h) olmaz('Kod yanlış. Maildeki altı rakamı kontrol et.');
+    const x = this.hesaplar[h];
+    delete x.sifirla;
+    x.ozet = await this.ozet(yeni, x.tuz);
+    for (const b in this.belirtecler) if (this.belirtecler[b] === h) delete this.belirtecler[b];
+    return this.oturumAc(h, oturum);
+  },
+  async mailDegis({ mail, parola }, ben) {
+    const x = this.hesaplar[ben];
+    if ((await this.ozet(String(parola || ''), x.tuz)) !== x.ozet) olmaz('Parola yanlış, mail adresi değişmedi.');
+    mail = this.mailDenetle(mail);
+    if (mail) x.mail = mail; else delete x.mail;
+    delete x.sifirla;
+    this.yaz();
+    return this.profil(ben);
   },
   async surdur({ belirtec }, _, oturum) {
     const h = this.belirtecler[belirtec];

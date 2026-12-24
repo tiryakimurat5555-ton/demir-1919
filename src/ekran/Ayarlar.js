@@ -7,7 +7,7 @@ import { cal } from '../ses/ses';
 import { soyle, sus } from '../ses/anlatici';
 import { cevrimici } from '../sunucu';
 
-export const SURUM = '11.0';
+export const SURUM = '11.1';
 function OyunAyarlari({ istek }) {
   const a = useAyar();
   return (
@@ -41,11 +41,17 @@ export default function Ayarlar({ profil, setProfil, git, geri, istek, cikildi, 
       <OyunAyarlari istek={istek} />
       <Bolum ad="Hesap" stil={{ marginTop: ARA.l }}>
         {cevrimici ? <SecimSatiri ad="Kimler yazabilir ve davet edebilir" v={profil.kimden} secenekler={[['herkes', 'Herkes'], ['arkadas', 'Yalnız arkadaşlarım'], ['kimse', 'Kimse']]} sec={async (kimden) => { const y = await istek('kimden', { kimden }); if (!y.tamam) return hataSoyle(y.hata); setProfil(y.veri); }} /> : null}
+        <Satir e="Mail adresi" yan deger={profil.mail || 'Eklenmedi'} bas={() => { ac('mail'); setP2(profil.mail || ''); }} />
         <Satir e="Parolanı değiştir" bas={() => ac('parola')} />
         <Satir e="Çıkış yap" bas={() => ac('cikis')} />
         <Satir tehlike e="Hesabını sil" son bas={() => ac('sil')} />
       </Bolum>
       <Yazi boy="kucuk" renk={r.soluk} stil={{ marginTop: ARA.m }}>{`Masabaşı ${SURUM}. Yapımcı: Murat. Yazı tipi Atkinson Hyperlegible Next, Braille Institute.`}</Yazi>
+      <Panel acik={panel === 'mail'} ad="Mail adresi" metin="Parolanı unutursan yenileme kodu bu adrese gelir. Kimseye gösterilmez." kapat={() => ac(null)}>
+        <Girdi ad="Mail adresi" value={p2} onChangeText={setP2} keyboardType="email-address" textContentType="emailAddress" autoComplete="email" maxLength={100} />
+        <Girdi ad="Parolan" parola value={p1} onChangeText={setP1} textContentType="password" hata={hata} />
+        <Tas tur="ana" e="Kaydet" bas={async () => { const y = await istek('mailDegis', { mail: p2, parola: p1 }); if (!y.tamam) return sorun(y.hata); setProfil(y.veri); ac(null); bildir(y.veri.mail ? 'Mail adresin kaydedildi' : 'Mail adresin silindi'); }} />
+      </Panel>
       <Panel acik={panel === 'parola'} ad="Parolanı değiştir" kapat={() => ac(null)}>
         <Girdi ad="Şu anki parola" parola value={p1} onChangeText={setP1} textContentType="password" />
         <Girdi ad="Yeni parola" parola value={p2} onChangeText={setP2} textContentType="newPassword" hata={hata} />

@@ -88,6 +88,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - 10.0 (24 Aralık, Murat): alt sekmeler ve alt sekmeleri, karşılıklı arkadaşlık istekleri, profil sayfası ve Profilini düzenle (doğum tarihi, cinsiyet, ülke), Menü'de Online oyuncular, oyuncu rotoru. "Oyun salonu" ekranı kalktı.
   Yaş gizliliği kuralı benim ekim (PROTOKOL.md). testler/kisiler.test.js.
 - 11.0 (24 Aralık, Murat: "Prism ve galaktik aynı sunucuyu kullanacak, bu oyunumuz da kullanamaz mı", "Ayrı bir alan adı alırız ilerleyen zamanlarda"): İNTERNET SUNUCUSU YAYINDA. Uygulama artık hep internetle çalışır.
+- 11.1 (24 Aralık, Murat: "Kayıt ekranında şifreni unutursan mail adresin gerekli diyerek mail adresi istesek?"): isteğe bağlı mail, Parolamı unuttum (PROTOKOL.md). testler/mail.test.js.
 
 ## Sunucu
 - Galaktik'in Cloudflare hesabında ayrı Worker `masabasi`, ayrı Durable Object. Adresler src/sunucu/ayar.js (önce alan adı, sonra workers.dev yedeği); Murat yeni alan adı alınca başa eklenir.
