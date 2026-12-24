@@ -148,7 +148,7 @@ const kumeYap = () => {
   k.haber = () => k.f.forEach((f) => f());
   k.sonraki = (a) => k.alanlar[k.alanlar.indexOf(a) + 1];
   k.ilerle = (a) => { const b = k.sonraki(a); if (!b || !b.current) return; b.current.focus(); odakla(b, 300); };
-  k.kapat = () => { const a = k.odak; if (!a) return; if (a.current) a.current.blur(); Keyboard.dismiss(); odakla(a, 400); };
+  k.kapat = () => { const a = k.odak; if (!a) return; k.odak = null; k.haber(); if (a.current) a.current.blur(); Keyboard.dismiss(); odakla(a, 400); };
   // Yazılan kutu klavyenin arkasında kalmasın, altındaki kutu da görünsün
   k.goster = (a) => setTimeout(() => { try { const ic = k.kay && k.kay.getInnerViewRef && k.kay.getInnerViewRef(); if (ic && k.odak === a) a.current.measureLayout(ic, (x, y) => k.kay.scrollTo({ y: Math.max(0, y - 60), animated: !hareketAz() }), () => {}); } catch (e) {} }, 350);
   return k;
@@ -160,9 +160,9 @@ const KlavyeCubugu = () => {
   const { r } = useTema(), k = useKume();
   if (!k || !k.odak) return null;
   return (
-    <View style={{ flexDirection: 'row', justifyContent: 'flex-end', gap: ARA.s, paddingHorizontal: ARA.l, paddingVertical: ARA.s, borderTopWidth: 1, borderTopColor: r.kenar, backgroundColor: r.ortuKoyu }}>
-      {k.sonraki(k.odak) ? <Tas dar={12} stil={{ flex: 1 }} orta e="Sonraki kutu" bas={() => k.ilerle(k.odak)} /> : null}
-      <Tas dar={12} stil={{ flex: 1 }} orta e="Klavyeyi kapat" bas={k.kapat} />
+    <View style={{ flexDirection: 'row', justifyContent: 'flex-end', gap: ARA.s, paddingHorizontal: ARA.s, paddingVertical: ARA.s, borderTopWidth: 1, borderTopColor: r.kenar, backgroundColor: r.ortuKoyu }}>
+      {k.sonraki(k.odak) ? <Tas dolgu dar={8} stil={{ flex: 1 }} e="Sonraki kutu" bas={() => k.ilerle(k.odak)} /> : null}
+      <Tas dolgu dar={8} stil={{ flex: 1.15 }} e="Klavyeyi kapat" bas={k.kapat} />
     </View>
   );
 };
@@ -180,6 +180,7 @@ export const Girdi = React.forwardRef(function Girdi({ ad, hata, parola, gosters
   const { r, olcek } = useTema();
   const [goster, setGoster] = useState(false);
   const [odak, setOdak] = useState(false);
+  // Klavye kendiliğinden kapanınca (güçlü parola doldurma, bitti tuşu) ekran okuyucu başlığa sıçramaz, yazılan kutuda kalır
   const ben = useRef(null), k = useKume();
   useEffect(() => { if (!k) return; k.alanlar.push(ben); k.haber(); return () => { k.alanlar = k.alanlar.filter((x) => x !== ben); if (k.odak === ben) k.odak = null; k.haber(); }; }, [k]);
   // Klavyenin bitti tuşu: altında kutu varsa ona geçer, son kutuda ekranın işini yapar ya da klavyeyi kapatır
@@ -190,7 +191,7 @@ export const Girdi = React.forwardRef(function Girdi({ ad, hata, parola, gosters
       <TextInput ref={(x) => { ben.current = x; if (typeof ref === 'function') ref(x); else if (ref) ref.current = x; }} accessibilityLabel={ad} autoCapitalize="none" autoCorrect={false} spellCheck={false} secureTextEntry={parola && !goster} selectionColor={r.safran} maxFontSizeMultiplier={1.5}
         returnKeyType={devam ? 'next' : 'done'} submitBehavior={devam ? 'submit' : undefined} onSubmitEditing={devam ? () => k.ilerle(ben) : undefined} {...p}
         onFocus={(e) => { setOdak(true); if (k) { k.odak = ben; k.haber(); k.goster(ben); } onFocus && onFocus(e); }}
-        onBlur={(e) => { setOdak(false); if (k) setTimeout(() => { if (k.odak === ben && !(ben.current && ben.current.isFocused && ben.current.isFocused())) { k.odak = null; k.haber(); } }, 250); onBlur && onBlur(e); }}
+        onBlur={(e) => { setOdak(false); if (k) setTimeout(() => { if (k.odak === ben && !(ben.current && ben.current.isFocused && ben.current.isFocused())) { k.odak = null; k.haber(); odakla(ben, 250); } }, 250); onBlur && onBlur(e); }}
         style={{ backgroundColor: r.fildisi, color: r.murekkep, fontFamily: YAZI.kalin, fontSize: BOY.orta * olcek, minHeight: 54, borderRadius: 10, paddingHorizontal: ARA.l, borderWidth: 3, borderColor: odak ? r.cini : r.fildisi }} />
       {parola && !gostersiz ? <Pressable accessibilityRole="switch" accessibilityLabel="Parolayı göster" accessibilityState={{ checked: goster }} onPress={() => setGoster(!goster)} style={{ minHeight: 48, justifyContent: 'center' }}><Yazi renk={r.cini}>{goster ? 'Parolayı gizle' : 'Parolayı göster'}</Yazi></Pressable> : null}
       {hata ? <Yazi renk={r.nar} accessibilityLiveRegion="polite" stil={{ marginTop: 6 }}>{hata}</Yazi> : null}

@@ -91,6 +91,8 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - 11.1 (24 Aralık, Murat: "Kayıt ekranında şifreni unutursan mail adresin gerekli diyerek mail adresi istesek?"): isteğe bağlı mail, Parolamı unuttum (PROTOKOL.md). testler/mail.test.js.
 - 11.2 (24 Aralık, Murat kayıt ekranının görüntüsünü yazısız gönderdi; adı "Murat-Tiryaki" idi): kullanıcı adında tire serbest. iPhone, parola yazılırken klavyeyi ve parola kutusunu ekran görüntüsünde boş gösterir, hata sanma.
 - 11.3 (24 Aralık, Murat: "klavye kapanmıyor ve sonraki alanlara ilerlemek bu şekilde zor olur"): klavyenin üstünde Sonraki kutu ve Klavyeyi kapat (TASARIM-DILI "Yazı kutuları").
+- 11.4 (24 Aralık, Murat yazısız ekran kaydı gönderdi: 11.3'te iPhone + VoiceOver ile hesap oluşturma ve sekmeler). Klavyeyi kapat çalışıyor, Sonraki kutu kayıtta hiç denenmedi. Kanıtlı hata: iPhone'un "Güçlü Parola ile Doldur"u
+  klavyeyi kapatınca odak "Hesap oluştur" başlığına sıçrıyordu; artık kutuda kalır. Büyük yazıda iki düğmenin boyu farklıydı, kutu adı durum çubuğunun altında kesiliyordu; düzeldi.
 
 ## Sunucu
 - Galaktik'in Cloudflare hesabında ayrı Worker `masabasi`, ayrı Durable Object. Adresler src/sunucu/ayar.js (önce alan adı, sonra workers.dev yedeği); Murat yeni alan adı alınca başa eklenir.

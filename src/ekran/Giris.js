@@ -37,8 +37,8 @@ export default function Giris({ istek, girildi }) {
     girildi(y.veri, kip === 'kayit');
   };
   return (
-    <YaziAlani style={{ flex: 1, backgroundColor: r.zemin }} kacis={kip === 'sec' ? undefined : () => git(kip === 'kod' ? 'unuttum' : kip === 'unuttum' ? 'giris' : 'sec')}>
-      <Kaydir contentContainerStyle={{ flexGrow: 1, justifyContent: kip === 'sec' ? 'space-between' : 'flex-start', paddingTop: kenar.top + ARA.xl, paddingBottom: kenar.bottom + ARA.xl, paddingHorizontal: ARA.xl }}>
+    <YaziAlani style={{ flex: 1, backgroundColor: r.zemin, paddingTop: kenar.top }} kacis={kip === 'sec' ? undefined : () => git(kip === 'kod' ? 'unuttum' : kip === 'unuttum' ? 'giris' : 'sec')}>
+      <Kaydir contentContainerStyle={{ flexGrow: 1, justifyContent: kip === 'sec' ? 'space-between' : 'flex-start', paddingTop: ARA.xl, paddingBottom: kenar.bottom + ARA.xl, paddingHorizontal: ARA.xl }}>
         {kip === 'sec' ? <>
           <View style={{ paddingTop: 40 }}>
             <Logo boy={116} />
