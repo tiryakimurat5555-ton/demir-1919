@@ -56,7 +56,7 @@ export function Bekle({ e = 'Bekleniyor' }) {
 }
 
 // Taş: basılabilen her şey. tur: ana (safran), acik (fildişi), koyu (örtü)
-export const Tas = React.forwardRef(function Tas({ e, etiket, tur = 'koyu', simge, alt, bas, pasif, secili, tehlike, stil, rol = 'button', ses = 'dugme', orta = true, dar, dik, dolgu, durum, eylemler, ...p }, ref) {
+export const Tas = React.forwardRef(function Tas({ e, etiket, tur = 'koyu', simge, alt, bas, pasif, secili, tehlike, stil, rol = 'button', ses = 'dugme', orta = true, dar, dik, dolgu, durum, eylemler, yaziP, yaziStil, ...p }, ref) {
   const { r } = useTema();
   const y = useRef(new Animated.Value(0)).current;
   const git = (v) => { if (!hareketAz()) Animated.timing(y, { toValue: v, duration: 70, useNativeDriver: Platform.OS !== 'web' }).start(); };
@@ -68,7 +68,7 @@ export const Tas = React.forwardRef(function Tas({ e, etiket, tur = 'koyu', simg
         style={[s.tas, { backgroundColor: zemin, borderBottomColor: kenar, justifyContent: orta ? 'center' : 'flex-start', opacity: pasif ? 0.5 : 1, borderWidth: tur === 'koyu' && !secili ? 1 : 0, borderColor: kenar, borderBottomWidth: 4, paddingHorizontal: dar === true ? 4 : dar || 16 }, dolgu && { flexGrow: 1 }, dik && { flexDirection: 'column', justifyContent: 'center', minHeight: 116, gap: 6 }]} {...rotor(eylemler)} {...p}>
         {simge}
         <View style={{ flexShrink: 1 }}>
-          <Yazi agirlik="kalin" renk={yazi} stil={{ textAlign: orta ? 'center' : 'left' }}>{e}</Yazi>
+          <Yazi agirlik="kalin" renk={yazi} {...yaziP} stil={[{ textAlign: orta ? 'center' : 'left' }, yaziStil]}>{e}</Yazi>
           {alt ? <Yazi boy="kucuk" renk={yazi} stil={{ textAlign: orta ? 'center' : 'left' }}>{alt}</Yazi> : null}
         </View>
       </Pressable>
@@ -76,8 +76,17 @@ export const Tas = React.forwardRef(function Tas({ e, etiket, tur = 'koyu', simg
   );
 });
 
-// Sekmenin üstündeki alt sekmeler: ikişerli eş düğmeler. l: [anahtar, ad, sayı]
-export const AltSekmeler = ({ l, v, sec }) => <Izgara stil={{ marginBottom: ARA.l }}>{l.map(([k, ad, n]) => <Tas key={k} dar={8} e={n ? `${ad}, ${n}` : ad} etiket={`${k === v ? 'Seçili, ' : ''}${ad}${n ? `, ${n}` : ''}`} secili={k === v} ses="secildi" bas={() => sec(k)} />)}</Izgara>;
+// Sekmenin üstündeki alt sekmeler: hep tek sırada, soldan sağa. l: [anahtar, ad, sayı]. İkiden çoksa iki sözlü adlar alt alta yazılır
+export const AltSekmeler = ({ l, v, sec }) => {
+  const cok = l.length > 2;
+  return (
+    <View style={{ flexDirection: 'row', gap: cok ? 6 : ARA.s, marginBottom: ARA.l }}>
+      {l.map(([k, ad, n]) => { const e = cok ? ad.replace(' ', '\n') + (n ? ` ${n}` : '') : n ? `${ad}, ${n}` : ad; return (
+        <Tas key={k} dolgu dar={cok ? 3 : 8} stil={cok ? { flexShrink: 1 } : { flex: 1 }} e={e} etiket={`${k === v ? 'Seçili, ' : ''}${ad}${n ? `, ${n}` : ''}`} secili={k === v} ses="secildi" bas={() => sec(k)}
+          yaziP={cok ? { numberOfLines: e.includes('\n') ? 2 : 1, adjustsFontSizeToFit: true, maxFontSizeMultiplier: 1 } : null} yaziStil={cok ? { fontSize: 13, lineHeight: 17 } : null} />); })}
+    </View>
+  );
+};
 
 // Liste satırı
 export function Satir({ e, etiket, deger, yan, tehlike, bas, simge, son, sag, pasif, durum, rol, ses = 'dugme', eylemler }) {

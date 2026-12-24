@@ -56,7 +56,7 @@ export function Oyuncular(p) {
   );
 }
 
-const BOLUM = [['arkadas', 'Arkadaşlarım'], ['gelen', 'Gelen istekler'], ['giden', 'Gönderilen istekler'], ['engel', 'Engellenenler']];
+const BOLUM = [['arkadas', 'Arkadaşlarım'], ['giden', 'Gönderilen istekler'], ['gelen', 'Gelen istekler'], ['engel', 'Engellenenler']];
 const BOS = { arkadas: 'Arkadaş listen boş. Tanıdığın oyuncunun kullanıcı adını yukarıya yazıp istek gönderebilirsin.', gelen: 'Bekleyen istek yok.', giden: 'Cevap bekleyen isteğin yok.', engel: 'Engellediğin kimse yok.' };
 export function ArkadasIci(p) {
   const { istek, tik, alt, setAlt, hataSoyle, bildir } = p;

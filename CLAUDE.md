@@ -93,6 +93,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - 11.3 (24 Aralık, Murat: "klavye kapanmıyor ve sonraki alanlara ilerlemek bu şekilde zor olur"): klavyenin üstünde Sonraki kutu ve Klavyeyi kapat (TASARIM-DILI "Yazı kutuları").
 - 11.4 (24 Aralık, Murat yazısız ekran kaydı gönderdi: 11.3'te iPhone + VoiceOver ile hesap oluşturma ve sekmeler). Klavyeyi kapat çalışıyor, Sonraki kutu kayıtta hiç denenmedi. Kanıtlı hata: iPhone'un "Güçlü Parola ile Doldur"u
   klavyeyi kapatınca odak "Hesap oluştur" başlığına sıçrıyordu; artık kutuda kalır. Büyük yazıda iki düğmenin boyu farklıydı, kutu adı durum çubuğunun altında kesiliyordu; düzeldi.
+- 11.5 (24 Aralık, Murat: "Arkadaşlar alt sekmeleri grup halinde, onlar da soldan sağa sıralı olmalı"): alt sekmeler hep tek sırada.
 
 ## Sunucu
 - Galaktik'in Cloudflare hesabında ayrı Worker `masabasi`, ayrı Durable Object. Adresler src/sunucu/ayar.js (önce alan adı, sonra workers.dev yedeği); Murat yeni alan adı alınca başa eklenir.
