@@ -64,7 +64,7 @@ export default function Giris({ istek, girildi }) {
         </> : <>
           <Yazi ref={bas} boy="dev" agirlik="agir" baslik>{kip === 'kayit' ? 'Hesap oluştur' : 'Giriş yap'}</Yazi>
           <Girdi ad="Kullanıcı adı" value={ad} onChangeText={setAd} textContentType="username" autoComplete="username" returnKeyType="next" maxLength={16} submitBehavior="submit" onSubmitEditing={() => pr.current && pr.current.focus()} />
-          {kip === 'kayit' ? <Yazi boy="kucuk" renk={r.soluk} stil={{ marginTop: 6 }}>3 ile 16 karakter. Harf, rakam ve alt çizgi.</Yazi> : null}
+          {kip === 'kayit' ? <Yazi boy="kucuk" renk={r.soluk} stil={{ marginTop: 6 }}>3 ile 16 karakter. Harf, rakam, tire ve alt çizgi.</Yazi> : null}
           <Girdi ref={pr} ad="Parola" parola value={p} onChangeText={setP} textContentType={kip === 'kayit' ? 'newPassword' : 'password'} autoComplete={kip === 'kayit' ? 'new-password' : 'current-password'} returnKeyType={kip === 'kayit' ? 'next' : 'go'} submitBehavior="submit" onSubmitEditing={() => (kip === 'kayit' ? pr2.current && pr2.current.focus() : gonder())} />
           {kip === 'kayit' ? <>
             <Yazi boy="kucuk" renk={r.soluk}>En az 6 karakter.</Yazi>

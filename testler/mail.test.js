@@ -26,3 +26,7 @@ test('mail adresiyle istek: iki hesap, bilinmeyen adres belli edilmez; gönderim
   expect(iyi(await s.i('c', 'parolaSifirla', { talep, kod: s.kod(), yeni: 'yeni123' })).profil.ad).toBe('Bahar'); expect(iyi(await s.i('d', 'parolaKodu', { kim: 'yok@ornek.com' })).talep).toBeTruthy(); expect(s.m.length).toBe(2);
   const h = kur({ mailGonder: async () => { throw new Error('x'); } }); iyi(await h.i('a', 'kayit', { ad: 'Murat', parola: 'gizli12', mail: 'm@ornek.com' })); expect(kotu(await h.i('b', 'parolaKodu', { kim: 'Murat' }))).toContain('gönderilemedi');
 });
+test('kullanıcı adında tire serbest', async () => {
+  const s = kur(); expect(iyi(await s.i('a', 'kayit', { ad: 'Murat-Tiryaki', parola: 'gizli12' })).profil.ad).toBe('Murat-Tiryaki'); iyi(await s.i('b', 'giris', { ad: 'murat-tiryaki', parola: 'gizli12' }));
+  for (const ad of ['---', '_-_', 'a b', 'ab', 'Murat.T', 'x'.repeat(17)]) kotu(await s.i('c', 'kayit', { ad, parola: 'gizli12' }));
+});

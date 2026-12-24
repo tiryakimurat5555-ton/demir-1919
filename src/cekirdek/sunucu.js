@@ -9,7 +9,7 @@ import { yeniMasa, baslat, hamleYap, botHamlesi, masaGorunumu, izleyiciGorunumu,
 export const BOT_ADLARI = ['Defne', 'Kerem', 'Nehir', 'Aras', 'Zeynep', 'Toprak', 'Leyla', 'Ozan', 'İpek', 'Deniz', 'Selim', 'Yaman'];
 export const HIZLAR = { yavas: 3200, normal: 1900, hizli: 900 };
 const KAPANMA = 600; // saniye: bağlantısı kopup dönmeyen oyuncu masadan kalkar, boş kalan masa kapanır
-const AD_KURALI = /^[A-Za-z0-9_çğıöşüÇĞİÖŞÜâîûÂÎÛ]{3,16}$/;
+const AD_KURALI = /^(?=.*[^_-])[A-Za-z0-9_çğıöşüÇĞİÖŞÜâîûÂÎÛ-]{3,16}$/;
 const kucuk = (s) => kucukHarf(String(s || '').trim());
 export const TURLAR = ['Çeyrek final', 'Yarı final', 'Final'];
 export const turnuvaOyunlari = () => OYUNLAR.filter((o) => o.enAz <= 2 && o.enCok >= 2 && (!o.sayilar || o.sayilar.includes(2)));
@@ -318,7 +318,7 @@ const bosHesap = (ad, tuz, ozet, an) => ({ ad, tuz, ozet, kayit: an, simge: 0, p
 const ISTEK = {
   async kayit({ ad, parola, mail }, _, oturum) {
     ad = String(ad || '').trim();
-    if (!AD_KURALI.test(ad)) olmaz('Kullanıcı adı 3 ile 16 karakter olmalı; harf, rakam ve alt çizgi kullanabilirsin.');
+    if (!AD_KURALI.test(ad)) olmaz('Kullanıcı adı 3 ile 16 karakter olmalı; harf, rakam, tire ve alt çizgi kullanabilirsin.');
     this.parolaDenetle(parola);
     mail = this.mailDenetle(mail);
     if (this.hesaplar[kucuk(ad)]) olmaz('Bu kullanıcı adı alınmış, başka bir ad dene.');
