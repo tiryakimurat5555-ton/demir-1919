@@ -65,7 +65,7 @@ export const Tas = React.forwardRef(function Tas({ e, etiket, tur = 'koyu', simg
     <Animated.View style={[{ transform: [{ translateY: y }] }, dolgu && { flexGrow: 1 }, stil]}>
       <Pressable ref={ref} accessible accessibilityRole={rol} accessibilityLabel={etiket || e} accessibilityState={{ disabled: !!pasif, ...durum }} disabled={pasif}
         onPressIn={() => git(3)} onPressOut={() => git(0)} onPress={() => { if (ses) cal(ses); bas && bas(); }}
-        style={[s.tas, { backgroundColor: zemin, borderBottomColor: kenar, justifyContent: orta ? 'center' : 'flex-start', opacity: pasif ? 0.5 : 1, borderWidth: tur === 'koyu' && !secili ? 1 : 0, borderColor: kenar, borderBottomWidth: 4, paddingHorizontal: dar ? 4 : 16 }, dolgu && { flexGrow: 1 }, dik && { flexDirection: 'column', justifyContent: 'center', minHeight: 116, gap: 6 }]} {...rotor(eylemler)} {...p}>
+        style={[s.tas, { backgroundColor: zemin, borderBottomColor: kenar, justifyContent: orta ? 'center' : 'flex-start', opacity: pasif ? 0.5 : 1, borderWidth: tur === 'koyu' && !secili ? 1 : 0, borderColor: kenar, borderBottomWidth: 4, paddingHorizontal: dar === true ? 4 : dar || 16 }, dolgu && { flexGrow: 1 }, dik && { flexDirection: 'column', justifyContent: 'center', minHeight: 116, gap: 6 }]} {...rotor(eylemler)} {...p}>
         {simge}
         <View style={{ flexShrink: 1 }}>
           <Yazi agirlik="kalin" renk={yazi} stil={{ textAlign: orta ? 'center' : 'left' }}>{e}</Yazi>
@@ -157,14 +157,14 @@ const EXPO_GO = Platform.OS === 'ios' && isRunningInExpoGo();
 export function UstSerit({ sol, ad, geri, geriAd = 'Geri', sag, baslikRef, kucuk }) {
   const { r } = useTema();
   return (
-    <View style={{ flexDirection: 'row', alignItems: 'center', minHeight: 60, paddingHorizontal: ARA.l, gap: ARA.m }}>
+    <View style={{ flexDirection: 'row', alignItems: 'center', minHeight: 60, paddingHorizontal: ARA.l, gap: sol && sag ? ARA.s : ARA.m }}>
       {sol}
       {geri && !sol ? (
         <Pressable accessibilityRole="button" accessibilityLabel={geriAd} onPress={() => { cal('dugme'); geri(); }} style={{ width: 48, height: 48, borderRadius: 10, backgroundColor: r.ortu, alignItems: 'center', justifyContent: 'center' }}>
           <View {...GIZLI} style={{ width: 13, height: 13, borderLeftWidth: 4, borderBottomWidth: 4, borderColor: r.fildisi, transform: [{ rotate: '45deg' }], marginLeft: 5 }} />
         </Pressable>
       ) : null}
-      <Yazi ref={baslikRef} boy={kucuk ? 'metin' : 'baslik'} agirlik="agir" baslik numberOfLines={2} stil={{ flex: 1 }}>{ad}</Yazi>
+      <Yazi ref={baslikRef} boy={sol && sag && ad.length > 10 ? 'kucuk' : kucuk || (sol && sag) ? 'metin' : 'baslik'} agirlik="agir" baslik numberOfLines={2} adjustsFontSizeToFit={!!(sol && sag)} minimumFontScale={0.6} stil={{ flex: 1, minWidth: 0 }}>{ad}</Yazi>
       {sag}
       {sag && EXPO_GO ? <View style={{ width: 34 }} /> : null}
     </View>

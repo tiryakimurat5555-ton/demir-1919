@@ -35,7 +35,7 @@ Tek yazı ailesi: Atkinson Hyperlegible Next. Braille Institute'un az görenler 
 - Yazılar sola dayalıdır. Dokunma alanı en az 48 birimdir.
 
 ## Ekran düzeni
-Üstte geri taşı (masada Menü) ve başlık, ortada içerik, altta ekranın eylemleri. Oyun ekranı hep aynı sıradadır:
+Üstte geri taşı (masada solda Menü, sağda Seçenekler) ve başlık, ortada içerik, altta ekranın eylemleri. Oyun ekranı hep aynı sıradadır:
 oyuncular (tek satır) → durum şeridi → masa → elin → eylemler. 25 oyunun hepsi bu sırayı ve aynı bileşenleri kullanır.
 Bir bilgi ekranda bir kez okunur:
 - Oyuncular tek duraktır: "Sen 14 puan. Deniz 12 puan". Kişi başına tek bilgi (`oyuncuKisa`, yoksa `oyuncular` metninin ilk parçası); dokununca ayrıntılarıyla okunur.
@@ -44,7 +44,7 @@ Bir bilgi ekranda bir kez okunur:
 - Elin kartları ekrana sığan en büyük ölçüdedir (elEni): az kart iri, çok kart küçük; oyun kaydırma istemez. Papaz, Kız, Vale kendi büstlerimizdir (gorsel.js RESIMLI).
 - Yer boşken masa kesik çizgili boş bir yuva gösterir, ekran zıplamaz. Tavlada zarlar ve kırık pullar tahtanın ortasındaki çubuktadır.
 - Tahta karesinde önce yer, sonra taş okunur: "a2, piyonun", "a7, rakip piyon". Boş harfler toplanır: "3 boş, A".
-- Aynı kartlar tek duraktır: "100 mil, 2 tane". Seyrek kullanılan ayar (taşların dizilişi) Menü'dedir.
+- Aynı kartlar tek duraktır: "100 mil, 2 tane". Seyrek kullanılan ayar (taşların dizilişi) Seçenekler'dedir.
 
 - Oyun ekranı baştan sona doludur, boş yarı kalmaz: durum üstte, masa örtüsü ortada boşluğu doldurur (Bolge `buyur`), elin hep altta, düğmelerin hemen üstündedir. Tahtalar boşluğun ortasında durur.
 - Elin ve yerdeki kartlar ortalanır, sıralar dengeli bölünür (5 kart: 3 + 2). Istakadaki okey taşları sola dayalıdır.
@@ -63,9 +63,9 @@ Bir bilgi ekranda bir kez okunur:
 - Her ekran olabildiğince tek bakışta görülür; kaydırma son çaredir. Uzun metin, uzun liste ve az kullanılan işler panelde ya da kapalı bölümde durur.
 - Sadelik: işe yaramayacağı anda düğme gösterilmez. Sunucu bağlı değilken arkadaş, davet, masa numarası, sıra süresi; masada başka insan yokken sohbet ve oyunu bırakma çıkmaz.
   Bir iş ekranda bir kez bulunur, iki ayrı düğmesi olmaz.
-- Ana ekran sekmesiz bir menüdür: alt alta tek sütun liste (`Satir`, solda ikon): Yeni masa kur, Günün oyunu, Kurulu masalar, Kayıtlı masalar, Oyun salonu, Ayarlar. Oyun içi Menü de aynı biçimde listedir; kutu ve yan yana düğme kullanılmaz (Murat'ın isteği). Profil Ayarlar içindedir. Açık masa varsa en üstte "… masana dön".
-- Oyuna dokunmak masayı kurar; ara sayfa yoktur. Masada yalnız kuran oturur ve masa Kurulu masalar listesine düşer. "Oyunu başlat" hep görünür, oyuncu yetmezken soluktur ve üstünde kaç kişi gerektiği yazar. Bot Menü'den eklenir; gücü rastgeledir, hiçbir yerde yazmaz. Yanında yalnız "Bot" yazar, "bilgisayar" denmez.
-- Masada sol üstte geri taşı yerine Menü durur (beklerken, oyunda, sonuçta aynı): masayla ilgili her iş onun içinde alt alta listedir (`MasaMenusu`). Oyun seçenekleri Menü içindeki Seçenekler satırındadır ve oyun başına hatırlanır. Ana ekrana dönmek masayı kapatmaz.
+- Ana ekran sekmesiz bir menüdür: alt alta tek sütun liste (`Satir`, solda ikon): Yeni masa kur, Günün oyunu, Kurulu masalar, Kayıtlı masalar, Oyun salonu, Ayarlar. Oyun içi Menü ve Seçenekler de aynı biçimde listedir; kutu ve yan yana düğme kullanılmaz (Murat'ın isteği). Profil Ayarlar içindedir. Açık masa varsa en üstte "… masana dön".
+- Oyuna dokunmak masayı kurar; ara sayfa yoktur. Masada yalnız kuran oturur ve masa Kurulu masalar listesine düşer. "Oyunu başlat" hep görünür, oyuncu yetmezken soluktur ve üstünde kaç kişi gerektiği yazar. Bot Seçenekler'den eklenir; gücü rastgeledir, hiçbir yerde yazmaz. Yanında yalnız "Bot" yazar, "bilgisayar" denmez.
+- Masada iki düğme vardır (beklerken, oyunda, sonuçta aynı): sağ üstte Seçenekler oyunla ve masayla ilgili her işi (`MasaSecenekleri`), sol üstte Menü uygulamanın kendi işlerini (`UygulamaMenusu`) alt alta listeler. Oyunun kuralları Seçenekler içindeki Oyun ayarları satırındadır ve oyun başına hatırlanır. Ana ekrana dönmek masayı kapatmaz.
 - Yeni masa ekranı beş satırlık kategori listesidir: İskambil, Özel kartlar, Taş, Zar, Tahta ve zekâ. Dokununca o kategorinin oyun listesi yeni ekranda açılır; geri kategorilere döner. Turnuva da oyunu aynı yoldan seçtirir. Oyun seçimi: kuralı kısa, karşılıklı, eğlenceli.
 - Üst üste sıralar (Altıncı Alır, trenler, şehirler) `siralar` bölgesidir: her sıra ekran okuyucuda tek öğe, "ad, içerik, sayı" biçiminde okunur.
 - Üstteki bildirim 2 saniyede kalkar, düğmeleri örtmesin.
@@ -73,7 +73,7 @@ Bir bilgi ekranda bir kez okunur:
 - Boş bölge gösterilmez (`gizleBos`). Oyun bitince yalnız sonuç kalır, masanın son hali istenirse açılır.
 - Tahta oyunlarında (Satranç, Dama, Tavla, Amiral Battı) tahta her zaman tümüyle ekrandadır, ekran okuyucu açıkken de; hamle tahtadan yapılır: taşa dokun, gidilebilir kareye dokun. Taş seçilince odak yerinde kalır, gidebileceği yerler okunur ve tahtanın altında listelenir. Rotorda tek adımda oynanır.
 - Mümkünse seçim yaptırmak yerine hazır hamle verilir (Farkle: "Tek 1, 100 puan").
-- İpucu ve Hamleni geri al: Menü'nün ilk iki satırı ve durum satırının rotor eylemi; yalnız botlara karşı. İpucu bildirimle görünür ve okunur.
+- İpucu ve Hamleni geri al: Seçenekler'in ilk satırları ve durum satırının rotor eylemi; yalnız botlara karşı. İpucu bildirimle görünür ve okunur.
 - Kazanınca Kutlama (src/arayuz/kutlama.js) bir kez renkli nokta döker; ekran okuyucu görmez, hareketi azalt açıksa çizilmez.
 - Oyun salonu: Turnuva (çevrimdışı da vardır), Genel sohbet, Çevrimiçi oyuncular, Mesajlar, Arkadaşlar, Sıralama. Sohbetlerde yazı kutusu üstte, en yeni yazı ilk sırada. Oyuncuyla yapılabilecek her iş tek listeden gelir (kisiEylemleri).
 

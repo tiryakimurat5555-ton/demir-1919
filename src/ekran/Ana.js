@@ -141,7 +141,7 @@ export function Kayitli({ geri, git, istek, masa, tik, hataSoyle, bildir }) {
   return (
     <Sayfa ad="Kayıtlı masalar" geri={geri} alt={l && l.length ? <Tas e="Kayıt sil" bas={() => setSil('liste')} /> : null}>
       {(l || []).map((k, i) => <Satir key={k.id} simge={<OyunSimge o={oyunBul(k.oyun)} boy={42} />} e={oyunBul(k.oyun).ad} deger={alt(k)} son={i === l.length - 1} bas={() => ac(k)} eylemler={[{ e: silAd(k), bas: () => setSil(k) }]} />)}
-      {l && !l.length ? <BosEkran simge={<Svg width="64" height="64" viewBox="0 0 24 24">{IKON.kayitli(r.kenar)}</Svg>} metin="Kayıtlı masan yok. Oyun sürerken Menü'den masayı kaydedebilirsin; oyun kaldığı yerden sürer.">{masa ? null : <Tas tur="ana" e="Yeni masa kur" bas={() => git('yeniMasa')} />}</BosEkran> : null}
+      {l && !l.length ? <BosEkran simge={<Svg width="64" height="64" viewBox="0 0 24 24">{IKON.kayitli(r.kenar)}</Svg>} metin="Kayıtlı masan yok. Oyun sürerken Seçenekler'den masayı kaydedebilirsin; oyun kaldığı yerden sürer.">{masa ? null : <Tas tur="ana" e="Yeni masa kur" bas={() => git('yeniMasa')} />}</BosEkran> : null}
       <Panel acik={sil === 'liste'} ad="Hangi kayıt silinsin?" kapat={() => setSil(null)}><View>{(l || []).map((k) => <Satir key={k.id} tehlike e={oyunBul(k.oyun).ad} deger={alt(k)} bas={() => setSil(k)} />)}</View></Panel>
       <Panel acik={!!sil && sil !== 'liste'} ad={sil && sil.id ? `${oyunBul(sil.oyun).ad} kaydı silinsin mi?` : ''} metin={sil && sil.id && sil.ortak.length ? `Kayıt ${sil.ortak.join(' ve ')} için de silinir, ona haber gider.` : undefined} kapat={() => setSil(null)}>
         <Tas tehlike e={sil && sil.id ? silAd(sil) : ''} bas={() => kaldir(sil)} />

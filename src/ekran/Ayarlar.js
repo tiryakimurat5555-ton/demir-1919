@@ -7,7 +7,7 @@ import { cal } from '../ses/ses';
 import { soyle, sus } from '../ses/anlatici';
 import { cevrimici } from '../sunucu';
 
-export const SURUM = '9.0';
+export const SURUM = '9.1';
 function OyunAyarlari({ istek }) {
   const a = useAyar();
   return (

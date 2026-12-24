@@ -81,6 +81,8 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - 9.0 (24 Aralık, Murat'ın masa tarifi): masa boş kurulur, listeye düşer; Oyunu başlat oyuncu yetmeden soluk; bot Menü'den, gücü rastgele ve gizli ("zeka seviyeleri isminde yazmayacak"); masa ayarında bot hızı/gücü yok
   (Oyun hızı Ayarlar'da). Menü SOL üstte (Murat "sol üstteki menü" dedi), geri taşının yerinde. Gizli/açık masa, masadan at (oyunda yerine bot), oyuncu yerleri, ortak kayıtlı masa ve çağrı (Katıl, Şimdi değil, Kayıtlı oyundan ayrıl).
   Sunucu kuralları testler/masa.test.js. `kisi` isteği ve "Kaç kişi oynasın" kalktı.
+- 9.1 (24 Aralık, Murat: "Sol üst derken yanlış söylemişim. Oyunla alakalı seçenekler sağ üstteki seçenekler düğmesinde olacak. Sol üste menü düğmesine başka şeyler ekleyeceğiz. Uygulamanın kendi seçenekleri yani"):
+  sağ üst Seçenekler = oyun ve masa (MasaSecenekleri), sol üst Menü = uygulama (UygulamaMenusu: Ana ekrana dön, Oyun salonu, Ayarlar). Menü'ye başka ne geleceğini Murat söyleyecek.
 
 ## Yayın
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,
