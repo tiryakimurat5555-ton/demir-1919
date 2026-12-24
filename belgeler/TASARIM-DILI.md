@@ -56,14 +56,14 @@ Bir bilgi ekranda bir kez okunur:
 
 ## Derli toplu ekran
 - Yan yana düğmeler hep eş genişliktedir (`Izgara`): kısa adlar dörder, uzunlar ikişer, tek kalan sırayı doldurur. Ana eylem (safran) hep en altta ve en sondadır; oyun içinde, masada ve sonuçta aynı yerdedir.
-- Hesap, ayar ve salon işleri satırdır; satırların içinde düğme bulunmaz. Oyunlar her yerde aynı taş ızgarasıyla gösterilir (`OyunIzgara`), sütun sayısı sıraları dolduracak biçimde seçilir.
+- Hesap, ayar ve salon işleri satırdır; satırların içinde düğme bulunmaz. Oyunlar her yerde alt alta listedir (`KategoriListesi`, `OyunListesi`): solda küçük oyun çizimi, sağında adı.
 - Boş ekran tek başına yazı değildir: çizim, bir cümle ve yapılacak iş (`BosEkran`).
 - Her ekran olabildiğince tek bakışta görülür; kaydırma son çaredir. Uzun metin, uzun liste ve az kullanılan işler panelde ya da kapalı bölümde durur.
 - Sadelik: işe yaramayacağı anda düğme gösterilmez. Sunucu bağlı değilken arkadaş, davet, masa numarası, sıra süresi; masada başka insan yokken sohbet ve oyunu bırakma çıkmaz.
   Bir iş ekranda bir kez bulunur, iki ayrı düğmesi olmaz.
 - Ana ekran sekmesiz bir menüdür: alt alta tek sütun liste (`Satir`, solda ikon): Yeni masa kur, Günün oyunu, Kurulu masalar, Kayıtlı masalar, Oyun salonu, Ayarlar. Oyun içi Menü de aynı biçimde listedir; kutu ve yan yana düğme kullanılmaz (Murat'ın isteği). Profil Ayarlar içindedir. Açık masa varsa en üstte "… masana dön".
 - Oyuna dokunmak masayı kurar; ara sayfa yoktur. Seçenekler masanın sağ üstündeki Seçenekler düğmesindedir ve oyun başına hatırlanır.
-- Yeni masa ekranında beş kategori düğmesi vardır: İskambil, Özel kartlar, Taş, Zar, Tahta ve zekâ. Altında yalnız seçili kategorinin oyunları; son kategori hatırlanır. Oyun seçimi: kuralı kısa, karşılıklı, eğlenceli.
+- Yeni masa ekranı beş satırlık kategori listesidir: İskambil, Özel kartlar, Taş, Zar, Tahta ve zekâ. Dokununca o kategorinin oyun listesi yeni ekranda açılır; geri kategorilere döner. Turnuva da oyunu aynı yoldan seçtirir. Oyun seçimi: kuralı kısa, karşılıklı, eğlenceli.
 - Üst üste sıralar (Altıncı Alır, trenler, şehirler) `siralar` bölgesidir: her sıra ekran okuyucuda tek öğe, "ad, içerik, sayı" biçiminde okunur.
 - Üstteki bildirim 2 saniyede kalkar, düğmeleri örtmesin.
 - Ayar tek satırdır: solda adı, sağda değeri; basınca seçenekler açılır.

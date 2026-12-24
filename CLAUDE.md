@@ -75,6 +75,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   Nedeni View ↔ Pressable değişimi (yeniden kurulma) idi; düzeltildi. Sınama: /tmp/s/kalici.py mantığı, yani sıra değişince DOM öğeleri yerinde kalıyor mu. Expo Go'nun mavi düğmesi Menü'nün üstüne geliyordu; Expo Go'da sağa boşluk.
   Yazısız kayıtta ses ve görüntüden kanıtlı hatayı düzelt, tasarımı değiştirme. Ses yazıya dökme: sherpa-onnx + GitHub sürümündeki whisper turbo modeli çalışıyor.
 - 8.3 (24 Aralık, Murat: "Oyunun ilk ekranını ve oyunun içindeki sağ üst düğmedeki seçenekleri liste halinde yap"): ana ekran ve oyun içi Menü alt alta liste (Satir); ızgaraya geri çevirme.
+- 8.4 (24 Aralık, Murat: "Bu ekranlar da listeli olsun. Bir kategoriye tıkladığımızda oyun listesi açılsın… Yeni ekranda açılsın"): Yeni masa = kategori listesi, `Kategori` ekranı = oyun listesi; masada bekleme düğmeleri ve turnuva seçimi de liste.
 
 ## Yayın
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,

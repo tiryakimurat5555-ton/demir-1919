@@ -5,12 +5,13 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Svg from 'react-native-svg';
 import { IKON } from '../arayuz/ikon';
 import { ARA, useTema } from '../arayuz/tema';
-import { BosEkran, GIZLI, Girdi, Izgara, Logo, odakla, Panel, Satir, Sayfa, Tas, Yazi } from '../arayuz/bilesen';
+import { BosEkran, GIZLI, Girdi, Logo, odakla, Panel, Satir, Sayfa, Tas, Yazi } from '../arayuz/bilesen';
 import { OyunSimge } from '../arayuz/gorsel';
 import { OBEKLER, oyunBul } from '../oyunlar';
 import { ayarYaz, masaIstegi, useAyar } from '../arayuz/ayarlar';
-import { Kurallar, OyunIzgara } from './OyunSayfasi';
+import { KategoriListesi, Kurallar, OyunListesi } from './OyunSayfasi';
 import { cevrimici } from '../sunucu';
+import { turnuvaOyunlari } from '../cekirdek/sunucu';
 
 const durumAdi = (d) => (d === 'oynaniyor' ? 'oyun sürüyor' : d === 'bitti' ? 'oyun bitti' : 'oyuncu bekliyor');
 
@@ -51,12 +52,17 @@ export default function Ana({ masa, git, istek, tik, hataSoyle, bildir }) {
 }
 
 // Oyuna dokununca masa kurulur; seçenekler masada ayarlanır
-export function YeniMasa({ geri, git, istek, masa, hataSoyle, bildir }) {
+export function YeniMasa({ geri, git }) {
+  return <Sayfa ad="Yeni masa" geri={geri}><KategoriListesi sec={(ad) => git('kategori', { ad })} /></Sayfa>;
+}
+
+// Bir kategorinin oyunları; turnuva için açıldıysa seçilen oyunla turnuva kurulur
+export function Kategori({ ad, turnuva, geri, git, istek, masa, hataSoyle, bildir }) {
   const a = useAyar();
   const [soru, setSoru] = useState(null);
   const [kural, setKural] = useState(null);
   const mesgul = useRef(false);
-  const obek = OBEKLER.find((x) => x[0] === a.obek) || OBEKLER[0];
+  const oyunlar = OBEKLER.find((x) => x[0] === ad)[1].filter((o) => !turnuva || turnuvaOyunlari().includes(o));
   const kur = async (id, basla) => {
     if (mesgul.current) return;
     mesgul.current = true;
@@ -72,6 +78,7 @@ export function YeniMasa({ geri, git, istek, masa, hataSoyle, bildir }) {
   // Bu oyunda oyuncu bekleyen masa varsa önce o önerilir
   const [acikMasa, setAcikMasa] = useState(null);
   const sec = async (o) => {
+    if (turnuva) { const y = await istek('turnuvaKur', { oyun: o.id }); if (!y.tamam) return hataSoyle(y.hata); return geri(); }
     if (masa && !masa.izleyici) return setSoru(o);
     if (cevrimici) { const y = await istek('masalar'); const l = y.tamam ? y.veri.filter((m) => m.oyun === o.id && m.durum === 'bekliyor' && m.dolu < m.enCok) : []; if (l.length) return setAcikMasa({ o, l }); }
     kur(o.id);
@@ -79,11 +86,8 @@ export function YeniMasa({ geri, git, istek, masa, hataSoyle, bildir }) {
   const otur = async (id) => { const y = await istek('katil', { id }); setAcikMasa(null); if (!y.tamam) return hataSoyle(y.hata); git('masa'); };
   const once = async (i, m) => { const y = await istek(i); if (!y.tamam) return hataSoyle(y.hata); if (m) bildir(m); const o = soru; setSoru(null); kur(o.id); };
   return (
-    <Sayfa ad="Yeni masa" geri={geri}>
-      <Izgara kol={3} stil={{ marginBottom: ARA.xl }}>
-        {OBEKLER.map(([ad, l]) => <Tas key={ad} e={ad} etiket={`${ad === obek[0] ? 'Seçili, ' : ''}${ad}, ${l.length} oyun`} secili={ad === obek[0]} ses="secildi" dar bas={() => ayarYaz({ obek: ad })} />)}
-      </Izgara>
-      <OyunIzgara oyunlar={obek[1]} sec={sec} eylemler={(o) => [{ e: 'Bilgisayarla hemen oyna', bas: () => (masa && !masa.izleyici ? setSoru(o) : kur(o.id, true)) }, { e: 'Kurallarını oku', bas: () => setKural(o) }]} />
+    <Sayfa ad={ad} geri={geri}>
+      <OyunListesi oyunlar={oyunlar} sec={sec} eylemler={(o) => [!turnuva && { e: 'Bilgisayarla hemen oyna', bas: () => (masa && !masa.izleyici ? setSoru(o) : kur(o.id, true)) }, { e: 'Kurallarını oku', bas: () => setKural(o) }]} />
       <Panel acik={!!kural} ad={kural ? `${kural.ad} kuralları` : ''} kapat={() => setKural(null)} kapatAd="Kapat">{kural ? <Kurallar o={kural} /> : null}</Panel>
       <Panel acik={!!acikMasa} ad={acikMasa ? `Oyuncu bekleyen ${acikMasa.o.ad} masası var` : ''} kapat={() => setAcikMasa(null)}>
         {acikMasa ? acikMasa.l.slice(0, 5).map((m, i) => <Tas key={m.id} tur={i ? 'koyu' : 'ana'} e={`${m.kuran} masasına otur, ${m.dolu} / ${m.enCok} kişi`} bas={() => otur(m.id)} />) : null}

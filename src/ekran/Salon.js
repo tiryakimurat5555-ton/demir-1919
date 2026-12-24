@@ -3,7 +3,7 @@ import React, { useCallback, useEffect, useState } from 'react';
 import { View } from 'react-native';
 import Svg from 'react-native-svg';
 import { IKON } from '../arayuz/ikon';
-import { OyunIzgara } from './OyunSayfasi';
+import { KategoriListesi } from './OyunSayfasi';
 import { ARA, useTema } from '../arayuz/tema';
 import { Bolum, Girdi, Panel, Satir, Sayfa, SecimSatiri, Tas, Yazi } from '../arayuz/bilesen';
 import { KisiSimge, OyunSimge } from '../arayuz/gorsel';
@@ -178,7 +178,6 @@ export function Turnuva({ geri, git, istek, masa, hataSoyle }) {
   const [t, setT] = useState(undefined);
   const yukle = () => istek('turnuva').then((y) => y.tamam && setT(y.veri));
   useEffect(() => { yukle(); }, []);
-  const kur = async (oyun) => { const y = await istek('turnuvaKur', { oyun }); if (!y.tamam) return hataSoyle(y.hata); await yukle(); };
   const mac = async () => { const y = await istek('turnuvaMac'); if (!y.tamam) return hataSoyle(y.hata); git('masa'); };
   if (t === undefined) return <Sayfa ad="Turnuva" geri={geri} />;
   const surer = t && t.durum === 'suruyor', baskaMasa = masa && !masa.turnuva;
@@ -191,7 +190,7 @@ export function Turnuva({ geri, git, istek, masa, hataSoyle }) {
       </> : <>
         {t ? <Yazi agirlik="agir" stil={{ marginBottom: ARA.m }}>{t.durum === 'sampiyon' ? `${oyunBul(t.oyun).ad} turnuvasında şampiyon oldun.${t.kupa > 1 ? ` Toplam ${t.kupa} kupan var.` : ''}` : `${oyunBul(t.oyun).ad} turnuvasında ${t.turAdi.toLocaleLowerCase('tr')} turunda elendin.`}</Yazi> : null}
         <Yazi>Üç turda üç rakip, her turda daha güçlü. Kaybeden elenir, üçünü de yenen şampiyon olur ve 100 puan alır.</Yazi>
-        <Bolum ad="Yeni turnuva, oyununu seç"><OyunIzgara oyunlar={turnuvaOyunlari()} sec={(o) => kur(o.id)} /></Bolum>
+        <Bolum ad="Yeni turnuva, oyununu seç"><KategoriListesi uygun={(o) => turnuvaOyunlari().includes(o)} sec={(ad) => git('kategori', { ad, turnuva: true })} /></Bolum>
       </>}
     </Sayfa>
   );

@@ -1,31 +1,23 @@
 // Kurallar ve masanın seçenekleri
 import React from 'react';
-import { Pressable, useWindowDimensions, View } from 'react-native';
+import { View } from 'react-native';
 import { ARA, useTema } from '../arayuz/tema';
-import { Bolum, GIZLI, rotor, Sayfa, SecimSatiri, Satir, Tas, Yazi } from '../arayuz/bilesen';
-import { oyunBul } from '../oyunlar';
+import { Bolum, Sayfa, SecimSatiri, Satir, Tas, Yazi } from '../arayuz/bilesen';
+import { OBEKLER, oyunBul } from '../oyunlar';
 import { ayarYaz, useAyar } from '../arayuz/ayarlar';
 import { cevrimici } from '../sunucu';
-import { cal } from '../ses/ses';
 import { OyunSimge } from '../arayuz/gorsel';
 
 export const ZORLUK = [[0, 'Kolay'], [1, 'Orta'], [2, 'Zor']];
 const HIZ = [['yavas', 'Yavaş'], ['normal', 'Normal'], ['hizli', 'Hızlı']];
 const SURE = [[0, 'Süresiz'], [30, '30 saniye'], [60, '1 dakika'], [120, '2 dakika']];
-// Oyun taşları: sütun sayısı oyun sayısına uyar, sıralar dolu kalır (4 → 2 + 2, 6 → 3 + 3, 8 → 4 + 4)
-export function OyunIzgara({ oyunlar, sec, eylemler }) {
-  const { width } = useWindowDimensions(), n = oyunlar.length, genis = width > 600;
-  const kol = genis ? 6 : n === 4 ? 2 : n % 3 === 0 && n < 7 ? 3 : 4;
-  const en = Math.floor((Math.min(width, 760) - ARA.l * 2 - 10 * (kol - 1)) / kol), boy = Math.min(kol === 2 ? 116 : 104, en - 4);
-  return (
-    <View style={{ flexDirection: 'row', flexWrap: 'wrap', columnGap: 10, rowGap: ARA.m }}>
-      {oyunlar.map((o) => (
-        <Pressable key={o.id} accessible accessibilityRole="button" accessibilityLabel={o.ad} onPress={() => { cal('dugme'); sec(o); }} {...rotor(eylemler ? eylemler(o) : null)} style={({ pressed }) => ({ width: en, alignItems: 'center', transform: [{ translateY: pressed ? 3 : 0 }] })}>
-          <View {...GIZLI} style={{ alignItems: 'center' }}><OyunSimge o={o} boy={boy} /><Yazi boy="kucuk" agirlik="kalin" numberOfLines={2} stil={{ textAlign: 'center', marginTop: 6, ...(kol > 3 ? { fontSize: 14, lineHeight: 17, minHeight: 34 } : {}) }}>{o.ad}</Yazi></View>
-        </Pressable>
-      ))}
-    </View>
-  );
+// Kategoriler ve oyunlar her yerde alt alta listedir: önce kategori, dokununca oyunları ayrı ekranda
+export function KategoriListesi({ uygun = () => true, sec }) {
+  const l = OBEKLER.map(([ad, o]) => [ad, o.filter(uygun)]).filter((x) => x[1].length);
+  return <View>{l.map(([ad, o], i) => <Satir key={ad} e={ad} yan deger={`${o.length} oyun`} simge={<OyunSimge o={o[0]} boy={44} />} bas={() => sec(ad)} son={i === l.length - 1} />)}</View>;
+}
+export function OyunListesi({ oyunlar, sec, eylemler }) {
+  return <View>{oyunlar.map((o, i) => <Satir key={o.id} e={o.ad} simge={<OyunSimge o={o} boy={44} />} bas={() => sec(o)} eylemler={eylemler ? eylemler(o) : null} son={i === oyunlar.length - 1} />)}</View>;
 }
 export const kisi = (o) => (o.enAz === o.enCok ? `${o.enAz} kişi` : `${o.enAz} ile ${o.enCok} kişi`);
 export const Kurallar = ({ o }) => <>{<Yazi agirlik="kalin" stil={{ marginBottom: ARA.m }}>{`${o.ozet} ${kisi(o)}, yaklaşık ${o.sure}.`}</Yazi>}{o.kurallar.map((k, i) => <Yazi key={i} stil={{ marginBottom: ARA.m }}>{k}</Yazi>)}{(o.cesitler || []).length ? <Bolum ad="Çeşitler" stil={{ marginTop: ARA.s }}>{o.cesitler.map(([ad, m]) => <Yazi key={ad} stil={{ marginBottom: ARA.m }}><Yazi agirlik="kalin">{ad}. </Yazi>{m}</Yazi>)}</Bolum> : null}</>;

@@ -125,13 +125,11 @@ function Bekleme({ masa, istek, geri, ana, hataSoyle, bildir }) {
       <Bolum ad={`Oturanlar, ${n} / ${o.enCok}`} stil={{ marginTop: ARA.l }}>
         {masa.koltuklar.map((k, i) => <Satir key={i} simge={<KisiSimge n={k.simge} boy={38} />} e={k.ad} yan deger={i === masa.ben ? 'Sen' : k.bot ? `Bilgisayar, ${kucukHarf(ZORLUK[k.zorluk][1])}` : 'Oyuncu'} son={i === n - 1} bas={masa.kurucu && i !== masa.ben && !k.bot ? () => setPanel({ k: i, ad: k.ad }) : undefined} eylemler={i === masa.ben ? null : [masa.kurucu && !k.bot && { e: 'Masadan kaldır', bas: () => yap('kaldir', { k: i }) }, !k.bot && { e: 'Arkadaş ekle', bas: async () => { if (await yap('arkadasEkle', { ad: k.ad })) bildir(`${k.ad} arkadaş listene eklendi`); } }]} />)}
       </Bolum>
-      <KisiSayisi {...{ masa, istek, hataSoyle }} son />
-      <Izgara stil={{ marginTop: ARA.l }}>
-        {cevrimici ? <Tas e="Arkadaş davet et" bas={async () => { const y = await istek('arkadaslar'); setArk(y.tamam ? y.veri.arkadas : []); setPanel('davet'); }} /> : null}
-        {insan ? <Tas e="Sohbet" bas={() => setPanel('sohbet')} /> : null}
-        <Tas e="Kurallar" bas={() => setPanel('kural')} />
-        {acikKal ? <Tas tehlike e="Masadan ayrıl" bas={kalk} /> : null}
-      </Izgara>
+      <KisiSayisi {...{ masa, istek, hataSoyle }} />
+      {cevrimici ? <Satir e="Arkadaş davet et" bas={async () => { const y = await istek('arkadaslar'); setArk(y.tamam ? y.veri.arkadas : []); setPanel('davet'); }} /> : null}
+      {insan ? <Satir e="Sohbet" bas={() => setPanel('sohbet')} /> : null}
+      <Satir son={!acikKal} e="Kurallar" bas={() => setPanel('kural')} />
+      {acikKal ? <Satir tehlike son e="Masadan ayrıl" bas={kalk} /> : null}
       <Panel acik={!!(panel && panel.ad)} ad={panel && panel.ad ? panel.ad : ''} kapat={() => setPanel(null)}>
         <Tas tehlike e="Masadan kaldır" bas={() => { const k = panel.k; setPanel(null); yap('kaldir', { k }); }} />
       </Panel>
