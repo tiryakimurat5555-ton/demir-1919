@@ -52,6 +52,8 @@ Bir bilgi ekranda bir kez okunur:
 
 ## Anlatım kesilmesin
 - Bir öğe sıra değişince silinip yeniden kurulmaz: aynı anahtar, aynı bileşen (Pressable) kalır; yalnız etiketi ve rolü değişir. Yoksa VoiceOver odağı yeni öğeye düşürür, onu baştan okur ve o anki sözü keser.
+- Basılan düğme hamleden sonra kayboluyorsa odak hemen durum satırına taşınır (Masa.js `basilan`); yoksa VoiceOver "Geri"ye sıçrar ve sözü keser. Durum satırında okunan söz duyuruda yinelenmez.
+- Aynı iş hep aynı yerdedir: Farkle'de "puanı al" sol altta, "zar at" sağ altta durur (`yan`), puanlı zarlar üstünde alt alta listedir (`eylemKol: 1`).
 - Oyun olayları `olaySoyle` ile söylenir (300 ms bekler, yeni oyunda 1000 ms). Oyun başlarken odak elle taşınmaz.
 
 ## Derli toplu ekran

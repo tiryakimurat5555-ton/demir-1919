@@ -76,6 +76,8 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   Yazısız kayıtta ses ve görüntüden kanıtlı hatayı düzelt, tasarımı değiştirme. Ses yazıya dökme: sherpa-onnx + GitHub sürümündeki whisper turbo modeli çalışıyor.
 - 8.3 (24 Aralık, Murat: "Oyunun ilk ekranını ve oyunun içindeki sağ üst düğmedeki seçenekleri liste halinde yap"): ana ekran ve oyun içi Menü alt alta liste (Satir); ızgaraya geri çevirme.
 - 8.4 (24 Aralık, Murat: "Bu ekranlar da listeli olsun. Bir kategoriye tıkladığımızda oyun listesi açılsın… Yeni ekranda açılsın"): Yeni masa = kategori listesi, `Kategori` ekranı = oyun listesi; masada bekleme düğmeleri ve turnuva seçimi de liste.
+- 8.5 (24 Aralık, Murat yazısız ekran kaydı gönderdi: 8.4'te iPhone + VoiceOver ile Farkle). Kayıtta: basılan düğme kaybolunca odak "Geri"ye sıçrıyor, "700 puan aldın, toplam…" ve zarlar yarıda kesiliyor;
+  düğmeler her hamlede yer değiştiriyor. Odak durum satırına taşınıyor, düğme yerleri sabit. Öğrenilen: durum satırında odak dururken etiket değişse de VoiceOver yeniden okumuyor.
 
 ## Yayın
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,

@@ -119,12 +119,14 @@ export default {
   gorunum(b, k) {
     const d = b.d, benim = d.sira === k;
     const adet = d.zar ? d.zar.length : d.adet;
-    const eylemler = !benim ? [] : this.hamleler(d, k, b).map((h) => (h.k === 'at' ? { e: `${adet} zar at`, h, ana: true } : h.k === 'al' ? { e: `${d.birikim} puanı al`, h } : (() => { const x = parcalar(d.zar, b.ayar.tablo).find((q) => q.i.join() === h.sec.join()); return { e: `${x.e}, ${x.p} puan`, h }; })()));
+    const eylemler = !benim ? [] : this.hamleler(d, k, b).map((h) => (h.k === 'at' ? { e: `${adet} zar at`, h, ana: true } : h.k === 'al' ? { e: `${d.birikim} puanı al`, h, yan: true } : (() => { const x = parcalar(d.zar, b.ayar.tablo).find((q) => q.i.join() === h.sec.join()); return { e: `${x.e}, ${x.p} puan`, h }; })()));
     const sn = this.sinir(b, k), gerek = benim && d.birikim && d.birikim < sn ? `, almak için ${sn} gerek` : '';
     return {
       durum: d.zar ? `Zarlar ${d.zar.join(', ')}${d.birikim ? `. Biriken ${d.birikim}${gerek}` : ''}` : d.birikim ? `Biriken ${d.birikim} puan${gerek}` : `${d.puan[k]} puanın var, hedef ${b.ayar.hedef}`,
       kisa: '',
       oyuncular: d.puan.map((p) => `${p} puan`),
+      oyuncuKisa: d.puan.map(String),
+      eylemKol: 1,
       bolgeler: [{ ad: 'Zarlar', tur: 'sira', masa: true, kare: true, ogeler: (d.zar || []).map((x, i) => ({ id: i, e: String(x), g: { t: 'zar', d: x } })) }],
       eylemler,
     };

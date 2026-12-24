@@ -9,12 +9,15 @@ import Kutlama from '../arayuz/kutlama';
 import Bolge, { bolgeOku, sessizMi } from '../arayuz/bolgeler';
 import { oyunBul } from '../oyunlar';
 import { cal } from '../ses/ses';
-import { olaySoyle, soyle } from '../ses/anlatici';
+import { okuyucuAcik, olaySoyle, soyle } from '../ses/anlatici';
 import { ayarMetni, KisiSayisi, Kurallar, Secenekler, ZORLUK } from './OyunSayfasi';
 import { cevrimici } from '../sunucu';
-import { ayarYaz, useAyar } from '../arayuz/ayarlar';
+import { ayarOku, ayarYaz, useAyar } from '../arayuz/ayarlar';
 
 const HAZIR = ['Merhaba', 'Bol şans', 'Güzel hamle', 'Bir dakika', 'Tebrikler', 'Teşekkürler', 'Bir el daha?', 'Görüşürüz'];
+
+// Basılan düğme hamleden sonra kaybolduysa odak durum satırına taşınır; ekran okuyucunun orada okuyacağı metin
+let tasinan = null;
 
 // Yeni olayları seslendirir ve okur
 function useOlaylar(masa) {
@@ -26,7 +29,10 @@ function useOlaylar(masa) {
     const mesaj = ilk ? [] : masa.sohbet.filter((s) => s.no > sohbetSon.current && !s.ben);
     son.current = { id: masa.id, no: masa.no };
     sohbetSon.current = masa.sohbet.length ? masa.sohbet[masa.sohbet.length - 1].no : 0;
-    const parca = yeni.filter((o) => !o.sus).map((o) => o.m);
+    // Durum satırında zaten okunacak söz yinelenmez, gerisi onun arkasından söylenir
+    const okunan = okuyucuAcik() && ayarOku().anlatim === 'oto' ? tasinan : null;
+    tasinan = null;
+    const parca = yeni.filter((o) => !o.sus && !(okunan && okunan.includes(o.m.replace(/\.$/, '')))).map((o) => o.m);
     mesaj.forEach((s) => parca.push(`${s.ad} yazdı: ${s.m}`));
     // Aynı anda çok ses çıkmasın: farklı sesler kısa aralıkla, en çok dört
     const sesler = yeni.map((o) => (o.ses === 'bitis' ? null : o.ses)).filter(Boolean).filter((x, i, a) => a.indexOf(x) === i).slice(-4);
@@ -40,8 +46,8 @@ function useOlaylar(masa) {
     durumSon.current = masa.durum;
     if (bitti && masa.sonuc) { const s = masa.sonuc.siralama.find((x) => x.k === masa.ben); sesler.push(masa.sonuc.berabere || !s ? 'bitis' : s && s.yer === 1 ? 'kazandin' : 'kaybettin'); }
     sesler.forEach((a, i) => setTimeout(() => cal(a), i * 230));
-    if (siraGeldi && masa.koltuklar.length > 1) { setTimeout(() => cal('sira'), sesler.length * 230); { const k = yeni.length && masa.g.kisa !== undefined ? masa.g.kisa : masa.g.durum; parca.push(k ? `Sıra sende. ${k}.` : 'Sıra sende.'); } } else if (ilk && masa.g) parca.push(`${masa.g.durum}.`);
-    if (parca.length) olaySoyle(parca.join(' ').replace(/\.\./g, '.'), basladi || ilk ? 1000 : 300);
+    if (siraGeldi && masa.koltuklar.length > 1) { setTimeout(() => cal('sira'), sesler.length * 230); { const k = yeni.length && masa.g.kisa !== undefined ? masa.g.kisa : masa.g.durum; if (!okunan) parca.push(k ? `Sıra sende. ${k}.` : 'Sıra sende.'); } } else if (ilk && masa.g) parca.push(`${masa.g.durum}.`);
+    if (parca.length) olaySoyle(parca.join(' ').replace(/\.\./g, '.'), basladi || ilk ? 1000 : okunan ? 700 : 300);
   }, [masa]);
 }
 
@@ -152,7 +158,7 @@ function Oynanis({ masa, istek, git, ana, hataSoyle, bildir }) {
   const [girdi, setGirdi] = useState('');
   const [secim, setSecim] = useState([]);
   const [kalan, setKalan] = useState(0);
-  const bas = useRef(null), durumRef = useRef(null);
+  const bas = useRef(null), durumRef = useRef(null), basilan = useRef(null);
   const benim = masa.durum === 'oynaniyor' && masa.sira === masa.ben;
   const bitti = masa.durum === 'bitti';
   const tek = masa.koltuklar.length === 1, insan = insanVar(masa);
@@ -167,8 +173,9 @@ function Oynanis({ masa, istek, git, ana, hataSoyle, bildir }) {
   useEffect(() => { if (bitti) odakla(bas, 900); }, [bitti]);
   useEffect(() => { if (!masa.sonAn) { setKalan(0); return; } const f = () => setKalan(Math.max(0, Math.ceil((masa.sonAn - Date.now()) / 1000))); f(); const t = setInterval(f, 1000); return () => clearInterval(t); }, [masa.sonAn]);
 
-  const yap = useCallback(async (h) => { const y = await istek('hamle', { h, no: masa.hamleNo }); if (!y.tamam) hataSoyle(y.hata); }, [masa.hamleNo]);
+  const yap = useCallback(async (h) => { const y = await istek('hamle', { h, no: masa.hamleNo }); if (!y.tamam) { basilan.current = null; hataSoyle(y.hata); } }, [masa.hamleNo]);
   const eylem = (x) => {
+    basilan.current = { e: eylemAdi(x), panel: !!(x.onay || x.secenek || x.girdi) };
     if (x.onay) return setSoru({ ad: x.e, metin: x.onay, secenek: [{ e: x.e, h: x.h }] });
     if (x.secenek) return setSoru({ ad: x.soru || x.e, secenek: x.secenek });
     if (x.girdi) { setGirdi(''); return setSoru({ ad: x.e, girdi: x }); }
@@ -196,8 +203,16 @@ function Oynanis({ masa, istek, git, ana, hataSoyle, bildir }) {
   const tumu = bitti ? [] : g.eylemler || [];
   // Ana eylem hep en altta, en sonda durur
   const eylemler = tumu.filter((x) => !x.menude).sort((x, y) => !!x.ana - !!y.ana);
-  const alttaki = eylemler.length > 2 && eylemler[eylemler.length - 1].ana ? eylemler.slice(0, -1) : eylemler, enUzun = Math.max(0, ...alttaki.map((x) => x.e.length));
+  // `yan` düğmesi (puanı al) ana eylemle en alt sırayı paylaşır, ikisinin yeri hiç değişmez
+  const sonda = eylemler.length > 2 && eylemler[eylemler.length - 1].ana ? (eylemler[eylemler.length - 2].yan ? 2 : 1) : 0;
+  const alttaki = sonda ? eylemler.slice(0, -sonda) : eylemler, enUzun = Math.max(0, ...alttaki.map((x) => x.e.length));
   const dugme = (x, i) => <Tas key={i} e={eylemAdi(x)} etiket={x.etiket} dar={enUzun < 9} tur={x.ana && eylemler[eylemler.length - 1] === x ? 'ana' : 'koyu'} ses={x.secenek || x.girdi || x.onay ? 'dugme' : null} bas={() => eylem(x)} />;
+  // Basılan düğme artık yoksa VoiceOver "Geri"ye sıçrayıp o anki sözü keserdi: odağı durum satırına biz taşırız
+  useEffect(() => {
+    const x = basilan.current; basilan.current = null;
+    if (!x || bitti || eylemler.some((q) => eylemAdi(q) === x.e)) return;
+    tasinan = durumMetni; odakla(durumRef, x.panel ? 450 : 80);
+  }, [masa.hamleNo]);
   // Oyuncular eşit sütunlarda: 2 ve 4 kişi ikişer, 3, 5 ve 6 kişi üçer (bilgisi adının altında), kalabalıkta dörder
   const kisiSay = masa.koltuklar.length, kisiKol = kisiSay > 6 ? 4 : kisiSay === 2 || kisiSay === 4 ? 2 : 3, altli = kisiKol > 2;
   const elSay = g.bolgeler.filter((b) => b.el && b.ogeler).reduce((a, b) => a + b.ogeler.length, 0);
@@ -254,13 +269,13 @@ function Oynanis({ masa, istek, git, ana, hataSoyle, bildir }) {
       ) : eylemler.length ? (
         <View style={{ maxHeight: '38%', borderTopWidth: 1, borderTopColor: r.kenar }}>
           <ScrollView contentContainerStyle={{ gap: ARA.s, paddingVertical: ARA.m, paddingHorizontal: ARA.l, paddingBottom: Math.max(kenar.bottom, ARA.m) }}>
-            <Izgara kol={enUzun < 9 ? 4 : 2}>{alttaki.map(dugme)}</Izgara>
-            {alttaki.length < eylemler.length ? dugme(eylemler[eylemler.length - 1], 'ana') : null}
+            <Izgara kol={g.eylemKol && (sonda || !eylemler.some((x) => x.ana)) ? g.eylemKol : enUzun < 9 ? 4 : 2}>{alttaki.map(dugme)}</Izgara>
+            {sonda ? <Izgara>{eylemler.slice(-sonda).map((x, i) => dugme(x, `son${i}`))}</Izgara> : null}
           </ScrollView>
         </View>
       ) : <View style={{ height: kenar.bottom }} />}
 
-      <Panel acik={!!soru} ad={soru ? soru.ad : ''} metin={soru && soru.metin} kapat={() => setSoru(null)}>
+      <Panel acik={!!soru} ad={soru ? soru.ad : ''} metin={soru && soru.metin} kapat={() => { basilan.current = null; setSoru(null); }}>
         {soru && soru.girdi ? <>
           <Girdi ad={soru.girdi.girdi} value={girdi} onChangeText={setGirdi} autoFocus returnKeyType="go" onSubmitEditing={() => { setSoru(null); yap({ ...soru.girdi.h, [soru.girdi.alan]: girdi }); }} />
           <Tas tur="ana" e="Söyle" ses={null} bas={() => { setSoru(null); yap({ ...soru.girdi.h, [soru.girdi.alan]: girdi }); }} />
