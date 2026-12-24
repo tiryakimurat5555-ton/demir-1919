@@ -74,6 +74,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - 8.2 (23 Aralık, Murat yazısız ekran kaydı gönderdi: 8.1'de iPhone + VoiceOver ile Pişti). Kayıttan duyulan: sıra gelince elindeki kart yeniden okunup "Sıra sende"yi kesiyor, açılış anlatımı yutuluyor.
   Nedeni View ↔ Pressable değişimi (yeniden kurulma) idi; düzeltildi. Sınama: /tmp/s/kalici.py mantığı, yani sıra değişince DOM öğeleri yerinde kalıyor mu. Expo Go'nun mavi düğmesi Menü'nün üstüne geliyordu; Expo Go'da sağa boşluk.
   Yazısız kayıtta ses ve görüntüden kanıtlı hatayı düzelt, tasarımı değiştirme. Ses yazıya dökme: sherpa-onnx + GitHub sürümündeki whisper turbo modeli çalışıyor.
+- 8.3 (24 Aralık, Murat: "Oyunun ilk ekranını ve oyunun içindeki sağ üst düğmedeki seçenekleri liste halinde yap"): ana ekran ve oyun içi Menü alt alta liste (Satir); ızgaraya geri çevirme.
 
 ## Yayın
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,

@@ -269,17 +269,17 @@ function Oynanis({ masa, istek, git, ana, hataSoyle, bildir }) {
         </> : soru ? soru.secenek.map((s, i) => <Tas key={i} tur="acik" e={s.e} ses={s.secenek ? 'dugme' : null} bas={() => { if (s.secenek) return setSoru({ ad: s.soru || s.e, metin: s.metin, secenek: s.secenek }); setSoru(null); yap(s.h); }} />) : null}
       </Panel>
       <Panel acik={panel === 'menu'} ad="Menü" kapat={() => setPanel(null)} kapatAd="Oyuna dön">
-        {g.duzen && !bitti ? <SecimSatiri ad="Taşların dizilişi" v={g.duzen.v} secenekler={g.duzen.secenekler} sec={(v) => yap({ k: 'duzen', v })} son /> : null}
-        <Izgara>
-          {yardim.map((x) => <Tas key={x.e} e={x.e} bas={() => { setPanel(null); setTimeout(x.bas, 400); }} />)}
-          <Tas e="Kurallar" bas={() => setPanel('kural')} />
-          <Tas e="Olan bitenler" bas={() => setPanel('gecmis')} />
-          <Tas e="Seçenekler" bas={() => setPanel('secenek')} />
-          {insan ? <Tas e="Sohbet" bas={() => setPanel('sohbet')} /> : null}
-          {masa.kurucu && !bitti && !masa.turnuva ? <Tas e="Kaydet ve çık" bas={async () => { const y = await istek('masaKaydet'); if (!y.tamam) return hataSoyle(y.hata); setPanel(null); bildir('Masa kaydedildi'); ana(); }} /> : null}
-          {!insan ? null : tumu.filter((x) => x.menude).map((x) => <Tas key={x.e} tehlike e={x.e} bas={() => setPanel('birak')} />)}
-          <Tas tehlike e="Masadan ayrıl" bas={() => setPanel('ayril')} />
-        </Izgara>
+        <View>
+          {g.duzen && !bitti ? <SecimSatiri ad="Taşların dizilişi" v={g.duzen.v} secenekler={g.duzen.secenekler} sec={(v) => yap({ k: 'duzen', v })} /> : null}
+          {yardim.map((x) => <Satir key={x.e} e={x.e} bas={() => { setPanel(null); setTimeout(x.bas, 400); }} />)}
+          <Satir e="Kurallar" bas={() => setPanel('kural')} />
+          <Satir e="Olan bitenler" bas={() => setPanel('gecmis')} />
+          <Satir e="Seçenekler" bas={() => setPanel('secenek')} />
+          {insan ? <Satir e="Sohbet" bas={() => setPanel('sohbet')} /> : null}
+          {masa.kurucu && !bitti && !masa.turnuva ? <Satir e="Kaydet ve çık" bas={async () => { const y = await istek('masaKaydet'); if (!y.tamam) return hataSoyle(y.hata); setPanel(null); bildir('Masa kaydedildi'); ana(); }} /> : null}
+          {!insan ? null : tumu.filter((x) => x.menude).map((x) => <Satir key={x.e} tehlike e={x.e} bas={() => setPanel('birak')} />)}
+          <Satir tehlike son e="Masadan ayrıl" bas={() => setPanel('ayril')} />
+        </View>
       </Panel>
       <Panel acik={panel === 'birak'} ad="Oyunu bırak" metin="Oyunu bırakırsan rakibin kazanır." kapat={() => setPanel(null)}>
         <Tas tehlike e="Oyunu bırak" bas={() => { const x = tumu.find((q) => q.menude); setPanel(null); if (x) yap(x.h); else hataSoyle('Oyunu ancak sıran gelince bırakabilirsin.'); }} />

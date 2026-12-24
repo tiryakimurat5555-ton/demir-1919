@@ -29,25 +29,22 @@ export default function Ana({ masa, git, istek, tik, hataSoyle, bildir }) {
     const y = await istek('masaKur', masaIstegi(a, oyunBul(say.gun.oyun), cevrimici)); if (!y.tamam) return hataSoyle(y.hata); git('masa');
   };
   const kaydet = async () => { const y = await istek('masaKaydet'); if (!y.tamam) return hataSoyle(y.hata); bildir('Masa kaydedildi'); };
-  const Dugme = ({ ikon, e, ek, bas, ana, eylemler }) => <Tas eylemler={eylemler} tur={ana ? 'ana' : 'koyu'} orta={false} e={e} alt={ek} etiket={ek ? `${e}, ${ek}` : e} bas={bas} simge={<View {...GIZLI} style={{ width: 34, alignItems: 'center' }}><Svg width="28" height="28" viewBox="0 0 24 24">{IKON[ikon](ana ? r.murekkep : r.fildisi)}</Svg></View>} />;
-  // Az kullanılanlar ikişerli eş kutu; sayı yalnız varsa yazılır
-  const Kutu = ({ key, ikon, e, ek, bas, ...p }) => <Tas key={key} {...p} dik e={e} alt={ek} etiket={ek ? `${e}, ${ek}` : e} bas={bas} simge={<View {...GIZLI}><Svg width="34" height="34" viewBox="0 0 24 24">{IKON[ikon](r.fildisi)}</Svg></View>} />;
+  // Ana ekran tek sütun listedir: her satır bir iş; sayı yalnız varsa yazılır
+  const satir = (ikon, e, bas, p = {}) => <Satir key={ikon} e={e} bas={bas} simge={<View style={{ width: 34, alignItems: 'center' }}><Svg width="30" height="30" viewBox="0 0 24 24">{IKON[ikon](p.on ? r.safran : r.fildisi)}</Svg></View>} deger={p.ek || undefined} yan={p.yan} eylemler={p.eylemler} son={p.son} />;
   return (
     <ScrollView style={{ flex: 1, backgroundColor: r.zemin }} contentContainerStyle={{ flexGrow: 1, paddingTop: kenar.top + ARA.l, paddingBottom: kenar.bottom + ARA.l, paddingHorizontal: ARA.l, width: '100%', maxWidth: 620, alignSelf: 'center' }}>
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: ARA.m, marginBottom: ARA.xl }}>
         <Logo boy={52} />
         <Yazi ref={ref} boy="dev" agirlik="agir" baslik stil={{ flex: 1 }}>Masabaşı</Yazi>
       </View>
-      <View style={{ gap: ARA.m }}>
-        {masa ? <Tas tur="ana" orta={false} e={`${oyunBul(masa.oyun).ad} ${masa.izleyici ? 'izlemeye' : 'masana'} dön`} alt={durumAdi(masa.durum)} etiket={`${oyunBul(masa.oyun).ad} ${masa.izleyici ? 'izlemeye' : 'masana'} dön, ${durumAdi(masa.durum)}`} simge={<View {...GIZLI}><OyunSimge o={oyunBul(masa.oyun)} boy={34} /></View>} bas={() => git('masa')} eylemler={masa.kurucu && masa.durum !== 'bitti' ? [{ e: masa.durum === 'oynaniyor' ? 'Kaydet ve kapat' : 'Masayı kaydet', bas: kaydet }] : null} /> : null}
-        <Dugme ana={!masa} ikon="yeni" e="Yeni masa kur" eylemler={hizliKur} bas={() => git('yeniMasa')} />
-        {say.gun && oyunBul(say.gun.oyun) ? <Dugme ikon="gun" e={`Günün oyunu: ${oyunBul(say.gun.oyun).ad}`} ek={(say.gun.tamam ? 'bugün kazandın' : 'kazanırsan 50 puan') + (say.gun.seri > 1 ? `, ${say.gun.seri} gün üst üste` : '')} bas={gunBas} /> : null}
-        <Izgara stil={{ marginTop: ARA.m }}>
-          {Kutu({ key: 'kurulu', ikon: 'kurulu', e: 'Kurulu masalar', ek: say.kurulu ? `${say.kurulu} masa` : null, bas: () => git('kurulu') })}
-          {Kutu({ key: 'kayitli', ikon: 'kayitli', e: 'Kayıtlı masalar', ek: say.kayitli ? `${say.kayitli} masa` : null, bas: () => git('kayitli') })}
-          {Kutu({ key: 'salon', ikon: 'arkadas', e: 'Oyun salonu', ek: !cevrimici ? null : say.yeni ? `${say.yeni} yeni mesaj` : `${say.kisi} kişi çevrimiçi`, bas: () => git('salon') })}
-          {Kutu({ key: 'ayar', ikon: 'ayar', e: 'Ayarlar', bas: () => git('ayarlar') })}
-        </Izgara>
+      <View>
+        {masa ? <Satir e={`${oyunBul(masa.oyun).ad} ${masa.izleyici ? 'izlemeye' : 'masana'} dön`} deger={durumAdi(masa.durum)} simge={<OyunSimge o={oyunBul(masa.oyun)} boy={34} />} bas={() => git('masa')} eylemler={masa.kurucu && masa.durum !== 'bitti' ? [{ e: masa.durum === 'oynaniyor' ? 'Kaydet ve kapat' : 'Masayı kaydet', bas: kaydet }] : null} /> : null}
+        {satir('yeni', 'Yeni masa kur', () => git('yeniMasa'), { on: true, eylemler: hizliKur })}
+        {say.gun && oyunBul(say.gun.oyun) ? satir('gun', `Günün oyunu: ${oyunBul(say.gun.oyun).ad}`, gunBas, { ek: (say.gun.tamam ? 'bugün kazandın' : 'kazanırsan 50 puan') + (say.gun.seri > 1 ? `, ${say.gun.seri} gün üst üste` : '') }) : null}
+        {satir('kurulu', 'Kurulu masalar', () => git('kurulu'), { yan: true, ek: say.kurulu ? `${say.kurulu} masa` : null })}
+        {satir('kayitli', 'Kayıtlı masalar', () => git('kayitli'), { yan: true, ek: say.kayitli ? `${say.kayitli} masa` : null })}
+        {satir('arkadas', 'Oyun salonu', () => git('salon'), { ek: !cevrimici ? null : say.yeni ? `${say.yeni} yeni mesaj` : `${say.kisi} kişi çevrimiçi` })}
+        {satir('ayar', 'Ayarlar', () => git('ayarlar'), { son: true })}
       </View>
     </ScrollView>
   );
