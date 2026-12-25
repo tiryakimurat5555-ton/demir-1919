@@ -5,7 +5,7 @@ import { ARA, useTema } from '../arayuz/tema';
 import { AltiNokta, Bolum, GIZLI, Girdi, Izgara, odakla, Panel, rotor, rotorOku, Satir, Sayfa, SecimSatiri, Tas, UstSerit, Yazi } from '../arayuz/bilesen';
 import { KisiSimge, OyunSimge } from '../arayuz/gorsel';
 import Kutlama from '../arayuz/kutlama';
-import Bolge, { bolgeOku, sessizMi } from '../arayuz/bolgeler';
+import Bolge, { basilanAl, bolgeOku, sessizMi } from '../arayuz/bolgeler';
 import { oyunBul } from '../oyunlar';
 import { cal } from '../ses/ses';
 import { okuyucuAcik, olaySoyle, soyle } from '../ses/anlatici';
@@ -236,6 +236,7 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
 
   const yap = useCallback(async (h) => { const y = await istek('hamle', { h, no: masa.hamleNo }); if (!y.tamam) { basilan.current = null; hataSoyle(y.hata); } }, [masa.hamleNo]);
   const eylem = (x) => {
+    basilanAl();
     basilan.current = { e: eylemAdi(x), panel: !!(x.onay || x.secenek || x.girdi) };
     if (x.onay) return setSoru({ ad: x.e, metin: x.onay, secenek: [{ e: x.e, h: x.h }] });
     if (x.secenek) return setSoru({ ad: x.soru || x.e, secenek: x.secenek });
@@ -267,9 +268,11 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
   // `yan` düğmesi (puanı al) ana eylemle en alt sırayı paylaşır, ikisinin yeri hiç değişmez
   const sonda = eylemler.length > 2 && eylemler[eylemler.length - 1].ana ? (eylemler[eylemler.length - 2].yan ? 2 : 1) : 0;
   const alttaki = sonda ? eylemler.slice(0, -sonda) : eylemler, enUzun = Math.max(0, ...alttaki.map((x) => x.e.length));
-  const dugme = (x, i) => <Tas key={i} e={eylemAdi(x)} etiket={x.etiket} dar={enUzun < 9} tur={x.ana && eylemler[eylemler.length - 1] === x ? 'ana' : 'koyu'} ses={x.secenek || x.girdi || x.onay ? 'dugme' : null} bas={() => eylem(x)} />;
+  const dugme = (x, i) => <Tas key={`${i}:${x.etiket || eylemAdi(x)}`} e={eylemAdi(x)} etiket={x.etiket} dar={enUzun < 9} tur={x.ana && eylemler[eylemler.length - 1] === x ? 'ana' : 'koyu'} ses={x.secenek || x.girdi || x.onay ? 'dugme' : null} bas={() => eylem(x)} />;
   // Basılan düğme artık yoksa VoiceOver "Geri"ye sıçrayıp o anki sözü keserdi: odağı durum satırına biz taşırız
   useEffect(() => {
+    // Elden son kart gitti ya da bölge kapandı: odak durum satırına (kart kaldıysa odağı bölge kendisi taşıdı)
+    const k = basilanAl(); if (k && k.yer && k.yer.el && !basilan.current && !bitti) { tasinan = durumMetni; odakla(durumRef, k.panel ? 450 : 80); }
     const x = basilan.current; basilan.current = null;
     if (!x || bitti || eylemler.some((q) => eylemAdi(q) === x.e)) return;
     tasinan = durumMetni; odakla(durumRef, x.panel ? 450 : 80);
@@ -320,7 +323,7 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
           <Yazi renk={benim ? r.murekkep : r.fildisi}>{g.durum}</Yazi>
         </Pressable>
         {masa.izleyen && masa.izleyen.length ? <Yazi boy="kucuk" renk={r.soluk} stil={{ marginTop: ARA.s }}>{`İzleyen: ${masa.izleyen.join(', ')}`}</Yazi> : null}
-        {g.bolgeler.map((b, i) => <Bolge key={b.el ? "el" : b.masa ? "masa" : b.istaka ? "per" : b.tur + (b.no || (b.kapali ? "k" : ""))} b={b} yap={yap} sor={setSoru} secim={secim} setSecim={secDegis} hamleNo={masa.hamleNo} ek={b.coklu ? kartta : null} tekBolge={tekBolge} elSay={elSay} />)}
+        {g.bolgeler.map((b, i) => <Bolge key={b.el ? "el" : b.masa ? "masa" : b.istaka ? "per" : b.tur + (b.no || (b.kapali ? "k" : ""))} b={b} yap={(h) => { basilan.current = null; yap(h); }} sor={(x) => { basilan.current = null; setSoru(x); }} secim={secim} setSecim={secDegis} hamleNo={masa.hamleNo} ek={b.coklu ? kartta : null} tekBolge={tekBolge} elSay={elSay} />)}
         </>}
       </ScrollView>
       {sonuc ? (
@@ -341,7 +344,7 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
         {soru && soru.girdi ? <>
           <Girdi ad={soru.girdi.girdi} value={girdi} onChangeText={setGirdi} autoFocus returnKeyType="go" onSubmitEditing={() => { setSoru(null); yap({ ...soru.girdi.h, [soru.girdi.alan]: girdi }); }} />
           <Tas tur="ana" e="Söyle" ses={null} bas={() => { setSoru(null); yap({ ...soru.girdi.h, [soru.girdi.alan]: girdi }); }} />
-        </> : soru ? soru.secenek.map((s, i) => <Tas key={i} tur="acik" e={s.e} ses={s.secenek ? 'dugme' : null} bas={() => { if (s.secenek) return setSoru({ ad: s.soru || s.e, metin: s.metin, secenek: s.secenek }); setSoru(null); yap(s.h); }} />) : null}
+        </> : soru ? soru.secenek.map((s, i) => <Tas key={`${i}:${s.e}`} tur="acik" e={s.e} ses={s.secenek ? 'dugme' : null} bas={() => { if (s.secenek) return setSoru({ ad: s.soru || s.e, metin: s.metin, secenek: s.secenek }); setSoru(null); yap(s.h); }} />) : null}
       </Panel>
       <UygulamaMenusu acik={panel === 'menu'} kapat={() => setPanel(null)} git={git} masada say={say} kapatAd={bitti ? 'Kapat' : 'Oyuna dön'} />
       <MasaSecenekleri {...{ masa, istek, ana, hataSoyle, bildir, panel, setPanel }} kapatAd={bitti ? 'Kapat' : 'Oyuna dön'} oyunEylem={birak} ust={<>

@@ -91,7 +91,8 @@ Aynı olay her oyunda aynı sesi çıkarır: sıra sende (la, re), ceza, özel b
 - Olaylar kısa cümleyle söylenir; oyuncunun kendisi için "attın", başkası için "Defne attı".
 - Etikette önce durum gelir: "Seçili, Kupa 5", "Oynanmaz, Karo 9". 
 - Etiketler kısadır; üstteki satırda yazan bilgi düğmede yinelenmez. Kullanım ipucu okunmaz.
-- Elden kart çıkınca odak aynı sıradaki karta kalır.
+- Elden kart çıkınca odak aynı sıradaki karta geçer.
+- Adı değişen öğe yeni öğe olur: anahtarı yeri + adıdır, elde kartın adıdır. VoiceOver aynı öğenin eski adını okuyabilir, duyulan ile oynanan farklı olur. Basılan öğe yenilenince odak onda kalır (bolgeler.js Dokun, sonBas).
 - İki parmakla çift dokunma (iPhone) ya da durum satırına dokunmak oyunun o anki durumunu okur. İki parmakla Z hareketi geri gider.
 - Rotor eylemleri (Eylemler): iki adım isteyen her iş rotorda tek adımdır. Kartın oynanma yolları, taşın gidebileceği yerler, oyunun düğmeleri, ayarın değerleri,
   listedeki kaydın işleri. Rotordaki her iş ekranda düğme olarak da bulunur; yalnız rotorda duran iş olmaz (okuma eylemleri dışında). Eylem adı düğmenin adıyla aynıdır.

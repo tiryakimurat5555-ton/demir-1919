@@ -11,6 +11,7 @@ import { soyle } from '../ses/anlatici';
 export const GIZLI = { accessible: false, accessibilityElementsHidden: true, importantForAccessibility: 'no-hide-descendants', 'aria-hidden': true };
 export function odakla(ref, bekle = 350) {
   setTimeout(() => {
+    if (typeof window !== 'undefined' && window.__odak) window.__odak(ref.current); // tarayıcıda sınama
     try { if (ref.current && AccessibilityInfo.sendAccessibilityEvent) AccessibilityInfo.sendAccessibilityEvent(ref.current, 'focus'); } catch (e) {}
   }, bekle);
 }
