@@ -100,6 +100,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   Eski kodla üretilmiş sesler 9c1015d'de. Ticari kullanım için Murat'ın https://stability.ai/community-license kaydı gerekir (Prism için de aynı kayıt).
 - 12.1 (25 Aralık, Murat: "elimdeki karta dokunuyorum ama halen attığım kartın ismini okuyor"): öğeler sıra numarasıyla tutulduğu için kart gidince aynı öğenin adı değişiyordu, VoiceOver eskisini okuyordu. Anahtarlar artık ada bağlı (TASARIM-DILI "Anlatım").
   Sınama: aynı DOM düğümünün aria-label'ı oyun boyunca değişmemeli (Seçili, Gidilebilir, Oynanmaz hariç); window.__odak taşınan odakları verir. Durum satırı bilerek aynı öğe kalır (yenilenirse her hamlede baştan okunur); Murat onda da eski söz duyarsa bakılacak.
+- 12.2 (25 Aralık, Murat: "Sıra sende satırının rotorunda ipucu seçeneği var bunu kaldıralım"): İpucu yalnız Seçenekler'de durur, rotora ekleme.
 
 ## Sunucu
 - Galaktik'in Cloudflare hesabında ayrı Worker `masabasi`, ayrı Durable Object. Adresler src/sunucu/ayar.js (önce alan adı, sonra workers.dev yedeği); Murat yeni alan adı alınca başa eklenir.
