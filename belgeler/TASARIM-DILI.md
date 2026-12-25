@@ -85,7 +85,7 @@ Yalnız bir şeyin değiştiğini göstermek için: taş basılınca iner, yere 
 
 ## Ses
 Sesler masadaki nesnelerin sesidir: kâğıt hışırtısı, taş vuruşu, zarın tahtada sekmesi. Melodili sesler hep re majör beşli dizide ve aynı tınıdadır.
-Aynı olay her oyunda aynı sesi çıkarır: sıra sende (la, re), topladın, ceza, özel başarı, el bitti, oyun bitti. Seslerin listesi araclar/sesler.py içinde.
+Aynı olay her oyunda aynı sesi çıkarır: sıra sende (la, re), ceza, özel başarı, el bitti, oyun bitti. Taşın ve toplamanın sesi oyunun malzemesine uyar: satrançta tahta, mangalada bilye, okeyde plastik taş. Sık duyulan seslerin üç çeşidi vardır. Seslerin listesi araclar/stable-audio/liste.txt içinde.
 
 ## Anlatım (ekran okuyucu)
 - Olaylar kısa cümleyle söylenir; oyuncunun kendisi için "attın", başkası için "Defne attı".

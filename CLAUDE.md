@@ -31,7 +31,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   sarar; internet için src/sunucu/uzak.js + ayar.js SUNUCU_ADRESI. Ayrıntı belgeler/PROTOKOL.md.
 - src/ekran: Giris, Sekmeler (kök, alt sekmeler), Menu (sol üst), Ana (Oyunlar sekmesi; YeniMasa, Kurulu, Kayitli), Kisiler (arkadaşlar, online oyuncular, profiller, kisiEylemleri), Salon (mesajlar, genel sohbet, sıralama, turnuva), OyunSayfasi (Kurallar, Secenekler), Masa (Bekleme, Oynanis, Sohbet), Ayarlar. App.js: ekran yığını, bildirimler.
 - src/ses/ses.js: efektler (iPhone düzeltmeleri: sessiz döngü, keepAudioSessionActive, seekTo bekleme; yalnız iOS). src/ses/anlatici.js:
-  VoiceOver duyurusu (kuyruklu) ya da expo-speech. Sesler araclar/sesler.py ile kodla üretilir. Simge araclar/simge.py.
+  VoiceOver duyurusu (kuyruklu) ya da expo-speech. Sesler Stable Audio 3 ile üretilir (araclar/stable-audio). Simge araclar/simge.py.
 - Çizimler src/arayuz/gorsel.js (SVG). Yeni oyuna CIZ[id] eklenir, sağ altta braille baş harf kendiliğinden gelir.
 - İki parmakla çift dokunma (onMagicTap) ya da durum satırına dokunma: tam durum okur. Kart listelerinin anahtarı sıradır (odak kaybolmasın).
 
@@ -94,6 +94,10 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - 11.4 (24 Aralık, Murat yazısız ekran kaydı gönderdi: 11.3'te iPhone + VoiceOver ile hesap oluşturma ve sekmeler). Klavyeyi kapat çalışıyor, Sonraki kutu kayıtta hiç denenmedi. Kanıtlı hata: iPhone'un "Güçlü Parola ile Doldur"u
   klavyeyi kapatınca odak "Hesap oluştur" başlığına sıçrıyordu; artık kutuda kalır. Büyük yazıda iki düğmenin boyu farklıydı, kutu adı durum çubuğunun altında kesiliyordu; düzeldi.
 - 11.5 (24 Aralık, Murat: "Arkadaşlar alt sekmeleri grup halinde, onlar da soldan sağa sıralı olmalı"): alt sekmeler hep tek sırada.
+- 12.0 (25 Aralık, Murat: "Galaktikte ve prism oyunumuzda yaptığımız gibi bu oyunun da ses efektlerini stable audio dan üret oyuna ekle"): bütün efektler Stable Audio 3 (medium, kredisiz, bu ortamda; ses başına 6 sn).
+  araclar/stable-audio: liste.txt (tarifler), toplu.py (üretim), puan.py (ölçü), secilen.txt, yerlestir.py (assets/ses + src/ses/liste.js yazar), ham/ (seçilen ham sesler). Tek ses değişecekse yeni aday üret, ham'a koy, secilen.txt satırını değiştir, yerlestir.py ham.
+  Kurulum: github Stability-AI/stable-audio-3 optimized/tflite, uv venv python 3.13. Melodiler tek kalimba + vibrafon notasından dizilir. kart_2, kart_3 = aynı sesin çeşitleri. Oyuna göre ses: ses.js OYUNA (sunucunun gönderdiği ad değişmez).
+  Eski kodla üretilmiş sesler 9c1015d'de. Ticari kullanım için Murat'ın https://stability.ai/community-license kaydı gerekir (Prism için de aynı kayıt).
 
 ## Sunucu
 - Galaktik'in Cloudflare hesabında ayrı Worker `masabasi`, ayrı Durable Object. Adresler src/sunucu/ayar.js (önce alan adı, sonra workers.dev yedeği); Murat yeni alan adı alınca başa eklenir.

@@ -1,0 +1,33 @@
+# ad|sınıf|sn|tarif
+kart|kisa|1|Single playing card slapped down onto a felt table, close-up foley recording, dry
+cek|kisa|1|Drawing one playing card from a deck, quick paper slide, close-up foley recording, dry
+karistir|nesne|2|Shuffling a deck of playing cards, riffle shuffle and bridge, close-up foley recording
+dagit|nesne|1.5|Dealing several playing cards quickly onto a table one after another, close-up foley recording
+topla|nesne|1|Sweeping a small pile of playing cards together across a table, paper slide, foley recording
+tas|kisa|1|Single plastic domino tile placed firmly on a wooden table, short click clack, close-up foley, dry
+tascek|kisa|1|Picking up one mahjong tile from a pile of tiles, light plastic click, close-up foley, dry
+taskaristir|nesne|2.5|Shuffling mahjong tiles on a wooden table, many tiles clattering, close-up foley recording
+zar|nesne|1.5|Two dice thrown and rolling on a wooden board, close-up foley recording, dry
+pul|kisa|1|Single wooden backgammon checker placed down on a wooden backgammon board, sharp clack, close-up foley, dry
+dus|kisa|1.5|Plastic disc dropped into a slotted game grid, sliding down and landing with a clack, foley
+tahta|kisa|1|Wooden chess piece placed on a wooden chessboard, soft solid knock, close-up foley, dry
+tahtaal|kisa|1|Wooden chess piece knocks another piece off, two quick wooden knocks, close-up foley, dry
+kuyu|kisa|1|One small glass marble dropped into a wooden bowl, close-up foley, dry
+kuyutopla|nesne|1.5|Handful of small glass marbles poured into a wooden bowl, close-up foley recording
+saldiri|nesne|1.2|Fast whoosh followed by a heavy punchy impact, game sound effect
+ceza|nesne|1.2|Low muted thud with a short descending tone, failure, game sound effect
+iska|nesne|1.2|Quick airy whoosh passing by, miss, sound effect
+su|nesne|1.5|Heavy object splashes into water, single splash, foley recording
+isabet|nesne|1.8|Cannon shell explosion hitting a ship, deep boom with debris, sound effect
+batti|buyuk|3|Explosion then a ship sinking underwater with bubbles gurgling and creaking metal, sound effect
+patlama|buyuk|2.5|Big cartoon bomb explosion, deep boom with debris, game sound effect
+yol|nesne|1.8|Car accelerating and driving past on a road, engine whoosh, sound effect
+fren|nesne|1.5|Car tires screeching to a stop, short brake skid, sound effect
+dugme|ui|1|Soft wooden button click, very short tap, user interface sound, dry
+secildi|ui|1|Small bright wooden tick, very short light tap, user interface sound, dry
+birakildi|ui|1|Small dull wooden tock, very short soft tap, user interface sound, dry
+zil|nesne|2|Single small hotel desk bell ding, clear bright ring, close-up recording
+nota|ozel|2|Single celesta note, D5, warm bell-like tone, clean studio recording, no reverb
+notb|ozel|2|Single kalimba note, D5, warm plucked metal tine, clean studio recording, dry
+notc|ozel|2|Single vibraphone note, D5, soft mallet, clean studio recording, dry
+alkis|buyuk|3.5|Small group of friends clapping and cheering happily in a cozy room, short applause

@@ -1,48 +1,15 @@
-// Efekt sesleri ve titreşim. Bütün sesler uygulamanın içindedir (araclar/sesler.py üretir).
+// Efekt sesleri ve titreşim. Bütün sesler uygulamanın içindedir (Stable Audio 3 ile üretildi, araclar/stable-audio).
 import { Platform } from 'react-native';
 import { createAudioPlayer, setAudioModeAsync, setIsAudioActiveAsync } from 'expo-audio';
 import * as Haptics from 'expo-haptics';
+import { K } from './liste';
 import { ayarOku } from '../arayuz/ayarlar';
 
-const K = {
-  acilis: require('../../assets/ses/acilis.wav'),
-  ayrildi: require('../../assets/ses/ayrildi.wav'),
-  batti: require('../../assets/ses/batti.wav'),
-  birakildi: require('../../assets/ses/birakildi.wav'),
-  bitis: require('../../assets/ses/bitis.wav'),
-  cek: require('../../assets/ses/cek.wav'),
-  ceza: require('../../assets/ses/ceza.wav'),
-  dagit: require('../../assets/ses/dagit.wav'),
-  dugme: require('../../assets/ses/dugme.wav'),
-  dus: require('../../assets/ses/dus.wav'),
-  elbitti: require('../../assets/ses/elbitti.wav'),
-  hata: require('../../assets/ses/hata.wav'),
-  ihale: require('../../assets/ses/ihale.wav'),
-  isabet: require('../../assets/ses/isabet.wav'),
-  iska: require('../../assets/ses/iska.wav'),
-  karistir: require('../../assets/ses/karistir.wav'),
-  kart: require('../../assets/ses/kart.wav'),
-  katildi: require('../../assets/ses/katildi.wav'),
-  kaybettin: require('../../assets/ses/kaybettin.wav'),
-  kazandin: require('../../assets/ses/kazandin.wav'),
-  mesaj: require('../../assets/ses/mesaj.wav'),
-  pas: require('../../assets/ses/pas.wav'),
-  pisti: require('../../assets/ses/pisti.wav'),
-  pul: require('../../assets/ses/pul.wav'),
-  saldiri: require('../../assets/ses/saldiri.wav'),
-  secildi: require('../../assets/ses/secildi.wav'),
-  sessiz: require('../../assets/ses/sessiz.wav'),
-  sira: require('../../assets/ses/sira.wav'),
-  su: require('../../assets/ses/su.wav'),
-  tas: require('../../assets/ses/tas.wav'),
-  tascek: require('../../assets/ses/tascek.wav'),
-  taskaristir: require('../../assets/ses/taskaristir.wav'),
-  tekkart: require('../../assets/ses/tekkart.wav'),
-  teklif: require('../../assets/ses/teklif.wav'),
-  topla: require('../../assets/ses/topla.wav'),
-  yol: require('../../assets/ses/yol.wav'),
-  zar: require('../../assets/ses/zar.wav'),
-  zil: require('../../assets/ses/zil.wav'),
+// Aynı olayın sesi oyuna göre değişir: satrançta tahta taş, mangalada kuyuya düşen bilye. Sunucunun gönderdiği ad değişmez.
+const TAHTA = { tas: 'tahta', topla: 'tahtaal' };
+const OYUNA = {
+  satranc: TAHTA, dama: TAHTA, mangala: { tas: 'kuyu', topla: 'kuyutopla', taskaristir: 'kuyutopla' }, tavla: { topla: 'pul' }, amiral: { iska: 'su' },
+  barut: { batti: 'patlama' }, binkm: { ceza: 'fren' }, bilgi: { topla: 'ihale' }, tkm: { topla: 'ihale' }, kelime: { topla: 'ihale' },
 };
 const TITRE = { sira: 'orta', pisti: 'basari', kazandin: 'basari', kaybettin: 'uyari', ceza: 'uyari', hata: 'uyari', secildi: 'hafif', birakildi: 'hafif', saldiri: 'orta', isabet: 'orta', batti: 'uyari' };
 const oynatici = {};
@@ -75,7 +42,10 @@ function basaSar(p) {
     if (s && s.then) { s.then(oynat, oynat); setTimeout(oynat, 120); } else oynat();
   } catch (e) { oynat(); }
 }
-export function cal(ad, oran = 1) {
+// Sık duyulan seslerin kart_2, kart_3 gibi çeşitleri vardır: üst üste aynısı çalmaz
+const cesit = {};
+const secCesit = (ad) => { let n = 1; while (K[`${ad}_${n + 1}`]) n++; if (n === 1) return ad; const c = (cesit[ad] = ((cesit[ad] || 0) + 1 + Math.floor(Math.random() * (n - 1))) % n); return c ? `${ad}_${c + 1}` : ad; };
+export function cal(ad, oran = 1, oyun) {
   const a = ayarOku();
   if (a.titresim && TITRE[ad] && Platform.OS !== 'web') {
     const t = TITRE[ad];
@@ -83,7 +53,9 @@ export function cal(ad, oran = 1) {
       (t === 'basari' ? Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success) : t === 'uyari' ? Haptics.notificationAsync(Haptics.NotificationFeedbackType.Warning) : t === 'hafif' ? Haptics.selectionAsync() : Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium)).catch(() => {});
     } catch (e) {}
   }
+  ad = (OYUNA[oyun] && OYUNA[oyun][ad]) || ad;
   if (!K[ad] || !a.ses) return;
+  ad = secCesit(ad);
   const i = (sira[ad] = ((sira[ad] || 0) + 1) % 2);
   const p = oynatici[ad + i] || olustur(ad, i);
   if (!p) return;
