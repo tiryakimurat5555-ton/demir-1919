@@ -287,10 +287,9 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
   const masaMetni = oku(g.bolgeler.filter((b) => !elMi(b))), elMetni = oku(g.bolgeler.filter(elMi));
   const oynar = eylemler.filter((x) => !x.secimli || x.bosOlur || secim.length).map((x) => ({ e: eylemAdi(x), bas: () => eylem(x) }));
   const kartta = [...(secim.length ? eylemler.filter((x) => x.secimli).map((x) => ({ e: eylemAdi(x), bas: () => eylem(x) })) : []), secim.length ? { e: 'Seçimi temizle', bas: () => { cal('birakildi'); setSecim([]); rotorOku('Seçim temizlendi'); } } : null];
-  const ipucuVer = async () => { const y = await istek('ipucu'); if (!y.tamam) return hataSoyle(y.hata); cal('teklif'); bildir(`İpucu: ${y.veri}`); };
   const geriAl = async () => { const y = await istek('geriAl'); if (!y.tamam) hataSoyle(y.hata); };
-  const yardim = [masa.ipucuVar && benim && { e: 'İpucu', bas: ipucuVer }, masa.geriVar && { e: 'Hamleni geri al', bas: geriAl }].filter(Boolean);
-  const durumda = [...oynar, ...yardim.filter((x) => x.e !== 'İpucu'), elMetni ? { e: 'Elini oku', bas: () => rotorOku(elMetni) } : null, masaMetni ? { e: 'Masayı oku', bas: () => rotorOku(masaMetni) } : null,
+  const yardim = [masa.geriVar && { e: 'Hamleni geri al', bas: geriAl }].filter(Boolean);
+  const durumda = [...oynar, ...yardim, elMetni ? { e: 'Elini oku', bas: () => rotorOku(elMetni) } : null, masaMetni ? { e: 'Masayı oku', bas: () => rotorOku(masaMetni) } : null,
     ...(g.duzen && !bitti ? g.duzen.secenekler.filter((x) => x[0] !== g.duzen.v).map(([v, a]) => ({ e: `Diziliş: ${a}`, bas: () => yap({ k: 'duzen', v }) })) : [])];
 
   const birakma = insan && tumu.find((x) => x.menude), birak = birakma ? { e: birakma.e, bas: () => yap(birakma.h) } : null;
