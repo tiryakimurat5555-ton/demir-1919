@@ -434,6 +434,29 @@ function Emlak({ b, don }) {
   );
 }
 
+// Son Viraj pisti: beş ortam boyunca kıvrılan yol. Yol beş düz şerit ve dört virajdır, konum milden hesaplanır
+const PIST_RENK = ['#8C93A8', '#4E86C6', '#BFE6F2', '#4F8A4B', '#E0A94A'], PY = [10, 25, 40, 55, 70];
+const pistYer = (t) => { const s = Math.min(4, Math.floor(t * 5)), u = t * 5 - s, x = 16 + u * 88; return [s % 2 ? 120 - x : x, PY[s]]; };
+function Pist({ b }) {
+  const { r } = useTema(), { width } = useWindowDimensions(), en = Math.min(width - ARA.l * 2, 420), OY = [r.safran, '#5FE0CF', '#FF9285', '#CBB0FF', '#B4E27C', '#FFFFFF'];
+  const serit = (s) => (b.zorla >= 0 ? b.zorla : s), yol = 'M12 10H108a7.500 7.500 0 0 1 0 15H12a7.500 7.500 0 0 0 0 15H108a7.500 7.500 0 0 1 0 15H12a7.500 7.500 0 0 0 0 15H108';
+  const SUS = [
+    <Path d="M14 6V-1h5v7M22 6V1h6v5M34 6v-9h5v9M72 6V0h6v6M82 6v-4h7v4" fill="#6D748C" />, <Path d="M20 22h8M34 22h8M76 22h8M90 22h8" stroke="#DCE6F2" strokeWidth="1.500" />,
+    <Path d="M18 44l6-8 6 8ZM30 44l5-6 5 6ZM78 44l7-9 7 9Z" fill="#EAF7FC" />, <Path d="M20 63l4-8 4 8ZM30 63l4-7 4 7ZM74 63l4-8 4 8ZM84 63l4-7 4 7ZM94 63l3-6 3 6Z" fill="#2F6B35" />, <Path d="M16 82q10-9 20 0ZM66 82q13-10 26 0Z" fill="#C98B35" />,
+  ];
+  return (
+    <View {...GIZLI} style={{ alignItems: 'center', paddingVertical: 6 }}>
+      <Svg width={en} height={en * 0.68} viewBox="-1 -2 122 83">
+        {PY.map((y, s) => <G key={s}><Rect x="0" y={y - 7.5} width="120" height="15" fill={PIST_RENK[serit(s)]} opacity=".34" /><G transform={`translate(0 ${y - 3.8}) scale(1 .62) translate(0 ${-(6 + serit(s) * 19)})`}>{SUS[serit(s)]}</G></G>)}
+        <Path d={yol} fill="none" stroke={r.fildisi} strokeWidth="8.200" strokeLinecap="round" /><Path d={yol} fill="none" stroke="#23202B" strokeWidth="7" strokeLinecap="round" /><Path d={yol} fill="none" stroke={r.safran} strokeWidth=".7" strokeDasharray="3 3" />
+        {[0, 1, 2, 3].map((i) => [0, 1].map((j) => <Rect key={`${i}${j}`} x={104 + j * 1.75} y={66.5 + i * 1.75} width="1.750" height="1.750" fill={(i + j) % 2 ? '#fff' : '#000'} />))}
+        {b.hava === 'yagis' ? <Path d="M20 2l-2 5M44 18l-2 5M70 4l-2 5M96 20l-2 5M30 36l-2 5M60 50l-2 5M90 40l-2 5M16 62l-2 5M50 68l-2 5M104 60l-2 5" stroke="#BFE1FF" strokeWidth="1" strokeLinecap="round" /> : null}
+        {b.araclar.map((a, i) => { const t = a.mil / b.hedef, [x, y] = pistYer(t), n = b.araclar.slice(0, i).filter((q) => Math.abs(q.mil - a.mil) < b.hedef * 0.035).length, sol = Math.min(4, Math.floor(t * 5)) % 2; return <G key={i} transform={`translate(${x} ${y - (n % 3) * 5.4 - 0.4}) scale(${sol ? -1 : 1} 1)`}><Path d="M-6 2.600V-.4l2.400-.6 2-2.600H3l2.400 2.600L7-.3v2.900Z" fill={OY[i]} stroke={i === b.ben ? '#fff' : '#000'} strokeWidth=".7" /><Circle cx="-3" cy="2.700" r="1.500" fill="#000" stroke="#fff" strokeWidth=".5" /><Circle cx="3.800" cy="2.700" r="1.500" fill="#000" stroke="#fff" strokeWidth=".5" />{a.durum === 'dur' ? <Rect x="-1.500" y="-6.600" width="3" height="2.400" fill="#E0304A" /> : a.durum === 'kalkan' ? <Path d="M-1.800-7h3.600v1.800L0-3.800l-1.800-1.400Z" fill="#5FE0CF" /> : null}</G>; })}
+      </Svg>
+    </View>
+  );
+}
+
 function Kelime({ b }) {
   const { r } = useTema();
   const { width } = useWindowDimensions();
@@ -456,9 +479,9 @@ export default function Bolge({ b, elSay, yap, sor, secim, setSecim, hamleNo, ek
   const [acik, setAcik] = useState(!b.kapali);
   const okuyucu = useOkuyucu();
   const sessiz = !izleyici && sessizMi(b);
-  const adsiz = tekBolge || sessiz || b.adsiz || ['yol', 'kizma', 'emlak'].includes(b.tur);
+  const adsiz = tekBolge || sessiz || b.adsiz || ['yol', 'kizma', 'emlak', 'pist'].includes(b.tur);
   if (b.gizleBos && !(b.ogeler || b.taslar).length) return null;
-  const T = { liste: Liste, tahta: Tahta, tavla: Tavla, dort: Dort, zincir: Zincir, perler: Perler, siralar: Siralar, mangala: Mangala, tombala: TombalaKart, yol: Yol, kizma: Kizma, emlak: Emlak, kelime: Kelime, harfler: Harfler, soru: Soru }[b.tur];
+  const T = { liste: Liste, tahta: Tahta, tavla: Tavla, dort: Dort, zincir: Zincir, perler: Perler, siralar: Siralar, mangala: Mangala, tombala: TombalaKart, yol: Yol, kizma: Kizma, emlak: Emlak, pist: Pist, kelime: Kelime, harfler: Harfler, soru: Soru }[b.tur];
   const { r } = useTema(), ortu = !izleyici && ((b.masa && !TAHTA.includes(b.tur)) || ORTU.includes(b.tur)), buyur = ortu || (!izleyici && !b.kapali && (TAHTA.includes(b.tur) || b.kolon));
   return (
     <View {...(sessiz ? GIZLI : null)} style={{ marginTop: ARA.m, ...(buyur ? { flexGrow: 1, justifyContent: 'center' } : {}), ...(ortu ? { backgroundColor: r.ortu, borderRadius: 4 } : {}) }}>

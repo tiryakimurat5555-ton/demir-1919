@@ -20,7 +20,7 @@ export default function AnaIci({ git, istek, tik, hataSoyle }) {
   const { r } = useTema();
   const a = useAyar();
   const [say, setSay] = useState({ kurulu: 0, kayitli: 0, gun: null });
-  useEffect(() => { Promise.all([istek('masalar'), istek('kayitlar'), istek('gunluk')]).then(([a, b, e]) => setSay({ gun: e.tamam ? e.veri : null, kurulu: a.tamam ? a.veri.length : 0, kayitli: b.tamam ? b.veri.length : 0 })); }, [tik]);
+  useEffect(() => { Promise.all([istek('masalar', { surum: 17 }), istek('kayitlar'), istek('gunluk')]).then(([a, b, e]) => setSay({ gun: e.tamam ? e.veri : null, kurulu: a.tamam ? a.veri.length : 0, kayitli: b.tamam ? b.veri.length : 0 })); }, [tik]);
   // Rotorda son oynanan oyunlar: ana ekrandan çıkmadan masa kurulur
   const hizliKur = a.sonOyunlar.filter(oyunBul).map((id) => ({ e: `${oyunBul(id).ad} masası kur`, bas: async () => { const y = await istek('masaKur', masaIstegi(a, oyunBul(id))); if (!y.tamam) return hataSoyle(y.hata); git('masa'); } }));
   const gunBas = async () => {
@@ -68,7 +68,7 @@ export function Kategori({ ad, turnuva, geri, git, istek, hataSoyle }) {
   const [acikMasa, setAcikMasa] = useState(null);
   const sec = async (o) => {
     if (turnuva) { const y = await istek('turnuvaKur', { oyun: o.id }); if (!y.tamam) return hataSoyle(y.hata); return geri(); }
-    if (cevrimici) { const y = await istek('masalar'); const l = y.tamam ? y.veri.filter((m) => m.oyun === o.id && m.durum === 'bekliyor' && m.dolu < m.enCok) : []; if (l.length) return setAcikMasa({ o, l }); }
+    if (cevrimici) { const y = await istek('masalar', { surum: 17 }); const l = y.tamam ? y.veri.filter((m) => m.oyun === o.id && m.durum === 'bekliyor' && m.dolu < m.enCok) : []; if (l.length) return setAcikMasa({ o, l }); }
     kur(o.id);
   };
   const otur = async (id) => { const y = await istek('katil', { id }); setAcikMasa(null); if (!y.tamam) return hataSoyle(y.hata); git('masa'); };
@@ -89,7 +89,7 @@ export function Kurulu({ geri, git, istek, tik, hataSoyle }) {
   const [l, setL] = useState([]);
   const [no, setNo] = useState('');
   const [panel, setPanel] = useState(false);
-  useEffect(() => { istek('masalar').then((y) => y.tamam && setL(y.veri)); }, [tik]);
+  useEffect(() => { istek('masalar', { surum: 17 }).then((y) => y.tamam && setL(y.veri.filter((m) => oyunBul(m.oyun)))); }, [tik]);
   const katil = async (id) => { const y = await istek('katil', { id }); if (!y.tamam) return hataSoyle(y.hata); setPanel(false); git('masa'); };
   const izle = async (id) => { const y = await istek('izle', { id }); if (!y.tamam) return hataSoyle(y.hata); git('masa'); };
   const suren = (m) => m.durum === 'oynaniyor' && !m.yerin, izlenir = (m) => suren(m) || (!m.yerin && m.dolu >= m.enCok);
@@ -112,7 +112,7 @@ export function Kayitli({ geri, git, istek, tik, hataSoyle, bildir }) {
   const { r } = useTema();
   const [l, setL] = useState(null);
   const [sil, setSil] = useState(null); // 'liste' ya da silinecek kayıt
-  const yukle = () => istek('kayitlar').then((y) => y.tamam && setL(y.veri));
+  const yukle = () => istek('kayitlar').then((y) => y.tamam && setL(y.veri.filter((m) => oyunBul(m.oyun))));
   useEffect(() => { yukle(); }, [tik]);
   const silAd = (k) => (k.ortak.length ? 'Kayıtlı oyundan ayrıl' : 'Kaydı sil');
   const kaldir = async (k) => { const y = await istek('kayitSil', { id: k.id }); setSil(null); if (!y.tamam) return hataSoyle(y.hata); bildir(k.ortak.length ? 'Kayıtlı oyundan ayrıldın, kayıt silindi' : 'Kayıt silindi'); yukle(); };

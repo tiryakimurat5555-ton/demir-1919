@@ -40,7 +40,7 @@ export function kisiEylemleri(x, { istek, git, masa, hataSoyle, bildir, bitti })
     { e: 'Engelle', tehlike: true, bas: () => yap('engelle', { ad }, `${ad} engellendi. Sana yazamaz, masana gelemez`) },
   ].filter(Boolean);
 }
-const nerede = (x) => (x.oyun ? `${oyunBul(x.oyun).ad} masasında${x.masa ? ', oyuncu bekliyor' : ''}` : null);
+const nerede = (x) => (x.oyun && oyunBul(x.oyun) ? `${oyunBul(x.oyun).ad} masasında${x.masa ? ', oyuncu bekliyor' : ''}` : null);
 const KisiSatiri = ({ x, alt, son, p, bitti }) => <Satir simge={<KisiSimge n={x.simge} />} e={x.ad} deger={alt} son={son} bas={() => p.git('oyuncu', { ad: x.ad })} eylemler={kisiEylemleri(x, { ...p, bitti })} />;
 
 // Çevrimiçi oyuncular, alfabetik; Menü'den her yerden açılır

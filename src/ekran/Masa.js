@@ -48,8 +48,8 @@ function useOlaylar(masa) {
     siraSon.current = benim;
     durumSon.current = masa.durum;
     if (bitti && masa.sonuc) { const s = masa.sonuc.siralama.find((x) => x.k === masa.ben); sesler.push(masa.sonuc.berabere || !s ? 'bitis' : s && s.yer === 1 ? 'kazandin' : 'kaybettin'); }
-    sesler.forEach((a, i) => setTimeout(() => cal(a, 1, sesAnahtari(masa.oyun, masa.ayar), sozler[a]), i * 230));
-    if (siraGeldi && masa.koltuklar.length > 1) { setTimeout(() => cal('sira', 1, sesAnahtari(masa.oyun, masa.ayar)), sesler.length * 230); { const k = yeni.length && masa.g.kisa !== undefined ? masa.g.kisa : masa.g.durum; if (!okunan) parca.push(k ? `Sıra sende. ${k}.` : 'Sıra sende.'); } } else if (ilk && masa.g) parca.push(`${masa.g.durum}.`);
+    sesler.forEach((a, i) => setTimeout(() => cal(a, 1, sesAnahtari(masa.oyun, masa.ayar, masa.g), sozler[a]), i * 230));
+    if (siraGeldi && masa.koltuklar.length > 1) { setTimeout(() => cal('sira', 1, sesAnahtari(masa.oyun, masa.ayar, masa.g)), sesler.length * 230); { const k = yeni.length && masa.g.kisa !== undefined ? masa.g.kisa : masa.g.durum; if (!okunan) parca.push(k ? `Sıra sende. ${k}.` : 'Sıra sende.'); } } else if (ilk && masa.g) parca.push(`${masa.g.durum}.`);
     if (parca.length) olaySoyle(parca.join(' ').replace(/\.\./g, '.'), basladi || ilk ? 1000 : okunan ? 700 : 300);
   }, [masa]);
 }
@@ -57,7 +57,7 @@ function useOlaylar(masa) {
 export default function Masa({ masa, istek, git, geri, ana, say, hataSoyle, bildir }) {
   const { r } = useTema();
   useOlaylar(masa);
-  const ortamV = useAyar().ortam, oyunId = masa && sesAnahtari(masa.oyun, masa.ayar);
+  const ortamV = useAyar().ortam, oyunId = masa && sesAnahtari(masa.oyun, masa.ayar, masa.g);
   useEffect(() => { ortam(oyunId); }, [oyunId, ortamV]);
   useEffect(() => () => ortam(null), []);
   if (!masa) return <Sayfa ad="Masa" geri={ana}><Yazi>Şu anda bir masada değilsin.</Yazi><Tas tur="ana" stil={{ marginTop: ARA.l }} e="Oyunlara dön" bas={ana} /></Sayfa>;
@@ -269,7 +269,7 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
   // Oyuncunun tek sözlük durumu: oyunun verdiği kısa söz ya da ilk bilgi
   const kisaDurum = (i) => (g.oyuncuKisa ? g.oyuncuKisa[i] : g.oyuncular[i].split(', ')[0]).replace(/^-(\d)/, 'eksi $1');
   // Tek bölüm varsa başlığı yazılmaz
-  const tekBolge = g.bolgeler.filter((b) => b.ad && !b.kapali && !b.gizleBos && !sessizMi(b) && !['yol', 'kizma', 'emlak'].includes(b.tur)).length < 2;
+  const tekBolge = g.bolgeler.filter((b) => b.ad && !b.kapali && !b.gizleBos && !sessizMi(b) && !['yol', 'kizma', 'emlak', 'pist'].includes(b.tur)).length < 2;
   const sonuc = bitti && masa.sonuc;
   const benimSonuc = sonuc && sonuc.siralama.find((s) => s.k === masa.ben);
   const tumu = bitti ? [] : g.eylemler || [];
@@ -299,7 +299,8 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
   const kartta = [...(secim.length ? eylemler.filter((x) => x.secimli).map((x) => ({ e: eylemAdi(x), bas: () => eylem(x) })) : []), secim.length ? { e: 'Seçimi temizle', bas: () => { cal('birakildi'); setSecim([]); rotorOku('Seçim temizlendi'); } } : null];
   const geriAl = async () => { const y = await istek('geriAl'); if (!y.tamam) hataSoyle(y.hata); };
   const yardim = [masa.geriVar && { e: 'Hamleni geri al', bas: geriAl }].filter(Boolean);
-  const durumda = [...oynar, ...yardim, elMetni ? { e: 'Elini oku', bas: () => rotorOku(elMetni) } : null, masaMetni ? { e: 'Masayı oku', bas: () => rotorOku(masaMetni) } : null,
+  const okumalar = bitti ? [] : (g.okumalar || []).map(([e, m]) => ({ e, bas: () => rotorOku(m) }));
+  const durumda = [...oynar, ...yardim, ...okumalar, elMetni ? { e: 'Elini oku', bas: () => rotorOku(elMetni) } : null, masaMetni && !okumalar.length ? { e: 'Masayı oku', bas: () => rotorOku(masaMetni) } : null,
     ...(g.duzen && !bitti ? g.duzen.secenekler.filter((x) => x[0] !== g.duzen.v).map(([v, a]) => ({ e: `Diziliş: ${a}`, bas: () => yap({ k: 'duzen', v }) })) : [])];
 
   const birakma = insan && tumu.find((x) => x.menude), birak = birakma ? { e: birakma.e, bas: () => yap(birakma.h) } : null;

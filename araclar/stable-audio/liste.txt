@@ -238,3 +238,26 @@ ortalman|ortam|30|Field recording of a small German town square in the evening, 
 ortzen|ortam|30|Field recording of a Japanese garden, small stream, birds and light wind in bamboo, steady ambience, no music
 ortnil|ortam|30|Field recording of the bank of the Nile river at dusk, gentle water, frogs, distant village, steady ambience, no music
 ortcayir|ortam|30|Field recording of an American prairie at night, crickets, light wind and a very distant highway, steady ambience, no music
+sinyal|tek|8|Real recording of a car turn signal clicking inside the car, three clicks then pause, close microphone, no music
+kalkis|uzun|8|Real recording of a car driving off calmly on asphalt and accelerating gently, no music
+gazkok|uzun|8|Real recording of a sports car engine roaring at full throttle and speeding away, no music
+patinaj|tek|8|Real recording of car tires screeching while drifting around a corner, with pauses, no music
+civisac|tek|8|Real recording of a handful of iron nails scattered on asphalt, with pauses, no music
+camursic|tek|8|Real recording of a car wheel splashing thick mud, wet splat, with pauses, no music
+svnitro|tek|8|Real recording of a high pressure gas burst followed by a fast whoosh, with pauses, no music
+zirh|tek|8|Real recording of a person closing a thick steel plate hatch with a solid clang, with pauses, no music
+zirhkir|tek|8|Real recording of a heavy hammer smashing a metal car door, single impacts with pauses, no music
+svvinc|tek|8|Real recording of a tow truck winch pulling a steel cable, ratcheting motor, with pauses, no music
+svbuz|uzun|8|Real recording of a car sliding on ice, tires scraping and ice crunching, no music
+svcig|uzun|8|Real recording of a snow avalanche rumbling down a mountain, no music
+svagac|tek|8|Real recording of a tree cracking and falling in a forest, with pauses, no music
+ruzgartunel|uzun|8|Real recording of a strong rush of air passing beside a fast car with an open window, no music
+omuzat|tek|8|Real recording of two cars bumping side to side, metal scraping, with pauses, no music
+svheli|uzun|8|Real recording of a police helicopter flying low overhead, no music
+yarishey|uzun|8|Real recording of a race track crowd cheering and air horns as cars cross the finish line, no music
+motorbogul|tek|8|Real recording of an old car engine sputtering and dying, with pauses, no music
+ortsehir|ortam|30|Field recording of a city street heard from inside a parked car, distant traffic, people walking, steady ambience, no music
+ortotoyol|ortam|30|Field recording of a highway heard from inside a moving car, steady tire and wind noise, steady ambience, no music
+ortbuzdag|ortam|30|Field recording of a snowy mountain pass, cold steady wind, light snow, steady ambience, no music
+ortcamur|ortam|30|Field recording of a wet muddy forest, dripping water, birds and light rain, steady ambience, no music
+ortcolyol|ortam|30|Field recording of a desert road, dry steady wind and sand, steady ambience, no music

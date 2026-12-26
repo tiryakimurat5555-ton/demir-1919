@@ -16,3 +16,7 @@ test('cümleye göre ses', () => {
   expect(sesBul('saldiri', 'binkm', 'Ada Boz oyuncusuna Kaza attı.')).toBe('kaza'); expect(sesBul('topla', 'binkm', 'Ada Benzin kartını oynadı.')).toBe('benzin');
   expect(sesBul('topla', 'tkm', 'Ada turu aldı, makas kâğıdı keser.')).toBe('makas'); expect(sesBul('kart', 'binkm', 'Ada Kaza kartını attı.')).toBe('kart'); expect(sesBul('sira', 'tavla')).toBe('caykasik');
 });
+test('Son Viraj kart ve olay seslerinin dosyası var', () => {
+  const k = readFileSync(new URL('../src/oyunlar/sonviraj.js', import.meta.url), 'utf8'), l = [...(k.match(/OLAY_SES = (\[\[.*?\]\]);/s)[1]).matchAll(/'(\w+)'/g), ...(k.match(/KART_SES = \{(.*?)\};/s)[1]).matchAll(/: '(\w+)'/g), ...k.matchAll(/', '([a-z]+)'(?=\)|, ['`])/g)].map((x) => x[1]);
+  expect(l.length).toBeGreaterThan(80); const izinli = new Set(['kart', 'dagit', 'cek', 'yol', 'diger', 'yavas', 'ters', 'dur', 'kapali', 'serap']); expect([...new Set(l)].filter((x) => !var_.has(sesBul(x, 'sonviraj')) && !izinli.has(x))).toEqual([]);
+});

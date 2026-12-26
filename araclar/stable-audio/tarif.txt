@@ -232,3 +232,21 @@ tribunoo|the sound of a crowd groaning in disappointment
 bagaj|the sound of a car trunk slamming shut
 vinc|the sound of a tow truck winch and chain
 kagitihale|the sound of tearing a paper ticket from a pad
+sinyal|the sound of a car turn signal clicking
+kalkis|the sound of a car driving off calmly
+gazkok|the sound of a sports car engine roaring at full throttle
+patinaj|the sound of car tires screeching
+civisac|the sound of iron nails scattered on asphalt
+camursic|the sound of a wheel splashing thick mud
+svnitro|the sound of a high pressure gas burst and whoosh
+zirh|the sound of a solid steel plate clang
+zirhkir|the sound of a heavy impact on a metal car door
+svvinc|the sound of a tow truck winch pulling a cable
+svbuz|the sound of a car sliding on ice
+svcig|the sound of an avalanche rumbling
+svagac|the sound of a tree cracking and falling
+ruzgartunel|the sound of a strong rush of wind beside a car
+omuzat|the sound of two cars bumping and scraping
+svheli|the sound of a helicopter flying overhead
+yarishey|the sound of a race track crowd cheering
+motorbogul|the sound of a car engine sputtering and dying

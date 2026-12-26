@@ -24,3 +24,8 @@ ortalman 1
 ortzen 2
 ortnil 1
 ortcayir 2
+ortsehir 3
+ortotoyol 3
+ortbuzdag 2
+ortcamur 1
+ortcolyol 3

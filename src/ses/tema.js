@@ -26,10 +26,17 @@ const MEKAN = {
   japon: { ortam: 'ortzen', sira: 'bambu', kazandin: 'senlikhey', bitis: 'senlikhey', kaybettin: 'tapinakcan' },
   misir: { ortam: 'ortnil', sira: 'devecani', kazandin: 'zilgit', bitis: 'zilgit', kaybettin: 'deveses' },
   amerikan: { ortam: 'ortcayir', sira: 'yuktreni', kazandin: 'stadyum', bitis: 'stadyum', kaybettin: 'inek' },
+  sehir: { ortam: 'ortsehir', sira: 'sinyal', kazandin: 'yarishey', bitis: 'yarishey', kaybettin: 'motorsus' },
+  otoyol: { ortam: 'ortotoyol', sira: 'sinyal', kazandin: 'yarishey', bitis: 'yarishey', kaybettin: 'motorsus' },
+  buzdag: { ortam: 'ortbuzdag', sira: 'sinyal', kazandin: 'yarishey', bitis: 'yarishey', kaybettin: 'motorsus' },
+  camurorman: { ortam: 'ortcamur', sira: 'sinyal', kazandin: 'yarishey', bitis: 'yarishey', kaybettin: 'motorsus' },
+  colyol: { ortam: 'ortcolyol', sira: 'sinyal', kazandin: 'yarishey', bitis: 'yarishey', kaybettin: 'motorsus' },
   bahce: { ortam: 'ortbahce', sira: 'sira', kazandin: 'nazikalkis', bitis: 'nazikalkis', kaybettin: 'kahveoo' },
 };
 // Tahtanın sesleri: takas ve ipotek imzası her tahtada aynıdır, gerisi tahtaya özgüdür
 const emlakSes = (mekan, { para, ...x }) => [mekan, { ...x, teklif: para, tekkart: para, kart: x.tas, secildi: 'imza', elbitti: x.pisti }, [[/yol parası|daha aldı|kumbara/, para], [/takas|karşı teklif/, 'imza']], ['pul', 'teklif', 'pisti']];
+// Son Viraj: olay sesleri aynıdır, ortam sesi aracın bulunduğu bölgeye göre değişir (görünümdeki `sahne`)
+const svSes = (mekan) => [mekan, { yol: 'motorac', elbitti: 'yarishey', secildi: 'imza' }, [[/bir tur duracak|Bir tur duracaksın/, 'fren']], ['ceza']];
 const OYUN = {
   pisti: ['kahve', { pisti: 'elvurhey', ihale: 'saldiri', teklif: 'pas', elbitti: 'desteduz' }],
   batak: ['kahve', { teklif: 'pas', pas: 'vurtek', ihale: 'saldiri', ceza: 'kahveoo', elbitti: 'desteduz' }],
@@ -45,6 +52,7 @@ const OYUN = {
   binkm: ['yol', { yol: 'yol', topla: 'motorac', saldiri: 'fren', ceza: 'fren', pisti: 'motorac', elbitti: 'finis', ihale: 'korna' },
     [[/Lastik patladı/, 'lastikpat'], [/Kaza/, 'kaza'], [/Benzin bitti/, 'motorsus'], [/Hız sınırı/, 'siren'], [/Kırmızı ışık/, 'fren'], [/Tamir/, 'tamir'], [/Yedek lastik|Patlamaz/, 'bijon'], [/Benzin|Yedek depo/, 'benzin'], [/Yeşil ışık|Geçiş|Usta/, 'motorac'], [/Sınır sonu/, 'yol']], ['saldiri', 'topla', 'pisti']],
   barut: ['kedi', { batti: 'patlama', su: 'sondur', ihale: 'saldiri', zil: 'pas', ceza: 'fitil' }, [[/patlayan kediyi çek/, 'kedifitil'], [/tur oyna/, 'saldiri']], ['saldiri']],
+  sonviraj: svSes('sehir'), 'sonviraj:otoyol': svSes('otoyol'), 'sonviraj:buz': svSes('buzdag'), 'sonviraj:orman': svSes('camurorman'), 'sonviraj:col': svSes('colyol'),
   mangala: ['bozkir', { tas: 'cakildag', topla: 'kuyutopla', taskaristir: 'kuyutopla', zil: 'cakilhazine', elbitti: 'kuyutopla' }],
   domino: ['ada', { tas: 'domino', taskaristir: 'dominokar', tekkart: 'buz', topla: 'cip', ceza: 'kahveoo', elbitti: 'kahveey' }],
   yalanci: ['gemi', { zar: 'zarbardak', teklif: 'masrapa', saldiri: 'saldiri', ceza: 'mirilti', zil: 'gemizili', pisti: 'korsanhey' }],
@@ -68,8 +76,8 @@ const OYUN = {
   tkm: ['okul', { kart: 'avucvur', topla: 'cocukhey', pas: 'cocukoo', zil: 'avucvur' }, [[/kırar/, 'taskir'], [/keser/, 'makas'], [/sarar/, 'kagitsar'], [/yutar/, 'kuyudus']], ['topla']],
 };
 export const MEKANLAR = MEKAN, OYUN_SESLERI = OYUN;
-// Masanın ses anahtarı: tahtası olan oyunda oyun:tahta
-export const sesAnahtari = (oyun, ayar) => { const a = `${oyun}:${ayar && ayar.tahta}`; return OYUN[a] ? a : oyun; };
+// Masanın ses anahtarı: tahtası olan oyunda oyun:tahta, sahnesi değişen oyunda oyun:sahne
+export const sesAnahtari = (oyun, ayar, g) => { const a = `${oyun}:${(g && g.sahne) || (ayar && ayar.tahta)}`; return OYUN[a] ? a : oyun; };
 export const ortamAdi = (oyun) => (OYUN[oyun] ? MEKAN[OYUN[oyun][0]].ortam : null);
 export function sesBul(ad, oyun, soz) {
   const o = OYUN[oyun]; if (!o) return ad;

@@ -200,7 +200,7 @@ export class SunucuCekirdegi {
     return g;
   }
   masaIlet(m) { for (const k of m.koltuklar) if (k.h && !k.ayrildi) this.ilet(k.h, 'masa', this.masaGoster(m, k.h)); for (const h of m.izleyen || []) this.ilet(h, 'masa', this.masaGoster(m, h)); }
-  masaOzeti(m) { return { id: m.id, oyun: m.oyun, kuran: m.kuran, dolu: m.koltuklar.length, enCok: oyunBul(m.oyun).enCok, durum: m.durum, ayar: m.ayar, adlar: m.koltuklar.map((k) => k.ad) }; }
+  masaOzeti(m) { return { id: m.id, oyun: m.oyun, kuran: m.kuran, dolu: m.koltuklar.length, enCok: oyunBul(m.oyun).enCok, durum: m.durum, ayar: Object.fromEntries(Object.entries(m.ayar).filter(([a]) => !a.startsWith('y_'))), adlar: m.koltuklar.map((k) => k.ad) }; }
 
   oturumAc(h, oturum) {
     for (const o in this.oturumlar) if (this.oturumlar[o] === h && o !== oturum) { this.gonder(o, 'cikarildin', 'Hesabına başka bir cihazdan girildi.'); delete this.oturumlar[o]; }
@@ -446,9 +446,10 @@ const ISTEK = {
     delete this.oturumlar[oturum];
     this.yaz();
   },
-  masalar(_, ben) {
+  // Eski uygulama tanımadığı oyunun masasını gösteremez: oyunda `surum` varsa ancak o kadar yeni uygulamaya yollanır
+  masalar(v, ben) {
     const eng = this.hesaplar[ben].engel;
-    return Object.values(this.masalar).filter((m) => !eng.includes(m.kuranH) && !(m.atilan || []).includes(ben) && ((m.acik && m.durum !== 'bitti' && m.koltuklar.some((k) => k.h && !k.ayrildi && this.cevrimici(k.h))) || (m.kuranH === ben && this.koltugu(m, ben) >= 0) || (m.durum === 'oynaniyor' && this.bosYeri(m, ben) >= 0))).map((m) => ({ ...this.masaOzeti(m), yerin: m.durum === 'oynaniyor' && this.bosYeri(m, ben) >= 0 }));
+    return Object.values(this.masalar).filter((m) => (oyunBul(m.oyun).surum || 0) <= ((v && v.surum) || 0) && !eng.includes(m.kuranH) && !(m.atilan || []).includes(ben) && ((m.acik && m.durum !== 'bitti' && m.koltuklar.some((k) => k.h && !k.ayrildi && this.cevrimici(k.h))) || (m.kuranH === ben && this.koltugu(m, ben) >= 0) || (m.durum === 'oynaniyor' && this.bosYeri(m, ben) >= 0))).map((m) => ({ ...this.masaOzeti(m), yerin: m.durum === 'oynaniyor' && this.bosYeri(m, ben) >= 0 }));
   },
   masam(_, ben) { const m = this.masasi(ben) || this.izledigi(ben); return m ? this.masaGoster(m, ben) : null; },
   // Masa seçenekleri: oyun sürerken yalnız hız ve süre değişir
