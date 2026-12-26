@@ -1,5 +1,5 @@
-// Emlak Turu'nun tahtaları. Hepsi bize özgü: durak adları, sıraları, fiyatlar, kartlar, para, yapılar, mahsur kalma ve özel durak.
-// Her tahta 36 duraktır (eski uygulama sürümleri de çizebilsin); özel durak: pazar, akinti, gecis, kazan.
+// Emlak Turu'nun tahtaları: her biri bir ülke. Hepsi bize özgü: durak sırası, fiyatlar, kartlar, yapılar, mahsur kalma ve özel durak; şehir adları gerçektir.
+// Her tahta 36 duraktır (eski uygulama sürümleri de çizebilsin). Özel durak (`ozel`): pazar, akinti, gecis, talih, senlik, yaris; sözleri soz.oz ve soz.ozNe.
 // Kart: [metin, tür, değer]. al, ode, herkesten, herkese, basa, geri, ulasim, git, tuzak, yapi, tapu, esya (oyuncuda kalır; her tahtada son iki kart)
 const S = (ad, g, f) => ({ ad, tur: 'sehir', g, f });
 const U = (ad) => ({ ad, tur: 'ulasim', f: 220 });
@@ -9,7 +9,7 @@ const para = (ad, e, le, i, n) => ({ ad, e, le, i, n }); // lira, liraya, lirayl
 const kur = (t) => { t.durak.forEach((x) => { if (x.tur === 'sehir') x.k = Math.round(x.f * t.oran); }); t.gecit = t.durak.findIndex((x) => x.tur === 'gecit'); return t; };
 
 const anadolu = kur({
-  id: 'anadolu', ad: 'Anadolu treni', oran: 0.08, para: para('lira', 'liraya', 'lirayla', 'lirayı', 'liran'),
+  id: 'anadolu', ad: 'Türkiye', oran: 0.08, para: para('lira', 'liraya', 'lirayla', 'lirayı', 'liran'),
   rota: ['Yayla yolu', 'Göl yolu', 'Taş evler yolu', 'Lezzet yolu', 'Tarih yolu', 'Deniz yolu', 'Büyük şehirler'], yapi: ['boş arsa', 'kamp', 'pansiyon', 'konak', 'saray'],
   durak: [
     X('bas', 'Hareket garı'), S('Kümbet', 0, 80), S('Uzungöl', 0, 90), X('kart', 'Yol haberi'), S('Ayder', 0, 110), U('Kars treni'), S('Eğirdir', 1, 130), S('Sapanca', 1, 130), S('Abant', 1, 150),
@@ -28,83 +28,115 @@ const anadolu = kur({
   ],
 });
 
-const ipek = kur({
-  id: 'ipek', ad: 'İpek Yolu', oran: 0.08, para: para('akçe', 'akçeye', 'akçeyle', 'akçeyi', 'akçen'), ozel: 'pazar',
-  rota: ['Hanlar kolu', 'Kafkas kolu', 'Bahçeler kolu', 'Çöl kolu', 'Türkistan kolu', 'Dağ kolu', 'Doğu kolu'], yapi: ['boş arsa', 'çadır', 'dükkân', 'han', 'kervansaray'],
-  durak: [
-    X('bas', 'Kervan meydanı'), S('Sultanhanı', 0, 80), X('kart', 'Yolcu mektubu'), S('Ağzıkarahan', 0, 90), S('Harput', 0, 110), I('Baharat deposu'), S('Tiflis', 1, 130), U('At kervanı'), S('Gence', 1, 130), S('Şeki', 1, 150),
-    X('gecit', 'Issız kuyu'), S('Tebriz', 2, 170), S('Nişabur', 2, 180), X('ozel', 'Pazar yeri'), S('İsfahan', 2, 200), U('Hazar gemisi'), S('Merv', 3, 220), S('Hive', 3, 240), X('cay', 'Nar bahçesi'), X('kart', 'Yolcu mektubu'),
-    S('Taşkent', 4, 260), S('Buhara', 4, 270), U('Deve kervanı'), S('Semerkant', 4, 300), X('gise', 'Sınır kapısı', { f: 110 }), S('Yarkent', 5, 310), S('Hoten', 5, 320), S('Kaşgar', 5, 350), X('firtina', 'Kum fırtınası'),
-    I('İpek atölyesi'), S('Turfan', 6, 380), X('kart', 'Yolcu mektubu'), S('Dunhuang', 6, 400), U('Nehir salı'), X('kart', 'Yolcu mektubu'), S('Çangan', 6, 450),
-  ],
-  soz: { basDan: 'Kervan meydanından', bas: 'Kervan meydanında durdu', basCift: 'Kervan meydanında durup', gise: 'Sınır kapısında', gecit: 'Issız kuyu başında su içti', cay: 'Nar bahçesinde dinlendi', kumbara: 'Nar bahçesinde', haber: 'yolcu mektubu aldı',
-    tuzak: 'kum fırtınasına yakalandı, Issız kuyu durağında mahsur kaldı', cik: 'kumdan sıyrıldı, yola çıktı', bekle: 'fırtınanın dinmesini bekledi', ode: 'kılavuz tutmak için', actir: 'Kılavuz tut', acti: 'kılavuz tuttu', ile: 'pusulayla yolunu buldu, kurtuldu', esya: 'pusula' },
+
+// Ülke tahtasını kısa yazımdan kurar. duzen harfleri: B başlangıç, s şehir, k haber, u ulaşım, i işletme, G mahsur yeri, C dinlenme, F tuzak, g gişe, o özel
+const FIYAT = [80, 90, 110, 130, 130, 150, 170, 180, 200, 220, 240, 260, 270, 290, 310, 320, 350, 380, 400, 450];
+const ulke = ({ duzen, sehir, ulasim, isletme, yer, gise = 120, kart, ...t }) => {
+  const c = Object.values(sehir).flatMap((l, g) => l.map((ad) => [ad, g])), u = [...ulasim], i = [...isletme]; let n = 0;
+  const durak = [...duzen].map((h) => (h === 's' ? S(...c[n], FIYAT[n++]) : h === 'u' ? U(u.shift()) : h === 'i' ? I(i.shift()) : X({ B: 'bas', k: 'kart', G: 'gecit', C: 'cay', F: 'firtina', g: 'gise', o: 'ozel' }[h], yer[h], h === 'g' ? { f: gise } : {})));
+  return kur({ oran: 0.08, ...t, rota: Object.keys(sehir), durak, kart: kart.map(([m, ...x]) => [m.replace(/\{p\}/g, t.para.ad), ...x]) });
+};
+const avro = para('avro', 'avroya', 'avroyla', 'avroyu', 'avron');
+
+const italya = ulke({
+  id: 'italya', ad: 'İtalya', para: avro, ozel: 'talih', yapi: ['boş arsa', 'dükkân', 'kahvehane', 'taş ev', 'saray'],
+  duzen: 'BsssuskossGsiusskssCkiusssgsFsssusks',
+  sehir: { Sicilya: ['Siraküza', 'Katanya', 'Palermo'], 'Çizmenin topuğu': ['Matera', 'Lecce', 'Bari'], 'Napoli körfezi': ['Sorrento', 'Amalfi', 'Napoli'], Sardinya: ['Alghero', 'Cagliari'], 'Tepe şehirleri': ['Perugia', 'Siena', 'Floransa'], 'Kuzey ovası': ['Verona', 'Cenova', 'Torino'], 'Büyük şehirler': ['Milano', 'Venedik', 'Roma'] },
+  ulasim: ['Sicilya feribotu', 'Gece treni', 'Sahil otobüsü', 'Gondol seferi'], isletme: ['Zeytinyağı değirmeni', 'Makarna fabrikası'],
+  yer: { B: 'Liman meydanı', k: 'Kartpostal', G: 'Boş peron', C: 'Dondurmacı', F: 'Tren grevi', g: 'Otoyol gişesi', o: 'Dilek çeşmesi' },
+  soz: { basDan: 'Liman meydanından', bas: 'Liman meydanında durdu', basCift: 'Liman meydanında durup', gise: 'Otoyol gişesinde', gecit: 'Boş peron durağında sandviç yedi', cay: 'Dondurmacıda dinlendi', kumbara: 'Dondurmacıda', haber: 'kartpostal aldı', oz: ['Dilek çeşmesinde dilek tuttu', 'kazandı', 'Dilek çeşmesine', 'attı'], ozNe: 'şansına göre para verir ya da alır',
+    tuzak: 'tren grevine denk geldi, Boş peron durağında mahsur kaldı', cik: 'yolcu otobüsü buldu, yola çıktı', bekle: 'peronda beklemeyi sürdürdü', ode: 'taksi tutmak için', actir: 'Taksi tut', acti: 'taksi tuttu', ile: 'bisiklete atladı, kurtuldu', esya: 'bisiklet' },
   kart: [
-    ['İpek topların yağmurdan sağlam çıktı. 120 akçe al', 'al', 120], ['Deven pazarda bir sepet kavun yedi. 40 akçe öde', 'ode', 40], ['Masal anlatma yarışında han halkını ağlattın. 90 akçe al', 'al', 90], ['Terazin ayarsız çıktı, yenisini aldın. 60 akçe öde', 'ode', 60],
-    ['Bir seyyah haritanı satın aldı. 170 akçe al', 'al', 170], ['Çarığın delindi, ustaya uğradın. 30 akçe öde', 'ode', 30], ['Kervanın aşçısı sensin, herkes sana 30 akçe verdi', 'herkesten', 30], ['Bütün kervana nar şerbeti ısmarladın. Oyunculara 20’şer akçe öde', 'herkese', 20],
-    ['Yeni kervan toplanıyor. Kervan meydanına git', 'basa'], ['Ayak izlerini karıştırdın. Üç durak geri dön', 'geri', 3], ['Yaşlı deveci seni en yakın ulaşım hattına bırakıyor', 'ulasim'], ['Semerkant’ta kâğıt ustası seni bekliyor. Oraya git', 'git', 'Semerkant'], ['Şeki’de düğün var, davetlisin. Oraya git', 'git', 'Şeki'], ['Ufuk sarardı', 'tuzak'],
-    ['Bütün yapıların kapısı yeniden boyandı. Her basamak için 30 akçe öde', 'yapi', 30], ['Kervancıbaşı defterini övdü. Her tapun için 15 akçe al', 'tapu', 15], ['Kaybolan tayı buldun. 80 akçe al', 'al', 80], ['Baharat çuvalı yırtıldı, yol tarçın koktu. 70 akçe öde', 'ode', 70],
-    ['Kumda bir pusula buldun. Mahsur kalınca kullanmak için sakla', 'esya'], ['Gökbilimci sana pusulasını verdi. Mahsur kalınca kullanmak için sakla', 'esya'],
+    ['Ninenin sos tarifi yarışmayı kazandı. 120 {p} al', 'al', 120], ['Dondurman gömleğine aktı, temizleyiciye uğradın. 30 {p} öde', 'ode', 30], ['Meydanda mandolin çaldın. 60 {p} al', 'al', 60], ['Gondolda şapkanı suya düşürdün. 40 {p} öde', 'ode', 40],
+    ['Yaptığın mozaik müzeye alındı. 180 {p} al', 'al', 180], ['Yanlış yere park ettin. 80 {p} öde', 'ode', 80], ['Karnaval maskeni herkes beğendi, oyuncular 30’ar {p} verdi', 'herkesten', 30], ['Bütün masaya pizza ısmarladın. Oyunculara 20’şer {p} öde', 'herkese', 20],
+    ['Vapur kalkıyor. Liman meydanına git', 'basa'], ['Dar sokaklarda kayboldun. İki durak geri dön', 'geri', 2], ['Postacı seni en yakın ulaşım hattına bırakıyor', 'ulasim'], ['Floransa’da sergin açılıyor. Oraya git', 'git', 'Floransa'], ['Napoli’de fırından yeni pizza çıktı. Oraya git', 'git', 'Napoli'], ['Hoparlör bir şey duyuruyor', 'tuzak'],
+    ['Yapılarının kiremitleri yenilendi. Her basamak için 30 {p} öde', 'yapi', 30], ['Turizm derneği seni ödüllendirdi. Her tapun için 15 {p} al', 'tapu', 15], ['Bağ bozumuna yardım ettin. 80 {p} al', 'al', 80], ['Kahveni ayakta değil masada içtin, hesap kabardı. 50 {p} öde', 'ode', 50],
+    ['Bisikletçi sana yeni bir bisiklet armağan etti. Mahsur kalınca kullanmak için sakla', 'esya'], ['Komşun eski bisikletini verdi. Mahsur kalınca kullanmak için sakla', 'esya'],
   ],
 });
 
-const deniz = kur({
-  id: 'deniz', ad: 'Derin deniz', oran: 0.08, para: para('inci', 'inciye', 'inciyle', 'inciyi', 'incin'), ozel: 'akinti',
-  rota: ['Kıyı sığlığı', 'Mercan bahçesi', 'Yosun ormanı', 'Batıklar', 'Mağaralar', 'Işıklı derinlik', 'Dip şehirleri'], yapi: ['boş kumluk', 'kabin', 'gözlemevi', 'kubbe', 'deniz sarayı'],
-  durak: [
-    X('bas', 'Dalış iskelesi'), S('Midye Koyu', 0, 80), S('Yengeç Geçidi', 0, 90), S('Kumul Düzü', 0, 110), X('kart', 'Şişedeki mesaj'), S('Süngerli', 1, 130), U('Denizaltı hattı'), S('Denizatı Sokağı', 1, 130), S('Kızıl Mercan', 1, 150), X('ozel', 'Akıntı'),
-    I('Dalga santrali'), X('gecit', 'Yosun düğümü'), S('Yeşil Perde', 2, 170), S('Salyangoz Tepesi', 2, 180), S('Kalamar Yuvası', 2, 200), U('Dalgıç çanı'), X('kart', 'Şişedeki mesaj'), S('Paslı Çapa', 3, 220), S('Eski Kalyon', 3, 240),
-    X('cay', 'Kabarcık kahvesi'), S('Yankı Mağarası', 4, 260), S('Ahtapot Kapısı', 4, 270), X('kart', 'Şişedeki mesaj'), S('İnci Mağarası', 4, 290), U('Cam asansör'), X('gise', 'Mercan kapısı', { f: 120 }), S('Mavi Işık', 5, 310), S('Denizanası Bulvarı', 5, 320), S('Fenerbalığı Meydanı', 5, 350),
-    X('firtina', 'Girdap'), X('kart', 'Şişedeki mesaj'), S('Balina Durağı', 6, 380), U('Kaplumbağa servisi'), S('Sessiz Çukur', 6, 400), I('İnci çiftliği'), S('Cam Kubbe', 6, 450),
-  ],
-  soz: { basDan: 'Dalış iskelesinden', bas: 'Dalış iskelesinde durdu', basCift: 'Dalış iskelesinde durup', gise: 'Mercan kapısında', gecit: 'Yosun düğümü durağında balıkları izledi', cay: 'Kabarcık kahvesinde dinlendi', kumbara: 'Kabarcık kahvesinde', haber: 'şişedeki mesajı okudu',
-    tuzak: 'girdaba kapıldı, Yosun düğümü durağında mahsur kaldı', cik: 'yosunlardan kurtuldu, yüzmeye başladı', bekle: 'yosunların arasında bekledi', ode: 'dalgıç çağırmak için', actir: 'Dalgıç çağır', acti: 'dalgıç çağırdı', ile: 'yedek tüple yüzeye çıktı, kurtuldu', esya: 'yedek tüp' },
+const ingiltere = ulke({
+  id: 'ingiltere', ad: 'İngiltere', para: para('sterlin', 'sterline', 'sterlinle', 'sterlini', 'sterlinin'), ozel: 'gecis', gise: 110, yapi: ['boş arsa', 'kulübe', 'pansiyon', 'malikâne', 'kale'],
+  duzen: 'BssksusssoiGssusksssCiusgosskFssusss',
+  sehir: { 'Güney kıyısı': ['Hastings', 'Portsmouth', 'Brighton'], 'Batı kıyısı': ['Penzance', 'Plymouth', 'Bristol'], 'Orta İngiltere': ['Derby', 'Coventry', 'Nottingham'], 'Göller bölgesi': ['Kendal', 'Keswick', 'Windermere'], Kuzey: ['Leeds', 'Newcastle', 'York'], 'Sanayi şehirleri': ['Liverpool', 'Manchester'], 'Büyük şehirler': ['Cambridge', 'Oxford', 'Londra'] },
+  ulasim: ['Kanal teknesi', 'Buharlı tren', 'Çift katlı otobüs', 'Manş feribotu'], isletme: ['Yün fabrikası', 'Çay deposu'],
+  yer: { B: 'Saat kulesi', k: 'Posta kutusu', G: 'Bataklık yolu', C: 'Çay salonu', F: 'Yoğun sis', g: 'Köprü geçişi', o: 'Yeraltı treni' },
+  soz: { basDan: 'Saat kulesinden', bas: 'Saat kulesinde durdu', basCift: 'Saat kulesinde durup', gise: 'Köprü geçişinde', gecit: 'Bataklık yolu kıyısında yürüyüş yaptı', cay: 'Çay salonunda dinlendi', kumbara: 'Çay salonunda', haber: 'posta kutusunu açtı', oz: 'yeraltı trenine bindi, öteki istasyonda indi', ozNe: 'öteki Yeraltı treni istasyonuna götürür',
+    tuzak: 'yoğun siste yolunu yitirdi, Bataklık yolu durağında mahsur kaldı', cik: 'sisin içinden çıktı, yolu buldu', bekle: 'sisin dağılmasını bekledi', ode: 'rehber tutmak için', actir: 'Rehber tut', acti: 'rehber tuttu', ile: 'sis feneriyle yolu buldu, kurtuldu', esya: 'sis feneri' },
   kart: [
-    ['Batıkta eski bir gemi çanı buldun. 120 inci al', 'al', 120], ['Ahtapot sekiz eldiven istedi, almak zorunda kaldın. 50 inci öde', 'ode', 50], ['Denizatı yarışında birinci oldun. 90 inci al', 'al', 90], ['Paletini yengeç kesti. 40 inci öde', 'ode', 40],
-    ['Bilim insanları çizdiğin dip haritasını aldı. 180 inci al', 'al', 180], ['Pencere camın buğulandı, yenisi takıldı. 60 inci öde', 'ode', 60], ['Balina korosunu yönettin, herkes sana 30 inci verdi', 'herkesten', 30], ['Herkese yosun çorbası ısmarladın. Oyunculara 20’şer inci öde', 'herkese', 20],
-    ['Yeni dalış başlıyor. Dalış iskelesine git', 'basa'], ['Ters yöne yüzdün. İki durak geri dön', 'geri', 2], ['Yunuslar seni en yakın ulaşım hattına götürüyor', 'ulasim'], ['Eski Kalyon’da sandık açılıyor. Oraya git', 'git', 'Eski Kalyon'], ['Mavi Işık’ta gösteri var. Oraya git', 'git', 'Mavi Işık'], ['Sular dönmeye başladı', 'tuzak'],
-    ['Yapılarının üstündeki midyeler temizlendi. Her basamak için 30 inci öde', 'yapi', 30], ['Mercanları koruduğun için ödül aldın. Her tapun için 15 inci al', 'tapu', 15], ['Yavru foku annesine ulaştırdın. 80 inci al', 'al', 80], ['Denizaltın park yasağına takıldı. 70 inci öde', 'ode', 70],
-    ['Kumda dolu bir yedek tüp buldun. Mahsur kalınca kullanmak için sakla', 'esya'], ['Dalgıç arkadaşın sana yedek tüp bıraktı. Mahsur kalınca kullanmak için sakla', 'esya'],
+    ['Balkabağın köy fuarında birinci oldu. 120 {p} al', 'al', 120], ['Şemsiyen rüzgârda ters döndü. 30 {p} öde', 'ode', 30], ['Çan kulesinde nöbet tuttun. 60 {p} al', 'al', 60], ['Kütüphane kitabını on yıl geç getirdin. 50 {p} öde', 'ode', 50],
+    ['Tavan arasında değerli bir tablo buldun. 180 {p} al', 'al', 180], ['Martı balığını kaptı, yenisini aldın. 40 {p} öde', 'ode', 40], ['Dedektif hikâyeni okuyan herkes sana 30 {p} verdi', 'herkesten', 30], ['Bütün masaya çay ve kurabiye ısmarladın. Oyunculara 20’şer {p} öde', 'herkese', 20],
+    ['Çan on ikiyi vurdu. Saat kulesine git', 'basa'], ['Yolun solundan gitmeyi unuttun. Üç durak geri dön', 'geri', 3], ['Nazik bir bekçi seni en yakın ulaşım hattına götürüyor', 'ulasim'], ['York’ta eski surlar yürüyüşü var. Oraya git', 'git', 'York'], ['Liverpool’da rıhtım şenliği başlıyor. Oraya git', 'git', 'Liverpool'], ['Göz gözü görmüyor', 'tuzak'],
+    ['Yapılarının bacaları temizlendi. Her basamak için 30 {p} öde', 'yapi', 30], ['Bahçelerin yılın bahçesi seçildi. Her tapun için 15 {p} al', 'tapu', 15], ['Kaçan koyunları ağıla soktun. 80 {p} al', 'al', 80], ['Düdüklü çaydanlığın patladı, mutfağı boyattın. 70 {p} öde', 'ode', 70],
+    ['Deniz fenerinin bekçisi sana bir sis feneri verdi. Mahsur kalınca kullanmak için sakla', 'esya'], ['Bitpazarında sağlam bir sis feneri buldun. Mahsur kalınca kullanmak için sakla', 'esya'],
   ],
 });
 
-const uzay = kur({
-  id: 'uzay', ad: 'Uzay', oran: 0.09, para: para('kredi', 'krediye', 'krediyle', 'krediyi', 'kredin'), ozel: 'gecis',
-  rota: ['Ay üsleri', 'Kızıl vadiler', 'Taş kuşağı', 'Bulut dünyası', 'Halkalar', 'Buz dünyaları', 'Uzak yıldızlar'], yapi: ['boş arazi', 'kapsül', 'modül', 'istasyon', 'koloni'],
-  durak: [
-    X('bas', 'Fırlatma rampası'), S('Toz Ovası', 0, 90), S('Gri Krater', 0, 100), U('Ay mekiği'), S('Mavi Doğuş', 0, 120), X('kart', 'Telsiz mesajı'), S('Pas Vadisi', 1, 140), X('ozel', 'Solucan deliği'), S('Kutup Buzulu', 1, 140), S('Kızıl Kanyon', 1, 160),
-    X('gecit', 'Sessiz yörünge'), S('Demir Kaya', 2, 180), I('Güneş tarlası'), S('Çifte Taş', 2, 190), S('Maden Halkası', 2, 210), U('Yük roketi'), S('Bulut Limanı', 3, 230), X('kart', 'Telsiz mesajı'), S('Fırtına Gözü', 3, 250),
-    X('cay', 'Sera bahçesi'), S('Buz Halkası', 4, 270), S('Gümüş Halka', 4, 280), U('Güneş yelkenlisi'), S('Halka Tiyatrosu', 4, 310), X('gise', 'Uzay gümrüğü', { f: 130 }), X('ozel', 'Solucan deliği'), S('Mavi Sis', 5, 320), S('Donuk Deniz', 5, 340), S('Elmas Yağmuru', 5, 370),
-    X('firtina', 'Göktaşı yağmuru'), I('Oksijen fabrikası'), S('İkiz Güneş', 6, 400), X('kart', 'Telsiz mesajı'), S('Kuyruklu Kent', 6, 420), U('Işın treni'), S('Işık Kapısı', 6, 480),
-  ],
-  soz: { basDan: 'Fırlatma rampasından', bas: 'Fırlatma rampasında durdu', basCift: 'Fırlatma rampasında durup', gise: 'Uzay gümrüğünde', gecit: 'Sessiz yörünge durağında yıldızları izledi', cay: 'Sera bahçesinde dinlendi', kumbara: 'Sera bahçesinde', haber: 'telsiz mesajı aldı',
-    tuzak: 'göktaşı yağmuruna yakalandı, Sessiz yörünge durağında mahsur kaldı', cik: 'motoru çalıştırdı, yola çıktı', bekle: 'yörüngede dönmeyi sürdürdü', ode: 'çekici gemi çağırmak için', actir: 'Çekici çağır', acti: 'çekici gemi çağırdı', ile: 'yedek motorla yörüngeden çıktı, kurtuldu', esya: 'yedek motor' },
+const almanya = ulke({
+  id: 'almanya', ad: 'Almanya', para: avro, ozel: 'akinti', yapi: ['boş arsa', 'bağ evi', 'pansiyon', 'konak', 'şato'],
+  duzen: 'BskssusssGsokissusCskisusssFssgkusss',
+  sehir: { 'Kuzey kıyısı': ['Emden', 'Husum', 'Kiel'], 'Doğu şehirleri': ['Erfurt', 'Leipzig', 'Dresden'], 'Kara Orman': ['Triberg', 'Freiburg'], 'Masal yolu': ['Kassel', 'Hameln', 'Bremen'], 'Ren kıyısı': ['Koblenz', 'Bonn', 'Köln'], Güney: ['Ulm', 'Nürnberg', 'Stuttgart'], 'Büyük şehirler': ['Hamburg', 'Münih', 'Berlin'] },
+  ulasim: ['Teleferik', 'Ren gemisi', 'Tramvay hattı', 'Hızlı tren'], isletme: ['Saat atölyesi', 'Ekmek fabrikası'],
+  yer: { B: 'Merkez garı', k: 'Gazete ilanı', G: 'Uzun kuyruk', C: 'Pasta evi', F: 'Yol çalışması', g: 'Köprü geçişi', o: 'Otoban' },
+  soz: { basDan: 'Merkez garından', bas: 'Merkez garında durdu', basCift: 'Merkez garında durup', gise: 'Köprü geçişinde', gecit: 'Uzun kuyruk durağında simit yedi', cay: 'Pasta evinde dinlendi', kumbara: 'Pasta evinde', haber: 'gazete ilanı okudu', oz: 'otobana çıktı, dört durak ileri gitti', ozNe: 'dört durak ileri götürür',
+    tuzak: 'yol çalışmasına takıldı, Uzun kuyruk durağında mahsur kaldı', cik: 'kuyruktan sıyrıldı, yola çıktı', bekle: 'kuyrukta beklemeyi sürdürdü', ode: 'çekici çağırmak için', actir: 'Çekici çağır', acti: 'çekici çağırdı', ile: 'haritadan yan yolu buldu, kurtuldu', esya: 'yol haritası' },
   kart: [
-    ['Yeni bir kuyruklu yıldıza adın verildi. 130 kredi al', 'al', 130], ['Kahven yerçekimsiz ortamda dağıldı, tavanı sildirdin. 40 kredi öde', 'ode', 40], ['Ay taşı koleksiyonun sergilendi. 90 kredi al', 'al', 90], ['Uzay giysinin fermuarı takıldı. 60 kredi öde', 'ode', 60],
-    ['Yetiştirdiğin domates istasyonun en iyisi seçildi. 190 kredi al', 'al', 190], ['Robotun kendine şapka sipariş etmiş. 50 kredi öde', 'ode', 50], ['Mürettebata saç kestin, herkes sana 30 kredi verdi', 'herkesten', 30], ['Doğum gününde herkese tüpte pasta dağıttın. Oyunculara 20’şer kredi öde', 'herkese', 20],
-    ['Yeni görev başlıyor. Fırlatma rampasına git', 'basa'], ['Haritayı ters tuttun. Üç durak geri dön', 'geri', 3], ['Otomatik pilot seni en yakın ulaşım hattına götürüyor', 'ulasim'], ['Halka Tiyatrosu’nda oyunun ilk gecesi. Oraya git', 'git', 'Halka Tiyatrosu'], ['Kızıl Kanyon’da ayak izleri bulundu. Oraya git', 'git', 'Kızıl Kanyon'], ['Radar taş gösteriyor', 'tuzak'],
-    ['Yapılarının hava süzgeçleri değişti. Her basamak için 35 kredi öde', 'yapi', 35], ['Yılın kâşifi seçildin. Her tapun için 15 kredi al', 'tapu', 15], ['Kayıp uyduyu yörüngesine oturttun. 90 kredi al', 'al', 90], ['Işık hızı sınırını aştın. 80 kredi öde', 'ode', 80],
-    ['Hurdalıkta çalışan bir yedek motor buldun. Mahsur kalınca kullanmak için sakla', 'esya'], ['Mühendis arkadaşın yedek motorunu verdi. Mahsur kalınca kullanmak için sakla', 'esya'],
+    ['Guguklu saatin sergide ödül aldı. 120 {p} al', 'al', 120], ['Şişeleri yanlış kutuya attın. 30 {p} öde', 'ode', 30], ['Fırında üç yüz çeşit ekmeği saydın. 70 {p} al', 'al', 70], ['Bileti makineye bastırmayı unuttun. 60 {p} öde', 'ode', 60],
+    ['Garajındaki eski arabaya koleksiyoncu talip oldu. 190 {p} al', 'al', 190], ['Pazar günü çim biçtin, komşular şikâyet etti. 50 {p} öde', 'ode', 50], ['Orman korosunu yönettin, oyuncular 30’ar {p} verdi', 'herkesten', 30], ['Herkese kestaneli pasta ısmarladın. Oyunculara 20’şer {p} öde', 'herkese', 20],
+    ['Tren tam vaktinde kalkıyor. Merkez garına git', 'basa'], ['Yanlış çıkıştan saptın. İki durak geri dön', 'geri', 2], ['Yolcu danışma seni en yakın ulaşım hattına yolluyor', 'ulasim'], ['Bremen’de sokak çalgıcıları buluşuyor. Oraya git', 'git', 'Bremen'], ['Köln’de karnaval başladı. Oraya git', 'git', 'Köln'], ['Turuncu huniler göründü', 'tuzak'],
+    ['Yapılarının ahşap kirişleri yenilendi. Her basamak için 30 {p} öde', 'yapi', 30], ['Güneş panellerin ödül getirdi. Her tapun için 15 {p} al', 'tapu', 15], ['Bisiklet yarışını bitiren en yaşlı köpeğin sahibisin. 80 {p} al', 'al', 80], ['Depozitolu bardağı kırdın. 40 {p} öde', 'ode', 40],
+    ['Benzinlikte ayrıntılı bir yol haritası buldun. Mahsur kalınca kullanmak için sakla', 'esya'], ['Emekli şoför sana yol haritasını verdi. Mahsur kalınca kullanmak için sakla', 'esya'],
   ],
 });
 
-const perili = kur({
-  id: 'perili', ad: 'Perili kasaba', oran: 0.12, para: para('altın', 'altına', 'altınla', 'altını', 'altının'), ozel: 'kazan',
-  rota: ['Eski mahalle', 'Bostan yolu', 'Orman kıyısı', 'Göl kıyısı', 'Kasaba meydanı', 'Tepe evleri', 'Şato yolu'], yapi: ['boş arsa', 'kulübe', 'köşk', 'kule', 'şato'],
-  durak: [
-    X('bas', 'Kasaba kapısı'), S('Gıcırtılı Kapı', 0, 80), X('kart', 'Fısıltı'), S('Sisli Sokak', 0, 90), S('Kör Lamba', 0, 110), U('Hayalet tramvay'), X('ozel', 'Cadı kazanı'), S('Karga Meşesi', 1, 130), S('Korkuluk Tarlası', 1, 130), S('Balkabağı Bostanı', 1, 150),
-    X('gise', 'Bekçi kulübesi', { f: 100 }), S('Mantar Çemberi', 2, 170), S('Baykuş Kütüğü', 2, 180), S('Fısıltılı Koru', 2, 200), I('Mum atölyesi'), X('gecit', 'Kilitli mahzen'), U('Sisli sandal'), S('Batık Çan', 3, 220), S('Ayna Gölü', 3, 240), X('kart', 'Fısıltı'),
-    X('cay', 'Hayaletler kahvesi'), S('Boş Tiyatro', 4, 260), S('Durmuş Saat', 4, 270), S('Kuklacı Dükkânı', 4, 290), U('Atsız araba'), X('kart', 'Fısıltı'), S('Yarasalı Çatı', 5, 310), S('Rüzgârlı Köşk', 5, 320), I('İksir dükkânı'), S('Kırk Odalı Ev', 5, 350),
-    X('firtina', 'Gizli kapak'), U('Uçan süpürge'), S('Taş Köprü', 6, 380), X('kart', 'Fısıltı'), S('Örümcekli Kule', 6, 400), S('Ay Işığı Şatosu', 6, 450),
-  ],
-  soz: { basDan: 'Kasaba kapısından', bas: 'Kasaba kapısında durdu', basCift: 'Kasaba kapısında durup', gise: 'Bekçi kulübesinde', gecit: 'Kilitli mahzen önünden parmak ucunda geçti', cay: 'Hayaletler kahvesinde dinlendi', kumbara: 'Hayaletler kahvesinde', haber: 'bir fısıltı duydu',
-    tuzak: 'gizli kapaktan düştü, Kilitli mahzen durağında mahsur kaldı', cik: 'kapıyı omuzladı, dışarı çıktı', bekle: 'mahzende beklemeyi sürdürdü', ode: 'bekçiyi çağırmak için', actir: 'Bekçiyi çağır', acti: 'bekçiyi çağırdı', ile: 'paslı anahtarla kapıyı açtı, kurtuldu', esya: 'paslı anahtar' },
+const japonya = ulke({
+  id: 'japonya', ad: 'Japonya', oran: 0.1, para: para('yen', 'yene', 'yenle', 'yeni', 'yenin'), ozel: 'senlik', yapi: ['boş arsa', 'çay evi', 'dükkân', 'han', 'pagoda'],
+  duzen: 'BssussisksGsssusskCossusgksisFssusks',
+  sehir: { 'Kuzey adası': ['Abaşiri', 'Hakodate', 'Sapporo'], Kuzeydoğu: ['Aomori', 'Akita', 'Sendai'], 'Güney adaları': ['Naha', 'Kagoşima', 'Nagazaki'], 'Batı kıyısı': ['Matsue', 'Okayama', 'Hiroşima'], 'Dağ yolu': ['Takayama', 'Nagano'], 'Eski başkentler': ['Kanazava', 'Nara', 'Kyoto'], 'Büyük şehirler': ['Yokohama', 'Osaka', 'Tokyo'] },
+  ulasim: ['Dağ treni', 'Ada feribotu', 'Şehir metrosu', 'Hızlı tren'], isletme: ['Pirinç değirmeni', 'Kâğıt atölyesi'],
+  yer: { B: 'Kırmızı kapı', k: 'Talih kâğıdı', G: 'Dağ tapınağı', C: 'Kaplıca', F: 'Tayfun', g: 'Köprü gişesi', o: 'Kiraz çiçeği şenliği' },
+  soz: { basDan: 'Kırmızı kapıdan', bas: 'Kırmızı kapıda durdu', basCift: 'Kırmızı kapıda durup', gise: 'Köprü gişesinde', gecit: 'Dağ tapınağı bahçesinde yürüdü', cay: 'Kaplıcada dinlendi', kumbara: 'Kaplıcada', haber: 'talih kâğıdı çekti', oz: 'Kiraz çiçeği şenliğinde fener astı, her oyuncudan', ozNe: 'her oyuncudan 25 yen aldırır',
+    tuzak: 'tayfuna yakalandı, Dağ tapınağı durağında mahsur kaldı', cik: 'yağmurun dindiğini gördü, yola çıktı', bekle: 'tapınakta yağmurun dinmesini bekledi', ode: 'dağ aracını çağırmak için', actir: 'Dağ aracı çağır', acti: 'dağ aracı çağırdı', ile: 'sağlam şemsiyesini açtı, kurtuldu', esya: 'sağlam şemsiye' },
   kart: [
-    ['Tavan arasında unutulmuş bir kumbara buldun. 120 altın al', 'al', 120], ['Hayalet çarşafını yıkattı, hesabı sana yazdı. 50 altın öde', 'ode', 50], ['En ürkütücü balkabağı senin oldu. 90 altın al', 'al', 90], ['Kara kedi yününü çözdü. 30 altın öde', 'ode', 30],
-    ['Kırk yıldır duran saati çalıştırdın. 170 altın al', 'al', 170], ['Süpürgen havada bozuldu. 70 altın öde', 'ode', 70], ['Hayalet hikâyen herkesi titretti, dinleyenler 30 altın verdi', 'herkesten', 30], ['Kapını çalan herkese şeker dağıttın. Oyunculara 20’şer altın öde', 'herkese', 20],
-    ['Gün doğuyor. Kasaba kapısına git', 'basa'], ['Arkandan bir öksürük geldi. Üç durak geri kaç', 'geri', 3], ['Fener kendiliğinden yandı, seni en yakın ulaşım hattına götürüyor', 'ulasim'], ['Boş Tiyatro’da perde açılıyor. Oraya git', 'git', 'Boş Tiyatro'], ['Batık Çan gece yarısı çalacak. Oraya git', 'git', 'Batık Çan'], ['Ayağının altındaki tahta oynadı', 'tuzak'],
-    ['Yapılarının bütün örümcek ağları alındı. Her basamak için 30 altın öde', 'yapi', 30], ['Kasaba seni en cesur komşu seçti. Her tapun için 15 altın al', 'tapu', 15], ['İskeletin kayıp düğmesini buldun. 80 altın al', 'al', 80], ['Aynadaki yansıman borç almış. 60 altın öde', 'ode', 60],
-    ['Saksının altında paslı bir anahtar buldun. Mahsur kalınca kullanmak için sakla', 'esya'], ['Karga ayağının dibine paslı bir anahtar bıraktı. Mahsur kalınca kullanmak için sakla', 'esya'],
+    ['Kâğıttan katladığın turna sergiye alındı. 120 {p} al', 'al', 120], ['Trende uyuyup son durağa gittin. 40 {p} öde', 'ode', 40], ['Şiir akşamında alkış aldın. 60 {p} al', 'al', 60], ['Geyikler haritanı yedi, yenisini aldın. 30 {p} öde', 'ode', 30],
+    ['Yetiştirdiğin minik çam ağacı birinci seçildi. 180 {p} al', 'al', 180], ['İçecek makinesinden on kutu birden düştü. 60 {p} öde', 'ode', 60], ['Davul gösterine gelen herkes 30 {p} verdi', 'herkesten', 30], ['Yolculuktan herkese armağan getirdin. Oyunculara 20’şer {p} öde', 'herkese', 20],
+    ['Yeni yıl geldi. Kırmızı kapıya git', 'basa'], ['Terliklerini handa unuttun. Üç durak geri dön', 'geri', 3], ['İstasyon görevlisi seni en yakın ulaşım hattına götürüyor', 'ulasim'], ['Kyoto’da çay töreni seni bekliyor. Oraya git', 'git', 'Kyoto'], ['Sapporo’da kardan heykeller yapılıyor. Oraya git', 'git', 'Sapporo'], ['Bulutlar hızla dönüyor', 'tuzak'],
+    ['Yapılarının kâğıt kapıları yenilendi. Her basamak için 30 {p} öde', 'yapi', 30], ['Mahallenin en temiz sokağı seninki. Her tapun için 15 {p} al', 'tapu', 15], ['Kayıp cüzdanı görevliye teslim ettin. 90 {p} al', 'al', 90], ['Makarnayı höpürdetirken komşunun kravatına sıçrattın. 50 {p} öde', 'ode', 50],
+    ['Usta sana sağlam bir şemsiye yaptı. Mahsur kalınca kullanmak için sakla', 'esya'], ['Kayıp eşya bürosu sağlam şemsiyeni buldu. Mahsur kalınca kullanmak için sakla', 'esya'],
   ],
 });
-export const TAHTALAR = { anadolu, ipek, deniz, uzay, perili };
+
+const misir = ulke({
+  id: 'misir', ad: 'Mısır', para: para('lira', 'liraya', 'lirayla', 'lirayı', 'liran'), ozel: 'pazar', gise: 130, yapi: ['boş arsa', 'çadır', 'dükkân', 'han', 'saray'],
+  duzen: 'BsksusosisssGsksusssCsssiuksFsksguss',
+  sehir: { 'Batı çölü': ['Bahariye', 'Siva'], 'Nil deltası': ['Tanta', 'Mansura', 'Reşid'], 'Orta Nil': ['Minya', 'Asyut', 'Sohag'], 'Kanal boyu': ['Süveyş', 'İsmailiye', 'Port Said'], Kızıldeniz: ['Safaga', 'Hurgada', 'Dahab'], 'Eski kentler': ['Edfu', 'Asvan', 'Luksor'], 'Büyük şehirler': ['Gize', 'İskenderiye', 'Kahire'] },
+  ulasim: ['Deve kervanı', 'Çöl treni', 'Yelkenli kayık', 'Nil gemisi'], isletme: ['Hurma bahçesi', 'Papirüs atölyesi'],
+  yer: { B: 'Nil iskelesi', k: 'Papirüs', G: 'Issız vaha', C: 'Nane çayı bahçesi', F: 'Kum fırtınası', g: 'Kanal geçişi', o: 'Kapalı çarşı' },
+  soz: { basDan: 'Nil iskelesinden', bas: 'Nil iskelesinde durdu', basCift: 'Nil iskelesinde durup', gise: 'Kanal geçişinde', gecit: 'Issız vaha kıyısında su içti', cay: 'Nane çayı bahçesinde dinlendi', kumbara: 'Nane çayı bahçesinde', haber: 'papirüs açtı', oz: 'Kapalı çarşıda', ozNe: 'zarın on katı para kazandırır',
+    tuzak: 'kum fırtınasına yakalandı, Issız vaha durağında mahsur kaldı', cik: 'kumdan sıyrıldı, yola çıktı', bekle: 'fırtınanın dinmesini bekledi', ode: 'kılavuz tutmak için', actir: 'Kılavuz tut', acti: 'kılavuz tuttu', ile: 'pusulayla yolunu buldu, kurtuldu', esya: 'pusula' },
+  kart: [
+    ['Kazıda bulduğun çömlek müzeye konuldu. 120 {p} al', 'al', 120], ['Deven inatlaştı, bir çuval hurma aldın. 40 {p} öde', 'ode', 40], ['Nil kıyısında balık tutma yarışını kazandın. 70 {p} al', 'al', 70], ['Pazarlıkta yenildin. 60 {p} öde', 'ode', 60],
+    ['Eski yazıyı çözdün, bilginler seni ödüllendirdi. 180 {p} al', 'al', 180], ['Şapkan piramidin tepesine uçtu. 30 {p} öde', 'ode', 30], ['Ud dinletine gelen herkes 30 {p} verdi', 'herkesten', 30], ['Herkese nane çayı ısmarladın. Oyunculara 20’şer {p} öde', 'herkese', 20],
+    ['Gemi kalkıyor. Nil iskelesine git', 'basa'], ['Kum tepelerini karıştırdın. Üç durak geri dön', 'geri', 3], ['Çöl kılavuzu seni en yakın ulaşım hattına bırakıyor', 'ulasim'], ['Luksor’da balon turu var. Oraya git', 'git', 'Luksor'], ['Reşid’de eski bir taş bulundu. Oraya git', 'git', 'Reşid'], ['Ufuk sarardı', 'tuzak'],
+    ['Yapılarının önündeki kum temizlendi. Her basamak için 30 {p} öde', 'yapi', 30], ['Gölgeliklerin yolcuları sevindirdi. Her tapun için 15 {p} al', 'tapu', 15], ['Müzenin kedisini buldun. 80 {p} al', 'al', 80], ['Kayığın yelkeni yırtıldı. 70 {p} öde', 'ode', 70],
+    ['Kumda bir pusula buldun. Mahsur kalınca kullanmak için sakla', 'esya'], ['Kaptan sana pusulasını verdi. Mahsur kalınca kullanmak için sakla', 'esya'],
+  ],
+});
+
+const amerika = ulke({
+  id: 'amerika', ad: 'Amerika', para: para('dolar', 'dolara', 'dolarla', 'doları', 'doların'), ozel: 'yaris', yapi: ['boş arsa', 'karavan', 'motel', 'çiftlik', 'gökdelen'],
+  duzen: 'BssusksssGkssiusossCsksussgsksFiusss',
+  sehir: { 'Güneybatı çölü': ['Tucson', 'Santa Fe', 'Phoenix'], 'Büyük ovalar': ['Omaha', 'Tulsa', 'Denver'], 'Nehir boyu': ['Memphis', 'Nashville', 'New Orleans'], 'Göller kıyısı': ['Cleveland', 'Detroit', 'Chicago'], Kuzeybatı: ['Boise', 'Portland', 'Seattle'], 'Batı kıyısı': ['San Diego', 'San Francisco', 'Los Angeles'], 'Doğu kıyısı': ['Boston', 'New York'] },
+  ulasim: ['Uzun yol otobüsü', 'Nehir vapuru', 'Kıta treni', 'İç hat uçağı'], isletme: ['Mısır silosu', 'Petrol kuyusu'],
+  yer: { B: 'Kasaba benzinliği', k: 'Radyo anonsu', G: 'Yeraltı sığınağı', C: 'Yol lokantası', F: 'Hortum', g: 'Köprü geçişi', o: 'Rodeo' },
+  soz: { basDan: 'Kasaba benzinliğinden', bas: 'Kasaba benzinliğinde durdu', basCift: 'Kasaba benzinliğinde durup', gise: 'Köprü geçişinde', gecit: 'Yeraltı sığınağı kapısında mola verdi', cay: 'Yol lokantasında dinlendi', kumbara: 'Yol lokantasında', haber: 'radyo anonsu dinledi', oz: 'Rodeoda', ozNe: 'zar yedi ya da üstüyse 120 kazandırır, değilse 40 ödetir',
+    tuzak: 'hortumdan kaçtı, Yeraltı sığınağı durağında mahsur kaldı', cik: 'kapağı açtı, yola çıktı', bekle: 'sığınakta beklemeyi sürdürdü', ode: 'kurtarma kamyoneti çağırmak için', actir: 'Kamyonet çağır', acti: 'kamyonet çağırdı', ile: 'pilli radyodan havanın açıldığını duydu, kurtuldu', esya: 'pilli radyo' },
+  kart: [
+    ['Dev balkabağın fuarda rekor kırdı. 130 {p} al', 'al', 130], ['Karavanının lastiği patladı. 50 {p} öde', 'ode', 50], ['Garaj satışında eski plaklarını sattın. 70 {p} al', 'al', 70], ['Rakun buzdolabını boşalttı. 40 {p} öde', 'ode', 40],
+    ['Çizgi romanın yayımlandı. 180 {p} al', 'al', 180], ['Kasabada hız sınırını aştın. 80 {p} öde', 'ode', 80], ['Bandoda trompet çaldın, oyuncular 30’ar {p} verdi', 'herkesten', 30], ['Herkese elmalı turta ısmarladın. Oyunculara 20’şer {p} öde', 'herkese', 20],
+    ['Depoyu doldurma zamanı. Kasaba benzinliğine git', 'basa'], ['Çıkışı kaçırdın. İki durak geri dön', 'geri', 2], ['Kamyoncu seni en yakın ulaşım hattına bırakıyor', 'ulasim'], ['New Orleans’ta sokak şenliği var. Oraya git', 'git', 'New Orleans'], ['Seattle’da yağmurda koşu düzenleniyor. Oraya git', 'git', 'Seattle'], ['Gökyüzü yeşile döndü', 'tuzak'],
+    ['Yapılarının tabela ışıkları değişti. Her basamak için 30 {p} öde', 'yapi', 30], ['Yol boyunun en güler yüzlü ev sahibi seçildin. Her tapun için 15 {p} al', 'tapu', 15], ['Kaçan buzağıyı yakaladın. 80 {p} al', 'al', 80], ['Mısır tarlasındaki labirentte kayboldun. 30 {p} öde', 'ode', 30],
+    ['Çekmecede çalışan bir pilli radyo buldun. Mahsur kalınca kullanmak için sakla', 'esya'], ['Şerif sana pilli radyosunu bıraktı. Mahsur kalınca kullanmak için sakla', 'esya'],
+  ],
+});
+export const TAHTALAR = { anadolu, italya, ingiltere, almanya, japonya, misir, amerika };

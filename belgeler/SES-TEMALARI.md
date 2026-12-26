@@ -30,8 +30,10 @@ Murat'ın isteği (26 Aralık): her olay ve her oyun, oynanışına ve havasına
 | Yarışma stüdyosu | Bilgi Yarışması | bekleyen seyirci | zil |
 | Sınıf | Kelime Avı | kalem sesleri | cetvel |
 | Tren garı | Emlak Turu | geniş salon, uzak ayak sesleri | kondüktör düdüğü |
-| Çöl kervanı | Emlak Turu, İpek Yolu tahtası | vahada gece rüzgârı | deve çanı |
-| Deniz dibi | Emlak Turu, Derin deniz tahtası | su altı uğultusu | dalgıç çanı |
-| Uzay istasyonu | Emlak Turu, Uzay tahtası | havalandırma ve makine | telsiz düğmesi |
-| Perili kasaba | Emlak Turu, Perili kasaba tahtası | gece rüzgârı, uzak baykuş | baykuş |
+| İtalya | Emlak Turu, İtalya tahtası | kanal suyu, uzak sesler | küçük kilise çanı |
+| İngiltere | Emlak Turu, İngiltere tahtası | sokakta yağmur | saat kulesi |
+| Almanya | Emlak Turu, Almanya tahtası | akşam meydanı | guguklu saat |
+| Japonya | Emlak Turu, Japonya tahtası | bahçede dere, bambu | taşa vuran bambu |
+| Mısır | Emlak Turu, Mısır tahtası | Nil kıyısı | deve çanı |
+| Amerika | Emlak Turu, Amerika tahtası | gece çayırı, cırcır böceği | uzak yük treni |
 | Bahçe | Hafıza | fıskiye, kuşlar | kadeh |

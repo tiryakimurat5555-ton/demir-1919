@@ -109,8 +109,9 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - 14.0 (26 Aralık, Murat: "Monopoli oyununu tüm detaylarıyla tüm kurallarıyla oyuna ekle ve diğerlerinde olduğu gibi stable audiodan sesleri üret"): Emlak Turu (src/oyunlar/emlak.js). Türün özgün oyunu: kendi tahtası (36 durak, 7 rota),
   fiyatları, kartları, yapı basamakları, kar kuralı ve kıvrımlı tren yolu çizimi. Marka adı, tahta düzeni, kart metni ve çizimi KULLANILMAZ. Tapu, kira, artırma, ipotek, çok parçalı takas, karşı teklif, iflas, 8 ayar. Mekân: tren garı.
   Bot takası `hazirTakas` ile tek adımda sunar, insan `takas` aşamasında adım adım kurar. testler/emlak.test.js.
-- 15.0 (26 Aralık, Murat: "Oyun seçeneklerine farklı tahtalar da ekle. Eklediğin tahtaların da kendine özgü sesleri olsun"): Emlak Turu'na `tahta` ayarı: Anadolu treni, İpek Yolu, Derin deniz, Uzay, Perili kasaba (src/oyunlar/tahtalar.js).
-  Her tahta 36 durak (eski sürümler de çizer), kendi parası, sözleri, 20 kartı (son ikisi saklanan eşya), yapıları, kira oranı ve özel durağı. Çizimi bolgeler.js EMLAK, sesi tema.js `emlak:tahta` (sesAnahtari). Tahtası yazılı olmayan eski oyun Anadolu sayılır.
+- 15.0 (26 Aralık, Murat: "Oyun seçeneklerine farklı tahtalar da ekle. Eklediğin tahtaların da kendine özgü sesleri olsun", sonra: "Bahsettiğim farklı tahtalar bunlar değildi. Farklı ülkeler"): Emlak Turu'na `tahta` ayarı:
+  Türkiye (id anadolu), İtalya, İngiltere, Almanya, Japonya, Mısır, Amerika (src/oyunlar/tahtalar.js). Hayalî tahtalar (İpek Yolu, deniz, uzay, perili) yalnız e49224c'de, yayınlanmadı. Yeni ülke: tahtalar.js'e `ulke({...})`, bolgeler.js EMLAK'a çizim,
+  tema.js'e mekân ve `emlak:id`. Her tahta 36 durak (eski sürümler de çizer), kendi parası, sözleri, 20 kartı (son ikisi saklanan eşya), yapıları, özel durağı. Tahtası yazılı olmayan eski oyun Türkiye sayılır.
 
 ## Sunucu
 - Galaktik'in Cloudflare hesabında ayrı Worker `masabasi`, ayrı Durable Object. Adresler src/sunucu/ayar.js (önce alan adı, sonra workers.dev yedeği); Murat yeni alan adı alınca başa eklenir.

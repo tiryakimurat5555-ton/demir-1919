@@ -18,7 +18,9 @@ ortstudyo 1
 ortsinif 2
 ortbahce 2
 ortgar 1
-ortcol 2
-ortsualti 1
-ortistasyon 1
-ortperili 2
+ortvenedik 2
+ortyagmur 1
+ortalman 1
+ortzen 2
+ortnil 1
+ortcayir 2

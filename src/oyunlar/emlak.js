@@ -77,11 +77,14 @@ function var_(b, k) {
 // Tahtanın kendine özgü durağı
 function ozel(b, k, x, p) {
   const d = b.d, i = d.yer[k], son = (h) => { d.yer[k] = h; return var_(b, k); };
+  const z = T(d).soz.oz;
   switch (T(d).ozel) {
-    case 'pazar': { const z = [b.tam(6) + 1, b.tam(6) + 1], t = (z[0] + z[1]) * 10; b.yap(k, `Pazar yerinde ${z[0]} ${z[1]} attı, mallarını ${t} ${p.e} sattı`, 'karistir'); para(b, k, t); return false; }
-    case 'akinti': b.yap(k, 'akıntıya kapıldı, dört durak ileri sürüklendi', 'karistir'); return son((i + 4) % N);
-    case 'gecis': { const h = D(d).findIndex((y, j) => y.tur === 'ozel' && j !== i); b.yap(k, 'solucan deliğinden geçti, öteki ucundan çıktı', 'karistir'); d.yer[k] = h; return false; }
-    default: { const t = [-100, -60, -30, 40, 80, 150][b.tam(6)]; b.yap(k, t > 0 ? `Cadı kazanından ${t} ${p.ad} çıkardı` : `Cadı kazanına ${-t} ${p.ad} düşürdü`, 'karistir'); if (t > 0) para(b, k, t); else ode(b, k, -t); return false; }
+    case 'pazar': { const q = [b.tam(6) + 1, b.tam(6) + 1], t = (q[0] + q[1]) * 10; b.yap(k, `${z} ${q[0]} ${q[1]} attı, ${t} ${p.ad} kazandı`, 'karistir'); para(b, k, t); return false; }
+    case 'yaris': { const q = [b.tam(6) + 1, b.tam(6) + 1], iyi = q[0] + q[1] >= 7; b.yap(k, `${z} ${q[0]} ${q[1]} attı, ${iyi ? `120 ${p.ad} kazandı` : `40 ${p.ad} ödedi`}`, 'karistir'); if (iyi) para(b, k, 120); else ode(b, k, 40); return false; }
+    case 'senlik': b.yap(k, `${z} 25 ${p.ad} aldı`, 'karistir'); digerleri(d, k).forEach((y) => ode(b, y, 25, k)); return false;
+    case 'akinti': b.yap(k, z, 'karistir'); return son((i + 4) % N);
+    case 'gecis': b.yap(k, z, 'karistir'); d.yer[k] = D(d).findIndex((y, j) => y.tur === 'ozel' && j !== i); return false;
+    default: { const t = [-100, -60, -30, 40, 80, 150][b.tam(6)]; b.yap(k, t > 0 ? `${z[0]}, ${t} ${p.ad} ${z[1]}` : `${z[2]} ${-t} ${p.ad} ${z[3]}`, 'karistir'); if (t > 0) para(b, k, t); else ode(b, k, -t); return false; }
   }
 }
 const bitir = (b) => { const d = b.d; d.asama = 'at'; d.art = d.takas = null; b.bitir(d.pul.map((_, i) => servet(d, i)), { birim: T(d).para.ad, guc: d.pul.map((_, i) => (d.batti[i] ? d.cikis.indexOf(i) - b.n : servet(d, i))) }); };
@@ -137,7 +140,7 @@ export default {
   id: 'emlak', ad: 'Emlak Turu', tur: 'zar', ipucuYok: true, enAz: 2, enCok: 6, kisi: 4, sure: '45 dakika',
   ozet: 'Tapu al, rotanı tamamla, konaklama yeri kur, kira topla.',
   kurallar: [
-    'Herkes aynı parayla başlar. İki zar atıp otuz altı duraklı yolda ilerlersin. Başlangıç durağına her gelişinde ya da oradan geçişinde 200 yol parası alırsın. Durakların, paranın, yapıların ve kartların adı seçilen tahtaya göre değişir; aşağıda Anadolu treni tahtasındaki adlar yazılıdır.',
+    'Herkes aynı parayla başlar. İki zar atıp otuz altı duraklı yolda ilerlersin. Başlangıç durağına her gelişinde ya da oradan geçişinde 200 yol parası alırsın. Durakların, paranın, yapıların ve kartların adı seçilen tahtaya göre değişir; aşağıda Türkiye tahtasındaki adlar yazılıdır.',
     'Çift atan durağının işini bitirince bir daha atar. Üst üste üçüncü çifti atan ilerlemez, karda mahsur kalır.',
     'Sahipsiz bir şehre, ulaşım hattına ya da işletmeye gelince fiyatını ödeyip tapusunu alabilirsin. Almazsan açık artırmaya çıkar; sen de katılabilirsin. En çok veren alır, kimse vermezse sahipsiz kalır.',
     'Başkasının yerine gelince kira ödersin. Yedi rota ve her rotada iki ya da üç şehir vardır. Rotanın bütün şehirleri aynı kişideyse boş arsaların kirası iki katına çıkar.',
@@ -151,13 +154,9 @@ export default {
     'Son kalan kazanır. Tur sınırı dolunca serveti en yüksek olan kazanır; sınırsız oyunda bu 200. turdan sonra olur. Servet; para, tapuların fiyatı (ipotekliyse yarısı) ve yapıların kuruluş bedelidir.',
   ],
   cesitler: [
-    ['Tahta: Anadolu treni', 'Trenle Türkiye turu. Para lira, yapılar kamp, pansiyon, konak, saray.'],
-    ['Tahta: İpek Yolu', 'Sultanhanı’ndan Çangan’a kervan yolu. Para akçe, yapılar çadır, dükkân, han, kervansaray. Kum fırtınasında mahsur kalınır, pusula kurtarır. Özel durağı Pazar yeri: iki zar atılır, toplamın on katı kadar akçe kazanılır.'],
-    ['Tahta: Derin deniz', 'Deniz dibindeki kentler. Para inci, yapılar kabin, gözlemevi, kubbe, deniz sarayı. Girdaba kapılan mahsur kalır, yedek tüp kurtarır. Özel durağı Akıntı: dört durak ileri sürükler.'],
-    ['Tahta: Uzay', 'Ay üslerinden uzak yıldızlara. Para kredi, yapılar kapsül, modül, istasyon, koloni. Fiyatlar ve kiralar biraz yüksektir. Göktaşı yağmurunda mahsur kalınır, yedek motor kurtarır. İki Solucan deliği vardır: birine gelen ötekinden çıkar.'],
-    ['Tahta: Perili kasaba', 'Kısa ve sert oyun için: kiralar öteki tahtaların bir buçuk katıdır. Para altın, yapılar kulübe, köşk, kule, şato. Gizli kapaktan düşen mahsur kalır, paslı anahtar kurtarır. Özel durağı Cadı kazanı: şansına göre para verir ya da alır.'],
+    ...Object.values(TAHTALAR).map((t) => { const o = t.durak.find((x) => x.tur === 'ozel'), F = t.durak.find((x) => x.tur === 'firtina').ad; return [`Tahta: ${t.ad}`, `Para ${t.para.ad}. Yapılar ${t.yapi.slice(1).join(', ')}. ${F} durağında mahsur kalınır, ${t.soz.esya} kurtarır.` + (o ? ` Özel durak ${o.ad}: ${t.soz.ozNe}.` : '') + (t.oran > 0.08 ? ' Kiralar biraz yüksektir.' : '')]; }),
     ['Hazır tapular', 'Oyun başında herkese karışık iki ya da üç tapu bedava dağıtılır. Rotalar daha çabuk tamamlanır.'],
-    ['Kumbara', 'Gişede, haberlerde ve kurtarmada kasaya ödenen paralar kumbarada birikir. Dinlenme durağında (Anadolu’da Çay bahçesi) duran hepsini alır.'],
+    ['Kumbara', 'Gişede, haberlerde ve kurtarmada kasaya ödenen paralar kumbarada birikir. Dinlenme durağında (Türkiye’de Çay bahçesi) duran hepsini alır.'],
     ['İlk tur gezinti', 'Başlangıçtan bir kez geçmeyen oyuncu tapu alamaz.'],
     ['Artırmasız', 'Alınmayan yer satılmadan kalır.'],
   ],
@@ -324,7 +323,7 @@ export default {
       bol.push({ ad: 'Tahta', tur: 'emlak', tema: d.tahta || 'anadolu', masa: true, zar: d.zar, yazi: d.sira >= 0 ? D(d)[d.yer[d.sira]].ad : '', kareler: D(d).map((x, y) => ({ g: x.g ?? -1, tur: x.tur, s: d.sahip[y], ev: d.yapi[y], ip: d.ipotek[y] })), yerler: d.yer.map((y, x) => (d.batti[x] ? -1 : y)), ben: k });
       const borc = d.asama === 'borc' && benim;
       bol.push({ ad: `Tapuların, ${tapular(d, k).length}`, no: borc ? 'borc' : 'benim', tur: 'liste', tema: d.tahta, kapali: !borc, bos: 'Henüz tapun yok', ogeler: sirala(tapular(d, k)).map((y) => { const s = l.filter((h) => h.i === y && isim[h.k]).map((h) => ({ e: buyuk(isim[h.k](h)), h })); return satir(y, { deger: tapuSoz(y), secenek: s.length ? s : undefined, soru: `${D(d)[y].ad}. ${tapuKart(d, y)}` }); }) });
-      bol.push({ ad: 'Bütün duraklar', no: 'yol', tur: 'liste', tema: d.tahta, kapali: true, ogeler: D(d).map((x, y) => ({ id: y, e: `${y + 1}. ${x.ad}`, grup: x.g, deger: [satilik(d, y) ? (d.sahip[y] < 0 ? `satılık ${x.f} ${pa}. ${tapuKart(d, y)}` : tapuSoz(y)) : { bas: `200 ${pa} yol parası`, gecit: 'mola, mahsur kalanların yeri', cay: b.ayar.cay === 'kumbara' ? `kumbarada ${d.kumbara} ${pa}` : 'mola', firtina: 'mahsur bırakır', gise: `${x.f} ${pa} ödenir`, kart: 'kart okunur', bos: 'mola', ozel: { pazar: 'zarın on katı para kazandırır', akinti: 'dört durak ileri götürür', gecis: 'öteki solucan deliğine götürür', kazan: 'para verir ya da alır' }[T(d).ozel] }[x.tur], d.sahip[y] >= 0 ? (d.sahip[y] === k ? 'senin' : `sahibi ${b.ad(d.sahip[y])}`) : '', d.yer.map((q, o) => (q === y && !d.batti[o] ? (o === k ? 'sen buradasın' : `${b.ad(o)} burada`) : '')).filter(Boolean).join(', ')].filter(Boolean).join(', ') })) });
+      bol.push({ ad: 'Bütün duraklar', no: 'yol', tur: 'liste', tema: d.tahta, kapali: true, ogeler: D(d).map((x, y) => ({ id: y, e: `${y + 1}. ${x.ad}`, grup: x.g, deger: [satilik(d, y) ? (d.sahip[y] < 0 ? `satılık ${x.f} ${pa}. ${tapuKart(d, y)}` : tapuSoz(y)) : { bas: `200 ${pa} yol parası`, gecit: 'mola, mahsur kalanların yeri', cay: b.ayar.cay === 'kumbara' ? `kumbarada ${d.kumbara} ${pa}` : 'mola', firtina: 'mahsur bırakır', gise: `${x.f} ${pa} ödenir`, kart: 'kart okunur', bos: 'mola', ozel: Z.ozNe }[x.tur], d.sahip[y] >= 0 ? (d.sahip[y] === k ? 'senin' : `sahibi ${b.ad(d.sahip[y])}`) : '', d.yer.map((q, o) => (q === y && !d.batti[o] ? (o === k ? 'sen buradasın' : `${b.ad(o)} burada`) : '')).filter(Boolean).join(', ')].filter(Boolean).join(', ') })) });
     }
     return {
       durum, kisa: d.batti[k] ? '' : kisa, eylemler: ey, bolgeler: bol,
