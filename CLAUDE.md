@@ -119,6 +119,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   Benim yorumlarım: tur sonunda bir kart çekilir; herkesin destesi ayrı; etkiler sahibinin tur sonunda azalır; olay ve zarlar "Devam"a basmadan işler; Kumarbaz'a 6 gelince sorulmaz; hedefsiz kart tek dokunuşla oynanır.
   35 saniye yerine masanın "Sıra süresi". Yeni genel yollar: görünümde `okumalar` (durum satırının rotoru), `sahne` (oyun:sahne ses teması), ayarda `grup` (ayrı sayfa), oyunda `surum` (eski uygulamaya masası yollanmaz; istemci `masalar`a surum yollar).
   testler/sonviraj.test.js. Denge: Hurdacı ve Kumarbaz öbürlerinden sık kazanıyor (şartnamenin kendisi böyle, Murat'a söylendi).
+- 17.1 (26 Aralık, Murat: "uzun listelerde ekranı kaydırınca yukarda sabit durması gereken durum satırı olsun sekmeler olsun onlar da yukarı kayıyor"): `Sabit` ve `Govde` (bilesen.js), bütün ekranlar ve paneller. Yeni ekranda üstte kalması gerekeni `ust` ile ver.
 
 ## Sunucu
 - Galaktik'in Cloudflare hesabında ayrı Worker `masabasi`, ayrı Durable Object. Adresler src/sunucu/ayar.js (önce alan adı, sonra workers.dev yedeği); Murat yeni alan adı alınca başa eklenir.
@@ -129,6 +130,8 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - Mail gönderimi KAPALI. Murat (24 Aralık): galaktikimparatorluk.com üzerinden açılmayacak; bu oyunun kendi alan adı alınınca onun üzerinden açılacak. O zamana kadar "Parolamı unuttum" maili gitmez.
 
 ## Yayın
+- Murat (26 Aralık): "Dakika yemeyen güncellemeleri bana tekrardan sormadan yayınlayabilirsin… düzelttikten sonra tekrar sormana gerek yok". İstediği düzeltme bitip sınanınca main'e sormadan gönderilir (bu depo herkese açık, dakika gitmez).
+  Kapsam yalnız uygulama güncellemesi: sunucu yenilemesi (gizli Deneme deposu, yaklaşık 2 dakika) ve APK derlemesi için yine sorulur.
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,
   EXPO_GO_BAGLANTISI satırı. Anahtar yoksa atlar; o zaman Expo iş akışı yayin.yml (mcp workflow_run).
 - runtimeVersion = sürüm 1.0.0. Aethelis APK'sı main kanalı 0.1.0'da; ona güncelleme gitmez.

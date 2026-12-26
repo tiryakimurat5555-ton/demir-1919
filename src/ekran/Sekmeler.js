@@ -5,7 +5,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Svg from 'react-native-svg';
 import { IKON } from '../arayuz/ikon';
 import { ARA, useTema } from '../arayuz/tema';
-import { GIZLI, Kaydir, Logo, odakla, Sayfa, Yazi, YaziAlani } from '../arayuz/bilesen';
+import { GIZLI, Logo, odakla, Sayfa, Yazi, YaziAlani } from '../arayuz/bilesen';
 import { cal } from '../ses/ses';
 import { MenuDugmesi, UygulamaMenusu } from './Menu';
 import AnaIci from './Ana';
@@ -31,9 +31,7 @@ export default function Sekmeler(p) {
         {k === 'oyun' ? <Logo boy={44} /> : null}
       </View>
       <YaziAlani style={{ flex: 1 }}>
-        <Kaydir ref={kay} contentContainerStyle={{ padding: ARA.l, paddingTop: ARA.m, width: '100%', maxWidth: 620, alignSelf: 'center' }}>
-          <Ic key={k} {...p} alt={yer[k]} setAlt={(a) => setYer({ ...yer, [k]: a })} />
-        </Kaydir>
+        <Ic key={k} {...p} kayRef={kay} alt={yer[k]} setAlt={(a) => { setYer({ ...yer, [k]: a }); kay.current && kay.current.scrollTo({ y: 0, animated: false }); }} />
       </YaziAlani>
       <View style={{ flexDirection: 'row', borderTopWidth: 2, borderTopColor: r.kenar, backgroundColor: r.ortuKoyu, paddingBottom: kenar.bottom }}>
         {SEKME.map(([x, e, ikon]) => { const s = x === k, renk = s ? r.cini : r.soluk; return (
@@ -50,6 +48,6 @@ export default function Sekmeler(p) {
 }
 
 // Masadan Menü ile açılan hâlleri: aynı içerik, geri taşıyla
-const Ayri = (ad, k, Ic) => function AyriSayfa(p) { return <Sayfa ad={ad} geri={p.geri}><Ic {...p} alt={p.yer[k]} setAlt={(a) => p.setYer({ ...p.yer, [k]: a })} /></Sayfa>; };
+const Ayri = (ad, k, Ic) => function AyriSayfa(p) { return <Sayfa ad={ad} geri={p.geri} kay={false}><Ic {...p} alt={p.yer[k]} setAlt={(a) => p.setYer({ ...p.yer, [k]: a })} /></Sayfa>; };
 export const Mesajlar = Ayri('Mesajlar', 'mesaj', MesajIci);
 export const Arkadaslar = Ayri('Arkadaşlar', 'arkadas', ArkadasIci);

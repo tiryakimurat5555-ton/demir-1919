@@ -81,7 +81,7 @@ export const Tas = React.forwardRef(function Tas({ e, etiket, tur = 'koyu', simg
 export const AltSekmeler = ({ l, v, sec }) => {
   const cok = l.length > 2;
   return (
-    <View style={{ flexDirection: 'row', gap: cok ? 6 : ARA.s, marginBottom: ARA.l }}>
+    <View style={{ flexDirection: 'row', gap: cok ? 6 : ARA.s }}>
       {l.map(([k, ad, n]) => { const e = cok ? ad.replace(' ', '\n') + (n ? ` ${n}` : '') : n ? `${ad}, ${n}` : ad; return (
         <Tas key={k} dolgu dar={cok ? 3 : 8} stil={cok ? { flexShrink: 1 } : { flex: 1 }} e={e} etiket={`${k === v ? 'Seçili, ' : ''}${ad}${n ? `, ${n}` : ''}`} secili={k === v} ses="secildi" bas={() => sec(k)}
           yaziP={cok ? { numberOfLines: e.includes('\n') ? 2 : 1, adjustsFontSizeToFit: true, maxFontSizeMultiplier: 1 } : null} yaziStil={cok ? { fontSize: 13, lineHeight: 17 } : null} />); })}
@@ -228,13 +228,21 @@ export function UstSerit({ sol, ad, geri, geriAd = 'Geri', sag, baslikRef, kucuk
   );
 }
 
-// Ekran iskeleti: üst şerit, kayan içerik, alttaki eylemler
-export function Sayfa({ sol, ad, geri, geriAd, sag, alt, children, kay = true, odaksiz }) {
+// Ekranın üstünde sabit duran bölüm: alt sekmeler, durum satırı, yazı kutusu. Liste onun altında kayar. Çok büyük yazıda yarıyı aşarsa kendi içinde kayar
+export const Sabit = ({ children, en, stil }) => {
+  const { r } = useTema();
+  return <View style={{ maxHeight: '58%', flexShrink: 0, borderBottomWidth: 1, borderBottomColor: r.kenar }}><ScrollView keyboardShouldPersistTaps="handled" alwaysBounceVertical={false} overScrollMode="never" showsVerticalScrollIndicator={false} style={{ flexGrow: 0 }} contentContainerStyle={{ paddingHorizontal: ARA.l, paddingBottom: ARA.m, width: '100%', maxWidth: en || 620, alignSelf: 'center', ...stil }}>{children}</ScrollView></View>;
+};
+// Kayan içerik ve üstündeki sabit bölüm (`ust`)
+export const Govde = ({ ust, children, kayRef, stil }) => <>{ust ? <Sabit>{ust}</Sabit> : null}<Kaydir ref={kayRef} style={{ flex: 1 }} contentContainerStyle={{ paddingHorizontal: ARA.l, paddingTop: ust ? ARA.s : 0, paddingBottom: ARA.xl, width: '100%', maxWidth: 620, alignSelf: 'center', ...stil }}>{children}</Kaydir></>;
+
+// Ekran iskeleti: üst şerit, sabit bölüm (`ust`), kayan içerik, alttaki eylemler
+export function Sayfa({ sol, ad, geri, geriAd, sag, alt, ust, children, kay = true, odaksiz }) {
   const { r } = useTema();
   const kenar = useSafeAreaInsets();
   const ref = useRef(null);
   useEffect(() => { if (!odaksiz) odakla(ref); }, []);
-  const ic = kay ? <Kaydir contentContainerStyle={{ paddingHorizontal: ARA.l, paddingBottom: ARA.xl }}>{children}</Kaydir> : children;
+  const ic = kay ? <Govde ust={ust}>{children}</Govde> : children;
   return (
     <View onAccessibilityEscape={klavyeOnce(geri)} style={{ flex: 1, backgroundColor: r.zemin, paddingTop: kenar.top }}>
       <UstSerit sol={sol} ad={ad} geri={geri} geriAd={geriAd} sag={sag} baslikRef={ref} />
@@ -246,6 +254,8 @@ export function Sayfa({ sol, ad, geri, geriAd, sag, alt, children, kay = true, o
   );
 }
 
+// Panelin kapatma düğmesi hep görünür; klavye açıkken yer kalsın diye çekilir (o zaman Klavyeyi kapat vardır)
+const PanelAlti = ({ children }) => { const k = useKume(); return k && k.odak ? null : <View style={{ paddingHorizontal: ARA.l, paddingTop: ARA.s }}>{children}</View>; };
 // Alttan açılan panel: seçenekler, onay, geçmiş
 export function Panel({ acik, ad, kapat, children, metin, kapatAd = 'Vazgeç' }) {
   const { r } = useTema();
@@ -257,12 +267,12 @@ export function Panel({ acik, ad, kapat, children, metin, kapatAd = 'Vazgeç' })
       <YaziAlani cubuk={false} style={{ flex: 1, justifyContent: 'flex-end', backgroundColor: 'rgba(0,0,0,0.6)' }}>
         <Pressable {...GIZLI} onPress={klavyeOnce(kapat)} style={{ flex: 1 }} />
         <View accessibilityViewIsModal onAccessibilityEscape={klavyeOnce(kapat)} style={{ maxHeight: '82%', backgroundColor: r.zemin, borderTopWidth: 4, borderTopColor: r.fildisi, paddingBottom: Math.max(kenar.bottom, ARA.l) }}>
-          <Kaydir contentContainerStyle={{ padding: ARA.l, gap: ARA.s }}>
-            <Yazi ref={ref} boy="orta" agirlik="agir" baslik>{ad}</Yazi>
+          <View style={{ paddingHorizontal: ARA.l, paddingTop: ARA.l, paddingBottom: ARA.s }}><Yazi ref={ref} boy="orta" agirlik="agir" baslik>{ad}</Yazi></View>
+          <Kaydir contentContainerStyle={{ paddingHorizontal: ARA.l, paddingBottom: ARA.s, gap: ARA.s }}>
             {metin ? <Yazi>{metin}</Yazi> : null}
             {children}
-            <Tas e={kapatAd} bas={kapat} />
           </Kaydir>
+          <PanelAlti><Tas e={kapatAd} bas={kapat} /></PanelAlti>
           <KlavyeCubugu />
         </View>
       </YaziAlani>

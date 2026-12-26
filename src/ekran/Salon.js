@@ -3,7 +3,7 @@ import React, { useCallback, useEffect, useState } from 'react';
 import { View } from 'react-native';
 import { KategoriListesi } from './OyunSayfasi';
 import { ARA, useTema } from '../arayuz/tema';
-import { AltSekmeler, Bolum, Girdi, Satir, Sayfa, SecimSatiri, Tas, Yazi } from '../arayuz/bilesen';
+import { AltSekmeler, Bolum, Girdi, Govde, Satir, Sayfa, SecimSatiri, Tas, Yazi } from '../arayuz/bilesen';
 import { KisiSimge, OyunSimge } from '../arayuz/gorsel';
 import { OYUNLAR, oyunBul } from '../oyunlar';
 import { cevrimici, sunucu } from '../sunucu';
@@ -29,7 +29,8 @@ function YaziKutusu({ gonder }) {
 
 // Mesajlar sekmesi: özel mesajlar ve genel sohbet
 export function MesajIci(p) {
-  return <><AltSekmeler l={[['ozel', 'Özel mesajlar', p.say.mesaj], ['genel', 'Genel sohbet']]} v={p.alt} sec={p.setAlt} />{p.alt === 'genel' ? <GenelSohbet {...p} /> : <OzelMesajlar {...p} />}</>;
+  const sekmeler = <AltSekmeler l={[['ozel', 'Özel mesajlar', p.say.mesaj], ['genel', 'Genel sohbet']]} v={p.alt} sec={p.setAlt} />, genel = p.alt === 'genel';
+  return <Govde kayRef={p.kayRef} ust={<>{sekmeler}{genel && cevrimici ? <YaziKutusu gonder={async (m) => { const y = await p.istek('salonYaz', { m }); if (!y.tamam) p.hataSoyle(y.hata); return y.tamam; }} /> : null}</>}>{genel ? <GenelSohbet {...p} /> : <OzelMesajlar {...p} />}</Govde>;
 }
 function GenelSohbet(p) {
   const [l, setL] = useState(null);
@@ -42,7 +43,6 @@ function GenelSohbet(p) {
   if (!cevrimici) return <Bos ikon="sohbet" metin="Uygulama internet sunucusuna bağlanınca bütün oyuncularla burada yazışabileceksin." />;
   return (
     <>
-      <YaziKutusu gonder={async (m) => { const y = await p.istek('salonYaz', { m }); if (!y.tamam) p.hataSoyle(y.hata); return y.tamam; }} />
       <Bolum ad="Yazılanlar, yeniden eskiye">
         {[...(l || [])].reverse().map((x) => <Satir key={x.no} e={`${x.ben ? 'Sen' : x.ad}: ${x.m}`} deger={saat(x.an)} bas={x.ben ? undefined : () => p.git('oyuncu', { ad: x.ad })} eylemler={x.ben ? null : kisiEylemleri(x, { ...p, bitti: yukle })} />)}
         {l && !l.length ? <Bos ikon="sohbet" metin="Henüz kimse bir şey yazmadı." /> : null}
@@ -70,9 +70,10 @@ export function Yazisma({ geri, istek, ad, tik, hataSoyle, bildir }) {
   useEffect(() => { yukle(); const b = sunucu().dinle((tur, v) => { if (tur === 'mesaj' && v.ad === ad) { cal('mesaj'); soyle(v.m); yukle(); } }); return () => { b(); dinlemeyiKes(); }; }, []);
   const calSes = (s) => dinle(s.ses, async () => { const y = await istek('sesAl', { ad, id: s.ses }); if (!y.tamam) hataSoyle(y.hata); return y.tamam && y.veri; }, hataSoyle);
   return (
-    <Sayfa ad={ad} geri={geri}>
+    <Sayfa ad={ad} geri={geri} ust={<>
       <YaziKutusu gonder={async (m) => { const y = await istek('mesajYaz', { ad, m }); if (!y.tamam) hataSoyle(y.hata); else yukle(); return y.tamam; }} />
       {cevrimici && mikrofonVar ? <SesKaydi hataSoyle={hataSoyle} bildir={bildir} gonder={async (v, sn) => { const y = await istek('sesYolla', { ad, v, sn }); if (!y.tamam) hataSoyle(y.hata); else yukle(); return y.tamam; }} /> : null}
+    </>}>
       <Bolum ad="Yazışma, yeniden eskiye">
         {[...l].reverse().map((s, i) => <Satir key={l.length - i} e={`${s.ben ? 'Sen' : ad}: ${s.m}`} deger={saat(s.an)} ses={null} bas={s.ses ? () => calSes(s) : undefined} />)}
         {!l.length ? <Yazi renk={r.soluk}>Henüz yazışmadınız.</Yazi> : null}
@@ -88,8 +89,7 @@ export function Siralama({ geri, git, istek, profil }) {
   const [l, setL] = useState(null);
   useEffect(() => { istek('siralama', { oyun }).then((y) => y.tamam && setL(y.veri)); }, [oyun]);
   return (
-    <Sayfa ad="Sıralama" geri={geri}>
-      <SecimSatiri ad="Oyun" v={oyun} secenekler={[['', 'Hepsi, puana göre'], ...OYUNLAR.map((o) => [o.id, o.ad])]} sec={setOyun} son />
+    <Sayfa ad="Sıralama" geri={geri} ust={<SecimSatiri ad="Oyun" v={oyun} secenekler={[['', 'Hepsi, puana göre'], ...OYUNLAR.map((o) => [o.id, o.ad])]} sec={setOyun} son />}>
       {(l || []).map((x, i) => <Satir key={x.ad} simge={<KisiSimge n={x.simge} />} e={`${i + 1}. ${x.ad === profil.ad ? 'Sen' : x.ad}`} deger={oyun ? `${x.puan} galibiyet` : `${x.puan} puan, ${x.seviye}. seviye`} son={i === l.length - 1} bas={cevrimici && x.ad !== profil.ad ? () => git('oyuncu', { ad: x.ad }) : undefined} />)}
       {l && !l.length ? <Yazi renk={r.soluk} stil={{ marginTop: ARA.m }}>{oyun ? 'Bu oyunu henüz kazanan yok.' : 'Henüz puan alan yok.'}</Yazi> : null}
       {!cevrimici ? <Yazi boy="kucuk" renk={r.soluk} stil={{ marginTop: ARA.l }}>Şimdilik yalnız bu telefondaki hesaplar.</Yazi> : null}

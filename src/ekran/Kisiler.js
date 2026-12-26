@@ -4,7 +4,7 @@ import { Pressable, View } from 'react-native';
 import Svg from 'react-native-svg';
 import { IKON } from '../arayuz/ikon';
 import { ARA, useTema } from '../arayuz/tema';
-import { AltSekmeler, BosEkran, Bolum, Girdi, Panel, Satir, Sayfa, SecimSatiri, Tas, Yazi } from '../arayuz/bilesen';
+import { AltSekmeler, BosEkran, Bolum, Girdi, Govde, Panel, Satir, Sayfa, SecimSatiri, Tas, Yazi } from '../arayuz/bilesen';
 import { KISI_AD, KisiSimge, OyunSimge } from '../arayuz/gorsel';
 import { oyunBul } from '../oyunlar';
 import { seviye, seviyePuani } from '../cekirdek/sunucu';
@@ -67,13 +67,12 @@ export function ArkadasIci(p) {
   const ekle = async () => { const y = await istek('arkadasEkle', { ad }); if (!y.tamam) return hataSoyle(y.hata); bildir(y.veri.arkadas ? `${ad.trim()} artık arkadaşın` : `${ad.trim()} oyuncusuna istek gönderildi`); setAd(''); yukle(); };
   const l = v ? (alt === 'engel' ? v.engel.map((q) => ({ ad: q, engel: true })) : v[alt].map((x) => ({ ...x, [alt]: true }))) : [];
   return (
-    <>
-      <AltSekmeler l={BOLUM.map(([k, a]) => [k, a, v && k !== 'engel' && v[k].length])} v={alt} sec={setAlt} />
+    <Govde kayRef={p.kayRef} ust={<AltSekmeler l={BOLUM.map(([k, a]) => [k, a, v && k !== 'engel' && v[k].length])} v={alt} sec={setAlt} />}>
       {alt === 'arkadas' ? <><Girdi ad="Kullanıcı adıyla ekle" value={ad} onChangeText={setAd} maxLength={16} /><Tas stil={{ marginTop: ARA.s, marginBottom: ARA.m }} e="Arkadaşlık isteği gönder" bas={ekle} /></> : null}
       {l.map((x, i) => (x.engel ? <Satir key={x.ad} e={x.ad} son={i === l.length - 1} yan deger="Engeli kaldır" bas={async () => { const y = await istek('engelKaldir', { ad: x.ad }); if (!y.tamam) return hataSoyle(y.hata); bildir(`${x.ad} için engel kaldırıldı`); yukle(); }} />
         : <KisiSatiri key={x.ad} x={x} p={p} bitti={yukle} son={i === l.length - 1} alt={alt === 'arkadas' ? [x.cevrimici ? 'Çevrimiçi' : 'Çevrimdışı', nerede(x)].filter(Boolean).join(', ') : `${x.seviye}. seviye`} />))}
       {v && !l.length ? <Bos ikon="arkadas" metin={BOS[alt]} /> : null}
-    </>
+    </Govde>
   );
 }
 
@@ -84,12 +83,11 @@ const oyunlari = (x) => Object.entries(x.istat).filter(([id]) => oyunBul(id)).so
 const Oyunlari = ({ l }) => l.map(([id, q], i) => <Satir key={id} simge={<OyunSimge o={oyunBul(id)} boy={36} />} e={oyunBul(id).ad} deger={`${q.o} oyun, ${q.k} galibiyet`} son={i === l.length - 1} />);
 
 // Kendi profili: sekmenin içi
-export function ProfilIci({ profil, git, alt, setAlt }) {
+export function ProfilIci({ kayRef, profil, git, alt, setAlt }) {
   const { r } = useTema();
   const t = toplamlar(profil), s = seviye(profil.puan), a = seviyePuani(s), u = seviyePuani(s + 1), oy = oyunlari(profil), b = profil.bilgi;
   return (
-    <>
-      <AltSekmeler l={[['bilgi', 'Bilgilerim'], ['oyun', 'Oyunlarım']]} v={alt} sec={setAlt} />
+    <Govde kayRef={kayRef} ust={<AltSekmeler l={[['bilgi', 'Bilgilerim'], ['oyun', 'Oyunlarım']]} v={alt} sec={setAlt} />}>
       {alt === 'bilgi' ? <>
         <View accessible accessibilityLabel={`${profil.ad}, ${s}. seviye, ${profil.puan} puan, sonraki seviyeye ${u - profil.puan} puan`} style={{ flexDirection: 'row', alignItems: 'center', gap: ARA.l, marginBottom: ARA.m }}>
           <KisiSimge n={profil.simge} boy={84} />
@@ -108,7 +106,7 @@ export function ProfilIci({ profil, git, alt, setAlt }) {
         <Yazi stil={{ marginBottom: ARA.s }}>{t.o ? `${t.o} oyun oynadın, ${t.k} oyun kazandın, yüzde ${Math.round((t.k / t.o) * 100)}.${profil.kupa ? ` ${profil.kupa} turnuva kupan var.` : ''}${profil.yarim ? ` Oyunlarının yüzde ${tamamlama(profil)} kadarını tamamladın.` : ''}` : 'Henüz bitirdiğin oyun yok.'}</Yazi>
         <Oyunlari l={oy} />
       </>}
-    </>
+    </Govde>
   );
 }
 

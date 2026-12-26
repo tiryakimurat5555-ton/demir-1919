@@ -4,7 +4,7 @@ import { View } from 'react-native';
 import Svg from 'react-native-svg';
 import { IKON } from '../arayuz/ikon';
 import { ARA, useTema } from '../arayuz/tema';
-import { BosEkran, Girdi, Panel, Satir, Sayfa, Tas } from '../arayuz/bilesen';
+import { BosEkran, Girdi, Govde, Panel, Satir, Sayfa, Tas } from '../arayuz/bilesen';
 import { OyunSimge } from '../arayuz/gorsel';
 import { OBEKLER, oyunBul } from '../oyunlar';
 import { ayarYaz, masaIstegi, useAyar } from '../arayuz/ayarlar';
@@ -16,7 +16,7 @@ import { turnuvaOyunlari } from '../cekirdek/sunucu';
 const durumAdi = (d) => (d === 'oynaniyor' ? 'oyun sürüyor' : d === 'bitti' ? 'oyun bitti' : 'oyuncu bekliyor');
 
 // Oyunlar sekmesinin içi
-export default function AnaIci({ git, istek, tik, hataSoyle }) {
+export default function AnaIci({ kayRef, git, istek, tik, hataSoyle }) {
   const { r } = useTema();
   const a = useAyar();
   const [say, setSay] = useState({ kurulu: 0, kayitli: 0, gun: null });
@@ -29,7 +29,7 @@ export default function AnaIci({ git, istek, tik, hataSoyle }) {
   // Ana ekran tek sütun listedir: her satır bir iş; sayı yalnız varsa yazılır
   const satir = (ikon, e, bas, p = {}) => <Satir key={ikon} e={e} bas={bas} simge={<View style={{ width: 34, alignItems: 'center' }}><Svg width="30" height="30" viewBox="0 0 24 24">{IKON[ikon](p.on ? r.safran : r.fildisi)}</Svg></View>} deger={p.ek || undefined} yan={p.yan} eylemler={p.eylemler} son={p.son} />;
   return (
-      <View>
+      <Govde kayRef={kayRef} stil={{ paddingTop: ARA.m }}>
         {satir('yeni', 'Yeni masa kur', () => git('yeniMasa'), { on: true, eylemler: hizliKur })}
         {say.gun && oyunBul(say.gun.oyun) ? satir('gun', `Günün oyunu: ${oyunBul(say.gun.oyun).ad}`, gunBas, { ek: (say.gun.tamam ? 'bugün kazandın' : 'kazanırsan 50 puan') + (say.gun.seri > 1 ? `, ${say.gun.seri} gün üst üste` : '') }) : null}
         {satir('kurulu', 'Kurulu masalar', () => git('kurulu'), { yan: true, ek: say.kurulu ? `${say.kurulu} masa` : null })}
@@ -37,7 +37,7 @@ export default function AnaIci({ git, istek, tik, hataSoyle }) {
         {satir('kupa', 'Turnuva', () => git('turnuva'))}
         {satir('sirala', 'Sıralama', () => git('siralama'))}
         {satir('ayar', 'Ayarlar', () => git('ayarlar'), { son: true })}
-      </View>
+      </Govde>
   );
 }
 

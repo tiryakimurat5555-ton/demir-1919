@@ -2,7 +2,7 @@ import React, { useRef, useState } from 'react';
 import { View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { ARA, useTema } from '../arayuz/tema';
-import { Girdi, Kaydir, Logo, odakla, Tas, Yazi, YaziAlani } from '../arayuz/bilesen';
+import { Girdi, Kaydir, Logo, odakla, Sabit, Tas, Yazi, YaziAlani } from '../arayuz/bilesen';
 import { cal } from '../ses/ses';
 import { soyle } from '../ses/anlatici';
 
@@ -38,7 +38,8 @@ export default function Giris({ istek, girildi }) {
   };
   return (
     <YaziAlani style={{ flex: 1, backgroundColor: r.zemin, paddingTop: kenar.top }} kacis={kip === 'sec' ? undefined : () => git(kip === 'kod' ? 'unuttum' : kip === 'unuttum' ? 'giris' : 'sec')}>
-      <Kaydir contentContainerStyle={{ flexGrow: 1, justifyContent: kip === 'sec' ? 'space-between' : 'flex-start', paddingTop: ARA.xl, paddingBottom: kenar.bottom + ARA.xl, paddingHorizontal: ARA.xl }}>
+      {kip === 'sec' ? null : <Sabit stil={{ paddingHorizontal: ARA.xl, paddingTop: ARA.l }}><Yazi ref={bas} boy="dev" agirlik="agir" baslik>{{ kod: 'Kodu yaz', unuttum: 'Parolanı yenile', kayit: 'Hesap oluştur', giris: 'Giriş yap' }[kip]}</Yazi></Sabit>}
+      <Kaydir contentContainerStyle={{ flexGrow: 1, justifyContent: kip === 'sec' ? 'space-between' : 'flex-start', paddingTop: kip === 'sec' ? ARA.xl : 0, paddingBottom: kenar.bottom + ARA.xl, paddingHorizontal: ARA.xl }}>
         {kip === 'sec' ? <>
           <View style={{ paddingTop: 40 }}>
             <Logo boy={116} />
@@ -50,7 +51,6 @@ export default function Giris({ istek, girildi }) {
             <Tas e="Giriş yap" bas={() => git('giris')} />
           </View>
         </> : kip === 'unuttum' || kip === 'kod' ? <>
-          <Yazi ref={bas} boy="dev" agirlik="agir" baslik>{kip === 'kod' ? 'Kodu yaz' : 'Parolanı yenile'}</Yazi>
           <Yazi stil={{ marginTop: ARA.m }}>{kip === 'kod' ? 'Hesabında kayıtlı mail adresine altı rakamlı bir kod gönderdik. Gelmediyse gereksiz posta klasörüne de bak. Kod 15 dakika geçerli.' : 'Hesabına mail adresi eklediysen oraya bir kod göndeririz.'}</Yazi>
           {kip === 'unuttum' ? <Girdi key="kim" ad="Kullanıcı adı ya da mail adresi" value={ad} onChangeText={setAd} keyboardType="email-address" maxLength={100} returnKeyType="send" onSubmitEditing={gonder} /> : <>
             <Girdi key="kod" ad="Maildeki kod" value={kod} onChangeText={setKod} keyboardType="number-pad" textContentType="oneTimeCode" autoComplete="one-time-code" maxLength={8} />
@@ -62,7 +62,6 @@ export default function Giris({ istek, girildi }) {
             <Tas e="Geri" bas={() => git(kip === 'kod' ? 'unuttum' : 'giris')} />
           </View>
         </> : <>
-          <Yazi ref={bas} boy="dev" agirlik="agir" baslik>{kip === 'kayit' ? 'Hesap oluştur' : 'Giriş yap'}</Yazi>
           <Girdi ad="Kullanıcı adı" value={ad} onChangeText={setAd} textContentType="username" autoComplete="username" maxLength={16} />
           {kip === 'kayit' ? <Yazi boy="kucuk" renk={r.soluk} stil={{ marginTop: 6 }}>3 ile 16 karakter. Harf, rakam, tire ve alt çizgi.</Yazi> : null}
           <Girdi ad="Parola" parola value={p} onChangeText={setP} textContentType={kip === 'kayit' ? 'newPassword' : 'password'} autoComplete={kip === 'kayit' ? 'new-password' : 'current-password'} {...(kip === 'giris' ? { returnKeyType: 'go', onSubmitEditing: gonder } : null)} />

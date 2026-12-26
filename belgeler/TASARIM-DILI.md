@@ -50,6 +50,11 @@ Bir bilgi ekranda bir kez okunur:
 - Elin ve yerdeki kartlar ortalanır, sıralar dengeli bölünür (5 kart: 3 + 2). Istakadaki okey taşları sola dayalıdır.
 - Oyuncular eşit sütunlardadır: 2 ve 4 kişi ikişer; 3, 5, 6 kişi üçer ve bilgisi adının altında; 7, 8 kişi dörder.
 
+## Sabit üst bölüm
+- Uzun liste kayarken üst şeridin altındaki şu öğeler yerinde kalır (`Sabit`; sayfada `ust`, sekmede `Govde ust`): alt sekmeler, oyunda oyuncular ve durum satırı, sonuç başlığı, izlemede durum, beklemede masa bilgisi, sohbet yazı kutusu, Sıralama'nın oyun seçimi, giriş ekranlarının başlığı.
+- Panelde başlık ve kapatma düğmesi sabittir, yalnız arası kayar. Yazı yazılırken kapatma düğmesi çekilir, yer klavyeye kalır.
+- Sabit bölüm ekranın yarısını biraz aşarsa (çok büyük yazı) kendi içinde kayar; içerik hiç kesilmez.
+
 ## Anlatım kesilmesin
 - Bir öğe sıra değişince silinip yeniden kurulmaz: aynı anahtar, aynı bileşen (Pressable) kalır; yalnız etiketi ve rolü değişir. Yoksa VoiceOver odağı yeni öğeye düşürür, onu baştan okur ve o anki sözü keser.
 - Basılan düğme hamleden sonra kayboluyorsa odak hemen durum satırına taşınır (Masa.js `basilan`); yoksa VoiceOver "Geri"ye sıçrar ve sözü keser. Durum satırında okunan söz duyuruda yinelenmez.
