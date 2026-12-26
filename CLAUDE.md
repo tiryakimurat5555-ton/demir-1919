@@ -127,6 +127,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - runtimeVersion = sürüm 1.0.0. Aethelis APK'sı main kanalı 0.1.0'da; ona güncelleme gitmez.
 - APK (15.1, 26 Aralık, Murat: "Bahtiyar için bu uygulamayı apk derler misin. Güncellemeleri alması için bağlamayı da unutma"): eas.json `apk` profili, kanal `masabasi` = güncelleme dalı. main'e her gönderim APK'ya da gider;
   src/arayuz/guncelleme.js indirir, ana ekranda "Yeni sürüm hazır" sorar. Yeni APK yalnız yerel paket (expo-*, react-native) ya da app.json yerel ayarı değişince gerekir; o zaman `version` de artırılır (runtimeVersion), yoksa eski APK bozuk güncelleme alır.
+  Kanal dala kendiliğinden bağlanmadı; iş akışındaki `eas channel:edit` bağlar. Denetim: u.expo.dev/<proje> adresine expo-channel-name: masabasi, expo-platform, expo-runtime-version, expo-protocol-version başlıklarıyla curl, 200 ve son güncelleme kimliği gelmeli.
 - Paket adı com.murat5561.masabasi (mağaza kaydı henüz yok).
 
 ## Test
