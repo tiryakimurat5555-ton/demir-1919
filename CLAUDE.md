@@ -120,6 +120,9 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   35 saniye yerine masanın "Sıra süresi". Yeni genel yollar: görünümde `okumalar` (durum satırının rotoru), `sahne` (oyun:sahne ses teması), ayarda `grup` (ayrı sayfa), oyunda `surum` (eski uygulamaya masası yollanmaz; istemci `masalar`a surum yollar).
   testler/sonviraj.test.js. Denge: Hurdacı ve Kumarbaz öbürlerinden sık kazanıyor (şartnamenin kendisi böyle, Murat'a söylendi).
 - 17.1 (26 Aralık, Murat: "uzun listelerde ekranı kaydırınca yukarda sabit durması gereken durum satırı olsun sekmeler olsun onlar da yukarı kayıyor"): `Sabit` ve `Govde` (bilesen.js), bütün ekranlar ve paneller. Yeni ekranda üstte kalması gerekeni `ust` ile ver.
+- 17.2 (26 Aralık, Murat: "Özellikle kart oyunlarında elimiz tekrar tekrar mı çiziliyor"): evet, her olayda ve her saniye çiziliyordu; Doksan Dokuz, Scopa, Papaz ve Son Viraj'da el sıra değişince silinip yeniden kuruluyordu.
+  `Oge` ve `OdakSatir` artık memo, işlevler `canli`dan okunur; Masa.js bYap/bSor/bSec değişmez. Eldeki öğenin anahtarı `kokAd` ("toplam … olur", "… alır", "Oynanmaz" girmez). Kart ölçüsü el yarıya inene dek sabit.
+  Oge'ye yeni özellik eklersen karşılaştırma işlevine de ekle, yoksa ekrana yansımaz. Sınama: window.__cizim(ad) her çizimde çağrılır.
 
 ## Sunucu
 - Galaktik'in Cloudflare hesabında ayrı Worker `masabasi`, ayrı Durable Object. Adresler src/sunucu/ayar.js (önce alan adı, sonra workers.dev yedeği); Murat yeni alan adı alınca başa eklenir.

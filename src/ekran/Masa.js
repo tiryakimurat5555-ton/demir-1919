@@ -245,7 +245,10 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
   useEffect(() => { if (bitti) odakla(bas, 900); }, [bitti]);
   useEffect(() => { if (!masa.sonAn) { setKalan(0); return; } const f = () => setKalan(Math.max(0, Math.ceil((masa.sonAn - Date.now()) / 1000))); f(); const t = setInterval(f, 1000); return () => clearInterval(t); }, [masa.sonAn]);
 
-  const yap = useCallback(async (h) => { const y = await istek('hamle', { h, no: masa.hamleNo }); if (!y.tamam) { basilan.current = null; hataSoyle(y.hata); } }, [masa.hamleNo]);
+  const yap = useCallback(async (h) => { const y = await istek('hamle', { h, no: masa.hamleNo }); if (!y.tamam) { basilan.current = null; basilanAl(); hataSoyle(y.hata); } }, [masa.hamleNo]);
+  // Bölgelere giden işlevler hiç değişmez, en son hâli çağırır: böylece elin her olayda yeniden çizilmez
+  const son = useRef({}); son.current = { yap, secDegis: (id) => secDegis(id) };
+  const bYap = useCallback((h) => { basilan.current = null; son.current.yap(h); }, []), bSor = useCallback((x) => { basilan.current = null; setSoru(x); }, []), bSec = useCallback((id) => son.current.secDegis(id), []);
   const eylem = (x) => {
     basilanAl();
     basilan.current = { e: eylemAdi(x), panel: !!(x.onay || x.secenek || x.girdi) };
@@ -283,7 +286,7 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
   // Basılan düğme artık yoksa VoiceOver "Geri"ye sıçrayıp o anki sözü keserdi: odağı durum satırına biz taşırız
   useEffect(() => {
     // Elden son kart gitti ya da bölge kapandı: odak durum satırına (kart kaldıysa odağı bölge kendisi taşıdı)
-    const k = basilanAl(); if (k && k.yer && k.yer.el && !basilan.current && !bitti) { tasinan = durumMetni; odakla(durumRef, k.panel ? 450 : 80); }
+    const k = basilanAl(); if (k && k.yer && (k.yer.el || /^(el|sinif|gorev)/.test(k.yer)) && !basilan.current && !bitti) { tasinan = durumMetni; odakla(durumRef, k.panel ? 450 : 80); }
     const x = basilan.current; basilan.current = null;
     if (!x || bitti || eylemler.some((q) => eylemAdi(q) === x.e)) return;
     tasinan = durumMetni; odakla(durumRef, x.panel ? 450 : 80);
@@ -337,7 +340,7 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
         ) : null}
         {bitti ? null : <>
         {masa.izleyen && masa.izleyen.length ? <Yazi boy="kucuk" renk={r.soluk} stil={{ marginTop: ARA.s }}>{`İzleyen: ${masa.izleyen.join(', ')}`}</Yazi> : null}
-        {g.bolgeler.map((b, i) => <Bolge key={b.el ? "el" : b.masa ? "masa" : b.istaka ? "per" : b.tur + (b.no || (b.kapali ? "k" : ""))} b={b} yap={(h) => { basilan.current = null; yap(h); }} sor={(x) => { basilan.current = null; setSoru(x); }} secim={secim} setSecim={secDegis} hamleNo={masa.hamleNo} ek={b.coklu ? kartta : null} tekBolge={tekBolge} elSay={elSay} />)}
+        {g.bolgeler.map((b, i) => <Bolge key={b.el || b.ad === "Elin" ? "el" : b.masa ? "masa" : b.istaka ? "per" : b.tur + (b.no || (b.kapali ? "k" : ""))} b={b} yap={bYap} sor={bSor} secim={secim} setSecim={bSec} hamleNo={masa.hamleNo} ek={b.coklu ? kartta : null} tekBolge={tekBolge} elSay={elSay} />)}
         </>}
       </ScrollView>
       {sonuc ? (

@@ -1,5 +1,5 @@
 // Oyun motorlarının ürettiği "görünüm" bölgelerini çizer. 24 oyun yalnız buradaki bölge türlerini kullanır.
-import React, { useEffect, useRef, useState } from 'react';
+import React, { memo, useEffect, useRef, useState } from 'react';
 import { Pressable, ScrollView, useWindowDimensions, View } from 'react-native';
 import Svg, { Circle, G, Path, Rect, Text as SvgText } from 'react-native-svg';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -29,6 +29,12 @@ function Dokun({ yer, onPress, ...p }) {
 // Seçeneği olan kartın yolları rotorda da durur: panel açmadan oynanır
 const yollar = (o, yap, sor) => (o.h && o.yan ? o.yan.map((s) => ({ e: s.e, bas: () => yap(s.h) })) : o.h || !o.secenek ? [] : o.secenek.map((s) => ({ e: s.e, bas: () => (s.secenek ? sor({ ad: s.soru || s.e, metin: s.metin, secenek: s.secenek }) : yap(s.h)) })));
 
+// Elindeki öğenin değişmeyen adı: sıraya göre gelip giden sözler ("Oynanmaz", "toplam 31 olur", "Maça 10 alır") anahtara girmez.
+// Girerse her sıra değişiminde bütün el silinip yeniden kurulur ve ekran okuyucu yerini yitirir.
+export const kokAd = (e) => String(e).replace(/^Oynanmaz, /, '').split(', ').filter((x, i) => !i || !/^toplam |(alır|olur)$/.test(x)).join(', ');
+// Elindeki öğe yalnız kendisi değişince çizilir; başkalarının hamlesi ve saniye sayacı eli yeniden çizdirmez. İşlevler hep güncel kalsın diye `canli` kutusundan okunur
+const ayniVeri = (a, b) => a === b || JSON.stringify(a) === JSON.stringify(b);
+
 // Bölgenin tek cümlelik okunuşu ("Yer: Karo 4, Maça As")
 export function bolgeOku(b) {
   const l = b.tekOge ? [b.tekOge] : b.satirlar ? b.satirlar.map((x) => x.e) : b.perler ? b.perler.map((x) => x.e) : b.tur === 'tahta' && b.stil !== 'deniz' ? [true, false].map((ben) => { const t = b.hucreler.filter((h) => h.p && !!h.benim === ben).map((h) => h.kisa); return t.length ? `${ben ? 'Senin' : 'Rakibin'}: ${t.join(', ')}` : ''; }) : b.tur === 'tavla' ? b.noktalar.filter((h) => h.adet).map((h) => h.e) : b.tur === 'mangala' ? [...b.benim.map((x) => x.e), ...b.rakip.map((x) => `Rakibin ${x.e.replace("kuyu,", "kuyusu,")}`)] : b.tur === 'dort' ? b.sutunlar.map((h) => h.e) : b.tur === 'tahta' || b.tur === 'harfler' || b.kapali ? [] : b.ogeler ? b.ogeler.map((x) => [x.e, x.deger].filter(Boolean).join(' ')) : b.e ? [b.e] : [];
@@ -37,11 +43,13 @@ export function bolgeOku(b) {
 }
 
 // Öğe her durumda aynı Pressable kalır: tür değişirse ekran okuyucu onu yeni öğe sanıp baştan okur ve o sırada söylenen sözü keser
-function Oge({ o, en, secili, coklu, yap: oyna, sec, sor: ac, don, ek, elde, yer, kutu }) {
-  const ben = useRef(null);
+const Oge = memo(function Oge({ o, en, secili, coklu, canli, i, don, ekAd, elde, pasifSoz }) {
+  const ben = useRef(null), c = canli.current, yer = c.yer(i), oyna = (h) => canli.current.yap(h), ac = (x) => canli.current.sor(x), sec = (x) => canli.current.sec(x), kutu = (x) => { canli.current.kutular[i] = x; };
+  const ek = ekAd.map((e, q) => ({ e, bas: () => { const y = (canli.current.ek || [])[q]; if (y) y.bas(); } }));
   useEffect(() => { if (typeof yer === 'string' && sonBas && sonBas.yer === yer) { basilanAl(); odakla(ben, 60); } }, []);
-  const yap = (h) => { sonBas = { yer }; oyna(h); }, sor = (x) => { sonBas = { yer, panel: true }; ac(x); };
+  const yap = (h) => { sonBas = { yer: canli.current.yer(i) }; oyna(h); }, sor = (x) => { sonBas = { yer: canli.current.yer(i), panel: true }; ac(x); };
   const { r } = useTema();
+  if (typeof window !== 'undefined' && window.__cizim) window.__cizim(o.e); // sınama: hangi öğe kaç kez çizildi
   const basilir = coklu || o.h || o.secenek;
   const etiket = [secili && 'Seçili', o.pasif && !coklu && !o.sade && 'Oynanmaz', o.e, o.not].filter(Boolean).join(', ');
   const ic = (
@@ -51,13 +59,13 @@ function Oge({ o, en, secili, coklu, yap: oyna, sec, sor: ac, don, ek, elde, yer
       {o.not || o.isaret ? <View style={{ width: 9, height: 9, borderRadius: 9, backgroundColor: r.cini, marginTop: 2 }} /> : null}
     </View>
   );
-  const rt = rotor([...yollar(o, yap, sor), o.metin && { e: 'Ne işe yarar', bas: () => rotorOku(o.metin) }, ...(ek || [])]);
+  const rt = rotor([...yollar(o, yap, sor), o.metin && { e: 'Ne işe yarar', bas: () => rotorOku(o.metin) }, ...ek]);
   if (o.gizli) return <View {...GIZLI}>{ic}</View>;
   return (
-    <Pressable ref={(x) => { ben.current = x; if (kutu) kutu(x); }} accessible accessibilityRole={basilir || elde ? 'button' : undefined} accessibilityLabel={etiket} accessibilityState={{ selected: !!secili }} hitSlop={3} {...rt}
-      onPress={() => { if (!basilir) { if (elde) { cal('hata'); soyle(o.pasif ? 'Bu şimdi oynanmaz' : 'Sıra sende değil', { kes: true }); } } else if (coklu) sec(o.id); else if (o.h) yap(o.h); else { cal('dugme'); sor({ ad: o.soru || o.e, metin: o.metin, secenek: o.secenek }); } }}>{ic}</Pressable>
+    <Pressable ref={(x) => { ben.current = x; kutu(x); }} accessible accessibilityRole={basilir || elde ? 'button' : undefined} accessibilityLabel={etiket} accessibilityState={{ selected: !!secili }} hitSlop={3} {...rt}
+      onPress={() => { if (!basilir) { if (elde) { cal('hata'); soyle(o.pasif || pasifSoz ? 'Bu şimdi oynanmaz' : 'Sıra sende değil', { kes: true }); } } else if (coklu) sec(o.id); else if (o.h) yap(o.h); else { cal('dugme'); sor({ ad: o.soru || o.e, metin: o.metin, secenek: o.secenek }); } }}>{ic}</Pressable>
   );
-}
+}, (a, b) => a.en === b.en && a.secili === b.secili && a.coklu === b.coklu && a.i === b.i && a.don === b.don && a.elde === b.elde && a.pasifSoz === b.pasifSoz && ayniVeri(a.ekAd, b.ekAd) && ayniVeri(a.o, b.o));
 
 function Sira({ b, secim, setSecim, elSay, ...p }) {
   const { r } = useTema();
@@ -70,7 +78,9 @@ function Sira({ b, secim, setSecim, elSay, ...p }) {
   const sigdir = (kac, bosluk) => Math.floor((alan + bosluk) / kac) - bosluk - 7;
   const tur = n && b.ogeler[0].g ? b.ogeler[0].g.t : '';
   // Elin: kartlar ekrana sığan en büyük ölçüde; az kart iri, çok kart küçük
-  const elEni = () => {
+  // Ölçü en kalabalık hâline göre kalır; el yarıya inince büyür. Her kart gidişinde bütün el yeniden boyutlanmaz
+  const kalabalik = useRef(0); if (n > kalabalik.current || n <= kalabalik.current / 2) kalabalik.current = n;
+  const elEni = (n = Math.max(1, kalabalik.current)) => {
     const [oran, enk] = tur === 'okey' ? [0.76 * 1.36, 0.76] : tur === 'domino' ? [0.7 * 1.94, 0.7] : tur === 'zar' ? [1, 1] : [1.42, 1];
     const bas = tur === 'okey' ? 7 : tur === 'domino' || tur === 'zar' ? 5 : b.buyuk ? 3 : 4, pay = height - (tur === 'okey' ? 520 : 425);
     let e = 40;
@@ -82,7 +92,11 @@ function Sira({ b, secim, setSecim, elSay, ...p }) {
   const hucre = en * (tur === 'okey' ? 0.76 : tur === 'domino' ? 0.7 : 1) + 11 + (b.ogeler.some((o) => o.yigin) ? 4 : 0), sigan = Math.max(1, Math.floor((alan + 4) / hucre));
   const elde = !b.masa && !b.istaka && !b.kolon && n, enCokEn = elde ? Math.ceil(n / Math.ceil(n / sigan)) * hucre + hucre * 0.4 : undefined;
   // Elin: kart gidince yanındakiler kendi öğesiyle kayar, odak aynı sıradaki karta geçer. Elden başka yerde yer sabittir, içindeki değişince öğe yenilenir.
-  const el = !!(b.el || b.istaka), elAd = b.el ? 'el' : 'per', kutular = useRef([]), imza = b.ogeler.map((o) => o.e).join('|'), gorulen = {};
+  const elin = b.ad === 'Elin', el = !!(b.el || b.istaka || elin), elAd = b.el || elin ? 'el' : 'per', kutular = useRef([]), imza = b.ogeler.map((o) => kokAd(o.e)).join('|'), gorulen = {};
+  // Yalnız gösteren masada (dokunulmayan yer kartları) kart yerinden kayınca da aynı öğe kalır
+  const kayar = b.masa && !b.coklu && !b.ogeler.some((o) => o.h || o.secenek);
+  const canli = useRef({}); canli.current = { yap: p.yap, sor: p.sor, sec: setSecim, ek: p.ek, kutular: kutular.current, yer: (i) => (el ? { el: elAd, i, imza } : `o${i}`) };
+  const ekAd = (p.ek || []).filter(Boolean).map((x) => x.e); canli.current.ek = (p.ek || []).filter(Boolean);
   useEffect(() => {
     if (!el || !sonBas || !sonBas.yer || sonBas.yer.el !== elAd) return;
     if (sonBas.yer.imza !== imza && !n) return;
@@ -90,9 +104,9 @@ function Sira({ b, secim, setSecim, elSay, ...p }) {
     odakla({ current: kutular.current[Math.min(x.yer.i, n - 1)] }, x.panel ? 450 : 60);
   }, [p.hamleNo]);
   const ic = b.ogeler.map((o, i) => {
-    const kac = (gorulen[o.e] = (gorulen[o.e] || 0) + 1), ortak = { kutu: (x) => { kutular.current[i] = x; }, yer: el ? { el: elAd, i, imza } : `o${i}` };
-    const y = o.yigin ? <View style={{ paddingRight: 4 }}><Oge {...ortak} o={o} en={en} yap={p.yap} sor={p.sor} ek={p.ek} elde={b.el || b.istaka} /></View> : <Oge {...ortak} o={o} en={en} ek={p.ek} elde={b.el || b.istaka} secili={secim && secim.includes(o.id)} coklu={b.coklu} yap={p.yap} sor={p.sor} sec={setSecim} don={o.g && o.g.t === 'zar' ? p.hamleNo : undefined} />;
-    return <View key={el ? `${o.e}#${kac}` : o.g && o.g.t === 'zar' ? i : `${i}:${o.e}`}>{b.masa && o.g && o.g.t !== 'zar' ? <Yerles anahtar={o.id + o.e}>{y}</Yerles> : y}</View>;
+    const kok = el ? kokAd(o.e) : o.e, kac = (gorulen[kok] = (gorulen[kok] || 0) + 1), ortak = { canli, i, ekAd, elde: el, pasifSoz: elin && !b.el };
+    const y = o.yigin ? <View style={{ paddingRight: 4 }}><Oge {...ortak} o={o} en={en} /></View> : <Oge {...ortak} o={o} en={en} secili={!!secim && secim.includes(o.id)} coklu={!!b.coklu} don={o.g && o.g.t === 'zar' ? p.hamleNo : undefined} />;
+    return <View key={el || (kayar && !(o.g && o.g.t === 'zar')) ? `${kok}#${kac}` : o.g && o.g.t === 'zar' ? i : `${i}:${o.e}`}>{b.masa && o.g && o.g.t !== 'zar' ? <Yerles anahtar={o.id + o.e}>{y}</Yerles> : y}</View>;
   });
   // Tek öğe: ekran okuyucuda bütün bölge bir cümleyle okunur (yalnız bilgi veren bölgeler)
   if (b.tekOge && okuyucu) return <View key={b.tekOge} accessible accessibilityLabel={b.tekOge}><View {...GIZLI} style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'center', gap: 6 }}>{ic}</View></View>;
@@ -107,11 +121,11 @@ function Sira({ b, secim, setSecim, elSay, ...p }) {
 }
 
 // Adı değişen satır yeniden kurulur; basılan satırsa odak onda kalır
-function OdakSatir({ yer, bas, panel, ...p }) {
+const OdakSatir = memo(function OdakSatir({ yer, bas, panel, imza, ...p }) {
   const ref = useRef(null);
   useEffect(() => { if (sonBas && sonBas.yer === yer) { const x = basilanAl(); odakla(ref, x.panel ? 450 : 60); } }, []);
   return <Satir refi={ref} {...p} bas={bas && (() => { sonBas = { yer, panel }; bas(); })} />;
-}
+}, (a, b) => a.imza === b.imza);
 function Liste({ b, yap, sor }) {
   const { r } = useTema();
   if (!b.ogeler.length) return <Yazi renk={r.soluk}>{b.bos}</Yazi>;
@@ -127,7 +141,7 @@ function Liste({ b, yap, sor }) {
   );
   return b.ogeler.map((o, i) => {
     const isaret = o.renk !== undefined || o.grup !== undefined ? <View style={{ width: 14, height: 34, borderRadius: 3, backgroundColor: o.renk !== undefined ? PIYON[o.renk] : (EMLAK[b.tema] ? EMLAK[b.tema].rota : ROTA_RENK)[o.grup], borderWidth: 1, borderColor: r.fildisi }} /> : null;
-    return <OdakSatir panel={!o.h} key={`${o.id ?? i}:${o.e}, ${o.deger}`} e={o.e} deger={o.deger} yan={!!o.deger && o.deger.length < 22} simge={isaret} yer={`${b.no || 'l'}${o.id ?? i}`} son={i === b.ogeler.length - 1} pasif={false} bas={o.h ? () => yap(o.h) : o.secenek ? () => sor({ ad: o.soru || o.e, secenek: o.secenek }) : undefined} ses={o.h ? null : 'dugme'} eylemler={yollar(o, yap, sor)} />;
+    return <OdakSatir panel={!o.h} key={b.el ? `${o.id ?? i}:${kokAd(o.e)}` : `${o.id ?? i}:${o.e}, ${o.deger}`} imza={JSON.stringify([o, i === b.ogeler.length - 1, b.tema])} e={o.e} deger={o.deger} yan={!!o.deger && o.deger.length < 22} simge={isaret} yer={`${b.no || 'l'}${o.id ?? i}`} son={i === b.ogeler.length - 1} pasif={false} bas={o.h ? () => yap(o.h) : o.secenek ? () => sor({ ad: o.soru || o.e, secenek: o.secenek }) : b.el ? () => { basilanAl(); cal('hata'); soyle(/^Oynanmaz/.test(o.e) ? 'Bu şimdi oynanmaz' : 'Sıra sende değil', { kes: true }); } : undefined} ses={o.secenek && !o.h ? 'dugme' : null} eylemler={yollar(o, yap, sor)} />;
   });
 }
 
