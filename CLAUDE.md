@@ -123,6 +123,9 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - 17.2 (26 Aralık, Murat: "Özellikle kart oyunlarında elimiz tekrar tekrar mı çiziliyor"): evet, her olayda ve her saniye çiziliyordu; Doksan Dokuz, Scopa, Papaz ve Son Viraj'da el sıra değişince silinip yeniden kuruluyordu.
   `Oge` ve `OdakSatir` artık memo, işlevler `canli`dan okunur; Masa.js bYap/bSor/bSec değişmez. Eldeki öğenin anahtarı `kokAd` ("toplam … olur", "… alır", "Oynanmaz" girmez). Kart ölçüsü el yarıya inene dek sabit.
   Oge'ye yeni özellik eklersen karşılaştırma işlevine de ekle, yoksa ekrana yansımaz. Sınama: window.__cizim(ad) her çizimde çağrılır.
+- 17.3 (26 Aralık, Murat yazısız ekran kaydı gönderdi: iPhone + VoiceOver ile Pişti). Kayıttan: el artık yerinde duruyor, "Sıra sende" kesilmiyor. Ama atılan kart silinince VoiceOver odağı bir saniye boşta kalıyor, sonra yandaki kartı okuyup
+  "Maça Vale ile 13 kart…" sözünü kesiyor. Artık odak kart silinmeden, basıldığı an yandaki karta geçer (Sira `onceden`). Son kartta yeni el gelince VoiceOver rastgele karta gidiyordu, 250 ms sonra ilk karta istenir. Telefonda doğrulanmadı.
+  Kayıttan öğrenilen: `odakla` YAZIDA (Yazi başlık) iPhone'da tutmuyor, yeni ekranda odak hep eski yerindeki satıra düşüyor. Nedeni büyük olasılıkla RN paragrafının kendisi erişilebilir öğe değil; başlığı `accessible` View'a sarmak gerekir. Murat'a soruldu, cevabı gelmeden değiştirme.
 
 ## Sunucu
 - Galaktik'in Cloudflare hesabında ayrı Worker `masabasi`, ayrı Durable Object. Adresler src/sunucu/ayar.js (önce alan adı, sonra workers.dev yedeği); Murat yeni alan adı alınca başa eklenir.

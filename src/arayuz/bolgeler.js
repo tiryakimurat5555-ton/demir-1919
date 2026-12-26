@@ -47,7 +47,7 @@ const Oge = memo(function Oge({ o, en, secili, coklu, canli, i, don, ekAd, elde,
   const ben = useRef(null), c = canli.current, yer = c.yer(i), oyna = (h) => canli.current.yap(h), ac = (x) => canli.current.sor(x), sec = (x) => canli.current.sec(x), kutu = (x) => { canli.current.kutular[i] = x; };
   const ek = ekAd.map((e, q) => ({ e, bas: () => { const y = (canli.current.ek || [])[q]; if (y) y.bas(); } }));
   useEffect(() => { if (typeof yer === 'string' && sonBas && sonBas.yer === yer) { basilanAl(); odakla(ben, 60); } }, []);
-  const yap = (h) => { sonBas = { yer: canli.current.yer(i) }; oyna(h); }, sor = (x) => { sonBas = { yer: canli.current.yer(i), panel: true }; ac(x); };
+  const yap = (h) => { sonBas = { yer: canli.current.yer(i), onde: canli.current.onceden(i) }; oyna(h); }, sor = (x) => { sonBas = { yer: canli.current.yer(i), panel: true }; ac(x); };
   const { r } = useTema();
   if (typeof window !== 'undefined' && window.__cizim) window.__cizim(o.e); // sınama: hangi öğe kaç kez çizildi
   const basilir = coklu || o.h || o.secenek;
@@ -97,11 +97,17 @@ function Sira({ b, secim, setSecim, elSay, ...p }) {
   const kayar = b.masa && !b.coklu && !b.ogeler.some((o) => o.h || o.secenek);
   const canli = useRef({}); canli.current = { yap: p.yap, sor: p.sor, sec: setSecim, ek: p.ek, kutular: kutular.current, yer: (i) => (el ? { el: elAd, i, imza } : `o${i}`) };
   const ekAd = (p.ek || []).filter(Boolean).map((x) => x.e); canli.current.ek = (p.ek || []).filter(Boolean);
+  // Atılan kart silinince VoiceOver yeni yerini ancak bir saniyede bulur ve o anki sözü keser. Bu yüzden odak kart daha silinmeden, basıldığı an yanındaki karta geçer
+  canli.current.onceden = (i) => {
+    if (!el || b.coklu || n < 2 || /\d+ tane$/.test(b.ogeler[i].e)) return false;
+    const j = i + 1 < n ? i + 1 : i - 1, y = kutular.current[j]; if (!y || kokAd(b.ogeler[j].e) !== b.ogeler[j].e) return false; // "toplam 31 olur" gibi söz atılan kartla değişecek, eskisi okunmasın
+    odakla({ current: y }, 0); return true;
+  };
   useEffect(() => {
     if (!el || !sonBas || !sonBas.yer || sonBas.yer.el !== elAd) return;
     if (sonBas.yer.imza !== imza && !n) return;
-    const x = basilanAl(); if (x.yer.imza === imza) return;
-    odakla({ current: kutular.current[Math.min(x.yer.i, n - 1)] }, x.panel ? 450 : 60);
+    const x = basilanAl(); if (x.yer.imza === imza || x.onde) return;
+    odakla({ current: kutular.current[Math.min(x.yer.i, n - 1)] }, x.panel ? 450 : 250); // yeni dağıtılan elde VoiceOver önce kendi seçtiği karta gider, ondan sonra
   }, [p.hamleNo]);
   const ic = b.ogeler.map((o, i) => {
     const kok = el ? kokAd(o.e) : o.e, kac = (gorulen[kok] = (gorulen[kok] || 0) + 1), ortak = { canli, i, ekAd, elde: el, pasifSoz: elin && !b.el };
