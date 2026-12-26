@@ -127,6 +127,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   "Maça Vale ile 13 kart…" sözünü kesiyor. Artık odak kart silinmeden, basıldığı an yandaki karta geçer (Sira `onceden`). Son kartta yeni el gelince VoiceOver rastgele karta gidiyordu, 250 ms sonra ilk karta istenir. Telefonda doğrulanmadı.
   Kayıttan öğrenilen: `odakla` YAZIDA (Yazi başlık) iPhone'da tutmuyor, yeni ekranda odak hep eski yerindeki satıra düşüyor. Nedeni büyük olasılıkla RN paragrafının kendisi erişilebilir öğe değil; başlığı `accessible` View'a sarmak gerekir. Murat'a soruldu, cevabı gelmeden değiştirme.
 - 17.4 (26 Aralık, Murat: "karşımızda tek rakip olsa bile bu seçenek çıkıyor, çıkmaması gerekir"): src/arayuz/sade.js tek kişilik "kime?" sorusunu kaldırır (Exploding Kittens, Uno 7, Son Viraj iki kişi, Emlak takas). Uygulamadadır, sunucu değişmez. testler/sade.test.js.
+- 17.5 (26 Aralık, Murat: "Birinin masasına girdiğimizde ve çıktığımızda da ses efektleri var mı"): masadakiler duyuyordu, giren ve çıkan kendisi duymuyordu; App.js istekli katildi/ayrildi çalar. Kendi masasını kurarken ses yok.
 
 ## Sunucu
 - Galaktik'in Cloudflare hesabında ayrı Worker `masabasi`, ayrı Durable Object. Adresler src/sunucu/ayar.js (önce alan adı, sonra workers.dev yedeği); Murat yeni alan adı alınca başa eklenir.

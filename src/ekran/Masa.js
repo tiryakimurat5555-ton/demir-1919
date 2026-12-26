@@ -30,16 +30,20 @@ function useOlaylar(masa) {
     const ilk = son.current === null || son.current.id !== masa.id;
     const yeni = ilk ? [] : masa.olaylar.filter((o) => o.no > son.current.no);
     const mesaj = ilk ? [] : masa.sohbet.filter((s) => s.no > sohbetSon.current && !s.ben);
-    son.current = { id: masa.id, no: masa.no };
+    // Bekleyen ya da oyunu biten masadan çıkan için sunucu olay yollamaz: adı listeden düşünce burada söylenir
+    const adlar = masa.koltuklar.filter((k) => !k.ayrildi).map((k) => k.ad), giden = !ilk && masa.durum !== 'oynaniyor' && !yeni.some((o) => o.ses === 'ayrildi') ? son.current.adlar.filter((a) => !adlar.includes(a)) : [];
+    son.current = { id: masa.id, no: masa.no, adlar };
     sohbetSon.current = masa.sohbet.length ? masa.sohbet[masa.sohbet.length - 1].no : 0;
     // Durum satırında zaten okunacak söz yinelenmez, gerisi onun arkasından söylenir
     const okunan = okuyucuAcik() && ayarOku().anlatim === 'oto' ? tasinan : null;
     tasinan = null;
     const parca = yeni.filter((o) => !o.sus && !(okunan && okunan.includes(o.m.replace(/\.$/, '')))).map((o) => o.m);
+    giden.forEach((a) => parca.push(`${a} masadan ayrıldı.`));
     mesaj.forEach((s) => parca.push(`${s.ad} yazdı: ${s.m}`));
     // Aynı anda çok ses çıkmasın: farklı sesler kısa aralıkla, en çok dört
     const sozler = {}; yeni.forEach((o) => { if (o.ses) sozler[o.ses] = o.m; });
     const sesler = yeni.map((o) => (o.ses === 'bitis' ? null : o.ses)).filter(Boolean).filter((x, i, a) => a.indexOf(x) === i).slice(-4);
+    if (giden.length) sesler.push('ayrildi');
     if (mesaj.length) sesler.push('mesaj');
     const bitti = masa.durum === 'bitti' && durumSon.current === 'oynaniyor';
     const benim = masa.durum === 'oynaniyor' && masa.sira === masa.ben;

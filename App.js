@@ -56,8 +56,12 @@ function Uygulama() {
   const ana = useCallback(() => { setYigin([{ e: 'ana' }]); setSekme((s) => ({ ...s, sekme: 'oyun' })); }, []);
   const cikildi = useCallback((m) => { ayarYaz({ belirtec: null }); setProfil(null); setMasa(null); ana(); if (m) bildir(m); }, []);
   const masaCek = useCallback(async () => { const y = await istek('masam'); if (y.tamam) setMasa(y.veri); return y.tamam && y.veri; }, []);
+  const masaNo = useRef(null); masaNo.current = masa ? masa.id : null;
   const istekli = useCallback(async (ad, veri) => {
-    const y = await istek(ad, veri);
+    const once = masaNo.current, y = await istek(ad, veri);
+    // Girip çıkanı masadakiler sunucunun olayından duyar; giren ve çıkan kendi sesini buradan. İzlerken oturan zaten olaydan duyar
+    if (y.tamam && (ad === 'katil' || ad === 'izle') && once !== y.veri.id) cal('katildi');
+    if (y.tamam && (ad === 'ayril' || ad === 'izleBirak')) cal('ayrildi');
     if (y.tamam && ['masaKur', 'katil', 'kayitAc', 'izle', 'turnuvaMac'].includes(ad) && !y.veri.cagri) setMasa(y.veri);
     if (y.tamam && ad === 'katil' && y.veri.izleyici) bildir('Oyunda boş yer yok, izliyorsun. Masayı kuran seni bir botun yerine geçirebilir.');
     if (y.tamam && (ad === 'ayril' || ad === 'izleBirak' || (ad === 'masaKaydet' && y.veri.suruyor))) setMasa(null);
@@ -75,9 +79,9 @@ function Uygulama() {
       else if (tur === 'arkadasGeldi') { cal('katildi'); bildir(`${veri} çevrimiçi oldu`); }
       else if (tur === 'duyuru') { cal('mesaj'); bildir(veri); setTik((x) => x + 1); }
       else if (tur === 'kayitCagri') { cal('mesaj'); setCagri(veri); } else if (tur === 'kayitCagriKapan') setCagri((x) => (x && x.id === veri ? null : x));
-      else if (tur === 'masayaGit') { setCagri(null); setMasa(veri); git('masa'); }
+      else if (tur === 'masayaGit') { cal('katildi'); setCagri(null); setMasa(veri); git('masa'); }
       else if (tur === 'davet') { cal('mesaj'); setDavet(veri); } else if (tur === 'cikarildin') cikildi(veri);
-      else if (tur === 'cikarildin_masa') { setMasa(null); ana(); bildir(veri); } else if (tur === 'baglanti') { if (veri) masaCek(); else bildir('Bağlantı koptu, yeniden bağlanılıyor'); }
+      else if (tur === 'cikarildin_masa') { cal('ayrildi'); setMasa(null); ana(); bildir(veri); } else if (tur === 'baglanti') { if (veri) masaCek(); else bildir('Bağlantı koptu, yeniden bağlanılıyor'); }
       // Biz yokken masa kapandıysa masa ekranında kalınmaz
       else if (tur === 'surdu') istek('masam').then((y) => { if (!y.tamam) return; setMasa(y.veri); if (!y.veri && yer.current.e === 'masa') { ana(); bildir('Uzun süre bağlanamadığın için masan kapandı'); } });
     });
