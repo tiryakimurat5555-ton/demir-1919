@@ -29,3 +29,6 @@ ortotoyol 3
 ortbuzdag 2
 ortcamur 1
 ortcolyol 3
+ortarena 3
+ortgemiic 2
+ortcekirdek 3

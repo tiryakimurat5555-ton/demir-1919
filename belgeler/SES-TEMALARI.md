@@ -38,3 +38,5 @@ Murat'ın isteği (26 Aralık): her olay ve her oyun, oynanışına ve havasına
 | Amerika | Emlak Turu, Amerika tahtası | gece çayırı, cırcır böceği | uzak yük treni |
 | Bahçe | Hafıza | fıskiye, kuşlar | kadeh |
 | Yarış pisti | Son Viraj | aracın bulunduğu ortama göre değişir: şehir, otoyol, dağ rüzgârı, ıslak orman, çöl rüzgârı | sinyal kolu |
+| Taş arena | Kaos Düellosu | meşaleler, uzak yankı | gong |
+| Uzay gemisi | Olay Ufku | kabin havalandırması; iç katta çekirdeğin kalın uğultusu | telsiz bibi |

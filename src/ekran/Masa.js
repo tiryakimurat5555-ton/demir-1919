@@ -237,6 +237,9 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
   const [kalan, setKalan] = useState(0);
   const bas = useRef(null), durumRef = useRef(null), basilan = useRef(null);
   const benim = masa.durum === 'oynaniyor' && masa.sira === masa.ben;
+  // Oyuncuya listeden yeni bir şey sorulunca (karakter, ihale, atılacak kart) sayfa başa döner; yoksa seçenekler yukarıda, ekran dışında kalır
+  const kay = useRef(null), basa = benim ? masa.g.basa : undefined;
+  useEffect(() => { if (basa && kay.current) kay.current.scrollTo({ y: 0, animated: false }); }, [basa]);
   const bitti = masa.durum === 'bitti';
   const tek = masa.koltuklar.length === 1, insan = insanVar(masa);
 
@@ -335,7 +338,7 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
           <Yazi renk={benim ? r.murekkep : r.fildisi}>{g.durum}</Yazi>
         </Pressable>
       </Sabit>}
-      <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={{ flexGrow: 1, paddingHorizontal: ARA.l, paddingBottom: ARA.m, width: '100%', maxWidth: 760, alignSelf: 'center' }}>
+      <ScrollView ref={kay} keyboardShouldPersistTaps="handled" contentContainerStyle={{ flexGrow: 1, paddingHorizontal: ARA.l, paddingBottom: ARA.m, width: '100%', maxWidth: 760, alignSelf: 'center' }}>
         {sonuc ? (
           <View>
             {benimSonuc && benimSonuc.yer === 1 && !sonuc.berabere ? <Kutlama /> : null}
@@ -345,7 +348,7 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
         ) : null}
         {bitti ? null : <>
         {masa.izleyen && masa.izleyen.length ? <Yazi boy="kucuk" renk={r.soluk} stil={{ marginTop: ARA.s }}>{`İzleyen: ${masa.izleyen.join(', ')}`}</Yazi> : null}
-        {g.bolgeler.map((b, i) => <Bolge key={b.el || b.ad === "Elin" ? "el" : b.masa ? "masa" : b.istaka ? "per" : b.tur + (b.no || (b.kapali ? "k" : ""))} b={b} yap={bYap} sor={bSor} secim={secim} setSecim={bSec} hamleNo={masa.hamleNo} ek={b.coklu ? kartta : null} tekBolge={tekBolge} elSay={elSay} />)}
+        {g.bolgeler.map((b, i) => <Bolge key={b.el || b.ad === "Elin" ? `el${b.no || ""}` : b.masa ? "masa" : b.istaka ? "per" : b.tur + (b.no || (b.kapali ? "k" : ""))} b={b} yap={bYap} sor={bSor} secim={secim} setSecim={bSec} hamleNo={masa.hamleNo} ek={b.coklu ? kartta : null} tekBolge={tekBolge} elSay={elSay} />)}
         </>}
       </ScrollView>
       {sonuc ? (

@@ -27,3 +27,11 @@ test('Son Viraj: hiçbir kart düz kart sesiyle oynanmaz, sessiz sözlerin sesi 
   const b = (a, m) => sesBul(a, 'sonviraj', m); expect(b('kart', 'Kör Far attın.')).toBe('kart'); expect(b('kart', 'Cem oyuncusuna Kör Far oynadın.')).toBe('farkir'); expect(b('pisti', 'Gizli görevin tamamlandı: Risk Sever.')).toBe('pitalkis'); expect(b('pisti', "2. seviyeye yükseldin: Hızın artar")).toBe('vitesyuk');
   expect(b('yol', 'Otoyol bölgesine girdin.')).toBe('kamyongec'); expect(sessizSes('sonviraj:col', 'Yavaşladın.')).toBe('yavasla'); expect(sessizSes('sonviraj', 'Bora yavaşladı.')).toBe('yavasla'); expect(sessizSes('sonviraj', 'Parça sandığı buldun.')).toBe('sandik'); expect(sessizSes('pisti', 'Bora yavaşladı.')).toBe(null);
 });
+test('Kaos Düellosu ve Olay Ufku: kodda geçen her sesin dosyası var', () => {
+  for (const o of ['kaos', 'olayufku']) {
+    const k = readFileSync(new URL(`../src/oyunlar/${o}.js`, import.meta.url), 'utf8'), l = [];
+    for (const x of k.matchAll(/b\.(yap|yaz|ozel)\(/g)) { const satir = k.slice(x.index, k.indexOf(');', x.index)); for (const y of satir.matchAll(/, '([a-z]+)'(?=,|$)/g)) l.push(y[1]); }
+    for (const x of k.matchAll(/(?:SES|BIRIM_SES) = (\[.*?\]);/g)) l.push(...[...x[1].matchAll(/'(\w+)'/g)].map((y) => y[1])); for (const x of k.matchAll(/ses = (.*?);/g)) l.push(...[...x[1].matchAll(/[:?]\s*'([a-z]{3,})'/g)].map((y) => y[1])); for (const x of k.matchAll(/ses = '(\w+)'/g)) l.push(x[1]);
+    const sozcuk = new Set(['diger', 'kredi', 'zehir', 'yanma', 'kilitlendi']); expect(l.length).toBeGreaterThan(30); expect([...new Set(l)].filter((x) => !sozcuk.has(x) && !var_.has(sesBul(x, o)))).toEqual([]);
+  }
+});

@@ -477,6 +477,42 @@ function Pist({ b }) {
   );
 }
 
+// Olay Ufku haritası: dışta 24, içte 16 karelik iki halka. Bilgi listede ve rotorda okunur, çizim yalnız görenler içindir
+const UZAY_SIMGE = { kapi: 'M0-2.700 2.700 0 0 2.700-2.700 0Z', kozmik: 'M0-2.800.7-.7 2.800 0 .7.7 0 2.800-.7.7-2.800 0-.7-.7Z', tamir: 'M-.8-2.400H.8V-.8H2.400V.8H.8V2.400H-.8V.8H-2.400V-.8H-.8Z', solucan: 'M0-2.400a2.400 2.400 0 1 0 2.400 2.400M0-1a1 1 0 1 0 1 1', cekirdek: 'M0-2.800 2.400-1.300V1.300L0 2.800-2.400 1.300V-1.300Z', dusman: 'M-2.200-2.200 2.200 2.200M2.200-2.200-2.200 2.200', kesif: 'M0-2.500a2.500 2.500 0 1 0 .1 0M1.800 1.800 3 3' };
+function Uzay({ b }) {
+  const { r } = useTema(), { width } = useWindowDimensions(), en = Math.min(width - ARA.l * 2, 340), SAHIP = [null, r.safran, '#5FE0CF', '#FF9285'], kn = (kat, i, d = 0) => { const n = kat ? 16 : 24, a = (i / n) * Math.PI * 2 - Math.PI / 2, y = (kat ? 31 : 52) + d; return [60 + Math.cos(a) * y, 60 + Math.sin(a) * y]; };
+  const kare = (q, kat, i) => { const [x, y] = kn(kat, i), [t, s, e, sv] = q, cizgi = t === 'solucan' || t === 'dusman' || t === 'kesif', rk = kat ? '#FFC145' : '#7FC8F0'; return (
+    <G key={`${kat}${i}`} transform={`translate(${x} ${y})`}><Circle r="5" fill={SAHIP[s] || '#17213D'} stroke={e ? '#FF5A4D' : rk} strokeWidth={e ? 1.6 : 0.8} />{UZAY_SIMGE[t] ? <Path d={UZAY_SIMGE[t]} fill={cizgi ? 'none' : '#FFFFFF'} stroke={cizgi ? '#FFFFFF' : 'none'} strokeWidth="1" strokeLinecap="round" /> : s ? <Circle r={sv > 1 ? 2.6 : 1.5} fill="#17213D" /> : null}</G>); };
+  const say = {};
+  return (
+    <View {...GIZLI} style={{ alignItems: 'center', paddingVertical: 6 }}>
+      <Svg width={en} height={en} viewBox="0 0 120 120">
+        <Rect width="120" height="120" rx="6" fill="#0B1020" />{Array.from({ length: 46 }, (_, i) => <Circle key={i} cx={(i * 37.7) % 120} cy={(i * 71.3 + i * i) % 120} r={i % 5 ? 0.35 : 0.7} fill="#FFFFFF" opacity={0.35 + (i % 4) * 0.18} />)}
+        <Circle cx="60" cy="60" r="52" fill="none" stroke="#38BDF8" strokeWidth=".7" opacity=".7" /><Circle cx="60" cy="60" r="31" fill="none" stroke="#F59E0B" strokeWidth=".7" opacity=".7" />
+        {[0, 1, 2, 3].map((i) => { const [x, y] = kn(0, i * 6), [u, v] = kn(1, i * 4); return <Path key={i} d={`M${x} ${y}L${u} ${v}`} stroke="#DCC3D6" strokeWidth="1" strokeDasharray="1.500 1.500" />; })}
+        <Circle cx="60" cy="60" r="13" fill="#F59E0B" opacity=".18" /><Circle cx="60" cy="60" r="8.500" fill="#FFC145" /><Circle cx="57.500" cy="57.500" r="3" fill="#FFF3DA" />
+        {b.dis.map((q, i) => kare(q, 0, i))}{b.ic.map((q, i) => kare(q, 1, i))}
+        {b.kd >= 0 ? (() => { const [x, y] = kn(1, b.kd); return <G transform={`translate(${x} ${y})`}><Circle r="7" fill="#000" stroke="#C084FC" strokeWidth="1.600" /><Path d="M-10 2.500Q0-4.500 10-2.500Q0 5-10 2.500" fill="none" stroke="#C084FC" strokeWidth="1.300" /></G>; })() : null}
+        {b.gemiler.map((g, i) => { const a = `${g.kat}${g.yer}`, n = (say[a] = (say[a] || 0) + 1) - 1, [x, y] = kn(g.kat, g.yer, (g.kat ? -9 : 0) + (g.kat ? -1 : 0) * n * 5 - (g.kat ? 0 : n * 5)), aci = (g.yer / (g.kat ? 16 : 24)) * 360 + 90; return <G key={i} transform={`translate(${x} ${y}) rotate(${aci})`}><Path d="M0-5.200 3.600 4 0 2.200-3.600 4Z" fill={SAHIP[g.r]} stroke="#000" strokeWidth=".9" /></G>; })}
+      </Svg>
+    </View>
+  );
+}
+
+// Kaos Düellosu: karşı karşıya iki kalkan, ailenin simgesi, can çubuğu, zırh, birim ve tuzak sayısı
+const AILE_RENK = ['#FF7A3D', '#7FA6C9', '#8CCB3F', '#FFD869', '#B78CFF'], AILE_SIMGE = ['M4-16-10 2H-1L-5 16 10-3H1Z', 'M0-16 13-11V1C13 9 6 14 0 17-6 14-13 9-13 1V-11Z', 'M0-16C8-5 12 0 12 6A12 11 0 0 1-12 6C-12 0-8-5 0-16Z', 'M-5-15H5V-5H15V5H5V15H-5V5H-15V-5H-5Z', 'M0-17 4.500-5 17-4 7 4 11 16 0 9-11 16-7 4-17-4-4.500-5Z'];
+function Duello({ b }) {
+  const { r } = useTema(), { width } = useWindowDimensions(), en = Math.min(width - ARA.l * 2, 420);
+  const taraf = (t, x, ben) => { const oran = Math.max(0, Math.min(1, t.can / t.tam)), cx = x + 48; return (
+    <G key={x}><Rect x={x + 2} y="2" width="92" height="84" rx="6" fill={r.ortuKoyu} stroke={ben ? r.safran : r.kenar} strokeWidth="2" /><Circle cx={cx} cy="30" r="22" fill={AILE_RENK[t.aile]} /><Path d={AILE_SIMGE[t.aile]} transform={`translate(${cx} 30)`} fill="#1E0A1D" />
+      {t.zirh ? <G transform={`translate(${x + 82} 16)`}><Path d="M0-10 9-7V2C9 7 4 10 0 12-4 10-9 7-9 2V-7Z" fill="#DCE6F2" stroke="#1E0A1D" strokeWidth="1.500" /><SayiYaz x={0} y={5} t={t.zirh} f="#1E0A1D" b={11} /></G> : null}
+      {t.zehir ? <Path d="M0-8C4-2 6 0 6 3A6 5.500 0 0 1-6 3C-6 0-4-2 0-8Z" transform={`translate(${x + 14} 16)`} fill="#8CCB3F" stroke="#fff" strokeWidth="1" /> : null}{t.yanma ? <Path d="M0-9C5-3 7 1 5 5 3 9-3 9-5 5-7 1-2-1 0-9Z" transform={`translate(${x + 14} 40)`} fill="#FF7A3D" stroke="#fff" strokeWidth="1" /> : null}
+      <Rect x={x + 8} y="58" width="80" height="14" rx="3" fill="#000" stroke={r.fildisi} strokeWidth="1" /><Rect x={x + 9} y="59" width={78 * oran} height="12" rx="2" fill={oran > 0.5 ? '#1E8A55' : oran > 0.25 ? '#B97A0B' : '#C2263C'} /><SayiYaz x={cx} y={69} t={t.can} f="#fff" b={11} />
+      {Array.from({ length: t.birim }, (_, i) => <Rect key={`b${i}`} x={x + 10 + i * 12} y="76" width="9" height="7" rx="1.500" fill={r.cini} />)}{Array.from({ length: t.tuzak }, (_, i) => <Path key={`t${i}`} d={`M${x + 74 + i * 11} 83l4.500-8 4.500 8Z`} fill={r.nar} />)}
+    </G>); };
+  return <View {...GIZLI} style={{ alignItems: 'center', paddingVertical: 6 }}><Svg width={en} height={en * 0.42} viewBox="0 0 212 88">{taraf(b.taraflar[1], 0, true)}{taraf(b.taraflar[0], 116, false)}<Path d="M99 30 113 58M113 30 99 58" stroke={r.fildisi} strokeWidth="4" strokeLinecap="round" /></Svg></View>;
+}
+
 function Kelime({ b }) {
   const { r } = useTema();
   const { width } = useWindowDimensions();
@@ -499,9 +535,9 @@ export default function Bolge({ b, elSay, yap, sor, secim, setSecim, hamleNo, ek
   const [acik, setAcik] = useState(!b.kapali);
   const okuyucu = useOkuyucu();
   const sessiz = !izleyici && sessizMi(b);
-  const adsiz = tekBolge || sessiz || b.adsiz || ['yol', 'kizma', 'emlak', 'pist'].includes(b.tur);
+  const adsiz = tekBolge || sessiz || b.adsiz || ['yol', 'kizma', 'emlak', 'pist', 'uzay', 'duello'].includes(b.tur);
   if (b.gizleBos && !(b.ogeler || b.taslar).length) return null;
-  const T = { liste: Liste, tahta: Tahta, tavla: Tavla, dort: Dort, zincir: Zincir, perler: Perler, siralar: Siralar, mangala: Mangala, tombala: TombalaKart, yol: Yol, kizma: Kizma, emlak: Emlak, pist: Pist, kelime: Kelime, harfler: Harfler, soru: Soru }[b.tur];
+  const T = { liste: Liste, tahta: Tahta, tavla: Tavla, dort: Dort, zincir: Zincir, perler: Perler, siralar: Siralar, mangala: Mangala, tombala: TombalaKart, yol: Yol, kizma: Kizma, emlak: Emlak, pist: Pist, uzay: Uzay, duello: Duello, kelime: Kelime, harfler: Harfler, soru: Soru }[b.tur];
   const { r } = useTema(), ortu = !izleyici && ((b.masa && !TAHTA.includes(b.tur)) || ORTU.includes(b.tur)), buyur = ortu || (!izleyici && !b.kapali && (TAHTA.includes(b.tur) || b.kolon));
   return (
     <View {...(sessiz ? GIZLI : null)} style={{ marginTop: ARA.m, ...(buyur ? { flexGrow: 1, justifyContent: 'center' } : {}), ...(ortu ? { backgroundColor: r.ortu, borderRadius: 4 } : {}) }}>

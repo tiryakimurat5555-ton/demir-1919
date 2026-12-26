@@ -274,3 +274,48 @@ hurda|tek|8|Real recording of a person throwing scrap metal parts onto a pile, c
 dumanbomba|tek|8|Real recording of a smoke canister popping and hissing smoke, with pauses, no music
 carkdon|uzun|8|Real recording of a wooden prize wheel spinning with a clicking pointer and slowing down, no music
 gokgurultu|uzun|8|Real recording of a thunder clap followed by heavy rain on a car roof, no music
+kiliccek|tek|8|Real recording of a person drawing a sword from a metal scabbard, with pauses, no music
+yumrukvur|tek|8|Real recording of a hard punch hitting a leather body armor, dull thud, with pauses, no music
+kalkanvur|tek|8|Real recording of a sword striking a metal shield, with pauses, no music
+okdelme|tek|8|Real recording of an arrow hitting and piercing thick wood, with pauses, no music
+zehirkayna|uzun|8|Real recording of thick liquid bubbling and hissing in a small pot, no music
+alevparla|tek|8|Real recording of a sudden burst of flame whooshing up, with pauses, no music
+kesik|tek|8|Real recording of a knife slicing quickly through leather, with pauses, no music
+sifacan|tek|8|Real recording of a small crystal bowl being struck softly, clear ring, with pauses, no music
+kapankur|tek|8|Real recording of a person setting a metal spring trap, ratchet clicks, with pauses, no music
+kapankapan|tek|8|Real recording of a steel animal trap snapping shut, with pauses, no music
+buzcatla|tek|8|Real recording of thick ice cracking and breaking, with pauses, no music
+simsek|tek|8|Real recording of a sharp close lightning crack with electric crackle, with pauses, no music
+kurtulu|uzun|8|Real recording of a single wolf howling at night, no music
+robotses|tek|8|Real recording of a robot arm servo motor moving and stopping, with pauses, no music
+buyuruzgar|tek|8|Real recording of a magical shimmering whoosh of small chimes in wind, with pauses, no music
+siyril|tek|8|Real recording of a cloth cape swishing fast through the air, with pauses, no music
+zirhgiy|tek|8|Real recording of a person putting on chain mail armor, metal rattling, with pauses, no music
+gongvur|tek|8|Real recording of a large gong being struck once and ringing, with pauses, no music
+agiradim|tek|8|Real recording of heavy armored footsteps on a stone floor, with pauses, no music
+kemikdagil|tek|8|Real recording of dry bones and wood pieces collapsing onto stone, with pauses, no music
+saatkur|tek|8|Real recording of a person winding a mechanical clock with a key, with pauses, no music
+arenahey|uzun|8|Real recording of a crowd in a stone arena roaring and cheering, no music
+govdedus|tek|8|Real recording of a person in metal armor falling onto a stone floor, with pauses, no music
+roketates|uzun|8|Real recording of a short rocket thruster burst igniting and fading, no music
+havakilidi|tek|8|Real recording of a pneumatic airlock door hissing and sliding open, with pauses, no music
+elektrikark|tek|8|Real recording of a strong electric arc zap, with pauses, no music
+vakum|uzun|8|Real recording of a deep powerful suction whoosh pulling air into a huge pipe, rumbling, no music
+cizirti|tek|8|Real recording of a radio tuning through static with faint signals, with pauses, no music
+sonarvur|tek|8|Real recording of a submarine sonar ping echoing, with pauses, no music
+havalianahtar|tek|8|Real recording of a mechanic using a pneumatic impact wrench in short bursts, with pauses, no music
+govdecarp|tek|8|Real recording of two large metal hulls colliding with a deep clang, with pauses, no music
+kukreme|tek|8|Real recording of a large beast growling and roaring deeply, with pauses, no music
+gucgit|uzun|8|Real recording of a large machine powering down, electric hum falling to silence, no music
+kontrolhey|uzun|8|Real recording of people in a control room cheering and clapping, no music
+telsizbip|tek|8|Real recording of a walkie talkie beep and click, with pauses, no music
+ortarena|ortam|30|Field recording of a large stone hall with burning torches, distant echo, steady ambience, no music
+ortgemiic|ortam|30|Field recording of the inside of a spaceship cabin, steady ventilation and soft electronic hum, steady ambience, no music
+ortcekirdek|ortam|30|Field recording of a deep low rumbling space station core, slow heavy hum, steady ambience, no music
+miknatis|tek|8|Real recording of a strong magnet snapping onto a metal plate, with pauses, no music
+solucan|uzun|8|Real recording of a powerful wind whoosh rushing through a long tunnel and fading, no music
+kristal|tek|8|Real recording of small glass crystals clinking together, with pauses, no music
+enerjiac|tek|8|Real recording of a heavy electrical switch being thrown and a transformer buzzing, with pauses, no music
+kayadus|tek|8|Real recording of a person dumping stones onto a metal sheet, loud clatter, with pauses, no music
+iksirac|tek|8|Real recording of a person pulling a cork out of a glass bottle with a pop, with pauses, no music
+dronevizilti|uzun|8|Real recording of a quadcopter drone flying past, buzzing propellers, no music

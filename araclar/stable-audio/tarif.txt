@@ -263,3 +263,45 @@ hurda|the sound of scrap metal clattering
 dumanbomba|the sound of a smoke canister hissing
 carkdon|the sound of a prize wheel spinning and clicking
 gokgurultu|the sound of thunder and heavy rain
+kiliccek|the sound of a sword being drawn
+yumrukvur|the sound of a hard punch thud
+kalkanvur|the sound of a sword striking a metal shield
+okdelme|the sound of an arrow piercing wood
+zehirkayna|the sound of thick liquid bubbling and hissing
+alevparla|the sound of a burst of flame
+kesik|the sound of a knife slicing
+sifacan|the sound of a small crystal bowl ringing
+kapankur|the sound of a metal spring mechanism clicking
+kapankapan|the sound of a steel trap snapping shut
+buzcatla|the sound of thick ice cracking
+simsek|the sound of a lightning crack
+kurtulu|the sound of a wolf howling
+robotses|the sound of a robot servo motor moving
+buyuruzgar|the sound of a shimmering whoosh of chimes
+siyril|the sound of a fast cloth swish
+zirhgiy|the sound of chain mail rattling
+iksirac|the sound of a cork popping out of a bottle
+gongvur|the sound of a gong being struck
+agiradim|the sound of heavy footsteps on stone
+kemikdagil|the sound of bones clattering on stone
+saatkur|the sound of winding a mechanical clock
+arenahey|the sound of a crowd roaring and cheering
+govdedus|the sound of metal armor falling on stone
+roketates|the sound of a rocket thruster burst
+havakilidi|the sound of a pneumatic door hissing open
+elektrikark|the sound of an electric arc zap
+vakum|the sound of a deep suction whoosh
+enerjiac|the sound of an electrical switch and buzzing
+cizirti|the sound of radio static
+sonarvur|the sound of a sonar ping
+havalianahtar|the sound of a pneumatic impact wrench
+dronevizilti|the sound of a quadcopter drone
+kayadus|the sound of stones clattering on metal
+govdecarp|the sound of a deep metal collision
+kukreme|the sound of a large beast roaring
+gucgit|the sound of a machine powering down
+kontrolhey|the sound of people cheering and clapping indoors
+telsizbip|the sound of a walkie talkie beep
+miknatis|the sound of a magnet snapping onto metal
+solucan|the sound of a wind whoosh through a tunnel
+kristal|the sound of glass crystals clinking

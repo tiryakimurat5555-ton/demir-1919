@@ -31,6 +31,9 @@ const MEKAN = {
   buzdag: { ortam: 'ortbuzdag', sira: 'sinyal', kazandin: 'yarishey', bitis: 'yarishey', kaybettin: 'motorsus' },
   camurorman: { ortam: 'ortcamur', sira: 'sinyal', kazandin: 'yarishey', bitis: 'yarishey', kaybettin: 'motorsus' },
   colyol: { ortam: 'ortcolyol', sira: 'sinyal', kazandin: 'yarishey', bitis: 'yarishey', kaybettin: 'motorsus' },
+  arena: { ortam: 'ortarena', sira: 'gongvur', kazandin: 'arenahey', bitis: 'arenahey', kaybettin: 'govdedus' },
+  uzay: { ortam: 'ortgemiic', sira: 'telsizbip', kazandin: 'kontrolhey', bitis: 'kontrolhey', kaybettin: 'gucgit' },
+  cekirdek: { ortam: 'ortcekirdek', sira: 'telsizbip', kazandin: 'kontrolhey', bitis: 'kontrolhey', kaybettin: 'gucgit' },
   bahce: { ortam: 'ortbahce', sira: 'sira', kazandin: 'nazikalkis', bitis: 'nazikalkis', kaybettin: 'kahveoo' },
 };
 // Tahtanın sesleri: takas ve ipotek imzası her tahtada aynıdır, gerisi tahtaya özgüdür
@@ -62,6 +65,7 @@ const OYUN = {
     [[/Lastik patladı/, 'lastikpat'], [/Kaza/, 'kaza'], [/Benzin bitti/, 'motorsus'], [/Hız sınırı/, 'siren'], [/Kırmızı ışık/, 'fren'], [/Tamir/, 'tamir'], [/Yedek lastik|Patlamaz/, 'bijon'], [/Benzin|Yedek depo/, 'benzin'], [/Yeşil ışık|Geçiş|Usta/, 'motorac'], [/Sınır sonu/, 'yol']], ['saldiri', 'topla', 'pisti']],
   barut: ['kedi', { batti: 'patlama', su: 'sondur', ihale: 'saldiri', zil: 'pas', ceza: 'fitil' }, [[/patlayan kediyi çek/, 'kedifitil'], [/tur oyna/, 'saldiri']], ['saldiri']],
   sonviraj: svSes('sehir'), 'sonviraj:otoyol': svSes('otoyol'), 'sonviraj:buz': svSes('buzdag'), 'sonviraj:orman': svSes('camurorman'), 'sonviraj:col': svSes('colyol'),
+  kaos: ['arena', {}], olayufku: ['uzay', {}], 'olayufku:ic': ['cekirdek', {}],
   mangala: ['bozkir', { tas: 'cakildag', topla: 'kuyutopla', taskaristir: 'kuyutopla', zil: 'cakilhazine', elbitti: 'kuyutopla' }],
   domino: ['ada', { tas: 'domino', taskaristir: 'dominokar', tekkart: 'buz', topla: 'cip', ceza: 'kahveoo', elbitti: 'kahveey' }],
   yalanci: ['gemi', { zar: 'zarbardak', teklif: 'masrapa', saldiri: 'saldiri', ceza: 'mirilti', zil: 'gemizili', pisti: 'korsanhey' }],

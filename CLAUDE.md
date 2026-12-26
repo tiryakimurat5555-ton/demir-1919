@@ -24,7 +24,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 
 ## Yapı
 - src/cekirdek/masa.js: oyun modülü sözleşmesi (dosya başında), olaylar (b.yap → "Defne attı" / "attın"), hamle denetimi, kişiye özel görünüm.
-- src/oyunlar/*.js: 27 oyun; her biri kur, hamleler, dogrula?, serbest?, oyna, bot(0 kolay 1 orta 2 zor), gorunum. index.js listeler.
+- src/oyunlar/*.js: 29 oyun; her biri kur, hamleler, dogrula?, serbest?, oyna, bot(0 kolay 1 orta 2 zor), gorunum. index.js listeler.
   gorunum → {durum, oyuncular[], bolgeler[], eylemler[], bilgi, duzen}. Bölge türleri src/arayuz/bolgeler.js'te:
   sira (coklu, grup, istaka, masa, el, kolon, buyuk, tekOge), siralar (satirlar), tahta dogrudan (tek adımlık hamle listesi), mangala (benim, rakip, hz), liste, tahta (gidis: kaynak → hedef), tavla, dort, zincir, perler, tombala, yol, kizma, emlak, kelime, harfler, soru.
 - src/cekirdek/sunucu.js: SunucuCekirdegi (hesap, lobi, masa, sohbet, arkadaş, engel, şikâyet, davet, seviye). Telefonda src/sunucu/yerel.js
@@ -130,6 +130,10 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - 17.5 (26 Aralık, Murat: "Birinin masasına girdiğimizde ve çıktığımızda da ses efektleri var mı"): masadakiler duyuyordu, giren ve çıkan kendisi duymuyordu; App.js istekli katildi/ayrildi çalar. Kendi masasını kurarken ses yok.
 - 17.6 (26 Aralık, Murat: "Yeni eklediğimiz oyunun eksik ses efekti kaldı mı"): Son Viraj'a 13 ses daha (yavaşlama, parça sandığı, seviye, görev, kombo, kart sesleri). tema.js SV_SOZ olayın sözüne, SV_SESSIZ sunucunun sessiz yolladığı söze bakar (`sessizSes`);
   yalnız uygulamada, sunucu değişmedi. Masa.js sesleri artık çevrilmiş ada göre teker (bir hamlede iki ayrı kart sesi çıkabilir).
+- 18.0 (26 Aralık, Murat iki tasarımını yazısız gönderdi: olay_ufku_tasarim.zip, kaos_duellosu_tasarim.zip; Son Viraj'daki gibi oyuna eklendi): Kaos Düellosu (src/oyunlar/kaos.js, kaosveri.js; şartname belgeler/KAOS-DUELLOSU.md) ve
+  Olay Ufku (olayufku.js, olayufkuveri.js; belgeler/OLAY-UFKU.md, OLAY-UFKU-2.md). Benim yorumlarım iki dosyanın başında yazılı. Kaos'ta 400 kart tek etki diliyle yazılır (h3 y2 gibi), kartın metni aynı yerden üretilir; yeni kart = kaosveri.js'e satır.
+  Bilgisayar hamleyi kopya masada dener (src/oyunlar/deneme.js, `b.deneme`); yeni karmaşık oyunda aynı yol kullanılabilir. Yeni bölge türleri: `uzay`, `duello`. Görünümde `basa`: değişince sayfa başa kayar. Olay Ufku'nda bütün sorular d.kuyruk'tan geçer, ilerle() yürütür.
+  Denge (botlarla): Kaos'ta Rün Büyücüsü ve Biyo-Simyacı zayıf, Toprak Elementali ve Işık Rahibi güçlü; Olay Ufku'nda Korvet ve Madenci güçlü. Şartnamenin kendisi böyle, Murat'a söylendi. testler/kaos.test.js, olayufku.test.js.
 
 ## Sunucu
 - Galaktik'in Cloudflare hesabında ayrı Worker `masabasi`, ayrı Durable Object. Adresler src/sunucu/ayar.js (önce alan adı, sonra workers.dev yedeği); Murat yeni alan adı alınca başa eklenir.
