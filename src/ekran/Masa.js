@@ -10,7 +10,7 @@ import { oyunBul } from '../oyunlar';
 import { cal, ortam } from '../ses/ses';
 import { sade } from '../arayuz/sade';
 import { derli } from '../arayuz/derli';
-import { sesAnahtari, sesBul, sessizSes } from '../ses/tema';
+import { sesAnahtari, sesBul, sessizSes, ekSes } from '../ses/tema';
 import { okuyucuAcik, olaySoyle, soyle } from '../ses/anlatici';
 import { ayarMetni, Kurallar, Secenekler } from './OyunSayfasi';
 import { MenuDugmesi, UygulamaMenusu } from './Menu';
@@ -42,7 +42,7 @@ function useOlaylar(masa) {
     giden.forEach((a) => parca.push(`${a} masadan ayrıldı.`));
     mesaj.forEach((s) => parca.push(`${s.ad} yazdı: ${s.m}`));
     // Aynı anda çok ses çıkmasın: farklı sesler kısa aralıkla, en çok dört
-    const anahtar = sesAnahtari(masa.oyun, masa.ayar, masa.g), duyulan = new Set(), sesler = yeni.map((o) => ({ ad: o.ses === 'bitis' ? null : o.ses || sessizSes(anahtar, o.m), m: o.m }))
+    const anahtar = sesAnahtari(masa.oyun, masa.ayar, masa.g), duyulan = new Set(), sesler = yeni.flatMap((o) => { const ek = o.ses && ekSes(anahtar, o.m); return [{ ad: o.ses === 'bitis' ? null : o.ses || sessizSes(anahtar, o.m), m: o.m }, ...(ek ? [{ ad: ek }] : [])]; })
       .filter((x) => { const a = x.ad && sesBul(x.ad, anahtar, x.m); if (!a || duyulan.has(a)) return false; duyulan.add(a); return true; }).slice(-4);
     if (giden.length) sesler.push({ ad: 'ayrildi' });
     if (mesaj.length) sesler.push({ ad: 'mesaj' });

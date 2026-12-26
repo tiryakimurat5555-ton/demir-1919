@@ -319,3 +319,11 @@ enerjiac|tek|8|Real recording of a heavy electrical switch being thrown and a tr
 kayadus|tek|8|Real recording of a person dumping stones onto a metal sheet, loud clatter, with pauses, no music
 iksirac|tek|8|Real recording of a person pulling a cork out of a glass bottle with a pop, with pauses, no music
 dronevizilti|uzun|8|Real recording of a quadcopter drone flying past, buzzing propellers, no music
+lazerates|tek|8|Real recording of a high voltage capacitor bank discharging with a sharp loud zap, with pauses, no music
+gayger|uzun|8|Real recording of a geiger counter clicking rapidly near a radioactive source, no music
+ucusgec|tek|8|Real recording of a fast jet aircraft flying past very close, doppler whoosh, with pauses, no music
+kaskvur|tek|8|Real recording of a metal helmet being hit with a hammer, ringing, with pauses, no music
+mumsondur|tek|8|Real recording of a burning torch being put out in a bucket of water, short sizzle, with pauses, no music
+kitapkapa|tek|8|Real recording of a person slamming a large heavy book shut, with pauses, no music
+yorgunnefes|tek|8|Real recording of an exhausted man breathing out heavily, with pauses, no music
+tahtavur|tek|8|Real recording of an axe chopping into a wooden shield, with pauses, no music

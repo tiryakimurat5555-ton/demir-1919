@@ -1,7 +1,7 @@
 // Ses temaları: çevrilen her adın dosyası var mı, her oyunun mekânı var mı
 import { test, expect } from 'bun:test';
 import { readFileSync, readdirSync } from 'fs';
-import { MEKANLAR, OYUN_SESLERI, sesBul, sessizSes, ortamAdi } from '../src/ses/tema';
+import { MEKANLAR, OYUN_SESLERI, sesBul, sessizSes, ekSes, ortamAdi, SOZ_SESLERI } from '../src/ses/tema';
 import { KART } from '../src/oyunlar/sonvirajveri';
 import { OYUNLAR } from '../src/oyunlar';
 const var_ = new Set([...readFileSync(new URL('../src/ses/liste.js', import.meta.url), 'utf8').matchAll(/^  (\w+):/gm)].map((x) => x[1]));
@@ -34,4 +34,14 @@ test('Kaos Düellosu ve Olay Ufku: kodda geçen her sesin dosyası var', () => {
     for (const x of k.matchAll(/(?:SES|BIRIM_SES) = (\[.*?\]);/g)) l.push(...[...x[1].matchAll(/'(\w+)'/g)].map((y) => y[1])); for (const x of k.matchAll(/ses = (.*?);/g)) l.push(...[...x[1].matchAll(/[:?]\s*'([a-z]{3,})'/g)].map((y) => y[1])); for (const x of k.matchAll(/ses = '(\w+)'/g)) l.push(x[1]);
     const sozcuk = new Set(['diger', 'kredi', 'zehir', 'yanma', 'kilitlendi']); expect(l.length).toBeGreaterThan(30); expect([...new Set(l)].filter((x) => !sozcuk.has(x) && !var_.has(sesBul(x, o)))).toEqual([]);
   }
+});
+test('Kaos Düellosu ve Olay Ufku: söz kuralları', () => {
+  expect([...new Set(SOZ_SESLERI)].filter((x) => !var_.has(x))).toEqual([]);
+  const k = (a, m) => sesBul(a, 'kaos', m), o = (a, m) => sesBul(a, 'olayufku:ic', m);
+  // Hedefin ya da oyuncunun adı değil, oynanan kart sesi belirler
+  expect(k('buzcatla', 'Kurt Ali Buzul Kalesi birimine Alev Dalgası oynadı.')).toBe('alevparla'); expect(k('kart', 'Kurt Ali Yedek Parça oynadı.')).toBe('havalianahtar'); expect(k('kiliccek', 'Şifa Çürütme oynadın.')).toBe('fincankir');
+  expect(k('yumrukvur', 'Tur başı. Sen: 3 can gitti, 20 kaldı, zehir 2.')).toBe('zehirkayna'); expect(k('yumrukvur', 'Ada: 3 can gitti, 20 kaldı.')).toBe('yumrukvur'); expect(ekSes('kaos', 'Ada: 5 can gitti, 9 kaldı, sersemledi.')).toBe('kaskvur');
+  expect(sessizSes('kaos', 'Ada: sonraki tur manası 1 eksik.')).toBe('mumsondur'); expect(sessizSes('kaos', 'Ada: susturuldu.')).toBe('kitapkapa'); expect(sessizSes('kaos', 'Sen: Alfa Kurdu 2 can.')).toBe('tahtavur'); expect(sessizSes('kaos', 'Ada: Alfa Kurdu geldi, 4 can.')).toBe(null); expect(sessizSes('kaos', 'Ada sersemlemedi, az önce toparlandı.')).toBe(null);
+  expect(o('govdecarp', 'Mayına çarptı, 2 hasar aldın, gövden 8.')).toBe('patlama'); expect(o('govdecarp', 'Ada 2 hasar aldı, gövdesi 8.')).toBe('govdecarp'); expect(o('kukreme', 'Karşında İyon Sülüğü. Gücü 5. Yenilirsen 1 hasar.')).toBe('elektrikark'); expect(o('kukreme', 'Ada karşısında Galaktik Leviathan, gücü 8.')).toBe('kukreme');
+  expect(o('elektrikark', 'Ada Bora oyuncusuna lazer attı.')).toBe('lazerates'); expect(o('elektrikark', 'Ada Bora oyuncusuna EMP Darbesi oynadı.')).toBe('elektrikark'); expect(sessizSes('olayufku', 'Gemin kilitlendi, sonraki tur gidemezsin.')).toBe('gucgit'); expect(ekSes('olayufku', 'Ada kilitlendi.')).toBe(null);
 });

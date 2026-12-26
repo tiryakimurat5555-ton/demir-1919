@@ -137,6 +137,8 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - 18.1 (26 Aralık, Murat Olay Ufku'nun ekran görüntüsünü yazısız gönderdi: gemi seçiminden sonra odak Menü'de, harita üstten kesik). Listeden seçilen satır kaybolunca odak her oyunda durum satırına taşınır (`satirDuruyor`); seçim bitince de sayfa başa döner;
   harita ekran boyuna ve yazı boyuna göre küçülür. Yalnız uygulama değişti.
 - 18.2 (26 Aralık, Murat: "Oyunları derli toplu hale getir"): 29 oyun ölçüldü, 26'sı tek ekrana sığıyordu; Olay Ufku, Kaos Düellosu ve Son Viraj toplandı (src/arayuz/derli.js, bolgeler.js `Kart`, Masa.js `kutu`). Yalnız uygulama değişti. testler/derli.test.js.
+- 18.3 (26 Aralık, Murat: "son eklediğimiz iki oyunu tekrardan incele eksik ses efektti var mı"): 8 yeni ses; tema.js'te Kaos kartları adına göre (KD_KART), Olay Ufku'nda hasar nedeni, düşman, kozmik olay ve kart kendi sesini çalar. OYUN satırında altıncı sıra söz işlevi,
+  yedinci sıra asıl sesin yanında ikinci ses (`ekSes`). Yalnız uygulama değişti. Denetim yolu: botlarla oynat, her olayın sözünü ve sesBul sonucunu say.
 
 ## Sunucu
 - Galaktik'in Cloudflare hesabında ayrı Worker `masabasi`, ayrı Durable Object. Adresler src/sunucu/ayar.js (önce alan adı, sonra workers.dev yedeği); Murat yeni alan adı alınca başa eklenir.

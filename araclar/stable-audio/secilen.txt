@@ -392,3 +392,12 @@ dronevizilti dronevizilti_2-0@1 1.6 -23
 miknatis miknatis_2-0 .4 -21
 solucan solucan_3-0@.1 2 -21
 kristal kristal_2-0@.3 1 -22
+lazerates lazerates_2-2 .7 -21
+gayger gayger_2-0@.5 1.2 -22
+ucusgec ucusgec_1-0@0.60 1.6 -21
+kaskvur kaskvur_2-2 .7 -21
+mumsondur mumsondur_1-0 1 -22
+kitapkapa kitapkapa_3-1 .35 -20
+yorgunnefes yorgunnefes_3-0 1 -22
+tahtavur tahtavur_3-0 .25 -20
+tahtavur_2 tahtavur_1-1 .5 -20

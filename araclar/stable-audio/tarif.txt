@@ -305,3 +305,11 @@ telsizbip|the sound of a walkie talkie beep
 miknatis|the sound of a magnet snapping onto metal
 solucan|the sound of a wind whoosh through a tunnel
 kristal|the sound of glass crystals clinking
+lazerates|the sound of an electrical zap discharge
+gayger|the sound of a geiger counter clicking
+ucusgec|the sound of a jet flying past
+kaskvur|the sound of a metal helmet being hit
+mumsondur|the sound of fire sizzling out in water
+kitapkapa|the sound of a heavy book slamming shut
+yorgunnefes|the sound of a man breathing out heavily
+tahtavur|the sound of an axe hitting wood

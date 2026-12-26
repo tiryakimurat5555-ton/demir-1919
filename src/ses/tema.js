@@ -1,6 +1,8 @@
 // Ses temaları: her oyunun bir mekânı vardır. Mekân ortam sesini, sıra, kazanma ve kaybetme seslerini verir; oyun kendi olaylarını ekler.
 // Oyunun gönderdiği ses adı (kart, topla, ceza…) burada oyuna özgü sese çevrilir. `soz`: olayın cümlesine göre daha da özel ses.
 // Ayrıntı ve gerekçe: belgeler/SES-TEMALARI.md. Ses adları src/ses/liste.js'te olmalı (testler/ses.test.js denetler).
+import { KAHRAMAN } from '../oyunlar/kaosveri';
+import { KART as OU_KARTLAR } from '../oyunlar/olayufkuveri';
 const MEKAN = {
   kahve: { ortam: 'ortkahve', sira: 'caykasik', kazandin: 'kahvealkis', bitis: 'kahvealkis', kaybettin: 'kahveoo', pas: 'pas' },
   italya: { ortam: 'ortitalya', sira: 'fincan', kazandin: 'bravo', bitis: 'bravo', kaybettin: 'kahveoo' },
@@ -49,6 +51,32 @@ const SV_SOZ = [
 // Beşinci sıra: sunucunun sessiz yolladığı sözlerin sesi
 const SV_SESSIZ = [[/[Yy]avaşladın?\.|tur yavaşsın/, 'yavasla'], [/arça sandığı/, 'sandik'], [/kartını (düşürdü|kaptırdı)/, 'kart']];
 const svSes = (mekan) => [mekan, { yol: 'motorac', elbitti: 'yarishey', secildi: 'imza', pisti: 'turbo' }, SV_SOZ, ['yol', 'pisti', 'kart', 'zirh', 'zirhkir', 'ruzgartunel', 'svnitro', 'tamir'], SV_SESSIZ];
+// ---- Kaos Düellosu ve Olay Ufku: sesi olayın sözünden seçen kurallar. Kart sözü "… Buz Mızrağı oynadı" ya da "… birimine Çift Ok oynadı" biçimindedir
+// Oyuncunun adı kart adıyla karışmasın diye cümlenin sonundaki bilinen kart aranır
+const KART_ADLARI = new Set([...KAHRAMAN.flatMap((h) => h.kartlar.map((k) => k[0])), ...Object.values(OU_KARTLAR).map((k) => k[0])]);
+const oynananKart = (soz) => { const m = soz.match(/^(.*) oynad(?:ı|ın)\.$/); if (!m) return null; const l = m[1].split(' '); for (let i = 0; i < l.length; i++) { const a = l.slice(i).join(' '); if (KART_ADLARI.has(a)) return a; } return null; };
+const ilkUyan = (l, x) => { const y = l.find(([r]) => r.test(x)); return y ? y[1] : null; };
+// Kartın adına göre; yukarıdaki önce bakılır. Uymayan kart karakterinin ya da türünün sesini çalar
+const KD_KART = [
+  [/Şifa (Çür|Sab|Kil|Sön|Çal)/, 'fincankir'], [/Ateş Fır/, 'alevparla'],   [/Kara Delik/, 'vakum'], [/Zaman|Kum Saati|Krono|Gecikmeli|Geleceği|Geri Sarma|Geri Al|Sonsuz Döngü|Yaşlandırma/, 'saatkur'], [/Kurdu|Kurt|Sürü |Sürünün|Uluma/, 'kurtulu'], [/Domuz|Yaban |Pençe|Isırığı|Son Av|Parçalayıcı/, 'kukreme'],
+  [/Buz|Don(muş|duran|ma)? |Dondur|Ayaz|Kar Fır|Kış|Soğuk/, 'buzcatla'], [/Lazer|Işın/, 'lazerates'], [/Drone/, 'dronevizilti'], [/Meteor|Taş |Yıldız Çöküşü/, 'kayadus'], [/Ağır Çekiç|Demir Zincir/, 'kaskvur'], [/Zincir/, 'zincir'],
+  [/Yıldırım|Gök Gür/, 'gokgurultu'], [/Şok|Elektr|Kısa Devre|Aşırı Şarj/, 'elektrikark'], [/Rüzgâr|Kasırga|Fırtına/, 'ruzgartunel'], [/İksir|Şişe|Panzehir|Karışım|Simyacı|Filtresi/, 'iksirac'], [/Pas Bomba|Asit|Zehir|Toksi|Veba|Korozyon|Kimyasal|Çifte Doz/, 'zehirkayna'],
+  [/Alev|Ateş (?!i)|Magma|Lav |Kor |^Kıvılcım|Kül|Cehennem|Süpernova|Güneş Patl|Güneş Çarp|Kömür|Sıcaklık|Yakı|Yakıcı|Yanıcı/, 'alevparla'], [/Kemik|İskelet|Zombi|Mezar|Ceset|Diriliş|Ordu/, 'kemikdagil'], [/Kütüphane|Bilgi|Kader|Çoğaltma|Kâhin/, 'kitapkapa'],
+  [/Patlama|Bomba|Topu?$|Patlayıcı|Yarığı|Evrenin Sonu|Kıyamet/, 'patlama'], [/Portal|Kapısı|Geçiş|Yırtığı|Sürgün/, 'havakilidi'], [/ Ok$|Ok(u|ları)$|Atış$|Ateşi$|Nişan|Mızra|Delen|Delici|Kıran/, 'okdelme'], [/Kristal|Ayna|Yansıma/, 'aynacam'], [/Kart Kopyala|Yenilenmesi/, 'karistir'],
+  [/Kan|Kesik|Hançer|Bıçak|Çizik|Diken F|Diken Y/, 'kesik'], [/Sis|Serap|İllüzyon|Yanılsama|Gölge (?!A)/, 'dumanbomba'], [/Gölge Adımı|Kaçış|Geri Çekilme|Örtü/, 'siyril'], [/Ağaç|Orman|Kök|Sarmaşık/, 'svagac'], [/Tamir|Perçin|Yedek Parça|Protokol|Robot/, 'havalianahtar'], [/Yumruk|Darbe|Vuruş|Hücum|Ezici/, 'yumrukvur'],
+  [/Ölüm|Lich|Lanet|Çürüme/, 'kemikdagil'], [/Hızlı|Adrenalin|Çağrı/, 'siyril'],
+  [/Şifa|Yaşam|Doğa|Rejenerasyon|Yeniden|Yenilenme|Çiçek|Tohum|Mucize|Arınma|Nötr|Akıl|Işık|Kutsal|İlahi|Melek|Kalp|Ruh|Ay Iş/, 'sifacan'], [/Yıldız|Rün|Büyü|Enerji|Mana|Boyut|Zihin|Kozmik|Galaktik|Kombo|Güç/, 'buyuruzgar'],
+];
+const KD_SOZ = [[/^Tur başı.*can gitti.*zehir/, 'zehirkayna'], [/^Tur başı.*can gitti.*yanma/, 'alevparla'], [/bu eli kazandı|Bu eli kazandın/, 'arenahey'], [/destesi bittiği|Desten bitti/, 'yorgunnefes'], [/^Desten/, 'kitapkapa']];
+// Asıl sesin yanında da çalar: "5 can gitti, sersemledi" hem vuruşu hem miğferi duyurur
+const KD_EK = [[/sersemledi[,.]/, 'kaskvur'], [/susturuldu/, 'kitapkapa'], [/manası? \d eksik/, 'mumsondur'], [/iyileşemedi|İyileşmen boşa/, 'fincankir'], [/Kurt Yavrusu geldi/, 'kurtulu'], [/(İskelet|Zombi) geldi/, 'kemikdagil'], [/Robot geldi/, 'robotses'], [/^(?!.* geldi, \d+ can)[^:]*: (?:.*, )?[^,:]+ \d+ can[,.]/, 'tahtavur']];
+const kdSes = (soz, ad) => { const k = oynananKart(soz); return k ? ilkUyan(KD_KART, k) || (ad === 'kart' ? 'buyuruzgar' : null) : ilkUyan(KD_SOZ, soz); };
+const OU_KART = { 'Çekim Çapası Kur': 'zincir', 'Sinyal Bozucu At': 'cizirti', 'Acil Kalkan': 'enerjiac', 'Zırhlı Gövde': 'zirhgiy', 'Kara Delik Kalkanı': 'enerjiac', 'Sinyal Temizleyici': 'radyoayar', 'Bölge Tapusu': 'damga', 'Takım Aktarımı': 'telsizbip', 'Yedek Reaktör': 'enerjiac', 'Çift Zar': 'zarbardak', 'Ters İtiş': 'patinaj' };
+const OU_DUSMAN = [[/Hurdacı Drone/, 'dronevizilti'], [/Korsan/, 'alarm'], [/Mayın Gemisi/, 'sonarvur'], [/Sülüğü/, 'elektrikark'], [/Golem/, 'kayadus'], [/Tareti/, 'robotses']];
+const OU_OLAY = [[/Güneş Patlaması|Aşırı Isınması|Süpernova/, 'alevparla'], [/Meteor|Enkaz/, 'kayadus'], [/Enerji Fırtınası/, 'simsek'], [/Kaçak Kargo|Terk Edilmiş/, 'sandik'], [/Yakıt Tüccarı/, 'benzin'], [/Altın Asteroit/, 'kristal'], [/Teknoloji Kapsülü/, 'havalianahtar'], [/Solucan Çatlağı|Paralel/, 'solucan'], [/Kara Delik (Yankısı|Yutması)|Yörünge Sapması/, 'vakum'], [/Kurtarma|Kayıp Uydu/, 'telsizbip'], [/Radyasyon/, 'gayger'], [/Hologram/, 'elektrikark'], [/Kuantum|Şelalesi/, 'enerjiac'], [/Manyetik/, 'miknatis'], [/Vergi İadesi/, 'yazarkasa'], [/Piyango/, 'cipkar'], [/Yıldız Haritası/, 'parsomen']];
+const OU_SOZ = [[/lazer attı|Saldırı Dronu'yla/, 'lazerates'], [/[Mm]ayına çarptı, \d/, 'patlama'], [/[Rr]adyasyon/, 'gayger'], [/[Mm]eteora/, 'kayadus'], [/çekiminde/, 'vakum'], [/[Gg]üneş patlamasında|[Aa]şırı ısındı/, 'alevparla'], [/[Ee]nkaza/, 'kayadus'], [/[Çç]ekim çapasına/, 'zincir'], [/fazla kartını|bir kartını/, 'kart']];
+const OU_SESSIZ = [[/sıyrıldı|hayalet gibi|itildi|fırladı/, 'ucusgec'], [/kilitlendi/, 'gucgit'], [/kredi (yitir|çal)/, 'parasay'], [/bölgesini bıraktı/, 'kepenk'], [/puan topladı/, 'kristal']];
+const ouSes = (soz) => { const k = oynananKart(soz); if (k) return OU_KART[k] || null; if (/kozmik olay|^Kozmik olay/.test(soz)) return ilkUyan(OU_OLAY, soz); if (/ karşısında .*gücü|^Karşında/.test(soz)) return ilkUyan(OU_DUSMAN, soz.split('. Gücü')[0]); return ilkUyan(OU_SOZ, soz); };
 const OYUN = {
   pisti: ['kahve', { pisti: 'elvurhey', ihale: 'saldiri', teklif: 'pas', elbitti: 'desteduz' }],
   batak: ['kahve', { teklif: 'pas', pas: 'vurtek', ihale: 'saldiri', ceza: 'kahveoo', elbitti: 'desteduz' }],
@@ -65,7 +93,7 @@ const OYUN = {
     [[/Lastik patladı/, 'lastikpat'], [/Kaza/, 'kaza'], [/Benzin bitti/, 'motorsus'], [/Hız sınırı/, 'siren'], [/Kırmızı ışık/, 'fren'], [/Tamir/, 'tamir'], [/Yedek lastik|Patlamaz/, 'bijon'], [/Benzin|Yedek depo/, 'benzin'], [/Yeşil ışık|Geçiş|Usta/, 'motorac'], [/Sınır sonu/, 'yol']], ['saldiri', 'topla', 'pisti']],
   barut: ['kedi', { batti: 'patlama', su: 'sondur', ihale: 'saldiri', zil: 'pas', ceza: 'fitil' }, [[/patlayan kediyi çek/, 'kedifitil'], [/tur oyna/, 'saldiri']], ['saldiri']],
   sonviraj: svSes('sehir'), 'sonviraj:otoyol': svSes('otoyol'), 'sonviraj:buz': svSes('buzdag'), 'sonviraj:orman': svSes('camurorman'), 'sonviraj:col': svSes('colyol'),
-  kaos: ['arena', {}], olayufku: ['uzay', {}], 'olayufku:ic': ['cekirdek', {}],
+  kaos: ['arena', {}, null, null, KD_EK, kdSes, true], olayufku: ['uzay', {}, null, null, OU_SESSIZ, ouSes], 'olayufku:ic': ['cekirdek', {}, null, null, OU_SESSIZ, ouSes],
   mangala: ['bozkir', { tas: 'cakildag', topla: 'kuyutopla', taskaristir: 'kuyutopla', zil: 'cakilhazine', elbitti: 'kuyutopla' }],
   domino: ['ada', { tas: 'domino', taskaristir: 'dominokar', tekkart: 'buz', topla: 'cip', ceza: 'kahveoo', elbitti: 'kahveey' }],
   yalanci: ['gemi', { zar: 'zarbardak', teklif: 'masrapa', saldiri: 'saldiri', ceza: 'mirilti', zil: 'gemizili', pisti: 'korsanhey' }],
@@ -93,8 +121,13 @@ export const MEKANLAR = MEKAN, OYUN_SESLERI = OYUN;
 export const sesAnahtari = (oyun, ayar, g) => { const a = `${oyun}:${(g && g.sahne) || (ayar && ayar.tahta)}`; return OYUN[a] ? a : oyun; };
 export const ortamAdi = (oyun) => (OYUN[oyun] ? MEKAN[OYUN[oyun][0]].ortam : null);
 export const sessizSes = (oyun, soz) => { const o = OYUN[oyun], x = o && o[4] && soz && o[4].find(([r]) => r.test(soz)); return x ? x[1] : null; };
+// Asıl sesin yanında çalacak ikinci ses (yalnız bunu isteyen oyunda)
+export const ekSes = (oyun, soz) => (OYUN[oyun] && OYUN[oyun][6] ? sessizSes(oyun, soz) : null);
+// Sınama için: söz kurallarının verebileceği bütün sesler
+export const SOZ_SESLERI = [...KD_KART, ...KD_SOZ, ...KD_EK, ...OU_DUSMAN, ...OU_OLAY, ...OU_SOZ, ...OU_SESSIZ].map((x) => x[1]).concat(Object.values(OU_KART));
 export function sesBul(ad, oyun, soz) {
   const o = OYUN[oyun]; if (!o) return ad;
+  const oz = soz && o[5] && o[5](soz, ad); if (oz) return oz;
   if (soz && o[2] && o[3].includes(ad)) { const x = o[2].find(([r]) => r.test(soz)); if (x) return x[1]; }
   return o[1][ad] || MEKAN[o[0]][ad] || ad;
 }
