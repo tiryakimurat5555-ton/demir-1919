@@ -8,6 +8,7 @@ import Kutlama from '../arayuz/kutlama';
 import Bolge, { basilanAl, bolgeOku, sessizMi } from '../arayuz/bolgeler';
 import { oyunBul } from '../oyunlar';
 import { cal, ortam } from '../ses/ses';
+import { sade } from '../arayuz/sade';
 import { sesAnahtari } from '../ses/tema';
 import { okuyucuAcik, olaySoyle, soyle } from '../ses/anlatici';
 import { ayarMetni, Kurallar, Secenekler } from './OyunSayfasi';
@@ -224,7 +225,7 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
   const { r } = useTema();
   const kenar = useSafeAreaInsets();
   const o = oyunBul(masa.oyun);
-  const g = masa.g;
+  const g = useMemo(() => sade(masa.g, masa.koltuklar.length), [masa]);
   const [panel, setPanel] = useState(null);
   const [soru, setSoru] = useState(null);
   const [girdi, setGirdi] = useState('');
