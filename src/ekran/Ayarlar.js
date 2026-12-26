@@ -8,7 +8,7 @@ const ortamSus = {};
 import { soyle, sus } from '../ses/anlatici';
 import { cevrimici } from '../sunucu';
 
-export const SURUM = '15.0';
+export const SURUM = '15.1';
 function OyunAyarlari({ istek }) {
   const a = useAyar();
   return (

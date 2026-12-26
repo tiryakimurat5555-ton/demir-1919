@@ -9,6 +9,7 @@ import { SafeAreaProvider, useSafeAreaInsets } from 'react-native-safe-area-cont
 import { ayarYaz, ayarYukle, ayarOku, useAyar } from './src/arayuz/ayarlar';
 import { TemaBaglami, TEMALAR } from './src/arayuz/tema';
 import { Bekle, GIZLI, Panel, Tas, Yazi } from './src/arayuz/bilesen';
+import { useGuncelleme, yenidenAc } from './src/arayuz/guncelleme';
 import { sunucu } from './src/sunucu';
 import { oyunBul } from './src/oyunlar';
 import { cal, sesHazirla } from './src/ses/ses';
@@ -35,6 +36,7 @@ function Uygulama() {
   const [cagri, setCagri] = useState(null); // kayıtlı oyuna çağrı
   const [yigin, setYigin] = useState([{ e: 'ana' }]);
   const [serit, setSerit] = useState(null);
+  const yeniSurum = useGuncelleme(), [sonra, setSonra] = useState(false);
   const zaman = useRef(null);
   const yer = useRef({}); // dinleyicinin göreceği açık ekran
   yer.current = yigin[yigin.length - 1];
@@ -112,6 +114,10 @@ function Uygulama() {
       <E key={`${yigin.length}${ust.e}${(ust.p && (ust.p.id || ust.p.ad)) || ''}`} {...p} cikildi={() => cikildi('Çıkış yapıldı')} />
       {ust.e === 'masa' ? <UyanikKal /> : null}
       <Serit s={serit} />
+      {/* Oyunu ya da yazıyı kesmesin diye yalnız ana ekranda sorulur */}
+      <Panel acik={yeniSurum && !sonra && !davet && !cagri && ust.e === 'ana'} ad="Yeni sürüm hazır" metin="Uygulama birkaç saniyede yeniden açılır." kapat={() => setSonra(true)} kapatAd="Sonra">
+        <Tas tur="ana" e="Şimdi güncelle" bas={yenidenAc} />
+      </Panel>
       <Panel acik={!!davet} ad={davet ? `${davet.kimden} seni ${oyunBul(davet.masa.oyun).ad} masasına çağırıyor` : ''} kapat={() => setDavet(null)} kapatAd="Şimdi değil">
         <Tas tur="ana" e="Masaya otur" bas={async () => { const y = await istekli('katil', { id: davet.masa.id }); setDavet(null); if (y.tamam) git('masa'); else hataSoyle(y.hata); }} />
       </Panel>
