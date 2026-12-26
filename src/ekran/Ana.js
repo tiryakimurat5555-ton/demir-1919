@@ -77,7 +77,7 @@ export function Kategori({ ad, turnuva, geri, git, istek, hataSoyle }) {
       <OyunListesi oyunlar={oyunlar} sec={sec} eylemler={(o) => [!turnuva && { e: 'Botla hemen oyna', bas: () => kur(o.id, true) }, { e: 'Kurallarını oku', bas: () => setKural(o) }]} />
       <Panel acik={!!kural} ad={kural ? `${kural.ad} kuralları` : ''} kapat={() => setKural(null)} kapatAd="Kapat">{kural ? <Kurallar o={kural} /> : null}</Panel>
       <Panel acik={!!acikMasa} ad={acikMasa ? `Oyuncu bekleyen ${acikMasa.o.ad} masası var` : ''} kapat={() => setAcikMasa(null)}>
-        {acikMasa ? acikMasa.l.slice(0, 5).map((m, i) => <Tas key={m.id} tur={i ? 'koyu' : 'ana'} e={`${m.kuran} masasına otur, ${m.dolu} / ${m.enCok} kişi`} bas={() => otur(m.id)} />) : null}
+        {acikMasa ? acikMasa.l.slice(0, 5).map((m, i) => <Tas key={m.id} tur={i ? 'koyu' : 'ana'} e={`${m.kuran} masasına otur, ${m.dolu} kişi, en çok ${m.enCok}`} bas={() => otur(m.id)} />) : null}
         <Tas e="Yeni masa kur" bas={() => { const o = acikMasa.o; setAcikMasa(null); kur(o.id); }} />
       </Panel>
     </Sayfa>
@@ -96,7 +96,7 @@ export function Kurulu({ geri, git, istek, tik, hataSoyle }) {
   const diger = [...l].sort((x, y) => suren(x) - suren(y));
   return (
     <Sayfa ad="Kurulu masalar" geri={geri} alt={cevrimici ? <Tas e="Masa numarasıyla otur" bas={() => setPanel(true)} /> : null}>
-      {diger.map((m, i) => <Satir key={m.id} simge={<OyunSimge o={oyunBul(m.oyun)} boy={42} />} e={oyunBul(m.oyun).ad} deger={m.yerin ? `Yerin duruyor, ${durumAdi(m.durum)}. Masada ${m.adlar.join(', ')}` : izlenir(m) ? `İzle, ${suren(m) ? 'oyun sürüyor' : 'masa dolu'}. Masada ${m.adlar.join(', ')}` : `${m.kuran} kurdu, ${m.dolu} / ${m.enCok} kişi`} son={i === diger.length - 1} bas={() => (izlenir(m) ? izle(m.id) : katil(m.id))} />)}
+      {diger.map((m, i) => <Satir key={m.id} simge={<OyunSimge o={oyunBul(m.oyun)} boy={42} />} e={oyunBul(m.oyun).ad} deger={m.yerin ? `Yerin duruyor, ${durumAdi(m.durum)}. Masada ${m.adlar.join(', ')}` : izlenir(m) ? `İzle, ${suren(m) ? 'oyun sürüyor' : 'masa dolu'}. Masada ${m.adlar.join(', ')}` : `${m.kuran} kurdu, ${m.dolu} kişi, en çok ${m.enCok}`} son={i === diger.length - 1} bas={() => (izlenir(m) ? izle(m.id) : katil(m.id))} />)}
       {!diger.length ? <BosEkran simge={<Svg width="64" height="64" viewBox="0 0 24 24">{IKON.kurulu(r.kenar)}</Svg>} metin={cevrimici ? 'Kurulu masa yok. Yeni masa kurarsan başkaları burada görüp katılabilir.' : 'Kurulu masa yok. Uygulama internet sunucusuna bağlanınca oyuncuların masaları burada görünecek.'}><Tas tur="ana" e="Yeni masa kur" bas={() => git('yeniMasa')} /></BosEkran> : null}
       <Panel acik={panel} ad="Masa numarası" kapat={() => setPanel(false)}>
         <Girdi ad="Numara" value={no} onChangeText={setNo} keyboardType="number-pad" maxLength={4} />

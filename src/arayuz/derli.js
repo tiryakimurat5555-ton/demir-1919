@@ -12,8 +12,11 @@ export function kartParca(o) {
   const mana = ad.match(/, (\d+) mana/), adet = ad.match(/, (\d+) tane$/);
   return { ad: ad.replace(/, \d+ mana/, '').replace(/, \d+ tane$/, ''), mana: mana ? mana[1] : null, adet: adet ? +adet[1] : 1, tur, metin, pasif: /^Oynanmaz/.test(o.e) };
 }
+// VoiceOver "4 / 30" yazısını "4 eğik çizgi 30" diye okuyor
+export const egiksiz = (t) => t.replace(/(\d+) \/ \d+ puan/g, '$1 puan').replace(/(\d+) \/ (\d+)/g, '$1, hedef $2');
 export function derli(g, oyun) {
-  const K = KUTU[oyun], elin = K && g && g.bolgeler.find((b) => b.no === 'el'); if (!elin) return g;
+  const K = KUTU[oyun]; if (K && g) g = JSON.parse(egiksiz(JSON.stringify(g)));
+  const elin = K && g && g.bolgeler.find((b) => b.no === 'el'); if (!elin) return g;
   const al = (no) => g.bolgeler.find((b) => b.no === no), guc = al('guc');
   const kutular = K.map(([e, l]) => ({ e, bolgeler: l.map(al).filter(Boolean).map((b, i, a) => (['gemiler', 'arac', 'ben', 'kr'].includes(b.no) || a.length === 1 ? { ...b, kapali: false } : b)) })).filter((k) => k.bolgeler.length);
   const giden = new Set(['guc', ...K.flatMap(([, l]) => l)]);

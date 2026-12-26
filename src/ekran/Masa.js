@@ -157,7 +157,7 @@ function MasaSecenekleri({ masa, istek, ana, hataSoyle, bildir, panel, setPanel,
       <Panel acik={panel === 'masa'} ad="Seçenekler" kapat={() => ac(null)} kapatAd={kapatAd}>
         <View>
           {ust}
-          {yonet && !suruyor ? <Satir e="Bot ekle" yan deger={n < o.enCok ? `Masada ${n} / ${o.enCok}` : 'Masa dolu'} ses={null} bas={() => yap('botEkle')} /> : null}
+          {yonet && !suruyor ? <Satir e="Bot ekle" yan deger={n < o.enCok ? `Masada ${n}, en çok ${o.enCok}` : 'Masa dolu'} ses={null} bas={() => yap('botEkle')} /> : null}
           {yonet && yerli.length ? <Satir e={yalnizBot ? 'Botun yerine oyuncu geçir' : 'Oyuncu yerlerini değiştir'} bas={() => ac('yer')} /> : null}
           {yonet && atilir.length ? <Satir e="Oyuncuyu masadan at" bas={() => ac('at')} /> : null}
           {yonet ? <Satir e={masa.acik ? 'Masayı gizli yap' : 'Masayı açık yap'} yan deger={masa.acik ? 'Şimdi açık' : 'Şimdi gizli'} bas={() => gizle({ masa, istek, hataSoyle, bildir })} /> : null}
@@ -216,7 +216,7 @@ function Bekleme({ masa, istek, git, ana, say, hataSoyle, bildir }) {
         <View accessible style={{ flex: 1 }}><Yazi agirlik="agir">{`${masa.acik ? 'Açık masa' : 'Gizli masa'}, numarası ${masa.id}`}</Yazi><Yazi>{ayarMetni(o, masa.ayar, n) || o.ozet}</Yazi></View>
       </View>
     }>
-      <Bolum ad={`Oturanlar, ${n} / ${o.enCok}`} stil={{ marginTop: ARA.l }}>
+      <Bolum ad={`Oturanlar, ${n}, en çok ${o.enCok}`} stil={{ marginTop: ARA.l }}>
         {masa.koltuklar.map((k, i) => <Satir key={i} simge={<KisiSimge n={k.simge} boy={38} />} e={k.ad} yan deger={i === masa.ben ? 'Sen' : k.bot ? 'Bot' : k.kopuk ? 'Bağlantısı koptu' : 'Oyuncu'} son={i === n - 1} bas={k.bot || i === masa.ben ? undefined : () => git('oyuncu', { ad: k.ad })} eylemler={i === masa.ben ? null : [masa.kurucu && { e: 'Masadan at', bas: () => yap('kaldir', { k: i }) }, !k.bot && { e: 'Mesaj gönder', bas: () => git('yazisma', { ad: k.ad }) }, !k.bot && { e: 'Arkadaş olarak ekle', bas: async () => { if (await yap('arkadasEkle', { ad: k.ad })) bildir(`${k.ad} oyuncusuna istek gönderildi`); } }, !k.bot && { e: 'Profilini gör', bas: () => git('oyuncu', { ad: k.ad }) }]} />)}
       </Bolum>
       {masa.izleyen && masa.izleyen.length ? <Yazi renk={r.soluk} stil={{ marginTop: ARA.m }}>{`İzleyen: ${masa.izleyen.join(', ')}`}</Yazi> : null}
@@ -290,6 +290,7 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
   const tekBolge = g.bolgeler.filter((b) => b.ad && !b.kapali && !b.gizleBos && !sessizMi(b) && !['yol', 'kizma', 'emlak', 'pist'].includes(b.tur)).length < 2;
   const sonuc = bitti && masa.sonuc;
   const benimSonuc = sonuc && sonuc.siralama.find((s) => s.k === masa.ben);
+  const sonucAdi = !sonuc ? '' : tek ? 'Tamamladın' : sonuc.berabere ? 'Berabere' : benimSonuc.yer === 1 ? 'Kazandın' : masa.koltuklar.length === 2 ? 'Kaybettin' : `${benimSonuc.yer}. oldun`;
   const tumu = bitti ? [] : g.eylemler || [];
   // Ana eylem hep en altta, en sonda durur
   const eylemler = tumu.filter((x) => !x.menude).sort((x, y) => !!x.ana - !!y.ana);
@@ -297,14 +298,23 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
   const sonda = eylemler.length > 2 && eylemler[eylemler.length - 1].ana ? (eylemler[eylemler.length - 2].yan ? 2 : 1) : 0;
   const alttaki = sonda ? eylemler.slice(0, -sonda) : eylemler, enUzun = Math.max(0, ...alttaki.map((x) => x.e.length));
   const dugme = (x, i) => <Tas key={`${i}:${x.etiket || eylemAdi(x)}`} e={eylemAdi(x)} etiket={x.etiket} dar={enUzun < 9} tur={x.ana && eylemler[eylemler.length - 1] === x ? 'ana' : 'koyu'} ses={x.secenek || x.girdi || x.onay ? 'dugme' : null} bas={() => eylem(x)} />;
+  // Hamlenin sonucu ayrı duyuru olursa taşınan odağın okunuşu onu yutuyor (18.3 kaydı): sonuç, odağın gideceği durum satırının başına yazılır, kesin okunur
+  const [olan, setOlan] = useState(''), gorulen = useRef(masa.no);
+  const olanAl = () => { const l = masa.olaylar.filter((q) => q.no > gorulen.current && !q.sus).map((q) => q.m); return { l, m: l.filter((q) => !/^Oyun bitti/.test(q)).join(' ') }; };
+  const satirda = olan && !bitti ? `${olan} ${benim ? durumMetni : siraMetni}` : durumMetni;
+  const tasi = (panel) => { const { m } = olanAl(); setOlan(m); tasinan = `${m} ${durumMetni}`; odakla(durumRef, panel ? 450 : 80); };
   // Basılan düğme artık yoksa VoiceOver "Geri"ye sıçrayıp o anki sözü keserdi: odağı durum satırına biz taşırız
   useEffect(() => {
+    setOlan('');
+    // Oyun bitince son hamlede olanlar sonuç ekranında yazar ve başlıkla birlikte okunur
+    if (bitti) { const { l, m } = olanAl(); basilanAl(); basilan.current = null; if (l.length) { setOlan(m); tasinan = l.join(' '); } return; }
     // Elden son kart gitti ya da bölge kapandı: odak durum satırına (kart kaldıysa odağı bölge kendisi taşıdı)
-    const k = basilanAl(); if (k && k.yer && (k.yer.el || (k.liste && !satirDuruyor(k.yer))) && !basilan.current && !bitti) { tasinan = durumMetni; odakla(durumRef, k.panel ? 450 : 80); }
+    const k = basilanAl(); if (k && k.yer && (k.yer.el || (k.liste && !satirDuruyor(k.yer))) && !basilan.current && !bitti) tasi(k.panel);
     const x = basilan.current; basilan.current = null;
     if (!x || bitti || eylemler.some((q) => eylemAdi(q) === x.e)) return;
-    tasinan = durumMetni; odakla(durumRef, x.panel ? 450 : 80);
-  }, [masa.hamleNo]);
+    tasi(x.panel);
+  }, [masa.hamleNo, bitti]);
+  useEffect(() => { gorulen.current = masa.no; }, [masa.no]);
   // Oyuncular eşit sütunlarda: 2 ve 4 kişi ikişer, 3, 5 ve 6 kişi üçer (bilgisi adının altında), kalabalıkta dörder
   const kisiSay = masa.koltuklar.length, kisiKol = kisiSay > 6 ? 4 : kisiSay === 2 || kisiSay === 4 ? 2 : 3, altli = kisiKol > 2;
   const elSay = g.bolgeler.filter((b) => b.el && b.ogeler).reduce((a, b) => a + b.ogeler.length, 0);
@@ -329,17 +339,17 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
       {sonuc ? <Sabit en={760} stil={{ paddingBottom: ARA.s }}>
             <View style={{ flexDirection: 'row', alignItems: 'center', gap: ARA.l, marginVertical: ARA.s }}>
               <View style={{ width: 56, height: 64, borderRadius: 9, backgroundColor: r.fildisi, borderBottomWidth: 5, borderBottomColor: r.safranKoyu, alignItems: 'center', justifyContent: 'center' }}><AltiNokta boy={9} /></View>
-              <Yazi ref={bas} boy="dev" agirlik="agir" baslik stil={{ flex: 1 }}>{tek ? 'Tamamladın' : sonuc.berabere ? 'Berabere' : benimSonuc.yer === 1 ? 'Kazandın' : masa.koltuklar.length === 2 ? 'Kaybettin' : `${benimSonuc.yer}. oldun`}</Yazi>
+              <View ref={bas} accessible accessibilityRole="header" accessibilityLabel={`${sonucAdi}${olan ? `. ${olan}` : ''}`} style={{ flex: 1 }}><Yazi {...GIZLI} boy="dev" agirlik="agir">{sonucAdi}</Yazi></View>
             </View>
       </Sabit> : bitti ? null : <Sabit en={760} stil={{ paddingBottom: ARA.s }}>
         {/* Oyuncular tek satır ve tek duraktır; dokununca ayrıntılarıyla okunur */}
-        {tek ? null : <Pressable {...(g.oyuncuKisa && g.oyuncuKisa.every((x) => !x) ? GIZLI : null)} accessible accessibilityRole="button" accessibilityLabel={masa.koltuklar.map((k, i) => `${i === masa.ben ? 'Sen' : k.ad} ${kisaDurum(i)}`.trim()).join('. ')} onPress={tamDurum} style={{ flexDirection: 'row', flexWrap: 'wrap', rowGap: 6, marginTop: 4, minHeight: 44, alignItems: 'center' }}>
+        {tek ? null : <Pressable {...(g.oyuncuKisa && g.oyuncuKisa.every((x) => !x) ? GIZLI : null)} accessible accessibilityRole="button" accessibilityLabel={masa.koltuklar.map((k, i) => `${i === masa.ben ? 'Sen' : k.ad} ${g.kutular ? g.oyuncular[i] : kisaDurum(i)}`.trim()).join('. ')} onPress={tamDurum} style={{ flexDirection: 'row', flexWrap: 'wrap', rowGap: 6, marginTop: 4, minHeight: 44, alignItems: 'center' }}>
           {masa.koltuklar.map((k, i) => <View key={i} {...GIZLI} style={{ width: `${100 / kisiKol}%`, paddingRight: 6, flexDirection: 'row', alignItems: 'center', gap: 6 }}>
             {kisiKol > 3 ? null : <KisiSimge n={k.simge} boy={28} sirada={masa.sira === i} />}
             <Yazi boy="kucuk" numberOfLines={altli ? 3 : 2} renk={masa.sira === i ? r.safran : r.fildisi} stil={{ flex: 1, ...(altli ? { fontSize: 14, lineHeight: 17 } : {}) }}><Yazi boy="kucuk" agirlik="agir" renk={masa.sira === i ? r.safran : r.fildisi}>{i === masa.ben ? 'Sen' : k.ad}</Yazi>{`${altli ? '\n' : ' '}${kisaDurum(i)}`}</Yazi>
           </View>)}
         </Pressable>}
-        <Pressable ref={durumRef} accessible accessibilityRole="button" accessibilityLabel={durumMetni} onPress={tamDurum} {...rotor(durumda)} style={{ marginTop: ARA.s, paddingVertical: 10, paddingHorizontal: ARA.m, borderRadius: 4, backgroundColor: benim ? r.safran : r.ortu, minHeight: 58, justifyContent: 'center' }}>
+        <Pressable ref={durumRef} accessible accessibilityRole="button" accessibilityLabel={satirda} onPress={tamDurum} {...rotor(durumda)} style={{ marginTop: ARA.s, paddingVertical: 10, paddingHorizontal: ARA.m, borderRadius: 4, backgroundColor: benim ? r.safran : r.ortu, minHeight: 58, justifyContent: 'center' }}>
           {siraMetni ? <Yazi agirlik="agir" renk={benim ? r.murekkep : r.fildisi}>{siraMetni}{kalan ? `, ${kalan} saniye` : ''}</Yazi> : null}
           <Yazi renk={benim ? r.murekkep : r.fildisi}>{g.durum}</Yazi>
         </Pressable>
@@ -349,7 +359,8 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
           <View>
             {benimSonuc && benimSonuc.yer === 1 && !sonuc.berabere ? <Kutlama /> : null}
             {sonuc.siralama.map((s, i) => <Satir key={i} simge={<KisiSimge n={masa.koltuklar[s.k].simge} />} e={`${s.yer}. ${s.k === masa.ben ? 'Sen' : masa.koltuklar[s.k].ad}`} deger={o.id === 'satranc' || o.id === 'dama' || (sonuc.birim === 'oyun' && Math.max(...sonuc.siralama.map((x) => x.p)) < 2) ? undefined : s.not || `${s.p < 0 ? 'eksi ' + -s.p : s.p} ${sonuc.birim}`} son={i === sonuc.siralama.length - 1} />)}
-            {masa.kazanc ? <Yazi agirlik="kalin" renk={r.safran} stil={{ marginTop: ARA.m }}>{`${masa.kazanc} puan aldın`}</Yazi> : null}
+            {olan ? <Yazi {...GIZLI} stil={{ marginTop: ARA.m }}>{olan}</Yazi> : null}
+            {masa.kazanc ? <Yazi agirlik="kalin" renk={r.safran} stil={{ marginTop: ARA.m }}>{`Sıralamada ${masa.kazanc} puan aldın`}</Yazi> : null}
           </View>
         ) : null}
         {bitti ? null : <>

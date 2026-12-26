@@ -151,7 +151,7 @@ const Kart = memo(function Kart({ yer, bas, panel, o, satir, en, imza, eylemler,
     <Pressable ref={ref} accessible accessibilityRole="button" accessibilityLabel={[o.e, o.deger].filter(Boolean).join(', ')} {...rotor(eylemler)} onPress={() => { if (ses) cal(ses); sonBas = { yer, panel, liste: true }; bas(); }}
       style={({ pressed }) => ({ width: en, minHeight: kartBoy(satir === 2 ? 5 : 1, olcek), borderRadius: 8, borderTopWidth: 5, borderTopColor: KART_RENK[k.tur] || r.safran, backgroundColor: pressed ? r.kenar : r.ortu, paddingHorizontal: 10, paddingTop: 5, paddingBottom: 6 })}>
       <View {...GIZLI} style={{ opacity: k.pasif ? 0.55 : 1 }}>
-        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 4, minHeight: 24 }}><Yazi numberOfLines={1} agirlik="agir" stil={{ flex: 1, fontSize: fs, lineHeight: Math.round(fs * 1.35) }}>{k.ad}</Yazi>{k.adet > 1 ? rozet(`×${k.adet}`, r.kenar, '#fff') : null}{k.mana ? rozet(k.mana, r.cini, r.murekkep) : null}</View>
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 4, minHeight: 24 }}><Yazi numberOfLines={1} adjustsFontSizeToFit minimumFontScale={0.6} maxFontSizeMultiplier={1.1} agirlik="agir" stil={{ flex: 1, fontSize: fs, lineHeight: Math.round(fs * 1.35) }}>{k.ad}</Yazi>{k.adet > 1 ? rozet(`×${k.adet}`, r.kenar, '#fff') : null}{k.mana ? rozet(k.mana, r.cini, r.murekkep) : null}</View>
         <Yazi numberOfLines={satir} renk={r.soluk} maxFontSizeMultiplier={1.1} stil={{ fontSize: 14, lineHeight: 17 }}>{k.metin}</Yazi>
       </View>
     </Pressable>

@@ -24,6 +24,7 @@ export function olaySoyle(metin, bekle = 300) {
 }
 export function soyle(metin, { kes = false } = {}) {
   if (!metin) return;
+  metin = metin.replace(/(\d+) \/ \d+ puan/g, '$1 puan').replace(/(\d+) \/ (\d+)/g, '$1, hedef $2'); // eğik çizgi okunmasın
   const a = ayarOku().anlatim;
   if (a === 'kapali') return;
   if (okuyucu && a === 'oto') {
