@@ -13,7 +13,6 @@ import { soyle, useOkuyucu } from '../ses/anlatici';
 const useEkran = () => { const { width, height } = useWindowDimensions(), k = useSafeAreaInsets(); return { width, height: height - k.top - k.bottom }; };
 
 const PIYON = ['#C2263C', '#2B62C9', '#E0A200', '#1E8A55'];
-const GRUP = ['#8B5A2B', '#1FA3A3', '#D9579B', '#E07B1A', '#C2263C', '#E0C200', '#1E8A55', '#2B3FA0'];
 
 export function BolgeAdi({ b, refi }) { return b.ad ? <Yazi ref={refi} agirlik="kalin" baslik stil={{ marginBottom: 6 }}>{b.ad}</Yazi> : null; }
 
@@ -107,6 +106,12 @@ function Sira({ b, secim, setSecim, elSay, ...p }) {
   );
 }
 
+// Adı değişen satır yeniden kurulur; basılan satırsa odak onda kalır
+function OdakSatir({ yer, bas, panel, ...p }) {
+  const ref = useRef(null);
+  useEffect(() => { if (sonBas && sonBas.yer === yer) { const x = basilanAl(); odakla(ref, x.panel ? 450 : 60); } }, []);
+  return <Satir refi={ref} {...p} bas={bas && (() => { sonBas = { yer, panel }; bas(); })} />;
+}
 function Liste({ b, yap, sor }) {
   const { r } = useTema();
   if (!b.ogeler.length) return <Yazi renk={r.soluk}>{b.bos}</Yazi>;
@@ -121,8 +126,8 @@ function Liste({ b, yap, sor }) {
     </View>
   );
   return b.ogeler.map((o, i) => {
-    const isaret = o.renk !== undefined || o.grup !== undefined ? <View style={{ width: 14, height: 34, borderRadius: 3, backgroundColor: o.renk !== undefined ? PIYON[o.renk] : GRUP[o.grup], borderWidth: 1, borderColor: r.fildisi }} /> : null;
-    return <Satir key={`${i}:${o.e}, ${o.deger}`} e={o.e} deger={o.deger} yan={!!o.deger && o.deger.length < 22} simge={isaret} son={i === b.ogeler.length - 1} pasif={false} bas={o.h ? () => yap(o.h) : o.secenek ? () => sor({ ad: o.soru || o.e, secenek: o.secenek }) : undefined} ses={o.h ? null : 'dugme'} eylemler={yollar(o, yap, sor)} />;
+    const isaret = o.renk !== undefined || o.grup !== undefined ? <View style={{ width: 14, height: 34, borderRadius: 3, backgroundColor: o.renk !== undefined ? PIYON[o.renk] : ROTA_RENK[o.grup], borderWidth: 1, borderColor: r.fildisi }} /> : null;
+    return <OdakSatir panel={!o.h} key={`${o.id ?? i}:${o.e}, ${o.deger}`} e={o.e} deger={o.deger} yan={!!o.deger && o.deger.length < 22} simge={isaret} yer={`${b.no || 'l'}${o.id ?? i}`} son={i === b.ogeler.length - 1} pasif={false} bas={o.h ? () => yap(o.h) : o.secenek ? () => sor({ ad: o.soru || o.e, secenek: o.secenek }) : undefined} ses={o.h ? null : 'dugme'} eylemler={yollar(o, yap, sor)} />;
   });
 }
 
@@ -393,21 +398,27 @@ function Kizma({ b, don }) {
   );
 }
 
+// Emlak Turu'nun yolu: duraklar kıvrılan bir demiryoluna eşit aralıkla dizilir (yol uzunluğuna göre)
+const HAT = (() => {
+  const f = (t) => { const a = t * Math.PI * 2 + Math.PI * 0.75, c = Math.cos(a), s = Math.sin(a), u = (v) => Math.sign(v) * Math.abs(v) ** 0.62, q = 1 - 0.07 * Math.cos(4 * a + Math.PI) ** 2 - 0.05 * Math.sin(6 * a); return [60 + 52 * u(c) * q, 50 + 43 * u(s) * q]; };
+  const n = 1440, L = [0]; let o = f(0); for (let i = 1; i <= n; i++) { const p = f(i / n); L.push(L[i - 1] + Math.hypot(p[0] - o[0], p[1] - o[1])); o = p; }
+  let j = 0; const d = Array.from({ length: 36 }, (_, i) => { while (L[j] < (L[n] * i) / 36) j++; return f(j / n); });
+  return { d, yol: `M${Array.from({ length: 180 }, (_, i) => f(i / 180).map((x) => x.toFixed(1)).join(' ')).join('L')}Z` };
+})();
+const ROTA_RENK = ['#3FA35B', '#2E8FD0', '#A56B3F', '#E0562F', '#B79A2E', '#12A5A0', '#8B62D6'];
 function Emlak({ b, don }) {
   const { r } = useTema();
   const { width } = useWindowDimensions();
-  const boy = Math.min(width - ARA.l * 2, 300);
-  const yer = (i) => (i < 10 ? [10 - i, 10] : i < 20 ? [0, 20 - i] : i < 30 ? [i - 20, 0] : [10, i - 30]);
-  const OY = [r.safran, '#5FE0CF', '#FF9285', '#CBB0FF', '#B4E27C', '#FFFFFF'];
-  const ZEM = { gar: r.kenar, idare: r.kenar, kart: '#6B2E66', vergi: '#5A2020', bas: r.ciniKoyu, bos: r.ortu, git: '#5A2020' };
+  const en = Math.min(width - ARA.l * 2, 380), OY = [r.safran, '#5FE0CF', '#FF9285', '#CBB0FF', '#B4E27C', '#FFFFFF'];
+  const ZEM = { ulasim: '#54606E', isletme: '#54606E', kart: '#7A3A74', gise: '#7A2E2E', bas: r.ciniKoyu, firtina: '#9CC4DC', gecit: '#9CC4DC', cay: '#7A3F1D', bos: r.kenar };
   return (
     <View {...GIZLI} style={{ alignItems: 'center' }}>
-      <Svg width={boy} height={boy} viewBox="0 0 110 110">
-        <Rect width="110" height="110" rx="3" fill={r.ortu} />
-        {b.kareler.map((k, i) => { const [x, y] = yer(i); return <G key={i}><Rect x={x * 10 + 0.5} y={y * 10 + 0.5} width="9" height="9" rx="1" fill={k.tur === 'sehir' ? GRUP[k.g] : ZEM[k.tur]} stroke={k.s >= 0 ? OY[k.s] : 'none'} strokeWidth="1.600" />{k.ev ? <SayiYaz x={x * 10 + 5} y={y * 10 + 7.6} t={k.ev === 5 ? 'O' : k.ev} f="#fff" b={7.5} /> : null}</G>; })}
-        {b.yerler.map((i, k) => { if (i < 0) return null; const [x, y] = yer(i); return <Circle key={k} cx={x * 10 + 2.6 + (k % 3) * 2.4} cy={y * 10 + 3.4 + Math.floor(k / 3) * 3.4} r={k === b.ben ? 2.3 : 1.8} fill={OY[k]} stroke="#000" strokeWidth=".6" />; })}
+      <Svg width={en} height={en / 1.2} viewBox="0 0 120 100">
+        <Path d={HAT.yol} fill="none" stroke={r.kenar} strokeWidth="3.400" /><Path d={HAT.yol} fill="none" stroke={r.fildisi} strokeWidth="2.200" strokeDasharray=".7 1.500" opacity=".7" />
+        {b.kareler.map((k, i) => { const [x, y] = HAT.d[i]; return <G key={i} opacity={k.ip ? 0.5 : 1}><Circle cx={x} cy={y} r="3.700" fill={k.tur === 'sehir' ? ROTA_RENK[k.g] : ZEM[k.tur]} stroke={k.s >= 0 ? OY[k.s] : r.zemin} strokeWidth={k.s >= 0 ? 1.3 : 0.6} />{Array.from({ length: k.ev || 0 }, (_, e) => <Path key={e} d={`M${x - 2.4 + (e % 2) * 2.6} ${y - 0.2 + Math.floor(e / 2) * 2.5}v-1.300l1.100-1 1.100 1v1.300Z`} fill="#fff" />)}</G>; })}
+        {b.yerler.map((i, k) => { if (i < 0) return null; const [x, y] = HAT.d[i], ic = [60 - x, 50 - y], u = Math.hypot(...ic), ayni = b.yerler.slice(0, k).filter((q) => q === i).length, m = 6.4 + ayni * 3.6; return <Circle key={k} cx={x + (ic[0] / u) * m} cy={y + (ic[1] / u) * m} r={k === b.ben ? 2.5 : 1.9} fill={OY[k]} stroke="#000" strokeWidth=".6" />; })}
       </Svg>
-      {b.zar.length ? <View style={{ position: 'absolute', top: boy / 2 - 24, flexDirection: 'row', gap: 10 }}>{b.zar.map((d, i) => <Zar key={i} d={d} en={46} don={don} />)}</View> : null}
+      <View style={{ position: 'absolute', top: 0, bottom: 0, justifyContent: 'center', alignItems: 'center', gap: 8 }}>{b.zar.length ? <View style={{ flexDirection: 'row', gap: 10 }}>{b.zar.map((d, i) => <Zar key={i} d={d} en={42} don={don} />)}</View> : null}<Yazi agirlik="kalin" allowFontScaling={false}>{b.yazi}</Yazi></View>
     </View>
   );
 }

@@ -36,7 +36,7 @@ Tek yazı ailesi: Atkinson Hyperlegible Next. Braille Institute'un az görenler 
 
 ## Ekran düzeni
 Üstte geri taşı (masada solda Menü, sağda Seçenekler) ve başlık, ortada içerik, altta ekranın eylemleri. Oyun ekranı hep aynı sıradadır:
-oyuncular (tek satır) → durum şeridi → masa → elin → eylemler. 25 oyunun hepsi bu sırayı ve aynı bileşenleri kullanır.
+oyuncular (tek satır) → durum şeridi → masa → elin → eylemler. 26 oyunun hepsi bu sırayı ve aynı bileşenleri kullanır.
 Bir bilgi ekranda bir kez okunur:
 - Oyuncular tek duraktır: "Sen 14 puan. Deniz 12 puan". Kişi başına tek bilgi (`oyuncuKisa`, yoksa `oyuncular` metninin ilk parçası); dokununca ayrıntılarıyla okunur.
 - Yerdeki kart, zar, dizi yalnız çizimdir, ekran okuyucu atlar (sessizMi); bilgisi durum satırında bulunmak zorundadır. Boşsa çizilmez.

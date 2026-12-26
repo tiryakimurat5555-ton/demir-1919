@@ -17,3 +17,4 @@ ortdeniz 2
 ortstudyo 1
 ortsinif 2
 ortbahce 2
+ortgar 1

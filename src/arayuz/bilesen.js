@@ -90,7 +90,7 @@ export const AltSekmeler = ({ l, v, sec }) => {
 };
 
 // Liste satırı
-export function Satir({ e, etiket, deger, yan, tehlike, bas, simge, son, sag, pasif, durum, rol, ses = 'dugme', eylemler }) {
+export function Satir({ refi, e, etiket, deger, yan, tehlike, bas, simge, son, sag, pasif, durum, rol, ses = 'dugme', eylemler }) {
   const { r } = useTema();
   const ic = (
     <>
@@ -104,7 +104,7 @@ export function Satir({ e, etiket, deger, yan, tehlike, bas, simge, son, sag, pa
     </>
   );
   const st = [s.satir, { borderBottomColor: r.kenar, borderBottomWidth: son ? 0 : StyleSheet.hairlineWidth, opacity: pasif ? 0.55 : 1 }];
-  const ar = { accessible: true, accessibilityLabel: etiket || [e, deger].filter(Boolean).join(', '), accessibilityState: durum };
+  const ar = { ref: refi, accessible: true, accessibilityLabel: etiket || [e, deger].filter(Boolean).join(', '), accessibilityState: durum };
   Object.assign(ar, rotor(eylemler));
   return bas ? <Pressable {...ar} accessibilityRole={rol || 'button'} onPress={() => { if (ses) cal(ses); bas(); }} style={({ pressed }) => [st, pressed && { backgroundColor: r.ortu }]}>{ic}</Pressable> : <View {...ar} style={st}>{ic}</View>;
 }

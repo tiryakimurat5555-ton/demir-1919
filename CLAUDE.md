@@ -24,7 +24,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 
 ## Yapı
 - src/cekirdek/masa.js: oyun modülü sözleşmesi (dosya başında), olaylar (b.yap → "Defne attı" / "attın"), hamle denetimi, kişiye özel görünüm.
-- src/oyunlar/*.js: 25 oyun; her biri kur, hamleler, dogrula?, serbest?, oyna, bot(0 kolay 1 orta 2 zor), gorunum. index.js listeler.
+- src/oyunlar/*.js: 26 oyun; her biri kur, hamleler, dogrula?, serbest?, oyna, bot(0 kolay 1 orta 2 zor), gorunum. index.js listeler.
   gorunum → {durum, oyuncular[], bolgeler[], eylemler[], bilgi, duzen}. Bölge türleri src/arayuz/bolgeler.js'te:
   sira (coklu, grup, istaka, masa, el, kolon, buyuk, tekOge), siralar (satirlar), tahta dogrudan (tek adımlık hamle listesi), mangala (benim, rakip, hz), liste, tahta (gidis: kaynak → hedef), tavla, dort, zincir, perler, tombala, yol, kizma, emlak, kelime, harfler, soru.
 - src/cekirdek/sunucu.js: SunucuCekirdegi (hesap, lobi, masa, sohbet, arkadaş, engel, şikâyet, davet, seviye). Telefonda src/sunucu/yerel.js
@@ -106,6 +106,9 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - 13.0 (26 Aralık, Murat: "Her olayın, her oyunun oynanışına ambiyansına uygun ses tasarımları temaları belirle ve ona göre tekrardan üret"): 18 mekân, 25 oyunun ses teması (src/ses/tema.js, belgeler/SES-TEMALARI.md),
   masada kısık ortam sesi (ses.js `ortam`), Ayarlar'da "Ortam sesi" (Kapalı, Kısık varsayılan, Normal). ses.js'teki OYUNA kalktı. Sunucunun gönderdiği olay adları değişmedi; olayın sözüne göre de ses seçilir (`sesBul`).
   Ortam kayıtları araclar/stable-audio/ortamlar.txt; 1,3 saniyeden uzun sesler m4a. testler/ses.test.js her adın dosyasını denetler. Sınama: tarayıcıda HTMLMediaElement.play/pause dinlenir.
+- 14.0 (26 Aralık, Murat: "Monopoli oyununu tüm detaylarıyla tüm kurallarıyla oyuna ekle ve diğerlerinde olduğu gibi stable audiodan sesleri üret"): Emlak Turu (src/oyunlar/emlak.js). Türün özgün oyunu: kendi tahtası (36 durak, 7 rota),
+  fiyatları, kartları, yapı basamakları, kar kuralı ve kıvrımlı tren yolu çizimi. Marka adı, tahta düzeni, kart metni ve çizimi KULLANILMAZ. Tapu, kira, artırma, ipotek, çok parçalı takas, karşı teklif, iflas, 8 ayar. Mekân: tren garı.
+  Bot takası `hazirTakas` ile tek adımda sunar, insan `takas` aşamasında adım adım kurar. testler/emlak.test.js.
 
 ## Sunucu
 - Galaktik'in Cloudflare hesabında ayrı Worker `masabasi`, ayrı Durable Object. Adresler src/sunucu/ayar.js (önce alan adı, sonra workers.dev yedeği); Murat yeni alan adı alınca başa eklenir.

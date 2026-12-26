@@ -29,4 +29,5 @@ Murat'ın isteği (26 Aralık): her olay ve her oyun, oynanışına ve havasına
 | Savaş gemisi | Amiral Battı | rüzgâr, dalga | gemi düdüğü |
 | Yarışma stüdyosu | Bilgi Yarışması | bekleyen seyirci | zil |
 | Sınıf | Kelime Avı | kalem sesleri | cetvel |
+| Tren garı | Emlak Turu | geniş salon, uzak ayak sesleri | kondüktör düdüğü |
 | Bahçe | Hafıza | fıskiye, kuşlar | kadeh |

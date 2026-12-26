@@ -1,7 +1,7 @@
 import pisti from './pisti'; import batak from './batak'; import blof from './blof'; import papaz from './papaz';
 import renk from './renk'; import doksandokuz from './doksandokuz'; import scopa from './scopa'; import binkm from './binkm'; import barut from './barut';
 import okey from './okey'; import domino from './domino'; import tombala from './tombala';
-import tavla from './tavla'; import kizma from './kizma'; import yalanci from './yalanci'; import acgozlu from './acgozlu';
+import tavla from './tavla'; import kizma from './kizma'; import yalanci from './yalanci'; import acgozlu from './acgozlu'; import emlak from './emlak';
 import satranc from './satranc'; import dama from './dama'; import dorttas from './dorttas'; import amiral from './amiral';
 import mangala from './mangala'; import hafiza from './hafiza'; import tkm from './tkm';
 import kelime from './kelime'; import bilgi from './bilgi';
@@ -12,7 +12,7 @@ export const OBEKLER = [
   ['İskambil', [pisti, batak, scopa, doksandokuz, blof, papaz]],
   ['Özel kartlar', [renk, binkm, barut]],
   ['Taş', [okey, mangala, domino, tombala]],
-  ['Zar', [tavla, kizma, yalanci, acgozlu]],
+  ['Zar', [tavla, kizma, yalanci, acgozlu, emlak]],
   ['Tahta ve zekâ', [satranc, dama, dorttas, amiral, bilgi, kelime, hafiza, tkm]],
 ];
 export const OYUNLAR = OBEKLER.flatMap((o) => o[1]);

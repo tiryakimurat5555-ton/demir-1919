@@ -148,3 +148,23 @@ ortdeniz|ortam|30|Field recording on the deck of a warship at sea, wind, waves a
 ortstudyo|ortam|30|Field recording of a television studio audience waiting quietly, low murmur, large room, steady ambience, no music
 ortsinif|ortam|30|Field recording of a quiet classroom, pencils writing, faint children voices from the corridor, steady ambience, no music
 ortbahce|ortam|30|Field recording of a peaceful garden with a small water fountain and birds, steady ambience, no music
+# --- 14.0 Emlak Turu
+kondudugu|tek|8|Real recording of a train conductor blowing a short pea whistle on a station platform, single short blasts with pauses, no music
+parasay|tek|8|Real recording of a person counting paper banknotes by hand, crisp flicking of bills, with pauses, close microphone, no music
+yazarkasa|tek|8|Real recording of an old mechanical cash register, lever pressed, bell rings and drawer slides open, with pauses, no music
+madenipara|tek|8|Real recording of a person dropping a handful of coins onto a wooden counter, with pauses, close microphone, no music
+damga|tek|8|Real recording of a clerk stamping documents with a heavy rubber stamp on a wooden desk, single thumps with pauses, no music
+insaat|tek|8|Real recording of a carpenter hammering a nail into a wooden plank, three hits then pause, close microphone, no music
+yikim|tek|8|Real recording of wooden planks falling onto a concrete floor in a pile, with pauses, no music
+tokmak|tek|8|Real recording of an auctioneer striking a wooden gavel on a sound block, single hits with pauses, no music
+imza|tek|8|Real recording of a person signing a paper with a fountain pen, quick scribbles with pauses, close microphone, no music
+zarf|tek|8|Real recording of a person tearing open a paper envelope and pulling out a letter, with pauses, close microphone, no music
+tipi|uzun|8|Real recording of a strong gust of cold blizzard wind howling on a mountain road, gusts with pauses, no music
+kurek|tek|8|Real recording of a person shoveling snow with a metal shovel, scrape and throw, with pauses, no music
+valiz|tek|8|Real recording of a suitcase with wheels rolling over floor tiles and stopping, with pauses, no music
+kepenk|tek|8|Real recording of a metal shop shutter being pulled down and slamming shut, with pauses, no music
+celikkasa|tek|8|Real recording of a heavy steel safe door closing and its handle turning, with pauses, no music
+turnike|tek|8|Real recording of a coin dropped in a metal toll turnstile and the turnstile clicking round, with pauses, no music
+garalkis|uzun|7|Real recording of a small crowd of travellers clapping and cheering happily in a large station hall, no music
+trenkalk|uzun|8|Real recording of an old train leaving a station, brakes release and wheels slowly start clacking, no music
+ortgar|ortam|30|Field recording of a large old train station hall, distant footsteps, soft echoing murmur, rolling suitcases far away, steady ambience, no music

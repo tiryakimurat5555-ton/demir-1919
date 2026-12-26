@@ -128,3 +128,21 @@ taskir|the sound of rock smashing metal scissors, stone impact and metal clang
 makas|the sound of scissors cutting paper, one long snip
 kagitsar|the sound of sheet of paper crumpled in the hands
 kuyudus|the sound of stone dropped into a deep well, echoing splash
+kondudugu|the sound of a pea whistle blown shortly
+parasay|the sound of counting paper banknotes by hand
+yazarkasa|the sound of an old cash register bell and drawer opening
+madenipara|the sound of coins dropped on a wooden counter
+damga|the sound of a rubber stamp hitting paper on a desk
+insaat|the sound of hammering a nail into wood
+yikim|the sound of wooden planks falling on the floor
+tokmak|the sound of a wooden gavel hitting a block
+imza|the sound of a pen writing a signature on paper
+zarf|the sound of a paper envelope being torn open
+tipi|the sound of a howling blizzard wind gust
+kurek|the sound of a shovel scraping snow
+valiz|the sound of a wheeled suitcase rolling on tiles
+kepenk|the sound of a metal shutter slamming down
+celikkasa|the sound of a heavy steel safe door closing
+turnike|the sound of a coin and a metal turnstile clicking
+garalkis|the sound of a small crowd clapping and cheering in a hall
+trenkalk|the sound of an old train starting to move

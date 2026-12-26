@@ -19,6 +19,7 @@ const MEKAN = {
   deniz: { ortam: 'ortdeniz', sira: 'gemiduduk', kazandin: 'denizhey', bitis: 'denizhey', kaybettin: 'batti' },
   studyo: { ortam: 'ortstudyo', sira: 'zil', kazandin: 'stualkis', bitis: 'stualkis', kaybettin: 'stuoo' },
   sinif: { ortam: 'ortsinif', sira: 'cetvel', kazandin: 'cocukhey', bitis: 'cocukhey', kaybettin: 'cocukoo' },
+  gar: { ortam: 'ortgar', sira: 'kondudugu', kazandin: 'garalkis', bitis: 'garalkis', kaybettin: 'trenkalk' },
   bahce: { ortam: 'ortbahce', sira: 'sira', kazandin: 'nazikalkis', bitis: 'nazikalkis', kaybettin: 'kahveoo' },
 };
 const OYUN = {
@@ -40,6 +41,8 @@ const OYUN = {
   domino: ['ada', { tas: 'domino', taskaristir: 'dominokar', tekkart: 'buz', topla: 'cip', ceza: 'kahveoo', elbitti: 'kahveey' }],
   yalanci: ['gemi', { zar: 'zarbardak', teklif: 'masrapa', saldiri: 'saldiri', ceza: 'mirilti', zil: 'gemizili', pisti: 'korsanhey' }],
   acgozlu: ['taverna', { topla: 'zartopla', pul: 'kese', ceza: 'tavernagul', ihale: 'masrapa', saldiri: 'mirilti' }],
+  emlak: ['gar', { pul: 'valiz', tas: 'damga', teklif: 'parasay', tekkart: 'madenipara', cek: 'zarf', ihale: 'tokmak', dus: 'insaat', saldiri: 'yikim', kart: 'celikkasa', yol: 'turnike', ceza: 'tipi', topla: 'kurek', pisti: 'garalkis', secildi: 'imza', batti: 'kepenk', elbitti: 'garalkis' },
+    [[/yol parası|lira daha aldı/, 'yazarkasa'], [/takas|karşı teklif/, 'imza'], [/zinciriyle/, 'zincir'], [/kumbara/, 'yazarkasa']], ['pul', 'teklif', 'topla', 'pisti']],
   satranc: ['kulup', { tas: 'tahta', topla: 'tahtaal', saldiri: 'sahvur', zil: 'sahvur', elbitti: 'nazikalkis', pas: 'sahdevir' }],
   dama: ['park', { tas: 'damatas', topla: 'tahtaal', pisti: 'damaust', pas: 'pas' }],
   dorttas: ['okul', { elbitti: 'diskdok', tas: 'pas' }],
