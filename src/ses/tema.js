@@ -36,7 +36,16 @@ const MEKAN = {
 // Tahtanın sesleri: takas ve ipotek imzası her tahtada aynıdır, gerisi tahtaya özgüdür
 const emlakSes = (mekan, { para, ...x }) => [mekan, { ...x, teklif: para, tekkart: para, kart: x.tas, secildi: 'imza', elbitti: x.pisti }, [[/yol parası|daha aldı|kumbara/, para], [/takas|karşı teklif/, 'imza']], ['pul', 'teklif', 'pisti']];
 // Son Viraj: olay sesleri aynıdır, ortam sesi aracın bulunduğu bölgeye göre değişir (görünümdeki `sahne`)
-const svSes = (mekan) => [mekan, { yol: 'motorac', elbitti: 'yarishey', secildi: 'imza' }, [[/bir tur duracak|Bir tur duracaksın/, 'fren']], ['ceza']];
+const SV_SOZ = [
+  [/seviyeye yüksel/, 'vitesyuk'], [/izli görev/, 'pitalkis'], [/Kombo/, 'turbo'],
+  [/Otoyol/, 'kamyongec'], [/Buzlu Dağ/, 'svbuz'], [/Çamurlu Orman/, 'camursic'], [/Çöl/, 'kumtipi'],
+  [/Kör Far.* oynad/, 'farkir'], [/Karton Kutu.* oynad/, 'kartonkutu'], [/Ağır Yük.* oynad/, 'agiryuk'], [/Ağır Konvoy.* oynad/, 'kamyongec'], [/(Parça Sök|Geri Dönüşüm).* oynad|hurdaya|Hurdalığı/, 'hurda'], [/Motor Freni.* oynad/, 'motorbogul'], [/Sınır Kapısı.* oynad/, 'gisebar'],
+  [/Kader Çarkı.* oynad/, 'carkdon'], [/(Bahis Masası|Çift ya da Hiç|Şans Zarını|Hileli Zar).* oynad/, 'cipkar'], [/El Yenile.* oynad/, 'karistir'], [/Ortamı Değiştir.* oynad/, 'ruzgartunel'], [/Kör Atış.* oynad/, 'cek'], [/Çift Hamle.* oynad/, 'dagit'],
+  [/Ayna Yansıtma.* oynad|aynayla/, 'aynacam'], [/Sahte Plaka.* oynad/, 'bijon'], [/Sigorta.* oynad/, 'imza'], [/Panik Freni.* oynad/, 'fren'], [/Güvenli Çekim.* oynad/, 'kepenk'], [/Konvoy Öncüsü.* oynad/, 'korna'], [/Sis Bombası.* oynad/, 'dumanbomba'], [/Dağ Kulübesi/, 'sandik'], [/Sağanak/, 'gokgurultu'],
+];
+// Beşinci sıra: sunucunun sessiz yolladığı sözlerin sesi
+const SV_SESSIZ = [[/[Yy]avaşladın?\.|tur yavaşsın/, 'yavasla'], [/arça sandığı/, 'sandik'], [/kartını (düşürdü|kaptırdı)/, 'kart']];
+const svSes = (mekan) => [mekan, { yol: 'motorac', elbitti: 'yarishey', secildi: 'imza', pisti: 'turbo' }, SV_SOZ, ['yol', 'pisti', 'kart', 'zirh', 'zirhkir', 'ruzgartunel', 'svnitro', 'tamir'], SV_SESSIZ];
 const OYUN = {
   pisti: ['kahve', { pisti: 'elvurhey', ihale: 'saldiri', teklif: 'pas', elbitti: 'desteduz' }],
   batak: ['kahve', { teklif: 'pas', pas: 'vurtek', ihale: 'saldiri', ceza: 'kahveoo', elbitti: 'desteduz' }],
@@ -79,6 +88,7 @@ export const MEKANLAR = MEKAN, OYUN_SESLERI = OYUN;
 // Masanın ses anahtarı: tahtası olan oyunda oyun:tahta, sahnesi değişen oyunda oyun:sahne
 export const sesAnahtari = (oyun, ayar, g) => { const a = `${oyun}:${(g && g.sahne) || (ayar && ayar.tahta)}`; return OYUN[a] ? a : oyun; };
 export const ortamAdi = (oyun) => (OYUN[oyun] ? MEKAN[OYUN[oyun][0]].ortam : null);
+export const sessizSes = (oyun, soz) => { const o = OYUN[oyun], x = o && o[4] && soz && o[4].find(([r]) => r.test(soz)); return x ? x[1] : null; };
 export function sesBul(ad, oyun, soz) {
   const o = OYUN[oyun]; if (!o) return ad;
   if (soz && o[2] && o[3].includes(ad)) { const x = o[2].find(([r]) => r.test(soz)); if (x) return x[1]; }

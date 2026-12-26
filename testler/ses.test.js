@@ -1,13 +1,14 @@
 // Ses temaları: çevrilen her adın dosyası var mı, her oyunun mekânı var mı
 import { test, expect } from 'bun:test';
 import { readFileSync, readdirSync } from 'fs';
-import { MEKANLAR, OYUN_SESLERI, sesBul, ortamAdi } from '../src/ses/tema';
+import { MEKANLAR, OYUN_SESLERI, sesBul, sessizSes, ortamAdi } from '../src/ses/tema';
+import { KART } from '../src/oyunlar/sonvirajveri';
 import { OYUNLAR } from '../src/oyunlar';
 const var_ = new Set([...readFileSync(new URL('../src/ses/liste.js', import.meta.url), 'utf8').matchAll(/^  (\w+):/gm)].map((x) => x[1]));
 test('her sesin dosyası var', () => {
   const yok = new Set(); const bak = (a) => { if (!var_.has(a)) yok.add(a); };
   Object.values(MEKANLAR).forEach((m) => Object.values(m).forEach(bak));
-  Object.values(OYUN_SESLERI).forEach((o) => { Object.values(o[1]).forEach(bak); (o[2] || []).forEach((x) => bak(x[1])); });
+  Object.values(OYUN_SESLERI).forEach((o) => { Object.values(o[1]).forEach(bak); (o[2] || []).forEach((x) => bak(x[1])); (o[4] || []).forEach((x) => bak(x[1])); });
   OYUNLAR.forEach((o) => { expect(ortamAdi(o.id)).toBeTruthy(); const s = readFileSync(new URL(`../src/oyunlar/${o.id}.js`, import.meta.url), 'utf8'); });
   readdirSync(new URL('../src/oyunlar', import.meta.url)).forEach((f) => { const id = f.slice(0, -3); if (!OYUN_SESLERI[id]) return; for (const x of readFileSync(new URL('../src/oyunlar/' + f, import.meta.url), 'utf8').matchAll(/'(kart|cek|karistir|dagit|topla|tas|tascek|taskaristir|zar|pul|dus|saldiri|ceza|iska|su|isabet|batti|yol|zil|teklif|ihale|tekkart|pisti|elbitti)'/g)) bak(sesBul(x[1], id)); });
   expect([...yok]).toEqual([]);
@@ -19,4 +20,10 @@ test('cümleye göre ses', () => {
 test('Son Viraj kart ve olay seslerinin dosyası var', () => {
   const k = readFileSync(new URL('../src/oyunlar/sonviraj.js', import.meta.url), 'utf8'), l = [...(k.match(/OLAY_SES = (\[\[.*?\]\]);/s)[1]).matchAll(/'(\w+)'/g), ...(k.match(/KART_SES = \{(.*?)\};/s)[1]).matchAll(/: '(\w+)'/g), ...k.matchAll(/', '([a-z]+)'(?=\)|, ['`])/g)].map((x) => x[1]);
   expect(l.length).toBeGreaterThan(80); const izinli = new Set(['kart', 'dagit', 'cek', 'yol', 'diger', 'yavas', 'ters', 'dur', 'kapali', 'serap']); expect([...new Set(l)].filter((x) => !var_.has(sesBul(x, 'sonviraj')) && !izinli.has(x))).toEqual([]);
+});
+test('Son Viraj: hiçbir kart düz kart sesiyle oynanmaz, sessiz sözlerin sesi vardır', () => {
+  const ks = Function(`return ({${readFileSync(new URL('../src/oyunlar/sonviraj.js', import.meta.url), 'utf8').match(/KART_SES = \{(.*?)\};/s)[1]}})`)();
+  const duz = Object.keys(KART).filter((c) => ['kart', 'kart_2'].includes(sesBul(ks[c] || (KART[c][1] === 'D' ? 'zirh' : 'kart'), 'sonviraj:buz', `Bora ${KART[c][0]} oynadı.`))).map((c) => KART[c][0]); expect(duz).toEqual([]);
+  const b = (a, m) => sesBul(a, 'sonviraj', m); expect(b('kart', 'Kör Far attın.')).toBe('kart'); expect(b('kart', 'Cem oyuncusuna Kör Far oynadın.')).toBe('farkir'); expect(b('pisti', 'Gizli görevin tamamlandı: Risk Sever.')).toBe('pitalkis'); expect(b('pisti', "2. seviyeye yükseldin: Hızın artar")).toBe('vitesyuk');
+  expect(b('yol', 'Otoyol bölgesine girdin.')).toBe('kamyongec'); expect(sessizSes('sonviraj:col', 'Yavaşladın.')).toBe('yavasla'); expect(sessizSes('sonviraj', 'Bora yavaşladı.')).toBe('yavasla'); expect(sessizSes('sonviraj', 'Parça sandığı buldun.')).toBe('sandik'); expect(sessizSes('pisti', 'Bora yavaşladı.')).toBe(null);
 });

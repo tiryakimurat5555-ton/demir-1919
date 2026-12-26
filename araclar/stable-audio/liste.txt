@@ -261,3 +261,16 @@ ortotoyol|ortam|30|Field recording of a highway heard from inside a moving car, 
 ortbuzdag|ortam|30|Field recording of a snowy mountain pass, cold steady wind, light snow, steady ambience, no music
 ortcamur|ortam|30|Field recording of a wet muddy forest, dripping water, birds and light rain, steady ambience, no music
 ortcolyol|ortam|30|Field recording of a desert road, dry steady wind and sand, steady ambience, no music
+yavasla|uzun|8|Real recording of a car slowing down on asphalt, engine braking and revs dropping, no music
+sandik|tek|8|Real recording of a person opening a metal toolbox lid and rummaging tools, with pauses, no music
+vitesyuk|tek|8|Real recording of a sports car engine revving up twice, short strong revs, with pauses, no music
+pitalkis|uzun|8|Real recording of a small racing pit crew cheering and clapping in a garage, no music
+turbo|tek|8|Real recording of a car turbo blow-off valve hissing sharply after acceleration, with pauses, no music
+kartonkutu|tek|8|Real recording of empty cardboard boxes falling onto a road, tumbling, with pauses, no music
+farkir|tek|8|Real recording of a car headlight glass being smashed, with pauses, no music
+agiryuk|tek|8|Real recording of a heavy sack dropped onto a truck bed, deep thud, with pauses, no music
+aynacam|tek|8|Real recording of a person tapping a car mirror glass with a fingernail, clear glass taps, with pauses, no music
+hurda|tek|8|Real recording of a person throwing scrap metal parts onto a pile, clattering, with pauses, no music
+dumanbomba|tek|8|Real recording of a smoke canister popping and hissing smoke, with pauses, no music
+carkdon|uzun|8|Real recording of a wooden prize wheel spinning with a clicking pointer and slowing down, no music
+gokgurultu|uzun|8|Real recording of a thunder clap followed by heavy rain on a car roof, no music

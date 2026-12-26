@@ -250,3 +250,16 @@ omuzat|the sound of two cars bumping and scraping
 svheli|the sound of a helicopter flying overhead
 yarishey|the sound of a race track crowd cheering
 motorbogul|the sound of a car engine sputtering and dying
+yavasla|the sound of a car slowing down, engine revs dropping
+sandik|the sound of a metal toolbox opening
+vitesyuk|the sound of a sports car revving up
+pitalkis|the sound of a small crew cheering and clapping
+turbo|the sound of a turbo blow-off valve
+kartonkutu|the sound of cardboard boxes falling
+farkir|the sound of headlight glass smashing
+agiryuk|the sound of a heavy sack dropped on a truck bed
+aynacam|the sound of tapping on glass
+hurda|the sound of scrap metal clattering
+dumanbomba|the sound of a smoke canister hissing
+carkdon|the sound of a prize wheel spinning and clicking
+gokgurultu|the sound of thunder and heavy rain

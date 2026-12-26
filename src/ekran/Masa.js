@@ -9,7 +9,7 @@ import Bolge, { basilanAl, bolgeOku, sessizMi } from '../arayuz/bolgeler';
 import { oyunBul } from '../oyunlar';
 import { cal, ortam } from '../ses/ses';
 import { sade } from '../arayuz/sade';
-import { sesAnahtari } from '../ses/tema';
+import { sesAnahtari, sesBul, sessizSes } from '../ses/tema';
 import { okuyucuAcik, olaySoyle, soyle } from '../ses/anlatici';
 import { ayarMetni, Kurallar, Secenekler } from './OyunSayfasi';
 import { MenuDugmesi, UygulamaMenusu } from './Menu';
@@ -41,10 +41,10 @@ function useOlaylar(masa) {
     giden.forEach((a) => parca.push(`${a} masadan ayrıldı.`));
     mesaj.forEach((s) => parca.push(`${s.ad} yazdı: ${s.m}`));
     // Aynı anda çok ses çıkmasın: farklı sesler kısa aralıkla, en çok dört
-    const sozler = {}; yeni.forEach((o) => { if (o.ses) sozler[o.ses] = o.m; });
-    const sesler = yeni.map((o) => (o.ses === 'bitis' ? null : o.ses)).filter(Boolean).filter((x, i, a) => a.indexOf(x) === i).slice(-4);
-    if (giden.length) sesler.push('ayrildi');
-    if (mesaj.length) sesler.push('mesaj');
+    const anahtar = sesAnahtari(masa.oyun, masa.ayar, masa.g), duyulan = new Set(), sesler = yeni.map((o) => ({ ad: o.ses === 'bitis' ? null : o.ses || sessizSes(anahtar, o.m), m: o.m }))
+      .filter((x) => { const a = x.ad && sesBul(x.ad, anahtar, x.m); if (!a || duyulan.has(a)) return false; duyulan.add(a); return true; }).slice(-4);
+    if (giden.length) sesler.push({ ad: 'ayrildi' });
+    if (mesaj.length) sesler.push({ ad: 'mesaj' });
     const bitti = masa.durum === 'bitti' && durumSon.current === 'oynaniyor';
     const benim = masa.durum === 'oynaniyor' && masa.sira === masa.ben;
     const siraGeldi = benim && siraSon.current !== true;
@@ -52,8 +52,8 @@ function useOlaylar(masa) {
     const basladi = !ilk && masa.durum === 'oynaniyor' && durumSon.current !== 'oynaniyor';
     siraSon.current = benim;
     durumSon.current = masa.durum;
-    if (bitti && masa.sonuc) { const s = masa.sonuc.siralama.find((x) => x.k === masa.ben); sesler.push(masa.sonuc.berabere || !s ? 'bitis' : s && s.yer === 1 ? 'kazandin' : 'kaybettin'); }
-    sesler.forEach((a, i) => setTimeout(() => cal(a, 1, sesAnahtari(masa.oyun, masa.ayar, masa.g), sozler[a]), i * 230));
+    if (bitti && masa.sonuc) { const s = masa.sonuc.siralama.find((x) => x.k === masa.ben); sesler.push({ ad: masa.sonuc.berabere || !s ? 'bitis' : s.yer === 1 ? 'kazandin' : 'kaybettin' }); }
+    sesler.forEach((a, i) => setTimeout(() => cal(a.ad, 1, anahtar, a.m), i * 230));
     if (siraGeldi && masa.koltuklar.length > 1) { setTimeout(() => cal('sira', 1, sesAnahtari(masa.oyun, masa.ayar, masa.g)), sesler.length * 230); { const k = yeni.length && masa.g.kisa !== undefined ? masa.g.kisa : masa.g.durum; if (!okunan) parca.push(k ? `Sıra sende. ${k}.` : 'Sıra sende.'); } } else if (ilk && masa.g) parca.push(`${masa.g.durum}.`);
     if (parca.length) olaySoyle(parca.join(' ').replace(/\.\./g, '.'), basladi || ilk ? 1000 : okunan ? 700 : 300);
   }, [masa]);

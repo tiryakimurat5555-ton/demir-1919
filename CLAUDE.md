@@ -128,6 +128,8 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   Kayıttan öğrenilen: `odakla` YAZIDA (Yazi başlık) iPhone'da tutmuyor, yeni ekranda odak hep eski yerindeki satıra düşüyor. Nedeni büyük olasılıkla RN paragrafının kendisi erişilebilir öğe değil; başlığı `accessible` View'a sarmak gerekir. Murat'a soruldu, cevabı gelmeden değiştirme.
 - 17.4 (26 Aralık, Murat: "karşımızda tek rakip olsa bile bu seçenek çıkıyor, çıkmaması gerekir"): src/arayuz/sade.js tek kişilik "kime?" sorusunu kaldırır (Exploding Kittens, Uno 7, Son Viraj iki kişi, Emlak takas). Uygulamadadır, sunucu değişmez. testler/sade.test.js.
 - 17.5 (26 Aralık, Murat: "Birinin masasına girdiğimizde ve çıktığımızda da ses efektleri var mı"): masadakiler duyuyordu, giren ve çıkan kendisi duymuyordu; App.js istekli katildi/ayrildi çalar. Kendi masasını kurarken ses yok.
+- 17.6 (26 Aralık, Murat: "Yeni eklediğimiz oyunun eksik ses efekti kaldı mı"): Son Viraj'a 13 ses daha (yavaşlama, parça sandığı, seviye, görev, kombo, kart sesleri). tema.js SV_SOZ olayın sözüne, SV_SESSIZ sunucunun sessiz yolladığı söze bakar (`sessizSes`);
+  yalnız uygulamada, sunucu değişmedi. Masa.js sesleri artık çevrilmiş ada göre teker (bir hamlede iki ayrı kart sesi çıkabilir).
 
 ## Sunucu
 - Galaktik'in Cloudflare hesabında ayrı Worker `masabasi`, ayrı Durable Object. Adresler src/sunucu/ayar.js (önce alan adı, sonra workers.dev yedeği); Murat yeni alan adı alınca başa eklenir.
