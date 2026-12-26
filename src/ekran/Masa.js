@@ -5,7 +5,7 @@ import { ARA, useTema } from '../arayuz/tema';
 import { AltiNokta, Bolum, GIZLI, Girdi, Izgara, odakla, Panel, rotor, rotorOku, Sabit, Satir, Sayfa, SecimSatiri, Tas, UstSerit, Yazi } from '../arayuz/bilesen';
 import { KisiSimge, OyunSimge } from '../arayuz/gorsel';
 import Kutlama from '../arayuz/kutlama';
-import Bolge, { basilanAl, bolgeOku, sessizMi } from '../arayuz/bolgeler';
+import Bolge, { basilanAl, bolgeOku, satirDuruyor, sessizMi } from '../arayuz/bolgeler';
 import { oyunBul } from '../oyunlar';
 import { cal, ortam } from '../ses/ses';
 import { sade } from '../arayuz/sade';
@@ -239,7 +239,8 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
   const benim = masa.durum === 'oynaniyor' && masa.sira === masa.ben;
   // Oyuncuya listeden yeni bir şey sorulunca (karakter, ihale, atılacak kart) sayfa başa döner; yoksa seçenekler yukarıda, ekran dışında kalır
   const kay = useRef(null), basa = benim ? masa.g.basa : undefined;
-  useEffect(() => { if (basa && kay.current) kay.current.scrollTo({ y: 0, animated: false }); }, [basa]);
+  const onceBasa = useRef(basa);
+  useEffect(() => { if ((basa || onceBasa.current) && kay.current) kay.current.scrollTo({ y: 0, animated: false }); onceBasa.current = basa; }, [basa]); // seçim bitince de: harita ve el baştan görünsün
   const bitti = masa.durum === 'bitti';
   const tek = masa.koltuklar.length === 1, insan = insanVar(masa);
 
@@ -294,7 +295,7 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
   // Basılan düğme artık yoksa VoiceOver "Geri"ye sıçrayıp o anki sözü keserdi: odağı durum satırına biz taşırız
   useEffect(() => {
     // Elden son kart gitti ya da bölge kapandı: odak durum satırına (kart kaldıysa odağı bölge kendisi taşıdı)
-    const k = basilanAl(); if (k && k.yer && (k.yer.el || /^(el|sinif|gorev)/.test(k.yer)) && !basilan.current && !bitti) { tasinan = durumMetni; odakla(durumRef, k.panel ? 450 : 80); }
+    const k = basilanAl(); if (k && k.yer && (k.yer.el || (k.liste && !satirDuruyor(k.yer))) && !basilan.current && !bitti) { tasinan = durumMetni; odakla(durumRef, k.panel ? 450 : 80); }
     const x = basilan.current; basilan.current = null;
     if (!x || bitti || eylemler.some((q) => eylemAdi(q) === x.e)) return;
     tasinan = durumMetni; odakla(durumRef, x.panel ? 450 : 80);

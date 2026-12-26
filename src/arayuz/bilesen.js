@@ -223,7 +223,7 @@ export function UstSerit({ sol, ad, geri, geriAd = 'Geri', sag, baslikRef, kucuk
       ) : null}
       <Yazi ref={baslikRef} boy={sol && sag && ad.length > 10 ? 'kucuk' : kucuk || (sol && sag) ? 'metin' : 'baslik'} agirlik="agir" baslik numberOfLines={2} adjustsFontSizeToFit={!!(sol && sag)} minimumFontScale={0.6} stil={{ flex: 1, minWidth: 0 }}>{ad}</Yazi>
       {sag}
-      {sag && EXPO_GO ? <View style={{ width: 34 }} /> : null}
+      {sag && EXPO_GO ? <View style={{ width: 42 }} /> : null}
     </View>
   );
 }

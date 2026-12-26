@@ -1,5 +1,5 @@
 // Oyun motorlarının ürettiği "görünüm" bölgelerini çizer. 24 oyun yalnız buradaki bölge türlerini kullanır.
-import React, { memo, useEffect, useRef, useState } from 'react';
+import React, { memo, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { Pressable, ScrollView, useWindowDimensions, View } from 'react-native';
 import Svg, { Circle, G, Path, Rect, Text as SvgText } from 'react-native-svg';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -19,6 +19,9 @@ export function BolgeAdi({ b, refi }) { return b.ad ? <Yazi ref={refi} agirlik="
 // VoiceOver üstünde durduğu öğenin adını aklında tutar: aynı öğenin adı değişirse dokununca eskisini okur. Bu yüzden adı değişen öğe
 // yeni öğe olur (anahtar = yeri + adı). Basılan öğe yenilenince odak onda kalsın diye son basılan yer burada tutulur; hamle işlenince silinir.
 let sonBas = null;
+// Ekranda duran liste satırları: basılan satır kaybolduysa odak durum satırına taşınır (Masa.js), duruyorsa yerinde kalır
+const duran = new Map();
+export const satirDuruyor = (yer) => (duran.get(yer) || 0) > 0;
 export const basilanAl = () => { const x = sonBas; sonBas = null; return x; };
 function Dokun({ yer, onPress, ...p }) {
   const ref = useRef(null);
@@ -130,7 +133,8 @@ function Sira({ b, secim, setSecim, elSay, ...p }) {
 const OdakSatir = memo(function OdakSatir({ yer, bas, panel, imza, ...p }) {
   const ref = useRef(null);
   useEffect(() => { if (sonBas && sonBas.yer === yer) { const x = basilanAl(); odakla(ref, x.panel ? 450 : 60); } }, []);
-  return <Satir refi={ref} {...p} bas={bas && (() => { sonBas = { yer, panel }; bas(); })} />;
+  useLayoutEffect(() => { duran.set(yer, (duran.get(yer) || 0) + 1); return () => { duran.set(yer, duran.get(yer) - 1); }; }, [yer]);
+  return <Satir refi={ref} {...p} bas={bas && (() => { sonBas = { yer, panel, liste: true }; bas(); })} />;
 }, (a, b) => a.imza === b.imza);
 function Liste({ b, yap, sor }) {
   const { r } = useTema();
@@ -480,7 +484,7 @@ function Pist({ b }) {
 // Olay Ufku haritası: dışta 24, içte 16 karelik iki halka. Bilgi listede ve rotorda okunur, çizim yalnız görenler içindir
 const UZAY_SIMGE = { kapi: 'M0-2.700 2.700 0 0 2.700-2.700 0Z', kozmik: 'M0-2.800.7-.7 2.800 0 .7.7 0 2.800-.7.7-2.800 0-.7-.7Z', tamir: 'M-.8-2.400H.8V-.8H2.400V.8H.8V2.400H-.8V.8H-2.400V-.8H-.8Z', solucan: 'M0-2.400a2.400 2.400 0 1 0 2.400 2.400M0-1a1 1 0 1 0 1 1', cekirdek: 'M0-2.800 2.400-1.300V1.300L0 2.800-2.400 1.300V-1.300Z', dusman: 'M-2.200-2.200 2.200 2.200M2.200-2.200-2.200 2.200', kesif: 'M0-2.500a2.500 2.500 0 1 0 .1 0M1.800 1.800 3 3' };
 function Uzay({ b }) {
-  const { r } = useTema(), { width } = useWindowDimensions(), en = Math.min(width - ARA.l * 2, 340), SAHIP = [null, r.safran, '#5FE0CF', '#FF9285'], kn = (kat, i, d = 0) => { const n = kat ? 16 : 24, a = (i / n) * Math.PI * 2 - Math.PI / 2, y = (kat ? 31 : 52) + d; return [60 + Math.cos(a) * y, 60 + Math.sin(a) * y]; };
+  const { r } = useTema(), { width, height } = useEkran(), { fontScale } = useWindowDimensions(), en = Math.min(width - ARA.l * 2, 340, Math.max(200, height - 330 - 90 * (fontScale || 1))), SAHIP = [null, r.safran, '#5FE0CF', '#FF9285'], kn = (kat, i, d = 0) => { const n = kat ? 16 : 24, a = (i / n) * Math.PI * 2 - Math.PI / 2, y = (kat ? 31 : 52) + d; return [60 + Math.cos(a) * y, 60 + Math.sin(a) * y]; };
   const kare = (q, kat, i) => { const [x, y] = kn(kat, i), [t, s, e, sv] = q, cizgi = t === 'solucan' || t === 'dusman' || t === 'kesif', rk = kat ? '#FFC145' : '#7FC8F0'; return (
     <G key={`${kat}${i}`} transform={`translate(${x} ${y})`}><Circle r="5" fill={SAHIP[s] || '#17213D'} stroke={e ? '#FF5A4D' : rk} strokeWidth={e ? 1.6 : 0.8} />{UZAY_SIMGE[t] ? <Path d={UZAY_SIMGE[t]} fill={cizgi ? 'none' : '#FFFFFF'} stroke={cizgi ? '#FFFFFF' : 'none'} strokeWidth="1" strokeLinecap="round" /> : s ? <Circle r={sv > 1 ? 2.6 : 1.5} fill="#17213D" /> : null}</G>); };
   const say = {};

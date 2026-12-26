@@ -134,6 +134,8 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   Olay Ufku (olayufku.js, olayufkuveri.js; belgeler/OLAY-UFKU.md, OLAY-UFKU-2.md). Benim yorumlarım iki dosyanın başında yazılı. Kaos'ta 400 kart tek etki diliyle yazılır (h3 y2 gibi), kartın metni aynı yerden üretilir; yeni kart = kaosveri.js'e satır.
   Bilgisayar hamleyi kopya masada dener (src/oyunlar/deneme.js, `b.deneme`); yeni karmaşık oyunda aynı yol kullanılabilir. Yeni bölge türleri: `uzay`, `duello`. Görünümde `basa`: değişince sayfa başa kayar. Olay Ufku'nda bütün sorular d.kuyruk'tan geçer, ilerle() yürütür.
   Denge (botlarla): Kaos'ta Rün Büyücüsü ve Biyo-Simyacı zayıf, Toprak Elementali ve Işık Rahibi güçlü; Olay Ufku'nda Korvet ve Madenci güçlü. Şartnamenin kendisi böyle, Murat'a söylendi. testler/kaos.test.js, olayufku.test.js.
+- 18.1 (26 Aralık, Murat Olay Ufku'nun ekran görüntüsünü yazısız gönderdi: gemi seçiminden sonra odak Menü'de, harita üstten kesik). Listeden seçilen satır kaybolunca odak her oyunda durum satırına taşınır (`satirDuruyor`); seçim bitince de sayfa başa döner;
+  harita ekran boyuna ve yazı boyuna göre küçülür. Yalnız uygulama değişti.
 
 ## Sunucu
 - Galaktik'in Cloudflare hesabında ayrı Worker `masabasi`, ayrı Durable Object. Adresler src/sunucu/ayar.js (önce alan adı, sonra workers.dev yedeği); Murat yeni alan adı alınca başa eklenir.
