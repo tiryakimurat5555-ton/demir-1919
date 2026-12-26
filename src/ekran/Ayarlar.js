@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import { Platform } from 'react-native';
+import React, { useEffect, useState } from 'react';
+import { Linking, Platform } from 'react-native';
 import { ARA, useTema } from '../arayuz/tema';
 import { Bolum, Girdi, Panel, Sayfa, Satir, SecimSatiri, Tas, Yazi } from '../arayuz/bilesen';
 import { ayarYaz, useAyar } from '../arayuz/ayarlar';
@@ -7,8 +7,27 @@ import { cal, ortam } from '../ses/ses';
 const ortamSus = {};
 import { soyle, sus } from '../ses/anlatici';
 import { cevrimici } from '../sunucu';
+import { bildirimBagla, bildirimIzni, bildirimVar, cihazJetonu } from '../arayuz/telefon';
 
-export const SURUM = '15.1';
+export const SURUM = '16.0';
+const TURLER = [['mesaj', 'Özel mesajlar'], ['davet', 'Masa davetleri'], ['istek', 'Arkadaşlık istekleri'], ['kayit', 'Kayıtlı oyuna çağrılar']];
+// Uygulama kapalıyken gelen bildirimler. İzin yoksa tek satır, varsa türler
+function Bildirimler({ profil, setProfil, istek, hataSoyle, bildir }) {
+  const [izin, setIzin] = useState(null);
+  useEffect(() => { bildirimIzni().then(setIzin); }, []);
+  if (!cevrimici || !bildirimVar || !izin || izin === 'yok') return null;
+  const ac = async () => {
+    if (izin === 'kapali') return Linking.openSettings().catch(() => {});
+    const y = await bildirimBagla(istek, true); setIzin(await bildirimIzni());
+    if (y === 'acik') bildir('Bildirimler açıldı'); else hataSoyle(y === 'kapali' ? 'Bildirimlere izin verilmedi' : 'Bildirimler açılamadı, sonra yeniden dene');
+  };
+  return (
+    <Bolum ad="Bildirimler" stil={{ marginTop: ARA.l }}>
+      {izin !== 'acik' ? <Satir son e={izin === 'kapali' ? 'Telefon ayarlarından izin ver' : 'Bildirimleri aç'} yan deger="Kapalı" bas={ac} />
+        : TURLER.map(([t, ad], i) => <SecimSatiri key={t} son={i === 3} ad={ad} v={!(profil.bildirimKapali || []).includes(t)} secenekler={[[true, 'Açık'], [false, 'Kapalı']]} sec={async (acik) => { const y = await istek('bildirimAyar', { tur: t, acik }); if (!y.tamam) return hataSoyle(y.hata); setProfil(y.veri); }} />)}
+    </Bolum>
+  );
+}
 function OyunAyarlari({ istek }) {
   const a = useAyar();
   return (
@@ -41,6 +60,7 @@ export default function Ayarlar({ profil, setProfil, git, geri, istek, cikildi, 
   return (
     <Sayfa ad="Ayarlar" geri={geri}>
       <OyunAyarlari istek={istek} />
+      <Bildirimler {...{ profil, setProfil, istek, hataSoyle, bildir }} />
       <Bolum ad="Hesap" stil={{ marginTop: ARA.l }}>
         {cevrimici ? <SecimSatiri ad="Kimler yazabilir ve davet edebilir" v={profil.kimden} secenekler={[['herkes', 'Herkes'], ['arkadas', 'Yalnız arkadaşlarım'], ['kimse', 'Kimse']]} sec={async (kimden) => { const y = await istek('kimden', { kimden }); if (!y.tamam) return hataSoyle(y.hata); setProfil(y.veri); }} /> : null}
         <Satir e="Mail adresi" yan deger={profil.mail || 'Eklenmedi'} bas={() => { ac('mail'); setP2(profil.mail || ''); }} />
@@ -60,7 +80,7 @@ export default function Ayarlar({ profil, setProfil, git, geri, istek, cikildi, 
         <Tas tur="ana" e="Parolayı değiştir" bas={async () => { const y = await istek('parola', { eski: p1, yeni: p2 }); if (!y.tamam) return sorun(y.hata); ac(null); bildir('Parolan değişti'); }} />
       </Panel>
       <Panel acik={panel === 'cikis'} ad="Çıkış yapılsın mı?" metin="Açık bir masan varsa o masadan da ayrılırsın. Hesabın ve puanların kalır." kapat={() => ac(null)}>
-        <Tas tur="ana" e="Çıkış yap" bas={async () => { await istek('cikis', { belirtec: a.belirtec }); ac(null); cikildi(); }} />
+        <Tas tur="ana" e="Çıkış yap" bas={async () => { await istek('cikis', { belirtec: a.belirtec, jeton: cihazJetonu() }); ac(null); cikildi(); }} />
       </Panel>
       <Panel acik={panel === 'sil'} ad="Hesabını sil" metin="Hesabın, puanların ve arkadaş listen kalıcı olarak silinir, geri alınamaz. Onaylamak için parolanı yaz." kapat={() => ac(null)}>
         <Girdi ad="Parola" parola value={p1} onChangeText={setP1} textContentType="password" hata={hata} />

@@ -13,6 +13,7 @@ import { okuyucuAcik, olaySoyle, soyle } from '../ses/anlatici';
 import { ayarMetni, Kurallar, Secenekler } from './OyunSayfasi';
 import { MenuDugmesi, UygulamaMenusu } from './Menu';
 import { cevrimici } from '../sunucu';
+import { masaPaylas, panoVar, panoyaKopyala } from '../arayuz/telefon';
 import { ayarOku, ayarYaz, useAyar } from '../arayuz/ayarlar';
 
 const HAZIR = ['Merhaba', 'Bol şans', 'Güzel hamle', 'Bir dakika', 'Tebrikler', 'Teşekkürler', 'Bir el daha?', 'Görüşürüz'];
@@ -170,7 +171,11 @@ function MasaSecenekleri({ masa, istek, ana, hataSoyle, bildir, panel, setPanel,
         <View>{kim ? kim.map((x, i) => <Satir key={x.e} e={x.e} son={i === kim.length - 1} bas={() => { ac(null); yap('yerDegis', x.v); }} />) : yerli.map((k, i) => <Satir key={k.i} e={yalnizBot ? koltukAdi(masa, k.i) : `${k.i + 1}. ${koltukAdi(masa, k.i)}`} son={i === yerli.length - 1} bas={() => setYer(k.i)} />)}</View>
       </Panel>
       <Panel acik={panel === 'davet'} ad="Arkadaş davet et" metin={suruyor ? 'Gelen arkadaşın önce izler. Seçenekler\'den onu bir botun yerine geçirebilirsin.' : undefined} kapat={() => ac(null)} kapatAd="Kapat">
-        {ark.filter((x) => x.cevrimici).length ? ark.filter((x) => x.cevrimici).map((x) => <Satir key={x.ad} e={x.ad} bas={() => yap('davet', { ad: x.ad }, `${x.ad} davet edildi`)} />) : <Yazi>{`Şu anda çevrimiçi arkadaşın yok. Masa numarasını söylersen arkadaşın Kurulu masalar ekranından gelebilir: ${masa.id}`}</Yazi>}
+        <View>
+          {ark.filter((x) => x.cevrimici || x.bildirim).map((x) => <Satir key={x.ad} e={x.ad} yan deger={x.cevrimici ? 'Çevrimiçi' : 'Bildirim gider'} bas={() => yap('davet', { ad: x.ad }, x.cevrimici ? `${x.ad} davet edildi` : `${x.ad} için telefonuna bildirim gönderildi`)} />)}
+          <Satir e="Bağlantıyı paylaş" bas={async () => { if (!(await masaPaylas(masa))) hataSoyle('Paylaşılamadı'); }} />
+          {panoVar ? <Satir e="Masa numarasını kopyala" yan deger={masa.id} bas={async () => { if (await panoyaKopyala(String(masa.id))) bildir('Masa numarası kopyalandı'); else hataSoyle('Kopyalanamadı'); }} /> : <Satir e="Masa numarası" yan deger={masa.id} />}
+        </View>
       </Panel>
       <Panel acik={panel === 'birak'} ad="Oyunu bırak" metin="Oyunu bırakırsan rakibin kazanır." kapat={() => ac(null)}>
         <Tas tehlike e="Oyunu bırak" bas={() => { ac(null); if (oyunEylem) oyunEylem.bas(); else hataSoyle('Oyunu ancak sıran gelince bırakabilirsin.'); }} />

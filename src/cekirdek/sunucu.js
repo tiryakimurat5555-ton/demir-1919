@@ -8,6 +8,7 @@ import { yeniMasa, baslat, hamleYap, botHamlesi, masaGorunumu, izleyiciGorunumu,
 
 export const BOT_ADLARI = ['Defne', 'Kerem', 'Nehir', 'Aras', 'Zeynep', 'Toprak', 'Leyla', 'Ozan', 'İpek', 'Deniz', 'Selim', 'Yaman'];
 export const HIZLAR = { yavas: 3200, normal: 1900, hizli: 900 };
+export const BILDIRIM_TURLERI = ['mesaj', 'davet', 'istek', 'kayit'];
 const KAPANMA = 600; // saniye: bağlantısı kopup dönmeyen oyuncu masadan kalkar, boş kalan masa kapanır
 const AD_KURALI = /^(?=.*[^_-])[A-Za-z0-9_çğıöşüÇĞİÖŞÜâîûÂÎÛ-]{3,16}$/;
 const kucuk = (s) => kucukHarf(String(s || '').trim());
@@ -22,9 +23,10 @@ const yazi = (m) => String(m || '').replace(/\s+/g, ' ').trim().slice(0, 200) ||
 
 export class SunucuCekirdegi {
   // ozet(parola, tuz) → Promise<metin>; kaydet(durum) kalıcı kayıt; rasgeleMetin() kimlik üretir
-  constructor({ ozet, kaydet, gonder, rasgeleMetin, simdi = () => Date.now(), sonra = (f, ms) => setTimeout(f, ms), iptal = (i) => clearTimeout(i), kopmaBekle = 0, durum, mailGonder = null }) {
+  constructor({ ozet, kaydet, gonder, rasgeleMetin, simdi = () => Date.now(), sonra = (f, ms) => setTimeout(f, ms), iptal = (i) => clearTimeout(i), kopmaBekle = 0, durum, mailGonder = null, bildirimGonder = null, sesDeposu = null }) {
     // kopmaBekle: süren oyunda bağlantısı kopanın yerine kaç saniye sonra bot geçsin (0: telefon içi sunucu, kopma yoktur)
-    Object.assign(this, { ozet, kaydet, gonder, rasgeleMetin, simdi, sonra, iptal, kopmaBekle, mailGonder }); // mailGonder({kime, konu, metin}) → Promise; yoksa mail yollanamaz
+    Object.assign(this, { ozet, kaydet, gonder, rasgeleMetin, simdi, sonra, iptal, kopmaBekle, mailGonder, bildirimGonder, sesDeposu }); this.arka = new Set(); this.sonBildirim = {}; // bildirimGonder([{to, title, body, data}]): telefon bildirimi; sesDeposu {koy, al, sil}; arka: uygulaması arka planda olan oturumlar
+    // mailGonder({kime, konu, metin}) → Promise; yoksa mail yollanamaz
     this.salon = (durum && durum.salon) || [];
     this.hiz = {}; this.cikis = {};
     this.hesaplar = (durum && durum.hesaplar) || {};
@@ -61,7 +63,7 @@ export class SunucuCekirdegi {
 
   koptu(oturum) {
     const h = this.oturumlar[oturum];
-    delete this.oturumlar[oturum];
+    delete this.oturumlar[oturum]; this.arka.delete(oturum);
     if (!h || this.cevrimici(h)) return; // aynı hesap yeni bağlantıyla dönmüş
     this.cikis[h] = this.simdi();
     this.izlemeBirak(h);
@@ -135,7 +137,7 @@ export class SunucuCekirdegi {
   // ---- yardımcılar
   profil(h) {
     const x = this.hesaplar[h];
-    return { ad: x.ad, simge: x.simge, puan: x.puan, seviye: seviye(x.puan), istat: x.istat, gecmis: x.gecmis, seri: x.seri, enSeri: x.enSeri, kayit: x.kayit, yarim: x.yarim || 0, kimden: x.kimden || 'herkes', kupa: x.kupa || 0, mail: x.mail || null, bilgi: { dogum: null, cinsiyet: null, ulke: null, ...x.bilgi } };
+    return { ad: x.ad, simge: x.simge, puan: x.puan, seviye: seviye(x.puan), istat: x.istat, gecmis: x.gecmis, seri: x.seri, enSeri: x.enSeri, kayit: x.kayit, yarim: x.yarim || 0, kimden: x.kimden || 'herkes', kupa: x.kupa || 0, mail: x.mail || null, bildirimKapali: x.bildirimKapali || [], bilgi: { dogum: null, cinsiyet: null, ulke: null, ...x.bilgi } };
   }
   iliski(ben, h) { const x = this.hesaplar[ben]; return { arkadas: x.arkadas.includes(h), giden: x.giden.includes(h), gelen: x.gelen.includes(h), engel: x.engel.includes(h) }; }
   yas(x) { const d = x.bilgi && x.bilgi.dogum; if (!d) return null; const [y, a, g] = d.split('-').map(Number), t = new Date(this.simdi() + 3 * 3600000); return t.getUTCFullYear() - y - (t.getUTCMonth() + 1 < a || (t.getUTCMonth() + 1 === a && t.getUTCDate() < g) ? 1 : 0); }
@@ -143,6 +145,38 @@ export class SunucuCekirdegi {
   bagKopar(a, b) { for (const [p, q] of [[a, b], [b, a]]) for (const l of ['arkadas', 'gelen', 'giden']) this.hesaplar[p][l] = this.hesaplar[p][l].filter((x) => x !== q); }
   arkadasYap(a, b) { this.bagKopar(a, b); this.hesaplar[a].arkadas.push(b); this.hesaplar[b].arkadas.push(a); }
   cevrimici(h) { return Object.values(this.oturumlar).includes(h); }
+  // Telefona bildirim: yalnız uygulaması kapalı ya da arka planda olana. İçinde mesajın kendisi yazmaz (kilit ekranı, üçüncü taraf sunucular).
+  // Aynı kişiden aynı tür bildirim dakikada bir gider. Gönderildiyse true
+  bildirimAlir(h, tur) { const x = this.hesaplar[h]; return !!(this.bildirimGonder && x && (x.jeton || []).length && !(x.bildirimKapali || []).includes(tur)); }
+  bildir(h, tur, kimden, metin, veri = {}) {
+    if (!this.bildirimAlir(h, tur)) return false;
+    const o = Object.keys(this.oturumlar).filter((q) => this.oturumlar[q] === h); if (o.some((q) => !this.arka.has(q))) return false;
+    const a = `${h}|${tur}|${kimden}`, an = this.simdi(); if (an - (this.sonBildirim[a] || -1e9) < 60000) return true;
+    this.sonBildirim[a] = an;
+    this.bildirimGonder(this.hesaplar[h].jeton.map((to) => ({ to, title: 'Masabaşı', body: metin, data: { ...veri, tur }, sound: 'default', priority: 'high', channelId: 'genel' })));
+    return true;
+  }
+  jetonSil(j) { let n = 0; for (const x of Object.values(this.hesaplar)) if (x.jeton && x.jeton.includes(j)) { x.jeton = x.jeton.filter((q) => q !== j); n++; } if (n) this.yaz(); }
+  // Özel mesaj iki tarafın listesine de yazılır. ek: {ses, sn} sesli mesaj
+  mesajKoy(ben, h, metin, ek = {}) {
+    const an = this.simdi(), giden = [];
+    for (const [x, y] of [[ben, h], [h, ben]]) {
+      const k = (this.hesaplar[x].mesaj = this.hesaplar[x].mesaj || {}), y1 = (k[y] = k[y] || { l: [], yeni: 0 });
+      y1.l.push({ ben: x === ben, m: metin, an, ...ek }); if (y1.l.length > 50) giden.push(...y1.l.splice(0, y1.l.length - 50));
+      y1.yeni = x === h ? y1.yeni + 1 : 0;
+      const eski = Object.keys(k).sort((p, q) => k[q].l[k[q].l.length - 1].an - k[p].l[k[p].l.length - 1].an).slice(40); eski.forEach((p) => { giden.push(...k[p].l); delete k[p]; });
+    }
+    this.sesTemizle(giden);
+    this.ilet(h, 'mesaj', { ad: this.hesaplar[ben].ad, m: metin });
+    this.bildir(h, 'mesaj', ben, ek.ses ? `${this.hesaplar[ben].ad} sesli mesaj gönderdi` : `${this.hesaplar[ben].ad} sana yazdı`, { ad: this.hesaplar[ben].ad });
+    this.yaz();
+  }
+  // Artık kimsenin yazışmasında durmayan ses kayıtlarını siler
+  sesTemizle(l) {
+    const id = [...new Set(l.map((x) => x.ses).filter(Boolean))]; if (!id.length || !this.sesDeposu) return;
+    const duran = new Set(); for (const x of Object.values(this.hesaplar)) for (const k of Object.values(x.mesaj || {})) for (const q of k.l) if (q.ses) duran.add(q.ses);
+    const sil = id.filter((q) => !duran.has(q)); if (sil.length) this.sesDeposu.sil(sil);
+  }
   ilet(h, tur, veri) { for (const o in this.oturumlar) if (this.oturumlar[o] === h) this.gonder(o, tur, veri); }
   arkadasaHaber(h) { for (const x in this.hesaplar) if (this.hesaplar[x].arkadas.includes(h)) this.ilet(x, 'arkadas', null); }
   lobiHaber() { for (const o in this.oturumlar) this.gonder(o, 'lobi', null); }
@@ -386,7 +420,7 @@ const ISTEK = {
     this.baglandi(h, yeni);
     return { belirtec, profil: this.profil(h) };
   },
-  cikis({ belirtec }, ben, oturum) { const m = this.masasi(ben); if (m) this.masadanCik(m, ben); delete this.belirtecler[belirtec]; this.koptu(oturum); this.yaz(); },
+  cikis({ belirtec, jeton }, ben, oturum) { if (jeton) this.hesaplar[ben].jeton = (this.hesaplar[ben].jeton || []).filter((q) => q !== jeton); const m = this.masasi(ben); if (m) this.masadanCik(m, ben); delete this.belirtecler[belirtec]; this.koptu(oturum); this.yaz(); },
   ben(_, ben) { return this.profil(ben); },
   simge({ simge }, ben) { if (!(simge >= 0 && simge < 12)) olmaz('Böyle bir simge yok.'); this.hesaplar[ben].simge = simge; this.yaz(); return this.profil(ben); },
   async parola({ eski, yeni }, ben) {
@@ -406,6 +440,7 @@ const ISTEK = {
     delete this.hesaplar[ben];
     this.salon = this.salon.filter((s) => s.h !== ben);
     for (const h in this.hesaplar) if (this.hesaplar[h].mesaj) delete this.hesaplar[h].mesaj[ben];
+    this.sesTemizle(Object.values(x.mesaj || {}).flatMap((k) => k.l));
     for (const b in this.belirtecler) if (this.belirtecler[b] === ben) delete this.belirtecler[b];
     for (const h in this.hesaplar) for (const l of ['arkadas', 'gelen', 'giden', 'engel']) this.hesaplar[h][l] = this.hesaplar[h][l].filter((q) => q !== ben);
     delete this.oturumlar[oturum];
@@ -458,12 +493,12 @@ const ISTEK = {
     const diger = this.kayittakiler(k).filter((h) => h !== ben);
     if (!diger.length) return this.masaGoster(this.kayitMasasi(sahip, k, ben), ben);
     if (Object.values(this.cagrilar).some((c) => c.kayit === id)) olmaz('Bu oyun için zaten bir çağrı var, cevap bekleniyor.');
-    for (const h of diger) { if (this.engelli(ben, h)) olmaz(`${this.hesaplar[h].ad} ile bu oyun açılamaz.`); const n = this.mesgul(h); if (n) olmaz(n); }
+    for (const h of diger) { if (this.engelli(ben, h)) olmaz(`${this.hesaplar[h].ad} ile bu oyun açılamaz.`); const n = this.mesgul(h); if (n) { if (!this.cevrimici(h) && this.ulasir(ben, h) && this.bildir(h, 'kayit', ben, `${this.hesaplar[ben].ad} kayıtlı ${oyunBul(k.m.oyun).ad} oyununuza seni bekliyor`)) olmaz(`${this.hesaplar[h].ad} şu anda çevrimiçi değil, telefonuna bildirim gönderildi. Gelince yeniden dene.`); olmaz(n); } }
     this.hizSinir(ben);
     const c = { id: this.rasgeleMetin().slice(0, 12), kayit: id, isteyen: ben, oyuncular: diger, kabul: [] };
     this.cagrilar[c.id] = c;
     c.saat = this.sonra(() => { if (this.cagrilar[c.id]) this.cagriBitir(c, `${c.oyuncular.filter((h) => !c.kabul.includes(h)).map((h) => this.hesaplar[h].ad).join(' ve ')} cevap vermedi, kayıtlı masa açılmadı.`); }, 60000);
-    for (const h of diger) this.ilet(h, 'kayitCagri', { id: c.id, kimden: this.hesaplar[ben].ad, oyun: k.m.oyun });
+    for (const h of diger) { this.ilet(h, 'kayitCagri', { id: c.id, kimden: this.hesaplar[ben].ad, oyun: k.m.oyun }); this.bildir(h, 'kayit', ben, `${this.hesaplar[ben].ad} kayıtlı ${oyunBul(k.m.oyun).ad} oyununuza seni bekliyor`); }
     return { cagri: c.id, sorulan: diger.map((h) => this.hesaplar[h].ad) };
   },
   // cevap: 'katil' | 'simdiDegil' | 'ayril' (ayrılınca kayıt silinir)
@@ -657,7 +692,7 @@ const ISTEK = {
   },
   arkadaslar(_, ben) {
     const x = this.hesaplar[ben];
-    const g = (h) => { const m = this.masasi(h); return { ad: this.hesaplar[h].ad, simge: this.hesaplar[h].simge, seviye: seviye(this.hesaplar[h].puan), cevrimici: this.cevrimici(h), masa: m && m.durum === 'bekliyor' && m.acik ? m.id : null, izle: m && m.durum === 'oynaniyor' && m.acik ? m.id : null, oyun: m ? m.oyun : null }; };
+    const g = (h) => { const m = this.masasi(h); return { ad: this.hesaplar[h].ad, simge: this.hesaplar[h].simge, seviye: seviye(this.hesaplar[h].puan), cevrimici: this.cevrimici(h), bildirim: (!this.cevrimici(h) && this.bildirimAlir(h, 'davet') && this.ulasir(ben, h)) || undefined, masa: m && m.durum === 'bekliyor' && m.acik ? m.id : null, izle: m && m.durum === 'oynaniyor' && m.acik ? m.id : null, oyun: m ? m.oyun : null }; };
     const sirali = (l) => l.filter((h) => this.hesaplar[h]).map(g).sort((a, b) => a.ad.localeCompare(b.ad, 'tr'));
     return { arkadas: sirali(x.arkadas).sort((a, b) => b.cevrimici - a.cevrimici), gelen: sirali(x.gelen), giden: sirali(x.giden), engel: x.engel.map((h) => this.hesaplar[h].ad) };
   },
@@ -675,7 +710,7 @@ const ISTEK = {
     if (x.giden.length >= 50) olmaz('Cevap bekleyen çok isteğin var. Önce bazılarını geri çek.');
     this.hizSinir(ben);
     x.giden.push(h); y.gelen.push(ben);
-    this.ilet(h, 'arkadasIstegi', x.ad); this.yaz();
+    this.ilet(h, 'arkadasIstegi', x.ad); this.bildir(h, 'istek', ben, `${x.ad} sana arkadaşlık isteği gönderdi`); this.yaz();
     return { arkadas: false };
   },
   istekCevap({ ad, kabul }, ben) {
@@ -714,11 +749,12 @@ const ISTEK = {
   sikayet({ ad, neden }, ben) { if (!this.hesaplar[kucuk(ad)]) olmaz('Bu oyuncu bulunamadı.'); this.sikayetler.push({ kim: ben, kime: kucuk(ad), neden: String(neden || '').slice(0, 200), an: this.simdi() }); this.yaz(); },
   davet({ ad }, ben) {
     const m = this.masaZorunlu(ben), h = kucuk(ad);
-    if (!this.hesaplar[h] || !this.cevrimici(h)) olmaz('Bu oyuncu şu anda çevrimiçi değil.');
+    if (!this.hesaplar[h] || (!this.cevrimici(h) && !this.bildirimAlir(h, 'davet'))) olmaz('Bu oyuncu şu anda çevrimiçi değil.');
     if (!this.ulasir(ben, h)) olmaz('Bu oyuncu davet almak istemiyor.');
     this.hizSinir(ben);
     m.atilan = (m.atilan || []).filter((q) => q !== h);
     this.ilet(h, 'davet', { kimden: this.hesaplar[ben].ad, masa: this.masaOzeti(m) });
+    return { bildirim: this.bildir(h, 'davet', ben, `${this.hesaplar[ben].ad} seni ${oyunBul(m.oyun).ad} masasına çağırıyor`, { masa: m.id }) };
   },
   // ---- salon
   // Çevrimiçi oyuncular; engellenenler iki yönde de görünmez
@@ -742,22 +778,42 @@ const ISTEK = {
     if (!this.hesaplar[h] || h === ben) olmaz('Bu adda bir oyuncu bulunamadı.');
     if (!this.ulasir(ben, h)) olmaz('Bu oyuncu özel mesaj almak istemiyor.');
     metin = yazi(metin); this.hizSinir(ben);
-    const an = this.simdi();
-    for (const [x, y] of [[ben, h], [h, ben]]) {
-      const k = (this.hesaplar[x].mesaj = this.hesaplar[x].mesaj || {}), y1 = (k[y] = k[y] || { l: [], yeni: 0 });
-      y1.l.push({ ben: x === ben, m: metin, an }); if (y1.l.length > 50) y1.l.shift();
-      y1.yeni = x === h ? y1.yeni + 1 : 0;
-      const eski = Object.keys(k).sort((p, q) => k[q].l[k[q].l.length - 1].an - k[p].l[k[p].l.length - 1].an).slice(40); eski.forEach((p) => delete k[p]);
-    }
-    this.ilet(h, 'mesaj', { ad: this.hesaplar[ben].ad, m: metin });
-    this.yaz();
+    this.mesajKoy(ben, h, metin);
+  },
+  // Sesli mesaj: v = base64 m4a, en çok 30 saniye. Kayıt ayrı depodadır, yazışmada yalnız kimliği durur
+  async sesYolla({ ad, v, sn }, ben) {
+    const h = kucuk(ad);
+    if (!this.sesDeposu) olmaz('Sesli mesaj şu anda kullanılamıyor.');
+    if (!this.hesaplar[h] || h === ben) olmaz('Bu adda bir oyuncu bulunamadı.');
+    if (!this.ulasir(ben, h)) olmaz('Bu oyuncu özel mesaj almak istemiyor.');
+    if (typeof v !== 'string' || v.length < 200 || v.length > 200000 || !/^[A-Za-z0-9+/]+=*$/.test(v)) olmaz('Ses kaydı gönderilemedi, yeniden dene.');
+    this.hizSinir(ben);
+    const l = (this.sesHiz = this.sesHiz || {}), an = this.simdi(); l[ben] = (l[ben] || []).filter((x) => an - x < 3600000); if (l[ben].length >= 60) olmaz('Bir saatte çok sesli mesaj gönderdin, biraz sonra yeniden dene.'); l[ben].push(an);
+    const id = this.rasgeleMetin().slice(0, 16), s = Math.max(1, Math.min(30, Math.round(+sn) || 1));
+    await this.sesDeposu.koy(id, v);
+    if (!this.hesaplar[h] || !this.hesaplar[ben]) return void this.sesDeposu.sil([id]);
+    this.mesajKoy(ben, h, `Sesli mesaj, ${s} saniye`, { ses: id, sn: s });
+  },
+  async sesAl({ ad, id }, ben) {
+    const k = (this.hesaplar[ben].mesaj || {})[kucuk(ad)];
+    if (!k || !k.l.some((x) => x.ses === id)) olmaz('Bu sesli mesaj bulunamadı.');
+    const v = this.sesDeposu && await this.sesDeposu.al(id);
+    return v || olmaz('Bu sesli mesajın süresi doldu.');
   },
   mesajlar(_, ben) {
     const k = this.hesaplar[ben].mesaj || {};
     return Object.keys(k).filter((h) => this.hesaplar[h] && !this.hesaplar[ben].engel.includes(h)).map((h) => { const son = k[h].l[k[h].l.length - 1]; return { ad: this.hesaplar[h].ad, simge: this.hesaplar[h].simge, yeni: k[h].yeni, son: son.m, benden: son.ben, an: son.an, cevrimici: this.cevrimici(h) }; }).sort((a, b) => b.an - a.an);
   },
   mesajOku({ ad }, ben) { const k = (this.hesaplar[ben].mesaj || {})[kucuk(ad)]; if (!k) return []; if (k.yeni) { k.yeni = 0; this.yaz(); } return k.l; },
-  mesajSil({ ad }, ben) { delete (this.hesaplar[ben].mesaj || {})[kucuk(ad)]; this.yaz(); },
+  mesajSil({ ad }, ben) { const k = this.hesaplar[ben].mesaj || {}, x = k[kucuk(ad)]; delete k[kucuk(ad)]; if (x) this.sesTemizle(x.l); this.yaz(); },
+  // Telefon bildirimi: jeton cihazındır, başka hesaba geçince eskisinden silinir
+  bildirimKayit({ jeton }, ben) {
+    if (typeof jeton !== 'string' || !/^Expo(nent)?PushToken\[[\w:-]{10,200}\]$/.test(jeton)) olmaz('Bildirimler açılamadı.');
+    const x = this.hesaplar[ben]; if ((x.jeton || []).includes(jeton)) return;
+    this.jetonSil(jeton); x.jeton = [...(x.jeton || []), jeton].slice(-5); this.yaz();
+  },
+  bildirimAyar({ tur, acik }, ben) { if (!BILDIRIM_TURLERI.includes(tur)) olmaz('Böyle bir seçenek yok.'); const x = this.hesaplar[ben]; x.bildirimKapali = (x.bildirimKapali || []).filter((q) => q !== tur); if (!acik) x.bildirimKapali.push(tur); this.yaz(); return this.profil(ben); },
+  arkaplan({ v }, _, oturum) { if (v) this.arka.add(oturum); else this.arka.delete(oturum); },
   kimden({ kimden }, ben) { if (!['herkes', 'arkadas', 'kimse'].includes(kimden)) olmaz('Böyle bir seçenek yok.'); this.hesaplar[ben].kimden = kimden; this.yaz(); return this.profil(ben); },
   oyuncu({ ad }, ben) {
     const h = kucuk(ad), x = this.hesaplar[h];

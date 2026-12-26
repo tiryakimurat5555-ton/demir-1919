@@ -48,7 +48,8 @@ export class UzakSunucu {
       const no = ++this.no;
       this.bekleyen[no] = coz;
       this.ws.send(JSON.stringify({ no, istek, veri }));
-      setTimeout(() => { if (this.bekleyen[no]) { delete this.bekleyen[no]; coz({ tamam: false, ag: true, hata: 'Sunucu yanıt vermedi, yeniden dene.' }); } }, 12000);
+      // Ses kaydı yavaş internette uzun sürebilir
+      setTimeout(() => { if (this.bekleyen[no]) { delete this.bekleyen[no]; coz({ tamam: false, ag: true, hata: 'Sunucu yanıt vermedi, yeniden dene.' }); } }, istek === 'sesYolla' || istek === 'sesAl' ? 45000 : 12000);
     });
   }
   istek(ad, veri) {

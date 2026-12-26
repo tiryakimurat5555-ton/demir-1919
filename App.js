@@ -10,7 +10,8 @@ import { ayarYaz, ayarYukle, ayarOku, useAyar } from './src/arayuz/ayarlar';
 import { TemaBaglami, TEMALAR } from './src/arayuz/tema';
 import { Bekle, GIZLI, Panel, Tas, Yazi } from './src/arayuz/bilesen';
 import { useGuncelleme, yenidenAc } from './src/arayuz/guncelleme';
-import { sunucu } from './src/sunucu';
+import { bildirimBagla, bildirimIzni, bildirimleriTemizle, dokunusDinle } from './src/arayuz/telefon';
+import { cevrimici, sunucu } from './src/sunucu';
 import { oyunBul } from './src/oyunlar';
 import { cal, sesHazirla } from './src/ses/ses';
 import { soyle } from './src/ses/anlatici';
@@ -37,6 +38,8 @@ function Uygulama() {
   const [yigin, setYigin] = useState([{ e: 'ana' }]);
   const [serit, setSerit] = useState(null);
   const yeniSurum = useGuncelleme(), [sonra, setSonra] = useState(false);
+  const [hedef, setHedef] = useState(null); // dokunulan bildirim ya da masa bağlantısı; giriş yapılınca açılır
+  const [bildirimSor, setBildirimSor] = useState(false);
   const zaman = useRef(null);
   const yer = useRef({}); // dinleyicinin göreceği açık ekran
   yer.current = yigin[yigin.length - 1];
@@ -91,8 +94,10 @@ function Uygulama() {
       setHazir(true);
       cal('acilis', 0.7);
     })();
-    const ap = AppState.addEventListener('change', (s) => { if (s !== 'active') return; if (sunucu().uyan) sunucu().uyan(); masaCek(); });
-    return () => { birak(); ap.remove(); };
+    const dokun = dokunusDinle(setHedef);
+    // Arka plandaki uygulamaya sunucu telefon bildirimi yollar; öne gelince yollamaz
+    const ap = AppState.addEventListener('change', (s) => { if (cevrimici && (s === 'background' || s === 'active')) istek('arkaplan', { v: s === 'background' }); if (s !== 'active') return; bildirimleriTemizle(); if (sunucu().uyan) sunucu().uyan(); masaCek(); });
+    return () => { birak(); ap.remove(); dokun(); };
   }, []);
   useEffect(() => {
     const b = BackHandler.addEventListener('hardwareBackPress', () => { if (yer.current.e === 'masa') return true; /* masadan yalnız Masadan ayrıl ile çıkılır */ if (yigin.length > 1) { geri(); return true; } return false; });
@@ -100,6 +105,22 @@ function Uygulama() {
   }, [yigin]);
 
   useEffect(() => { if (profil) istek('sayilar').then((y) => y.tamam && setSay(y.veri)); }, [tik, yigin, !profil]);
+
+  // Giriş yapılınca: cihaz bildirime bağlanır; izin hiç sorulmadıysa bir kez sorulur
+  useEffect(() => { if (!profil || !cevrimici) return; bildirimBagla(istek, false); bildirimIzni().then((i) => { if (i === 'sor' && !ayarOku().bildirimSoruldu) setBildirimSor(true); }); }, [profil && profil.ad]);
+  useEffect(() => {
+    if (!hedef || !profil || hazir !== true) return;
+    const h = hedef; setHedef(null);
+    if (h.tur === 'mesaj' && h.ad) return git('yazisma', { ad: h.ad });
+    if (h.tur === 'istek') { ana(); return setSekme((s) => ({ ...s, sekme: 'arkadas', arkadas: 'gelen' })); }
+    if (h.tur === 'kayit') return git('kayitli');
+    if (h.masa) (async () => {
+      const su = await masaCek();
+      if (su && String(su.id) === String(h.masa)) return git('masa');
+      if (su) return hataSoyle('Zaten bir masadasın. Davete katılmak için önce o masadan ayrıl.');
+      const y = await istekli('katil', { id: h.masa }); if (y.tamam) git('masa'); else hataSoyle(y.hata);
+    })();
+  }, [hedef, !profil, hazir]);
 
   if (hazir === 'ag') return <View style={{ flex: 1, justifyContent: 'center' }}><Bekle e="Sunucuya bağlanılamıyor, yeniden deneniyor" /></View>;
   if (!hazir) return <View style={{ flex: 1, justifyContent: 'center' }}><Bekle e="Masabaşı açılıyor" /></View>;
@@ -115,8 +136,11 @@ function Uygulama() {
       {ust.e === 'masa' ? <UyanikKal /> : null}
       <Serit s={serit} />
       {/* Oyunu ya da yazıyı kesmesin diye yalnız ana ekranda sorulur */}
-      <Panel acik={yeniSurum && !sonra && !davet && !cagri && ust.e === 'ana'} ad="Yeni sürüm hazır" metin="Uygulama birkaç saniyede yeniden açılır." kapat={() => setSonra(true)} kapatAd="Sonra">
+      <Panel acik={yeniSurum && !sonra && !bildirimSor && !davet && !cagri && ust.e === 'ana'} ad="Yeni sürüm hazır" metin="Uygulama birkaç saniyede yeniden açılır." kapat={() => setSonra(true)} kapatAd="Sonra">
         <Tas tur="ana" e="Şimdi güncelle" bas={yenidenAc} />
+      </Panel>
+      <Panel acik={bildirimSor && !davet && !cagri && ust.e === 'ana'} ad="Bildirimler açılsın mı?" metin="Uygulama kapalıyken mesaj, masa daveti ve arkadaşlık isteği gelince telefonun haber verir. Ayarlar'dan değiştirebilirsin." kapat={() => { setBildirimSor(false); ayarYaz({ bildirimSoruldu: true }); }} kapatAd="Şimdi değil">
+        <Tas tur="ana" e="Bildirimleri aç" bas={async () => { setBildirimSor(false); ayarYaz({ bildirimSoruldu: true }); const y = await bildirimBagla(istek, true); if (y === 'acik') bildir('Bildirimler açıldı'); else if (y === 'olmadi') hataSoyle('Bildirimler açılamadı, sonra yeniden dene'); }} />
       </Panel>
       <Panel acik={!!davet} ad={davet ? `${davet.kimden} seni ${oyunBul(davet.masa.oyun).ad} masasına çağırıyor` : ''} kapat={() => setDavet(null)} kapatAd="Şimdi değil">
         <Tas tur="ana" e="Masaya otur" bas={async () => { const y = await istekli('katil', { id: davet.masa.id }); setDavet(null); if (y.tamam) git('masa'); else hataSoyle(y.hata); }} />

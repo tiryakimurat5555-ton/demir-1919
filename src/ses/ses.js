@@ -15,10 +15,11 @@ const olustur = (ad, i) => {
   // keepAudioSessionActive: kısa ses bitince iPhone ses kanalını kapatıp konuşmayı kısmasın
   try { return (oynatici[ad + i] = createAudioPlayer(K[ad], Platform.OS === 'ios' ? { keepAudioSessionActive: true } : undefined)); } catch (e) { return null; }
 };
+export const SES_KIPI = { playsInSilentMode: true, interruptionMode: 'mixWithOthers', shouldPlayInBackground: false, allowsRecording: false };
 export async function sesHazirla() {
   if (hazir) return;
   hazir = true;
-  try { await setAudioModeAsync({ playsInSilentMode: true, interruptionMode: 'mixWithOthers', shouldPlayInBackground: false }); } catch (e) {}
+  try { await setAudioModeAsync(SES_KIPI); } catch (e) {}
   if (Platform.OS === 'ios') {
     try { await setIsAudioActiveAsync(true); } catch (e) {}
     // Sürekli çalan sessiz döngü: iPhone'da art arda seslerin ve konuşmanın kısık başlamasını önler

@@ -10,6 +10,8 @@ import { cevrimici, sunucu } from '../sunucu';
 import { TURLAR, turnuvaOyunlari } from '../cekirdek/sunucu';
 import { Bos, kisiEylemleri } from './Kisiler';
 import { cal } from '../ses/ses';
+import { mikrofonVar } from '../arayuz/telefon';
+import { SesKaydi, dinle, dinlemeyiKes } from './SesliMesaj';
 import { soyle } from '../ses/anlatici';
 
 const saat = (an) => { const d = new Date(an), i = (x) => String(x).padStart(2, '0'); return `${i(d.getHours())}.${i(d.getMinutes())}`; };
@@ -65,12 +67,14 @@ export function Yazisma({ geri, istek, ad, tik, hataSoyle, bildir }) {
   const { r } = useTema();
   const [l, setL] = useState([]);
   const yukle = () => istek('mesajOku', { ad }).then((y) => y.tamam && setL(y.veri));
-  useEffect(() => { yukle(); return sunucu().dinle((tur, v) => { if (tur === 'mesaj' && v.ad === ad) { cal('mesaj'); soyle(v.m); yukle(); } }); }, []);
+  useEffect(() => { yukle(); const b = sunucu().dinle((tur, v) => { if (tur === 'mesaj' && v.ad === ad) { cal('mesaj'); soyle(v.m); yukle(); } }); return () => { b(); dinlemeyiKes(); }; }, []);
+  const calSes = (s) => dinle(s.ses, async () => { const y = await istek('sesAl', { ad, id: s.ses }); if (!y.tamam) hataSoyle(y.hata); return y.tamam && y.veri; }, hataSoyle);
   return (
     <Sayfa ad={ad} geri={geri}>
       <YaziKutusu gonder={async (m) => { const y = await istek('mesajYaz', { ad, m }); if (!y.tamam) hataSoyle(y.hata); else yukle(); return y.tamam; }} />
+      {cevrimici && mikrofonVar ? <SesKaydi hataSoyle={hataSoyle} bildir={bildir} gonder={async (v, sn) => { const y = await istek('sesYolla', { ad, v, sn }); if (!y.tamam) hataSoyle(y.hata); else yukle(); return y.tamam; }} /> : null}
       <Bolum ad="Yazışma, yeniden eskiye">
-        {[...l].reverse().map((s, i) => <Satir key={l.length - i} e={`${s.ben ? 'Sen' : ad}: ${s.m}`} deger={saat(s.an)} />)}
+        {[...l].reverse().map((s, i) => <Satir key={l.length - i} e={`${s.ben ? 'Sen' : ad}: ${s.m}`} deger={saat(s.an)} ses={null} bas={s.ses ? () => calSes(s) : undefined} />)}
         {!l.length ? <Yazi renk={r.soluk}>Henüz yazışmadınız.</Yazi> : null}
       </Bolum>
       {l.length ? <Tas stil={{ marginTop: ARA.l }} tehlike e="Yazışmayı sil" bas={async () => { const y = await istek('mesajSil', { ad }); if (!y.tamam) return hataSoyle(y.hata); bildir('Yazışma silindi'); geri(); }} /> : null}

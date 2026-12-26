@@ -17,3 +17,10 @@ def ciz(ad, zemin, o):
         for j in range(3): x.arc(402 + i*220, 278 + j*200, 74, 0, 7); x.fill()
     s.write_to_png(os.path.join(D, ad))
 ciz('icon.png', True, 1); ciz('adaptive-on.png', False, .66)
+
+# Bildirim simgesi: Android yalnız saydamlığı kullanır, beyaz taş ve oyuk noktalar
+s = c.ImageSurface(c.FORMAT_ARGB32, 96, 96); x = c.Context(s); x.scale(96/760, 96/760); x.translate(-132, -98)
+x.set_source_rgb(1, 1, 1); rr(x, 232, 138, 560, 680, 96); x.fill(); x.set_operator(c.OPERATOR_CLEAR)
+for i in range(2):
+    for j in range(3): x.arc(402 + i*220, 278 + j*200, 74, 0, 7); x.fill()
+s.write_to_png(os.path.join(D, 'bildirim.png'))

@@ -208,3 +208,27 @@ stadyum|the sound of a stadium crowd roaring
 inek|the sound of a cow mooing
 dortnal|the sound of a horse galloping and neighing
 gazozac|the sound of a soda bottle opening with fizz
+gazver|the sound of a race car engine revving once
+vitesgec|the sound of a car gear shift and engine
+tamgaz|the sound of a sports car accelerating hard
+civi|the sound of nails scattered on asphalt
+camur|the sound of a thick mud splash
+gerivites|the sound of a car reverse gear whine
+omuz|the sound of two car bodies bumping
+celikplaka|the sound of a heavy steel plate clang
+sekme|the sound of a stone bouncing off a steel plate
+aynakir|the sound of a glass mirror being hit
+nitro|the sound of a drag race car nitrous burst
+buzkay|the sound of a car sliding on ice
+cig|the sound of an avalanche rumbling
+agacdus|the sound of a tree cracking and falling
+bataklik|the sound of wheels stuck in mud squelching
+tekerciyak|the sound of car tires squealing
+helikopter|the sound of a helicopter flying overhead
+ruzgargec|the sound of a rush of wind from a passing truck
+havatabanca|the sound of an air wrench tightening wheel nuts
+tribunhey|the sound of a race track crowd cheering
+tribunoo|the sound of a crowd groaning in disappointment
+bagaj|the sound of a car trunk slamming shut
+vinc|the sound of a tow truck winch and chain
+kagitihale|the sound of tearing a paper ticket from a pad
