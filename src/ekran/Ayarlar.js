@@ -3,17 +3,19 @@ import { Platform } from 'react-native';
 import { ARA, useTema } from '../arayuz/tema';
 import { Bolum, Girdi, Panel, Sayfa, Satir, SecimSatiri, Tas, Yazi } from '../arayuz/bilesen';
 import { ayarYaz, useAyar } from '../arayuz/ayarlar';
-import { cal } from '../ses/ses';
+import { cal, ortam } from '../ses/ses';
+const ortamSus = {};
 import { soyle, sus } from '../ses/anlatici';
 import { cevrimici } from '../sunucu';
 
-export const SURUM = '12.4';
+export const SURUM = '13.0';
 function OyunAyarlari({ istek }) {
   const a = useAyar();
   return (
     <>
       <Bolum ad="Ses ve anlatım" stil={{ marginTop: ARA.s }}>
       <SecimSatiri ad="Efekt sesleri" v={a.ses} secenekler={[[0, 'Kapalı'], [0.35, 'Kısık'], [0.8, 'Normal'], [1, 'Yüksek']]} sec={(ses) => { ayarYaz({ ses }); cal('zar'); }} />
+      <SecimSatiri ad="Ortam sesi" v={a.ortam} secenekler={[[0, 'Kapalı'], [0.5, 'Kısık'], [1, 'Normal']]} sec={(o) => { ayarYaz({ ortam: o }); clearTimeout(ortamSus.t); ortam('pisti'); ortamSus.t = setTimeout(() => ortam(null), 5000); }} />
       <SecimSatiri ad="Titreşim" v={a.titresim} secenekler={[[true, 'Açık'], [false, 'Kapalı']]} sec={(titresim) => ayarYaz({ titresim })} />
       <SecimSatiri ad="Oyun hızı" v={a.hiz} secenekler={[['yavas', 'Yavaş'], ['normal', 'Normal'], ['hizli', 'Hızlı']]} sec={(hiz) => { ayarYaz({ hiz }); istek('ayarDegis', { hiz }); }} />
       <SecimSatiri son={a.anlatim !== 'kendi'} ad="Anlatım" v={a.anlatim} secenekler={[['oto', Platform.OS === 'ios' ? 'VoiceOver ile' : 'TalkBack ile'], ['kendi', 'Uygulamanın sesi'], ['kapali', 'Kapalı']]} sec={(anlatim) => { sus(); ayarYaz({ anlatim }); setTimeout(() => soyle('Oyun olayları böyle okunacak'), 400); }} />

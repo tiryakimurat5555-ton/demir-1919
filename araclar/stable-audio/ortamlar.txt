@@ -1,0 +1,19 @@
+# ortam sesi: ad kayıt
+ortkahve 2
+ortitalya 2
+ortcasino 2
+ortev 2
+ortsoba 1
+ortyol 2
+ortkedi 2
+ortbozkir 1
+ortada 2
+ortgemi 1
+orttaverna 1
+ortkulup 1
+ortpark 2
+ortokul 2
+ortdeniz 2
+ortstudyo 1
+ortsinif 2
+ortbahce 2

@@ -41,3 +41,110 @@ kadeh|tek|9|Real recording of a crystal wine glass tapped gently once with a woo
 kapiac|tek|8|Real recording of a wooden door handle turning and the door opening, with pauses, indoors, close microphone, quiet
 zilcik|tek|8|Real recording of a tiny brass hand bell shaken lightly once, short soft jingle, with long pauses, close microphone, quiet room
 cam|tek|8|Real recording of two thick tea glasses clinking together once in a toast, with long pauses, close microphone, quiet room
+caykasik|tek|9|Real recording of a teaspoon stirring sugar in a small Turkish tea glass then tapping the rim twice, with pauses, close microphone, quiet room
+kahveey|tek|8|Real recording of a small group of men in a Turkish coffeehouse shouting a short happy hey after a good card move, with pauses, indoors
+kahvealkis|uzun|7|Real recording of men in a coffeehouse laughing, clapping and cheering for the winner of a card game, indoors
+kahveoo|uzun|6|Real recording of a small group of men in a coffeehouse groaning in disappointment, indoors
+desteduz|tek|8|Real recording of a hand squaring a deck of cards by tapping its edge on a wooden table, with pauses, close microphone, quiet room
+istakadevir|tek|8|Real recording of a wooden tile rack with plastic rummy tiles tipped over onto a wooden table, tiles clattering, with pauses, close microphone
+okeycek|tek|8|Real recording of a hand sliding one plastic rummy tile across a wooden table and setting it into a wooden rack, with pauses, close microphone, quiet room
+pulkir|tek|8|Real recording of a wooden backgammon checker slammed hard against another checker on a wooden board, double clack, with pauses, close microphone
+pultopla|tek|8|Real recording of wooden backgammon checkers dropped one after another into a wooden tray, with pauses, close microphone, quiet room
+tavlakapa|tek|8|Real recording of a wooden backgammon box closed shut with a clap, pieces rattling inside, with pauses, close microphone
+fincan|tek|8|Real recording of an espresso cup set down on its saucer, small porcelain clink, with pauses, close microphone, quiet room
+supurge|tek|8|Real recording of a straw broom sweeping a stone floor with one quick swish, with pauses, close microphone, quiet
+bravo|uzun|6|Real recording of a few Italian friends at an outdoor cafe shouting bravo and clapping
+kecekart|tek|8|Real recording of a playing card tossed softly onto a felt casino table, with pauses, close microphone, quiet room
+cip|tek|8|Real recording of a single clay poker chip dropped onto a stack of chips, with pauses, close microphone, quiet room
+cipdok|tek|8|Real recording of a pile of clay poker chips spilling onto a casino table, with pauses, close microphone
+cipkar|tek|8|Real recording of a player riffling two small stacks of poker chips together, with pauses, close microphone, quiet room
+casinoalkis|uzun|6|Real recording of a small elegant crowd in a casino lounge cheering and clapping for a winner
+kupavur|tek|8|Real recording of a wooden spoon tapping a ceramic mug twice, with pauses, close microphone, quiet room
+cekcok|tek|8|Real recording of a person drawing several playing cards from a deck quickly one after another, with pauses, close microphone, quiet room
+islik|tek|8|Real recording of a person giving one short cheerful whistle, with pauses, indoors, close microphone
+aileey|uzun|6|Real recording of a family with children in a living room cheering yay and clapping
+ailegul|uzun|6|Real recording of a family in a living room bursting into laughter together
+karezar|tek|8|Real recording of one small die rolling on a cardboard game board, with pauses, close microphone, quiet room
+piyon|tek|8|Real recording of a plastic game pawn hopping along a cardboard board, four quick light taps, with pauses, close microphone, quiet room
+piyonkir|tek|8|Real recording of a plastic game pawn knocked over and rolling on a cardboard board, with pauses, close microphone, quiet room
+torba|tek|8|Real recording of small wooden number tokens shaken in a cloth bag, with pauses, close microphone, quiet room
+torbacek|tek|8|Real recording of a hand rummaging in a cloth bag of small wooden tokens and pulling one out, with pauses, close microphone, quiet room
+fasulye|tek|8|Real recording of a dry bean dropped on a cardboard bingo card, tiny tap, with pauses, close microphone, quiet room
+korna|tek|8|Field recording of a small car honking its horn twice briefly, beep beep, with pauses, outdoors
+kaza|tek|8|Field recording of a car crash, metal crunch and breaking glass, with pauses, outdoors
+lastikpat|tek|8|Field recording of a car tire bursting with a loud pop and air hissing out, with pauses, outdoors
+motorsus|tek|9|Field recording of an old car engine sputtering, coughing and dying, with pauses, outdoors
+motorac|tek|8|Field recording of a car engine starting with the ignition key and revving up, with pauses
+siren|tek|8|Field recording of one short police siren whoop, with pauses, outdoors
+tamir|tek|8|Real recording of a mechanic using a ratchet wrench, metal clicking, with pauses, garage, close microphone
+bijon|tek|8|Real recording of an air impact wrench tightening wheel nuts on a car tire, short bursts with pauses, garage
+benzin|tek|8|Real recording of petrol poured into a car fuel tank, nozzle clunk and liquid glugging, with pauses, close microphone
+finis|uzun|7|Field recording of a race car crossing the finish line past a cheering crowd
+miyav|tek|8|Real recording of a house cat giving one short friendly meow, with pauses, indoors, close microphone
+kedihis|tek|8|Real recording of an angry cat hissing and yowling once, with pauses, indoors, close microphone
+fitil|tek|8|Real recording of a dynamite fuse lit and burning, sparkling hiss, close microphone
+sondur|tek|8|Real recording of water poured on a small fire, loud steam sizzle, with pauses, close microphone
+cingirak|tek|8|Field recording of a sheep bell clonking twice, warm metal, with pauses, outdoors, close microphone
+cakildag|tek|9|Real recording of small smooth pebbles dropped one by one into wooden bowls, five quick drops, with pauses, close microphone, quiet
+cakilhazine|tek|8|Real recording of a pebble dropped onto a pile of pebbles in a wooden bowl, with pauses, close microphone, quiet
+domino|tek|8|Real recording of a thick heavy domino slapped down on a wooden outdoor table, with pauses, close microphone
+dominokar|uzun|6|Real recording of hands shuffling dominoes face down on a wooden table, clattering and sliding, close microphone
+buz|tek|8|Real recording of ice cubes clinking in a glass, with pauses, close microphone, quiet
+gemizili|tek|9|Real recording of an old brass ship bell struck twice, ding ding, ringing out, with long pauses, close microphone
+zarbardak|tek|9|Real recording of dice shaken in a leather cup then slammed down on a wooden table, with pauses, close microphone
+masrapa|tek|8|Real recording of a heavy wooden beer mug thumped down on a tavern table, with pauses, close microphone
+korsanhey|uzun|6|Real recording of a rough pirate crew laughing and shouting hey below the deck of a wooden ship
+mirilti|uzun|6|Real recording of a rough crowd of sailors groaning and booing in a tavern
+zartopla|tek|8|Real recording of a hand sliding two dice aside on a wooden table, with pauses, close microphone, quiet
+kese|tek|8|Real recording of a leather pouch full of coins dropped onto a wooden table, with pauses, close microphone, quiet
+tavernagul|uzun|6|Real recording of a medieval tavern crowd bursting into loud laughter, indoors
+tavernahey|uzun|7|Real recording of a medieval tavern crowd cheering and banging mugs on tables
+satrancsaat|tek|8|Real recording of a mechanical chess clock button pressed, crisp clack, with pauses, close microphone, quiet room
+sahvur|tek|8|Real recording of a heavy weighted chess piece placed firmly and decisively on a wooden board, with pauses, close microphone, quiet room
+sahdevir|tek|8|Real recording of a wooden chess king toppled on a chessboard and rolling, with pauses, close microphone, quiet room
+nazikalkis|uzun|6|Real recording of a small polite audience applauding softly in a quiet hall
+damatas|tek|8|Real recording of a wooden draughts disc slid and clicked down on a wooden board, with pauses, close microphone, quiet
+damaust|tek|8|Real recording of one wooden draughts disc stacked on top of another, double click, with pauses, close microphone, quiet
+bisiklet|tek|8|Field recording of a bicycle bell rung once, ring ring, with pauses, outdoors, close microphone
+diskdok|tek|8|Real recording of many plastic discs falling out of a plastic game grid onto a table, clattering, with pauses, close microphone
+cocukhey|uzun|6|Field recording of a small group of children cheering yay on a school playground
+cocukoo|uzun|5|Field recording of a small group of children saying a disappointed aww on a school playground
+gemiduduk|tek|9|Field recording of a naval ship horn, one short deep blast, with long pauses, at sea
+alarm|tek|8|Field recording of a naval battle alarm bell ringing rapidly on a warship, short burst with pauses
+zincir|tek|8|Field recording of a heavy anchor chain rattling down into the sea, with pauses
+topuzak|tek|8|Field recording of a single naval cannon shot fired, sharp boom, with long pauses, at sea
+denizhey|uzun|6|Field recording of a navy crew on a ship deck cheering hooray
+buton|tek|8|Real recording of a big plastic quiz show button pressed with the palm, thunk, with pauses, close microphone, quiet
+stualkis|uzun|6|Real recording of a television studio audience applauding and cheering
+buzzer|tek|8|Real recording of a quiz show wrong answer buzzer, one harsh electric buzz, with pauses
+stuoo|uzun|5|Real recording of a television studio audience saying a disappointed aww
+tebesir|tek|8|Real recording of chalk writing a single letter on a blackboard, two quick strokes, with pauses, close microphone, quiet classroom
+silgi|tek|8|Real recording of a felt eraser wiping a blackboard once, with pauses, close microphone, quiet classroom
+okulzil|tek|8|Real recording of an old school bell ringing briefly in a corridor, with pauses
+cetvel|tek|8|Real recording of a wooden ruler tapped twice on a school desk, with pauses, close microphone, quiet classroom
+kalinkart|tek|8|Real recording of a thick cardboard memory tile flipped over on a wooden table, with pauses, close microphone, quiet
+ruzgarcan|tek|9|Real recording of a small bamboo and metal wind chime moved gently once, with long pauses, garden, close microphone
+avucvur|tek|8|Real recording of a fist hitting an open palm, slap, with pauses, close microphone, quiet room
+taskir|tek|8|Real recording of a rock smashing metal scissors, stone impact and metal clang, with pauses, close microphone
+makas|tek|8|Real recording of scissors cutting paper, one long snip, with pauses, close microphone, quiet room
+kagitsar|tek|8|Real recording of a sheet of paper crumpled in the hands, with pauses, close microphone, quiet room
+kuyudus|tek|9|Field recording of a stone dropped into a deep well, echoing splash, with pauses
+# --- 13.0 ortam sesleri (30 sn)
+ortkahve|ortam|30|Field recording inside a calm Turkish coffeehouse, low murmur of men talking far away, tea glasses and spoons clinking softly, steady room ambience, no music
+ortitalya|ortam|30|Field recording of an Italian piazza cafe in the evening, soft distant conversations, pigeons, cups clinking, steady ambience, no music
+ortcasino|ortam|30|Field recording of a quiet casino lounge, soft murmur, distant poker chips, carpeted room, steady ambience, no music
+ortev|ortam|30|Field recording of a cozy living room, wall clock ticking softly, faint kitchen sounds, quiet steady ambience, no music
+ortsoba|ortam|30|Field recording of a cozy winter living room, wood stove crackling softly, family murmuring far away, steady ambience, no music
+ortyol|ortam|30|Recording inside a car cruising on an open road, soft engine hum and tire noise, steady ambience, no music
+ortkedi|ortam|30|Real recording of a cat purring softly in a quiet room, steady, close microphone, no music
+ortbozkir|ortam|30|Field recording of a night camp on the steppe, small campfire crackling, crickets and soft wind, steady ambience, no music
+ortada|ortam|30|Field recording of a seaside terrace in summer, gentle waves and cicadas, steady ambience, no music
+ortgemi|ortam|30|Field recording below the deck of an old wooden sailing ship, timbers creaking slowly, waves lapping on the hull, steady ambience, no music
+orttaverna|ortam|30|Field recording of a medieval tavern, fireplace crackling, low murmur of guests, mugs on tables, steady ambience, no music
+ortkulup|ortam|30|Field recording of a silent old library reading room, grandfather clock ticking slowly, faint page turning, steady ambience, no music
+ortpark|ortam|30|Field recording of a quiet park in the morning, birds singing, leaves rustling, distant footsteps, steady ambience, no music
+ortokul|ortam|30|Field recording of a school playground far away, children playing in the distance, light breeze, steady ambience, no music
+ortdeniz|ortam|30|Field recording on the deck of a warship at sea, wind, waves against the hull, low engine rumble, few gulls, steady ambience, no music
+ortstudyo|ortam|30|Field recording of a television studio audience waiting quietly, low murmur, large room, steady ambience, no music
+ortsinif|ortam|30|Field recording of a quiet classroom, pencils writing, faint children voices from the corridor, steady ambience, no music
+ortbahce|ortam|30|Field recording of a peaceful garden with a small water fountain and birds, steady ambience, no music

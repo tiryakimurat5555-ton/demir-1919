@@ -103,6 +103,9 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   Sınama: aynı DOM düğümünün aria-label'ı oyun boyunca değişmemeli (Seçili, Gidilebilir, Oynanmaz hariç); window.__odak taşınan odakları verir. Durum satırı bilerek aynı öğe kalır (yenilenirse her hamlede baştan okunur); Murat onda da eski söz duyarsa bakılacak.
 - 12.2 / 12.3 (25 Aralık, Murat: "Sıra sende satırının rotorunda ipucu seçeneği var bunu kaldıralım", "Menüden de kaldır"): İpucu arayüzden tümüyle kalktı, geri ekleme. Sunucudaki `ipucu` isteği eski sürümler için duruyor.
 - 12.4: yukarıda, 12.0 ile birlikte.
+- 13.0 (26 Aralık, Murat: "Her olayın, her oyunun oynanışına ambiyansına uygun ses tasarımları temaları belirle ve ona göre tekrardan üret"): 18 mekân, 25 oyunun ses teması (src/ses/tema.js, belgeler/SES-TEMALARI.md),
+  masada kısık ortam sesi (ses.js `ortam`), Ayarlar'da "Ortam sesi" (Kapalı, Kısık varsayılan, Normal). ses.js'teki OYUNA kalktı. Sunucunun gönderdiği olay adları değişmedi; olayın sözüne göre de ses seçilir (`sesBul`).
+  Ortam kayıtları araclar/stable-audio/ortamlar.txt; 1,3 saniyeden uzun sesler m4a. testler/ses.test.js her adın dosyasını denetler. Sınama: tarayıcıda HTMLMediaElement.play/pause dinlenir.
 
 ## Sunucu
 - Galaktik'in Cloudflare hesabında ayrı Worker `masabasi`, ayrı Durable Object. Adresler src/sunucu/ayar.js (önce alan adı, sonra workers.dev yedeği); Murat yeni alan adı alınca başa eklenir.

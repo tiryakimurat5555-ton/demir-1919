@@ -1,16 +1,11 @@
 // Efekt sesleri ve titreşim. Bütün sesler uygulamanın içindedir (Stable Audio 3 ile üretildi, araclar/stable-audio).
-import { Platform } from 'react-native';
+import { AppState, Platform } from 'react-native';
 import { createAudioPlayer, setAudioModeAsync, setIsAudioActiveAsync } from 'expo-audio';
 import * as Haptics from 'expo-haptics';
 import { K } from './liste';
+import { ortamAdi, sesBul } from './tema';
 import { ayarOku } from '../arayuz/ayarlar';
 
-// Aynı olayın sesi oyuna göre değişir: satrançta tahta taş, mangalada kuyuya düşen bilye. Sunucunun gönderdiği ad değişmez.
-const TAHTA = { tas: 'tahta', topla: 'tahtaal' };
-const OYUNA = {
-  satranc: TAHTA, dama: TAHTA, mangala: { tas: 'kuyu', topla: 'kuyutopla', taskaristir: 'kuyutopla' }, tavla: { topla: 'pul' }, amiral: { iska: 'su' },
-  barut: { batti: 'patlama' }, binkm: { ceza: 'fren' }, bilgi: { topla: 'zil' }, tkm: { topla: 'zil' }, kelime: { topla: 'zil' },
-};
 const TITRE = { sira: 'orta', pisti: 'basari', kazandin: 'basari', kaybettin: 'uyari', ceza: 'uyari', hata: 'uyari', secildi: 'hafif', birakildi: 'hafif', saldiri: 'orta', isabet: 'orta', batti: 'uyari' };
 const oynatici = {};
 const sira = {}; // aynı ses üst üste gelince ikinci oynatıcı
@@ -45,7 +40,7 @@ function basaSar(p) {
 // Sık duyulan seslerin kart_2, kart_3 gibi çeşitleri vardır: üst üste aynısı çalmaz
 const cesit = {};
 const secCesit = (ad) => { let n = 1; while (K[`${ad}_${n + 1}`]) n++; if (n === 1) return ad; const c = (cesit[ad] = ((cesit[ad] || 0) + 1 + Math.floor(Math.random() * (n - 1))) % n); return c ? `${ad}_${c + 1}` : ad; };
-export function cal(ad, oran = 1, oyun) {
+export function cal(ad, oran = 1, oyun, soz) {
   const a = ayarOku();
   if (a.titresim && TITRE[ad] && Platform.OS !== 'web') {
     const t = TITRE[ad];
@@ -53,7 +48,7 @@ export function cal(ad, oran = 1, oyun) {
       (t === 'basari' ? Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success) : t === 'uyari' ? Haptics.notificationAsync(Haptics.NotificationFeedbackType.Warning) : t === 'hafif' ? Haptics.selectionAsync() : Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium)).catch(() => {});
     } catch (e) {}
   }
-  ad = (OYUNA[oyun] && OYUNA[oyun][ad]) || ad;
+  ad = sesBul(ad, oyun, soz);
   if (!K[ad] || !a.ses) return;
   ad = secCesit(ad);
   const i = (sira[ad] = ((sira[ad] || 0) + 1) % 2);
@@ -62,3 +57,21 @@ export function cal(ad, oran = 1, oyun) {
   try { p.volume = Math.min(1, a.ses * oran); } catch (e) {}
   basaSar(p);
 }
+
+// Ortam sesi: masadayken oyunun mekânı arka planda kısık çalar. Konuşmayı örtmesin diye dosyalar kısıktır; ayarı `ortam`.
+let ortamP = null, giden = null, ortamAd = null, ortamSes = 0, ortamZaman = null;
+function yurut(p, hedef, bitince) {
+  clearInterval(ortamZaman); let v = p.volume || 0; const adim = (hedef - v) / 12; let n = 0;
+  ortamZaman = setInterval(() => { try { v += adim; p.volume = Math.max(0, Math.min(1, v)); } catch (e) {} if (++n >= 12) { clearInterval(ortamZaman); if (bitince) bitince(); } }, 60);
+}
+const sil = (p) => { try { p.pause(); p.remove(); } catch (e) {} };
+export function ortam(oyun) {
+  const ad = oyun ? ortamAdi(oyun) : null, v = ayarOku().ortam || 0, yeni = ad && K[ad] && v ? ad : null;
+  if (yeni === ortamAd) { if (ortamP && v !== ortamSes) { ortamSes = v; yurut(ortamP, v); } return; }
+  if (giden) { sil(giden); giden = null; } // sönmekte olan eski ortam yarıda kalıp çalmayı sürdürmesin
+  const eski = ortamP; ortamP = null; ortamAd = yeni; ortamSes = v; clearInterval(ortamZaman);
+  if (eski) { if (yeni) sil(eski); else { giden = eski; yurut(eski, 0, () => { sil(eski); giden = null; }); } }
+  if (!yeni) return;
+  try { const p = createAudioPlayer(K[yeni], Platform.OS === 'ios' ? { keepAudioSessionActive: true } : undefined); p.loop = true; p.volume = 0; p.play(); ortamP = p; yurut(p, v); } catch (e) { ortamP = null; }
+}
+AppState.addEventListener('change', (s) => { if (!ortamP) return; try { if (s === 'active') ortamP.play(); else if (s === 'background') ortamP.pause(); } catch (e) {} });

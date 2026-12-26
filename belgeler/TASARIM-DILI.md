@@ -85,7 +85,7 @@ Yalnız bir şeyin değiştiğini göstermek için: taş basılınca iner, yere 
 
 ## Ses
 Bütün sesler gerçek kayıt gibidir: kâğıt, taş, zar, tahta, cam, zil, kapı, insan. Çalgı ezgisi, bip ve yapay efekt kullanılmaz.
-Aynı olay her oyunda aynı sesi çıkarır: sıra sende iki kez çınlayan kadeh, pas masaya iki tık, teklif tokuşan bardak, ihale madeni para, tek kart parmak şıklatma, el bitti otel zili, kazanınca alkış, kaybedince "ooo", gelen kapı açar, giden kapı kapatır, mesaj küçük çıngırak, hata masaya tek tık. Taşın ve toplamanın sesi oyunun malzemesine uyar: satrançta tahta, mangalada cam taş, okeyde plastik taş. Sık duyulan seslerin iki ile dört çeşidi vardır. Seslerin listesi araclar/stable-audio/liste.txt içinde.
+Her oyunun bir mekânı vardır (Pişti kahvede, Farkle handa, Amiral Battı savaş gemisinde). Mekân ortam sesini, sıra sesini, kazanma ve kaybetme seslerini belirler; malzeme (kart, taş, zar, çip, piyon) kendi sesini çıkarır. Tablo ve kurallar belgeler/SES-TEMALARI.md, eşleme src/ses/tema.js. Menü, mesaj, masaya giren çıkan ve hata sesleri bütün uygulamada aynıdır. Yeni oyuna mekân seçmeden ses verilmez. Sık duyulan seslerin iki ile dört çeşidi vardır.
 
 ## Anlatım (ekran okuyucu)
 - Olaylar kısa cümleyle söylenir; oyuncunun kendisi için "attın", başkası için "Defne attı".

@@ -1,0 +1,32 @@
+# Ses temaları
+
+Murat'ın isteği (26 Aralık): her olay ve her oyun, oynanışına ve havasına uygun ses alsın. Kod: src/ses/tema.js. Bütün sesler gerçek kayıt gibidir, müzik ve bip yoktur.
+
+## Kurallar
+- Her oyunun bir mekânı vardır. Mekân dört şeyi belirler: ortam sesi, sıra sende, kazanma, kaybetme.
+- Oyunun malzemesi kendi sesini çıkarır: kart, taş, zar, pul, çip, piyon.
+- Aynı anlam aynı mekânda aynı sestir. Sıra sesi her mekânda kısa, belirgin ve diğer seslerden ayrıdır.
+- Ortam sesi konuşmanın altında kalır, içinde müzik ve anlaşılır söz olmaz. Ayarlar'da Kapalı, Kısık, Normal.
+- Menü, mesaj, masaya giren ve çıkan sesleri bütün uygulamada aynıdır.
+
+## Mekânlar
+| Mekân | Oyunlar | Ortam | Sıra sende |
+|---|---|---|---|
+| Mahalle kahvesi | Pişti, Batak, Okey, Tavla | uzak konuşmalar, çay bardakları | çay bardağında kaşık |
+| İtalyan meydanı | Scopa | meydan kahvesi, güvercinler | espresso fincanı |
+| Kumarhane salonu | Doksan Dokuz, Blöf | sakin salon, uzak çipler | karıştırılan çipler |
+| Oturma odası | Uno, Papaz Kaçtı | duvar saati | kupaya vuran kaşık |
+| Soba başı | Kızma Birader, Tombala | çıtırdayan soba | kupaya vuran kaşık |
+| Yol | Bin Mil | giden arabanın içi | kısa korna |
+| Kedili oda | Exploding Kittens | mırlayan kedi | miyav |
+| Bozkır kampı | Mangala | kamp ateşi, cırcır böceği | koyun çanı |
+| Sahil terası | Domino | dalga, ağustos böceği | bardakta buz |
+| Korsan gemisi | Yalancı Zar | gıcırdayan tahta, dalga | gemi çanı |
+| Orta Çağ hanı | Farkle | şömine, uzak kalabalık | masaya vuran maşrapa |
+| Satranç kulübü | Satranç | ayaklı saat | satranç saati |
+| Park | Dama | kuşlar, yaprak | bisiklet zili |
+| Okul bahçesi | Connect 4, Taş Kâğıt Makas | uzakta oynayan çocuklar | bisiklet zili |
+| Savaş gemisi | Amiral Battı | rüzgâr, dalga | gemi düdüğü |
+| Yarışma stüdyosu | Bilgi Yarışması | bekleyen seyirci | zil |
+| Sınıf | Kelime Avı | kalem sesleri | cetvel |
+| Bahçe | Hafıza | fıskiye, kuşlar | kadeh |
