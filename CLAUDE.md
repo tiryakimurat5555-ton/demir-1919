@@ -24,7 +24,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 
 ## Yapı
 - src/cekirdek/masa.js: oyun modülü sözleşmesi (dosya başında), olaylar (b.yap → "Defne attı" / "attın"), hamle denetimi, kişiye özel görünüm.
-- src/oyunlar/*.js: 26 oyun; her biri kur, hamleler, dogrula?, serbest?, oyna, bot(0 kolay 1 orta 2 zor), gorunum. index.js listeler.
+- src/oyunlar/*.js: 27 oyun; her biri kur, hamleler, dogrula?, serbest?, oyna, bot(0 kolay 1 orta 2 zor), gorunum. index.js listeler.
   gorunum → {durum, oyuncular[], bolgeler[], eylemler[], bilgi, duzen}. Bölge türleri src/arayuz/bolgeler.js'te:
   sira (coklu, grup, istaka, masa, el, kolon, buyuk, tekOge), siralar (satirlar), tahta dogrudan (tek adımlık hamle listesi), mangala (benim, rakip, hz), liste, tahta (gidis: kaynak → hedef), tavla, dort, zincir, perler, tombala, yol, kizma, emlak, kelime, harfler, soru.
 - src/cekirdek/sunucu.js: SunucuCekirdegi (hesap, lobi, masa, sohbet, arkadaş, engel, şikâyet, davet, seviye). Telefonda src/sunucu/yerel.js
@@ -112,6 +112,13 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - 15.0 (26 Aralık, Murat: "Oyun seçeneklerine farklı tahtalar da ekle. Eklediğin tahtaların da kendine özgü sesleri olsun", sonra: "Bahsettiğim farklı tahtalar bunlar değildi. Farklı ülkeler"): Emlak Turu'na `tahta` ayarı:
   Türkiye (id anadolu), İtalya, İngiltere, Almanya, Japonya, Mısır, Amerika (src/oyunlar/tahtalar.js). Hayalî tahtalar (İpek Yolu, deniz, uzay, perili) yalnız e49224c'de, yayınlanmadı. Yeni ülke: tahtalar.js'e `ulke({...})`, bolgeler.js EMLAK'a çizim,
   tema.js'e mekân ve `emlak:id`. Her tahta 36 durak (eski sürümler de çizer), kendi parası, sözleri, 20 kartı (son ikisi saklanan eşya), yapıları, özel durağı. Tahtası yazılı olmayan eski oyun Türkiye sayılır.
+
+- 16.0 (26 Aralık, Murat: "Hazırla ama apkyi yapma şimdi"): bildirim, sesli mesaj, bağlantıyla katılma, paylaşma ve pano. Yerel paketler requireOptionalNativeModule ile yoklanır (src/arayuz/telefon.js): eski APK ve
+  Expo Go'da bu düğmeler görünmez. Çalışması için yeni APK ve Murat'ın Firebase projesi gerekir (Expo'da GOOGLE_SERVICES_JSON dosya değişkeni, FCM V1 anahtarı). Anahtar dosyaları depoya KONMAZ. APK'yı Murat söylemeden yapma.
+- 17.0 (26 Aralık, Murat kendi tasarımını gönderdi: "Bu oyunu oyunumuza ekle. Ses efektlerini stable audio dan üret"): Son Viraj (src/oyunlar/sonviraj.js kurallar, sonvirajveri.js kartlar). Şartname belgeler/SON-VIRAJ.md; kural sorusunda ona bak.
+  Benim yorumlarım: tur sonunda bir kart çekilir; herkesin destesi ayrı; etkiler sahibinin tur sonunda azalır; olay ve zarlar "Devam"a basmadan işler; Kumarbaz'a 6 gelince sorulmaz; hedefsiz kart tek dokunuşla oynanır.
+  35 saniye yerine masanın "Sıra süresi". Yeni genel yollar: görünümde `okumalar` (durum satırının rotoru), `sahne` (oyun:sahne ses teması), ayarda `grup` (ayrı sayfa), oyunda `surum` (eski uygulamaya masası yollanmaz; istemci `masalar`a surum yollar).
+  testler/sonviraj.test.js. Denge: Hurdacı ve Kumarbaz öbürlerinden sık kazanıyor (şartnamenin kendisi böyle, Murat'a söylendi).
 
 ## Sunucu
 - Galaktik'in Cloudflare hesabında ayrı Worker `masabasi`, ayrı Durable Object. Adresler src/sunucu/ayar.js (önce alan adı, sonra workers.dev yedeği); Murat yeni alan adı alınca başa eklenir.

@@ -37,3 +37,4 @@ Murat'ın isteği (26 Aralık): her olay ve her oyun, oynanışına ve havasına
 | Mısır | Emlak Turu, Mısır tahtası | Nil kıyısı | deve çanı |
 | Amerika | Emlak Turu, Amerika tahtası | gece çayırı, cırcır böceği | uzak yük treni |
 | Bahçe | Hafıza | fıskiye, kuşlar | kadeh |
+| Yarış pisti | Son Viraj | aracın bulunduğu ortama göre değişir: şehir, otoyol, dağ rüzgârı, ıslak orman, çöl rüzgârı | sinyal kolu |

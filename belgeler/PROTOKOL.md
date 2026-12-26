@@ -49,3 +49,9 @@ Eksikler: belirteçlere son kullanma tarihi (hesap başına son 5 geçerli), şi
 - `kayit` isteğe bağlı `mail` alır, `mailDegis {mail, parola}` değiştirir (boş siler). Adres yalnız sahibinin `profil` görünümündedir, doğrulanmaz.
 - `parolaKodu {kim}` (ad ya da mail) → `{talep}`; altı rakamlı kod maile gider, saatte 3 kod. Mail ile sorulunca hesap olup olmadığı söylenmez. `parolaSifirla {talep, kod, yeni}`: 15 dakika, 5 deneme; başarılıysa bütün eski oturumlar düşer, yeni oturum açılır. Kodun yalnız özeti saklanır.
 - Gönderim: worker.js `env.EMAIL` (Cloudflare Email Sending, planda ayda 3000 mail). Alan adı değişince wrangler.toml ve worker.js'teki gönderen adresi de değişir.
+
+## 16.0 ve 17.0 ekleri
+- `masalar{surum}`: oyunun `surum` alanı istemcininkinden büyükse masa listeye girmez (Son Viraj 17). Özetteki `ayar`da tekil kart yasakları (`y_…`) yoktur, masanın kendisinde vardır.
+- `sesYolla{ad, v, sn}`: v base64 m4a, en çok 30 saniye; kayıt `sesler` tablosunda 30 gün durur, yazışmada yalnız `ses` kimliği ve `sn`. `sesAl{ad, id}` → base64.
+- `bildirimKayit`, `bildirimAyar`, `arkaplan`: telefon bildirimi; Expo push ile gider, kapanmış jeton silinir. `davet` çevrimdışı arkadaşa bildirim yollar.
+- `/m/1234`: paylaşılan masa bağlantısının sayfası, uygulamayı `masabasi://` ile açar.
