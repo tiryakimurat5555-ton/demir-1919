@@ -9,6 +9,7 @@ import Bolge, { basilanAl, bolgeOku, satirDuruyor, sessizMi } from '../arayuz/bo
 import { oyunBul } from '../oyunlar';
 import { cal, ortam } from '../ses/ses';
 import { sade } from '../arayuz/sade';
+import { derli } from '../arayuz/derli';
 import { sesAnahtari, sesBul, sessizSes } from '../ses/tema';
 import { okuyucuAcik, olaySoyle, soyle } from '../ses/anlatici';
 import { ayarMetni, Kurallar, Secenekler } from './OyunSayfasi';
@@ -229,7 +230,8 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
   const { r } = useTema();
   const kenar = useSafeAreaInsets();
   const o = oyunBul(masa.oyun);
-  const g = useMemo(() => sade(masa.g, masa.koltuklar.length), [masa]);
+  const g = useMemo(() => derli(sade(masa.g, masa.koltuklar.length), masa.oyun), [masa]);
+  const [kutu, setKutu] = useState(null), [alan, setAlan] = useState(0); // kutu: açık bilgi paneli (Gemin, Harita…); alan: çizim ile elin payı
   const [panel, setPanel] = useState(null);
   const [soru, setSoru] = useState(null);
   const [girdi, setGirdi] = useState('');
@@ -258,6 +260,9 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
   // Bölgelere giden işlevler hiç değişmez, en son hâli çağırır: böylece elin her olayda yeniden çizilmez
   const son = useRef({}); son.current = { yap, secDegis: (id) => secDegis(id) };
   const bYap = useCallback((h) => { basilan.current = null; son.current.yap(h); }, []), bSor = useCallback((x) => { basilan.current = null; setSoru(x); }, []), bSec = useCallback((id) => son.current.secDegis(id), []);
+  // Bilgi panelindeki satırdan oynanınca panel kapanır, odak durum satırına döner
+  const kYap = (h) => { basilanAl(); setKutu(null); son.current.yap(h); basilan.current = { e: '', panel: true }; };
+  const kSor = (x) => { basilanAl(); setKutu(null); setTimeout(() => setSoru(x), 400); };
   const eylem = (x) => {
     basilanAl();
     basilan.current = { e: eylemAdi(x), panel: !!(x.onay || x.secenek || x.girdi) };
@@ -339,7 +344,7 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
           <Yazi renk={benim ? r.murekkep : r.fildisi}>{g.durum}</Yazi>
         </Pressable>
       </Sabit>}
-      <ScrollView ref={kay} keyboardShouldPersistTaps="handled" contentContainerStyle={{ flexGrow: 1, paddingHorizontal: ARA.l, paddingBottom: ARA.m, width: '100%', maxWidth: 760, alignSelf: 'center' }}>
+      <ScrollView ref={kay} onLayout={(x) => setAlan(Math.round(x.nativeEvent.layout.height))} keyboardShouldPersistTaps="handled" contentContainerStyle={{ flexGrow: 1, paddingHorizontal: ARA.l, paddingBottom: ARA.m, width: '100%', maxWidth: 760, alignSelf: 'center' }}>
         {sonuc ? (
           <View>
             {benimSonuc && benimSonuc.yer === 1 && !sonuc.berabere ? <Kutlama /> : null}
@@ -349,7 +354,7 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
         ) : null}
         {bitti ? null : <>
         {masa.izleyen && masa.izleyen.length ? <Yazi boy="kucuk" renk={r.soluk} stil={{ marginTop: ARA.s }}>{`İzleyen: ${masa.izleyen.join(', ')}`}</Yazi> : null}
-        {g.bolgeler.map((b, i) => <Bolge key={b.el || b.ad === "Elin" ? `el${b.no || ""}` : b.masa ? "masa" : b.istaka ? "per" : b.tur + (b.no || (b.kapali ? "k" : ""))} b={b} yap={bYap} sor={bSor} secim={secim} setSecim={bSec} hamleNo={masa.hamleNo} ek={b.coklu ? kartta : null} tekBolge={tekBolge} elSay={elSay} />)}
+        {g.bolgeler.map((b, i) => <Bolge key={b.el || b.ad === "Elin" ? `el${b.no || ""}` : b.masa ? "masa" : b.istaka ? "per" : b.tur + (b.no || (b.kapali ? "k" : ""))} b={b} yap={bYap} sor={bSor} secim={secim} setSecim={bSec} hamleNo={masa.hamleNo} ek={b.coklu ? kartta : null} tekBolge={tekBolge} elSay={elSay} alan={alan} />)}
         </>}
       </ScrollView>
       {sonuc ? (
@@ -357,15 +362,17 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
           {masa.turnuva ? null : <Tas e="Masadan ayrıl" bas={async () => { await istek('ayril'); ana(); }} />}
           {masa.turnuva && !sonuc.berabere ? <Tas tur="ana" e="Turnuvaya dön" bas={async () => { await istek('ayril'); ana(); git('turnuva'); }} /> : masa.kurucu ? <Tas tur="ana" e="Yeniden oyna" bas={async () => { const y = await istek('baslat'); if (!y.tamam) hataSoyle(y.hata); }} /> : <Yazi>Yeni oyunu {masa.kuran} başlatabilir.</Yazi>}
         </View>
-      ) : eylemler.length ? (
+      ) : eylemler.length || g.kutular ? (
         <View style={{ maxHeight: '38%', borderTopWidth: 1, borderTopColor: r.kenar }}>
           <ScrollView contentContainerStyle={{ gap: ARA.s, paddingVertical: ARA.m, paddingHorizontal: ARA.l, paddingBottom: Math.max(kenar.bottom, ARA.m) }}>
+            {g.kutular ? <Izgara>{g.kutular.map((k) => <Tas key={k.e} e={k.e} bas={() => setKutu(k.e)} />)}</Izgara> : null}
             <Izgara kol={g.eylemKol && (sonda || !eylemler.some((x) => x.ana)) ? g.eylemKol : enUzun < 9 ? 4 : 2}>{alttaki.map(dugme)}</Izgara>
             {sonda ? <Izgara>{eylemler.slice(-sonda).map((x, i) => dugme(x, `son${i}`))}</Izgara> : null}
           </ScrollView>
         </View>
       ) : <View style={{ height: kenar.bottom }} />}
 
+      <Panel acik={!!kutu && !bitti} ad={kutu || ''} kapat={() => setKutu(null)} kapatAd="Kapat"><View>{((g.kutular || []).find((k) => k.e === kutu) || { bolgeler: [] }).bolgeler.map((b, i, l) => <Bolge key={b.no} b={b} yap={kYap} sor={kSor} tekBolge={l.length < 2} />)}</View></Panel>
       <Panel acik={!!soru} ad={soru ? soru.ad : ''} metin={soru && soru.metin} kapat={() => { basilan.current = null; setSoru(null); }}>
         {soru && soru.girdi ? <>
           <Girdi ad={soru.girdi.girdi} value={girdi} onChangeText={setGirdi} autoFocus returnKeyType="go" onSubmitEditing={() => { setSoru(null); yap({ ...soru.girdi.h, [soru.girdi.alan]: girdi }); }} />

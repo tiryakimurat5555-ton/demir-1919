@@ -136,6 +136,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   Denge (botlarla): Kaos'ta Rün Büyücüsü ve Biyo-Simyacı zayıf, Toprak Elementali ve Işık Rahibi güçlü; Olay Ufku'nda Korvet ve Madenci güçlü. Şartnamenin kendisi böyle, Murat'a söylendi. testler/kaos.test.js, olayufku.test.js.
 - 18.1 (26 Aralık, Murat Olay Ufku'nun ekran görüntüsünü yazısız gönderdi: gemi seçiminden sonra odak Menü'de, harita üstten kesik). Listeden seçilen satır kaybolunca odak her oyunda durum satırına taşınır (`satirDuruyor`); seçim bitince de sayfa başa döner;
   harita ekran boyuna ve yazı boyuna göre küçülür. Yalnız uygulama değişti.
+- 18.2 (26 Aralık, Murat: "Oyunları derli toplu hale getir"): 29 oyun ölçüldü, 26'sı tek ekrana sığıyordu; Olay Ufku, Kaos Düellosu ve Son Viraj toplandı (src/arayuz/derli.js, bolgeler.js `Kart`, Masa.js `kutu`). Yalnız uygulama değişti. testler/derli.test.js.
 
 ## Sunucu
 - Galaktik'in Cloudflare hesabında ayrı Worker `masabasi`, ayrı Durable Object. Adresler src/sunucu/ayar.js (önce alan adı, sonra workers.dev yedeği); Murat yeni alan adı alınca başa eklenir.

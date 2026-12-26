@@ -7,6 +7,7 @@ import { ARA, TUR_RENK, useTema } from './tema';
 import { GIZLI, odakla, rotor, rotorOku, Satir, Tas, Yazi, Yerles } from './bilesen';
 import { DamaTas, Domino, Gorsel, OkeyTas, SatrancTas, Zar } from './gorsel';
 import { cal } from '../ses/ses';
+import { kartParca } from './derli';
 import { soyle, useOkuyucu } from '../ses/anlatici';
 
 // Kullanılabilir ekran: çentik ve alt çizgi payı düşülmüş yükseklik
@@ -136,8 +137,33 @@ const OdakSatir = memo(function OdakSatir({ yer, bas, panel, imza, ...p }) {
   useLayoutEffect(() => { duran.set(yer, (duran.get(yer) || 0) + 1); return () => { duran.set(yer, duran.get(yer) - 1); }; }, [yer]);
   return <Satir refi={ref} {...p} bas={bas && (() => { sonBas = { yer, panel, liste: true }; bas(); })} />;
 }, (a, b) => a.imza === b.imza);
+// Kart kutusu: üstte türünün rengi ve adı, yanında bedeli, altında kısa açıklaması. Ekran okuyucu kartın adını ve açıklamanın tamamını okur
+const KART_RENK = { Saldırı: '#FF9285', Engel: '#FF9285', Kontrol: '#CBB0FF', Tuzak: '#CBB0FF', Birim: '#B4E27C', Savunma: '#5FE0CF', Destek: '#5FE0CF', Drone: '#B4E27C' };
+const kartBoy = (n, olcek) => (n > 2 ? 2 : 3) * 17 + Math.round(15 * olcek * 1.4) + 18;
+// Çizime kalan boy: kart kutuları yerleştikten sonra artan alan
+const cizimBoy = (alan, elSay, olcek) => (alan ? alan - Math.ceil(elSay / 2) * (kartBoy(elSay, olcek) + 6) - 74 : 400);
+const Kart = memo(function Kart({ yer, bas, panel, o, satir, en, imza, eylemler, ses }) {
+  const { r, olcek } = useTema(), ref = useRef(null), k = kartParca(o), fs = Math.max(12, Math.min(15 * olcek, (en - 22 - (k.mana ? 28 : 0) - (k.adet > 1 ? 26 : 0)) / (k.ad.length * 0.61)));
+  useEffect(() => { if (sonBas && sonBas.yer === yer) { const x = basilanAl(); odakla(ref, x.panel ? 450 : 60); } }, []);
+  useLayoutEffect(() => { duran.set(yer, (duran.get(yer) || 0) + 1); return () => { duran.set(yer, duran.get(yer) - 1); }; }, [yer]);
+  const rozet = (t, z, f) => <View style={{ minWidth: 24, height: 24, borderRadius: 12, paddingHorizontal: 5, backgroundColor: z, alignItems: 'center', justifyContent: 'center' }}><Yazi allowFontScaling={false} agirlik="agir" renk={f} stil={{ fontSize: 14, lineHeight: 18 }}>{t}</Yazi></View>;
+  return (
+    <Pressable ref={ref} accessible accessibilityRole="button" accessibilityLabel={[o.e, o.deger].filter(Boolean).join(', ')} {...rotor(eylemler)} onPress={() => { if (ses) cal(ses); sonBas = { yer, panel, liste: true }; bas(); }}
+      style={({ pressed }) => ({ width: en, minHeight: kartBoy(satir === 2 ? 5 : 1, olcek), borderRadius: 8, borderTopWidth: 5, borderTopColor: KART_RENK[k.tur] || r.safran, backgroundColor: pressed ? r.kenar : r.ortu, paddingHorizontal: 10, paddingTop: 5, paddingBottom: 6 })}>
+      <View {...GIZLI} style={{ opacity: k.pasif ? 0.55 : 1 }}>
+        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 4, minHeight: 24 }}><Yazi numberOfLines={1} agirlik="agir" stil={{ flex: 1, fontSize: fs, lineHeight: Math.round(fs * 1.35) }}>{k.ad}</Yazi>{k.adet > 1 ? rozet(`×${k.adet}`, r.kenar, '#fff') : null}{k.mana ? rozet(k.mana, r.cini, r.murekkep) : null}</View>
+        <Yazi numberOfLines={satir} renk={r.soluk} maxFontSizeMultiplier={1.1} stil={{ fontSize: 14, lineHeight: 17 }}>{k.metin}</Yazi>
+      </View>
+    </Pressable>
+  );
+}, (a, b) => a.imza === b.imza && a.en === b.en && a.satir === b.satir);
 function Liste({ b, yap, sor }) {
-  const { r } = useTema();
+  const { r } = useTema(), { width } = useEkran();
+  if (b.kartlar && b.ogeler.length) {
+    const en = Math.floor((Math.min(width, 760) - ARA.l * 2 - 6) / 2);
+    return <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 6 }}>{b.ogeler.map((o, i) => <Kart key={`${o.id ?? i}:${kokAd(o.e)}`} o={o} en={en} satir={b.ogeler.length > 2 ? 2 : 3} panel={!o.h} imza={JSON.stringify(o)} yer={`${b.no || 'l'}${o.id ?? i}`} ses={o.secenek && !o.h ? 'dugme' : null} eylemler={yollar(o, yap, sor)}
+      bas={o.h ? () => yap(o.h) : o.secenek ? () => sor({ ad: o.soru || o.e, metin: o.deger, secenek: o.secenek }) : () => { basilanAl(); cal('hata'); soyle(/^Oynanmaz/.test(o.e) ? 'Bu şimdi oynanmaz' : 'Sıra sende değil', { kes: true }); }} />)}</View>;
+  }
   if (!b.ogeler.length) return <Yazi renk={r.soluk}>{b.bos}</Yazi>;
   if (b.sik) return <View style={{ gap: 10 }}>{b.ogeler.map((o, i) => (<Dokun key={`${i}:${o.e}`} yer={`s${i}`} accessible accessibilityRole={o.h ? 'button' : undefined} accessibilityLabel={[o.dolu && 'Yanıtın', o.e].filter(Boolean).join(', ')} onPress={() => { if (o.h) yap(o.h); }} style={({ pressed }) => ({ minHeight: 52, justifyContent: 'center', borderRadius: 10, paddingHorizontal: 16, paddingVertical: 8, borderBottomWidth: 4, borderBottomColor: o.h ? r.fildisiKoyu : 'transparent', backgroundColor: o.h ? r.fildisi : o.dolu ? r.cini : r.ortu, transform: [{ translateY: pressed && o.h ? 3 : 0 }] })}><Yazi {...GIZLI} agirlik="kalin" renk={o.h || o.dolu ? r.murekkep : r.fildisi}>{o.e}</Yazi></Dokun>))}</View>;
   if (b.izgara) return (
@@ -151,7 +177,7 @@ function Liste({ b, yap, sor }) {
   );
   return b.ogeler.map((o, i) => {
     const isaret = o.renk !== undefined || o.grup !== undefined ? <View style={{ width: 14, height: 34, borderRadius: 3, backgroundColor: o.renk !== undefined ? PIYON[o.renk] : (EMLAK[b.tema] ? EMLAK[b.tema].rota : ROTA_RENK)[o.grup], borderWidth: 1, borderColor: r.fildisi }} /> : null;
-    return <OdakSatir panel={!o.h} key={b.el ? `${o.id ?? i}:${kokAd(o.e)}` : `${o.id ?? i}:${o.e}, ${o.deger}`} imza={JSON.stringify([o, i === b.ogeler.length - 1, b.tema])} e={o.e} deger={o.deger} yan={!!o.deger && o.deger.length < 22} simge={isaret} yer={`${b.no || 'l'}${o.id ?? i}`} son={i === b.ogeler.length - 1} pasif={false} bas={o.h ? () => yap(o.h) : o.secenek ? () => sor({ ad: o.soru || o.e, secenek: o.secenek }) : b.el ? () => { basilanAl(); cal('hata'); soyle(/^Oynanmaz/.test(o.e) ? 'Bu şimdi oynanmaz' : 'Sıra sende değil', { kes: true }); } : undefined} ses={o.secenek && !o.h ? 'dugme' : null} eylemler={yollar(o, yap, sor)} />;
+    return <OdakSatir panel={!o.h} key={b.el ? `${o.id ?? i}:${kokAd(o.e)}` : `${o.id ?? i}:${o.e}, ${o.deger}`} imza={JSON.stringify([o, i === b.ogeler.length - 1, b.tema])} e={o.e} deger={o.deger} yan={!!o.deger && o.deger.length < 22 && String(o.e).length + o.deger.length < 32} simge={isaret} yer={`${b.no || 'l'}${o.id ?? i}`} son={i === b.ogeler.length - 1} pasif={false} bas={o.h ? () => yap(o.h) : o.secenek ? () => sor({ ad: o.soru || o.e, secenek: o.secenek }) : b.el ? () => { basilanAl(); cal('hata'); soyle(/^Oynanmaz/.test(o.e) ? 'Bu şimdi oynanmaz' : 'Sıra sende değil', { kes: true }); } : undefined} ses={o.secenek && !o.h ? 'dugme' : null} eylemler={yollar(o, yap, sor)} />;
   });
 }
 
@@ -461,8 +487,8 @@ function Emlak({ b, don }) {
 // Son Viraj pisti: beş ortam boyunca kıvrılan yol. Yol beş düz şerit ve dört virajdır, konum milden hesaplanır
 const PIST_RENK = ['#8C93A8', '#4E86C6', '#BFE6F2', '#4F8A4B', '#E0A94A'], PY = [10, 25, 40, 55, 70];
 const pistYer = (t) => { const s = Math.min(4, Math.floor(t * 5)), u = t * 5 - s, x = 16 + u * 88; return [s % 2 ? 120 - x : x, PY[s]]; };
-function Pist({ b }) {
-  const { r } = useTema(), { width } = useWindowDimensions(), en = Math.min(width - ARA.l * 2, 420), OY = [r.safran, '#5FE0CF', '#FF9285', '#CBB0FF', '#B4E27C', '#FFFFFF'];
+function Pist({ b, alan, elSay }) {
+  const { r, olcek } = useTema(), { width } = useWindowDimensions(), en = Math.min(width - ARA.l * 2, 420, Math.max(150, cizimBoy(alan, elSay, olcek) / 0.68)), OY = [r.safran, '#5FE0CF', '#FF9285', '#CBB0FF', '#B4E27C', '#FFFFFF'];
   const serit = (s) => (b.zorla >= 0 ? b.zorla : s), yol = 'M12 10H108a7.500 7.500 0 0 1 0 15H12a7.500 7.500 0 0 0 0 15H108a7.500 7.500 0 0 1 0 15H12a7.500 7.500 0 0 0 0 15H108';
   const SUS = [
     <Path d="M14 6V-1h5v7M22 6V1h6v5M34 6v-9h5v9M72 6V0h6v6M82 6v-4h7v4" fill="#6D748C" />, <Path d="M20 22h8M34 22h8M76 22h8M90 22h8" stroke="#DCE6F2" strokeWidth="1.500" />,
@@ -483,8 +509,8 @@ function Pist({ b }) {
 
 // Olay Ufku haritası: dışta 24, içte 16 karelik iki halka. Bilgi listede ve rotorda okunur, çizim yalnız görenler içindir
 const UZAY_SIMGE = { kapi: 'M0-2.700 2.700 0 0 2.700-2.700 0Z', kozmik: 'M0-2.800.7-.7 2.800 0 .7.7 0 2.800-.7.7-2.800 0-.7-.7Z', tamir: 'M-.8-2.400H.8V-.8H2.400V.8H.8V2.400H-.8V.8H-2.400V-.8H-.8Z', solucan: 'M0-2.400a2.400 2.400 0 1 0 2.400 2.400M0-1a1 1 0 1 0 1 1', cekirdek: 'M0-2.800 2.400-1.300V1.300L0 2.800-2.400 1.300V-1.300Z', dusman: 'M-2.200-2.200 2.200 2.200M2.200-2.200-2.200 2.200', kesif: 'M0-2.500a2.500 2.500 0 1 0 .1 0M1.800 1.800 3 3' };
-function Uzay({ b }) {
-  const { r } = useTema(), { width, height } = useEkran(), { fontScale } = useWindowDimensions(), en = Math.min(width - ARA.l * 2, 340, Math.max(200, height - 330 - 90 * (fontScale || 1))), SAHIP = [null, r.safran, '#5FE0CF', '#FF9285'], kn = (kat, i, d = 0) => { const n = kat ? 16 : 24, a = (i / n) * Math.PI * 2 - Math.PI / 2, y = (kat ? 31 : 52) + d; return [60 + Math.cos(a) * y, 60 + Math.sin(a) * y]; };
+function Uzay({ b, alan, elSay }) {
+  const { r, olcek } = useTema(), { width } = useEkran(), en = Math.min(width - ARA.l * 2, 340, Math.max(125, cizimBoy(alan, elSay, olcek))), SAHIP = [null, r.safran, '#5FE0CF', '#FF9285'], kn = (kat, i, d = 0) => { const n = kat ? 16 : 24, a = (i / n) * Math.PI * 2 - Math.PI / 2, y = (kat ? 31 : 52) + d; return [60 + Math.cos(a) * y, 60 + Math.sin(a) * y]; };
   const kare = (q, kat, i) => { const [x, y] = kn(kat, i), [t, s, e, sv] = q, cizgi = t === 'solucan' || t === 'dusman' || t === 'kesif', rk = kat ? '#FFC145' : '#7FC8F0'; return (
     <G key={`${kat}${i}`} transform={`translate(${x} ${y})`}><Circle r="5" fill={SAHIP[s] || '#17213D'} stroke={e ? '#FF5A4D' : rk} strokeWidth={e ? 1.6 : 0.8} />{UZAY_SIMGE[t] ? <Path d={UZAY_SIMGE[t]} fill={cizgi ? 'none' : '#FFFFFF'} stroke={cizgi ? '#FFFFFF' : 'none'} strokeWidth="1" strokeLinecap="round" /> : s ? <Circle r={sv > 1 ? 2.6 : 1.5} fill="#17213D" /> : null}</G>); };
   const say = {};
@@ -505,8 +531,8 @@ function Uzay({ b }) {
 
 // Kaos Düellosu: karşı karşıya iki kalkan, ailenin simgesi, can çubuğu, zırh, birim ve tuzak sayısı
 const AILE_RENK = ['#FF7A3D', '#7FA6C9', '#8CCB3F', '#FFD869', '#B78CFF'], AILE_SIMGE = ['M4-16-10 2H-1L-5 16 10-3H1Z', 'M0-16 13-11V1C13 9 6 14 0 17-6 14-13 9-13 1V-11Z', 'M0-16C8-5 12 0 12 6A12 11 0 0 1-12 6C-12 0-8-5 0-16Z', 'M-5-15H5V-5H15V5H5V15H-5V5H-15V-5H-5Z', 'M0-17 4.500-5 17-4 7 4 11 16 0 9-11 16-7 4-17-4-4.500-5Z'];
-function Duello({ b }) {
-  const { r } = useTema(), { width } = useWindowDimensions(), en = Math.min(width - ARA.l * 2, 420);
+function Duello({ b, alan, elSay }) {
+  const { r, olcek } = useTema(), { width } = useWindowDimensions(), en = Math.min(width - ARA.l * 2, 420, Math.max(220, cizimBoy(alan, elSay, olcek) / 0.42));
   const taraf = (t, x, ben) => { const oran = Math.max(0, Math.min(1, t.can / t.tam)), cx = x + 48; return (
     <G key={x}><Rect x={x + 2} y="2" width="92" height="84" rx="6" fill={r.ortuKoyu} stroke={ben ? r.safran : r.kenar} strokeWidth="2" /><Circle cx={cx} cy="30" r="22" fill={AILE_RENK[t.aile]} /><Path d={AILE_SIMGE[t.aile]} transform={`translate(${cx} 30)`} fill="#1E0A1D" />
       {t.zirh ? <G transform={`translate(${x + 82} 16)`}><Path d="M0-10 9-7V2C9 7 4 10 0 12-4 10-9 7-9 2V-7Z" fill="#DCE6F2" stroke="#1E0A1D" strokeWidth="1.500" /><SayiYaz x={0} y={5} t={t.zirh} f="#1E0A1D" b={11} /></G> : null}
@@ -535,19 +561,21 @@ export const sessizMi = (b) => !!b.masa && !b.coklu && (b.tur === 'zincir' || (b
 
 // Masa ekranın ortasını doldurur: kart ve taş oyunlarında örtü uzar, tahtalar boşluğun ortasında durur; elin hep alttadır
 const ORTU = ['zincir', 'yol', 'kelime'], TAHTA = ['tahta', 'tavla', 'dort', 'mangala', 'kizma'];
-export default function Bolge({ b, elSay, yap, sor, secim, setSecim, hamleNo, ek, tekBolge, izleyici }) {
+export default function Bolge({ b, elSay, yap, sor, secim, setSecim, hamleNo, ek, tekBolge, izleyici, alan }) {
   const [acik, setAcik] = useState(!b.kapali);
   const okuyucu = useOkuyucu();
   const sessiz = !izleyici && sessizMi(b);
   const adsiz = tekBolge || sessiz || b.adsiz || ['yol', 'kizma', 'emlak', 'pist', 'uzay', 'duello'].includes(b.tur);
   if (b.gizleBos && !(b.ogeler || b.taslar).length) return null;
+  const { olcek } = useTema();
+  if (['uzay', 'duello', 'pist'].includes(b.tur) && alan && cizimBoy(alan, elSay || 0, olcek) < 30) return null; // küçük telefon, büyük yazı: yer kartlara kalır
   const T = { liste: Liste, tahta: Tahta, tavla: Tavla, dort: Dort, zincir: Zincir, perler: Perler, siralar: Siralar, mangala: Mangala, tombala: TombalaKart, yol: Yol, kizma: Kizma, emlak: Emlak, pist: Pist, uzay: Uzay, duello: Duello, kelime: Kelime, harfler: Harfler, soru: Soru }[b.tur];
   const { r } = useTema(), ortu = !izleyici && ((b.masa && !TAHTA.includes(b.tur)) || ORTU.includes(b.tur)), buyur = ortu || (!izleyici && !b.kapali && (TAHTA.includes(b.tur) || b.kolon));
   return (
     <View {...(sessiz ? GIZLI : null)} style={{ marginTop: ARA.m, ...(buyur ? { flexGrow: 1, justifyContent: 'center' } : {}), ...(ortu ? { backgroundColor: r.ortu, borderRadius: 4 } : {}) }}>
       {b.kapali ? <Tas e={b.ad} etiket={`${b.ad}, ${acik ? 'açık' : 'kapalı'}`} orta={false} bas={() => setAcik(!acik)} durum={{ expanded: acik }} stil={{ marginBottom: acik ? ARA.s : 0 }} /> : adsiz ? null : ortu ? <View style={{ position: 'absolute', left: ARA.m, top: ARA.s }}><BolgeAdi b={b} /></View> : <BolgeAdi b={b} />}
       {ortu && !adsiz ? <View style={{ height: 34 }} /> : null}
-      {!acik ? null : T ? <T b={b} yap={yap} sor={sor} don={hamleNo} /> : <Sira b={b} yap={yap} sor={sor} secim={secim} setSecim={setSecim} hamleNo={hamleNo} ek={ek} elSay={elSay || 0} />}
+      {!acik ? null : T ? <T b={b} yap={yap} sor={sor} don={hamleNo} alan={alan} elSay={elSay || 0} /> : <Sira b={b} yap={yap} sor={sor} secim={secim} setSecim={setSecim} hamleNo={hamleNo} ek={ek} elSay={elSay || 0} />}
     </View>
   );
 }
