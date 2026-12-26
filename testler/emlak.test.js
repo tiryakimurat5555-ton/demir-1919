@@ -40,3 +40,15 @@ test('iflas: alacaklı kalanı ve tapuları alır; kasaya iflasta tapular artır
   const m = kur(), d = m.d; d.sahip[4] = 1; d.sahip[1] = 1; d.sahip[2] = 1; d.yapi[1] = d.yapi[2] = d.yapi[4] = 4; d.pul[0] = 50; d.sahip[5] = 0; d.ipotek[5] = true; at(m, 0, 1, 3); expect(d.asama).toBe('borc'); Y(m, 0, { k: 'iflas' }); expect(d.batti[0]).toBe(true); expect(d.pul[1]).toBe(1850); expect(d.sahip[5]).toBe(1); expect(d.sira).toBe(1);
   const q = kur(), e = q.d; e.yer[0] = no('Köprü gişesi') - 4; e.pul[0] = 20; e.sahip[5] = 0; e.ipotek[5] = true; at(q, 0, 1, 3); Y(q, 0, { k: 'iflas' }); expect(e.asama).toBe('artirma'); expect(e.art.i).toBe(5); expect(e.ipotek[5]).toBe(false); Y(q, 1, { k: 'ver', x: 10 }); Y(q, 2, { k: 'cekil' }); expect(e.sahip[5]).toBe(1); expect(e.sira).toBe(1);
 });
+import { TAHTALAR } from '../src/oyunlar/tahtalar';
+test('her tahta sağlam: 36 durak, 20 kart, git kartının yeri var, tuzak ve özel durak tanımlı', () => {
+  for (const t of Object.values(TAHTALAR)) { const say = (x) => t.durak.filter((y) => y.tur === x).length; expect(t.durak.length).toBe(36); expect(t.kart.length).toBe(20); expect(t.rota.length).toBe(7); expect(t.yapi.length).toBe(5); expect(say('ulasim')).toBe(4); expect(say('isletme')).toBe(2); expect(t.durak[t.gecit].tur).toBe('gecit'); expect(say('ozel')).toBe({ anadolu: 0, uzay: 2 }[t.id] ?? 1);
+    t.kart.filter((k) => k[1] === 'git').forEach((k) => expect(t.durak.some((x) => x.ad === k[2])).toBe(true)); expect(t.kart.slice(18).every((k) => k[1] === 'esya')).toBe(true); expect(new Set(t.durak.filter((x) => x.tur === 'sehir').map((x) => x.ad)).size).toBe(20);
+    for (const x of ['basDan', 'bas', 'basCift', 'gise', 'gecit', 'cay', 'kumbara', 'haber', 'tuzak', 'cik', 'bekle', 'ode', 'actir', 'acti', 'ile', 'esya']) expect(!!t.soz[x]).toBe(true); }
+});
+test('özel duraklar: akıntı dört ileri, solucan deliği ötekine, tahtanın parası', () => {
+  const m = kur(2, { tahta: 'deniz' }), d = m.d; d.yer[0] = 5; at(m, 0, 1, 3); expect(d.yer[0]).toBe(13); expect(d.asama).toBe('al'); expect(masaGorunumu(m, 0).g.durum).toContain('incin var');
+  const u = kur(2, { tahta: 'uzay' }), e = u.d; e.yer[0] = 3; at(u, 0, 1, 3); expect(e.yer[0]).toBe(25); expect(e.sira).toBe(1);
+  const p = kur(2, { tahta: 'ipek' }), f = p.d; f.yer[0] = 9; at(p, 0, 1, 3); expect(f.yer[0]).toBe(13); expect(f.pul[0]).toBeGreaterThan(1800);
+});
+test('tahtası yazılı olmayan eski oyun Anadolu tahtasıyla sürer', () => { const m = kur(); delete m.d.tahta; delete m.ayar.tahta; at(m, 0, 1, 3); expect(m.d.yer[0]).toBe(4); expect(masaGorunumu(m, 0).g.durum).toContain('Ayder satılık'); });

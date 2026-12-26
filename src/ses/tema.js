@@ -20,8 +20,14 @@ const MEKAN = {
   studyo: { ortam: 'ortstudyo', sira: 'zil', kazandin: 'stualkis', bitis: 'stualkis', kaybettin: 'stuoo' },
   sinif: { ortam: 'ortsinif', sira: 'cetvel', kazandin: 'cocukhey', bitis: 'cocukhey', kaybettin: 'cocukoo' },
   gar: { ortam: 'ortgar', sira: 'kondudugu', kazandin: 'garalkis', bitis: 'garalkis', kaybettin: 'trenkalk' },
+  col: { ortam: 'ortcol', sira: 'devecani', kazandin: 'kervanhey', bitis: 'kervanhey', kaybettin: 'deveses' },
+  derin: { ortam: 'ortsualti', sira: 'dalgiccan', kazandin: 'yunus', bitis: 'yunus', kaybettin: 'balina' },
+  uzay: { ortam: 'ortistasyon', sira: 'telsiztik', kazandin: 'kontrolalkis', bitis: 'kontrolalkis', kaybettin: 'gucdus' },
+  perili: { ortam: 'ortperili', sira: 'baykus', kazandin: 'cadigul', bitis: 'cadigul', kaybettin: 'kurtulu' },
   bahce: { ortam: 'ortbahce', sira: 'sira', kazandin: 'nazikalkis', bitis: 'nazikalkis', kaybettin: 'kahveoo' },
 };
+// Tahtanın sesleri: takas ve ipotek imzası her tahtada aynıdır, gerisi tahtaya özgüdür
+const emlakSes = (mekan, { para, ...x }) => [mekan, { ...x, teklif: para, tekkart: para, kart: x.tas, secildi: 'imza', elbitti: x.pisti }, [[/yol parası|daha aldı|kumbara/, para], [/takas|karşı teklif/, 'imza']], ['pul', 'teklif', 'pisti']];
 const OYUN = {
   pisti: ['kahve', { pisti: 'elvurhey', ihale: 'saldiri', teklif: 'pas', elbitti: 'desteduz' }],
   batak: ['kahve', { teklif: 'pas', pas: 'vurtek', ihale: 'saldiri', ceza: 'kahveoo', elbitti: 'desteduz' }],
@@ -43,6 +49,11 @@ const OYUN = {
   acgozlu: ['taverna', { topla: 'zartopla', pul: 'kese', ceza: 'tavernagul', ihale: 'masrapa', saldiri: 'mirilti' }],
   emlak: ['gar', { pul: 'valiz', tas: 'damga', teklif: 'parasay', tekkart: 'madenipara', cek: 'zarf', ihale: 'tokmak', dus: 'insaat', saldiri: 'yikim', kart: 'celikkasa', yol: 'turnike', ceza: 'tipi', topla: 'kurek', pisti: 'garalkis', secildi: 'imza', batti: 'kepenk', elbitti: 'garalkis' },
     [[/yol parası|lira daha aldı/, 'yazarkasa'], [/takas|karşı teklif/, 'imza'], [/zinciriyle/, 'zincir'], [/kumbara/, 'yazarkasa']], ['pul', 'teklif', 'topla', 'pisti']],
+  // Emlak Turu'nun öteki tahtaları: anahtar oyun:tahta
+  'emlak:ipek': emlakSes('col', { pul: 'deveadim', tas: 'muhur', para: 'akce', cek: 'parsomen', ihale: 'pirinctas', dus: 'cadirkur', saldiri: 'testikir', yol: 'demirkapi', ceza: 'kumtipi', topla: 'suicme', pisti: 'kervanhey', batti: 'testikir', karistir: 'pazaryeri' }),
+  'emlak:deniz': emlakSes('derin', { pul: 'yuzus', tas: 'istiridye', para: 'inciler', cek: 'sisetipa', ihale: 'cakilsu', dus: 'suceki', saldiri: 'havakabar', yol: 'denizkapak', ceza: 'girdap', topla: 'tupnefes', pisti: 'yunus', batti: 'havakabar', karistir: 'akinti' }),
+  'emlak:uzay': emlakSes('uzay', { pul: 'itki', tas: 'kenetle', para: 'metalpul', cek: 'yazici', ihale: 'salter', dus: 'vidala', saldiri: 'metalcok', yol: 'havakilidi', ceza: 'goktasi', topla: 'roket', pisti: 'kontrolalkis', batti: 'metalcok', karistir: 'solucan' }),
+  'emlak:perili': emlakSes('perili', { pul: 'gicirti', tas: 'anahtarkilit', para: 'altinsandik', cek: 'fisilti', ihale: 'gokgurul', dus: 'tahtacivi', saldiri: 'camkir', yol: 'fener', ceza: 'mahzen', topla: 'paslikapi', pisti: 'cadigul', batti: 'camkir', karistir: 'kazan' }),
   satranc: ['kulup', { tas: 'tahta', topla: 'tahtaal', saldiri: 'sahvur', zil: 'sahvur', elbitti: 'nazikalkis', pas: 'sahdevir' }],
   dama: ['park', { tas: 'damatas', topla: 'tahtaal', pisti: 'damaust', pas: 'pas' }],
   dorttas: ['okul', { elbitti: 'diskdok', tas: 'pas' }],
@@ -53,6 +64,8 @@ const OYUN = {
   tkm: ['okul', { kart: 'avucvur', topla: 'cocukhey', pas: 'cocukoo', zil: 'avucvur' }, [[/kırar/, 'taskir'], [/keser/, 'makas'], [/sarar/, 'kagitsar'], [/yutar/, 'kuyudus']], ['topla']],
 };
 export const MEKANLAR = MEKAN, OYUN_SESLERI = OYUN;
+// Masanın ses anahtarı: tahtası olan oyunda oyun:tahta
+export const sesAnahtari = (oyun, ayar) => { const a = `${oyun}:${ayar && ayar.tahta}`; return OYUN[a] ? a : oyun; };
 export const ortamAdi = (oyun) => (OYUN[oyun] ? MEKAN[OYUN[oyun][0]].ortam : null);
 export function sesBul(ad, oyun, soz) {
   const o = OYUN[oyun]; if (!o) return ad;

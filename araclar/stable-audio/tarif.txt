@@ -146,3 +146,59 @@ celikkasa|the sound of a heavy steel safe door closing
 turnike|the sound of a coin and a metal turnstile clicking
 garalkis|the sound of a small crowd clapping and cheering in a hall
 trenkalk|the sound of an old train starting to move
+devecani|the sound of a dull metal camel bell clanking
+deveadim|the sound of camel footsteps on sand and creaking leather saddle
+akce|the sound of silver coins dropped into a leather pouch
+muhur|the sound of a heavy brass seal thumping on a wooden table
+cadirkur|the sound of hammering a tent peg and flapping canvas
+parsomen|the sound of a parchment scroll being unrolled
+kumtipi|the sound of a sandstorm wind with hissing sand
+suicme|the sound of water poured from a clay jug
+demirkapi|the sound of a heavy iron gate creaking open
+pazaryeri|the sound of a busy bazaar crowd
+pirinctas|the sound of a brass bowl struck once
+kervanhey|the sound of a group of men cheering and clapping
+deveses|the sound of a camel groaning
+testikir|the sound of a clay pot breaking on stone
+dalgiccan|the sound of a heavy brass bell struck once
+yuzus|the sound of a swimming stroke through water
+inciler|the sound of small beads poured into a ceramic dish
+istiridye|the sound of two sea shells clacking together
+suceki|the sound of muffled hammering on steel underwater
+sisetipa|the sound of a cork popping out of a bottle
+girdap|the sound of a gurgling whirlpool of water
+tupnefes|the sound of scuba diver exhaling bubbles underwater
+denizkapak|the sound of a heavy submarine hatch opening
+akinti|the sound of a strong rushing water current
+cakilsu|the sound of two stones knocked together underwater
+yunus|the sound of dolphins clicking and whistling
+balina|the sound of a humpback whale call
+havakabar|the sound of big air bubbles rising underwater
+telsiztik|the sound of a short radio static burst and click
+itki|the sound of a short burst of compressed air
+metalpul|the sound of metal tokens dropped on a steel tray
+kenetle|the sound of a heavy metal latch locking
+vidala|the sound of an electric impact wrench in short bursts
+yazici|the sound of an old teleprinter printing
+goktasi|the sound of rocks hitting a metal hull
+roket|the sound of a rocket engine igniting and roaring
+havakilidi|the sound of a pneumatic door hissing open
+solucan|the sound of a deep whoosh of air through a pipe
+kontrolalkis|the sound of people clapping and cheering in a room
+gucdus|the sound of a large machine motor winding down
+metalcok|the sound of a large metal structure crashing down
+salter|the sound of a big mechanical switch clunk
+baykus|the sound of an owl hooting
+gicirti|the sound of a creaking wooden floor step
+altinsandik|the sound of heavy coins dropped into a wooden chest
+anahtarkilit|the sound of an old key turning in a lock
+tahtacivi|the sound of hammering nails into old boards
+fisilti|the sound of people whispering
+mahzen|the sound of a heavy door slamming with echo
+paslikapi|the sound of a rusty door hinge creaking
+fener|the sound of an iron lantern squeaking
+kazan|the sound of thick liquid bubbling in a cauldron
+cadigul|the sound of old women cackling with laughter
+kurtulu|the sound of a wolf howling
+camkir|the sound of window glass smashing
+gokgurul|the sound of a crack of thunder

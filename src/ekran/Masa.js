@@ -8,6 +8,7 @@ import Kutlama from '../arayuz/kutlama';
 import Bolge, { basilanAl, bolgeOku, sessizMi } from '../arayuz/bolgeler';
 import { oyunBul } from '../oyunlar';
 import { cal, ortam } from '../ses/ses';
+import { sesAnahtari } from '../ses/tema';
 import { okuyucuAcik, olaySoyle, soyle } from '../ses/anlatici';
 import { ayarMetni, Kurallar, Secenekler } from './OyunSayfasi';
 import { MenuDugmesi, UygulamaMenusu } from './Menu';
@@ -46,8 +47,8 @@ function useOlaylar(masa) {
     siraSon.current = benim;
     durumSon.current = masa.durum;
     if (bitti && masa.sonuc) { const s = masa.sonuc.siralama.find((x) => x.k === masa.ben); sesler.push(masa.sonuc.berabere || !s ? 'bitis' : s && s.yer === 1 ? 'kazandin' : 'kaybettin'); }
-    sesler.forEach((a, i) => setTimeout(() => cal(a, 1, masa.oyun, sozler[a]), i * 230));
-    if (siraGeldi && masa.koltuklar.length > 1) { setTimeout(() => cal('sira', 1, masa.oyun), sesler.length * 230); { const k = yeni.length && masa.g.kisa !== undefined ? masa.g.kisa : masa.g.durum; if (!okunan) parca.push(k ? `Sıra sende. ${k}.` : 'Sıra sende.'); } } else if (ilk && masa.g) parca.push(`${masa.g.durum}.`);
+    sesler.forEach((a, i) => setTimeout(() => cal(a, 1, sesAnahtari(masa.oyun, masa.ayar), sozler[a]), i * 230));
+    if (siraGeldi && masa.koltuklar.length > 1) { setTimeout(() => cal('sira', 1, sesAnahtari(masa.oyun, masa.ayar)), sesler.length * 230); { const k = yeni.length && masa.g.kisa !== undefined ? masa.g.kisa : masa.g.durum; if (!okunan) parca.push(k ? `Sıra sende. ${k}.` : 'Sıra sende.'); } } else if (ilk && masa.g) parca.push(`${masa.g.durum}.`);
     if (parca.length) olaySoyle(parca.join(' ').replace(/\.\./g, '.'), basladi || ilk ? 1000 : okunan ? 700 : 300);
   }, [masa]);
 }
@@ -55,7 +56,7 @@ function useOlaylar(masa) {
 export default function Masa({ masa, istek, git, geri, ana, say, hataSoyle, bildir }) {
   const { r } = useTema();
   useOlaylar(masa);
-  const ortamV = useAyar().ortam, oyunId = masa && masa.oyun;
+  const ortamV = useAyar().ortam, oyunId = masa && sesAnahtari(masa.oyun, masa.ayar);
   useEffect(() => { ortam(oyunId); }, [oyunId, ortamV]);
   useEffect(() => () => ortam(null), []);
   if (!masa) return <Sayfa ad="Masa" geri={ana}><Yazi>Şu anda bir masada değilsin.</Yazi><Tas tur="ana" stil={{ marginTop: ARA.l }} e="Oyunlara dön" bas={ana} /></Sayfa>;

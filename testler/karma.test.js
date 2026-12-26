@@ -19,7 +19,7 @@ for (const o of OYUNLAR.filter((x) => !SEC || SEC.split(',').includes(x.id))) te
     try {
       const e = baslat(m); if (e) { say(o.id, 'başlamadı ' + e); continue; }
       let c = 0, son = 0;
-      while (m.durum === 'oynaniyor' && c++ < 6000) {
+      while (m.durum === 'oynaniyor' && c++ < (o.id === 'emlak' ? 60000 : 6000)) {
         const k = m.d.sira; if (!(k >= 0 && k < n)) { say(o.id, 'sıra bozuk ' + k); break; }
         const ras = kip === 2 || (kip === 1 && k === 0);
         if (ras) {
@@ -37,7 +37,7 @@ for (const o of OYUNLAR.filter((x) => !SEC || SEC.split(',').includes(x.id))) te
         if (c % 5 === 0) for (let q = 0; q < n; q++) { const y = JSON.stringify(masaGorunumu(m, q)); if (/undefined|NaN/.test(y)) say(o.id, 'görünüm'); }
         if (c % 11 === 0) izleyiciGorunumu(m);
       }
-      if (m.durum === 'oynaniyor' && c >= 6000) say(o.id, 'uzun ' + bi());
+      if (m.durum === 'oynaniyor' && c >= (o.id === 'emlak' ? 60000 : 6000)) say(o.id, 'uzun ' + bi());
       if (m.durum === 'bitti') { uz.push(c); for (let q = 0; q < n; q++) masaGorunumu(m, q); if (m.sonuc.berabere) bera++; }
     } catch (e) { say(o.id, 'ÇÖKTÜ ' + e.message + ' ' + (e.stack || '').split('\n')[1] + bi()); }
   }

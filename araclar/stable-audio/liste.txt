@@ -168,3 +168,64 @@ turnike|tek|8|Real recording of a coin dropped in a metal toll turnstile and the
 garalkis|uzun|7|Real recording of a small crowd of travellers clapping and cheering happily in a large station hall, no music
 trenkalk|uzun|8|Real recording of an old train leaving a station, brakes release and wheels slowly start clacking, no music
 ortgar|ortam|30|Field recording of a large old train station hall, distant footsteps, soft echoing murmur, rolling suitcases far away, steady ambience, no music
+# --- 15.0 Emlak Turu tahtaları
+devecani|tek|8|Real recording of a person ringing a large old camel bell, dull metal clank, single hits with pauses, no music
+deveadim|uzun|8|Real recording of a camel walking slowly on sand, soft heavy footsteps and leather saddle creaking, no music
+akce|tek|8|Real recording of a person dropping old silver coins into a leather pouch, with pauses, close microphone, no music
+muhur|tek|8|Real recording of a person pressing a heavy brass seal onto parchment on a wooden table, single thumps with pauses, no music
+cadirkur|tek|8|Real recording of a person hammering a wooden tent peg into the ground and pulling tent canvas, with pauses, no music
+parsomen|tek|8|Real recording of a person unrolling a stiff parchment scroll, with pauses, close microphone, no music
+kumtipi|uzun|8|Real recording of a violent desert sandstorm, wind and sand hissing against canvas, no music
+suicme|tek|8|Real recording of a person pouring water from a clay jug into a cup, short pours with pauses, no music
+demirkapi|tek|8|Real recording of a heavy iron city gate creaking open and stopping, with pauses, no music
+pazaryeri|uzun|8|Real recording of a busy old bazaar, vendors and crowd bustle, many overlapping voices, no clear words, no music
+pirinctas|tek|8|Real recording of a person striking a small brass bowl with a wooden stick, single hits with pauses, no music
+kervanhey|uzun|8|Real recording of a group of men cheering and clapping happily outdoors around a campfire, no music
+deveses|tek|8|Real recording of a camel groaning and grunting, with pauses, no music
+testikir|tek|8|Real recording of a clay pot falling and breaking on a stone floor, with pauses, no music
+dalgiccan|tek|8|Real recording of a diver striking a heavy brass diving bell, deep metallic single hits with pauses, no music
+yuzus|tek|8|Real recording of a person swimming, single strokes through water, with pauses, no music
+inciler|tek|8|Real recording of a person pouring a few pearls into a ceramic dish, with pauses, close microphone, no music
+istiridye|tek|8|Real recording of a person snapping a large sea shell shut, single clacks with pauses, close microphone, no music
+suceki|tek|8|Real recording of a person hammering a thick steel plate, muffled hits underwater, with pauses, no music
+sisetipa|tek|8|Real recording of a person pulling a cork out of a glass bottle with a pop, with pauses, close microphone, no music
+girdap|uzun|8|Real recording of water swirling down in a large powerful whirlpool, gurgling, no music
+tupnefes|tek|8|Real recording of a scuba diver breathing out bubbles underwater, single breaths with pauses, no music
+denizkapak|tek|8|Real recording of a submarine hatch wheel turning and the heavy hatch opening, with pauses, no music
+akinti|uzun|8|Real recording of a strong underwater current rushing past, deep water flow, no music
+cakilsu|tek|8|Real recording of a person knocking two stones together underwater, single knocks with pauses, no music
+yunus|uzun|8|Real recording of dolphins clicking and whistling happily underwater, no music
+balina|uzun|8|Real recording of a humpback whale calling slowly in the deep ocean, no music
+havakabar|uzun|8|Real recording of a huge burst of air bubbles rising to the surface underwater, no music
+telsiztik|tek|8|Real recording of a hand held radio push to talk button, short click and static burst, with pauses, no music
+itki|tek|8|Real recording of a compressed air valve releasing short bursts of air, with pauses, no music
+metalpul|tek|8|Real recording of a person dropping small metal tokens onto a steel tray, with pauses, close microphone, no music
+kenetle|tek|8|Real recording of a heavy metal docking latch locking with a clunk, with pauses, no music
+vidala|tek|8|Real recording of a person using an electric impact wrench on a steel bolt, short bursts with pauses, no music
+yazici|tek|8|Real recording of an old teleprinter printing a short line of text on paper, with pauses, no music
+goktasi|uzun|8|Real recording of many small rocks hitting a hollow metal hull like hail, no music
+roket|uzun|8|Real recording of a rocket engine igniting and roaring, heard from a distance, no music
+havakilidi|tek|8|Real recording of a pneumatic airlock door hissing and sliding open, with pauses, no music
+solucan|uzun|8|Real recording of a powerful deep whoosh of air rushing through a huge metal pipe, no music
+kontrolalkis|uzun|8|Real recording of engineers in a mission control room clapping and cheering after a success, no music
+gucdus|uzun|8|Real recording of a large industrial machine shutting down, motor winding down to silence, no music
+metalcok|tek|8|Real recording of a large metal structure collapsing with a crash, with pauses, no music
+salter|tek|8|Real recording of a person throwing a big mechanical electric switch, single clunks with pauses, no music
+baykus|tek|8|Real recording of a tawny owl hooting at night, single hoots with pauses, no music
+gicirti|tek|8|Real recording of a person stepping on an old creaking wooden floor, single slow steps with pauses, no music
+altinsandik|tek|8|Real recording of a person dropping heavy gold coins into a wooden chest, with pauses, close microphone, no music
+anahtarkilit|tek|8|Real recording of a person turning a big old iron key in a rusty lock, single turns with pauses, close microphone, no music
+tahtacivi|tek|8|Real recording of a person nailing old boards over a door, two hits then pause, no music
+fisilti|tek|8|Real recording of several people whispering together, short unintelligible whispers with pauses, no music
+mahzen|tek|8|Real recording of a heavy cellar door slamming shut with a long stone echo, with pauses, no music
+paslikapi|tek|8|Real recording of an old rusty door hinge creaking slowly open, with pauses, no music
+fener|tek|8|Real recording of an old iron lantern swinging and squeaking, with pauses, no music
+kazan|uzun|8|Real recording of a big cauldron of thick liquid boiling and bubbling loudly, no music
+cadigul|uzun|8|Real recording of a group of old women cackling and laughing together, no music
+kurtulu|tek|8|Real recording of a lone wolf howling at night, with pauses, no music
+camkir|tek|8|Real recording of a window glass smashing on a stone floor, with pauses, no music
+gokgurul|tek|8|Real recording of a sharp crack of thunder, with pauses, no music
+ortcol|ortam|30|Field recording of a desert oasis at night, soft wind over sand, distant camel bells, faint campfire, steady ambience, no music
+ortsualti|ortam|30|Field recording of the deep sea heard underwater, low water rumble and occasional small bubbles, steady ambience, no music
+ortistasyon|ortam|30|Field recording of the inside of a space station, constant ventilation fans and faint machine hum, steady ambience, no music
+ortperili|ortam|30|Field recording of an abandoned village at night, soft wind, distant owl, a shutter creaking far away, steady ambience, no music

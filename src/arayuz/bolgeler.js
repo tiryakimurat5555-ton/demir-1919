@@ -126,7 +126,7 @@ function Liste({ b, yap, sor }) {
     </View>
   );
   return b.ogeler.map((o, i) => {
-    const isaret = o.renk !== undefined || o.grup !== undefined ? <View style={{ width: 14, height: 34, borderRadius: 3, backgroundColor: o.renk !== undefined ? PIYON[o.renk] : ROTA_RENK[o.grup], borderWidth: 1, borderColor: r.fildisi }} /> : null;
+    const isaret = o.renk !== undefined || o.grup !== undefined ? <View style={{ width: 14, height: 34, borderRadius: 3, backgroundColor: o.renk !== undefined ? PIYON[o.renk] : (EMLAK[b.tema] ? EMLAK[b.tema].rota : ROTA_RENK)[o.grup], borderWidth: 1, borderColor: r.fildisi }} /> : null;
     return <OdakSatir panel={!o.h} key={`${o.id ?? i}:${o.e}, ${o.deger}`} e={o.e} deger={o.deger} yan={!!o.deger && o.deger.length < 22} simge={isaret} yer={`${b.no || 'l'}${o.id ?? i}`} son={i === b.ogeler.length - 1} pasif={false} bas={o.h ? () => yap(o.h) : o.secenek ? () => sor({ ad: o.soru || o.e, secenek: o.secenek }) : undefined} ses={o.h ? null : 'dugme'} eylemler={yollar(o, yap, sor)} />;
   });
 }
@@ -398,25 +398,34 @@ function Kizma({ b, don }) {
   );
 }
 
-// Emlak Turu'nun yolu: duraklar kıvrılan bir demiryoluna eşit aralıkla dizilir (yol uzunluğuna göre)
-const HAT = (() => {
-  const f = (t) => { const a = t * Math.PI * 2 + Math.PI * 0.75, c = Math.cos(a), s = Math.sin(a), u = (v) => Math.sign(v) * Math.abs(v) ** 0.62, q = 1 - 0.07 * Math.cos(4 * a + Math.PI) ** 2 - 0.05 * Math.sin(6 * a); return [60 + 52 * u(c) * q, 50 + 43 * u(s) * q]; };
+// Emlak Turu'nun tahtaları: her birinin yolu kendi biçiminde kıvrılır, durakları yol boyunca eşit aralıklıdır
+const hat = (us, d1, k1, d2, k2) => {
+  const f = (t) => { const a = t * Math.PI * 2 + Math.PI * 0.75, c = Math.cos(a), s = Math.sin(a), u = (v) => Math.sign(v) * Math.abs(v) ** us, q = 1 - d1 * Math.cos(k1 * a + Math.PI) ** 2 - d2 * Math.sin(k2 * a); return [60 + 52 * u(c) * q, 50 + 43 * u(s) * q]; };
   const n = 1440, L = [0]; let o = f(0); for (let i = 1; i <= n; i++) { const p = f(i / n); L.push(L[i - 1] + Math.hypot(p[0] - o[0], p[1] - o[1])); o = p; }
   let j = 0; const d = Array.from({ length: 36 }, (_, i) => { while (L[j] < (L[n] * i) / 36) j++; return f(j / n); });
   return { d, yol: `M${Array.from({ length: 180 }, (_, i) => f(i / 180).map((x) => x.toFixed(1)).join(' ')).join('L')}Z` };
-})();
-const ROTA_RENK = ['#3FA35B', '#2E8FD0', '#A56B3F', '#E0562F', '#B79A2E', '#12A5A0', '#8B62D6'];
+};
+// rota: yedi rotanın rengi; ray: yolun kesik çizgisi; sus: ortadaki süs [çizim, renk, kalınlık (0 → dolu)]
+const EMLAK = {
+  anadolu: { ...hat(0.62, 0.07, 4, 0.05, 6), rota: ['#3FA35B', '#2E8FD0', '#A56B3F', '#E0562F', '#B79A2E', '#12A5A0', '#8B62D6'], ray: '.7 1.500', tuzak: '#9CC4DC', sus: [] },
+  ipek: { ...hat(0.72, 0.05, 2, 0.045, 5), rota: ['#C9A227', '#7FA65A', '#D0567A', '#D9812E', '#2E8FB8', '#8C6BB8', '#B83B32'], ray: '2.500 2', tuzak: '#D9B679', sus: [['M22 72q14-14 28-3t26-2 24 4v5H22Z', '#8A6231', 0], ['M30 77q18-9 34-2t34 0v3H30Z', '#A97B3F', 0]] },
+  deniz: { ...hat(0.8, 0.04, 3, 0.06, 4), rota: ['#E8C46A', '#FF7E6B', '#4FA86A', '#A9795B', '#8F86C9', '#38BFD6', '#4A7BE0'], ray: '.1 2.600', tuzak: '#3E7D57', sus: [['M28 70q5-4 10 0t10 0 10 0 10 0 10 0 10 0', '#4FA9C9', 1.4], ['M34 76q5-4 10 0t10 0 10 0 10 0 10 0', '#4FA9C9', 1.4], ['M40 28a2 2 0 1 0 .1 0M46 23a1.300 1.300 0 1 0 .1 0M80 27a2.400 2.400 0 1 0 .1 0', '#9ADDEE', 0.8]] },
+  uzay: { ...hat(0.95, 0.03, 2, 0.035, 3), rota: ['#B9BEC9', '#E0613C', '#A98A66', '#E3B04B', '#D98AC8', '#6FC7E8', '#8F7BF0'], ray: '.3 3', tuzak: '#6B5F57', sus: [['M36 30v4M34 32h4M84 27v4M82 29h4M30 62v3M28.500 63.500h3M90 66v4M88 68h4M52 78v3M50.500 79.500h3', '#FFE9A8', 0.8], ['M68 71a6 6 0 1 0 12 0a6 6 0 1 0-12 0M62 74q12 5 24-6', '#D98AC8', 1.2]] },
+  perili: { ...hat(0.6, 0.09, 3, 0.05, 7), rota: ['#8C9A5B', '#E8862E', '#4F9465', '#4D86B0', '#C04A5E', '#9A6FC9', '#C9B26A'], ray: '1.200 1.200', tuzak: '#4B3A4F', sus: [['M86 24a7 7 0 1 0 5 11a8 8 0 0 1-5-11Z', '#F3E3A0', 0], ['M30 78V66l4-5 4 5v5h5V60l5-7 5 7v11h4v-6l4-5 4 5v13Z', '#1C0F1F', 0], ['M40 28q3-4 5 0q2-4 5 0M52 22q3-4 5 0q2-4 5 0', '#1C0F1F', 1.6]] },
+};
+const ROTA_RENK = EMLAK.anadolu.rota;
 function Emlak({ b, don }) {
   const { r } = useTema();
   const { width } = useWindowDimensions();
-  const en = Math.min(width - ARA.l * 2, 380), OY = [r.safran, '#5FE0CF', '#FF9285', '#CBB0FF', '#B4E27C', '#FFFFFF'];
-  const ZEM = { ulasim: '#54606E', isletme: '#54606E', kart: '#7A3A74', gise: '#7A2E2E', bas: r.ciniKoyu, firtina: '#9CC4DC', gecit: '#9CC4DC', cay: '#7A3F1D', bos: r.kenar };
+  const en = Math.min(width - ARA.l * 2, 380), OY = [r.safran, '#5FE0CF', '#FF9285', '#CBB0FF', '#B4E27C', '#FFFFFF'], E = EMLAK[b.tema] || EMLAK.anadolu;
+  const ZEM = { ulasim: '#54606E', isletme: '#54606E', kart: '#7A3A74', gise: '#7A2E2E', bas: r.ciniKoyu, firtina: E.tuzak, gecit: E.tuzak, cay: '#7A3F1D', bos: r.kenar, ozel: r.safran };
   return (
     <View {...GIZLI} style={{ alignItems: 'center' }}>
       <Svg width={en} height={en / 1.2} viewBox="0 0 120 100">
-        <Path d={HAT.yol} fill="none" stroke={r.kenar} strokeWidth="3.400" /><Path d={HAT.yol} fill="none" stroke={r.fildisi} strokeWidth="2.200" strokeDasharray=".7 1.500" opacity=".7" />
-        {b.kareler.map((k, i) => { const [x, y] = HAT.d[i]; return <G key={i} opacity={k.ip ? 0.5 : 1}><Circle cx={x} cy={y} r="3.700" fill={k.tur === 'sehir' ? ROTA_RENK[k.g] : ZEM[k.tur]} stroke={k.s >= 0 ? OY[k.s] : r.zemin} strokeWidth={k.s >= 0 ? 1.3 : 0.6} />{Array.from({ length: k.ev || 0 }, (_, e) => <Path key={e} d={`M${x - 2.4 + (e % 2) * 2.6} ${y - 0.2 + Math.floor(e / 2) * 2.5}v-1.300l1.100-1 1.100 1v1.300Z`} fill="#fff" />)}</G>; })}
-        {b.yerler.map((i, k) => { if (i < 0) return null; const [x, y] = HAT.d[i], ic = [60 - x, 50 - y], u = Math.hypot(...ic), ayni = b.yerler.slice(0, k).filter((q) => q === i).length, m = 6.4 + ayni * 3.6; return <Circle key={k} cx={x + (ic[0] / u) * m} cy={y + (ic[1] / u) * m} r={k === b.ben ? 2.5 : 1.9} fill={OY[k]} stroke="#000" strokeWidth=".6" />; })}
+        {E.sus.map(([d, c, k], i) => <Path key={`s${i}`} d={d} fill={k ? 'none' : c} stroke={k ? c : 'none'} strokeWidth={k || 0} strokeLinecap="round" opacity=".75" />)}
+        <Path d={E.yol} fill="none" stroke={r.kenar} strokeWidth="3.400" /><Path d={E.yol} fill="none" stroke={r.fildisi} strokeWidth="2.200" strokeDasharray={E.ray} strokeLinecap={b.tema === 'deniz' || b.tema === 'uzay' ? 'round' : 'butt'} opacity=".7" />
+        {b.kareler.map((k, i) => { const [x, y] = E.d[i]; return <G key={i} opacity={k.ip ? 0.5 : 1}><Circle cx={x} cy={y} r="3.700" fill={k.tur === 'sehir' ? E.rota[k.g] : ZEM[k.tur]} stroke={k.s >= 0 ? OY[k.s] : r.zemin} strokeWidth={k.s >= 0 ? 1.3 : 0.6} />{Array.from({ length: k.ev || 0 }, (_, e) => <Path key={e} d={`M${x - 2.4 + (e % 2) * 2.6} ${y - 0.2 + Math.floor(e / 2) * 2.5}v-1.300l1.100-1 1.100 1v1.300Z`} fill="#fff" />)}</G>; })}
+        {b.yerler.map((i, k) => { if (i < 0) return null; const [x, y] = E.d[i], ic = [60 - x, 50 - y], u = Math.hypot(...ic), ayni = b.yerler.slice(0, k).filter((q) => q === i).length, m = 6.4 + ayni * 3.6; return <Circle key={k} cx={x + (ic[0] / u) * m} cy={y + (ic[1] / u) * m} r={k === b.ben ? 2.5 : 1.9} fill={OY[k]} stroke="#000" strokeWidth=".6" />; })}
       </Svg>
       <View style={{ position: 'absolute', top: 0, bottom: 0, justifyContent: 'center', alignItems: 'center', gap: 8 }}>{b.zar.length ? <View style={{ flexDirection: 'row', gap: 10 }}>{b.zar.map((d, i) => <Zar key={i} d={d} en={42} don={don} />)}</View> : null}<Yazi agirlik="kalin" allowFontScaling={false}>{b.yazi}</Yazi></View>
     </View>
