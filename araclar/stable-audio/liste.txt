@@ -1,33 +1,43 @@
 # ad|sınıf|sn|tarif
-kart|kisa|1|Single playing card slapped down onto a felt table, close-up foley recording, dry
-cek|kisa|1|Drawing one playing card from a deck, quick paper slide, close-up foley recording, dry
-karistir|nesne|2|Shuffling a deck of playing cards, riffle shuffle and bridge, close-up foley recording
-dagit|nesne|1.5|Dealing several playing cards quickly onto a table one after another, close-up foley recording
-topla|nesne|1|Sweeping a small pile of playing cards together across a table, paper slide, foley recording
-tas|kisa|1|Single plastic domino tile placed firmly on a wooden table, short click clack, close-up foley, dry
-tascek|kisa|1|Picking up one mahjong tile from a pile of tiles, light plastic click, close-up foley, dry
-taskaristir|nesne|2.5|Shuffling mahjong tiles on a wooden table, many tiles clattering, close-up foley recording
-zar|nesne|1.5|Two dice thrown and rolling on a wooden board, close-up foley recording, dry
-pul|kisa|1|Single wooden backgammon checker placed down on a wooden backgammon board, sharp clack, close-up foley, dry
-dus|kisa|1.5|Plastic disc dropped into a slotted game grid, sliding down and landing with a clack, foley
-tahta|kisa|1|Wooden chess piece placed on a wooden chessboard, soft solid knock, close-up foley, dry
-tahtaal|kisa|1|Wooden chess piece knocks another piece off, two quick wooden knocks, close-up foley, dry
-kuyu|kisa|1|One small glass marble dropped into a wooden bowl, close-up foley, dry
-kuyutopla|nesne|1.5|Handful of small glass marbles poured into a wooden bowl, close-up foley recording
-saldiri|nesne|1.2|Fast whoosh followed by a heavy punchy impact, game sound effect
-ceza|nesne|1.2|Low muted thud with a short descending tone, failure, game sound effect
-iska|nesne|1.2|Quick airy whoosh passing by, miss, sound effect
-su|nesne|1.5|Heavy object splashes into water, single splash, foley recording
-isabet|nesne|1.8|Cannon shell explosion hitting a ship, deep boom with debris, sound effect
-batti|buyuk|3|Explosion then a ship sinking underwater with bubbles gurgling and creaking metal, sound effect
-patlama|buyuk|2.5|Big cartoon bomb explosion, deep boom with debris, game sound effect
-yol|nesne|1.8|Car accelerating and driving past on a road, engine whoosh, sound effect
-fren|nesne|1.5|Car tires screeching to a stop, short brake skid, sound effect
-dugme|ui|1|Soft wooden button click, very short tap, user interface sound, dry
-secildi|ui|1|Small bright wooden tick, very short light tap, user interface sound, dry
-birakildi|ui|1|Small dull wooden tock, very short soft tap, user interface sound, dry
-zil|nesne|2|Single small hotel desk bell ding, clear bright ring, close-up recording
-nota|ozel|2|Single celesta note, D5, warm bell-like tone, clean studio recording, no reverb
-notb|ozel|2|Single kalimba note, D5, warm plucked metal tine, clean studio recording, dry
-notc|ozel|2|Single vibraphone note, D5, soft mallet, clean studio recording, dry
-alkis|buyuk|3.5|Small group of friends clapping and cheering happily in a cozy room, short applause
+kart|tek|8|Field recording of a person playing cards at a wooden table, placing single playing cards down one at a time with pauses, natural room, close microphone
+cek|tek|8|Field recording of a person drawing single playing cards from a deck one at a time with pauses, paper sliding on paper, close microphone, quiet room
+karistir|uzun|6|Real recording of a person riffle shuffling a deck of playing cards and squaring the deck on a wooden table, close microphone, quiet room
+dagit|uzun|6|Real recording of a dealer quickly dealing playing cards onto a wooden table, close microphone, quiet room
+topla|tek|8|Real recording of hands gathering scattered playing cards on a wooden table into a pile, with pauses, close microphone, quiet room
+tas|tek|8|Real recording of a person placing thick plastic Okey rummy tiles onto a wooden table one at a time with pauses, solid clack, close microphone, quiet room
+tascek|tek|8|Real recording of a hand picking up single mahjong tiles from a pile, tiles lightly clinking, with pauses, close microphone, quiet room
+taskaristir|uzun|7|Real recording of hands washing and mixing many mahjong tiles on a wooden table, clattering tiles, close microphone, quiet room
+zar|tek|9|Real recording of two dice thrown onto a wooden backgammon board, bouncing and rolling to a stop, several throws with pauses, close microphone, quiet room
+pul|tek|8|Real recording of a person playing backgammon, slapping wooden checkers onto a wooden board one at a time with pauses, close microphone, quiet room
+dus|tek|8|Real recording of a Connect Four game, plastic discs dropped one at a time into the plastic grid, sliding down and clacking, with pauses, close microphone
+tahta|tek|8|Real recording of a chess game, felted wooden chess pieces placed on a wooden chessboard one at a time with pauses, close microphone, quiet room
+tahtaal|tek|8|Real recording of a chess game, a wooden piece captures another, pieces knocking together and set down on the board, with pauses, close microphone
+kuyu|tek|8|Real recording of a person playing mancala, dropping glass pebbles one at a time into wooden board pits, with pauses, close microphone, quiet room
+kuyutopla|tek|8|Real recording of a hand scooping glass pebbles out of a wooden bowl and dropping them into another, with pauses, close microphone
+saldiri|tek|8|Real recording of a person slamming a playing card down hard on a wooden table with the palm, loud slap, with pauses, close microphone
+ceza|tek|8|Real recording of a fist thumping once on a wooden table, tea glasses rattling on the table, with pauses, close microphone
+iska|tek|8|Real recording of a stick swung fast through the air, soft swoosh, with pauses, close microphone, quiet
+su|tek|9|Field recording of a big rock thrown into a deep lake, heavy splash and water falling back, with pauses, outdoors
+isabet|tek|8|Field recording of a distant naval cannon firing and shell exploding, deep boom with natural echo, with pauses
+batti|uzun|8|Realistic sound of a ship exploding and sinking, metal hull groaning, water rushing in and bubbles, cinematic recording
+patlama|tek|8|Field recording of a real explosion outdoors, powerful blast, debris falling, natural echo
+yol|tek|9|Field recording of an old petrol car accelerating away on a road, engine revving, passing by, outdoors
+fren|tek|8|Field recording of car tires skidding on asphalt to a sudden stop, outdoors
+parmak|tek|8|Real recording of a fingertip tapping lightly on a wooden table, single taps with pauses, very close microphone, quiet room
+tirnak|tek|8|Real recording of a fingernail tapping lightly on a ceramic cup, single taps with pauses, very close microphone, quiet room
+vur|tek|8|Real recording of knuckles knocking twice on a wooden table, with long pauses, close microphone, quiet room
+bardak|tek|9|Real recording of a small metal teaspoon tapping a thin glass tea cup, clear ringing ting, with long pauses, close microphone, quiet room
+resepsiyon|tek|9|Real recording of a brass hotel reception bell pressed, clear ding ringing out, with long pauses, close microphone, quiet room
+sandalye|tek|9|Real recording of a wooden chair pulled out on a wooden floor and a person sitting down, with pauses, close microphone, quiet room
+kapikapan|tek|9|Real recording of a wooden door closing gently with a latch click, with pauses, indoors, close microphone
+kapizil|uzun|6|Real recording of a small shop door opening with a hanging brass bell jingling, indoors, close microphone
+parmaksik|tek|8|Real recording of a person snapping fingers, with pauses, close microphone, quiet room
+kagit|tek|8|Real recording of a pen clicking and a short paper note sliding across a wooden table, with pauses, close microphone
+para|tek|8|Real recording of a few metal coins dropped onto a wooden table, with pauses, close microphone, quiet room
+alkis|uzun|7|Real recording of a small group of friends clapping, cheering and laughing around a table in a living room
+ooo|uzun|6|Real recording of a small group of friends in a living room reacting with a disappointed awww
+sevinc|tek|7|Real recording of one friend group shouting a short happy hey and clapping twice around a table, living room
+kadeh|tek|9|Real recording of a crystal wine glass tapped gently once with a wooden stick, warm clear tone ringing out, with long pauses, close microphone, quiet room
+kapiac|tek|8|Real recording of a wooden door handle turning and the door opening, with pauses, indoors, close microphone, quiet
+zilcik|tek|8|Real recording of a tiny brass hand bell shaken lightly once, short soft jingle, with long pauses, close microphone, quiet room
+cam|tek|8|Real recording of two thick tea glasses clinking together once in a toast, with long pauses, close microphone, quiet room

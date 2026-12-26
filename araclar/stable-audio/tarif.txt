@@ -1,0 +1,42 @@
+kart|a playing card placed on a wooden table
+cek|a playing card sliding off a deck of cards
+karistir|shuffling a deck of playing cards
+dagit|dealing playing cards onto a table
+topla|gathering playing cards on a table
+tas|a plastic tile clacking down on a wooden table
+tascek|picking up a mahjong tile, light clink
+taskaristir|mixing mahjong tiles on a table
+zar|dice rolling on a wooden board
+pul|a wooden checker slapped on a backgammon board
+dus|a plastic disc dropping into a plastic grid
+tahta|a wooden chess piece placed on a chessboard
+tahtaal|wooden chess pieces knocking together
+kuyu|a glass pebble dropped into a wooden bowl
+kuyutopla|a handful of glass pebbles dropped into a wooden bowl
+saldiri|a hand slamming on a wooden table
+ceza|a fist thumping a table and glasses rattling
+iska|a swoosh of a stick through the air
+su|a big rock splashing into water
+isabet|a cannon explosion
+batti|a ship sinking with water and metal groaning
+patlama|a powerful explosion with debris
+yol|a car driving past
+fren|car tires skidding to a stop
+parmak|a fingertip tapping on a wooden table
+tirnak|a fingernail tapping on a ceramic cup
+vur|knuckles knocking on a wooden table
+bardak|a teaspoon clinking on a glass
+resepsiyon|a brass reception bell ringing
+sandalye|a wooden chair moved on a wooden floor
+kapikapan|a wooden door closing
+kapizil|a shop door opening with a bell jingling
+parmaksik|a finger snap
+kagit|paper sliding on a table
+para|metal coins dropped on a table
+alkis|a small group of people clapping and cheering
+ooo|a small group of people saying aww in disappointment
+sevinc|friends shouting hey and clapping happily
+kadeh|a crystal glass ringing softly
+kapiac|a wooden door opening
+zilcik|a tiny hand bell jingling
+cam|two glasses clinking in a toast

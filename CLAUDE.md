@@ -94,13 +94,15 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - 11.4 (24 Aralık, Murat yazısız ekran kaydı gönderdi: 11.3'te iPhone + VoiceOver ile hesap oluşturma ve sekmeler). Klavyeyi kapat çalışıyor, Sonraki kutu kayıtta hiç denenmedi. Kanıtlı hata: iPhone'un "Güçlü Parola ile Doldur"u
   klavyeyi kapatınca odak "Hesap oluştur" başlığına sıçrıyordu; artık kutuda kalır. Büyük yazıda iki düğmenin boyu farklıydı, kutu adı durum çubuğunun altında kesiliyordu; düzeldi.
 - 11.5 (24 Aralık, Murat: "Arkadaşlar alt sekmeleri grup halinde, onlar da soldan sağa sıralı olmalı"): alt sekmeler hep tek sırada.
-- 12.0 (25 Aralık, Murat: "Galaktikte ve prism oyunumuzda yaptığımız gibi bu oyunun da ses efektlerini stable audio dan üret oyuna ekle"): bütün efektler Stable Audio 3 (medium, kredisiz, bu ortamda; ses başına 6 sn).
-  araclar/stable-audio: liste.txt (tarifler), toplu.py (üretim), puan.py (ölçü), secilen.txt, yerlestir.py (assets/ses + src/ses/liste.js yazar), ham/ (seçilen ham sesler). Tek ses değişecekse yeni aday üret, ham'a koy, secilen.txt satırını değiştir, yerlestir.py ham.
-  Kurulum: github Stability-AI/stable-audio-3 optimized/tflite, uv venv python 3.13. Melodiler tek kalimba + vibrafon notasından dizilir. kart_2, kart_3 = aynı sesin çeşitleri. Oyuna göre ses: ses.js OYUNA (sunucunun gönderdiği ad değişmez).
-  Eski kodla üretilmiş sesler 9c1015d'de. Ticari kullanım için Murat'ın https://stability.ai/community-license kaydı gerekir (Prism için de aynı kayıt).
+- 12.0 (25 Aralık, Murat: "Galaktikte ve prism oyunumuzda yaptığımız gibi bu oyunun da ses efektlerini stable audio dan üret oyuna ekle"), 12.4 (26 Aralık, Murat: "Stable audio dan gerçekçi seslerle tekrardan yenile"): bütün efektler Stable Audio 3 (medium, kredisiz, bu ortamda).
+  12.0'daki 1 saniyelik tek vuruş istekleri yapay çıktı. 12.4'ün yolu: 6-9 saniyelik "Real recording of a person…, with pauses" kaydı ürettir (18 sn sürer), içinden tek vuruşları kes. Çalgı ezgileri de kalktı, geri ekleme.
+  araclar/stable-audio: liste.txt (tarifler), toplu.py (üretim), kes.py (vuruşları keser, ölçer; tarif.txt), secilen.txt, yerlestir.py (assets/ses + src/ses/liste.js), ham/ (seçilen kesitler). Tek ses değişecekse yeni kesiti ham'a koy, secilen.txt satırını değiştir, `yerlestir.py ham`.
+  Kurulum: github Stability-AI/stable-audio-3 optimized/tflite, uv venv python 3.13. kart_2, kart_3 = aynı sesin çeşitleri. Oyuna göre ses: ses.js OYUNA (sunucunun gönderdiği ad değişmez). 12.0 sesleri d175d13'te.
+  Ticari kullanım için Murat'ın https://stability.ai/community-license kaydı gerekir (Prism için de aynı kayıt).
 - 12.1 (25 Aralık, Murat: "elimdeki karta dokunuyorum ama halen attığım kartın ismini okuyor"): öğeler sıra numarasıyla tutulduğu için kart gidince aynı öğenin adı değişiyordu, VoiceOver eskisini okuyordu. Anahtarlar artık ada bağlı (TASARIM-DILI "Anlatım").
   Sınama: aynı DOM düğümünün aria-label'ı oyun boyunca değişmemeli (Seçili, Gidilebilir, Oynanmaz hariç); window.__odak taşınan odakları verir. Durum satırı bilerek aynı öğe kalır (yenilenirse her hamlede baştan okunur); Murat onda da eski söz duyarsa bakılacak.
 - 12.2 / 12.3 (25 Aralık, Murat: "Sıra sende satırının rotorunda ipucu seçeneği var bunu kaldıralım", "Menüden de kaldır"): İpucu arayüzden tümüyle kalktı, geri ekleme. Sunucudaki `ipucu` isteği eski sürümler için duruyor.
+- 12.4: yukarıda, 12.0 ile birlikte.
 
 ## Sunucu
 - Galaktik'in Cloudflare hesabında ayrı Worker `masabasi`, ayrı Durable Object. Adresler src/sunucu/ayar.js (önce alan adı, sonra workers.dev yedeği); Murat yeni alan adı alınca başa eklenir.

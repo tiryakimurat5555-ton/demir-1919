@@ -84,8 +84,8 @@ Yalnız bir şeyin değiştiğini göstermek için: taş basılınca iner, yere 
 (zar 450). Telefonda hareketi azalt açıksa hiçbiri oynatılmaz.
 
 ## Ses
-Sesler masadaki nesnelerin sesidir: kâğıt hışırtısı, taş vuruşu, zarın tahtada sekmesi. Melodili sesler hep re majör beşli dizide ve aynı tınıdadır.
-Aynı olay her oyunda aynı sesi çıkarır: sıra sende (la, re), ceza, özel başarı, el bitti, oyun bitti. Taşın ve toplamanın sesi oyunun malzemesine uyar: satrançta tahta, mangalada bilye, okeyde plastik taş. Sık duyulan seslerin üç çeşidi vardır. Seslerin listesi araclar/stable-audio/liste.txt içinde.
+Bütün sesler gerçek kayıt gibidir: kâğıt, taş, zar, tahta, cam, zil, kapı, insan. Çalgı ezgisi, bip ve yapay efekt kullanılmaz.
+Aynı olay her oyunda aynı sesi çıkarır: sıra sende iki kez çınlayan kadeh, pas masaya iki tık, teklif tokuşan bardak, ihale madeni para, tek kart parmak şıklatma, el bitti otel zili, kazanınca alkış, kaybedince "ooo", gelen kapı açar, giden kapı kapatır, mesaj küçük çıngırak, hata masaya tek tık. Taşın ve toplamanın sesi oyunun malzemesine uyar: satrançta tahta, mangalada cam taş, okeyde plastik taş. Sık duyulan seslerin iki ile dört çeşidi vardır. Seslerin listesi araclar/stable-audio/liste.txt içinde.
 
 ## Anlatım (ekran okuyucu)
 - Olaylar kısa cümleyle söylenir; oyuncunun kendisi için "attın", başkası için "Defne attı".

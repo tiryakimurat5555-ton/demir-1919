@@ -13,7 +13,7 @@ def lufs(y):  # BS.1770 K ağırlığı, kapılı, 100 ms blok
 def zarf(y): return np.sqrt(np.convolve(y ** 2, np.ones(221) / 221, 'same'))
 def bastan(y, esik=.06):  # sesten önceki boşluğu at
     e = zarf(y); return y[max(0, np.where(e > esik * e.max())[0][0] - int(.004 * SR)):]
-def tizkis(y):  # enerji 5 kHz üstünde yoğunsa kademeli kıs
+def tizkis(y):  # yalnız kulağı tırmalayacak kadar tiz olanı en çok 6 dB yumuşatır, doğal parlaklık kalır
     S = np.abs(np.fft.rfft(y)) ** 2; fr = np.fft.rfftfreq(len(y), 1 / SR); t = S[fr > 5000].sum() / S.sum()
-    if t > .15: y = y - sosfilt(butter(1, 5000, 'hp', fs=SR, output='sos'), y) * (1 - 10 ** (-min(12, 4 + 12 * t) / 20))
+    if t > .5: y = y - sosfilt(butter(1, 6000, 'hp', fs=SR, output='sos'), y) * (1 - 10 ** (-(t - .4) * 10 / 20))
     return y

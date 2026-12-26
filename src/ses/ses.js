@@ -9,7 +9,7 @@ import { ayarOku } from '../arayuz/ayarlar';
 const TAHTA = { tas: 'tahta', topla: 'tahtaal' };
 const OYUNA = {
   satranc: TAHTA, dama: TAHTA, mangala: { tas: 'kuyu', topla: 'kuyutopla', taskaristir: 'kuyutopla' }, tavla: { topla: 'pul' }, amiral: { iska: 'su' },
-  barut: { batti: 'patlama' }, binkm: { ceza: 'fren' }, bilgi: { topla: 'ihale' }, tkm: { topla: 'ihale' }, kelime: { topla: 'ihale' },
+  barut: { batti: 'patlama' }, binkm: { ceza: 'fren' }, bilgi: { topla: 'zil' }, tkm: { topla: 'zil' }, kelime: { topla: 'zil' },
 };
 const TITRE = { sira: 'orta', pisti: 'basari', kazandin: 'basari', kaybettin: 'uyari', ceza: 'uyari', hata: 'uyari', secildi: 'hafif', birakildi: 'hafif', saldiri: 'orta', isabet: 'orta', batti: 'uyari' };
 const oynatici = {};
