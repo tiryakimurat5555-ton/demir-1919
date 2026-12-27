@@ -3088,3 +3088,593 @@ Motorun kilitlendi, hızın 2 azaldı	Dein Motor blockiert, du fährst 2 Meilen 
 kalkansız yakalandı	wurde ohne Schild erwischt
 Hurda Patlaması	Schrottexplosion
 bir kartını kaptırdı	hat eine Karte verloren
+{0} kartını kaptırdın	Dir wurde die Karte {0} abgenommen
+Attıkların: {0}.	Du hast abgelegt: {0}.
+yanına çekildi	wurde an deine Seite gezogen
+Kaptanın yanına çekildin	Du wurdest zum Kapitän gezogen
+Kaptan Emri	Befehl des Kapitäns
+Çarktan {0} geldi.	Aus dem Rad kam {0}.
+Herkes iki kartını yanındakine verdi.	Alle haben zwei Karten an den Nachbarn gegeben.
+Bahis zarları: {0} {1}, {2} {3}.	Wettwürfel: {0} {1}, {2} {3}.
+3 mil geri düştü	ist 3 Meilen zurückgefallen
+Polis Kıskacı	Polizeizange
+kornadan ürktü, 2 mil geri düştü	hat sich vor der Hupe erschreckt und ist 2 Meilen zurückgefallen
+desteden {0} oynadı	hat vom Stapel gespielt: {0}
+Son Viraj	Letzte Kurve
+Sürücünü seç, vitesini ayarla, kartlarınla rakiplerini durdur. Bitişe ilk varan kazanır.	Wähle deinen Fahrer, stell den Gang ein, bremse Gegner mit deinen Karten. Wer zuerst im Ziel ist, gewinnt.
+Her oyuncu bir sürücü sınıfı ve gizli bir görev seçer. Yarış 0. milden bitişe kadardır; pist beş ortama bölünür: Şehir İçi, Otoyol, Buzlu Dağ, Çamurlu Orman, Çöl.	Jeder wählt eine Fahrerklasse und einen Geheimauftrag. Das Rennen geht von Meile 0 bis zum Ziel; die Strecke hat fünf Gelände: Stadt, Autobahn, Eisberg, Schlammwald und Wüste.
+Sıran gelince önce ortam olayı çıkabilir. Sonra en çok iki kart oynar ve vites seçersin. Güvenli Sürüş hızın kadar, yani 5 mil götürür ve bir kart fazla çektirir. Tam Gaz'da zar atılır: 3 ve üstünde 9 mil, altında 3 mil gidersin.	Wenn du dran bist, kann zuerst ein Geländeereignis kommen. Dann spielst du höchstens zwei Karten und wählst den Gang. Sichere Fahrt bringt dein Tempo, also 5 Meilen, und eine zusätzliche Karte. Bei Vollgas wird gewürfelt: ab 3 fährst du 9 Meilen, darunter 3.
+Her tur sonunda bir kart çekersin. Elinde altıdan çok kart kalırsa fazlasını atarsın.	Am Ende jeder Runde ziehst du eine Karte. Hast du mehr als sechs auf der Hand, legst du die übrigen ab.
+Durmuş araç o tur gitmez, yavaşlamış araç yarım gider, ters dönmüş araç geri gider. Durmaktan kurtulan araç bir tur yeniden durdurulamaz.	Ein stehendes Auto fährt in dieser Runde nicht, ein langsames halb so weit, ein verkehrt fahrendes rückwärts. Wer gerade stand, kann eine Runde lang nicht wieder gestoppt werden.
+Saldırı gelince önce ayna, sonra kalkan, sonra arkadaşının siperi bakılır. Ayna saldırıyı saldırana çevirir, kalkan bir saldırıyı durdurur.	Bei einem Angriff wirkt zuerst der Spiegel, dann der Schild, dann die Deckung deines Teams. Der Spiegel wirft den Angriff zurück, der Schild wehrt einen ab.
+Turunun sonunda bir rakiple aranda en çok 2 mil varsa yakınlık olayı çıkabilir: omuz atma, rüzgâr tüneli, tampon çarpışması, kart takası, kıvılcım, gölgeleme.	Ist am Ende deines Zuges ein Gegner höchstens 2 Meilen entfernt, kann es ein Näheereignis geben: Rempler, Windschatten, Stoßstangenkontakt, Kartentausch, Funken oder Beschatten.
+Pistin yüzde otuz beşinde ikinci, yüzde yetmiş beşinde üçüncü seviyeye çıkarsın; sınıfının yeteneği güçlenir. Geri düşsen de seviyen kalır.	Bei fünfunddreißig Prozent der Strecke erreichst du Stufe zwei, bei fünfundsiebzig Stufe drei; deine Klassenfähigkeit wird stärker. Die Stufe bleibt, auch wenn du zurückfällst.
+Aracında bir motor bir lastik yuvası vardır. Parça bulunca boş yuvaya takılır, yuva doluysa değiştirir ya da hurdaya verip 3 mil alırsın.	Dein Auto hat einen Platz für ein Motorteil und einen für Reifen. Gefundene Teile kommen auf den freien Platz; ist er besetzt, tauschst du oder verschrottest das Teil für 3 Meilen.
+Hava maçın başında belirlenir. Sağanak yağışta yavaşlayan daha az gider ve Tam Gaz 4 ve üstünde tutar. Gece sisinde rakiplerin kart sayısı gizlenir, yakınlık olayı sıklaşır.	Das Wetter wird zu Beginn festgelegt. Bei Starkregen kommen Langsame noch weniger weit, und Vollgas klappt erst ab 4. Im Nachtnebel bleibt die Kartenzahl der Gegner verborgen, und Näheereignisse werden häufiger.
+Biri bitişi geçince tur son oyuncuya kadar tamamlanır. Birden çok geçen varsa bitişi en çok aşan kazanır. Takımlı oyunda takımın bütün araçları geçmelidir; bitiren oyuncu her tur bir destek ya da savunma kartı oynar.	Fährt jemand durchs Ziel, wird die Runde noch beendet. Sind es mehrere, gewinnt, wer am weitesten darüber hinaus ist. Im Team müssen alle Autos ins Ziel; wer schon da ist, spielt jede Runde eine Unterstützungs- oder Verteidigungskarte.
+Sınıf: {0}	Klasse: {0}
+{0}. seviye: {1}.	Stufe {0}: {1}.
+Takımlı konvoy	Konvoi im Team
+Dört ya da altı kişiyle. Birer atlayarak oturanlar aynı takımdadır. Takım arkadaşına saldırılmaz.	Für vier oder sechs Personen. Jeder Zweite gehört zum selben Team. Das eigene Team wird nicht angegriffen.
+Etaplı maç	Etappenrennen
+Üç ya da beş yarış, ya da puan hedefi. Kalabalık masada birinci 3, ikinci 1 puan alır; iki kişide ve takımda kazanan 1 puan.	Drei oder fünf Rennen oder ein Punkteziel. Bei mehreren Spielern bekommt der Erste 3, der Zweite 1 Punkt; zu zweit und im Team bekommt der Sieger 1 Punkt.
+Kombolar	Kombos
+Bazı kartlar uygun anda güçlenir: hızlanmışken Nitro 10 mil, kalkanlıyken Şok Dalgası 5 mil menzil, yavaşlamış rakibe Ters Şerit 2 mil geri iter.	Manche Karten werden im richtigen Moment stärker: Nitro bei Beschleunigung 10 Meilen, Schockwelle mit Schild 5 Meilen Reichweite, Falsche Spur wirft Langsame 2 Meilen zurück.
+Pist	Strecke
+60 mil, hızlı	60 Meilen, schnell
+Her etapta yeni sınıf	In jeder Etappe eine neue Klasse
+Hava	Wetter
+Rastgele	Zufällig
+Sağanak	Starkregen
+Gece sisi	Nachtnebel
+Ortam olayları	Geländeereignisse
+Gizli görevler	Geheimaufträge
+Araç parçaları	Autoteile
+Yakınlık olayları	Näheereignisse
+Saldırı kartları	Angriffskarten
+Efsanevi kartlar	Legendäre Karten
+Sınıf kartları	Klassenkarten
+yeniden	noch einmal
+Gizli görevin {0}: {1}.	Dein Geheimauftrag {0}: {1}.
+yeniden attı, {0} geldi	hat neu gewürfelt: {0}
+Yeniden attın, {0} geldi	Du hast neu gewürfelt: {0}
+parçayı hurdaya verdi	hat das Teil verschrottet
+bir kartını verdi	hat eine Karte abgegeben
+ağacı {0} oyuncusunun önüne devirdi	hat den Baum umgeworfen, direkt vor {0:a}
+durdu, bu turu bekleyerek geçti	hat gestanden und diese Runde gewartet
+{0} kalkan	{0} Schilde
+ayna	Spiegel
+duruyor	steht
+{0} tur yavaş	{0} Runden langsam
+{0} tur hızlı	{0} Runden schnell
+ortam koruması	Geländeschutz
+tampon güvencesi	Stoßstangenversicherung
+vinç hazır	Kran bereit
+gizli kalkan	geheimer Schild
+sis içinde	im Nebel
+güvende	sicher
+altında tuzak	Falle unter dem Auto
+saldıramaz	kann nicht angreifen
+Tam Gaz kilitli	Vollgas gesperrt
+hız kartı kilitli	Tempokarten gesperrt
+kart çekemez	kann keine Karten ziehen
+{0} yeniden atma	{0} Neuwürfe
+{0}. mil, {1}	Meile {0}, {1}
+Sürücü sınıfını seç	Wähle deine Fahrerklasse
+Gizli görevini seç	Wähle deinen Geheimauftrag
+{0} seçim yapıyor	{0} wählt gerade
+. Bir destek kartı oynayabilirsin	. Du kannst eine Unterstützungskarte spielen
+. Bu tur gidemezsin	. In dieser Runde kannst du nicht fahren
+{0} attın. {1} yeniden atma hakkın var	Du hast {0} gewürfelt. Du hast noch {1} Neuwürfe
+{0} buldun: {1}. Takılı olan {2}: {3}	Du hast {0} gefunden: {1}. Montiert ist {2}: {3}
+Belediye Tamiri: bir kart ver, bir kalkan al	Straßenbauarbeiten: Gib eine Karte, bekomm einen Schild
+Zincir Takviyesi: bir saldırı kartı ver, 6 mil al	Schneeketten: Gib eine Angriffskarte, gewinn 6 Meilen
+Düşen Ağaç: öndeki {0} durabilir	Umgestürzter Baum: {0} vor dir kann gestoppt werden
+Düşen Ağaç: öndeki  durabilir	Umgestürzter Baum: Wer vor dir ist, kann gestoppt werden
+Kalsın	So lassen
+Hurdaya ver, 3 mil	Verschrotten, 3 Meilen
+Tak	Montieren
+Ağacı devir	Baum umwerfen
+Tam Gaz	Vollgas
+Bekle	Warten
+Kendi aracım	Mein Auto
+Lideri yavaşlat	Führenden bremsen
+Motoru değiştir	Motor tauschen
+Lastiği değiştir	Reifen tauschen
+{0} kart at	{0} Karten ablegen
+Kartı oyna	Karte spielen
+{0}, yanıma çek, bitişte, {1}	{0}, zu mir ziehen, im Ziel, {1}
+{0}, yanıma çek, bitişte	{0}, zu mir ziehen, im Ziel
+{0}, yanıma çek, {1}. mil, {2}	{0}, zu mir ziehen, Meile {1}, {2}
+{0}, yanıma çek, {1}. mil	{0}, zu mir ziehen, Meile {1}
+{0}, yanına git, bitişte, {1}	{0}, hinfahren, im Ziel, {1}
+{0}, yanına git, bitişte	{0}, hinfahren, im Ziel
+{0}, yanına git, {1}. mil, {2}	{0}, hinfahren, Meile {1}, {2}
+{0}, yanına git, {1}. mil	{0}, hinfahren, Meile {1}
+{0}, bitişte, {1}	{0}, im Ziel, {1}
+{0}, bitişte	{0}, im Ziel
+{0}, {1}. mil, {2}	{0}, Meile {1}, {2}
+{0}, {1}. mil	{0}, Meile {1}
+Sınıflar	Klassen
+Görevler	Aufträge
+{0}. Ödülü {1}	{0}. Belohnung {1}
+Oynanmaz, {0}, {1}, {2} tane	Nicht spielbar, {0}, {1}, {2} Stück
+Oynanmaz, {0}, {1}	Nicht spielbar, {0}, {1}
+{0}, {1}, {2} tane	{0}, {1}, {2} Stück
+Sen, {0} {1}. seviye	Du, {0} Stufe {1}
+{0}, {1} {2}. seviye	{0}, {1} Stufe {2}
+sana çok yakın	sehr nah bei dir
+Aracın ve görevin	Dein Auto und Auftrag
+Pist durumu	Stand auf der Strecke
+Sen: {0}, sana çok yakın	Du: {0}, sehr nah bei dir
+{0}: {1}, sana çok yakın	{0}: {1}, sehr nah bei dir
+Ortam ve hava	Gelände und Wetter
+seçiyor, {0} puan	wählt, {0} Punkte
+{0} {1}. seviye	{0} Stufe {1}
+{0}. etap, {1}. tur. Hava: {2}.	Etappe {0}, Runde {1}. Wetter: {2}.
+{0}. tur. Hava: {1}.	Runde {0}. Wetter: {1}.
+Lastik	Reifen
+Gizli görev, {0}	Geheimauftrag, {0}
+Tamamlandı	Erledigt
+{0}. {1} / {2}. Ödülü {3}	{0}. {1} / {2}. Belohnung {3}
+Yola Çivi Dök	Nägel auf der Straße
+Seçtiğin rakip bir tur durur	Ein Gegner deiner Wahl steht eine Runde
+Ters Şerit	Falsche Spur
+Seçtiğin rakip bir tur ters gider	Ein Gegner deiner Wahl fährt eine Runde rückwärts
+Çamur Sıçrat	Schlammspritzer
+Seçtiğin rakip iki tur yavaşlar	Ein Gegner deiner Wahl ist zwei Runden langsam
+Radar İhbarı	Radarhinweis
+En öndeki rakip bir tur durur ve rastgele bir kart atar	Der führende Gegner steht eine Runde und legt eine zufällige Karte ab
+Şok Dalgası	Schockwelle
+3 mil içindeki bütün rakipler 3 mil geri gider ve bir tur yavaşlar	Alle Gegner in höchstens 3 Meilen Abstand fallen 3 Meilen zurück und sind eine Runde langsam
+Motor Hararet	Motorüberhitzung
+Seçtiğin rakip sonraki turunda hız kartı oynayamaz	Ein Gegner deiner Wahl kann in seinem nächsten Zug keine Tempokarte spielen
+Yakıt Hortumla	Benzin abzapfen
+5 mil içindeki bir rakip 3 mil geri, sen 3 mil ileri gidersin	Ein Gegner in höchstens 5 Meilen Abstand fällt 3 Meilen zurück, du fährst 3 vor
+Buz Tuzağı	Eisfalle
+Seçtiğin rakip bir tur yavaşlar, Buzlu Dağ'daysa ters de gider	Ein Gegner deiner Wahl ist eine Runde langsam, auf dem Eisberg fährt er auch rückwärts
+Ağır Yük	Schwere Last
+Seçtiğin rakip sonraki turunda Tam Gaz seçemez	Ein Gegner deiner Wahl kann in seinem nächsten Zug kein Vollgas wählen
+Lastik Patlat	Reifen platzen lassen
+Seçtiğin rakip bir tur durur ve bir tur yavaşlar	Ein Gegner deiner Wahl steht eine Runde und ist eine Runde langsam
+Kör Far	Blendlicht
+Seçtiğin rakip rastgele bir kart atar	Ein Gegner deiner Wahl legt eine zufällige Karte ab
+Zincirleme Kaza	Massenkarambolage
+6 mil içindeki bütün rakipler bir tur durur	Alle Gegner in höchstens 6 Meilen Abstand stehen eine Runde
+Gecikmeli Tuzak	Zeitfalle
+Seçtiğin rakip iki tur sonra 3 mil geri gider ve durur	Ein Gegner deiner Wahl fällt in zwei Runden 3 Meilen zurück und steht
+Yan Rüzgâr	Seitenwind
+Önündeki en yakın rakibin hızı bir tur 2 azalır	Der nächste Gegner vor dir fährt eine Runde lang 2 Meilen weniger
+Karton Kutu Yağmuru	Kartonregen
+Seçtiğin rakip sonraki turunun sonunda kart çekemez	Ein Gegner deiner Wahl kann am Ende seines nächsten Zuges keine Karte ziehen
+Yakıt Sızıntısı	Benzinleck
+Seçtiğin rakip iki tur Tam Gaz seçemez	Ein Gegner deiner Wahl kann zwei Runden kein Vollgas wählen
+Çelik Kalkan	Stahlschild
+Bir kalkan kazanırsın	Du bekommst einen Schild
+Çift Kat Zırh	Doppelter Panzer
+İki kalkan kazanırsın	Du bekommst zwei Schilde
+Sigorta Poliçesi	Versicherungspolice
+İki tur ortam cezalarından ve ters gitmekten korunursun	Zwei Runden Schutz vor Geländestrafen und falscher Richtung
+Ayna Yansıtma	Spiegelreflex
+Sana gelen ilk saldırı saldırana döner	Der erste Angriff auf dich geht an den Angreifer zurück
+Acil Çekici	Notabschleppwagen
+Durma, yavaşlama ve ters gitme silinir	Stehen, Verlangsamung und falsche Richtung werden aufgehoben
+Tampon Güvencesi	Stoßstangenversicherung
+Sonraki yakınlık çarpışmasını kazanır, 3 mil alırsın	Du gewinnst den nächsten Zusammenstoß und 3 Meilen
+Yedek Lastik	Ersatzreifen
+Yavaşlama silinir, 2 mil ilerlersin	Verlangsamung wird aufgehoben, du fährst 2 Meilen
+Takım Siperi	Team-Deckung
+Arkadaşının kötü durumları silinir, bir kalkan alır. Tek başına: bir kalkan ve 2 mil	Schlechte Zustände im Team werden aufgehoben, ein Schild dazu. Allein: ein Schild und 2 Meilen
+Güvenli Çekim	Sicherer Rückzug
+Sıran gelene dek saldırı almazsın, iki kart çekersin. Bu tur saldıramazsın	Bis zu deinem nächsten Zug bist du nicht angreifbar und ziehst zwei Karten. In dieser Runde kannst du nicht angreifen
+Panik Freni	Panikbremse
+Ters gitme silinir, 4 mil ilerlersin	Falsche Richtung wird aufgehoben, du fährst 4 Meilen
+Yedek Yakıt	Reservekraftstoff
+Saldırı kilidi ve yavaşlama silinir, 3 mil ilerlersin	Angriffssperre und Verlangsamung werden aufgehoben, du fährst 3 Meilen
+Gizli Kalkan	Geheimer Schild
+İki tur boyunca tur başında kalkanın yenilenir	Zwei Runden lang wird dein Schild zu Zugbeginn erneuert
+Kurtarma Vinci	Bergungskran
+Ters gitme yediğin an seni bir kez düzeltir	Hilft dir einmal sofort, wenn du in die falsche Richtung gedreht wirst
+Ortam Adaptörü	Gelände-Adapter
+Üç tur ortam cezalarından korunursun, bir kart çekersin	Drei Runden Schutz vor Geländestrafen, du ziehst eine Karte
+Nitro Patlaması	Nitro-Explosion
+Hafif Gaz	Leichtes Gas
+4 mil ilerlersin, bir kart çekersin	Du fährst 4 Meilen und ziehst eine Karte
+Süper Şarj	Superlader
+İki tur boyunca hareketine 5 mil eklenir	Zwei Runden lang kommen 5 Meilen zu deiner Bewegung dazu
+Kopyala ve Geç	Kopieren und Überholen
+Önündeki en yakın aracın hızı ve son hareketi kadar ilerlersin	Du fährst so weit wie Tempo und letzte Bewegung des nächsten Autos vor dir
+Şans Zarını Zorla	Glückswürfel erzwingen
+Zar: 1 ve 2 boş, 3 ve 4 altı mil, 5 ve 6 on iki mil	Würfel: 1 und 2 nichts, 3 und 4 sechs Meilen, 5 und 6 zwölf Meilen
+Yanından Sıyrıl	Vorbeischlüpfen
+2 mil içinde rakip varsa 8 mil, yoksa 3 mil ilerlersin	Ist ein Gegner höchstens 2 Meilen entfernt, fährst du 8 Meilen, sonst 3
+Yer Değiştir	Platztausch
+8 mil içindeki kalkansız bir araçla yer değiştirirsin, son düzlüktekiyle olmaz	Du tauschst mit einem Auto ohne Schild in höchstens 8 Meilen Abstand den Platz, nicht auf der Zielgeraden
+Ortamı Değiştir	Gelände ändern
+Bir tur boyunca bütün pist seçtiğin ortam olur	Eine Runde lang wird die ganze Strecke zum Gelände deiner Wahl
+Konvoy İtişi	Konvoi-Schub
+Arkadaşın 6 mil ilerler. Tek başına: sen 5 mil ilerlersin	Dein Team fährt 6 Meilen weiter. Allein: du fährst 5 Meilen
+Çift Hamle	Doppelzug
+Bu tur dört karta kadar oynarsın	In dieser Runde spielst du bis zu vier Karten
+El Yenile	Neue Hand
+Elindeki bütün kartlar değişir, 2 mil ilerlersin	Alle deine Karten werden ausgetauscht, du fährst 2 Meilen
+Kör Atış	Blindschuss
+Desteden bir kart çekilir ve hemen oynanır, oynanamazsa 3 mil	Eine Karte vom Stapel wird gezogen und sofort gespielt; geht das nicht, 3 Meilen
+Ortamdan Güç Al	Kraft aus dem Gelände
+Şehirde 2, otoyolda 4, buzda 6, ormanda 8, çölde 10 mil ilerlersin	In der Stadt 2, auf der Autobahn 4, im Eis 6, im Wald 8, in der Wüste 10 Meilen
+Son Nefes	Letzter Atemzug
+Liderin 15 mil gerisindeysen 12 mil, değilsen 4 mil ilerlersin	Liegst du 15 Meilen hinter dem Führenden, fährst du 12 Meilen, sonst 4
+Acil Onarım	Notreparatur
+Bütün kötü durumlar silinir, 3 mil ilerlersin	Alle schlechten Zustände werden aufgehoben, du fährst 3 Meilen
+Sabotaj Anahtarı	Sabotageschlüssel
+Kriko ve Parça	Wagenheber und Teil
+Takılı bir parçan başka parçayla değişir, 3 mil. Yuvaların boşsa parça takılır	Ein montiertes Teil wird gegen ein anderes getauscht, 3 Meilen. Ist ein Platz frei, wird ein Teil montiert
+Motor Freni Kilidi	Motorbremse
+Seçtiğin rakibin hızlanması silinir, sonraki tur hızı 2 azalır	Die Beschleunigung eines Gegners deiner Wahl endet, nächste Runde fährt er 2 Meilen weniger
+Sahte Plaka	Falsches Kennzeichen
+Gelen ilk saldırı saldırana döner, 3 mil ilerlersin	Der erste Angriff geht an den Angreifer zurück, du fährst 3 Meilen
+Kaçak Kestirme	Schleichweg
+Bir tur ortamdan korunursun, 8 mil ilerlersin	Eine Runde Geländeschutz, du fährst 8 Meilen
+Sis Bombası	Rauchbombe
+Sıran gelene dek seçilerek yapılan saldırılar seni bulamaz, 3 mil. Bu tur saldıramazsın	Bis zu deinem nächsten Zug finden dich gezielte Angriffe nicht, 3 Meilen. In dieser Runde kannst du nicht angreifen
+Sınır Kapısı	Grenzübergang
+Sonraki ortamın başına geçersin, en çok 10 mil. Son düzlükte 5 mil	Du springst zum Anfang des nächsten Geländes, höchstens 10 Meilen. Auf der Zielgeraden 5 Meilen
+Keskin Viraj	Scharfe Kurve
+3 mil içindeki rakipler bir tur yavaşlar, sen 5 mil ilerlersin	Gegner in höchstens 3 Meilen Abstand sind eine Runde langsam, du fährst 5 Meilen
+Geri Vites Drift	Rückwärtsdrift
+Ters gitme silinir, 4 mil ilerlersin, bu tur hareketine 4 mil eklenir	Falsche Richtung wird aufgehoben, du fährst 4 Meilen, und in dieser Runde kommen 4 dazu
+El Freni Dönüşü	Handbremswende
+4 mil önündeki rakibin önüne geçer, 4 mil daha alırsın, o yavaşlar	Du überholst einen Gegner in höchstens 4 Meilen Abstand vor dir, fährst 4 Meilen mehr und bremst ihn
+Lastik Yakma	Reifenqualm
+2 mil içindeki en yakın rakiple hemen yakınlık olayı, zarına 2 eklenir	Sofort ein Näheereignis mit dem nächsten Gegner in höchstens 2 Meilen Abstand, 2 mehr zu deinem Wurf
+Hurda Barikat	Schrottbarrikade
+İki kalkan kazanırsın, en öndeki rakip bir tur durur	Du bekommst zwei Schilde, der führende Gegner steht eine Runde
+Parça Sök	Teil ausbauen
+Seçtiğin rakibin kalkanları silinir, 6 mil ilerlersin	Die Schilde eines Gegners deiner Wahl verschwinden, du fährst 6 Meilen
+Mıknatıs Kancası	Magnethaken
+Seçtiğin rakipten rastgele bir kart alırsın	Du nimmst einem Gegner deiner Wahl eine zufällige Karte ab
+Geri Dönüşüm	Recycling
+En çok üç kart atarsın, her biri için 2 mil ve yeni bir kart	Du legst höchstens drei Karten ab, für jede 2 Meilen und eine neue Karte
+Konvoy Çekimi	Konvoi-Zug
+Arkadaşını yanına çeker ya da ona yaklaşırsın, bir kalkan. Tek başına: 5 mil ve bir kalkan	Du ziehst jemanden aus deinem Team zu dir oder fährst hin, ein Schild. Allein: 5 Meilen und ein Schild
+Ortak Kalkan	Gemeinsamer Schild
+Sen ve arkadaşın birer kalkan ve 3 mil. Tek başına: iki kalkan ve 3 mil	Du und dein Team bekommt je einen Schild und 3 Meilen. Allein: zwei Schilde und 3 Meilen
+Konvoy Öncüsü	Konvoi-Spitze
+Arkadaşının iki tur hareketine 4 mil eklenir. Tek başına: senin	Zwei Runden lang fährt dein Team 4 Meilen weiter. Allein: du selbst
+Telsiz Uyarısı	Funkwarnung
+Takımın saldırı kilidi ve yavaşlaması silinir, bir kart çekersin	Angriffssperre und Verlangsamung deines Teams werden aufgehoben, du ziehst eine Karte
+Çift ya da Hiç	Alles oder nichts
+Zar: 4 ve üstü 14 mil, değilse sonraki turun ters gider	Würfel: ab 4 14 Meilen, sonst fährst du nächste Runde rückwärts
+Kader Çarkı	Schicksalsrad
+Herkes iki rastgele kartını yanındakine verir	Alle geben zwei zufällige Karten an den Nachbarn
+Bahis Masası	Wetttisch
+Seçtiğin rakiple zar atarsınız: kazanan 8 mil ileri, kaybeden 3 mil geri	Du würfelst gegen einen Gegner deiner Wahl: Der Gewinner fährt 8 Meilen vor, der Verlierer 3 zurück
+Hileli Zar	Gezinkter Würfel
+Bu turki ilk zarın 5 sayılır, 2 mil ilerlersin	Dein erster Wurf in dieser Runde zählt als 5, du fährst 2 Meilen
+Polis Helikopteri	Polizeihubschrauber
+Kendinin ya da arkadaşının durması ve yavaşlaması silinir, 6 mil. Ya da lider yavaşlar ve kart atar	Stehen und Verlangsamung bei dir oder im Team werden aufgehoben, 6 Meilen. Oder der Führende wird langsamer und legt eine Karte ab
+Çekici ve Barikat	Abschleppwagen und Barrikade
+Kötü durumların silinir, bir kalkan. 4 mil içindeki bir rakip 2 mil geri gider ve durur	Deine schlechten Zustände werden aufgehoben, ein Schild. Ein Gegner in höchstens 4 Meilen Abstand fällt 2 Meilen zurück und steht
+Hız Cezası Makbuzu	Strafzettel
+Son turunda 8 milden çok giden rakip durur ve kart atar	Ein Gegner, der zuletzt mehr als 8 Meilen fuhr, steht und legt eine Karte ab
+Yol Çevirmesi	Straßensperre
+Sonraki ortam sınırına gizli barikat: ilk geçen rakip durur	Geheime Barrikade an der nächsten Geländegrenze: Der erste Gegner dort steht
+Koruyucu Dorse	Schützender Anhänger
+İki kalkan, bu tur hareketine 3 mil eklenir	Zwei Schilde, in dieser Runde 3 Meilen mehr
+Yolu Kapat	Straße blockieren
+Arkandaki 5 mil içindeki rakipler bir tur yavaşlar, sen 3 mil ilerlersin	Gegner höchstens 5 Meilen hinter dir sind eine Runde langsam, du fährst 3 Meilen
+Ağır Konvoy	Schwerer Konvoi
+Bu tur Güvenli Sürüş iki kat gider ve bir kalkan verir	In dieser Runde bringt Sichere Fahrt das Doppelte und einen Schild
+Korna Şoku	Hupschock
+5 mil içindeki rakiplerin aynası ve hızlanması silinir, 2 mil geri giderler	Spiegel und Beschleunigung der Gegner in höchstens 5 Meilen Abstand verschwinden, sie fallen 2 Meilen zurück
+Hız	Tempo
+Mekanik	Mechaniker
+Durma cezan tur başında silinir	Stehst du, wird das zu Zugbeginn aufgehoben
+Yavaşlaman da bir tur kısalır	Auch Verlangsamung dauert eine Runde kürzer
+Her tur başında bir kötü durum silinir ve 1 mil alırsın	Zu jedem Zugbeginn endet ein schlechter Zustand, und du gewinnst 1 Meile
+Kaçakçı	Schmuggler
+Kötü ortam olaylarından yüzde 50 kaçarsın	Zu 50 Prozent entkommst du schlechten Geländeereignissen
+Kaçma şansı yüzde 75, Güvenli Sürüş 1 mil fazla	Du entkommst zu 75 Prozent, Sichere Fahrt 1 Meile weiter
+Ortam cezası almazsın, saldırı yediğin turdan sonra 3 mil alırsın	Keine Geländestrafen, nach einer Runde mit Angriff 3 Meilen
+Driftçi	Drifter
+Buzda ve çamurda yavaşlamaz, 1 mil fazla gidersin	Auf Eis und Schlamm wirst du nicht langsamer und fährst 1 Meile weiter
+Buzda ve çamurda 2 mil fazla, başarılı Tam Gaz 1 mil fazla	Auf Eis und Schlamm 2 Meilen mehr, geglücktes Vollgas 1 Meile mehr
+Tam Gaz 5 ve 6 gelirse 4 mil ve bir kart daha	Bei Vollgas mit 5 und 6 4 Meilen und eine Karte mehr
+Hurdacı	Schrottsammler
+Turda ilk saldırı ya da savunman bir kart çektirir	Dein erster Angriff oder deine erste Verteidigung pro Runde bringt eine Karte
+Parça bulma şansın iki katı	Doppelte Chance auf Teile
+Takılı her parça tur başında 1 mil verir	Jedes montierte Teil bringt zu Zugbeginn 1 Meile
+Kaptan	Kapitän
+Arkadaşın 4 mil içindeyse tur başında ikiniz 2 mil. Tek başına: yüzde 25 kalkan	Ist dein Team höchstens 4 Meilen entfernt, bekommt ihr zu Zugbeginn beide 2 Meilen. Allein: zu 25 Prozent ein Schild
+Menzil 8 mil. Tek başına: yüzde 40 kalkan	Reichweite 8 Meilen. Allein: zu 40 Prozent ein Schild
+Mesafe aranmaz, üç turda bir kalkan. Tek başına: iki turda bir kalkan	Entfernung egal, alle drei Runden ein Schild. Allein: alle zwei Runden ein Schild
+Kumarbaz	Spieler
+Maçta üç kez zarını yeniden atabilirsin	Dreimal pro Rennen darfst du neu würfeln
+İki hak daha, 5 ve 6 atınca 2 mil	Zwei Neuwürfe mehr, bei 5 und 6 2 Meilen
+İki hak daha, Tam Gaz 1 ve 2 ceza vermez	Zwei Neuwürfe mehr, Vollgas mit 1 und 2 ohne Strafe
+Polis	Polizist
+Şehirde kötü olay almazsın. 2 mil içinde Tam Gaz ya da saldırı yapan yüzde 40 yavaşlar	In der Stadt keine schlechten Ereignisse. Wer in höchstens 2 Meilen Abstand Vollgas gibt oder angreift, wird zu 40 Prozent langsamer
+Menzil 3 mil, şans yüzde 60	Reichweite 3 Meilen, Chance 60 Prozent
+Şans yüzde 75, yakaladığın her rakip sana 2 mil verir	Chance 75 Prozent, jeder erwischte Gegner bringt dir 2 Meilen
+Kamyoncu	Lkw-Fahrer
+Çarpışmada ceza almaz, rakibi 2 mil itersin	Keine Strafe bei Zusammenstößen, du schiebst Gegner 2 Meilen
+İtişin 3 mil, çarpışmadan bir kalkan alırsın	Du schiebst 3 Meilen und bekommst bei Zusammenstößen einen Schild
+3 mil içindekilerin hızlanması silinir, itişin 4 mil	Beschleunigung in höchstens 3 Meilen Abstand endet, du schiebst 4 Meilen
+Şehir İçi	Stadt
+Vites hareketi en çok 10 mil, savunma kartı daha sık gelir	Der Gang bringt höchstens 10 Meilen, Verteidigungskarten kommen öfter
+Otoyol	Autobahn
+Hız kartları 2 mil fazla verir, yakınlık olayı iki kat sık	Tempokarten bringen 2 Meilen mehr, Näheereignisse sind doppelt so häufig
+Buzlu Dağ	Eisberg
+Tam Gaz'da 1 ve 2 sonraki turu ters çevirir, 5 ve 6 altı mil fazla verir	Bei Vollgas drehen 1 und 2 die nächste Runde um, 5 und 6 bringen sechs Meilen mehr
+Çamurlu Orman	Schlammwald
+Hız 1 azalır, nadir kart daha sık gelir	Tempo 1 niedriger, seltene Karten kommen öfter
+Çöl	Wüste
+Tur başında dörtte bir kum fırtınası yavaşlatır, başarılı saldırı ve savunma 3 mil verir	Zu Zugbeginn bremst in einem von vier Fällen ein Sandsturm, geglückter Angriff und Verteidigung bringen 3 Meilen
+buz	Eis
+Açık hava	Klares Wetter
+Özel kural yok	Keine besondere Regel
+Sağanak yağış	Starkregen
+Yavaşlayan daha az gider, Tam Gaz ancak 4 ve üstünde tutar	Langsame kommen noch weniger weit, Vollgas klappt erst ab 4
+Rakiplerin kart sayısı gizli, yakınlık olayı daha sık ve sonunda birer kart çekilir	Kartenzahl der Gegner verborgen, Näheereignisse sind häufiger und bringen danach je eine Karte
+Çift Turbolu V6	V6 mit Doppelturbo
+Hızın kalıcı 1 artar	Dein Tempo steigt dauerhaft um 1
+Sessiz Egzoz	Leiser Auspuff
+Polis radarına ve Hız Radarı'na yakalanmazsın	Polizeiradar und Radarkontrolle erfassen dich nicht
+Soğutma Sistemi	Kühlsystem
+Motor Hararet ve Aşırı Sıcak işlemez	Motorüberhitzung und Extreme Hitze wirken nicht
+Hızlı Ateşleme	Schnellzündung
+Tam Gaz bir düşük zarda da tutar	Vollgas klappt auch mit einer Zahl weniger
+Kriyojenik Motor	Kryogener Motor
+Hızlanman bir tur uzun sürer	Deine Beschleunigung dauert eine Runde länger
+Çivili Kış Lastiği	Winterreifen mit Spikes
+Buzda ters gitmezsin, buz ödülünü 4'te de alırsın	Auf dem Eis drehst du nicht um, den Eisbonus bekommst du schon ab 4
+Paletli Çamur Lastiği	Schlammreifen mit Profil
+Ormanda yavaşlamazsın, bataklık işlemez	Im Wald wirst du nicht langsamer, der Sumpf wirkt nicht
+Patlamaz Lastik	Pannensicherer Reifen
+Yola Çivi Dök ve Lastik Patlat yalnız yavaşlatır	Nägel auf der Straße und Reifen platzen lassen machen nur langsamer
+Geniş Taban	Breite Sohle
+Yakınlık zarlarına 2 eklenir	2 mehr zu deinen Würfen bei Näheereignissen
+Yumuşak Yarış Hamuru	Weiche Rennmischung
+Şehirde ve otoyolda Güvenli Sürüş 2 mil fazla	In Stadt und auf der Autobahn bringt Sichere Fahrt 2 Meilen mehr
+Temiz Sürüş	Saubere Fahrt
+Üst üste üç tur ceza almadan ilerle	Fahr drei Runden in Folge ohne Strafe
+Saldırgan Ruh	Angriffslust
+Üç saldırı tuttur	Lande drei Angriffe
+Demir Duvar	Eiserne Wand
+İki saldırıyı engelle ya da yansıt	Wehr zwei Angriffe ab oder wirf sie zurück
+6 mil ve bir parça	6 Meilen und ein Teil
+Buz Kıran	Eisbrecher
+Buzlu Dağ'ı hiç ters gitmeden geç	Durchquere den Eisberg, ohne einmal umzudrehen
+Yakın Temas	Tuchfühlung
+Üç yakınlık olayı yaşa	Erlebe drei Näheereignisse
+Risk Sever	Risikofreude
+Üç kez Tam Gaz tuttur	Schaff dreimal Vollgas
+6 mil ve bir hız kartı	6 Meilen und eine Tempokarte
+Garantici	Auf Nummer sicher
+Üst üste dört kez Güvenli Sürüş seç	Wähle viermal in Folge Sichere Fahrt
+bir parça ve iki kart	ein Teil und zwei Karten
+Çöl Fatihi	Wüstenbezwinger
+Çöle en az iki kalkan ya da güvenceyle gir	Fahr mit mindestens zwei Schilden oder Versicherungen in die Wüste
+Kusursuz Tamir	Perfekte Reparatur
+Üç kötü durum sil	Heb drei schlechte Zustände auf
+bir motor parçası ve 5 mil	ein Motorteil und 5 Meilen
+Radardan Kaçış	Flucht vor dem Radar
+İki kötü ortam olayından kaç	Entkomm zwei schlechten Geländeereignissen
+7 mil ve Kaçak Kestirme kartı	7 Meilen und die Karte Schleichweg
+Kaygan Usta	Meister der Rutschpartie
+Buzda ve ormanda dört tur geçir	Verbring vier Runden in Eis und Wald
+bir lastik parçası ve 5 mil	ein Reifenteil und 5 Meilen
+Geri Dönüşüm Ustası	Recyclingmeister
+Yeteneğinle dört kart çek	Zieh mit deiner Fähigkeit vier Karten
+Sadık Konvoy	Treuer Konvoi
+Arkadaşına iki destek kartı oyna. Tek başına: üç kalkan aç	Spiel zwei Unterstützungskarten für dein Team. Allein: aktiviere drei Schilde
+6 mil, arkadaşına da	6 Meilen, auch für dein Team
+Şans Tanrısı	Glücksgott
+Yeniden attığın iki zar 5 ya da 6 gelsin	Würfle bei zwei Neuwürfen eine 5 oder 6
+8 mil ve bir yeniden atma hakkı	8 Meilen und ein Neuwurf
+Asayiş Sağlandı	Ordnung geschaffen
+Rakipleri üç kez yavaşlat ya da durdur	Brems oder stopp Gegner dreimal
+Yolun Hakimi	Herr der Straße
+Çarpışmada rakipleri iki kez it	Schieb bei Zusammenstößen zweimal Gegner weg
+Türkiye	Türkei
+lira	Lira
+liraya	Lira
+lirayı	Lira
+liran	Lira
+Yayla yolu	Hochalmroute
+Göl yolu	Seenroute
+Taş evler yolu	Steinhausroute
+Lezzet yolu	Genussroute
+Tarih yolu	Geschichtsroute
+Deniz yolu	Meeresroute
+Büyük şehirler	Großstädte
+boş arsa	unbebaut
+kamp	Zeltplatz
+pansiyon	Pension
+konak	Villa
+saray	Palast
+Hareket garı	Startbahnhof
+Kümbet	Kümbet
+Uzungöl	Uzungöl
+Yol haberi	Reisenachricht
+Ayder	Ayder
+Kars treni	Kars-Zug
+Eğirdir	Eğirdir
+Sapanca	Sapanca
+Abant	Abant
+Dağ geçidi	Gebirgspass
+Beypazarı	Beypazarı
+Rüzgâr santrali	Windpark
+Safranbolu	Safranbolu
+Mardin	Mardin
+Van feribotu	Van-Fähre
+Afyon	Afyon
+Gaziantep	Gaziantep
+Çay bahçesi	Teegarten
+Hattuşa	Hattuscha
+Göbeklitepe	Göbekli Tepe
+Efes	Ephesos
+Kapadokya balonu	Kappadokien-Ballon
+Amasra	Amasra
+Kaş	Kaş
+Bodrum	Bodrum
+Kar fırtınası	Schneesturm
+İzmir	Izmir
+Kaplıca	Thermalbad
+Ankara	Ankara
+Boğaz vapuru	Bosporusfähre
+Köprü gişesi	Brückenmaut
+İstanbul	Istanbul
+Seyir tepesi	Aussichtshügel
+Hareket garından	vom Startbahnhof
+Hareket garında durdu	hat am Startbahnhof gehalten
+Hareket garında durup	beim Halt am Startbahnhof
+Köprü gişesinde	an der Brückenmaut
+Dağ geçidi durağında mola verdi	hat am Gebirgspass Rast gemacht
+Çay bahçesinde dinlendi	hat sich im Teegarten ausgeruht
+Çay bahçesinde	im Teegarten
+Seyir tepesinde manzaraya baktı	hat am Aussichtshügel die Aussicht genossen
+yol haberi aldı	hat eine Reisenachricht bekommen
+kar fırtınasına yakalandı, Dağ geçidi durağında mahsur kaldı	ist in den Schneesturm geraten und sitzt am Gebirgspass fest
+karı aştı, yola çıktı	hat den Schnee überwunden und ist unterwegs
+karda beklemeyi sürdürdü	wartet weiter im Schnee
+yolu açtırmak için	um die Straße räumen zu lassen
+Yolu açtır	Straße räumen lassen
+yolu açtırdı	hat die Straße räumen lassen
+kar zinciriyle kurtuldu	ist dank Schneeketten frei
+kar zinciri	Schneeketten
+Çektiğin gün batımı fotoğrafı takvime kapak oldu. 120 lira al	Dein Foto vom Sonnenuntergang kam auf ein Kalenderblatt. Nimm 120 Lira
+Trende unuttuğun şemsiyeyi getirene çikolata aldın. 30 lira öde	Für den Finder deines Regenschirms im Zug hast du Schokolade gekauft. Zahl 30 Lira
+Köy şenliğinde çuval yarışını kazandın. 60 lira al	Du hast auf dem Dorffest das Sackhüpfen gewonnen. Nimm 60 Lira
+Peynir festivaline katıldın, eve beş teker peynirle döndün. 90 lira öde	Vom Käsefest kamst du mit fünf Laiben Käse heim. Zahl 90 Lira
+Gezi günlüğün gazetede yayımlandı. 180 lira al	Dein Reisetagebuch erschien in der Zeitung. Nimm 180 Lira
+Termosun devrildi, vagonun koltuğunu temizlettin. 50 lira öde	Deine Thermoskanne ist umgekippt, der Sitz musste gereinigt werden. Zahl 50 Lira
+Yolculara saz çaldın, şapkana herkes 30 lira attı	Du hast für die Fahrgäste Saz gespielt, jeder warf 30 Lira in deinen Hut
+Vagondaki herkese simit ısmarladın. Oyunculara 20’şer lira öde	Du hast dem ganzen Wagen Sesamringe spendiert. Zahl jedem Spieler 20 Lira
+Ekspres kalkıyor. Hareket garına git	Der Express fährt ab. Geh zum Startbahnhof
+Yanlış perondan bindin. İki durak geri dön	Du bist am falschen Bahnsteig eingestiegen. Geh zwei Stationen zurück
+Rehber seni en yakın ulaşım hattına götürüyor	Ein Reiseführer bringt dich zur nächsten Verkehrslinie
+Kuzenin Efes’te seni bekliyor. Oraya git	Deine Cousine wartet in Ephesos auf dich. Geh dorthin
+Balıkçılar seni Amasra’ya çağırdı. Oraya git	Die Fischer haben dich nach Amasra eingeladen. Geh dorthin
+Yollar kapandı	Die Straßen sind gesperrt
+Kış hazırlığı: bütün konaklama yerlerinin çatısı elden geçti. Her basamak için 30 lira öde	Wintervorbereitung: Die Dächer deiner Unterkünfte wurden überholt. Zahl 30 Lira je Stufe
+Turizm ödülü sana verildi. Her tapun için 15 lira al	Du hast den Tourismuspreis bekommen. Nimm 15 Lira je Besitzkarte
+Kayıp kediyi sahibine ulaştırdın. 80 lira al	Du hast eine verlorene Katze zurückgebracht. Nimm 80 Lira
+Fazla bagaj ücreti çıktı. 70 lira öde	Dein Gepäck war zu schwer. Zahl 70 Lira
+Kar zinciri buldun. Mahsur kalınca kullanmak için sakla	Du hast Schneeketten gefunden. Heb sie auf, falls du festsitzt
+Kamyoncu sana kar zincirini armağan etti. Mahsur kalınca kullanmak için sakla	Ein Lkw-Fahrer hat dir seine Schneeketten geschenkt. Heb sie auf, falls du festsitzt
+avro	Euro
+avroya	Euro
+avroyu	Euro
+avron	Euro
+İtalya	Italien
+dükkân	Laden
+kahvehane	Kaffeehaus
+taş ev	Steinhaus
+Siraküza	Syrakus
+Katanya	Catania
+Palermo	Palermo
+Matera	Matera
+Lecce	Lecce
+Bari	Bari
+Sorrento	Sorrento
+Amalfi	Amalfi
+Napoli	Neapel
+Alghero	Alghero
+Cagliari	Cagliari
+Perugia	Perugia
+Siena	Siena
+Floransa	Florenz
+Verona	Verona
+Cenova	Genua
+Torino	Turin
+Milano	Mailand
+Venedik	Venedig
+Roma	Rom
+Sicilya feribotu	Sizilienfähre
+Gece treni	Nachtzug
+Sahil otobüsü	Küstenbus
+Gondol seferi	Gondelfahrt
+Zeytinyağı değirmeni	Olivenölmühle
+Makarna fabrikası	Nudelfabrik
+Liman meydanı	Hafenplatz
+Kartpostal	Postkarte
+Boş peron	Leerer Bahnsteig
+Dondurmacı	Eisdiele
+Tren grevi	Bahnstreik
+Otoyol gişesi	Autobahnmaut
+Dilek çeşmesi	Wunschbrunnen
+Liman meydanından	vom Hafenplatz
+Liman meydanında durdu	hat am Hafenplatz gehalten
+Liman meydanında durup	beim Halt am Hafenplatz
+Otoyol gişesinde	an der Autobahnmaut
+Boş peron durağında sandviç yedi	hat am Leeren Bahnsteig ein Sandwich gegessen
+Dondurmacıda dinlendi	hat sich in der Eisdiele ausgeruht
+Dondurmacıda	in der Eisdiele
+kartpostal aldı	hat eine Postkarte bekommen
+Dilek çeşmesinde dilek tuttu	hat sich am Wunschbrunnen etwas gewünscht
+kazandı	und gewonnen
+Dilek çeşmesine	in den Wunschbrunnen
+attı	geworfen
+şansına göre para verir ya da alır	gibt oder nimmt je nach Glück Geld
+tren grevine denk geldi, Boş peron durağında mahsur kaldı	ist in den Bahnstreik geraten und sitzt am Leeren Bahnsteig fest
+yolcu otobüsü buldu, yola çıktı	hat einen Reisebus gefunden und ist unterwegs
+peronda beklemeyi sürdürdü	wartet weiter am Bahnsteig
+taksi tutmak için	für ein Taxi
+Taksi tut	Taxi nehmen
+taksi tuttu	hat ein Taxi genommen
+bisiklete atladı, kurtuldu	ist aufs Fahrrad gesprungen und frei
+bisiklet	Fahrrad
+Ninenin sos tarifi yarışmayı kazandı. 120 {0} al	Omas Soßenrezept hat den Wettbewerb gewonnen. Nimm 120 {0}
+Dondurman gömleğine aktı, temizleyiciye uğradın. 30 {0} öde	Dein Eis ist aufs Hemd getropft, ab in die Reinigung. Zahl 30 {0}
+Meydanda mandolin çaldın. 60 {0} al	Du hast auf dem Platz Mandoline gespielt. Nimm 60 {0}
+Gondolda şapkanı suya düşürdün. 40 {0} öde	In der Gondel ist dein Hut ins Wasser gefallen. Zahl 40 {0}
+Yaptığın mozaik müzeye alındı. 180 {0} al	Dein Mosaik kam ins Museum. Nimm 180 {0}
+Yanlış yere park ettin. 80 {0} öde	Du hast falsch geparkt. Zahl 80 {0}
+Karnaval maskeni herkes beğendi, oyuncular 30’ar {0} verdi	Deine Karnevalsmaske gefiel allen, jeder Spieler gab dir 30 {0}
+Bütün masaya pizza ısmarladın. Oyunculara 20’şer {0} öde	Du hast dem ganzen Tisch Pizza spendiert. Zahl jedem Spieler 20 {0}
+Vapur kalkıyor. Liman meydanına git	Das Schiff legt ab. Geh zum Hafenplatz
+Dar sokaklarda kayboldun. İki durak geri dön	Du hast dich in den engen Gassen verlaufen. Geh zwei Stationen zurück
+Postacı seni en yakın ulaşım hattına bırakıyor	Der Postbote bringt dich zur nächsten Verkehrslinie
+Floransa’da sergin açılıyor. Oraya git	Deine Ausstellung wird in Florenz eröffnet. Geh dorthin
+Napoli’de fırından yeni pizza çıktı. Oraya git	In Neapel kommt frische Pizza aus dem Ofen. Geh dorthin
+Hoparlör bir şey duyuruyor	Eine Durchsage aus dem Lautsprecher
+Yapılarının kiremitleri yenilendi. Her basamak için 30 {0} öde	Deine Bauten haben neue Dachziegel bekommen. Zahl 30 {0} je Stufe
+Turizm derneği seni ödüllendirdi. Her tapun için 15 {0} al	Der Tourismusverband hat dich ausgezeichnet. Nimm 15 {0} je Besitzkarte
+Bağ bozumuna yardım ettin. 80 {0} al	Du hast bei der Weinlese geholfen. Nimm 80 {0}
+Kahveni ayakta değil masada içtin, hesap kabardı. 50 {0} öde	Du hast den Kaffee am Tisch statt im Stehen getrunken, das wurde teuer. Zahl 50 {0}
+Bisikletçi sana yeni bir bisiklet armağan etti. Mahsur kalınca kullanmak için sakla	Der Fahrradhändler hat dir ein neues Fahrrad geschenkt. Heb es auf, falls du festsitzt
+Komşun eski bisikletini verdi. Mahsur kalınca kullanmak için sakla	Dein Nachbar hat dir sein altes Fahrrad gegeben. Heb es auf, falls du festsitzt
+İngiltere	England
+kulübe	Hütte
+malikâne	Herrenhaus
+kale	Burg
+Hastings	Hastings
+Portsmouth	Portsmouth
+Brighton	Brighton
+Penzance	Penzance
+Plymouth	Plymouth
+Bristol	Bristol
+Derby	Derby
+Coventry	Coventry
+Nottingham	Nottingham
+Kendal	Kendal
+Keswick	Keswick
+Windermere	Windermere
+Leeds	Leeds
+Newcastle	Newcastle
+York	York
+Liverpool	Liverpool
+Manchester	Manchester
+Cambridge	Cambridge
+Oxford	Oxford
+Londra	London
+Kanal teknesi	Kanalboot
+Buharlı tren	Dampfzug
+Çift katlı otobüs	Doppeldeckerbus
+Manş feribotu	Kanalfähre
+Yün fabrikası	Wollfabrik
+Çay deposu	Teelager
+Saat kulesi	Uhrturm
+Posta kutusu	Briefkasten
+Bataklık yolu	Moorweg

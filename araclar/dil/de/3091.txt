@@ -1,0 +1,649 @@
+Dir wurde die Karte {0} abgenommen
+Du hast abgelegt: {0}.
+wurde an deine Seite gezogen
+Du wurdest zum Kapitän gezogen
+Befehl des Kapitäns
+Aus dem Rad kam {0}.
+Alle haben zwei Karten an den Nachbarn gegeben.
+Wettwürfel: {0} {1}, {2} {3}.
+ist 3 Meilen zurückgefallen
+|3100
+Polizeizange
+hat sich vor der Hupe erschreckt und ist 2 Meilen zurückgefallen
+hat vom Stapel gespielt: {0}
+Letzte Kurve
+Wähle deinen Fahrer, stell den Gang ein, bremse Gegner mit deinen Karten. Wer zuerst im Ziel ist, gewinnt.
+Jeder wählt eine Fahrerklasse und einen Geheimauftrag. Das Rennen geht von Meile 0 bis zum Ziel; die Strecke hat fünf Gelände: Stadt, Autobahn, Eisberg, Schlammwald und Wüste.
+Wenn du dran bist, kann zuerst ein Geländeereignis kommen. Dann spielst du höchstens zwei Karten und wählst den Gang. Sichere Fahrt bringt dein Tempo, also 5 Meilen, und eine zusätzliche Karte. Bei Vollgas wird gewürfelt: ab 3 fährst du 9 Meilen, darunter 3.
+Am Ende jeder Runde ziehst du eine Karte. Hast du mehr als sechs auf der Hand, legst du die übrigen ab.
+Ein stehendes Auto fährt in dieser Runde nicht, ein langsames halb so weit, ein verkehrt fahrendes rückwärts. Wer gerade stand, kann eine Runde lang nicht wieder gestoppt werden.
+Bei einem Angriff wirkt zuerst der Spiegel, dann der Schild, dann die Deckung deines Teams. Der Spiegel wirft den Angriff zurück, der Schild wehrt einen ab.
+|3110
+Ist am Ende deines Zuges ein Gegner höchstens 2 Meilen entfernt, kann es ein Näheereignis geben: Rempler, Windschatten, Stoßstangenkontakt, Kartentausch, Funken oder Beschatten.
+Bei fünfunddreißig Prozent der Strecke erreichst du Stufe zwei, bei fünfundsiebzig Stufe drei; deine Klassenfähigkeit wird stärker. Die Stufe bleibt, auch wenn du zurückfällst.
+Dein Auto hat einen Platz für ein Motorteil und einen für Reifen. Gefundene Teile kommen auf den freien Platz; ist er besetzt, tauschst du oder verschrottest das Teil für 3 Meilen.
+Das Wetter wird zu Beginn festgelegt. Bei Starkregen kommen Langsame noch weniger weit, und Vollgas klappt erst ab 4. Im Nachtnebel bleibt die Kartenzahl der Gegner verborgen, und Näheereignisse werden häufiger.
+Fährt jemand durchs Ziel, wird die Runde noch beendet. Sind es mehrere, gewinnt, wer am weitesten darüber hinaus ist. Im Team müssen alle Autos ins Ziel; wer schon da ist, spielt jede Runde eine Unterstützungs- oder Verteidigungskarte.
+Klasse: {0}
+Stufe {0}: {1}.
+Konvoi im Team
+Für vier oder sechs Personen. Jeder Zweite gehört zum selben Team. Das eigene Team wird nicht angegriffen.
+Etappenrennen
+|3120
+Drei oder fünf Rennen oder ein Punkteziel. Bei mehreren Spielern bekommt der Erste 3, der Zweite 1 Punkt; zu zweit und im Team bekommt der Sieger 1 Punkt.
+Kombos
+Manche Karten werden im richtigen Moment stärker: Nitro bei Beschleunigung 10 Meilen, Schockwelle mit Schild 5 Meilen Reichweite, Falsche Spur wirft Langsame 2 Meilen zurück.
+Strecke
+60 Meilen, schnell
+In jeder Etappe eine neue Klasse
+Wetter
+Zufällig
+Starkregen
+Nachtnebel
+|3130
+Geländeereignisse
+Geheimaufträge
+Autoteile
+Näheereignisse
+Angriffskarten
+Legendäre Karten
+Klassenkarten
+noch einmal
+Dein Geheimauftrag {0}: {1}.
+hat neu gewürfelt: {0}
+|3140
+Du hast neu gewürfelt: {0}
+hat das Teil verschrottet
+hat eine Karte abgegeben
+hat den Baum umgeworfen, direkt vor {0:a}
+hat gestanden und diese Runde gewartet
+{0} Schilde
+Spiegel
+steht
+{0} Runden langsam
+{0} Runden schnell
+|3150
+Geländeschutz
+Stoßstangenversicherung
+Kran bereit
+geheimer Schild
+im Nebel
+sicher
+Falle unter dem Auto
+kann nicht angreifen
+Vollgas gesperrt
+Tempokarten gesperrt
+|3160
+kann keine Karten ziehen
+{0} Neuwürfe
+Meile {0}, {1}
+Wähle deine Fahrerklasse
+Wähle deinen Geheimauftrag
+{0} wählt gerade
+. Du kannst eine Unterstützungskarte spielen
+. In dieser Runde kannst du nicht fahren
+Du hast {0} gewürfelt. Du hast noch {1} Neuwürfe
+Du hast {0} gefunden: {1}. Montiert ist {2}: {3}
+|3170
+Straßenbauarbeiten: Gib eine Karte, bekomm einen Schild
+Schneeketten: Gib eine Angriffskarte, gewinn 6 Meilen
+Umgestürzter Baum: {0} vor dir kann gestoppt werden
+Umgestürzter Baum: Wer vor dir ist, kann gestoppt werden
+So lassen
+Verschrotten, 3 Meilen
+Montieren
+Baum umwerfen
+Vollgas
+Warten
+|3180
+Mein Auto
+Führenden bremsen
+Motor tauschen
+Reifen tauschen
+{0} Karten ablegen
+Karte spielen
+{0}, zu mir ziehen, im Ziel, {1}
+{0}, zu mir ziehen, im Ziel
+{0}, zu mir ziehen, Meile {1}, {2}
+{0}, zu mir ziehen, Meile {1}
+|3190
+{0}, hinfahren, im Ziel, {1}
+{0}, hinfahren, im Ziel
+{0}, hinfahren, Meile {1}, {2}
+{0}, hinfahren, Meile {1}
+{0}, im Ziel, {1}
+{0}, im Ziel
+{0}, Meile {1}, {2}
+{0}, Meile {1}
+Klassen
+Aufträge
+|3200
+{0}. Belohnung {1}
+Nicht spielbar, {0}, {1}, {2} Stück
+Nicht spielbar, {0}, {1}
+{0}, {1}, {2} Stück
+Du, {0} Stufe {1}
+{0}, {1} Stufe {2}
+sehr nah bei dir
+Dein Auto und Auftrag
+Stand auf der Strecke
+Du: {0}, sehr nah bei dir
+|3210
+{0}: {1}, sehr nah bei dir
+Gelände und Wetter
+wählt, {0} Punkte
+{0} Stufe {1}
+Etappe {0}, Runde {1}. Wetter: {2}.
+Runde {0}. Wetter: {1}.
+Reifen
+Geheimauftrag, {0}
+Erledigt
+{0}. {1} / {2}. Belohnung {3}
+|3220
+Nägel auf der Straße
+Ein Gegner deiner Wahl steht eine Runde
+Falsche Spur
+Ein Gegner deiner Wahl fährt eine Runde rückwärts
+Schlammspritzer
+Ein Gegner deiner Wahl ist zwei Runden langsam
+Radarhinweis
+Der führende Gegner steht eine Runde und legt eine zufällige Karte ab
+Schockwelle
+Alle Gegner in höchstens 3 Meilen Abstand fallen 3 Meilen zurück und sind eine Runde langsam
+|3230
+Motorüberhitzung
+Ein Gegner deiner Wahl kann in seinem nächsten Zug keine Tempokarte spielen
+Benzin abzapfen
+Ein Gegner in höchstens 5 Meilen Abstand fällt 3 Meilen zurück, du fährst 3 vor
+Eisfalle
+Ein Gegner deiner Wahl ist eine Runde langsam, auf dem Eisberg fährt er auch rückwärts
+Schwere Last
+Ein Gegner deiner Wahl kann in seinem nächsten Zug kein Vollgas wählen
+Reifen platzen lassen
+Ein Gegner deiner Wahl steht eine Runde und ist eine Runde langsam
+|3240
+Blendlicht
+Ein Gegner deiner Wahl legt eine zufällige Karte ab
+Massenkarambolage
+Alle Gegner in höchstens 6 Meilen Abstand stehen eine Runde
+Zeitfalle
+Ein Gegner deiner Wahl fällt in zwei Runden 3 Meilen zurück und steht
+Seitenwind
+Der nächste Gegner vor dir fährt eine Runde lang 2 Meilen weniger
+Kartonregen
+Ein Gegner deiner Wahl kann am Ende seines nächsten Zuges keine Karte ziehen
+|3250
+Benzinleck
+Ein Gegner deiner Wahl kann zwei Runden kein Vollgas wählen
+Stahlschild
+Du bekommst einen Schild
+Doppelter Panzer
+Du bekommst zwei Schilde
+Versicherungspolice
+Zwei Runden Schutz vor Geländestrafen und falscher Richtung
+Spiegelreflex
+Der erste Angriff auf dich geht an den Angreifer zurück
+|3260
+Notabschleppwagen
+Stehen, Verlangsamung und falsche Richtung werden aufgehoben
+Stoßstangenversicherung
+Du gewinnst den nächsten Zusammenstoß und 3 Meilen
+Ersatzreifen
+Verlangsamung wird aufgehoben, du fährst 2 Meilen
+Team-Deckung
+Schlechte Zustände im Team werden aufgehoben, ein Schild dazu. Allein: ein Schild und 2 Meilen
+Sicherer Rückzug
+Bis zu deinem nächsten Zug bist du nicht angreifbar und ziehst zwei Karten. In dieser Runde kannst du nicht angreifen
+|3270
+Panikbremse
+Falsche Richtung wird aufgehoben, du fährst 4 Meilen
+Reservekraftstoff
+Angriffssperre und Verlangsamung werden aufgehoben, du fährst 3 Meilen
+Geheimer Schild
+Zwei Runden lang wird dein Schild zu Zugbeginn erneuert
+Bergungskran
+Hilft dir einmal sofort, wenn du in die falsche Richtung gedreht wirst
+Gelände-Adapter
+Drei Runden Schutz vor Geländestrafen, du ziehst eine Karte
+|3280
+Nitro-Explosion
+Leichtes Gas
+Du fährst 4 Meilen und ziehst eine Karte
+Superlader
+Zwei Runden lang kommen 5 Meilen zu deiner Bewegung dazu
+Kopieren und Überholen
+Du fährst so weit wie Tempo und letzte Bewegung des nächsten Autos vor dir
+Glückswürfel erzwingen
+Würfel: 1 und 2 nichts, 3 und 4 sechs Meilen, 5 und 6 zwölf Meilen
+Vorbeischlüpfen
+|3290
+Ist ein Gegner höchstens 2 Meilen entfernt, fährst du 8 Meilen, sonst 3
+Platztausch
+Du tauschst mit einem Auto ohne Schild in höchstens 8 Meilen Abstand den Platz, nicht auf der Zielgeraden
+Gelände ändern
+Eine Runde lang wird die ganze Strecke zum Gelände deiner Wahl
+Konvoi-Schub
+Dein Team fährt 6 Meilen weiter. Allein: du fährst 5 Meilen
+Doppelzug
+In dieser Runde spielst du bis zu vier Karten
+Neue Hand
+|3300
+Alle deine Karten werden ausgetauscht, du fährst 2 Meilen
+Blindschuss
+Eine Karte vom Stapel wird gezogen und sofort gespielt; geht das nicht, 3 Meilen
+Kraft aus dem Gelände
+In der Stadt 2, auf der Autobahn 4, im Eis 6, im Wald 8, in der Wüste 10 Meilen
+Letzter Atemzug
+Liegst du 15 Meilen hinter dem Führenden, fährst du 12 Meilen, sonst 4
+Notreparatur
+Alle schlechten Zustände werden aufgehoben, du fährst 3 Meilen
+Sabotageschlüssel
+|3310
+Wagenheber und Teil
+Ein montiertes Teil wird gegen ein anderes getauscht, 3 Meilen. Ist ein Platz frei, wird ein Teil montiert
+Motorbremse
+Die Beschleunigung eines Gegners deiner Wahl endet, nächste Runde fährt er 2 Meilen weniger
+Falsches Kennzeichen
+Der erste Angriff geht an den Angreifer zurück, du fährst 3 Meilen
+Schleichweg
+Eine Runde Geländeschutz, du fährst 8 Meilen
+Rauchbombe
+Bis zu deinem nächsten Zug finden dich gezielte Angriffe nicht, 3 Meilen. In dieser Runde kannst du nicht angreifen
+|3320
+Grenzübergang
+Du springst zum Anfang des nächsten Geländes, höchstens 10 Meilen. Auf der Zielgeraden 5 Meilen
+Scharfe Kurve
+Gegner in höchstens 3 Meilen Abstand sind eine Runde langsam, du fährst 5 Meilen
+Rückwärtsdrift
+Falsche Richtung wird aufgehoben, du fährst 4 Meilen, und in dieser Runde kommen 4 dazu
+Handbremswende
+Du überholst einen Gegner in höchstens 4 Meilen Abstand vor dir, fährst 4 Meilen mehr und bremst ihn
+Reifenqualm
+Sofort ein Näheereignis mit dem nächsten Gegner in höchstens 2 Meilen Abstand, 2 mehr zu deinem Wurf
+|3330
+Schrottbarrikade
+Du bekommst zwei Schilde, der führende Gegner steht eine Runde
+Teil ausbauen
+Die Schilde eines Gegners deiner Wahl verschwinden, du fährst 6 Meilen
+Magnethaken
+Du nimmst einem Gegner deiner Wahl eine zufällige Karte ab
+Recycling
+Du legst höchstens drei Karten ab, für jede 2 Meilen und eine neue Karte
+Konvoi-Zug
+Du ziehst jemanden aus deinem Team zu dir oder fährst hin, ein Schild. Allein: 5 Meilen und ein Schild
+|3340
+Gemeinsamer Schild
+Du und dein Team bekommt je einen Schild und 3 Meilen. Allein: zwei Schilde und 3 Meilen
+Konvoi-Spitze
+Zwei Runden lang fährt dein Team 4 Meilen weiter. Allein: du selbst
+Funkwarnung
+Angriffssperre und Verlangsamung deines Teams werden aufgehoben, du ziehst eine Karte
+Alles oder nichts
+Würfel: ab 4 14 Meilen, sonst fährst du nächste Runde rückwärts
+Schicksalsrad
+Alle geben zwei zufällige Karten an den Nachbarn
+|3350
+Wetttisch
+Du würfelst gegen einen Gegner deiner Wahl: Der Gewinner fährt 8 Meilen vor, der Verlierer 3 zurück
+Gezinkter Würfel
+Dein erster Wurf in dieser Runde zählt als 5, du fährst 2 Meilen
+Polizeihubschrauber
+Stehen und Verlangsamung bei dir oder im Team werden aufgehoben, 6 Meilen. Oder der Führende wird langsamer und legt eine Karte ab
+Abschleppwagen und Barrikade
+Deine schlechten Zustände werden aufgehoben, ein Schild. Ein Gegner in höchstens 4 Meilen Abstand fällt 2 Meilen zurück und steht
+Strafzettel
+Ein Gegner, der zuletzt mehr als 8 Meilen fuhr, steht und legt eine Karte ab
+|3360
+Straßensperre
+Geheime Barrikade an der nächsten Geländegrenze: Der erste Gegner dort steht
+Schützender Anhänger
+Zwei Schilde, in dieser Runde 3 Meilen mehr
+Straße blockieren
+Gegner höchstens 5 Meilen hinter dir sind eine Runde langsam, du fährst 3 Meilen
+Schwerer Konvoi
+In dieser Runde bringt Sichere Fahrt das Doppelte und einen Schild
+Hupschock
+Spiegel und Beschleunigung der Gegner in höchstens 5 Meilen Abstand verschwinden, sie fallen 2 Meilen zurück
+|3370
+Tempo
+Mechaniker
+Stehst du, wird das zu Zugbeginn aufgehoben
+Auch Verlangsamung dauert eine Runde kürzer
+Zu jedem Zugbeginn endet ein schlechter Zustand, und du gewinnst 1 Meile
+Schmuggler
+Zu 50 Prozent entkommst du schlechten Geländeereignissen
+Du entkommst zu 75 Prozent, Sichere Fahrt 1 Meile weiter
+Keine Geländestrafen, nach einer Runde mit Angriff 3 Meilen
+Drifter
+|3380
+Auf Eis und Schlamm wirst du nicht langsamer und fährst 1 Meile weiter
+Auf Eis und Schlamm 2 Meilen mehr, geglücktes Vollgas 1 Meile mehr
+Bei Vollgas mit 5 und 6 4 Meilen und eine Karte mehr
+Schrottsammler
+Dein erster Angriff oder deine erste Verteidigung pro Runde bringt eine Karte
+Doppelte Chance auf Teile
+Jedes montierte Teil bringt zu Zugbeginn 1 Meile
+Kapitän
+Ist dein Team höchstens 4 Meilen entfernt, bekommt ihr zu Zugbeginn beide 2 Meilen. Allein: zu 25 Prozent ein Schild
+Reichweite 8 Meilen. Allein: zu 40 Prozent ein Schild
+|3390
+Entfernung egal, alle drei Runden ein Schild. Allein: alle zwei Runden ein Schild
+Spieler
+Dreimal pro Rennen darfst du neu würfeln
+Zwei Neuwürfe mehr, bei 5 und 6 2 Meilen
+Zwei Neuwürfe mehr, Vollgas mit 1 und 2 ohne Strafe
+Polizist
+In der Stadt keine schlechten Ereignisse. Wer in höchstens 2 Meilen Abstand Vollgas gibt oder angreift, wird zu 40 Prozent langsamer
+Reichweite 3 Meilen, Chance 60 Prozent
+Chance 75 Prozent, jeder erwischte Gegner bringt dir 2 Meilen
+Lkw-Fahrer
+|3400
+Keine Strafe bei Zusammenstößen, du schiebst Gegner 2 Meilen
+Du schiebst 3 Meilen und bekommst bei Zusammenstößen einen Schild
+Beschleunigung in höchstens 3 Meilen Abstand endet, du schiebst 4 Meilen
+Stadt
+Der Gang bringt höchstens 10 Meilen, Verteidigungskarten kommen öfter
+Autobahn
+Tempokarten bringen 2 Meilen mehr, Näheereignisse sind doppelt so häufig
+Eisberg
+Bei Vollgas drehen 1 und 2 die nächste Runde um, 5 und 6 bringen sechs Meilen mehr
+Schlammwald
+|3410
+Tempo 1 niedriger, seltene Karten kommen öfter
+Wüste
+Zu Zugbeginn bremst in einem von vier Fällen ein Sandsturm, geglückter Angriff und Verteidigung bringen 3 Meilen
+Eis
+Klares Wetter
+Keine besondere Regel
+Starkregen
+Langsame kommen noch weniger weit, Vollgas klappt erst ab 4
+Kartenzahl der Gegner verborgen, Näheereignisse sind häufiger und bringen danach je eine Karte
+V6 mit Doppelturbo
+|3420
+Dein Tempo steigt dauerhaft um 1
+Leiser Auspuff
+Polizeiradar und Radarkontrolle erfassen dich nicht
+Kühlsystem
+Motorüberhitzung und Extreme Hitze wirken nicht
+Schnellzündung
+Vollgas klappt auch mit einer Zahl weniger
+Kryogener Motor
+Deine Beschleunigung dauert eine Runde länger
+Winterreifen mit Spikes
+|3430
+Auf dem Eis drehst du nicht um, den Eisbonus bekommst du schon ab 4
+Schlammreifen mit Profil
+Im Wald wirst du nicht langsamer, der Sumpf wirkt nicht
+Pannensicherer Reifen
+Nägel auf der Straße und Reifen platzen lassen machen nur langsamer
+Breite Sohle
+2 mehr zu deinen Würfen bei Näheereignissen
+Weiche Rennmischung
+In Stadt und auf der Autobahn bringt Sichere Fahrt 2 Meilen mehr
+Saubere Fahrt
+|3440
+Fahr drei Runden in Folge ohne Strafe
+Angriffslust
+Lande drei Angriffe
+Eiserne Wand
+Wehr zwei Angriffe ab oder wirf sie zurück
+6 Meilen und ein Teil
+Eisbrecher
+Durchquere den Eisberg, ohne einmal umzudrehen
+Tuchfühlung
+Erlebe drei Näheereignisse
+|3450
+Risikofreude
+Schaff dreimal Vollgas
+6 Meilen und eine Tempokarte
+Auf Nummer sicher
+Wähle viermal in Folge Sichere Fahrt
+ein Teil und zwei Karten
+Wüstenbezwinger
+Fahr mit mindestens zwei Schilden oder Versicherungen in die Wüste
+Perfekte Reparatur
+Heb drei schlechte Zustände auf
+|3460
+ein Motorteil und 5 Meilen
+Flucht vor dem Radar
+Entkomm zwei schlechten Geländeereignissen
+7 Meilen und die Karte Schleichweg
+Meister der Rutschpartie
+Verbring vier Runden in Eis und Wald
+ein Reifenteil und 5 Meilen
+Recyclingmeister
+Zieh mit deiner Fähigkeit vier Karten
+Treuer Konvoi
+|3470
+Spiel zwei Unterstützungskarten für dein Team. Allein: aktiviere drei Schilde
+6 Meilen, auch für dein Team
+Glücksgott
+Würfle bei zwei Neuwürfen eine 5 oder 6
+8 Meilen und ein Neuwurf
+Ordnung geschaffen
+Brems oder stopp Gegner dreimal
+Herr der Straße
+Schieb bei Zusammenstößen zweimal Gegner weg
+Türkei
+|3480
+Lira
+Lira
+Lira
+Lira
+Hochalmroute
+Seenroute
+Steinhausroute
+Genussroute
+Geschichtsroute
+Meeresroute
+|3490
+Großstädte
+unbebaut
+Zeltplatz
+Pension
+Villa
+Palast
+Startbahnhof
+Kümbet
+Uzungöl
+Reisenachricht
+|3500
+Ayder
+Kars-Zug
+Eğirdir
+Sapanca
+Abant
+Gebirgspass
+Beypazarı
+Windpark
+Safranbolu
+Mardin
+|3510
+Van-Fähre
+Afyon
+Gaziantep
+Teegarten
+Hattuscha
+Göbekli Tepe
+Ephesos
+Kappadokien-Ballon
+Amasra
+Kaş
+|3520
+Bodrum
+Schneesturm
+Izmir
+Thermalbad
+Ankara
+Bosporusfähre
+Brückenmaut
+Istanbul
+Aussichtshügel
+vom Startbahnhof
+|3530
+hat am Startbahnhof gehalten
+beim Halt am Startbahnhof
+an der Brückenmaut
+hat am Gebirgspass Rast gemacht
+hat sich im Teegarten ausgeruht
+im Teegarten
+hat am Aussichtshügel die Aussicht genossen
+hat eine Reisenachricht bekommen
+ist in den Schneesturm geraten und sitzt am Gebirgspass fest
+hat den Schnee überwunden und ist unterwegs
+|3540
+wartet weiter im Schnee
+um die Straße räumen zu lassen
+Straße räumen lassen
+hat die Straße räumen lassen
+ist dank Schneeketten frei
+Schneeketten
+Dein Foto vom Sonnenuntergang kam auf ein Kalenderblatt. Nimm 120 Lira
+Für den Finder deines Regenschirms im Zug hast du Schokolade gekauft. Zahl 30 Lira
+Du hast auf dem Dorffest das Sackhüpfen gewonnen. Nimm 60 Lira
+Vom Käsefest kamst du mit fünf Laiben Käse heim. Zahl 90 Lira
+|3550
+Dein Reisetagebuch erschien in der Zeitung. Nimm 180 Lira
+Deine Thermoskanne ist umgekippt, der Sitz musste gereinigt werden. Zahl 50 Lira
+Du hast für die Fahrgäste Saz gespielt, jeder warf 30 Lira in deinen Hut
+Du hast dem ganzen Wagen Sesamringe spendiert. Zahl jedem Spieler 20 Lira
+Der Express fährt ab. Geh zum Startbahnhof
+Du bist am falschen Bahnsteig eingestiegen. Geh zwei Stationen zurück
+Ein Reiseführer bringt dich zur nächsten Verkehrslinie
+Deine Cousine wartet in Ephesos auf dich. Geh dorthin
+Die Fischer haben dich nach Amasra eingeladen. Geh dorthin
+Die Straßen sind gesperrt
+|3560
+Wintervorbereitung: Die Dächer deiner Unterkünfte wurden überholt. Zahl 30 Lira je Stufe
+Du hast den Tourismuspreis bekommen. Nimm 15 Lira je Besitzkarte
+Du hast eine verlorene Katze zurückgebracht. Nimm 80 Lira
+Dein Gepäck war zu schwer. Zahl 70 Lira
+Du hast Schneeketten gefunden. Heb sie auf, falls du festsitzt
+Ein Lkw-Fahrer hat dir seine Schneeketten geschenkt. Heb sie auf, falls du festsitzt
+Euro
+Euro
+Euro
+Euro
+|3570
+Italien
+Laden
+Kaffeehaus
+Steinhaus
+Syrakus
+Catania
+=
+=
+=
+=
+|3580
+=
+=
+Neapel
+=
+=
+=
+=
+Florenz
+=
+Genua
+|3590
+Turin
+Mailand
+Venedig
+Rom
+Sizilienfähre
+Nachtzug
+Küstenbus
+Gondelfahrt
+Olivenölmühle
+Nudelfabrik
+|3600
+Hafenplatz
+Postkarte
+Leerer Bahnsteig
+Eisdiele
+Bahnstreik
+Autobahnmaut
+Wunschbrunnen
+vom Hafenplatz
+hat am Hafenplatz gehalten
+beim Halt am Hafenplatz
+|3610
+an der Autobahnmaut
+hat am Leeren Bahnsteig ein Sandwich gegessen
+hat sich in der Eisdiele ausgeruht
+in der Eisdiele
+hat eine Postkarte bekommen
+hat sich am Wunschbrunnen etwas gewünscht
+und gewonnen
+in den Wunschbrunnen
+geworfen
+gibt oder nimmt je nach Glück Geld
+|3620
+ist in den Bahnstreik geraten und sitzt am Leeren Bahnsteig fest
+hat einen Reisebus gefunden und ist unterwegs
+wartet weiter am Bahnsteig
+für ein Taxi
+Taxi nehmen
+hat ein Taxi genommen
+ist aufs Fahrrad gesprungen und frei
+Fahrrad
+Omas Soßenrezept hat den Wettbewerb gewonnen. Nimm 120 {0}
+Dein Eis ist aufs Hemd getropft, ab in die Reinigung. Zahl 30 {0}
+|3630
+Du hast auf dem Platz Mandoline gespielt. Nimm 60 {0}
+In der Gondel ist dein Hut ins Wasser gefallen. Zahl 40 {0}
+Dein Mosaik kam ins Museum. Nimm 180 {0}
+Du hast falsch geparkt. Zahl 80 {0}
+Deine Karnevalsmaske gefiel allen, jeder Spieler gab dir 30 {0}
+Du hast dem ganzen Tisch Pizza spendiert. Zahl jedem Spieler 20 {0}
+Das Schiff legt ab. Geh zum Hafenplatz
+Du hast dich in den engen Gassen verlaufen. Geh zwei Stationen zurück
+Der Postbote bringt dich zur nächsten Verkehrslinie
+Deine Ausstellung wird in Florenz eröffnet. Geh dorthin
+|3640
+In Neapel kommt frische Pizza aus dem Ofen. Geh dorthin
+Eine Durchsage aus dem Lautsprecher
+Deine Bauten haben neue Dachziegel bekommen. Zahl 30 {0} je Stufe
+Der Tourismusverband hat dich ausgezeichnet. Nimm 15 {0} je Besitzkarte
+Du hast bei der Weinlese geholfen. Nimm 80 {0}
+Du hast den Kaffee am Tisch statt im Stehen getrunken, das wurde teuer. Zahl 50 {0}
+Der Fahrradhändler hat dir ein neues Fahrrad geschenkt. Heb es auf, falls du festsitzt
+Dein Nachbar hat dir sein altes Fahrrad gegeben. Heb es auf, falls du festsitzt
+England
+Hütte
+|3650
+Herrenhaus
+Burg
+=
+=
+=
+=
+=
+=
+=
+=
+|3660
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+|3670
+=
+London
+Kanalboot
+Dampfzug
+Doppeldeckerbus
+Kanalfähre
+Wollfabrik
+Teelager
+Uhrturm
+Briefkasten
+|3680
+Moorweg

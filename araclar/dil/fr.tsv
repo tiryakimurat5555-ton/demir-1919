@@ -3088,3 +3088,593 @@ Motorun kilitlendi, hızın 2 azaldı	Ton moteur s'est bloqué, tu avances de 2 
 kalkansız yakalandı	a été pris sans bouclier
 Hurda Patlaması	Explosion de Ferraille
 bir kartını kaptırdı	s'est fait prendre une carte
+{0} kartını kaptırdın	On t'a pris la carte {0}
+Attıkların: {0}.	Tu as défaussé : {0}.
+yanına çekildi	a été ramené à côté de toi
+Kaptanın yanına çekildin	Tu as été ramené à côté du capitaine
+Kaptan Emri	Ordre du Capitaine
+Çarktan {0} geldi.	La roue a donné {0}.
+Herkes iki kartını yanındakine verdi.	Chacun a donné deux cartes à son voisin.
+Bahis zarları: {0} {1}, {2} {3}.	Dés du pari : {0} {1}, {2} {3}.
+3 mil geri düştü	a reculé de 3 miles
+Polis Kıskacı	Étau Policier
+kornadan ürktü, 2 mil geri düştü	a eu peur du klaxon et a reculé de 2 miles
+desteden {0} oynadı	a joué de la pioche {0}
+Son Viraj	Dernier Virage
+Sürücünü seç, vitesini ayarla, kartlarınla rakiplerini durdur. Bitişe ilk varan kazanır.	Choisis ton pilote, règle ta vitesse, arrête tes adversaires avec tes cartes. Le premier à l'arrivée gagne.
+Her oyuncu bir sürücü sınıfı ve gizli bir görev seçer. Yarış 0. milden bitişe kadardır; pist beş ortama bölünür: Şehir İçi, Otoyol, Buzlu Dağ, Çamurlu Orman, Çöl.	Chaque joueur choisit une classe de pilote et une mission secrète. La course va du mile 0 à l'arrivée ; la piste a cinq terrains : Ville, Autoroute, Montagne Gelée, Forêt Boueuse et Désert.
+Sıran gelince önce ortam olayı çıkabilir. Sonra en çok iki kart oynar ve vites seçersin. Güvenli Sürüş hızın kadar, yani 5 mil götürür ve bir kart fazla çektirir. Tam Gaz'da zar atılır: 3 ve üstünde 9 mil, altında 3 mil gidersin.	À ton tour, un événement de terrain peut d'abord survenir. Ensuite tu joues deux cartes au plus et tu choisis ta vitesse. Conduite Sûre fait avancer de ta vitesse, soit 5 miles, et donne une carte de plus. Avec Plein Gaz, on lance le dé : à partir de 3 tu fais 9 miles, en dessous 3.
+Her tur sonunda bir kart çekersin. Elinde altıdan çok kart kalırsa fazlasını atarsın.	À la fin de chaque tour, tu pioches une carte. Au-delà de six cartes, tu défausses le surplus.
+Durmuş araç o tur gitmez, yavaşlamış araç yarım gider, ters dönmüş araç geri gider. Durmaktan kurtulan araç bir tur yeniden durdurulamaz.	Une voiture à l'arrêt n'avance pas, une voiture ralentie fait la moitié, une voiture à contresens recule. Qui vient d'être à l'arrêt ne peut pas être arrêté de nouveau pendant un tour.
+Saldırı gelince önce ayna, sonra kalkan, sonra arkadaşının siperi bakılır. Ayna saldırıyı saldırana çevirir, kalkan bir saldırıyı durdurur.	Face à une attaque, on regarde d'abord le miroir, puis le bouclier, puis l'abri de ton équipe. Le miroir renvoie l'attaque, le bouclier en arrête une.
+Turunun sonunda bir rakiple aranda en çok 2 mil varsa yakınlık olayı çıkabilir: omuz atma, rüzgâr tüneli, tampon çarpışması, kart takası, kıvılcım, gölgeleme.	Si un adversaire est à 2 miles au plus à la fin de ton tour, un événement de proximité peut survenir : coup d'épaule, tunnel de vent, choc de pare-chocs, échange de cartes, étincelles ou filature.
+Pistin yüzde otuz beşinde ikinci, yüzde yetmiş beşinde üçüncü seviyeye çıkarsın; sınıfının yeteneği güçlenir. Geri düşsen de seviyen kalır.	À trente-cinq pour cent de la piste tu passes au niveau deux, à soixante-quinze au niveau trois ; le talent de ta classe se renforce. Tu gardes ton niveau même si tu recules.
+Aracında bir motor bir lastik yuvası vardır. Parça bulunca boş yuvaya takılır, yuva doluysa değiştirir ya da hurdaya verip 3 mil alırsın.	Ta voiture a une place pour un moteur et une pour un pneu. Une pièce trouvée va dans la place libre ; si elle est prise, tu échanges ou tu mets la pièce à la ferraille pour 3 miles.
+Hava maçın başında belirlenir. Sağanak yağışta yavaşlayan daha az gider ve Tam Gaz 4 ve üstünde tutar. Gece sisinde rakiplerin kart sayısı gizlenir, yakınlık olayı sıklaşır.	La météo est fixée au début. Sous l'averse, une voiture ralentie avance encore moins et Plein Gaz marche à partir de 4. Dans le brouillard de nuit, le nombre de cartes des adversaires est caché et les événements de proximité sont plus fréquents.
+Biri bitişi geçince tur son oyuncuya kadar tamamlanır. Birden çok geçen varsa bitişi en çok aşan kazanır. Takımlı oyunda takımın bütün araçları geçmelidir; bitiren oyuncu her tur bir destek ya da savunma kartı oynar.	Quand quelqu'un franchit l'arrivée, on finit le tour. S'ils sont plusieurs, celui qui l'a dépassée le plus gagne. En équipe, toutes les voitures doivent arriver ; qui est arrivé joue chaque tour une carte de soutien ou de défense.
+Sınıf: {0}	Classe : {0}
+{0}. seviye: {1}.	Niveau {0} : {1}.
+Takımlı konvoy	Convoi en équipe
+Dört ya da altı kişiyle. Birer atlayarak oturanlar aynı takımdadır. Takım arkadaşına saldırılmaz.	À quatre ou six. Un joueur sur deux est dans la même équipe. On n'attaque pas son équipe.
+Etaplı maç	Course par étapes
+Üç ya da beş yarış, ya da puan hedefi. Kalabalık masada birinci 3, ikinci 1 puan alır; iki kişide ve takımda kazanan 1 puan.	Trois ou cinq courses, ou un objectif de points. À plusieurs, le premier gagne 3 points et le deuxième 1 ; à deux et en équipe, le gagnant reçoit 1 point.
+Kombolar	Combos
+Bazı kartlar uygun anda güçlenir: hızlanmışken Nitro 10 mil, kalkanlıyken Şok Dalgası 5 mil menzil, yavaşlamış rakibe Ters Şerit 2 mil geri iter.	Certaines cartes sont plus fortes au bon moment : Nitro en accélération, 10 miles ; Onde de Choc avec bouclier, 5 miles de portée ; Voie à Contresens sur un adversaire ralenti, 2 miles en arrière.
+Pist	Piste
+60 mil, hızlı	60 miles, rapide
+Her etapta yeni sınıf	Nouvelle classe à chaque étape
+Hava	Météo
+Rastgele	Au hasard
+Sağanak	Averse
+Gece sisi	Brouillard de nuit
+Ortam olayları	Événements de terrain
+Gizli görevler	Missions secrètes
+Araç parçaları	Pièces de voiture
+Yakınlık olayları	Événements de proximité
+Saldırı kartları	Cartes d'attaque
+Efsanevi kartlar	Cartes légendaires
+Sınıf kartları	Cartes de classe
+yeniden	encore
+Gizli görevin {0}: {1}.	Ta mission secrète {0} : {1}.
+yeniden attı, {0} geldi	a relancé, c'est {0}
+Yeniden attın, {0} geldi	Tu as relancé, c'est {0}
+parçayı hurdaya verdi	a mis la pièce à la ferraille
+bir kartını verdi	a donné une carte
+ağacı {0} oyuncusunun önüne devirdi	a fait tomber l'arbre devant {0:d}
+durdu, bu turu bekleyerek geçti	s'est arrêté et a attendu ce tour-ci
+{0} kalkan	{0} boucliers
+ayna	miroir
+duruyor	à l'arrêt
+{0} tur yavaş	ralenti {0} tours
+{0} tur hızlı	rapide {0} tours
+ortam koruması	protection du terrain
+tampon güvencesi	assurance pare-chocs
+vinç hazır	dépanneuse prête
+gizli kalkan	bouclier caché
+sis içinde	dans le brouillard
+güvende	à l'abri
+altında tuzak	piège sous la voiture
+saldıramaz	ne peut pas attaquer
+Tam Gaz kilitli	Plein Gaz bloqué
+hız kartı kilitli	cartes vitesse bloquées
+kart çekemez	ne peut pas piocher
+{0} yeniden atma	{0} relances
+{0}. mil, {1}	mile {0}, {1}
+Sürücü sınıfını seç	Choisis ta classe de pilote
+Gizli görevini seç	Choisis ta mission secrète
+{0} seçim yapıyor	{0} choisit
+. Bir destek kartı oynayabilirsin	. Tu peux jouer une carte de soutien
+. Bu tur gidemezsin	. Tu ne peux pas avancer ce tour-ci
+{0} attın. {1} yeniden atma hakkın var	Tu as fait {0}. Tu as encore {1} relances
+{0} buldun: {1}. Takılı olan {2}: {3}	Tu as trouvé {0} : {1}. Tu as déjà {2} : {3}
+Belediye Tamiri: bir kart ver, bir kalkan al	Travaux Municipaux : donne une carte, reçois un bouclier
+Zincir Takviyesi: bir saldırı kartı ver, 6 mil al	Chaînes de Renfort : donne une carte d'attaque, gagne 6 miles
+Düşen Ağaç: öndeki {0} durabilir	Arbre Tombé : {0}, juste devant, peut être arrêté
+Düşen Ağaç: öndeki  durabilir	Arbre Tombé : la voiture de devant peut être arrêtée
+Kalsın	Laisser
+Hurdaya ver, 3 mil	À la ferraille, 3 miles
+Tak	Monter
+Ağacı devir	Faire tomber l'arbre
+Tam Gaz	Plein Gaz
+Bekle	Attendre
+Kendi aracım	Ma voiture
+Lideri yavaşlat	Ralentir le premier
+Motoru değiştir	Changer le moteur
+Lastiği değiştir	Changer le pneu
+{0} kart at	Défausser {0} cartes
+Kartı oyna	Jouer la carte
+{0}, yanıma çek, bitişte, {1}	{0}, ramener à côté de moi, à l'arrivée, {1}
+{0}, yanıma çek, bitişte	{0}, ramener à côté de moi, à l'arrivée
+{0}, yanıma çek, {1}. mil, {2}	{0}, ramener à côté de moi, mile {1}, {2}
+{0}, yanıma çek, {1}. mil	{0}, ramener à côté de moi, mile {1}
+{0}, yanına git, bitişte, {1}	{0}, le rejoindre, à l'arrivée, {1}
+{0}, yanına git, bitişte	{0}, le rejoindre, à l'arrivée
+{0}, yanına git, {1}. mil, {2}	{0}, le rejoindre, mile {1}, {2}
+{0}, yanına git, {1}. mil	{0}, le rejoindre, mile {1}
+{0}, bitişte, {1}	{0}, à l'arrivée, {1}
+{0}, bitişte	{0}, à l'arrivée
+{0}, {1}. mil, {2}	{0}, mile {1}, {2}
+{0}, {1}. mil	{0}, mile {1}
+Sınıflar	Classes
+Görevler	Missions
+{0}. Ödülü {1}	{0}. Récompense {1}
+Oynanmaz, {0}, {1}, {2} tane	Injouable, {0}, {1}, {2} fois
+Oynanmaz, {0}, {1}	Injouable, {0}, {1}
+{0}, {1}, {2} tane	{0}, {1}, {2} fois
+Sen, {0} {1}. seviye	Toi, {0} niveau {1}
+{0}, {1} {2}. seviye	{0}, {1} niveau {2}
+sana çok yakın	tout près de toi
+Aracın ve görevin	Ta voiture et ta mission
+Pist durumu	État de la piste
+Sen: {0}, sana çok yakın	Toi : {0}, tout près de toi
+{0}: {1}, sana çok yakın	{0} : {1}, tout près de toi
+Ortam ve hava	Terrain et météo
+seçiyor, {0} puan	choisit, {0} points
+{0} {1}. seviye	{0} niveau {1}
+{0}. etap, {1}. tur. Hava: {2}.	Étape {0}, tour {1}. Météo : {2}.
+{0}. tur. Hava: {1}.	Tour {0}. Météo : {1}.
+Lastik	Pneu
+Gizli görev, {0}	Mission secrète, {0}
+Tamamlandı	Accomplie
+{0}. {1} / {2}. Ödülü {3}	{0}. {1} / {2}. Récompense {3}
+Yola Çivi Dök	Clous sur la Route
+Seçtiğin rakip bir tur durur	L'adversaire de ton choix s'arrête un tour
+Ters Şerit	Voie à Contresens
+Seçtiğin rakip bir tur ters gider	L'adversaire de ton choix roule un tour à contresens
+Çamur Sıçrat	Éclaboussure de Boue
+Seçtiğin rakip iki tur yavaşlar	L'adversaire de ton choix est ralenti deux tours
+Radar İhbarı	Signalement Radar
+En öndeki rakip bir tur durur ve rastgele bir kart atar	L'adversaire en tête s'arrête un tour et défausse une carte au hasard
+Şok Dalgası	Onde de Choc
+3 mil içindeki bütün rakipler 3 mil geri gider ve bir tur yavaşlar	Tous les adversaires à 3 miles au plus reculent de 3 miles et ralentissent un tour
+Motor Hararet	Surchauffe Moteur
+Seçtiğin rakip sonraki turunda hız kartı oynayamaz	L'adversaire de ton choix ne peut pas jouer de carte vitesse à son prochain tour
+Yakıt Hortumla	Siphonner l'Essence
+5 mil içindeki bir rakip 3 mil geri, sen 3 mil ileri gidersin	Un adversaire à 5 miles au plus recule de 3, tu avances de 3
+Buz Tuzağı	Piège de Glace
+Seçtiğin rakip bir tur yavaşlar, Buzlu Dağ'daysa ters de gider	L'adversaire de ton choix ralentit un tour ; en Montagne Gelée, il repart aussi à contresens
+Ağır Yük	Lourde Charge
+Seçtiğin rakip sonraki turunda Tam Gaz seçemez	L'adversaire de ton choix ne peut pas choisir Plein Gaz à son prochain tour
+Lastik Patlat	Éclater un Pneu
+Seçtiğin rakip bir tur durur ve bir tur yavaşlar	L'adversaire de ton choix s'arrête un tour et ralentit un tour
+Kör Far	Phares Aveuglants
+Seçtiğin rakip rastgele bir kart atar	L'adversaire de ton choix défausse une carte au hasard
+Zincirleme Kaza	Carambolage
+6 mil içindeki bütün rakipler bir tur durur	Tous les adversaires à 6 miles au plus s'arrêtent un tour
+Gecikmeli Tuzak	Piège à Retardement
+Seçtiğin rakip iki tur sonra 3 mil geri gider ve durur	Dans deux tours, l'adversaire de ton choix recule de 3 miles et s'arrête
+Yan Rüzgâr	Vent Latéral
+Önündeki en yakın rakibin hızı bir tur 2 azalır	L'adversaire le plus proche devant toi avance de 2 de moins pendant un tour
+Karton Kutu Yağmuru	Pluie de Cartons
+Seçtiğin rakip sonraki turunun sonunda kart çekemez	L'adversaire de ton choix ne peut pas piocher à la fin de son prochain tour
+Yakıt Sızıntısı	Fuite d'Essence
+Seçtiğin rakip iki tur Tam Gaz seçemez	L'adversaire de ton choix ne peut pas choisir Plein Gaz pendant deux tours
+Çelik Kalkan	Bouclier d'Acier
+Bir kalkan kazanırsın	Tu gagnes un bouclier
+Çift Kat Zırh	Double Blindage
+İki kalkan kazanırsın	Tu gagnes deux boucliers
+Sigorta Poliçesi	Police d'Assurance
+İki tur ortam cezalarından ve ters gitmekten korunursun	Deux tours de protection contre les pénalités de terrain et le contresens
+Ayna Yansıtma	Reflet du Miroir
+Sana gelen ilk saldırı saldırana döner	La première attaque contre toi revient à l'attaquant
+Acil Çekici	Dépanneuse d'Urgence
+Durma, yavaşlama ve ters gitme silinir	Arrêt, ralentissement et contresens sont effacés
+Tampon Güvencesi	Assurance Pare-chocs
+Sonraki yakınlık çarpışmasını kazanır, 3 mil alırsın	Tu gagnes le prochain choc de proximité et 3 miles
+Yedek Lastik	Roue de Secours
+Yavaşlama silinir, 2 mil ilerlersin	Le ralentissement est effacé, tu avances de 2 miles
+Takım Siperi	Abri d'Équipe
+Arkadaşının kötü durumları silinir, bir kalkan alır. Tek başına: bir kalkan ve 2 mil	Les mauvais états de ton équipe sont effacés, elle reçoit un bouclier. En solo : un bouclier et 2 miles
+Güvenli Çekim	Repli Sûr
+Sıran gelene dek saldırı almazsın, iki kart çekersin. Bu tur saldıramazsın	Jusqu'à ton prochain tour tu ne peux pas être attaqué et tu pioches deux cartes. Ce tour-ci, tu ne peux pas attaquer
+Panik Freni	Frein de Panique
+Ters gitme silinir, 4 mil ilerlersin	Le contresens est effacé, tu avances de 4 miles
+Yedek Yakıt	Essence de Réserve
+Saldırı kilidi ve yavaşlama silinir, 3 mil ilerlersin	Le blocage d'attaque et le ralentissement sont effacés, tu avances de 3 miles
+Gizli Kalkan	Bouclier Caché
+İki tur boyunca tur başında kalkanın yenilenir	Pendant deux tours, ton bouclier se renouvelle au début du tour
+Kurtarma Vinci	Grue de Sauvetage
+Ters gitme yediğin an seni bir kez düzeltir	Te redresse une fois dès qu'on te met à contresens
+Ortam Adaptörü	Adaptateur de Terrain
+Üç tur ortam cezalarından korunursun, bir kart çekersin	Trois tours de protection contre les pénalités de terrain, tu pioches une carte
+Nitro Patlaması	Explosion de Nitro
+Hafif Gaz	Léger Coup de Gaz
+4 mil ilerlersin, bir kart çekersin	Tu avances de 4 miles et tu pioches une carte
+Süper Şarj	Supercharge
+İki tur boyunca hareketine 5 mil eklenir	Pendant deux tours, tu avances de 5 miles de plus
+Kopyala ve Geç	Copier et Doubler
+Önündeki en yakın aracın hızı ve son hareketi kadar ilerlersin	Tu avances de la vitesse et du dernier déplacement de la voiture la plus proche devant toi
+Şans Zarını Zorla	Forcer le Dé
+Zar: 1 ve 2 boş, 3 ve 4 altı mil, 5 ve 6 on iki mil	Dé : 1 et 2 rien, 3 et 4 six miles, 5 et 6 douze miles
+Yanından Sıyrıl	Se Faufiler
+2 mil içinde rakip varsa 8 mil, yoksa 3 mil ilerlersin	Avec un adversaire à 2 miles au plus, tu avances de 8 miles, sinon de 3
+Yer Değiştir	Changement de Place
+8 mil içindeki kalkansız bir araçla yer değiştirirsin, son düzlüktekiyle olmaz	Tu échanges ta place avec une voiture sans bouclier à 8 miles au plus, pas dans la dernière ligne droite
+Ortamı Değiştir	Changer le Terrain
+Bir tur boyunca bütün pist seçtiğin ortam olur	Pendant un tour, toute la piste devient le terrain de ton choix
+Konvoy İtişi	Poussée du Convoi
+Arkadaşın 6 mil ilerler. Tek başına: sen 5 mil ilerlersin	Ton équipe avance de 6 miles. En solo : tu avances de 5 miles
+Çift Hamle	Double Coup
+Bu tur dört karta kadar oynarsın	Ce tour-ci, tu joues jusqu'à quatre cartes
+El Yenile	Nouvelle Main
+Elindeki bütün kartlar değişir, 2 mil ilerlersin	Toutes tes cartes sont changées, tu avances de 2 miles
+Kör Atış	Tir à l'Aveugle
+Desteden bir kart çekilir ve hemen oynanır, oynanamazsa 3 mil	Une carte est piochée et jouée aussitôt ; si c'est impossible, 3 miles
+Ortamdan Güç Al	Force du Terrain
+Şehirde 2, otoyolda 4, buzda 6, ormanda 8, çölde 10 mil ilerlersin	Tu avances de 2 miles en ville, 4 sur autoroute, 6 sur glace, 8 en forêt, 10 dans le désert
+Son Nefes	Dernier Souffle
+Liderin 15 mil gerisindeysen 12 mil, değilsen 4 mil ilerlersin	Si tu es à 15 miles derrière le premier, tu avances de 12 miles, sinon de 4
+Acil Onarım	Réparation d'Urgence
+Bütün kötü durumlar silinir, 3 mil ilerlersin	Tous les mauvais états sont effacés, tu avances de 3 miles
+Sabotaj Anahtarı	Clé de Sabotage
+Kriko ve Parça	Cric et Pièce
+Takılı bir parçan başka parçayla değişir, 3 mil. Yuvaların boşsa parça takılır	Une pièce montée est changée contre une autre, 3 miles. Si une place est libre, une pièce est montée
+Motor Freni Kilidi	Frein Moteur
+Seçtiğin rakibin hızlanması silinir, sonraki tur hızı 2 azalır	L'accélération de l'adversaire de ton choix est effacée, il avance de 2 de moins au prochain tour
+Sahte Plaka	Fausse Plaque
+Gelen ilk saldırı saldırana döner, 3 mil ilerlersin	La première attaque revient à l'attaquant, tu avances de 3 miles
+Kaçak Kestirme	Raccourci Clandestin
+Bir tur ortamdan korunursun, 8 mil ilerlersin	Un tour de protection du terrain, tu avances de 8 miles
+Sis Bombası	Bombe Fumigène
+Sıran gelene dek seçilerek yapılan saldırılar seni bulamaz, 3 mil. Bu tur saldıramazsın	Jusqu'à ton prochain tour, les attaques ciblées ne te trouvent pas, 3 miles. Ce tour-ci, tu ne peux pas attaquer
+Sınır Kapısı	Poste-frontière
+Sonraki ortamın başına geçersin, en çok 10 mil. Son düzlükte 5 mil	Tu passes au début du terrain suivant, 10 miles au plus. Dans la dernière ligne droite, 5 miles
+Keskin Viraj	Virage Serré
+3 mil içindeki rakipler bir tur yavaşlar, sen 5 mil ilerlersin	Les adversaires à 3 miles au plus ralentissent un tour, tu avances de 5 miles
+Geri Vites Drift	Drift en Marche Arrière
+Ters gitme silinir, 4 mil ilerlersin, bu tur hareketine 4 mil eklenir	Le contresens est effacé, tu avances de 4 miles, et de 4 de plus ce tour-ci
+El Freni Dönüşü	Demi-tour au Frein à Main
+4 mil önündeki rakibin önüne geçer, 4 mil daha alırsın, o yavaşlar	Tu doubles un adversaire à 4 miles au plus devant toi, tu avances de 4 de plus et tu le ralentis
+Lastik Yakma	Gomme Brûlée
+2 mil içindeki en yakın rakiple hemen yakınlık olayı, zarına 2 eklenir	Événement de proximité immédiat avec l'adversaire le plus proche à 2 miles au plus, 2 de plus à ton dé
+Hurda Barikat	Barricade de Ferraille
+İki kalkan kazanırsın, en öndeki rakip bir tur durur	Tu gagnes deux boucliers, l'adversaire en tête s'arrête un tour
+Parça Sök	Démonter une Pièce
+Seçtiğin rakibin kalkanları silinir, 6 mil ilerlersin	Les boucliers de l'adversaire de ton choix sont effacés, tu avances de 6 miles
+Mıknatıs Kancası	Crochet Magnétique
+Seçtiğin rakipten rastgele bir kart alırsın	Tu prends une carte au hasard à l'adversaire de ton choix
+Geri Dönüşüm	Recyclage
+En çok üç kart atarsın, her biri için 2 mil ve yeni bir kart	Tu défausses trois cartes au plus ; pour chacune, 2 miles et une nouvelle carte
+Konvoy Çekimi	Remorque du Convoi
+Arkadaşını yanına çeker ya da ona yaklaşırsın, bir kalkan. Tek başına: 5 mil ve bir kalkan	Tu ramènes un équipier à côté de toi ou tu le rejoins, un bouclier. En solo : 5 miles et un bouclier
+Ortak Kalkan	Bouclier Commun
+Sen ve arkadaşın birer kalkan ve 3 mil. Tek başına: iki kalkan ve 3 mil	Toi et ton équipe recevez chacun un bouclier et 3 miles. En solo : deux boucliers et 3 miles
+Konvoy Öncüsü	Tête de Convoi
+Arkadaşının iki tur hareketine 4 mil eklenir. Tek başına: senin	Pendant deux tours, ton équipe avance de 4 miles de plus. En solo : toi
+Telsiz Uyarısı	Alerte Radio
+Takımın saldırı kilidi ve yavaşlaması silinir, bir kart çekersin	Le blocage d'attaque et le ralentissement de ton équipe sont effacés, tu pioches une carte
+Çift ya da Hiç	Quitte ou Double
+Zar: 4 ve üstü 14 mil, değilse sonraki turun ters gider	Dé : à partir de 4, 14 miles, sinon ton prochain tour est à contresens
+Kader Çarkı	Roue du Destin
+Herkes iki rastgele kartını yanındakine verir	Chacun donne deux cartes au hasard à son voisin
+Bahis Masası	Table de Paris
+Seçtiğin rakiple zar atarsınız: kazanan 8 mil ileri, kaybeden 3 mil geri	Tu lances le dé contre l'adversaire de ton choix : le gagnant avance de 8 miles, le perdant recule de 3
+Hileli Zar	Dé Pipé
+Bu turki ilk zarın 5 sayılır, 2 mil ilerlersin	Ton premier dé de ce tour compte pour 5, tu avances de 2 miles
+Polis Helikopteri	Hélicoptère de Police
+Kendinin ya da arkadaşının durması ve yavaşlaması silinir, 6 mil. Ya da lider yavaşlar ve kart atar	Ton arrêt et ton ralentissement, ou ceux de ton équipe, sont effacés, 6 miles. Ou bien le premier ralentit et défausse une carte
+Çekici ve Barikat	Dépanneuse et Barricade
+Kötü durumların silinir, bir kalkan. 4 mil içindeki bir rakip 2 mil geri gider ve durur	Tes mauvais états sont effacés, un bouclier. Un adversaire à 4 miles au plus recule de 2 et s'arrête
+Hız Cezası Makbuzu	Amende pour Vitesse
+Son turunda 8 milden çok giden rakip durur ve kart atar	Un adversaire qui a fait plus de 8 miles à son dernier tour s'arrête et défausse une carte
+Yol Çevirmesi	Barrage Routier
+Sonraki ortam sınırına gizli barikat: ilk geçen rakip durur	Barricade secrète à la prochaine limite de terrain : le premier adversaire qui passe s'arrête
+Koruyucu Dorse	Remorque Protectrice
+İki kalkan, bu tur hareketine 3 mil eklenir	Deux boucliers, tu avances de 3 miles de plus ce tour-ci
+Yolu Kapat	Bloquer la Route
+Arkandaki 5 mil içindeki rakipler bir tur yavaşlar, sen 3 mil ilerlersin	Les adversaires à 5 miles au plus derrière toi ralentissent un tour, tu avances de 3 miles
+Ağır Konvoy	Convoi Lourd
+Bu tur Güvenli Sürüş iki kat gider ve bir kalkan verir	Ce tour-ci, Conduite Sûre avance du double et donne un bouclier
+Korna Şoku	Coup de Klaxon
+5 mil içindeki rakiplerin aynası ve hızlanması silinir, 2 mil geri giderler	Miroir et accélération des adversaires à 5 miles au plus sont effacés, ils reculent de 2 miles
+Hız	Vitesse
+Mekanik	Mécanicien
+Durma cezan tur başında silinir	Ton arrêt est effacé au début du tour
+Yavaşlaman da bir tur kısalır	Le ralentissement dure aussi un tour de moins
+Her tur başında bir kötü durum silinir ve 1 mil alırsın	Au début de chaque tour, un mauvais état est effacé et tu gagnes 1 mile
+Kaçakçı	Contrebandier
+Kötü ortam olaylarından yüzde 50 kaçarsın	Tu échappes aux mauvais événements de terrain 50 fois sur cent
+Kaçma şansı yüzde 75, Güvenli Sürüş 1 mil fazla	Tu y échappes 75 fois sur cent, Conduite Sûre 1 mile de plus
+Ortam cezası almazsın, saldırı yediğin turdan sonra 3 mil alırsın	Pas de pénalité de terrain, 3 miles après un tour où l'on t'a attaqué
+Driftçi	Drifteur
+Buzda ve çamurda yavaşlamaz, 1 mil fazla gidersin	Sur glace et boue, tu ne ralentis pas et tu avances de 1 mile de plus
+Buzda ve çamurda 2 mil fazla, başarılı Tam Gaz 1 mil fazla	Sur glace et boue 2 miles de plus, Plein Gaz réussi 1 mile de plus
+Tam Gaz 5 ve 6 gelirse 4 mil ve bir kart daha	Si Plein Gaz fait 5 ou 6, 4 miles et une carte de plus
+Hurdacı	Ferrailleur
+Turda ilk saldırı ya da savunman bir kart çektirir	Ta première attaque ou défense du tour te fait piocher une carte
+Parça bulma şansın iki katı	Deux fois plus de chances de trouver une pièce
+Takılı her parça tur başında 1 mil verir	Chaque pièce montée donne 1 mile au début du tour
+Kaptan	Capitaine
+Arkadaşın 4 mil içindeyse tur başında ikiniz 2 mil. Tek başına: yüzde 25 kalkan	Si ton équipe est à 4 miles au plus, 2 miles pour chacun au début du tour. En solo : un bouclier 25 fois sur cent
+Menzil 8 mil. Tek başına: yüzde 40 kalkan	Portée 8 miles. En solo : un bouclier 40 fois sur cent
+Mesafe aranmaz, üç turda bir kalkan. Tek başına: iki turda bir kalkan	Quelle que soit la distance, un bouclier tous les trois tours. En solo : un bouclier tous les deux tours
+Kumarbaz	Joueur
+Maçta üç kez zarını yeniden atabilirsin	Tu peux relancer le dé trois fois par course
+İki hak daha, 5 ve 6 atınca 2 mil	Deux relances de plus, 2 miles quand tu fais 5 et 6
+İki hak daha, Tam Gaz 1 ve 2 ceza vermez	Deux relances de plus, Plein Gaz sans pénalité avec 1 et 2
+Polis	Policier
+Şehirde kötü olay almazsın. 2 mil içinde Tam Gaz ya da saldırı yapan yüzde 40 yavaşlar	En ville, pas de mauvais événement. Qui fait Plein Gaz ou attaque à 2 miles au plus ralentit 40 fois sur cent
+Menzil 3 mil, şans yüzde 60	Portée 3 miles, chance 60 pour cent
+Şans yüzde 75, yakaladığın her rakip sana 2 mil verir	Chance 75 pour cent, chaque adversaire attrapé te donne 2 miles
+Kamyoncu	Camionneur
+Çarpışmada ceza almaz, rakibi 2 mil itersin	Pas de pénalité dans les chocs, tu pousses l'adversaire de 2 miles
+İtişin 3 mil, çarpışmadan bir kalkan alırsın	Tu pousses de 3 miles et gagnes un bouclier dans un choc
+3 mil içindekilerin hızlanması silinir, itişin 4 mil	L'accélération à 3 miles au plus est effacée, tu pousses de 4 miles
+Şehir İçi	Ville
+Vites hareketi en çok 10 mil, savunma kartı daha sık gelir	La vitesse donne 10 miles au plus, les cartes de défense sortent plus souvent
+Otoyol	Autoroute
+Hız kartları 2 mil fazla verir, yakınlık olayı iki kat sık	Les cartes vitesse donnent 2 miles de plus, deux fois plus d'événements de proximité
+Buzlu Dağ	Montagne Gelée
+Tam Gaz'da 1 ve 2 sonraki turu ters çevirir, 5 ve 6 altı mil fazla verir	Avec Plein Gaz, 1 et 2 inversent le tour suivant, 5 et 6 donnent six miles de plus
+Çamurlu Orman	Forêt Boueuse
+Hız 1 azalır, nadir kart daha sık gelir	Vitesse réduite de 1, les cartes rares sortent plus souvent
+Çöl	Désert
+Tur başında dörtte bir kum fırtınası yavaşlatır, başarılı saldırı ve savunma 3 mil verir	Au début du tour, une fois sur quatre une tempête de sable te ralentit ; attaque ou défense réussie donne 3 miles
+buz	glace
+Açık hava	Temps clair
+Özel kural yok	Pas de règle spéciale
+Sağanak yağış	Averse
+Yavaşlayan daha az gider, Tam Gaz ancak 4 ve üstünde tutar	Une voiture ralentie avance encore moins, Plein Gaz ne marche qu'à partir de 4
+Rakiplerin kart sayısı gizli, yakınlık olayı daha sık ve sonunda birer kart çekilir	Nombre de cartes des adversaires caché, plus d'événements de proximité, suivis d'une carte pour chacun
+Çift Turbolu V6	V6 Biturbo
+Hızın kalıcı 1 artar	Ta vitesse augmente de 1 pour toujours
+Sessiz Egzoz	Échappement Silencieux
+Polis radarına ve Hız Radarı'na yakalanmazsın	Ni le radar de police ni le Radar de Vitesse ne te détectent
+Soğutma Sistemi	Système de Refroidissement
+Motor Hararet ve Aşırı Sıcak işlemez	Surchauffe Moteur et Chaleur Extrême sont sans effet
+Hızlı Ateşleme	Allumage Rapide
+Tam Gaz bir düşük zarda da tutar	Plein Gaz marche aussi avec un chiffre de moins
+Kriyojenik Motor	Moteur Cryogénique
+Hızlanman bir tur uzun sürer	Ton accélération dure un tour de plus
+Çivili Kış Lastiği	Pneu Neige Clouté
+Buzda ters gitmezsin, buz ödülünü 4'te de alırsın	Sur la glace tu ne repars pas à contresens, et tu as le bonus de glace dès 4
+Paletli Çamur Lastiği	Pneu Boue
+Ormanda yavaşlamazsın, bataklık işlemez	En forêt tu ne ralentis pas, le marécage est sans effet
+Patlamaz Lastik	Pneu Increvable
+Yola Çivi Dök ve Lastik Patlat yalnız yavaşlatır	Clous sur la Route et Éclater un Pneu ne font que ralentir
+Geniş Taban	Large Assise
+Yakınlık zarlarına 2 eklenir	2 de plus à tes dés de proximité
+Yumuşak Yarış Hamuru	Gomme Tendre de Course
+Şehirde ve otoyolda Güvenli Sürüş 2 mil fazla	En ville et sur autoroute, Conduite Sûre 2 miles de plus
+Temiz Sürüş	Conduite Propre
+Üst üste üç tur ceza almadan ilerle	Avance trois tours de suite sans pénalité
+Saldırgan Ruh	Esprit Agressif
+Üç saldırı tuttur	Réussis trois attaques
+Demir Duvar	Mur de Fer
+İki saldırıyı engelle ya da yansıt	Arrête ou renvoie deux attaques
+6 mil ve bir parça	6 miles et une pièce
+Buz Kıran	Brise-glace
+Buzlu Dağ'ı hiç ters gitmeden geç	Traverse la Montagne Gelée sans jamais repartir à contresens
+Yakın Temas	Contact Rapproché
+Üç yakınlık olayı yaşa	Vis trois événements de proximité
+Risk Sever	Goût du Risque
+Üç kez Tam Gaz tuttur	Réussis Plein Gaz trois fois
+6 mil ve bir hız kartı	6 miles et une carte vitesse
+Garantici	Prudence
+Üst üste dört kez Güvenli Sürüş seç	Choisis Conduite Sûre quatre fois de suite
+bir parça ve iki kart	une pièce et deux cartes
+Çöl Fatihi	Conquérant du Désert
+Çöle en az iki kalkan ya da güvenceyle gir	Entre dans le désert avec au moins deux boucliers ou assurances
+Kusursuz Tamir	Réparation Parfaite
+Üç kötü durum sil	Efface trois mauvais états
+bir motor parçası ve 5 mil	une pièce de moteur et 5 miles
+Radardan Kaçış	Échapper au Radar
+İki kötü ortam olayından kaç	Échappe à deux mauvais événements de terrain
+7 mil ve Kaçak Kestirme kartı	7 miles et la carte Raccourci Clandestin
+Kaygan Usta	Maître de la Glisse
+Buzda ve ormanda dört tur geçir	Passe quatre tours sur la glace et en forêt
+bir lastik parçası ve 5 mil	une pièce de pneu et 5 miles
+Geri Dönüşüm Ustası	Maître du Recyclage
+Yeteneğinle dört kart çek	Pioche quatre cartes avec ton talent
+Sadık Konvoy	Convoi Fidèle
+Arkadaşına iki destek kartı oyna. Tek başına: üç kalkan aç	Joue deux cartes de soutien pour ton équipe. En solo : active trois boucliers
+6 mil, arkadaşına da	6 miles, pour ton équipe aussi
+Şans Tanrısı	Dieu de la Chance
+Yeniden attığın iki zar 5 ya da 6 gelsin	Fais 5 ou 6 avec deux dés relancés
+8 mil ve bir yeniden atma hakkı	8 miles et une relance
+Asayiş Sağlandı	Ordre Rétabli
+Rakipleri üç kez yavaşlat ya da durdur	Ralentis ou arrête des adversaires trois fois
+Yolun Hakimi	Maître de la Route
+Çarpışmada rakipleri iki kez it	Pousse des adversaires dans deux chocs
+Türkiye	Turquie
+lira	livres
+liraya	livres
+lirayı	livres
+liran	livres
+Yayla yolu	Route des alpages
+Göl yolu	Route des lacs
+Taş evler yolu	Route des maisons de pierre
+Lezzet yolu	Route des saveurs
+Tarih yolu	Route de l'histoire
+Deniz yolu	Route de la mer
+Büyük şehirler	Grandes villes
+boş arsa	terrain nu
+kamp	camping
+pansiyon	pension
+konak	manoir
+saray	palais
+Hareket garı	Gare de départ
+Kümbet	Kümbet
+Uzungöl	Uzungöl
+Yol haberi	Nouvelle de la route
+Ayder	Ayder
+Kars treni	Train de Kars
+Eğirdir	Eğirdir
+Sapanca	Sapanca
+Abant	Abant
+Dağ geçidi	Col de montagne
+Beypazarı	Beypazarı
+Rüzgâr santrali	Parc éolien
+Safranbolu	Safranbolu
+Mardin	Mardin
+Van feribotu	Ferry de Van
+Afyon	Afyon
+Gaziantep	Gaziantep
+Çay bahçesi	Jardin de thé
+Hattuşa	Hattusa
+Göbeklitepe	Göbekli Tepe
+Efes	Éphèse
+Kapadokya balonu	Montgolfière de Cappadoce
+Amasra	Amasra
+Kaş	Kaş
+Bodrum	Bodrum
+Kar fırtınası	Tempête de neige
+İzmir	Izmir
+Kaplıca	Thermes
+Ankara	Ankara
+Boğaz vapuru	Bateau du Bosphore
+Köprü gişesi	Péage du pont
+İstanbul	Istanbul
+Seyir tepesi	Belvédère
+Hareket garından	à la Gare de départ
+Hareket garında durdu	s'est arrêté à la Gare de départ
+Hareket garında durup	en s'arrêtant à la Gare de départ
+Köprü gişesinde	au Péage du pont
+Dağ geçidi durağında mola verdi	a fait une pause au Col de montagne
+Çay bahçesinde dinlendi	s'est reposé au Jardin de thé
+Çay bahçesinde	au Jardin de thé
+Seyir tepesinde manzaraya baktı	a admiré la vue au Belvédère
+yol haberi aldı	a reçu une nouvelle de la route
+kar fırtınasına yakalandı, Dağ geçidi durağında mahsur kaldı	a été pris dans la tempête de neige et reste bloqué au Col de montagne
+karı aştı, yola çıktı	a franchi la neige et repart
+karda beklemeyi sürdürdü	attend toujours dans la neige
+yolu açtırmak için	pour faire dégager la route
+Yolu açtır	Faire dégager la route
+yolu açtırdı	a fait dégager la route
+kar zinciriyle kurtuldu	s'est libéré avec ses chaînes à neige
+kar zinciri	chaînes à neige
+Çektiğin gün batımı fotoğrafı takvime kapak oldu. 120 lira al	Ta photo de coucher de soleil fait la couverture d'un calendrier. Reçois 120 livres
+Trende unuttuğun şemsiyeyi getirene çikolata aldın. 30 lira öde	Tu as offert du chocolat à qui a rapporté ton parapluie oublié dans le train. Paie 30 livres
+Köy şenliğinde çuval yarışını kazandın. 60 lira al	Tu as gagné la course en sac à la fête du village. Reçois 60 livres
+Peynir festivaline katıldın, eve beş teker peynirle döndün. 90 lira öde	Tu es rentré du festival du fromage avec cinq meules. Paie 90 livres
+Gezi günlüğün gazetede yayımlandı. 180 lira al	Ton journal de voyage est paru dans la presse. Reçois 180 livres
+Termosun devrildi, vagonun koltuğunu temizlettin. 50 lira öde	Ton thermos s'est renversé, il a fallu nettoyer le siège. Paie 50 livres
+Yolculara saz çaldın, şapkana herkes 30 lira attı	Tu as joué du saz pour les passagers, chacun a mis 30 livres dans ton chapeau
+Vagondaki herkese simit ısmarladın. Oyunculara 20’şer lira öde	Tu as offert des anneaux au sésame à tout le wagon. Paie 20 livres à chaque joueur
+Ekspres kalkıyor. Hareket garına git	L'express part. Va à la Gare de départ
+Yanlış perondan bindin. İki durak geri dön	Tu es monté au mauvais quai. Recule de deux étapes
+Rehber seni en yakın ulaşım hattına götürüyor	Un guide t'emmène à la ligne de transport la plus proche
+Kuzenin Efes’te seni bekliyor. Oraya git	Ta cousine t'attend à Éphèse. Vas-y
+Balıkçılar seni Amasra’ya çağırdı. Oraya git	Les pêcheurs t'invitent à Amasra. Vas-y
+Yollar kapandı	Les routes sont coupées
+Kış hazırlığı: bütün konaklama yerlerinin çatısı elden geçti. Her basamak için 30 lira öde	Avant l'hiver, les toits de tes hébergements ont été refaits. Paie 30 livres par niveau
+Turizm ödülü sana verildi. Her tapun için 15 lira al	Tu as reçu le prix du tourisme. Reçois 15 livres par titre
+Kayıp kediyi sahibine ulaştırdın. 80 lira al	Tu as rendu un chat perdu à son maître. Reçois 80 livres
+Fazla bagaj ücreti çıktı. 70 lira öde	Tes bagages sont trop lourds. Paie 70 livres
+Kar zinciri buldun. Mahsur kalınca kullanmak için sakla	Tu as trouvé des chaînes à neige. Garde-les pour te libérer
+Kamyoncu sana kar zincirini armağan etti. Mahsur kalınca kullanmak için sakla	Un camionneur t'a offert ses chaînes à neige. Garde-les pour te libérer
+avro	euros
+avroya	euros
+avroyu	euros
+avron	euros
+İtalya	Italie
+dükkân	boutique
+kahvehane	café
+taş ev	maison de pierre
+Siraküza	Syracuse
+Katanya	Catane
+Palermo	Palerme
+Matera	Matera
+Lecce	Lecce
+Bari	Bari
+Sorrento	Sorrente
+Amalfi	Amalfi
+Napoli	Naples
+Alghero	Alghero
+Cagliari	Cagliari
+Perugia	Pérouse
+Siena	Sienne
+Floransa	Florence
+Verona	Vérone
+Cenova	Gênes
+Torino	Turin
+Milano	Milan
+Venedik	Venise
+Roma	Rome
+Sicilya feribotu	Ferry de Sicile
+Gece treni	Train de nuit
+Sahil otobüsü	Bus de la côte
+Gondol seferi	Tour en gondole
+Zeytinyağı değirmeni	Moulin à huile
+Makarna fabrikası	Usine de pâtes
+Liman meydanı	Place du port
+Kartpostal	Carte postale
+Boş peron	Quai vide
+Dondurmacı	Glacier du coin
+Tren grevi	Grève des trains
+Otoyol gişesi	Péage de l'autoroute
+Dilek çeşmesi	Fontaine aux vœux
+Liman meydanından	à la Place du port
+Liman meydanında durdu	s'est arrêté à la Place du port
+Liman meydanında durup	en s'arrêtant à la Place du port
+Otoyol gişesinde	au Péage de l'autoroute
+Boş peron durağında sandviç yedi	a mangé un sandwich au Quai vide
+Dondurmacıda dinlendi	s'est reposé chez le Glacier du coin
+Dondurmacıda	chez le Glacier du coin
+kartpostal aldı	a reçu une carte postale
+Dilek çeşmesinde dilek tuttu	a fait un vœu à la Fontaine aux vœux
+kazandı	et a gagné
+Dilek çeşmesine	dans la Fontaine aux vœux
+attı	a jeté
+şansına göre para verir ya da alır	donne ou prend de l'argent selon la chance
+tren grevine denk geldi, Boş peron durağında mahsur kaldı	est tombé sur la grève des trains et reste bloqué au Quai vide
+yolcu otobüsü buldu, yola çıktı	a trouvé un car et repart
+peronda beklemeyi sürdürdü	attend toujours sur le quai
+taksi tutmak için	pour prendre un taxi
+Taksi tut	Prendre un taxi
+taksi tuttu	a pris un taxi
+bisiklete atladı, kurtuldu	a sauté sur un vélo et s'est libéré
+bisiklet	vélo
+Ninenin sos tarifi yarışmayı kazandı. 120 {0} al	La recette de sauce de ta grand-mère a gagné le concours. Reçois 120 {0}
+Dondurman gömleğine aktı, temizleyiciye uğradın. 30 {0} öde	Ta glace a coulé sur ta chemise, direction le pressing. Paie 30 {0}
+Meydanda mandolin çaldın. 60 {0} al	Tu as joué de la mandoline sur la place. Reçois 60 {0}
+Gondolda şapkanı suya düşürdün. 40 {0} öde	En gondole, ton chapeau est tombé à l'eau. Paie 40 {0}
+Yaptığın mozaik müzeye alındı. 180 {0} al	Ta mosaïque entre au musée. Reçois 180 {0}
+Yanlış yere park ettin. 80 {0} öde	Tu es mal garé. Paie 80 {0}
+Karnaval maskeni herkes beğendi, oyuncular 30’ar {0} verdi	Ton masque de carnaval a plu à tout le monde, chaque joueur te donne 30 {0}
+Bütün masaya pizza ısmarladın. Oyunculara 20’şer {0} öde	Tu as offert la pizza à toute la table. Paie 20 {0} à chaque joueur
+Vapur kalkıyor. Liman meydanına git	Le bateau part. Va à la Place du port
+Dar sokaklarda kayboldun. İki durak geri dön	Tu t'es perdu dans les ruelles. Recule de deux étapes
+Postacı seni en yakın ulaşım hattına bırakıyor	Le facteur te dépose à la ligne de transport la plus proche
+Floransa’da sergin açılıyor. Oraya git	Ton exposition ouvre à Florence. Vas-y
+Napoli’de fırından yeni pizza çıktı. Oraya git	À Naples, une pizza sort du four. Vas-y
+Hoparlör bir şey duyuruyor	Le haut-parleur annonce quelque chose
+Yapılarının kiremitleri yenilendi. Her basamak için 30 {0} öde	Les tuiles de tes constructions ont été refaites. Paie 30 {0} par niveau
+Turizm derneği seni ödüllendirdi. Her tapun için 15 {0} al	L'office du tourisme t'a récompensé. Reçois 15 {0} par titre
+Bağ bozumuna yardım ettin. 80 {0} al	Tu as aidé aux vendanges. Reçois 80 {0}
+Kahveni ayakta değil masada içtin, hesap kabardı. 50 {0} öde	Tu as bu ton café à table et pas au comptoir, l'addition a grimpé. Paie 50 {0}
+Bisikletçi sana yeni bir bisiklet armağan etti. Mahsur kalınca kullanmak için sakla	Le marchand de vélos t'en a offert un neuf. Garde-le pour te libérer
+Komşun eski bisikletini verdi. Mahsur kalınca kullanmak için sakla	Ton voisin t'a donné son vieux vélo. Garde-le pour te libérer
+İngiltere	Angleterre
+kulübe	chaumière
+malikâne	manoir anglais
+kale	château
+Hastings	Hastings
+Portsmouth	Portsmouth
+Brighton	Brighton
+Penzance	Penzance
+Plymouth	Plymouth
+Bristol	Bristol
+Derby	Derby
+Coventry	Coventry
+Nottingham	Nottingham
+Kendal	Kendal
+Keswick	Keswick
+Windermere	Windermere
+Leeds	Leeds
+Newcastle	Newcastle
+York	York
+Liverpool	Liverpool
+Manchester	Manchester
+Cambridge	Cambridge
+Oxford	Oxford
+Londra	Londres
+Kanal teknesi	Péniche du canal
+Buharlı tren	Train à vapeur
+Çift katlı otobüs	Bus à deux étages
+Manş feribotu	Ferry de la Manche
+Yün fabrikası	Usine de laine
+Çay deposu	Entrepôt de thé
+Saat kulesi	Tour de l'horloge
+Posta kutusu	Boîte aux lettres
+Bataklık yolu	Chemin du marais

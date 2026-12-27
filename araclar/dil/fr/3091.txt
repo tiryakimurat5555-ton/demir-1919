@@ -1,0 +1,649 @@
+On t'a pris la carte {0}
+Tu as défaussé : {0}.
+a été ramené à côté de toi
+Tu as été ramené à côté du capitaine
+Ordre du Capitaine
+La roue a donné {0}.
+Chacun a donné deux cartes à son voisin.
+Dés du pari : {0} {1}, {2} {3}.
+a reculé de 3 miles
+|3100
+Étau Policier
+a eu peur du klaxon et a reculé de 2 miles
+a joué de la pioche {0}
+Dernier Virage
+Choisis ton pilote, règle ta vitesse, arrête tes adversaires avec tes cartes. Le premier à l'arrivée gagne.
+Chaque joueur choisit une classe de pilote et une mission secrète. La course va du mile 0 à l'arrivée ; la piste a cinq terrains : Ville, Autoroute, Montagne Gelée, Forêt Boueuse et Désert.
+À ton tour, un événement de terrain peut d'abord survenir. Ensuite tu joues deux cartes au plus et tu choisis ta vitesse. Conduite Sûre fait avancer de ta vitesse, soit 5 miles, et donne une carte de plus. Avec Plein Gaz, on lance le dé : à partir de 3 tu fais 9 miles, en dessous 3.
+À la fin de chaque tour, tu pioches une carte. Au-delà de six cartes, tu défausses le surplus.
+Une voiture à l'arrêt n'avance pas, une voiture ralentie fait la moitié, une voiture à contresens recule. Qui vient d'être à l'arrêt ne peut pas être arrêté de nouveau pendant un tour.
+Face à une attaque, on regarde d'abord le miroir, puis le bouclier, puis l'abri de ton équipe. Le miroir renvoie l'attaque, le bouclier en arrête une.
+|3110
+Si un adversaire est à 2 miles au plus à la fin de ton tour, un événement de proximité peut survenir : coup d'épaule, tunnel de vent, choc de pare-chocs, échange de cartes, étincelles ou filature.
+À trente-cinq pour cent de la piste tu passes au niveau deux, à soixante-quinze au niveau trois ; le talent de ta classe se renforce. Tu gardes ton niveau même si tu recules.
+Ta voiture a une place pour un moteur et une pour un pneu. Une pièce trouvée va dans la place libre ; si elle est prise, tu échanges ou tu mets la pièce à la ferraille pour 3 miles.
+La météo est fixée au début. Sous l'averse, une voiture ralentie avance encore moins et Plein Gaz marche à partir de 4. Dans le brouillard de nuit, le nombre de cartes des adversaires est caché et les événements de proximité sont plus fréquents.
+Quand quelqu'un franchit l'arrivée, on finit le tour. S'ils sont plusieurs, celui qui l'a dépassée le plus gagne. En équipe, toutes les voitures doivent arriver ; qui est arrivé joue chaque tour une carte de soutien ou de défense.
+Classe : {0}
+Niveau {0} : {1}.
+Convoi en équipe
+À quatre ou six. Un joueur sur deux est dans la même équipe. On n'attaque pas son équipe.
+Course par étapes
+|3120
+Trois ou cinq courses, ou un objectif de points. À plusieurs, le premier gagne 3 points et le deuxième 1 ; à deux et en équipe, le gagnant reçoit 1 point.
+Combos
+Certaines cartes sont plus fortes au bon moment : Nitro en accélération, 10 miles ; Onde de Choc avec bouclier, 5 miles de portée ; Voie à Contresens sur un adversaire ralenti, 2 miles en arrière.
+Piste
+60 miles, rapide
+Nouvelle classe à chaque étape
+Météo
+Au hasard
+Averse
+Brouillard de nuit
+|3130
+Événements de terrain
+Missions secrètes
+Pièces de voiture
+Événements de proximité
+Cartes d'attaque
+Cartes légendaires
+Cartes de classe
+encore
+Ta mission secrète {0} : {1}.
+a relancé, c'est {0}
+|3140
+Tu as relancé, c'est {0}
+a mis la pièce à la ferraille
+a donné une carte
+a fait tomber l'arbre devant {0:d}
+s'est arrêté et a attendu ce tour-ci
+{0} boucliers
+miroir
+à l'arrêt
+ralenti {0} tours
+rapide {0} tours
+|3150
+protection du terrain
+assurance pare-chocs
+dépanneuse prête
+bouclier caché
+dans le brouillard
+à l'abri
+piège sous la voiture
+ne peut pas attaquer
+Plein Gaz bloqué
+cartes vitesse bloquées
+|3160
+ne peut pas piocher
+{0} relances
+mile {0}, {1}
+Choisis ta classe de pilote
+Choisis ta mission secrète
+{0} choisit
+. Tu peux jouer une carte de soutien
+. Tu ne peux pas avancer ce tour-ci
+Tu as fait {0}. Tu as encore {1} relances
+Tu as trouvé {0} : {1}. Tu as déjà {2} : {3}
+|3170
+Travaux Municipaux : donne une carte, reçois un bouclier
+Chaînes de Renfort : donne une carte d'attaque, gagne 6 miles
+Arbre Tombé : {0}, juste devant, peut être arrêté
+Arbre Tombé : la voiture de devant peut être arrêtée
+Laisser
+À la ferraille, 3 miles
+Monter
+Faire tomber l'arbre
+Plein Gaz
+Attendre
+|3180
+Ma voiture
+Ralentir le premier
+Changer le moteur
+Changer le pneu
+Défausser {0} cartes
+Jouer la carte
+{0}, ramener à côté de moi, à l'arrivée, {1}
+{0}, ramener à côté de moi, à l'arrivée
+{0}, ramener à côté de moi, mile {1}, {2}
+{0}, ramener à côté de moi, mile {1}
+|3190
+{0}, le rejoindre, à l'arrivée, {1}
+{0}, le rejoindre, à l'arrivée
+{0}, le rejoindre, mile {1}, {2}
+{0}, le rejoindre, mile {1}
+{0}, à l'arrivée, {1}
+{0}, à l'arrivée
+{0}, mile {1}, {2}
+{0}, mile {1}
+Classes
+Missions
+|3200
+{0}. Récompense {1}
+Injouable, {0}, {1}, {2} fois
+Injouable, {0}, {1}
+{0}, {1}, {2} fois
+Toi, {0} niveau {1}
+{0}, {1} niveau {2}
+tout près de toi
+Ta voiture et ta mission
+État de la piste
+Toi : {0}, tout près de toi
+|3210
+{0} : {1}, tout près de toi
+Terrain et météo
+choisit, {0} points
+{0} niveau {1}
+Étape {0}, tour {1}. Météo : {2}.
+Tour {0}. Météo : {1}.
+Pneu
+Mission secrète, {0}
+Accomplie
+{0}. {1} / {2}. Récompense {3}
+|3220
+Clous sur la Route
+L'adversaire de ton choix s'arrête un tour
+Voie à Contresens
+L'adversaire de ton choix roule un tour à contresens
+Éclaboussure de Boue
+L'adversaire de ton choix est ralenti deux tours
+Signalement Radar
+L'adversaire en tête s'arrête un tour et défausse une carte au hasard
+Onde de Choc
+Tous les adversaires à 3 miles au plus reculent de 3 miles et ralentissent un tour
+|3230
+Surchauffe Moteur
+L'adversaire de ton choix ne peut pas jouer de carte vitesse à son prochain tour
+Siphonner l'Essence
+Un adversaire à 5 miles au plus recule de 3, tu avances de 3
+Piège de Glace
+L'adversaire de ton choix ralentit un tour ; en Montagne Gelée, il repart aussi à contresens
+Lourde Charge
+L'adversaire de ton choix ne peut pas choisir Plein Gaz à son prochain tour
+Éclater un Pneu
+L'adversaire de ton choix s'arrête un tour et ralentit un tour
+|3240
+Phares Aveuglants
+L'adversaire de ton choix défausse une carte au hasard
+Carambolage
+Tous les adversaires à 6 miles au plus s'arrêtent un tour
+Piège à Retardement
+Dans deux tours, l'adversaire de ton choix recule de 3 miles et s'arrête
+Vent Latéral
+L'adversaire le plus proche devant toi avance de 2 de moins pendant un tour
+Pluie de Cartons
+L'adversaire de ton choix ne peut pas piocher à la fin de son prochain tour
+|3250
+Fuite d'Essence
+L'adversaire de ton choix ne peut pas choisir Plein Gaz pendant deux tours
+Bouclier d'Acier
+Tu gagnes un bouclier
+Double Blindage
+Tu gagnes deux boucliers
+Police d'Assurance
+Deux tours de protection contre les pénalités de terrain et le contresens
+Reflet du Miroir
+La première attaque contre toi revient à l'attaquant
+|3260
+Dépanneuse d'Urgence
+Arrêt, ralentissement et contresens sont effacés
+Assurance Pare-chocs
+Tu gagnes le prochain choc de proximité et 3 miles
+Roue de Secours
+Le ralentissement est effacé, tu avances de 2 miles
+Abri d'Équipe
+Les mauvais états de ton équipe sont effacés, elle reçoit un bouclier. En solo : un bouclier et 2 miles
+Repli Sûr
+Jusqu'à ton prochain tour tu ne peux pas être attaqué et tu pioches deux cartes. Ce tour-ci, tu ne peux pas attaquer
+|3270
+Frein de Panique
+Le contresens est effacé, tu avances de 4 miles
+Essence de Réserve
+Le blocage d'attaque et le ralentissement sont effacés, tu avances de 3 miles
+Bouclier Caché
+Pendant deux tours, ton bouclier se renouvelle au début du tour
+Grue de Sauvetage
+Te redresse une fois dès qu'on te met à contresens
+Adaptateur de Terrain
+Trois tours de protection contre les pénalités de terrain, tu pioches une carte
+|3280
+Explosion de Nitro
+Léger Coup de Gaz
+Tu avances de 4 miles et tu pioches une carte
+Supercharge
+Pendant deux tours, tu avances de 5 miles de plus
+Copier et Doubler
+Tu avances de la vitesse et du dernier déplacement de la voiture la plus proche devant toi
+Forcer le Dé
+Dé : 1 et 2 rien, 3 et 4 six miles, 5 et 6 douze miles
+Se Faufiler
+|3290
+Avec un adversaire à 2 miles au plus, tu avances de 8 miles, sinon de 3
+Changement de Place
+Tu échanges ta place avec une voiture sans bouclier à 8 miles au plus, pas dans la dernière ligne droite
+Changer le Terrain
+Pendant un tour, toute la piste devient le terrain de ton choix
+Poussée du Convoi
+Ton équipe avance de 6 miles. En solo : tu avances de 5 miles
+Double Coup
+Ce tour-ci, tu joues jusqu'à quatre cartes
+Nouvelle Main
+|3300
+Toutes tes cartes sont changées, tu avances de 2 miles
+Tir à l'Aveugle
+Une carte est piochée et jouée aussitôt ; si c'est impossible, 3 miles
+Force du Terrain
+Tu avances de 2 miles en ville, 4 sur autoroute, 6 sur glace, 8 en forêt, 10 dans le désert
+Dernier Souffle
+Si tu es à 15 miles derrière le premier, tu avances de 12 miles, sinon de 4
+Réparation d'Urgence
+Tous les mauvais états sont effacés, tu avances de 3 miles
+Clé de Sabotage
+|3310
+Cric et Pièce
+Une pièce montée est changée contre une autre, 3 miles. Si une place est libre, une pièce est montée
+Frein Moteur
+L'accélération de l'adversaire de ton choix est effacée, il avance de 2 de moins au prochain tour
+Fausse Plaque
+La première attaque revient à l'attaquant, tu avances de 3 miles
+Raccourci Clandestin
+Un tour de protection du terrain, tu avances de 8 miles
+Bombe Fumigène
+Jusqu'à ton prochain tour, les attaques ciblées ne te trouvent pas, 3 miles. Ce tour-ci, tu ne peux pas attaquer
+|3320
+Poste-frontière
+Tu passes au début du terrain suivant, 10 miles au plus. Dans la dernière ligne droite, 5 miles
+Virage Serré
+Les adversaires à 3 miles au plus ralentissent un tour, tu avances de 5 miles
+Drift en Marche Arrière
+Le contresens est effacé, tu avances de 4 miles, et de 4 de plus ce tour-ci
+Demi-tour au Frein à Main
+Tu doubles un adversaire à 4 miles au plus devant toi, tu avances de 4 de plus et tu le ralentis
+Gomme Brûlée
+Événement de proximité immédiat avec l'adversaire le plus proche à 2 miles au plus, 2 de plus à ton dé
+|3330
+Barricade de Ferraille
+Tu gagnes deux boucliers, l'adversaire en tête s'arrête un tour
+Démonter une Pièce
+Les boucliers de l'adversaire de ton choix sont effacés, tu avances de 6 miles
+Crochet Magnétique
+Tu prends une carte au hasard à l'adversaire de ton choix
+Recyclage
+Tu défausses trois cartes au plus ; pour chacune, 2 miles et une nouvelle carte
+Remorque du Convoi
+Tu ramènes un équipier à côté de toi ou tu le rejoins, un bouclier. En solo : 5 miles et un bouclier
+|3340
+Bouclier Commun
+Toi et ton équipe recevez chacun un bouclier et 3 miles. En solo : deux boucliers et 3 miles
+Tête de Convoi
+Pendant deux tours, ton équipe avance de 4 miles de plus. En solo : toi
+Alerte Radio
+Le blocage d'attaque et le ralentissement de ton équipe sont effacés, tu pioches une carte
+Quitte ou Double
+Dé : à partir de 4, 14 miles, sinon ton prochain tour est à contresens
+Roue du Destin
+Chacun donne deux cartes au hasard à son voisin
+|3350
+Table de Paris
+Tu lances le dé contre l'adversaire de ton choix : le gagnant avance de 8 miles, le perdant recule de 3
+Dé Pipé
+Ton premier dé de ce tour compte pour 5, tu avances de 2 miles
+Hélicoptère de Police
+Ton arrêt et ton ralentissement, ou ceux de ton équipe, sont effacés, 6 miles. Ou bien le premier ralentit et défausse une carte
+Dépanneuse et Barricade
+Tes mauvais états sont effacés, un bouclier. Un adversaire à 4 miles au plus recule de 2 et s'arrête
+Amende pour Vitesse
+Un adversaire qui a fait plus de 8 miles à son dernier tour s'arrête et défausse une carte
+|3360
+Barrage Routier
+Barricade secrète à la prochaine limite de terrain : le premier adversaire qui passe s'arrête
+Remorque Protectrice
+Deux boucliers, tu avances de 3 miles de plus ce tour-ci
+Bloquer la Route
+Les adversaires à 5 miles au plus derrière toi ralentissent un tour, tu avances de 3 miles
+Convoi Lourd
+Ce tour-ci, Conduite Sûre avance du double et donne un bouclier
+Coup de Klaxon
+Miroir et accélération des adversaires à 5 miles au plus sont effacés, ils reculent de 2 miles
+|3370
+Vitesse
+Mécanicien
+Ton arrêt est effacé au début du tour
+Le ralentissement dure aussi un tour de moins
+Au début de chaque tour, un mauvais état est effacé et tu gagnes 1 mile
+Contrebandier
+Tu échappes aux mauvais événements de terrain 50 fois sur cent
+Tu y échappes 75 fois sur cent, Conduite Sûre 1 mile de plus
+Pas de pénalité de terrain, 3 miles après un tour où l'on t'a attaqué
+Drifteur
+|3380
+Sur glace et boue, tu ne ralentis pas et tu avances de 1 mile de plus
+Sur glace et boue 2 miles de plus, Plein Gaz réussi 1 mile de plus
+Si Plein Gaz fait 5 ou 6, 4 miles et une carte de plus
+Ferrailleur
+Ta première attaque ou défense du tour te fait piocher une carte
+Deux fois plus de chances de trouver une pièce
+Chaque pièce montée donne 1 mile au début du tour
+Capitaine
+Si ton équipe est à 4 miles au plus, 2 miles pour chacun au début du tour. En solo : un bouclier 25 fois sur cent
+Portée 8 miles. En solo : un bouclier 40 fois sur cent
+|3390
+Quelle que soit la distance, un bouclier tous les trois tours. En solo : un bouclier tous les deux tours
+Joueur
+Tu peux relancer le dé trois fois par course
+Deux relances de plus, 2 miles quand tu fais 5 et 6
+Deux relances de plus, Plein Gaz sans pénalité avec 1 et 2
+Policier
+En ville, pas de mauvais événement. Qui fait Plein Gaz ou attaque à 2 miles au plus ralentit 40 fois sur cent
+Portée 3 miles, chance 60 pour cent
+Chance 75 pour cent, chaque adversaire attrapé te donne 2 miles
+Camionneur
+|3400
+Pas de pénalité dans les chocs, tu pousses l'adversaire de 2 miles
+Tu pousses de 3 miles et gagnes un bouclier dans un choc
+L'accélération à 3 miles au plus est effacée, tu pousses de 4 miles
+Ville
+La vitesse donne 10 miles au plus, les cartes de défense sortent plus souvent
+Autoroute
+Les cartes vitesse donnent 2 miles de plus, deux fois plus d'événements de proximité
+Montagne Gelée
+Avec Plein Gaz, 1 et 2 inversent le tour suivant, 5 et 6 donnent six miles de plus
+Forêt Boueuse
+|3410
+Vitesse réduite de 1, les cartes rares sortent plus souvent
+Désert
+Au début du tour, une fois sur quatre une tempête de sable te ralentit ; attaque ou défense réussie donne 3 miles
+glace
+Temps clair
+Pas de règle spéciale
+Averse
+Une voiture ralentie avance encore moins, Plein Gaz ne marche qu'à partir de 4
+Nombre de cartes des adversaires caché, plus d'événements de proximité, suivis d'une carte pour chacun
+V6 Biturbo
+|3420
+Ta vitesse augmente de 1 pour toujours
+Échappement Silencieux
+Ni le radar de police ni le Radar de Vitesse ne te détectent
+Système de Refroidissement
+Surchauffe Moteur et Chaleur Extrême sont sans effet
+Allumage Rapide
+Plein Gaz marche aussi avec un chiffre de moins
+Moteur Cryogénique
+Ton accélération dure un tour de plus
+Pneu Neige Clouté
+|3430
+Sur la glace tu ne repars pas à contresens, et tu as le bonus de glace dès 4
+Pneu Boue
+En forêt tu ne ralentis pas, le marécage est sans effet
+Pneu Increvable
+Clous sur la Route et Éclater un Pneu ne font que ralentir
+Large Assise
+2 de plus à tes dés de proximité
+Gomme Tendre de Course
+En ville et sur autoroute, Conduite Sûre 2 miles de plus
+Conduite Propre
+|3440
+Avance trois tours de suite sans pénalité
+Esprit Agressif
+Réussis trois attaques
+Mur de Fer
+Arrête ou renvoie deux attaques
+6 miles et une pièce
+Brise-glace
+Traverse la Montagne Gelée sans jamais repartir à contresens
+Contact Rapproché
+Vis trois événements de proximité
+|3450
+Goût du Risque
+Réussis Plein Gaz trois fois
+6 miles et une carte vitesse
+Prudence
+Choisis Conduite Sûre quatre fois de suite
+une pièce et deux cartes
+Conquérant du Désert
+Entre dans le désert avec au moins deux boucliers ou assurances
+Réparation Parfaite
+Efface trois mauvais états
+|3460
+une pièce de moteur et 5 miles
+Échapper au Radar
+Échappe à deux mauvais événements de terrain
+7 miles et la carte Raccourci Clandestin
+Maître de la Glisse
+Passe quatre tours sur la glace et en forêt
+une pièce de pneu et 5 miles
+Maître du Recyclage
+Pioche quatre cartes avec ton talent
+Convoi Fidèle
+|3470
+Joue deux cartes de soutien pour ton équipe. En solo : active trois boucliers
+6 miles, pour ton équipe aussi
+Dieu de la Chance
+Fais 5 ou 6 avec deux dés relancés
+8 miles et une relance
+Ordre Rétabli
+Ralentis ou arrête des adversaires trois fois
+Maître de la Route
+Pousse des adversaires dans deux chocs
+Turquie
+|3480
+livres
+livres
+livres
+livres
+Route des alpages
+Route des lacs
+Route des maisons de pierre
+Route des saveurs
+Route de l'histoire
+Route de la mer
+|3490
+Grandes villes
+terrain nu
+camping
+pension
+manoir
+palais
+Gare de départ
+Kümbet
+Uzungöl
+Nouvelle de la route
+|3500
+Ayder
+Train de Kars
+Eğirdir
+Sapanca
+Abant
+Col de montagne
+Beypazarı
+Parc éolien
+Safranbolu
+Mardin
+|3510
+Ferry de Van
+Afyon
+Gaziantep
+Jardin de thé
+Hattusa
+Göbekli Tepe
+Éphèse
+Montgolfière de Cappadoce
+Amasra
+Kaş
+|3520
+Bodrum
+Tempête de neige
+Izmir
+Thermes
+Ankara
+Bateau du Bosphore
+Péage du pont
+Istanbul
+Belvédère
+à la Gare de départ
+|3530
+s'est arrêté à la Gare de départ
+en s'arrêtant à la Gare de départ
+au Péage du pont
+a fait une pause au Col de montagne
+s'est reposé au Jardin de thé
+au Jardin de thé
+a admiré la vue au Belvédère
+a reçu une nouvelle de la route
+a été pris dans la tempête de neige et reste bloqué au Col de montagne
+a franchi la neige et repart
+|3540
+attend toujours dans la neige
+pour faire dégager la route
+Faire dégager la route
+a fait dégager la route
+s'est libéré avec ses chaînes à neige
+chaînes à neige
+Ta photo de coucher de soleil fait la couverture d'un calendrier. Reçois 120 livres
+Tu as offert du chocolat à qui a rapporté ton parapluie oublié dans le train. Paie 30 livres
+Tu as gagné la course en sac à la fête du village. Reçois 60 livres
+Tu es rentré du festival du fromage avec cinq meules. Paie 90 livres
+|3550
+Ton journal de voyage est paru dans la presse. Reçois 180 livres
+Ton thermos s'est renversé, il a fallu nettoyer le siège. Paie 50 livres
+Tu as joué du saz pour les passagers, chacun a mis 30 livres dans ton chapeau
+Tu as offert des anneaux au sésame à tout le wagon. Paie 20 livres à chaque joueur
+L'express part. Va à la Gare de départ
+Tu es monté au mauvais quai. Recule de deux étapes
+Un guide t'emmène à la ligne de transport la plus proche
+Ta cousine t'attend à Éphèse. Vas-y
+Les pêcheurs t'invitent à Amasra. Vas-y
+Les routes sont coupées
+|3560
+Avant l'hiver, les toits de tes hébergements ont été refaits. Paie 30 livres par niveau
+Tu as reçu le prix du tourisme. Reçois 15 livres par titre
+Tu as rendu un chat perdu à son maître. Reçois 80 livres
+Tes bagages sont trop lourds. Paie 70 livres
+Tu as trouvé des chaînes à neige. Garde-les pour te libérer
+Un camionneur t'a offert ses chaînes à neige. Garde-les pour te libérer
+euros
+euros
+euros
+euros
+|3570
+Italie
+boutique
+café
+maison de pierre
+Syracuse
+Catane
+Palerme
+=
+=
+=
+|3580
+Sorrente
+=
+Naples
+=
+=
+Pérouse
+Sienne
+Florence
+Vérone
+Gênes
+|3590
+Turin
+Milan
+Venise
+Rome
+Ferry de Sicile
+Train de nuit
+Bus de la côte
+Tour en gondole
+Moulin à huile
+Usine de pâtes
+|3600
+Place du port
+Carte postale
+Quai vide
+Glacier du coin
+Grève des trains
+Péage de l'autoroute
+Fontaine aux vœux
+à la Place du port
+s'est arrêté à la Place du port
+en s'arrêtant à la Place du port
+|3610
+au Péage de l'autoroute
+a mangé un sandwich au Quai vide
+s'est reposé chez le Glacier du coin
+chez le Glacier du coin
+a reçu une carte postale
+a fait un vœu à la Fontaine aux vœux
+et a gagné
+dans la Fontaine aux vœux
+a jeté
+donne ou prend de l'argent selon la chance
+|3620
+est tombé sur la grève des trains et reste bloqué au Quai vide
+a trouvé un car et repart
+attend toujours sur le quai
+pour prendre un taxi
+Prendre un taxi
+a pris un taxi
+a sauté sur un vélo et s'est libéré
+vélo
+La recette de sauce de ta grand-mère a gagné le concours. Reçois 120 {0}
+Ta glace a coulé sur ta chemise, direction le pressing. Paie 30 {0}
+|3630
+Tu as joué de la mandoline sur la place. Reçois 60 {0}
+En gondole, ton chapeau est tombé à l'eau. Paie 40 {0}
+Ta mosaïque entre au musée. Reçois 180 {0}
+Tu es mal garé. Paie 80 {0}
+Ton masque de carnaval a plu à tout le monde, chaque joueur te donne 30 {0}
+Tu as offert la pizza à toute la table. Paie 20 {0} à chaque joueur
+Le bateau part. Va à la Place du port
+Tu t'es perdu dans les ruelles. Recule de deux étapes
+Le facteur te dépose à la ligne de transport la plus proche
+Ton exposition ouvre à Florence. Vas-y
+|3640
+À Naples, une pizza sort du four. Vas-y
+Le haut-parleur annonce quelque chose
+Les tuiles de tes constructions ont été refaites. Paie 30 {0} par niveau
+L'office du tourisme t'a récompensé. Reçois 15 {0} par titre
+Tu as aidé aux vendanges. Reçois 80 {0}
+Tu as bu ton café à table et pas au comptoir, l'addition a grimpé. Paie 50 {0}
+Le marchand de vélos t'en a offert un neuf. Garde-le pour te libérer
+Ton voisin t'a donné son vieux vélo. Garde-le pour te libérer
+Angleterre
+chaumière
+|3650
+manoir anglais
+château
+=
+=
+=
+=
+=
+=
+=
+=
+|3660
+=
+=
+=
+=
+=
+=
+=
+=
+=
+=
+|3670
+=
+Londres
+Péniche du canal
+Train à vapeur
+Bus à deux étages
+Ferry de la Manche
+Usine de laine
+Entrepôt de thé
+Tour de l'horloge
+Boîte aux lettres
+|3680
+Chemin du marais
