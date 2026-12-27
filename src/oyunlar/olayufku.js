@@ -265,7 +265,7 @@ function macBitti(b, eleme) {
   const d = b.d, ayakta = canli(d), kalanVar = (i) => (d.takimli ? ayakta.some((x) => x % 2 === i % 2) : ayakta.includes(i)), g = hepsi(d).map((i) => (eleme ? (kalanVar(i) ? 1e6 : 0) : 0) + takimP(d, i) * 1000 + (d.takimli ? 0 : bolgeler(d, i).length * 20 + d.s[i].g));
   if (d.mac === 1) { b.bitir(hepsi(d).map((i) => takimP(d, i)), { guc: g, takim: d.takimli }); return true; }
   const en = Math.max(...g), kz = hepsi(d).filter((i) => g[i] === en); kz.forEach((i) => { d.galip[i]++; }); b.yaz(`${d.macNo}. maç bitti. ${kz.map((i) => b.ad(i)).join(' ve ')} kazandı.`, 'kontrolhey', Object.fromEntries(kz.map((i) => [i, `${d.macNo}. maç bitti. Maçı kazandın.`])));
-  if (d.macNo >= d.mac || Math.max(...d.galip) > d.mac / 2) { b.bitir([...d.galip], { birim: 'maç', takim: d.takimli, guc: d.galip.map((x, i) => x * 1e8 + g[i]) }); return true; } d.macNo++; macKur(b); return true;
+  if (d.macNo >= d.mac || Math.max(...d.galip) > d.mac / 2) { b.bitir([...d.galip], { birim: 'maç', takim: d.takimli, guc: d.galip.map((x, i) => x * 1e8 + g[i]) }); return true; } d.macNo++; b.ara('maç'); macKur(b); return true;
 }
 // Sorulacak şey varsa ona, yoksa sıradaki adıma geçer
 function ilerle(b) {

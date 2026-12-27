@@ -122,6 +122,7 @@ export default {
       if (!+b.ayar.hedef || d.puan[k] >= +b.ayar.hedef) return b.bitir(d.puan);
       d.el++;
       d.baslayan = k;
+      b.ara('el');
       return elBaslat(b);
     }
     if (d.eller[k].length === 1) b.yap(k, 'Uno dedi, tek kartı kaldı', 'tekkart', 'Uno dedin, tek kartın kaldı');

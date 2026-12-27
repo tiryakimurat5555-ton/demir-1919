@@ -60,6 +60,7 @@ export default {
       if (x !== y) d.sayi[x > y ? 0 : 1]++; else if (+b.ayar.el > 1) b.yaz('El berabere, yeniden dağıtılıyor.');
       if (+b.ayar.el === 1) return b.bitir([x, y], { birim: 'taş' });
       if (Math.max(...d.sayi) >= +b.ayar.el) return b.bitir(d.sayi, { birim: 'el' });
+      b.ara('el');
       d.ilk = 1 - d.ilk; d.t = [4, 4, 4, 4, 4, 4, 0, 4, 4, 4, 4, 4, 4, 0]; d.son = -1; d.sira = d.ilk;
       return;
     }

@@ -75,6 +75,7 @@ function elBitir(b) {
   if (d.el >= +b.ayar.eller) return b.bitir(d.puan, { takim: esli(b) });
   d.el++;
   d.dagitan = b.sonraki(d.dagitan);
+  b.ara('el');
   elBaslat(b);
 }
 export default {

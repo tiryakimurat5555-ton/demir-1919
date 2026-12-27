@@ -40,7 +40,7 @@ export default {
       if (w) { d.sayi[alan]++; b.yap(alan, 'dört taşı yan yana getirdi', 'elbitti'); } else b.yaz(d.kac > 150 ? 'Oyun çok uzadı, bu oyun berabere.' : 'Tahta doldu, bu oyun berabere.');
       d.kac = 0;
       if (Math.max(...d.sayi) >= +b.ayar.oyun || (!w && +b.ayar.oyun === 1)) return b.bitir(d.sayi, { birim: 'oyun' });
-      d.t = Array(42).fill(0); d.son = -1;
+      b.ara('oyun'); d.t = Array(42).fill(0); d.son = -1;
     }
     d.sira = 1 - k;
   },

@@ -49,6 +49,7 @@ function elBitir(b) {
   }
   d.el++;
   d.baslayan = b.sonraki(d.baslayan);
+  b.ara('el');
   elBaslat(b);
 }
 const valePuani = (b) => +(b.ayar.vale || 20);

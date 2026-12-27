@@ -52,7 +52,7 @@ export default {
     const n = d.zarlar.flat().filter(sayilan(b, t.s)).length;
     b.yaz('Zarlar açıldı. ' + d.zarlar.map((z, i) => (z.length ? `${b.ad(i)}: ${z.join(', ')}` : '')).filter(Boolean).join('. ') + `. ${jokerli(b) && t.s !== 1 ? 'Birlerle birlikte' : 'Masada'} ${n} tane ${SAYI[t.s]} var.`, 'zar');
     d.tekZar = false;
-    if (tam && n === t.a) { d.adet[k] = Math.min(+b.ayar.adet, d.adet[k] + 1); b.yap(k, `tam bildi, ${d.adet[k]} zarı oldu`, 'pisti', `Tam bildin, ${d.adet[k]} zarın var`); d.sira = k; return turBaslat(b); }
+    if (tam && n === t.a) { d.adet[k] = Math.min(+b.ayar.adet, d.adet[k] + 1); b.yap(k, `tam bildi, ${d.adet[k]} zarı oldu`, 'pisti', `Tam bildin, ${d.adet[k]} zarın var`); d.sira = k; b.ara('tur'); return turBaslat(b); }
     const kay = tam || n >= t.a ? k : t.k;
     d.adet[kay]--;
     b.yap(kay, 'bir zar kaybetti', 'ceza');
@@ -60,6 +60,7 @@ export default {
     const kal = d.adet.filter((x) => x).length;
     if (kal === 1) return b.bitir(b.m.koltuklar.map((_, i) => (d.adet[i] ? b.n : d.elenen.indexOf(i) + 1)), { notlar: d.adet.map((n) => (n ? 'son kalan' : 'elenen')) });
     d.sira = kay;
+    b.ara('tur');
     if (perudo(b) && d.adet[kay] === 1 && !d.tekOldu[kay] && kal > 2) { d.tekOldu[kay] = true; d.tekZar = true; b.yaz(`${b.ad(kay)} tek zara düştü. Bu tur joker yok, sayı değişmez.`, 'zil'); }
     turBaslat(b);
   },

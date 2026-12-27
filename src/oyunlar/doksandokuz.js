@@ -63,7 +63,7 @@ export default {
     if (yeni === 99 && !kl(b)) { b.yap(k, 'tam 99 yaptı ve turu kazandı', 'elbitti'); diger.forEach((i) => kaybet(b, i, 2)); bitti = true; } else if (yeni > 99) { b.yap(k, '99’u geçti ve turu bitirdi', 'elbitti'); kaybet(b, k, kl(b) ? 1 : 2); bitti = true; }
     const c = canli(d);
     if (c.length <= 1) return b.bitir(d.jeton, { birim: 'jeton', notlar: d.jeton.map((j, i) => (d.elendi[i] ? 'elenen' : `${j} jeton`)), guc: d.jeton.map((_, i) => (d.elendi[i] ? d.cikis.indexOf(i) : b.n)) });
-    if (bitti) { d.turu++; d.baslayan = b.sonraki(d.baslayan); return dagit(b); }
+    if (bitti) { d.turu++; d.baslayan = b.sonraki(d.baslayan); b.ara('tur'); return dagit(b); }
     if (!d.elendi[k]) {
       if (!d.deste.length) { const u = d.atilan.pop(); d.deste = b.karistir(d.atilan); d.atilan = [u]; }
       const x = d.deste.pop();

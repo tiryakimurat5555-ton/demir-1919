@@ -55,3 +55,6 @@ Eksikler: belirteçlere son kullanma tarihi (hesap başına son 5 geçerli), şi
 - `sesYolla{ad, v, sn}`: v base64 m4a, en çok 30 saniye; kayıt `sesler` tablosunda 30 gün durur, yazışmada yalnız `ses` kimliği ve `sn`. `sesAl{ad, id}` → base64.
 - `bildirimKayit`, `bildirimAyar`, `arkaplan`: telefon bildirimi; Expo push ile gider, kapanmış jeton silinir. `davet` çevrimdışı arkadaşa bildirim yollar.
 - `/m/1234`: paylaşılan masa bağlantısının sayfası, uygulamayı `masabasi://` ile açar.
+
+## Turlar arası (18.5)
+`masa.ara` = {ad: 'el' | 'tur' | …, kalan: milisaniye, hazir?}. Bu sürede `g` yalnız biten turun özetidir. `hamle` isteği {k: 'araGec'} beklemeyi geçer; bağlı bütün oyuncular geçince yeni tur başlar. Eski sürümler `ara`yı bilmez: `sira` başkasını gösterir, özet ve düğme yine görünür.

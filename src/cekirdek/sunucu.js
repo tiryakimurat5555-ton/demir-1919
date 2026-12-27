@@ -23,9 +23,10 @@ const yazi = (m) => String(m || '').replace(/\s+/g, ' ').trim().slice(0, 200) ||
 
 export class SunucuCekirdegi {
   // ozet(parola, tuz) → Promise<metin>; kaydet(durum) kalıcı kayıt; rasgeleMetin() kimlik üretir
-  constructor({ ozet, kaydet, gonder, rasgeleMetin, simdi = () => Date.now(), sonra = (f, ms) => setTimeout(f, ms), iptal = (i) => clearTimeout(i), kopmaBekle = 0, durum, mailGonder = null, bildirimGonder = null, sesDeposu = null }) {
+  constructor({ ozet, kaydet, gonder, rasgeleMetin, simdi = () => Date.now(), sonra = (f, ms) => setTimeout(f, ms), iptal = (i) => clearTimeout(i), kopmaBekle = 0, turArasi = 0, durum, mailGonder = null, bildirimGonder = null, sesDeposu = null }) {
+    // turArasi: el ya da tur bitince yenisi kaç saniye sonra başlasın
     // kopmaBekle: süren oyunda bağlantısı kopanın yerine kaç saniye sonra bot geçsin (0: telefon içi sunucu, kopma yoktur)
-    Object.assign(this, { ozet, kaydet, gonder, rasgeleMetin, simdi, sonra, iptal, kopmaBekle, mailGonder, bildirimGonder, sesDeposu }); this.arka = new Set(); this.sonBildirim = {}; // bildirimGonder([{to, title, body, data}]): telefon bildirimi; sesDeposu {koy, al, sil}; arka: uygulaması arka planda olan oturumlar
+    Object.assign(this, { ozet, kaydet, gonder, rasgeleMetin, simdi, sonra, iptal, kopmaBekle, turArasi, mailGonder, bildirimGonder, sesDeposu }); this.arka = new Set(); this.sonBildirim = {}; // bildirimGonder([{to, title, body, data}]): telefon bildirimi; sesDeposu {koy, al, sil}; arka: uygulaması arka planda olan oturumlar
     // mailGonder({kime, konu, metin}) → Promise; yoksa mail yollanamaz
     this.salon = (durum && durum.salon) || [];
     this.hiz = {}; this.cikis = {};
@@ -195,7 +196,7 @@ export class SunucuCekirdegi {
     g.kazanc = m.durum === 'bitti' && k >= 0 ? m.koltuklar[k].kazanc : 0;
     g.ipucuVar = yalniz && !o.ipucuYok && k >= 0;
     g.geriVar = yalniz && !!(m.geri && m.geri.length) && m.durum === 'oynaniyor';
-    g.sure = m.sure; g.hiz = m.hiz; g.sonAn = m.sonAn || 0;
+    g.sure = m.sure; g.hiz = m.hiz; g.sonAn = m.sonAn || 0; if (g.ara) g.ara.kalan = Math.max(0, m.ara.son - this.simdi());
     g.koltuklar = g.koltuklar.map((x, i) => ({ ...x, simge: m.koltuklar[i].simge, kopuk: (this.kopmaBekle > 0 && !!m.koltuklar[i].h && !m.koltuklar[i].ayrildi && !this.cevrimici(m.koltuklar[i].h)) || undefined }));
     return g;
   }
@@ -223,7 +224,13 @@ export class SunucuCekirdegi {
     m.sonAn = 0;
     this.kopanlar(m);
     if (!this.masalar[m.id] || m.durum !== 'oynaniyor') return;
+    if (m.ara && !this.turArasi) delete m.ara;
+    if (m.ara && !m.ara.son) m.ara.son = this.simdi() + this.turArasi * 1000;
     if (this.kopmaBekle && !m.koltuklar.some((k) => k.h && !k.ayrildi && this.cevrimici(k.h))) return; // masada kimse yok, oyun bekler
+    if (m.ara) {
+      this.saat[m.id] = this.sonra(() => { if (this.masalar[m.id] === m && m.ara) this.araBitir(m); }, Math.max(0, m.ara.son - this.simdi()));
+      return;
+    }
     const s = m.koltuklar[m.d.sira];
     if (!s) return;
     const bot = s.bot || s.ayrildi || s.vekil;
@@ -237,6 +244,7 @@ export class SunucuCekirdegi {
       this.hamleSonrasi(m);
     }, bekle);
   }
+  araBitir(m) { delete m.ara; this.zamanla(m); this.masaIlet(m); this.yaz(); }
   hamleSonrasi(m) {
     if (m.durum === 'bitti' && !m.islendi) this.sonucIsle(m);
     this.zamanla(m);
@@ -639,6 +647,15 @@ const ISTEK = {
   hamle({ h, no }, ben) {
     const m = this.masaZorunlu(ben);
     if (no !== undefined && no !== m.hamleNo && !(h && h.k === 'duzen')) return; // çift dokunma ya da gecikmiş istek
+    if (m.ara && m.durum === 'oynaniyor') {
+      const k = this.koltugu(m, ben);
+      if (!h || h.k !== 'araGec' || k < 0) olmaz(`Yeni ${m.ara.ad} birazdan başlıyor.`);
+      if (!m.ara.hazir.includes(k)) m.ara.hazir.push(k);
+      // Masadaki bütün oyuncular hazırsa beklenmez; bağlantısı kopan ve yerine bot geçen sayılmaz
+      if (m.koltuklar.every((q, i) => !q.h || q.ayrildi || q.vekil || m.ara.hazir.includes(i) || (this.kopmaBekle > 0 && !this.cevrimici(q.h)))) this.araBitir(m); else this.masaIlet(m);
+      return;
+    }
+    if (h && h.k === 'araGec') return; // ara o sırada kendiliğinden bitti
     const o = oyunBul(m.oyun), eski = o.geriAl && !m.turnuva && m.koltuklar.filter((k) => !k.bot).length === 1 ? JSON.stringify({ d: m.d, ek: m.no }) : null;
     const e = hamleYap(m, this.koltugu(m, ben), h);
     if (e) olmaz(e);
@@ -654,7 +671,7 @@ const ISTEK = {
   geriAl(_, ben) {
     const m = this.masaZorunlu(ben), g = m.geri || [];
     if (m.turnuva || m.durum !== 'oynaniyor' || !g.length || m.koltuklar.filter((q) => !q.bot).length > 1) olmaz('Geri alınacak hamle yok.');
-    m.d = JSON.parse(g.pop()).d; m.hamleNo++;
+    m.d = JSON.parse(g.pop()).d; delete m.ara; m.hamleNo++;
     m.olaylar.push({ no: ++m.no, m: 'Son hamle geri alındı.', ses: 'birakildi' });
     this.hamleSonrasi(m);
   },

@@ -20,7 +20,7 @@ export class YerelSunucu {
     try { durum = JSON.parse(await AsyncStorage.getItem(ANAHTAR)); } catch (e) {}
     let sirada = null, saat = null;
     this.c = new SunucuCekirdegi({
-      durum, ozet,
+      durum, ozet, turArasi: 10,
       rasgeleMetin: () => onalti(Crypto.getRandomBytes(16)),
       gonder: (_, tur, veri) => setTimeout(() => this.dinleyen.forEach((f) => f(tur, veri)), 0),
       // Art arda kayıtları birleştir

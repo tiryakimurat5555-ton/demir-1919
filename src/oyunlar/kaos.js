@@ -223,7 +223,7 @@ function olum(b) {
   if (!bera) d.galip[kz]++;
   b.yaz(bera ? 'İkisi birden düştü, bu el berabere. El yeniden oynanacak.' : `${b.ad(kz)} bu eli kazandı. Eller: ${b.ad(0)} ${d.galip[0]}, ${b.ad(1)} ${d.galip[1]}.`, 'gongvur', bera ? undefined : { [kz]: `Bu eli kazandın. Eller: sen ${d.galip[kz]}, rakip ${d.galip[oteki(kz)]}.` });
   if (!bera && d.galip[kz] >= d.gerek) { b.bitir([...d.galip], { birim: 'el' }); return true; }
-  d.sonKazanan = bera ? d.sonKazanan : kz; secimBasla(b, bera ? 0 : kz); return true;
+  d.sonKazanan = bera ? d.sonKazanan : kz; b.ara('el'); secimBasla(b, bera ? 0 : kz); return true;
 }
 function basla(b, k) {
   const d = b.d, s = d.s[k]; d.sira = k; d.asama = 'oyna'; d.at = null; d.turNo++;

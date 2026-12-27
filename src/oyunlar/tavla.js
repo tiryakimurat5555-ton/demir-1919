@@ -157,6 +157,7 @@ export default {
       b.yap(k, katmer ? 'katmerli mars yaptı ve üç sayı aldı' : mars ? 'mars yaptı ve iki sayı aldı' : 'oyunu aldı', 'elbitti');
       if (d.sayi[k] >= +b.ayar.sayi) return b.bitir(d.sayi, { birim: 'sayı' });
       b.yaz(`Durum ${b.ad(0)} ${d.sayi[0]}, ${b.ad(1)} ${d.sayi[1]}.`);
+      b.ara('oyun');
       oyunBaslat(b);
       d.sira = k;
       return;

@@ -273,7 +273,7 @@ function etapBitti(b) {
   b.yaz(`${d.etap}. etap bitti. ${kz.map((i) => b.ad(i)).join(' ve ')} kazandı.`, 'yarishey', Object.fromEntries(kz.map((i) => [i, `${d.etap}. etap bitti. Etabı kazandın.`])));
   const puanli = b.ayar.etap[0] === 'p', son = puanli ? Math.max(...d.puan) >= +b.ayar.etap.slice(1) || d.etap >= 15 : d.etap >= +b.ayar.etap;
   if (son) return b.bitir([...d.puan], { guc: d.puan.map((p, i) => p * 100000 + g[i]), takim: d.takimli });
-  d.etap++; b.yaz(`Puanlar: ${hepsi(d).map((i) => `${b.ad(i)} ${d.puan[i]}`).join(', ')}.`); etapKur(b, d.s.map((s) => (b.ayar.sinifDegis === 'acik' ? null : s.sinif)));
+  d.etap++; b.yaz(`Puanlar: ${hepsi(d).map((i) => `${b.ad(i)} ${d.puan[i]}`).join(', ')}.`); b.ara('etap'); etapKur(b, d.s.map((s) => (b.ayar.sinifDegis === 'acik' ? null : s.sinif)));
 }
 
 // ---- kuruluş

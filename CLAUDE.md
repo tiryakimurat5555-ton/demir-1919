@@ -141,6 +141,9 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   yedinci sıra asıl sesin yanında ikinci ses (`ekSes`). Yalnız uygulama değişti. Denetim yolu: botlarla oynat, her olayın sözünü ve sesBul sonucunu say.
 - 18.4 (26 Aralık, Murat yazısız ekran kaydı gönderdi: 18.3'te iPhone + VoiceOver ile Olay Ufku). Kayıttan: hamlenin sonucu (keşifte kazanılan, alınan bölge) ve rakibin neden elendiği hiç duyulmuyor; odak durum satırına taşınınca okunan uzun satır kuyruktaki duyuruyu yutuyor.
   Artık sonuç durum satırının etiketinin başında (Masa.js `olan`, bütün oyunlarda), oyun sonunda "Kazandın" başlığında ve altında. "4 / 30" "eğik çizgi" diye okunuyordu: ekran okuyucuya giden sözde eğik çizgi kullanma. Yalnız uygulama değişti, telefonda doğrulanmadı.
+- 18.5 (27 Aralık, Murat: "Oyunun içinde bir turdan diğerine geçerken 10 saniye süre geçmesi daha iyi olur"): tur, el, etap, maç bitince yenisi 10 saniye sonra başlar. Oyun modülü yenisini kurmadan önce `b.ara('el')` der;
+  sunucu (turArasi: 10) hamle almaz, yeni turun kartını ve olayını yollamaz, ekranda biten turda olanlar ve toplam puan durur. "Beklemeden başla" düğmesi benim ekim: bütün oyuncular basınca hemen başlar. 18 oyunda var; Bilgi Yarışması'nda sorular arasında yok.
+  Oyuncuların sırayla oynadığı turlar (Olay Ufku'nda, Emlak Turu'nda "5. tur") beklemez. Yeni oyuna el eklenirse b.ara çağrısı unutulmasın. testler/ara.test.js.
 
 ## Sunucu
 - Galaktik'in Cloudflare hesabında ayrı Worker `masabasi`, ayrı Durable Object. Adresler src/sunucu/ayar.js (önce alan adı, sonra workers.dev yedeği); Murat yeni alan adı alınca başa eklenir.

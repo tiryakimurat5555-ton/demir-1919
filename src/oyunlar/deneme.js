@@ -6,7 +6,7 @@ export function kopyaMasa(b, tohum) {
   const y = {
     m, get d() { return m.d; }, set d(v) { m.d = v; }, n: b.n, ayar: b.ayar, deneme: true, r, tam: (n) => Math.floor(r() * n), sec: (a) => a[Math.floor(r() * a.length)],
     karistir: (a) => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; },
-    ad: b.ad, yaz: bos, yap: bos, ozel: bos, sonraki: b.sonraki, bitir: () => { m.durum = 'bitti'; },
+    ad: b.ad, yaz: bos, yap: bos, ozel: bos, ara: bos, sonraki: b.sonraki, bitir: () => { m.durum = 'bitti'; },
   };
   return y;
 }

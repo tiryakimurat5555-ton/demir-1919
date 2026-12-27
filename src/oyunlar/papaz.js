@@ -61,6 +61,7 @@ export default {
         if (kalan.length) d.ceza[kalan[0]]++;
         if (d.el >= +b.ayar.el) return b.bitir(d.ceza, { buyukIyi: false, notlar: d.ceza.map((x) => (x ? `${x} kez papazla kaldı` : 'hep kurtuldu')) });
         d.el++; d.sira = b.sonraki(kalan.length ? kalan[0] : k);
+        b.ara('el');
         return dagit(b);
       }
       return b.bitir(p, { notlar: d.eller.map((e) => (e.length ? 'papazla kalan' : 'kurtulan')) });

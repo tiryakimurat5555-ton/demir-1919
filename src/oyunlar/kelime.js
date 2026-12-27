@@ -20,6 +20,7 @@ function bitti(b) {
   b.yaz(`Kelime ${kucukHarf(d.kelime)}. ` + d.puan.map((p, i) => `${b.ad(i)} ${p}`).join(', ') + ' puan.', 'elbitti');
   if (d.tur >= +b.ayar.kelime) return b.bitir(d.puan);
   d.tur++;
+  b.ara('kelime');
   yeni(b);
   d.sira = b.sonraki(d.sira);
 }

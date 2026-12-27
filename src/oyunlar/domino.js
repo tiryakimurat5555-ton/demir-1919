@@ -37,6 +37,7 @@ function elBitir(b, k) {
   b.yap(k, `${top} puan aldı, toplam ${d.puan[t]} yaptı`, 'elbitti', `${top} puan aldın, toplam ${d.puan[t]}`);
   if (d.puan[t] >= +b.ayar.hedef) return bitir(b);
   d.el++;
+  b.ara('el');
   elBaslat(b, k);
 }
 export default {
@@ -77,7 +78,7 @@ export default {
         const p = d.eller.map(puan);
         const en = Math.min(...p);
         b.yaz('Oyun kilitlendi, elinde en az nokta olan kazanıyor.', 'ceza');
-        if (p.filter((x) => x === en).length > 1) { b.yaz('En az nokta eşit çıktı, bu eli kimse almadı.'); d.el++; return elBaslat(b); }
+        if (p.filter((x) => x === en).length > 1) { b.yaz('En az nokta eşit çıktı, bu eli kimse almadı.'); d.el++; b.ara('el'); return elBaslat(b); }
         return elBitir(b, p.indexOf(en));
       }
       d.sira = b.sonraki(k);

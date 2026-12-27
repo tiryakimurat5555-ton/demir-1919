@@ -7,6 +7,7 @@
 //   hamleler(d,k,b)   k koltuğunun yapabileceği hamleler (düz nesneler)
 //   dogrula(b,k,h)    (isteğe bağlı) seçimli hamlelerin denetimi: hata metni, '' (geçerli) ya da undefined (listeye bak)
 //   oyna(b,k,h)       hamleyi uygular; b.yap / b.yaz / b.ozel ile duyurur; bitince b.bitir(puanlar)
+//                     el ya da tur bitip yenisi kurulmadan hemen önce b.ara('el'): sunucu yenisini TUR_ARASI saniye bekletir
 //   bot(b,k,zorluk)   bilgisayarın hamlesi
 //                     gorunum.kisa: sıra gelince okunan kısa söz ('' → yalnız "Sıra sende"); az önce okunanı yineleme
 //   gorunum(b,k)      k koltuğunun GÖREBİLECEĞİ her şey (gizli bilgi buraya konmaz)
@@ -72,6 +73,8 @@ export function baglam(m) {
     yap: (k, metin, ses, kendine, sus) => olay(`${m.koltuklar[k].ad} ${metin}.`, ses, k, { [k]: buyuk(kendine || metin.replace('sırasını', 'sıranı').replace('filosunu', 'filonu').replace(/([dt][ıiuü])(?= ve |, )/g, '$1n') + 'n') + '.' }, sus),
     // Yalnız bir koltuğun duyacağı bilgi
     ozel: (k, metin, ses, sus) => olay(null, ses, k, { [k]: metin }, sus),
+    // Bir tur bitti, yenisi kuruluyor. Yeni turun olayları (no'su bundan büyük olanlar) ve kartları ara bitene dek kimseye gitmez
+    ara: (ad) => { m.ara = { ad, bas: m.hamleBas || 0, no: m.no, hazir: [] }; },
     sonraki: (k, adim = 1) => (((k + adim) % b.n) + b.n) % b.n,
     // puanlar: koltuk başına sayı; buyukIyi=false ise düşük puan kazanır
     bitir: (puanlar, { buyukIyi = true, birim = 'puan', takim, guc, notlar } = {}) => {
@@ -104,6 +107,7 @@ export function baslat(m) {
   if (n < o.enAz || n > o.enCok || (o.sayilar && !o.sayilar.includes(n))) return 'Bu oyuncu sayısıyla başlanamaz.';
   m.durum = 'oynaniyor';
   m.sonuc = null;
+  delete m.ara;
   m.hamleNo = 0;
   m.d = { sira: 0 };
   o.kur(baglam(m));
@@ -129,7 +133,9 @@ export function hamleYap(m, k, h) {
   let hata = o.dogrula ? o.dogrula(b, k, h) : undefined;
   if (hata === undefined) hata = o.hamleler(m.d, k, b).some((x) => ayni(x, h)) ? '' : 'Bu hamle şu anda yapılamaz.';
   if (hata) return hata;
+  delete m.ara; // arayı sunucu tutar; sunucusuz oynatılan masada (sınama) beklenmez
   m.hamleNo++;
+  m.hamleBas = m.no;
   o.oyna(b, k, h);
   return '';
 }
@@ -171,6 +177,21 @@ export function botHamlesi(m) {
   }
 }
 
+// İki tur arasında ekrana giden (yalnız sunucu arayı başlattıysa, yani m.ara.son varsa): biten turda olanlar ve puanlar. Yeni turdan hiçbir şey sızmaz.
+// sira bilerek başkasını gösterir: eski uygulama sürümü "Sıra sende" demesin.
+// Oyuncunun satırından yalnız toplam kalır; "7 kart", "0 el" yeni turundur
+const arada = (x) => x.split(', ').filter((y) => /^((aldığı )?-?\d+ (puan|jeton|zar|oyun|tur|sayı|ceza|maç)|aldığı \d+ el|elendi|elenen)$/.test(y)).join(', ');
+function araGorunumu(m, g, k) {
+  const a = m.ara, n = m.koltuklar.length;
+  g.olaylar = g.olaylar.filter((x) => x.no <= a.no); g.no = a.no; g.sira = k < 0 ? -1 : (k + 1) % n;
+  g.ara = { ad: a.ad, son: a.son || 0, hazir: a.hazir.includes(k) || undefined };
+  const olan = g.olaylar.filter((x) => x.no > a.bas && !x.sus);
+  g.g = { durum: `Yeni ${a.ad} birazdan başlıyor`, kisa: '', oyuncular: g.g.oyuncular.map(arada), bilgi: '',
+    bolgeler: [{ ad: `Biten ${a.ad}`, tur: 'liste', adsiz: true, ogeler: olan.map((x) => ({ id: x.no, e: x.m })) }],
+    eylemler: k < 0 || a.hazir.includes(k) ? [] : [{ e: 'Beklemeden başla', h: { k: 'araGec' }, ana: true }] };
+  return g;
+}
+
 // Bir oyuncunun ekranına gidecek her şey. Başkasının gizli bilgisi içermez.
 export function masaGorunumu(m, k) {
   const g = {
@@ -181,7 +202,7 @@ export function masaGorunumu(m, k) {
     sira: m.d ? m.d.sira : -1,
   };
   if (m.d) { g.g = oyunBul(m.oyun).gorunum(baglam(m), k); g.g.bilgi = eksi(banaGore(g.g.bilgi, m.koltuklar[k].ad)); }
-  return g;
+  return m.ara && m.ara.son && m.durum === 'oynaniyor' ? araGorunumu(m, g, k) : g;
 }
 
 // İzleyicinin gördüğü: herkese açık olaylar, oyuncu satırları ve BÜTÜN koltukların aynı gördüğü bölgeler.
@@ -198,5 +219,5 @@ export function izleyiciGorunumu(m) {
     const ortak = n > 1 ? v[0].bolgeler.filter((x) => !x.el && !x.coklu && !x.istaka).map(sade).filter((x) => { const y = JSON.stringify(x); return v.every((q) => q.bolgeler.some((z) => JSON.stringify(sade(z)) === y)); }) : [];
     g.g = { durum: v.every((x) => x.durum === v[0].durum) ? v[0].durum : '', oyuncular: v.map((_, k) => v[(k + 1) % n].oyuncular[k]), bolgeler: ortak, eylemler: [] };
   }
-  return g;
+  return m.ara && m.ara.son && m.durum === 'oynaniyor' ? araGorunumu(m, g, -1) : g;
 }

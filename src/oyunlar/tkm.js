@@ -32,6 +32,7 @@ export default {
     [0, 1].forEach((i) => b.ozel(i, `Sen ${K[d.son[i]]}, ${b.ad(1 - i)} ${K[d.son[1 - i]]}.`, 'kart'));
     if (w < 0) b.yaz('Berabere, yeniden.', 'pas'); else { d.puan[w]++; b.yap(w, `turu aldı, ${K[d.son[w]]} ${YENER[d.son[w]][d.son[1 - w]]}. ${b.ad(0)} ${d.puan[0]}, ${b.ad(1)} ${d.puan[1]}`, 'topla', `${AD[d.son[w]]} ${YENER[d.son[w]][d.son[1 - w]]}, turu aldın. ${b.ad(0)} ${d.puan[0]}, ${b.ad(1)} ${d.puan[1]}`); }
     if (w >= 0 && d.puan[w] >= +b.ayar.tur) return b.bitir(d.puan, { birim: 'tur' });
+    if (w >= 0) b.ara('tur');
     d.sira = 0;
   },
   // Zor bilgisayar rakibin sık seçtiğine göre oynar; o anki gizli seçime bakmaz

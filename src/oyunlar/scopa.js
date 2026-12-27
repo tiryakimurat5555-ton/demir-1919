@@ -57,6 +57,7 @@ function elBitir(b) {
   if ((s[0] >= +b.ayar.hedef && s[0] > s[1]) || +b.ayar.hedef === 1 || d.el >= 60) return bit();
   b.yaz('Toplam: ' + d.puan.map((x, i) => `${ad(i)} ${x}`).join(', ') + '.');
   d.el++; d.baslayan = b.sonraki(d.baslayan);
+  b.ara('el');
   elBaslat(b);
 }
 export default {

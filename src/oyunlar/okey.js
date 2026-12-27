@@ -91,6 +91,7 @@ export default {
       b.yaz(`Rakiplerden ${c} puan düştü. ` + d.puan.map((p, i) => `${b.ad(i)} ${p}`).join(', ') + '.');
       if (d.puan.some((p) => p <= 0)) return puanBitir(b);
       d.el++; d.dagitan = b.sonraki(d.dagitan);
+      b.ara('el');
       return elBaslat(b);
     }
     d.atilan[k].push(h.c);
@@ -99,6 +100,7 @@ export default {
       b.yaz('Ortada taş kalmadı, el berabere bitti.', 'elbitti');
       if (d.el >= 30) return puanBitir(b);
       d.el++; d.dagitan = b.sonraki(d.dagitan);
+      b.ara('el');
       return elBaslat(b);
     }
     d.asama = 'cek';

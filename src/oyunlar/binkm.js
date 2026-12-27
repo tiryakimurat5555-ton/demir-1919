@@ -85,10 +85,11 @@ function elBitir(b, biten) {
   const d = b.d, km = () => b.m.koltuklar.map((_, i) => d.o[tk(b, i)].km);
   if (!puanli(b)) return b.bitir(km(), { birim: 'mil', takim: esli(b) });
   if (biten < 0) b.yaz('Kartlar bitti, kimse bitişe varamadı.', 'elbitti');
-  d.o.forEach((_, t) => { const { p, l } = elPuani(d, t, biten); d.puan[t] += p; b.yaz(`${takimAdi(b, t)} ${p} puan aldı: ${l.filter((x) => x[0]).map((x) => `${x[1]} ${x[0]}`).join(', ') || 'hiç yol alamadı'}. Toplam ${d.puan[t]}.`); });
+  d.o.forEach((_, t) => { const { p, l } = elPuani(d, t, biten); d.puan[t] += p; b.yaz(`${takimAdi(b, t)} ${p} puan: ${l.filter((x) => x[0]).map((x) => `${x[1]} ${x[0]}`).join(', ') || 'hiç yol alamadı'}. Toplam ${d.puan[t]}.`); });
   const en = Math.max(...d.puan);
   if (en >= HEDEF && d.puan.filter((x) => x === en).length === 1) return b.bitir(b.m.koltuklar.map((_, i) => d.puan[tk(b, i)]), { takim: esli(b) });
   d.el++; d.baslayan = b.sonraki(d.baslayan);
+  b.ara('el');
   elBaslat(b);
 }
 export default {
