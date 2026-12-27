@@ -1,0 +1,525 @@
+# Oyunların kendi sesleri. ad|saniye|çeşit|sunucunun olayı|söz kuralı|tarif   (tarif oyunda olanı anlatır; özel söz kuralı olan önce yazılır). ozgu.py bundan src/ses/ozgu.js'i ve üretim listesini yazar.
+# Üretirken eklenen: , close microphone, clear realistic foley recording, high quality, no music, no speech
+@pisti
+ypvale|1.4|1|topla|(Vale ile|Valesi)|Forearm sweeping a whole pile of playing cards across a wooden table
+ypal|1.0|2|topla||Hand gathering a few playing cards from a wooden table
+ypkart|.6|3|kart||Single playing card dropped on a wooden table
+yppisti|1.8|1|pisti||Loud palm slap on a wooden table and men cheering hey
+ypkalan|1.0|1|-|yerde kalan kartları al|Loose playing cards collected and tapped even on a table
+ypdagit|1.2|1|dagit||Dealing four playing cards quickly on a wooden table
+ypkaristir|1.6|1|karistir||Riffle shuffle of a deck of cards
+ypel|1.6|1|elbitti||Deck of cards squared on a table and pencil writing score on paper
+ypkazan|3.0|1|kazandin,bitis||Men in a coffeehouse laughing, clapping and cheering
+ypkaybet|2.2|1|kaybettin||Group of men groaning in disappointment, tea glass set down
+@batak
+ybkoz|1.0|1|ihale|kozu |Single playing card pressed firmly on a table and one knuckle knock
+ybihale|1.2|1|ihale||Fist thump on a wooden table, tea glasses rattling
+ybteklif|.6|1|teklif||Two finger taps on a wooden table
+ybpas|.7|1|pas||Knuckles knocking once on a wooden table
+ybal|1.0|2|topla||Four playing cards pulled together into a neat stack on a table
+ybkart|.6|3|kart||Playing card thrown down on a wooden table
+ybbatti|1.6|1|elbitti|battı|Handful of playing cards thrown down angrily on a table
+ybel|1.6|1|elbitti||Playing cards squared on a table and pencil ticking on paper
+ybkaristir|1.6|1|karistir||Shuffling and bridging a deck of cards
+ybkazan|3.0|1|kazandin,bitis||Men in a coffeehouse shouting happily and clapping
+ybkaybet|2.2|1|kaybettin||Chair pushed back on wooden floor and a man sighing
+@okey
+yookey|1.8|1|elbitti|[Oo]key atarak|Group of men cheering and clapping
+yocift|1.6|1|elbitti|[Çç]iftle|Pairs of plastic tiles clacked down one after another on wood
+yoberabere|1.6|1|elbitti|berabere|Plastic tiles poured back into a wooden box
+yobitti|1.6|1|elbitti||Mahjong tiles falling on a table
+yoyer|.9|1|tascek|[Yy]erden|Plastic tile dragged across a wooden table and set into a rack
+yocek|.7|2|tascek||Plastic domino tile picked up from a stack with a light click
+yotas|.6|3|tas||Thick plastic tile placed on a wooden table, solid clack
+yogosterge|1.2|1|pisti||Plastic tile tapped twice loudly on a wooden table
+yokaristir|1.8|1|taskaristir||Mahjong tiles shuffled on a table
+yoac|1.4|1|topla||Mahjong tiles clacking
+yokazan|3.0|1|kazandin,bitis||Coffeehouse crowd clapping and laughing, tiles pushed on the table
+yokaybet|2.0|1|kaybettin||Men saying a disappointed ohh, wooden rack pushed away
+@tavla
+yvmars|2.0|1|elbitti|mars yap|Men laughing loudly
+yvel|1.4|1|elbitti||Wooden backgammon box closed, pieces rattling
+yvesir|1.0|1|saldiri|esir|Wooden checker trapped under another, heavy double knock
+yvkir|.9|2|saldiri||Wooden piece hitting a wooden board hard
+yvgir|.8|1|pul|kırığını|Wooden checker pushed firmly onto a wooden board
+yvtopla|.8|2|topla||Wooden checkers dropped into a wooden tray
+yvpul|.6|3|pul||Wooden checker slid and clicked on a backgammon board
+yvcift|1.4|1|zar|dubara|hepyek|dört cihar|dü şeş|dü beş|dü se|Two dice thrown hard on a wooden board, hitting the side, happy whistle
+yvzar|1.2|3|zar||Two dice rolling on a wooden backgammon board
+yvpas|.7|1|pas||Dice picked up from a wooden board, knuckle knock
+yvkazan|3.0|1|kazandin,bitis||Two men laughing, clapping, wooden board closing
+yvkaybet|2.0|1|kaybettin||Dice thrown down in frustration on a wooden board, man sighing
+@scopa
+yskaroyedi|1.3|1|topla|Karo 7|Gold coin spinning and settling on a stone table
+ysal|1.0|2|topla||Playing cards tapped together and picked up from a stone table
+yskart|.6|3|kart||Playing card laid on a marble cafe table
+ysscopa|2.0|1|pisti||Straw broom sweeping a stone floor in one long swish, people cheering bravo
+yskalan|1.0|1|-|yerde kalan kartları al|Loose cards swept off a marble table
+ysdagit|1.2|1|dagit||Dealing playing cards on a marble table
+yskaristir|1.6|1|karistir||Overhand shuffle of a card deck
+ysel|1.6|1|elbitti||Coins counted on a marble table
+yskazan|3.0|1|kazandin,bitis||Small Italian crowd shouting bravo and clapping
+yskaybet|2.0|1|kaybettin||Porcelain cup set down on a saucer
+@doksandokuz
+ydtam|2.2|1|pisti,elbitti|tam \d|Slot machine jackpot, many coins pouring into a metal tray
+ydgecti|1.6|1|elbitti||Tall stack of poker chips collapsing on a table
+ydelendi|1.8|1|ceza|elendi|Poker chips spilling on a table
+ydasti|1.4|1|ceza||Stack of poker chips toppling over
+ydjeton|.8|1|pul||One poker chip tossed onto felt and spinning
+ydkart|.6|3|kart||Playing card tossed on a felt casino table
+ydkaristir|1.6|1|karistir||Casino dealer shuffling and dealing cards on felt
+ydkazan|3.0|1|kazandin,bitis||Casino crowd cheering, poker chips pushed together
+ydkaybet|2.0|1|kaybettin||Poker chips raked away by the dealer, quiet crowd aww
+@blof
+yfac|1.4|1|kart|Açılan kartlar|Cards flipped over face up one by one on a table
+yfkart|.7|3|kart||Playing card slid face down across a felt table
+yfblof|1.0|1|teklif||Sudden loud hand slap on a table
+yfal|1.5|1|ceza||Big messy pile of playing cards dragged across a table
+yfgitti|1.2|1|topla||Pile of cards pushed away and dropped in a box
+yfac2|.8|1|ihale||Playing card tapped twice on felt
+yfson|1.2|1|tekkart||Last playing card snapped down firmly on a table
+yfpas|.7|1|pas||Soft double tap of fingers on felt table
+yfkaristir|1.6|1|karistir||Dealing cards around a table fast
+yfkazan|3.0|1|kazandin,bitis||Small lounge crowd clapping and laughing
+yfkaybet|2.0|1|kaybettin||Cards thrown on a table and a man exhaling
+@papaz
+yzcift|1.0|2|topla||Pair of playing cards slapped together on a table
+yzcek|.8|2|cek||Single playing card slowly pulled out of a hand of cards
+yzkurtul|1.4|1|tekkart||Person blowing a relieved happy whistle
+yzpapaz|2.2|1|ceza||Family bursting into teasing laughter
+yzkaristir|1.6|1|karistir||Deck of cards shuffled on a kitchen table
+yzkazan|2.8|1|kazandin,bitis||Family with children cheering and clapping
+yzkaybet|2.0|1|kaybettin||Children saying a long disappointed aww
+@renk
+yuarti4|1.6|1|saldiri|Artı 4|Card slammed hard on a table, then four cards flicked out quickly
+yuarti2|1.2|1|saldiri||Card slapped on a table, then two cards flicked out
+yujoker|1.2|1|kart|jokeri|Deck of cards fanned open in a quick ribbon spread
+yuyon|1.1|1|kart|Yön değiştir|Playing card spinning on a table, whirling
+yupas|.9|1|kart|Pas at|Playing card slapped down and a quick whoosh passing by
+yukart|.6|3|kart||Plastic coated playing card dropped on a table
+yuceza|1.5|1|ceza||Several playing cards drawn one after another quickly
+yucek|.7|2|cek||One playing card drawn from a deck
+yuuno|1.3|1|tekkart||Loud two finger whistle
+yuitiraz|1.2|1|ihale||Fist pounding a wooden table twice
+yutakas|1.4|1|karistir|elini (değiştir|komşu)|Hands of cards passed across a table and swapped
+yugec|.7|1|pas||Finger tap on a table
+yusira|.8|1|-|sırasını kaybet|Sıranı kaybet|Quick air whoosh passing by
+yukaristir|1.6|1|karistir||Shuffling a thick deck of cards and dealing
+yuel|1.8|1|elbitti||Friends shouting yes and clapping briefly
+yukazan|3.0|1|kazandin,bitis||Family and friends cheering loudly and clapping
+yukaybet|2.0|1|kaybettin||Friends laughing and saying aww
+@binkm
+yrhizdur|1.4|1|saldiri,ceza|Hız sınırı|Artık en çok|Short police siren whoop
+yrkirmizi|1.6|1|saldiri,ceza|Kırmızı ışık|çaresi Yeşil|Car brakes squealing to a stop
+yrkaza|2.0|1|saldiri,ceza|Kaza|çaresi Tamir|Car crash with breaking glass
+yrlastik|1.6|1|saldiri,ceza|Lastik patladı|çaresi Yedek|Car tire bursting and air hissing out
+yrbitti|1.8|1|saldiri,ceza|Benzin bitti|çaresi Benzin|Car engine failing to start
+yrbosa|1.4|1|pisti|boşa çıkar|Car horn honk and tires swerving
+yrgecis|1.8|1|pisti|Geçiş|Ambulance siren passing by
+yrusta|1.8|1|pisti|Usta|Car tires screeching while drifting
+yrdepo|1.8|1|pisti|Yedek depo|Liquid pouring into a metal can
+yrpatlamaz|1.4|1|pisti|Patlamaz|Basketball sized rubber tire bouncing, heavy thuds
+yryesil|1.8|1|topla|Yeşil ışık|Car engine revving
+yrsinir|1.6|1|topla|Sınır sonu|Car engine accelerating freely through the gears
+yryedek|1.4|1|topla|Yedek lastik|Impact wrench tightening wheel nuts
+yrtamir|1.4|1|topla|Tamir|Hammer straightening car metal and ratchet clicking
+yrbenzin|1.6|1|topla|Benzin|Pouring liquid gasoline from a pump
+yr200|2.4|1|yol|(^| )200 mil git|Race car roaring past at very high speed
+yr100|2.2|1|yol|(^| )100 mil git|Fast car speeding by on a highway
+yr75|2.0|1|yol|(^| )75 mil git|Car driving past
+yr50|1.8|1|yol|(^| )50 mil git|Car passing by on a road
+yr25|1.6|1|yol||Old car engine driving slowly
+yrkart|.6|2|kart||Playing card tossed on a car dashboard
+yrcek|.7|2|cek||Playing card pulled from a deck
+yrkaristir|1.6|1|karistir||Shuffling a deck of cards, car engine idling
+yrbitis|2.6|1|elbitti||Race car crossing the finish line with crowd cheering
+yrkazan|3.0|1|kazandin,bitis||Race crowd cheering and air horn
+yrkaybet|2.2|1|kaybettin||Car engine turned off, door closing slowly
+@barut
+ykuc|1.8|1|kart|üç |beş |Several cats meowing at once
+ykcift|1.6|1|kart|iki .* oyna|Two cats meowing together
+ykkedi|2.0|1|saldiri|patlayan kediyi çek|Cat screaming
+yksaldir|1.4|1|saldiri,kart|tur oyna|Saldırı oyna|Angry cat growling and hissing
+ykhedef|1.4|1|kart|Hedefli saldırı|Angry cat attack yowl
+ykatla|1.2|1|kart|Atla oyna|Cat jumping down and running on a wooden floor
+ykters|1.2|1|kart|Ters oyna|Dog or cat claws scratching on a wooden floor
+ykkahin|1.8|1|kart,zil|Kehanet oyna|Destenin üstünden|Glass wind chime shimmering softly
+ykkaristirkart|1.6|1|kart|Karıştır oyna|Cat scratching and scattering a pile of paper cards
+ykrica|1.4|1|kart|Rica oyna|Cat meowing softly, begging
+ykalttan|1.0|1|kart|Alttan çek oyna|Card pulled from the bottom of a deck
+ykgerikoy|1.0|1|kart|geri koy|Card carefully pushed into the middle of a deck
+ykver|.9|1|kart|verdi|Card slid across a table to another person
+ykkart|.7|2|kart||Playing card placed on a wooden table
+ykcal|1.0|1|cek|oyuncusundan|Card snatched quickly out of a hand
+ykcek|.8|2|cek||Card drawn slowly from a deck
+ykal|1.0|1|topla||Card picked up from a pile of paper
+ykgitti|1.0|1|ceza||Cat hissing and growling
+ykkurtar|1.6|1|su||Water poured on a burning fuse, loud sizzle
+ykdur|1.0|1|ihale||Cat hissing
+ykpatla|2.6|1|batti||Big explosion with debris falling
+ykkaristir|1.6|1|karistir||Shuffling a deck of cards
+ykbos|1.0|1|-|yok\.$|etkisi olmadı|Cat giving a short unimpressed meow
+ykkazan|3.0|1|kazandin,bitis||Family cheering and a cat purring
+ykkaybet|2.0|1|kaybettin||Cat meowing sadly
+@kizma
+yccikar|1.0|1|pul|evden çıkar|Small plastic piece dropped on cardboard
+ycpiyon|1.0|2|pul||Plastic game pawn tapping step by step along a cardboard board
+yckir|1.3|1|saldiri||Plastic game pawn knocked over and rolling away
+ychedef|1.8|1|pisti||Children cheering yay
+ycalti|1.3|1|zar|(^| )6 at|Child laughing happily
+yczar|1.1|2|zar||Single small die rolling on a cardboard board
+ycpas|.8|1|pas||Plastic pawn tapped twice on cardboard
+yckazan|3.0|1|kazandin,bitis||Family with children clapping and cheering by the fire
+yckaybet|2.0|1|kaybettin||Children disappointed aww
+@tombala
+yttombala|2.4|1|pisti|tombala|Family shouting with joy and clapping, table banged
+ytcinko|1.6|1|pisti||One person shouting hey happily and clapping twice
+ytvar|.6|2|zil||Dry bean placed on a cardboard card
+ytcek|1.1|3|tascek||Hand drawing a wooden token out of a cloth bag
+ytkaristir|1.8|1|taskaristir||Cloth bag full of wooden tokens shaken
+ytkazan|3.0|1|kazandin,bitis||Big family cheering, laughing and clapping
+ytkaybet|2.0|1|kaybettin||Group of people saying aww
+@mangala
+ymcok|1.8|1|tas|kuyudan (\d\d|[6-9]) |Many small pebbles dropped one by one into wooden bowls
+ymaz|1.0|2|tas||Three pebbles dropped one by one into wooden bowls
+ymhazine|1.0|1|zil||Pebble dropped on a pile of pebbles in a wooden bowl
+ymcift|1.3|1|topla|çift yap|Two handfuls of pebbles poured into a wooden bowl
+ymkap|1.3|1|topla||Handful of pebbles scooped out of a wooden bowl
+ymbasla|1.4|1|taskaristir||Pebbles spread into wooden pits
+ymbosalt|1.6|1|elbitti||Bowl full of pebbles emptied onto wood
+ymkazan|3.0|1|kazandin,bitis||Small group of people cheering and clapping outdoors by a campfire
+ymkaybet|2.0|1|kaybettin||Pebbles dropped on the ground, man sighing
+@domino
+yitek|1.0|1|tekkart|tek taşa|Fingers drumming on a wooden table
+yibitti|1.2|1|tekkart||Domino slammed down triumphantly on a wooden table
+yikoy|.7|3|tas||Heavy domino placed on a wooden table, clack
+yicek|.8|2|tascek||Domino dragged out of a pile on a wooden table
+yipas|.8|1|pas||Knuckles knocking twice on a wooden table
+yiuc|1.2|1|topla||Few coins dropped on a wooden table
+yikilit|1.8|1|ceza||Long row of dominoes falling over
+yikaristir|1.8|1|taskaristir||Hands shuffling dominoes on a wooden table
+yiel|1.8|1|elbitti||Friends shouting hey, dominoes pushed together
+yikazan|3.0|1|kazandin,bitis||Friends cheering and clapping at a seaside terrace
+yikaybet|2.0|1|kaybettin||Domino tiles spilling on a table
+@yalanci
+ylacildi|1.6|1|zar|açıldı|Several wooden cups lifted from a table, dice revealed
+ylatildi|1.6|1|zar||Dice shaken in leather cups and slammed on wood
+ylteklif|.8|2|teklif||Wooden mug placed on a wooden table
+yltam|1.4|1|saldiri|tam de|Dagger stuck into a wooden table
+ylyalan|1.2|1|saldiri||Fist slammed on a wooden barrel
+ylelendi|2.2|1|ceza|elendi|Man falling overboard, big water splash
+ylkayip|1.2|1|ceza||Small object dropped into water, plop
+yltambil|1.8|1|pisti||Group of men cheering
+yltekzar|1.8|1|zil||Old brass ship bell struck twice
+ylkazan|3.0|1|kazandin,bitis||Rough pirate crew cheering and laughing
+ylkaybet|2.2|1|kaybettin||Crowd booing
+@acgozlu
+ygbuyuk|1.4|1|topla|(üç|dört|beş|altı) tane|üç çift|sıralı|Alt[ıi] zar yeniden|Handful of dice pushed together, coins jingling
+ygayir|.8|2|topla||Two dice slid aside on a wooden table
+ygucfarkle|2.2|1|saldiri||Coin chest tipped over, coins spilling on a stone floor
+ygfarkle|1.8|1|ceza||Coins spilling and rolling away on a wooden floor
+ygpuan|1.2|1|pul||Leather pouch full of coins dropped on a table
+ygson|1.6|1|ihale||Wooden mug banged three times on a tavern table
+ygzar|1.2|3|zar||Handful of dice thrown on a tavern table
+ygkazan|3.0|1|kazandin,bitis||Medieval tavern crowd cheering, mugs banging
+ygkaybet|2.2|1|kaybettin||Tavern crowd laughing at someone, mug knocked over
+@satranc
+yxrok|1.4|1|tas,saldiri|rok|Two heavy chess pieces placed one after the other on a wooden board
+yxterfi|1.6|1|tas,topla,saldiri|(oldu|terfi|çıktı)|Chess pawn swapped for a heavy queen piece, set firmly on wood
+yxsah|1.0|1|saldiri,zil||Heavy chess piece banged down decisively on a wooden board
+yxal|.9|2|topla||Chess piece knocking another off a wooden board
+yxat|.9|1|tas|(^|: )At |Wooden chess knight hopping, double knock on a wooden board
+yxkale|.9|1|tas|(^|: )Kale |Heavy wooden rook thumped on a chessboard
+yxfil|.9|1|tas|(^|: )Fil |Felt bottomed chess piece sliding long across a wooden board
+yxvezir|1.0|1|tas|(^|: )Vezir |Heavy weighted chess piece slid and set firmly on a board
+yxkral|1.0|1|tas|(^|: )Şah |Heavy chess king moved slowly and set down
+yxpiyon|.6|3|tas||Small wooden chess pawn set down on a board
+yxbirak|1.4|1|pas||Chess king toppled and rolling on a wooden board
+yxtepe|1.4|1|elbitti||Heavy chess king set down proudly, chess clock clicked
+yxkazan|2.8|1|kazandin,bitis||Small polite audience applauding in a quiet hall
+yxkaybet|2.0|1|kaybettin||Chess king falling over on a wooden board
+@dama
+yqcok|1.3|1|topla|ile ([2-9]|\d\d) taş|Wooden disc hopping several times on a board, knocking pieces
+yqal|.9|2|topla||Wooden draughts disc jumping over and removing another disc
+yqdama|1.1|1|pisti||Wooden disc stacked on top of another disc
+yqoyna|.6|3|tas||Wooden draughts disc slid on a wooden board
+yqbirak|1.3|1|pas||Wooden discs pushed off a board
+yqkazan|2.8|1|kazandin,bitis||Few people clapping in a park
+yqkaybet|2.0|1|kaybettin||Wooden discs swept into a box, man sighing
+@dorttas
+yncikar|.9|1|dus|altından|Plastic chips clattering
+yndus|.8|3|dus||Plastic disc dropped into a plastic grid, clacking down
+yndort|2.0|1|elbitti||Many plastic discs falling out of a plastic frame
+yndolu|1.2|1|-|bu oyun berabere|Box of plastic pieces shaken
+ynbasla|.7|1|tas||Two plastic discs clicked together
+ynkazan|2.8|1|kazandin,bitis||Children cheering yay on a playground
+ynkaybet|2.0|1|kaybettin||Children saying aww on a playground
+@amiral
+yaucak|3.0|1|batti|Uçak gemisi|Huge warship exploding and sinking, metal groaning
+yadenizalti|2.6|1|batti|Denizaltı|Submarine hull crushed under water, bubbles
+yazirhli|2.8|1|batti|Zırhlı|Heavy ship explosion, steel tearing, water rushing in
+yabatti|2.4|1|batti||Ship exploding and sinking with bubbles
+yaisabet|1.5|2|isabet||Shell hitting a steel ship, metallic explosion
+yaiska|1.5|2|iska||Big splash in water
+yabasla|2.0|1|ihale|Savaş|Naval alarm bell ringing rapidly
+yadizdi|1.6|1|ihale||Warship horn, one short blast
+yayer|1.4|1|su||Metal chain rattling
+yakazan|3.0|1|kazandin,bitis||Navy crew cheering hooray on a ship deck
+yakaybet|2.8|1|kaybettin||Sinking ship groaning, water and bubbles
+@bilgi
+yhdogru|1.8|1|topla||Audience applause
+yhyanlis|1.2|1|ceza||Harsh quiz show buzzer
+yhyanit|.6|1|tas||Big plastic button pressed with the palm
+yhsoru|1.4|1|zil||Reception desk bell pressed once
+yhkazan|3.0|1|kazandin,bitis||Large studio audience cheering and applauding
+yhkaybet|2.0|1|kaybettin||Studio audience saying a disappointed aww
+@kelime
+ywbildi|1.8|1|pisti||Classroom of children cheering yay
+ywvar|.9|3|topla||Chalk writing one letter on a blackboard
+ywyok|.8|2|iska||Felt eraser wiping a blackboard once
+ywyanlis|1.2|1|ceza||Chalk snapping and falling on the floor
+ywyeni|1.8|1|karistir||School bell ringing in a corridor
+ywel|1.4|1|elbitti||Notebook page turned and pencil writing
+ywkazan|3.0|1|kazandin,bitis||Children in a classroom cheering and clapping
+ywkaybet|2.0|1|kaybettin||Children in a classroom saying aww
+@hafiza
+yjac|.7|3|kart||Thick cardboard tile flipped over on a wooden table
+yjdegil|.9|1|iska||Two cardboard tiles turned face down on a table
+yjesli|1.6|1|pisti||Small wind chime ringing gently
+yjdiz|1.6|1|karistir||Cards dealt on a table
+yjkazan|2.8|1|kazandin,bitis||Small group applauding in a garden with birds
+yjkaybet|1.8|1|kaybettin||Cardboard tiles swept together, soft sigh
+@tkm
+yytas|1.4|1|topla|kırar|Hammer hitting metal, one loud clang
+yymakas|1.0|1|topla|keser|Scissors cutting paper in one long snip
+yykagit|1.2|1|topla|sarar|Paper crumpled tightly around a stone
+yykuyu|1.8|1|topla|yutar|Stone dropped into a deep well, echoing splash
+yysec|.6|2|kart|seç|Fist hitting an open palm once
+yyac|.9|1|kart||Two hands clapping together once
+yyhazir|1.0|1|zil||Fist hitting an open palm three times
+yyberabere|1.1|1|pas||Two fists bumping, clothes rustling
+yykazan|2.6|1|kazandin,bitis||Children cheering in a schoolyard
+yykaybet|1.8|1|kaybettin||Children saying aww in a schoolyard
+@emlak
+yecift|1.4|1|zar|çift at|Two dice rolled on a wooden train table, bouncing twice
+yezar|1.2|3|zar||Two dice rolling on a wooden table
+yeyol|1.6|1|pul|yol parası|lira daha al|Old cash register ringing and drawer opening
+yekendi|1.2|1|pul|[Kk]endi yer|House door unlocked with a key and opened
+yesatilik|1.2|1|pul|[Ss]atılık|Small shop door bell jingling
+yemola|1.6|1|pul|dinlen|mola|manzara|Tea poured into a glass on a train table
+yedurak|1.3|1|pul||Train brakes squealing at a station
+yetakas|1.2|1|teklif|takas|teklif|Folded paper slid across a wooden table
+yekira|1.2|2|teklif||Paper banknotes counted quickly by hand
+yever|1.0|1|tekkart||Handful of coins put on a wooden table
+yetapu|1.0|2|tas||Rubber stamp hitting a paper document on a desk
+yekur|1.4|2|dus||Hammer driving a nail into wood
+yeboz|1.6|1|saldiri||Wooden planks torn down and falling
+yehaber|1.0|1|cek||Paper envelope torn open
+yekaldir|1.6|1|kart|ipoteğini kaldır|Heavy safe door opening and papers taken out
+yeipotek|1.6|1|kart||Heavy steel safe door closing and locking
+yesatildi|1.2|1|ihale|tapusunu|Judge gavel hitting twice
+yeartir|1.0|1|ihale||Judge gavel hitting once
+yegise|1.4|1|yol||Coins dropped into a metal box
+yetipi|2.4|1|ceza||Blizzard wind howling on a mountain pass
+yezincir|1.4|1|topla|zinciri|Snow chains rattling on a train wheel
+yekurek|1.4|1|topla||Shovel scraping and throwing snow
+yekumbara|1.8|1|pisti|kumbara|Piggy bank broken, coins pouring out
+yerota|2.0|1|pisti||Steam train whistle and travellers cheering
+yekabul|1.2|1|secildi||Fountain pen signing paper, handshake
+yepas|.8|1|pas||Newspaper folded and put down
+yeiflas|2.0|1|batti||Metal roller shutter slamming down
+yebasla|1.6|1|dagit||Banknotes dealt out on a wooden table
+yeson|2.0|1|elbitti||Station bell ringing and coins being counted
+yekazan|3.0|1|kazandin,bitis||Travellers clapping and cheering in a station hall
+yekaybet|2.6|1|kaybettin||Old train leaving the station slowly
+@olayufku
+uk00|2.0|1|*|İyon Mayını Kur oynad|Metal device clicking and beeping electric hum
+uk01|2.0|1|*|EMP Darbesi oynad|Electromagnetic pulse blast, electricity crackling and machines shutting down
+uk02|2.0|1|*|Çekim Çapası Kur oynad|Heavy metal anchor with chain dropped, deep hum
+uk03|2.0|1|*|Kara Delik Çekimi oynad|Deep suction vortex pulling air and metal
+uk04|2.0|1|*|Enerji Sifonu oynad|Electricity buzzing and fading
+uk05|2.0|1|*|Bölge Sabotajı oynad|Machinery sabotaged, metal pipe breaking and steam leaking
+uk06|2.0|1|*|Katman Fırlatması oynad|Ejection seat blast, object thrown away with a whoosh
+uk07|2.0|1|*|Sinyal Bozucu At oynad|Radio jamming static noise bursts
+uk08|2.0|1|*|Korsan Baskını oynad|Pirates boarding, metal door kicked open, alarm
+uk09|2.0|1|*|Yörünge İtmesi oynad|Rocket engine roaring
+uk10|2.0|1|*|Sistem Aşırı Yüklemesi oynad|Electrical overload, sparks and a blown circuit
+uk11|2.0|1|*|Teknoloji Hırsızı oynad|Electronic part unplugged and pulled out of a metal panel
+uk12|2.0|1|*|Drone Bozucu oynad|Drone propeller buzzing then losing power and falling
+uk13|2.0|1|*|Antimadde Torpidosu oynad|Torpedo launched and a massive distant explosion
+uk14|2.0|1|*|Yörünge Kilidi oynad|Huge metal gate locking with heavy bolts
+uk15|2.0|1|*|Sahte Sinyal oynad|Distorted radio signal with morse like crackle
+uk16|2.0|1|*|Bölge Vergisi Artışı oynad|Cash register opening and many coins falling
+uk17|2.0|1|*|Çoklu Mayın oynad|Two metal mines dropped one after another, magnetic clanks
+uk18|2.0|1|*|Acil Kalkan oynad|Electric force field switching on with a strong hum
+uk19|2.0|1|*|Reaktör Şarjı oynad|Big electric generator starting up
+uk20|2.0|1|*|Ücretsiz Modül oynad|Pneumatic hiss and metal click
+uk21|2.0|1|*|Sinyal Temizleyici oynad|Radio static tuned until it becomes silent
+uk22|2.0|1|*|Bölge Tapusu oynad|Heavy metal stamp pressed on a metal plate
+uk23|2.0|1|*|Zırhlı Gövde oynad|Impact wrench bolting metal plates
+uk24|2.0|1|*|Takım Aktarımı oynad|Walkie talkie radio click
+uk25|2.0|1|*|Acil Işınlanma oynad|Fast electric zap and air rushing into empty space
+uk26|2.0|1|*|Drone Konuşlandır oynad|Small drone taking off, propellers buzzing
+uk27|2.0|1|*|Acil Gövde Onarımı oynad|Arc welding, crackling sparks
+uk28|2.0|1|*|Kredi Borsası oynad|Coins sorted fast in a counting machine
+uk29|2.0|1|*|Kara Delik Kalkanı oynad|Deep humming shield with heavy wind outside
+uk30|2.0|1|*|Yedek Reaktör oynad|Diesel generator starting
+uk31|2.0|1|*|Hiper Sıçrama oynad|Jet engine burst accelerating extremely fast
+uk32|2.0|1|*|Katman Geçişi oynad|Air hiss and heavy door closing
+uk33|2.0|1|*|Yörüngeyi Çevir oynad|Huge metal wheel slowly rotating and grinding
+uk34|2.0|1|*|Çift Zar oynad|Two metal dice thrown on a steel table
+uk35|2.0|1|*|Çekirdek Hasadı oynad|Glass crystals collected into a metal container
+uk36|2.0|1|*|Ters İtiş oynad|Reverse jet thrust, strong air blast slowing down
+uk37|2.0|1|*|Işık Hızı Sıçraması oynad|Supersonic jet flyby with sonic boom
+uk38|2.0|1|*|Çekim Sapanı oynad|Object swung around fast and released with a whoosh
+uk39|2.0|1|*|Sektör Takası oynad|Heavy metal container dragged across concrete
+ud00|2.2|1|kukreme|karşısında Hurdacı Drone Sürüsü|[Kk]arşında Hurdacı Drone Sürüsü|Swarm of drones buzzing closer
+ud01|2.2|1|kukreme|karşısında Korsan İzcisi|[Kk]arşında Korsan İzcisi|Small fast jet passing close, radio crackle
+ud02|2.2|1|kukreme|karşısında Asit Uzay Solucanı|[Kk]arşında Asit Uzay Solucanı|Large slimy monster growling with acid bubbling
+ud03|2.2|1|kukreme|karşısında Hayalet Mayın Gemisi|[Kk]arşında Hayalet Mayın Gemisi|Old ghost ship metal creaking and sonar ping
+ud04|2.2|1|kukreme|karşısında İyon Sülüğü|[Kk]arşında İyon Sülüğü|Wet creature squeal with electric crackle
+ud05|2.2|1|kukreme|karşısında Korsan Kaptanı|[Kk]arşında Korsan Kaptanı|Rough man laughing deeply behind a radio, alarm
+ud06|2.2|1|kukreme|karşısında Kristal Golem Uydusu|[Kk]arşında Kristal Golem Uydusu|Giant stone and crystal body moving, heavy grinding steps
+ud07|2.2|1|kukreme|karşısında Antik Savunma Tareti|[Kk]arşında Antik Savunma Tareti|Old gun turret motor turning and locking on target
+ud08|2.2|1|kukreme|karşısında Karanlık Madde Avcısı|[Kk]arşında Karanlık Madde Avcısı|Low dark predator growl echoing in a tunnel
+ud09|2.2|1|kukreme|karşısında Galaktik Leviathan|[Kk]arşında Galaktik Leviathan|Gigantic sea monster roar, deep and echoing
+uo00|2.2|1|alarm,cizirti|olay( açtı)?: Antik Uzay Enkazı|Rusty metal creaking and clanking
+uo01|2.2|1|alarm,cizirti|olay( açtı)?: Güneş Patlaması|Huge roaring fire burst with intense heat
+uo02|2.2|1|alarm,cizirti|olay( açtı)?: Kaçak Kargo|Wooden cargo crate pried open with a crowbar
+uo03|2.2|1|alarm,cizirti|olay( açtı)?: Uzay Korsanları|Alarm siren
+uo04|2.2|1|alarm,cizirti|olay( açtı)?: Kuantum Hızlanması|Electric motor spinning up very fast
+uo05|2.2|1|alarm,cizirti|olay( açtı)?: Mikro Meteor Yağmuru|Hail falling on a metal roof
+uo06|2.2|1|alarm,cizirti|olay( açtı)?: Kayıp Uydu|Weak radio beacon crackling in static
+uo07|2.2|1|alarm,cizirti|olay( açtı)?: Yörünge Sapması|Metal creaking slowly
+uo08|2.2|1|alarm,cizirti|olay( açtı)?: Enerji Fırtınası|Thunderstorm lightning strikes and electric crackle
+uo09|2.2|1|alarm,cizirti|olay( açtı)?: Solucan Çatlağı|Air tearing with a deep whoosh through a tunnel
+uo10|2.2|1|alarm,cizirti|olay( açtı)?: Teknoloji Kapsülü|Metal capsule opening with a pressure hiss
+uo11|2.2|1|alarm,cizirti|olay( açtı)?: Kara Delik Yankısı|Deep low rumble echoing in a huge space
+uo12|2.2|1|alarm,cizirti|olay( açtı)?: Terk Edilmiş Koloni|Old metal door creaking open
+uo13|2.2|1|alarm,cizirti|olay( açtı)?: Radyasyon Sızıntısı|Geiger counter clicking rapidly
+uo14|2.2|1|alarm,cizirti|olay( açtı)?: Kaçak Yakıt Tüccarı|Fuel pumped into a tank and coins paid
+uo15|2.2|1|alarm,cizirti|olay( açtı)?: Süpernova Artçısı|Massive distant explosion with long shockwave
+uo16|2.2|1|alarm,cizirti|olay( açtı)?: Antik Yıldız Haritası|Old parchment map unrolled on a table
+uo17|2.2|1|alarm,cizirti|olay( açtı)?: Uzay Enkazı Yağmuru|Heavy metal debris hitting a steel hull
+uo18|2.2|1|alarm,cizirti|olay( açtı)?: Hologram Tuzağı|Electric buzz flickering and a trap snapping shut
+uo19|2.2|1|alarm,cizirti|olay( açtı)?: Kuantum Şarjı|Capacitor charging with rising electric whine
+uo20|2.2|1|alarm,cizirti|olay( açtı)?: Kara Delik Yutması|Ship hull groaning while sucked into a vortex
+uo21|2.2|1|alarm,cizirti|olay( açtı)?: Galaktik Vergi İadesi|Cash register bell and coins returned
+uo22|2.2|1|alarm,cizirti|olay( açtı)?: Siber Virüs|Computer hard drive failing with clicks and buzzing
+uo23|2.2|1|alarm,cizirti|olay( açtı)?: İyon Şelalesi|Electric sparks showering like a waterfall
+uo24|2.2|1|alarm,cizirti|olay( açtı)?: Paralel Çatlak|Glass cracking
+uo25|2.2|1|alarm,cizirti|olay( açtı)?: Acil Kurtarma Sinyali|Emergency radio call static and rescue helicopter
+uo26|2.2|1|alarm,cizirti|olay( açtı)?: Manyetik Terslenme|Large magnet releasing and slamming metal the other way
+uo27|2.2|1|alarm,cizirti|olay( açtı)?: Altın Asteroit|Gold coins pouring
+uo28|2.2|1|alarm,cizirti|olay( açtı)?: Gemi Aşırı Isınması|Steam hissing from a boiler
+uo29|2.2|1|alarm,cizirti|olay( açtı)?: Kozmik Piyango|Lottery ball machine spinning and one ball dropping
+un00|2.4|1|sonarvur|(buldu|yapılıyor)[:.] Andromeda Galaksisi|Many glass crystals ringing brightly in a large hall
+un01|2.4|1|sonarvur|(buldu|yapılıyor)[:.] Üçgen Galaksisi|Padlock clicking open
+un02|2.4|1|sonarvur|(buldu|yapılıyor)[:.] M87 Kara Delik Galaksisi|Deep vortex rumble trapping a creaking ship
+un03|2.4|1|sonarvur|(buldu|yapılıyor)[:.] Puro Galaksisi|Machine powering down, motor slowing to a stop
+un04|2.4|1|sonarvur|(buldu|yapılıyor)[:.] Girdap Galaksisi|Water whirlpool swirling down a large drain
+un05|2.4|1|sonarvur|(buldu|yapılıyor)[:.] Kuğu X-1 Bölgesi|Geiger counter clicking
+un06|2.4|1|sonarvur|(buldu|yapılıyor)[:.] Büyük Macellan Bulutu|Large garage door opening
+un07|2.4|1|sonarvur|(buldu|yapılıyor)[:.] Sombrero Galaksisi|Treasure chest opened, pouring gold coins
+un08|2.4|1|sonarvur|(buldu|yapılıyor)[:.] Yengeç Nebulası|Giant claws scraping and crushing metal
+un09|2.4|1|sonarvur|(buldu|yapılıyor)[:.] Siyah Göz Galaksisi|Slow heavy clock ticking in a dark hall
+un10|2.4|1|sonarvur|(buldu|yapılıyor)[:.] Orion Bulutsusu|Soft wind and gentle electric shield hum
+un11|2.4|1|sonarvur|(buldu|yapılıyor)[:.] Centaurus A Galaksisi|Large roulette wheel spinning and stopping
+un12|2.4|1|sonarvur|(buldu|yapılıyor)[:.] Kedi Gözü Nebulası|Cat purring deeply and energy humming on
+un13|2.4|1|sonarvur|(buldu|yapılıyor)[:.] Fırıldak Galaksisi|Pinwheel spinning fast and coins falling out
+un14|2.4|1|sonarvur|(buldu|yapılıyor)[:.] Küçük Macellan Bulutu|Deep whoosh with electric crackle
+un15|2.4|1|sonarvur|(buldu|yapılıyor)[:.] Atbaşı Nebulası|Horse snorting in thick fog, radio cutting off
+un16|2.4|1|sonarvur|(buldu|yapılıyor)[:.] Kartal Nebulası|Eagle screech and big wings flapping
+un17|2.4|1|sonarvur|(buldu|yapılıyor)[:.] Helix Nebulası|Metal spring twisting and dice rolling
+ug0|2.2|1|enerjiac,roketates|(Keşif Korveti|Hiper Sıçrama Motoru)|Light fast jet engine igniting and shooting off
+ug1|2.4|1|enerjiac,patlama|(Ağır Kruvazör|Tam Salvo)|Heavy battleship guns firing a full broadside
+ug2|2.2|1|enerjiac,kristal|(Madenci Gemisi|Maden Patlaması)|Mining drill breaking rock, stones falling
+ug3|2.2|1|enerjiac,dumanbomba|(Hayalet Fırkateyn|Görünmezlik Perdesi)|Soft ghostly wind passing and fading into silence
+ug4|2.2|1|enerjiac,dronevizilti|(Komuta Gemisi|Drone Sürüsü)|Several drones launching together from a hangar
+ul0|2.0|1|*|döngü: Sakin|Quiet air conditioner hum
+ul1|2.2|1|*|döngü: Güneş|Strong wind blowing
+ul2|2.2|1|*|döngü: İyon|Electric storm crackling with distant thunder
+ul3|2.2|1|*|döngü: Meteor|Rocks falling and hitting the ground repeatedly
+ux01|2.2|1|patlama|elendi|Spaceship exploding, big blast and debris
+ux02|2.0|1|patlama|dağıldı|Metal crash and debris falling
+ux03|1.6|1|patlama|topçu kulesi|Heavy cannon turret firing two shots
+ux04|1.6|1|patlama|yenild|Car crash impact, metal bending
+ux05|1.8|1|kontrolhey|karşısında kazand|Control room crew cheering briefly
+ux06|1.8|1|kontrolhey|kilidinden|Heavy metal door unlocking
+ux07|2.4|1|kontrolhey|maç bitti|Control room crew applauding
+ux08|1.4|1|vakum|Dronu'yla|Drone buzzing and pushing with a deep hum
+ux09|1.6|1|vakum|kuleyle|Electric motor of a crane running
+ux10|2.2|1|vakum|(Kara Delik'e (düş|gir)|çekil)|Everything sucked into a huge vortex, roaring wind
+ux11|1.8|1|vakum|zarar|Ship escaping a vortex, wind fading
+ux12|1.6|1|vakum||Deep slow rumble of a moving vortex
+ux13|1.0|1|roketates|: (Güney|Kuzey|Doğu|Batı|İç).* Kapısı|Automatic sliding door opening
+ux14|1.2|1|roketates|(Tamir|Reaktör İst|Gözlem)|Workshop with a wrench and welding sparks
+ux15|1.2|1|roketates|(Pusu|Yuva|Muhafız)|Monster growling
+ux16|1.2|1|roketates|(Sinyal Noktası|Nebula)|Radio static with a faint beacon
+ux17|1.2|1|roketates|Radyasyon|Geiger counter clicking
+ux18|1.4|1|roketates|Solucan|Wind howling through a tunnel
+ux19|1.2|1|roketates|Derin Uzay|Sonar ping echoing in a deep space
+ux20|1.2|1|roketates|Madeni|Pickaxe hitting stone
+ux21|1.2|2|roketates||Short gas thruster hiss
+ux22|1.2|1|govdecarp|İt dalaşı|Two jets passing each other, guns firing
+ux23|1.6|1|govdecarp|[Mm]ayına|Mine exploding against a metal hull
+ux24|1.4|1|govdecarp|([Mm]eteor|[Ee]nkaz)|Rock hitting metal
+ux25|1.4|1|govdecarp|[Rr]adyasyon|Geiger counter clicking fast and metal sizzling
+ux26|1.4|1|govdecarp|([Gg]üneş|ısındı)|Fire burning against metal, sizzling
+ux27|1.1|2|govdecarp||Metal hull hit hard, dent
+ux28|1.0|1|zirhkir|yitir|Energy shield shattering like glass
+ux29|1.0|2|zirhkir||Metal shield hit by a sword
+ux30|1.4|1|tamir|çıkt|Car engine starting in a garage
+ux31|1.3|1|tamir||Welding torch and ratchet on metal
+ux32|1.0|1|madenipara|gelir|Coins poured into a metal box
+ux33|.9|1|madenipara|çaldı|Coins snatched quickly from a table
+ux34|.9|1|madenipara||Few metal coins picked up
+ux35|1.0|1|parasay,-|(vergi|öde)|Coins paid on a metal counter
+ux36|1.0|1|havalianahtar|çald|Plug pulled out of an electric socket
+ux37|1.2|1|havalianahtar|buluş|Two metal docks connecting with a clamp
+ux38|1.3|1|havalianahtar|[Mm]otor|Jet engine tuned up to higher speed
+ux39|1.3|1|havalianahtar|[Ll]azer|Capacitor charging and an electric zap
+ux40|1.3|1|havalianahtar|[Kk]alkan|Electrical transformer humming
+ux41|1.3|1|havalianahtar|[Ss]ensör|Sonar ping
+ux42|1.2|1|enerjiac|kalkanını aç|Electric hum powering up
+ux43|1.2|1|elektrikark|(lazer|Saldırı Dronu)|Electric laser zap hitting metal
+ux44|1.4|1|elektrikark||Electric sparks crackling and short circuit
+ux45|1.4|1|gucgit|çapa|Heavy chain dragging
+ux46|1.4|1|gucgit||Machine losing power and slowing down
+ux47|1.6|1|dumanbomba||Soft whoosh and something vanishing
+ux48|1.2|1|kapankur|[Mm]ayın|Magnet snapping onto metal
+ux49|1.2|1|kapankur||Switch clicked on metal
+ux50|1.4|1|kristal|bekle|Crystals collected slowly, clock ticking
+ux51|1.2|1|kristal||Glass beads falling into a metal bowl
+ux52|1.4|1|alarm|ele geçir|Metal door breached, alarm siren
+ux53|1.4|1|insaat||Hammering on a steel beam
+ux54|1.0|1|damga||Metal flag pole hammered into rock
+ux55|1.0|1|tokmak|kazandı|Wooden gavel hit three times
+ux56|1.0|1|tokmak||Wooden gavel knock
+ux57|.9|1|zarf||Envelope sealed and dropped in a metal slot
+ux58|1.2|1|havakilidi||Airlock door hissing shut and opening
+ux59|1.6|1|solucan||Wind whistling through a tunnel
+ux60|1.6|1|carkdon||Huge metal ring rotating with a grinding noise
+ux61|1.6|1|kayadus||Big rock falling and crashing
+ux62|1.2|1|dronevizilti||Small drone propeller buzzing
+ux63|1.0|1|alevparla||Paper burning quickly
+ux64|1.2|1|hurda||Rummaging through scrap metal
+ux65|1.0|1|sandik||Metal box opened, coins inside
+ux66|1.2|1|miknatis||Coins clanking together on metal
+ux67|1.2|1|gisebar||Metal gate closing
+ux68|1.4|1|svbuz||Ice cracking and freezing on metal
+ux69|1.0|1|telsizbip|mayını|Wire cutters snipping a wire
+ux70|1.0|1|telsizbip||Coins clinking
+ux71|1.2|1|cizirti||Radio static
+ux72|1.2|1|sonarvur||Radar sweep ping
+ux73|.7|1|kart||Plastic card dropped into a slot
+ux74|.6|2|cek||Plastic card pulled out of a machine
+ux75|1.2|1|dagit||Several plastic cards dealt on a metal table
+ux76|1.0|3|zar||Two metal dice rolling on a steel table
+ux77|1.2|1|-|(sıyrıldı|hayalet gibi|itildi|fırladı)|Fast whoosh flying past
+ux78|1.2|1|-|kilitlendi|Metal clamps locking shut
+ux79|.9|1|-|kredi (yitir|çal)|Coins dropping away on a metal floor
+ux80|1.2|1|-|bölgesini bıraktı|Garage door closing
+ux81|1.0|1|-|puan topladı|Small crystals tinkling into a jar
+ux82|3.0|1|kazandin,bitis||Large control room crew cheering and applauding
+ux83|2.4|1|kaybettin||Spaceship power shutting down, lights off, silence

@@ -170,6 +170,12 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   Yeni bölge türü `krallik`. sade.js: ferman da tek rakibe sorulmadan oynanır, barışı bozacak kart hep sorar. Dil motoru: "35 altın" artık fiil sanılmaz. "Demir Taht" adı tanınmış bir dizinin tahtına benzer: mağazadan önce Murat'a hatırlat. testler/demirtaht.test.js.
   Denge (botlarla): Hazine Düşesi, Kara Yelken, Ejderha Beyi ve Siyah Gül güçlü; Işık Azizesi, Kızıl Simyacı, Ulu Mimar zayıf. Şartnamenin değerleri böyle.
 
+- 20.1 (27 Aralık, Murat: "VoiceOver konuşurken sesler çok takılıyor, sesin seviyesi birden kısılıyor… başa dönüp duruyor"): 19.3'ün iPhone'da bozduğu iki şey. Sessiz döngünün oynatıcısı değişkende tutulmuyordu, bellekten silinince döngü susuyordu (`sessizP`);
+  havuz oynatıcıları sık sık yeniden açıyor, yeni açılana da seekTo(0) uygulanıyordu, sarma çalma başladıktan sonra işleyince ses başa dönüyordu. iPhone'da sınır 60, kapatma 1,5 saniye sonra. Ses koduna dokununca iki platformu ayrı ayrı düşün. iPhone'da doğrulanmadı.
+- 20.2 (27 Aralık, Murat: "Tarifleri kartın oyunda yaptığı işe göre… bu kuralı mevcut tüm oyunlara uygulayıp yeniden efektler üretmelisin ve bundan sonra da"): 27 oyuna 496 yeni ses. Tek kaynak araclar/stable-audio/ozgu.txt (ad, saniye, çeşit, sunucu olayı, söz kuralı, tarif);
+  ozgu.py src/ses/ozgu.js'i ve üretim listesini yazar, toplu.py üretir, kaossec.py seçer ve yerleştirir. İlk uyan kural geçerlidir, özel söz kuralı üstte durur. Hiçbir ses iki oyunda ortak değildir (test denetler). tema.js'te mekân, ortam ve sıra sesi kaldı.
+  Emlak Turu'nun altı ülke tahtası kendi seslerini korur, ülkeye özgü olmayan olaylarda ozgu'daki ses çalar. Kaos Düellosu, Demir Taht ve Son Viraj aynı gün bu kurala göre yapıldığı için yeniden üretilmedi. Yeni oyun: ozgu.txt'ye @oyun bölümü.
+
 ## Ses kuralı
 - Murat (27 Aralık): "bu kuralı mevcut tüm oyunlara uygulayıp yeniden efektler üretmelisin ve bundan sonra da". Bütün oyunlarda ses tarifi kartın, taşın, hamlenin oyunda yaptığı işe göre yazılır (belgeler/SES-TEMALARI.md "Ses tarifi yazma kuralı"). Yeni oyunda sorulmadan uygulanır.
 

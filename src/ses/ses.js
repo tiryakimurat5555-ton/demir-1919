@@ -14,7 +14,9 @@ let hazir = false;
 
 // keepAudioSessionActive: kısa ses bitince iPhone ses kanalını kapatıp konuşmayı kısmasın
 const yeniOynatici = (ad) => createAudioPlayer(K[ad] || { uri: adres(ad) }, Platform.OS === 'ios' ? { keepAudioSessionActive: true } : undefined);
-const havuz = havuzKur({ yarat: (a) => yeniOynatici(a.split('|')[0]), sinir: Platform.OS === 'android' ? 12 : 24 });
+const havuz = havuzKur({ yarat: (a) => yeniOynatici(a.split('|')[0]), sinir: Platform.OS === 'android' ? 12 : 60, bekleme: Platform.OS === 'ios' ? 1500 : 0 });
+// Sessiz döngünün oynatıcısı burada tutulur: tutulmazsa bellekten silinir, döngü susar ve VoiceOver konuşurken sesler kısılıp kesilir (19.3'te böyle bozuldu)
+let sessizP = null;
 export const SES_KIPI = { playsInSilentMode: true, interruptionMode: 'mixWithOthers', shouldPlayInBackground: false, allowsRecording: false };
 export async function sesHazirla() {
   if (hazir) return;
@@ -23,18 +25,21 @@ export async function sesHazirla() {
   if (Platform.OS === 'ios') {
     try { await setIsAudioActiveAsync(true); } catch (e) {}
     // Sürekli çalan sessiz döngü: iPhone'da art arda seslerin ve konuşmanın kısık başlamasını önler
-    try { const p = yeniOynatici('sessiz'); p.loop = true; p.play(); } catch (e) {}
+    try { sessizP = yeniOynatici('sessiz'); sessizP.loop = true; sessizP.play(); } catch (e) {}
   }
 }
+const calinmis = new WeakSet();
 function basaSar(p) {
+  // Yeni açılan oynatıcı zaten baştadır. Sarma istenirse ses çalmaya başladıktan sonra uygulanır, ses başa dönüp takılır
+  if (!calinmis.has(p)) { calinmis.add(p); try { p.play(); } catch (e) {} return; }
   // iPhone'da seekTo eşzamansızdır: sarma bitmeden play() çağrılırsa ses çıkmayabilir
   let oldu = false;
   const oynat = () => { if (oldu) return; oldu = true; try { p.play(); } catch (e) {} };
   try {
     if (Platform.OS !== 'ios') { p.seekTo(0); return oynat(); }
     if (p.playing) p.pause();
-    const s = p.seekTo(0);
-    if (s && s.then) { s.then(oynat, oynat); setTimeout(oynat, 120); } else oynat();
+    const s = p.seekTo(0, 0, 0); // tam başa: payı verilmezse yakın bir yerden başlayabilir
+    if (s && s.then) { s.then(oynat, oynat); setTimeout(oynat, 500); } else oynat();
   } catch (e) { oynat(); }
 }
 // Sık duyulan seslerin kart_2, kart_3 gibi çeşitleri vardır: üst üste aynısı çalmaz
@@ -51,7 +56,7 @@ export function cal(ad, oran = 1, oyun, soz) {
   const asil = ad; ad = sesBul(ad, oyun, soz);
   if (!a.ses) return;
   if (paketli(ad) && !adres(ad)) { // paketi daha açılmamış: açılınca çalar, çok gecikirse ya da açılamazsa oyunun genel sesi duyulur
-    const genel = () => calan(sesBul(asil, oyun), a.ses * oran);
+    const genel = () => { const g = sesBul(asil, oyun); calan(paketli(g) && !adres(g) ? asil : g, a.ses * oran); };
     let oldu = false; const bekle = setTimeout(() => { if (!oldu) { oldu = true; genel(); } }, 1200);
     ac(ad).then(() => { if (oldu) return; oldu = true; clearTimeout(bekle); calan(ad, a.ses * oran); }, () => { if (oldu) return; oldu = true; clearTimeout(bekle); genel(); });
     return;
@@ -76,7 +81,7 @@ function yurut(p, hedef, bitince) {
   ortamZaman = setInterval(() => { try { v += adim; p.volume = Math.max(0, Math.min(1, v)); } catch (e) {} if (++n >= 12) { clearInterval(ortamZaman); if (bitince) bitince(); } }, 60);
 }
 const sil = birak;
-const PAKET_ON = { kaos: 'k', sonviraj: 'v', demirtaht: 'd' };
+const PAKET_ON = { kaos: 'k', sonviraj: 'v', demirtaht: 'd', olayufku: 'u' };
 export function ortam(oyun) {
   const on = oyun && PAKET_ON[oyun.split(':')[0]]; if (on && ayarOku().ses) hazirla(on);
   const ad = oyun ? ortamAdi(oyun) : null, v = ayarOku().ortam || 0, yeni = ad && K[ad] && v ? ad : null;

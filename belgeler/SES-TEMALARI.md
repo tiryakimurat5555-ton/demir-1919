@@ -59,5 +59,8 @@ Murat'ın tasarımı (27 Aralık). Hiçbir sesi başka oyunla ortak değildir.
 - Gizli hendeğin yeri ve gizli görev sesten anlaşılmaz: görev sesini yalnız sahibi duyar.
 - Kartın sesinden 0,42 saniye sonra sonucu gelir. Tarifler araclar/stable-audio/demirtaht.txt, seçme ve yerleştirme kaossec.py.
 
+## Oyunların kendi sesleri
+Her oyunun sesleri araclar/stable-audio/ozgu.txt'te, oyunun başlığı altında yazılıdır: hangi olayda çaldığı ve tarifi. İki oyun aynı sesi kullanmaz. Mekânın ortam ve sıra sesi ortak kalır.
+
 ## Ses tarifi yazma kuralı
 Murat (27 Aralık): tarifler her oyunda oyunun mantığına göre yazılır. Kartın adına değil oyunda ne yaptığına bakılır: hareket veren kart motor ve hızlanma, durduran kart fren, koruyan kart metal kilit duyurur. Her kartın, kahramanın ve olayın kendi sesi olur, ortak ses kullanılmaz. Tarif somut tek bir olayı anlatır; uyumu düşük çıkan yalınlaştırılıp yeniden üretilir.

@@ -9007,5 +9007,5461 @@
 ],
 "sure": 1.5,
 "lufs": -21.0
+},
+"ypvale": {
+"no": 2,
+"puan": 0.318,
+"uyum": 0.324,
+"yakin": [
+0,
+""
+],
+"sure": 1.4,
+"lufs": -21.0
+},
+"ypal": {
+"no": 1,
+"puan": 0.45,
+"uyum": 0.438,
+"yakin": [
+0.5221222639083862,
+"ypvale"
+],
+"sure": 1.0,
+"lufs": -24.6
+},
+"ypkart": {
+"no": 2,
+"puan": 0.524,
+"uyum": 0.51,
+"yakin": [
+0,
+""
+],
+"sure": 0.31,
+"lufs": -21.6
+},
+"yppisti": {
+"no": 2,
+"puan": 0.235,
+"uyum": 0.222,
+"yakin": [
+0.23409584164619446,
+"ypkart"
+],
+"sure": 1.8,
+"lufs": -19.5
+},
+"ypkalan": {
+"no": 1,
+"puan": 0.379,
+"uyum": 0.342,
+"yakin": [
+0.7170907258987427,
+"ypal"
+],
+"sure": 1.0,
+"lufs": -22.4
+},
+"ypdagit": {
+"no": 2,
+"puan": 0.472,
+"uyum": 0.452,
+"yakin": [
+0.8077531456947327,
+"ypal"
+],
+"sure": 1.2,
+"lufs": -23.7
+},
+"ypkaristir": {
+"no": 1,
+"puan": 0.499,
+"uyum": 0.511,
+"yakin": [
+0.7345176339149475,
+"ypal"
+],
+"sure": 1.6,
+"lufs": -20.8
+},
+"ypel": {
+"no": 2,
+"puan": 0.459,
+"uyum": 0.44,
+"yakin": [
+0.5756344795227051,
+"ypkaristir"
+],
+"sure": 1.6,
+"lufs": -20.1
+},
+"ypkazan": {
+"no": 1,
+"puan": 0.465,
+"uyum": 0.442,
+"yakin": [
+0.7601065635681152,
+"yppisti"
+],
+"sure": 2.85,
+"lufs": -19.5
+},
+"ypkaybet": {
+"no": 1,
+"puan": 0.331,
+"uyum": 0.319,
+"yakin": [
+0.6166617274284363,
+"yppisti"
+],
+"sure": 1.52,
+"lufs": -19.5
+},
+"ybkoz": {
+"no": 2,
+"puan": 0.412,
+"uyum": 0.383,
+"yakin": [
+0.8097483515739441,
+"ypkalan"
+],
+"sure": 1.0,
+"lufs": -22.2
+},
+"ybihale": {
+"no": 1,
+"puan": 0.263,
+"uyum": 0.207,
+"yakin": [
+0.628837525844574,
+"ypkart"
+],
+"sure": 0.38,
+"lufs": -21.0
+},
+"ybteklif": {
+"no": 2,
+"puan": 0.375,
+"uyum": 0.361,
+"yakin": [
+0.7034799456596375,
+"ybihale"
+],
+"sure": 0.17,
+"lufs": -23.0
+},
+"ybpas": {
+"no": 1,
+"puan": 0.401,
+"uyum": 0.385,
+"yakin": [
+0.6750328540802002,
+"ybihale"
+],
+"sure": 0.7,
+"lufs": -21.0
+},
+"ybal": {
+"no": 1,
+"puan": 0.369,
+"uyum": 0.368,
+"yakin": [
+0.8455232381820679,
+"ypal"
+],
+"sure": 1.0,
+"lufs": -25.9
+},
+"ybkart": {
+"no": 2,
+"puan": 0.435,
+"uyum": 0.406,
+"yakin": [
+0.7705981731414795,
+"ypkart"
+],
+"sure": 0.23,
+"lufs": -22.4
+},
+"ybbatti": {
+"no": 1,
+"puan": 0.349,
+"uyum": 0.356,
+"yakin": [
+0.8087807297706604,
+"ypkaristir"
+],
+"sure": 1.34,
+"lufs": -22.4
+},
+"ybel": {
+"no": 2,
+"puan": 0.372,
+"uyum": 0.328,
+"yakin": [
+0.9005855321884155,
+"ypkalan"
+],
+"sure": 1.6,
+"lufs": -24.5
+},
+"ybkaristir": {
+"no": 1,
+"puan": 0.489,
+"uyum": 0.503,
+"yakin": [
+0.9019328355789185,
+"ypkaristir"
+],
+"sure": 1.6,
+"lufs": -22.8
+},
+"ybkazan": {
+"no": 1,
+"puan": 0.361,
+"uyum": 0.35,
+"yakin": [
+0.8578130602836609,
+"yppisti"
+],
+"sure": 3.0,
+"lufs": -19.5
+},
+"ybkaybet": {
+"no": 2,
+"puan": 0.204,
+"uyum": 0.173,
+"yakin": [
+0.4437577426433563,
+"ypkaybet"
+],
+"sure": 2.1,
+"lufs": -19.6
+},
+"yookey": {
+"no": 43,
+"puan": 0.383,
+"uyum": 0.358,
+"yakin": [
+0.6929159760475159,
+"ylkaybet"
+],
+"sure": 1.8,
+"lufs": -19.5
+},
+"yocift": {
+"no": 1,
+"puan": 0.255,
+"uyum": 0.273,
+"yakin": [
+0.581271767616272,
+"ybpas"
+],
+"sure": 1.32,
+"lufs": -23.1
+},
+"yoberabere": {
+"no": 2,
+"puan": 0.257,
+"uyum": 0.249,
+"yakin": [
+0.6071009635925293,
+"ypdagit"
+],
+"sure": 1.6,
+"lufs": -19.7
+},
+"yobitti": {
+"no": 42,
+"puan": 0.306,
+"uyum": 0.291,
+"yakin": [
+0.7865414023399353,
+"ydelendi"
+],
+"sure": 0.96,
+"lufs": -20.0
+},
+"yoyer": {
+"no": 2,
+"puan": 0.207,
+"uyum": 0.207,
+"yakin": [
+0.5824909210205078,
+"ypvale"
+],
+"sure": 0.79,
+"lufs": -21.0
+},
+"yocek": {
+"no": 2,
+"puan": 0.365,
+"uyum": 0.361,
+"yakin": [
+0.6911681294441223,
+"ybkart"
+],
+"sure": 0.16,
+"lufs": -22.3
+},
+"yotas": {
+"no": 3,
+"puan": 0.294,
+"uyum": 0.275,
+"yakin": [
+0.6992814540863037,
+"ypkart"
+],
+"sure": 0.56,
+"lufs": -21.2
+},
+"yogosterge": {
+"no": 1,
+"puan": 0.412,
+"uyum": 0.368,
+"yakin": [
+0.7216692566871643,
+"ybihale"
+],
+"sure": 0.88,
+"lufs": -21.5
+},
+"yokaristir": {
+"no": 43,
+"puan": 0.192,
+"uyum": 0.184,
+"yakin": [
+0.8350606560707092,
+"yobitti"
+],
+"sure": 1.46,
+"lufs": -21.5
+},
+"yoac": {
+"no": 43,
+"puan": 0.37,
+"uyum": 0.338,
+"yakin": [
+0.7526110410690308,
+"yobitti"
+],
+"sure": 0.4,
+"lufs": -24.2
+},
+"yokazan": {
+"no": 2,
+"puan": 0.379,
+"uyum": 0.35,
+"yakin": [
+0.8465595841407776,
+"ypkazan"
+],
+"sure": 2.79,
+"lufs": -19.5
+},
+"yokaybet": {
+"no": 2,
+"puan": 0.324,
+"uyum": 0.313,
+"yakin": [
+0.5227142572402954,
+"ypkaybet"
+],
+"sure": 2.0,
+"lufs": -19.5
+},
+"yvmars": {
+"no": 43,
+"puan": 0.379,
+"uyum": 0.335,
+"yakin": [
+0.5258199572563171,
+"ylkaybet"
+],
+"sure": 2.0,
+"lufs": -19.5
+},
+"yvel": {
+"no": 2,
+"puan": 0.323,
+"uyum": 0.295,
+"yakin": [
+0.6975419521331787,
+"yvmars"
+],
+"sure": 1.4,
+"lufs": -22.4
+},
+"yvesir": {
+"no": 2,
+"puan": 0.31,
+"uyum": 0.274,
+"yakin": [
+0.831022322177887,
+"ybpas"
+],
+"sure": 0.65,
+"lufs": -21.5
+},
+"yvkir": {
+"no": 42,
+"puan": 0.198,
+"uyum": 0.163,
+"yakin": [
+0.5895135998725891,
+"un06"
+],
+"sure": 0.19,
+"lufs": -21.0
+},
+"yvgir": {
+"no": 1,
+"puan": 0.306,
+"uyum": 0.28,
+"yakin": [
+0.6095658540725708,
+"yvkir"
+],
+"sure": 0.8,
+"lufs": -21.0
+},
+"yvtopla": {
+"no": 2,
+"puan": 0.259,
+"uyum": 0.231,
+"yakin": [
+0.739606499671936,
+"yvmars"
+],
+"sure": 0.8,
+"lufs": -21.1
+},
+"yvpul": {
+"no": 1,
+"puan": 0.262,
+"uyum": 0.196,
+"yakin": [
+0.6768999099731445,
+"ypkart"
+],
+"sure": 0.6,
+"lufs": -21.2
+},
+"yvcift": {
+"no": 1,
+"puan": 0.475,
+"uyum": 0.438,
+"yakin": [
+0.8201130628585815,
+"yvtopla"
+],
+"sure": 0.31,
+"lufs": -22.5
+},
+"yvzar": {
+"no": 3,
+"puan": 0.533,
+"uyum": 0.507,
+"yakin": [
+0.7347919940948486,
+"yvpul"
+],
+"sure": 1.2,
+"lufs": -21.3
+},
+"yvpas": {
+"no": 2,
+"puan": 0.357,
+"uyum": 0.325,
+"yakin": [
+0.8526456952095032,
+"yvzar"
+],
+"sure": 0.5,
+"lufs": -21.9
+},
+"yvkazan": {
+"no": 1,
+"puan": 0.333,
+"uyum": 0.293,
+"yakin": [
+0.598976194858551,
+"ypkazan"
+],
+"sure": 2.28,
+"lufs": -19.7
+},
+"yvkaybet": {
+"no": 2,
+"puan": 0.324,
+"uyum": 0.321,
+"yakin": [
+0.7447883486747742,
+"yvzar"
+],
+"sure": 1.57,
+"lufs": -20.7
+},
+"yskaroyedi": {
+"no": 1,
+"puan": 0.363,
+"uyum": 0.379,
+"yakin": [
+0.5276450514793396,
+"yvkir"
+],
+"sure": 1.3,
+"lufs": -21.0
+},
+"ysal": {
+"no": 1,
+"puan": 0.23,
+"uyum": 0.203,
+"yakin": [
+0.8004085421562195,
+"ybel"
+],
+"sure": 0.91,
+"lufs": -22.5
+},
+"yskart": {
+"no": 2,
+"puan": 0.372,
+"uyum": 0.345,
+"yakin": [
+0.7201086282730103,
+"ybkart"
+],
+"sure": 0.25,
+"lufs": -21.7
+},
+"ysscopa": {
+"no": 2,
+"puan": 0.42,
+"uyum": 0.45,
+"yakin": [
+0.4891701936721802,
+"ypvale"
+],
+"sure": 2.0,
+"lufs": -19.5
+},
+"yskalan": {
+"no": 1,
+"puan": 0.31,
+"uyum": 0.324,
+"yakin": [
+0.6325052976608276,
+"ypal"
+],
+"sure": 1.0,
+"lufs": -21.3
+},
+"ysdagit": {
+"no": 1,
+"puan": 0.215,
+"uyum": 0.194,
+"yakin": [
+0.7954243421554565,
+"ypkalan"
+],
+"sure": 1.12,
+"lufs": -24.2
+},
+"yskaristir": {
+"no": 1,
+"puan": 0.482,
+"uyum": 0.504,
+"yakin": [
+0.8992834091186523,
+"ybkaristir"
+],
+"sure": 1.6,
+"lufs": -20.7
+},
+"ysel": {
+"no": 1,
+"puan": 0.232,
+"uyum": 0.218,
+"yakin": [
+0.6197512745857239,
+"yokaristir"
+],
+"sure": 1.6,
+"lufs": -20.5
+},
+"yskazan": {
+"no": 2,
+"puan": 0.455,
+"uyum": 0.448,
+"yakin": [
+0.9046638607978821,
+"ybkazan"
+],
+"sure": 3.0,
+"lufs": -19.5
+},
+"yskaybet": {
+"no": 42,
+"puan": 0.278,
+"uyum": 0.274,
+"yakin": [
+0.4210214912891388,
+"un05"
+],
+"sure": 2.0,
+"lufs": -23.5
+},
+"ydtam": {
+"no": 2,
+"puan": 0.345,
+"uyum": 0.348,
+"yakin": [
+0.8609659075737,
+"ysel"
+],
+"sure": 2.2,
+"lufs": -19.5
+},
+"ydgecti": {
+"no": 2,
+"puan": 0.376,
+"uyum": 0.358,
+"yakin": [
+0.759019136428833,
+"yokaristir"
+],
+"sure": 1.6,
+"lufs": -20.8
+},
+"ydelendi": {
+"no": 41,
+"puan": 0.386,
+"uyum": 0.382,
+"yakin": [
+0.752021312713623,
+"yikaybet"
+],
+"sure": 1.8,
+"lufs": -21.7
+},
+"ydasti": {
+"no": 1,
+"puan": 0.347,
+"uyum": 0.341,
+"yakin": [
+0.8702224493026733,
+"ydgecti"
+],
+"sure": 1.4,
+"lufs": -21.7
+},
+"ydjeton": {
+"no": 2,
+"puan": 0.199,
+"uyum": 0.212,
+"yakin": [
+0.7050458788871765,
+"yskaroyedi"
+],
+"sure": 0.8,
+"lufs": -21.0
+},
+"ydkart": {
+"no": 1,
+"puan": 0.317,
+"uyum": 0.318,
+"yakin": [
+0.7613058090209961,
+"yskart"
+],
+"sure": 0.6,
+"lufs": -21.0
+},
+"ydkaristir": {
+"no": 2,
+"puan": 0.383,
+"uyum": 0.389,
+"yakin": [
+0.774032711982727,
+"ybkaristir"
+],
+"sure": 1.6,
+"lufs": -28.0
+},
+"ydkazan": {
+"no": 2,
+"puan": 0.419,
+"uyum": 0.413,
+"yakin": [
+0.7173241972923279,
+"ybkazan"
+],
+"sure": 3.0,
+"lufs": -19.5
+},
+"ydkaybet": {
+"no": 2,
+"puan": 0.22,
+"uyum": 0.192,
+"yakin": [
+0.8127321004867554,
+"ydelendi"
+],
+"sure": 1.79,
+"lufs": -24.4
+},
+"yfac": {
+"no": 1,
+"puan": 0.358,
+"uyum": 0.385,
+"yakin": [
+0.6832889318466187,
+"yvel"
+],
+"sure": 0.36,
+"lufs": -21.0
+},
+"yfkart": {
+"no": 2,
+"puan": 0.366,
+"uyum": 0.34,
+"yakin": [
+0.614344596862793,
+"ydkart"
+],
+"sure": 0.57,
+"lufs": -21.0
+},
+"yfblof": {
+"no": 1,
+"puan": 0.367,
+"uyum": 0.357,
+"yakin": [
+0.5740349888801575,
+"ysal"
+],
+"sure": 0.37,
+"lufs": -21.1
+},
+"yfal": {
+"no": 2,
+"puan": 0.211,
+"uyum": 0.213,
+"yakin": [
+0.7138779163360596,
+"yokaristir"
+],
+"sure": 1.43,
+"lufs": -22.7
+},
+"yfgitti": {
+"no": 2,
+"puan": 0.389,
+"uyum": 0.394,
+"yakin": [
+0.6967982053756714,
+"yvmars"
+],
+"sure": 1.01,
+"lufs": -21.1
+},
+"yfac2": {
+"no": 2,
+"puan": 0.345,
+"uyum": 0.299,
+"yakin": [
+0.6753703355789185,
+"ypkalan"
+],
+"sure": 0.13,
+"lufs": -21.0
+},
+"yfson": {
+"no": 2,
+"puan": 0.44,
+"uyum": 0.411,
+"yakin": [
+0.8189717531204224,
+"yskart"
+],
+"sure": 0.16,
+"lufs": -21.1
+},
+"yfpas": {
+"no": 2,
+"puan": 0.35,
+"uyum": 0.29,
+"yakin": [
+0.5910636186599731,
+"yfac2"
+],
+"sure": 0.7,
+"lufs": -21.0
+},
+"yfkaristir": {
+"no": 2,
+"puan": 0.378,
+"uyum": 0.403,
+"yakin": [
+0.8853627443313599,
+"ybkaristir"
+],
+"sure": 1.6,
+"lufs": -23.1
+},
+"yfkazan": {
+"no": 1,
+"puan": 0.324,
+"uyum": 0.306,
+"yakin": [
+0.8227333426475525,
+"ypkazan"
+],
+"sure": 3.0,
+"lufs": -20.9
+},
+"yfkaybet": {
+"no": 2,
+"puan": 0.274,
+"uyum": 0.251,
+"yakin": [
+0.5908427238464355,
+"yfkart"
+],
+"sure": 2.0,
+"lufs": -20.6
+},
+"yzcift": {
+"no": 1,
+"puan": 0.309,
+"uyum": 0.303,
+"yakin": [
+0.8552472591400146,
+"yskaristir"
+],
+"sure": 0.85,
+"lufs": -25.3
+},
+"yzcek": {
+"no": 2,
+"puan": 0.485,
+"uyum": 0.488,
+"yakin": [
+0.8741130828857422,
+"ydkaristir"
+],
+"sure": 0.8,
+"lufs": -22.4
+},
+"yzkurtul": {
+"no": 2,
+"puan": 0.345,
+"uyum": 0.329,
+"yakin": [
+0.5306950807571411,
+"ybkazan"
+],
+"sure": 1.4,
+"lufs": -21.0
+},
+"yzpapaz": {
+"no": 2,
+"puan": 0.29,
+"uyum": 0.263,
+"yakin": [
+0.6410915851593018,
+"yvkazan"
+],
+"sure": 2.17,
+"lufs": -19.5
+},
+"yzkaristir": {
+"no": 1,
+"puan": 0.475,
+"uyum": 0.487,
+"yakin": [
+0.9166635274887085,
+"yfkaristir"
+],
+"sure": 1.6,
+"lufs": -24.8
+},
+"yzkazan": {
+"no": 2,
+"puan": 0.378,
+"uyum": 0.374,
+"yakin": [
+0.8147551417350769,
+"ybkazan"
+],
+"sure": 2.8,
+"lufs": -19.5
+},
+"yzkaybet": {
+"no": 1,
+"puan": 0.278,
+"uyum": 0.284,
+"yakin": [
+0.6974235773086548,
+"ypkaybet"
+],
+"sure": 2.0,
+"lufs": -19.5
+},
+"yuarti4": {
+"no": 1,
+"puan": 0.421,
+"uyum": 0.396,
+"yakin": [
+0.7988874912261963,
+"ybbatti"
+],
+"sure": 1.43,
+"lufs": -25.2
+},
+"yuarti2": {
+"no": 1,
+"puan": 0.368,
+"uyum": 0.323,
+"yakin": [
+0.8035800457000732,
+"ypkalan"
+],
+"sure": 0.74,
+"lufs": -23.6
+},
+"yujoker": {
+"no": 2,
+"puan": 0.392,
+"uyum": 0.43,
+"yakin": [
+0.913544774055481,
+"yzkaristir"
+],
+"sure": 1.2,
+"lufs": -21.3
+},
+"yuyon": {
+"no": 1,
+"puan": 0.345,
+"uyum": 0.362,
+"yakin": [
+0.7680814862251282,
+"ydjeton"
+],
+"sure": 1.1,
+"lufs": -21.0
+},
+"yupas": {
+"no": 2,
+"puan": 0.401,
+"uyum": 0.395,
+"yakin": [
+0.7969262599945068,
+"yzcek"
+],
+"sure": 0.58,
+"lufs": -21.0
+},
+"yukart": {
+"no": 1,
+"puan": 0.323,
+"uyum": 0.331,
+"yakin": [
+0.7743510603904724,
+"ybkart"
+],
+"sure": 0.26,
+"lufs": -21.0
+},
+"yuceza": {
+"no": 2,
+"puan": 0.423,
+"uyum": 0.412,
+"yakin": [
+0.8777002096176147,
+"yzcift"
+],
+"sure": 1.5,
+"lufs": -21.6
+},
+"yucek": {
+"no": 2,
+"puan": 0.427,
+"uyum": 0.448,
+"yakin": [
+0.7479612827301025,
+"yfkaristir"
+],
+"sure": 0.26,
+"lufs": -21.0
+},
+"yuuno": {
+"no": 2,
+"puan": 0.471,
+"uyum": 0.437,
+"yakin": [
+0.8949472904205322,
+"yzkurtul"
+],
+"sure": 1.3,
+"lufs": -21.0
+},
+"yuitiraz": {
+"no": 1,
+"puan": 0.344,
+"uyum": 0.286,
+"yakin": [
+0.6396712064743042,
+"ybihale"
+],
+"sure": 1.15,
+"lufs": -21.0
+},
+"yutakas": {
+"no": 2,
+"puan": 0.273,
+"uyum": 0.267,
+"yakin": [
+0.8318831324577332,
+"yzcift"
+],
+"sure": 1.34,
+"lufs": -25.8
+},
+"yugec": {
+"no": 2,
+"puan": 0.29,
+"uyum": 0.296,
+"yakin": [
+0.7024688124656677,
+"ysal"
+],
+"sure": 0.39,
+"lufs": -21.3
+},
+"yusira": {
+"no": 2,
+"puan": 0.414,
+"uyum": 0.41,
+"yakin": [
+0.5842893719673157,
+"yfkart"
+],
+"sure": 0.8,
+"lufs": -21.0
+},
+"yukaristir": {
+"no": 2,
+"puan": 0.492,
+"uyum": 0.447,
+"yakin": [
+0.85478675365448,
+"yzcift"
+],
+"sure": 0.82,
+"lufs": -20.6
+},
+"yuel": {
+"no": 1,
+"puan": 0.344,
+"uyum": 0.327,
+"yakin": [
+0.7050732970237732,
+"yppisti"
+],
+"sure": 1.8,
+"lufs": -19.5
+},
+"yukazan": {
+"no": 1,
+"puan": 0.437,
+"uyum": 0.432,
+"yakin": [
+0.8916189670562744,
+"ybkazan"
+],
+"sure": 3.0,
+"lufs": -19.5
+},
+"yukaybet": {
+"no": 1,
+"puan": 0.248,
+"uyum": 0.245,
+"yakin": [
+0.7157948613166809,
+"ybkazan"
+],
+"sure": 2.0,
+"lufs": -19.5
+},
+"yrhizdur": {
+"no": 2,
+"puan": 0.452,
+"uyum": 0.504,
+"yakin": [
+0.5316783785820007,
+"yzkurtul"
+],
+"sure": 1.4,
+"lufs": -21.0
+},
+"yrkirmizi": {
+"no": 1,
+"puan": 0.221,
+"uyum": 0.253,
+"yakin": [
+0.5457100868225098,
+"yzkaybet"
+],
+"sure": 1.6,
+"lufs": -19.5
+},
+"yrkaza": {
+"no": 1,
+"puan": 0.331,
+"uyum": 0.343,
+"yakin": [
+0.37627968192100525,
+"ydtam"
+],
+"sure": 2.0,
+"lufs": -19.5
+},
+"yrlastik": {
+"no": 1,
+"puan": 0.24,
+"uyum": 0.23,
+"yakin": [
+0.5550037622451782,
+"yusira"
+],
+"sure": 1.6,
+"lufs": -19.5
+},
+"yrbitti": {
+"no": 41,
+"puan": 0.463,
+"uyum": 0.457,
+"yakin": [
+0.8815593123435974,
+"ux30"
+],
+"sure": 1.8,
+"lufs": -19.7
+},
+"yrbosa": {
+"no": 2,
+"puan": 0.21,
+"uyum": 0.224,
+"yakin": [
+0.5284901857376099,
+"yrhizdur"
+],
+"sure": 1.4,
+"lufs": -21.0
+},
+"yrgecis": {
+"no": 2,
+"puan": 0.257,
+"uyum": 0.261,
+"yakin": [
+0.7933802604675293,
+"yrhizdur"
+],
+"sure": 1.8,
+"lufs": -19.5
+},
+"yrusta": {
+"no": 43,
+"puan": 0.331,
+"uyum": 0.357,
+"yakin": [
+0.6511547565460205,
+"yr50"
+],
+"sure": 1.8,
+"lufs": -19.5
+},
+"yrdepo": {
+"no": 42,
+"puan": 0.268,
+"uyum": 0.289,
+"yakin": [
+0.4726194143295288,
+"yncikar"
+],
+"sure": 1.8,
+"lufs": -20.7
+},
+"yrpatlamaz": {
+"no": 42,
+"puan": 0.267,
+"uyum": 0.218,
+"yakin": [
+0.5883839130401611,
+"ux42"
+],
+"sure": 1.13,
+"lufs": -21.9
+},
+"yryesil": {
+"no": 41,
+"puan": 0.297,
+"uyum": 0.33,
+"yakin": [
+0.46197277307510376,
+"ylkaybet"
+],
+"sure": 1.8,
+"lufs": -19.5
+},
+"yrsinir": {
+"no": 1,
+"puan": 0.275,
+"uyum": 0.302,
+"yakin": [
+0.8903111815452576,
+"yrbitti"
+],
+"sure": 1.6,
+"lufs": -19.5
+},
+"yryedek": {
+"no": 1,
+"puan": 0.384,
+"uyum": 0.405,
+"yakin": [
+0.7140536904335022,
+"ydelendi"
+],
+"sure": 1.4,
+"lufs": -21.6
+},
+"yrtamir": {
+"no": 1,
+"puan": 0.15,
+"uyum": 0.214,
+"yakin": [
+0.7861294150352478,
+"yryedek"
+],
+"sure": 1.4,
+"lufs": -21.1
+},
+"yrbenzin": {
+"no": 43,
+"puan": 0.084,
+"uyum": 0.106,
+"yakin": [
+0.7427433729171753,
+"yrdepo"
+],
+"sure": 1.6,
+"lufs": -19.6
+},
+"yr200": {
+"no": 1,
+"puan": 0.389,
+"uyum": 0.413,
+"yakin": [
+0.7247940301895142,
+"yrsinir"
+],
+"sure": 2.4,
+"lufs": -19.5
+},
+"yr100": {
+"no": 1,
+"puan": 0.325,
+"uyum": 0.333,
+"yakin": [
+0.7912619113922119,
+"yr200"
+],
+"sure": 2.2,
+"lufs": -19.5
+},
+"yr75": {
+"no": 41,
+"puan": 0.17,
+"uyum": 0.197,
+"yakin": [
+0.571439266204834,
+"yryesil"
+],
+"sure": 2.0,
+"lufs": -19.5
+},
+"yr50": {
+"no": 43,
+"puan": 0.176,
+"uyum": 0.165,
+"yakin": [
+0.7535383701324463,
+"yr75"
+],
+"sure": 1.8,
+"lufs": -19.5
+},
+"yr25": {
+"no": 42,
+"puan": 0.094,
+"uyum": 0.103,
+"yakin": [
+0.7162128686904907,
+"yryesil"
+],
+"sure": 1.6,
+"lufs": -19.5
+},
+"yrkart": {
+"no": 1,
+"puan": 0.354,
+"uyum": 0.359,
+"yakin": [
+0.7586549520492554,
+"ybkaristir"
+],
+"sure": 0.52,
+"lufs": -21.7
+},
+"yrcek": {
+"no": 2,
+"puan": 0.468,
+"uyum": 0.468,
+"yakin": [
+0.9089125394821167,
+"yfkaristir"
+],
+"sure": 0.7,
+"lufs": -22.8
+},
+"yrkaristir": {
+"no": 1,
+"puan": 0.226,
+"uyum": 0.227,
+"yakin": [
+0.780346155166626,
+"yoberabere"
+],
+"sure": 1.6,
+"lufs": -22.9
+},
+"yrbitis": {
+"no": 1,
+"puan": 0.313,
+"uyum": 0.337,
+"yakin": [
+0.914193868637085,
+"yr100"
+],
+"sure": 2.6,
+"lufs": -19.5
+},
+"yrkazan": {
+"no": 1,
+"puan": 0.334,
+"uyum": 0.326,
+"yakin": [
+0.7259905934333801,
+"yskazan"
+],
+"sure": 3.0,
+"lufs": -19.5
+},
+"yrkaybet": {
+"no": 1,
+"puan": 0.301,
+"uyum": 0.261,
+"yakin": [
+0.6789924502372742,
+"yuitiraz"
+],
+"sure": 0.74,
+"lufs": -19.6
+},
+"ykkedi": {
+"no": 42,
+"puan": 0.464,
+"uyum": 0.468,
+"yakin": [
+0.6103966236114502,
+"ykgitti"
+],
+"sure": 2.0,
+"lufs": -19.5
+},
+"yksaldir": {
+"no": 2,
+"puan": 0.23,
+"uyum": 0.224,
+"yakin": [
+0.618033766746521,
+"yzkaybet"
+],
+"sure": 1.4,
+"lufs": -21.0
+},
+"ykhedef": {
+"no": 41,
+"puan": 0.413,
+"uyum": 0.457,
+"yakin": [
+0.8192901015281677,
+"ykkedi"
+],
+"sure": 1.38,
+"lufs": -21.0
+},
+"ykatla": {
+"no": 1,
+"puan": 0.174,
+"uyum": 0.169,
+"yakin": [
+0.6047139763832092,
+"yupas"
+],
+"sure": 1.2,
+"lufs": -21.0
+},
+"ykters": {
+"no": 42,
+"puan": 0.206,
+"uyum": 0.182,
+"yakin": [
+0.6193875074386597,
+"yncikar"
+],
+"sure": 1.2,
+"lufs": -22.5
+},
+"ykkahin": {
+"no": 2,
+"puan": 0.188,
+"uyum": 0.198,
+"yakin": [
+0.43536490201950073,
+"ysel"
+],
+"sure": 1.8,
+"lufs": -19.5
+},
+"ykkaristirkart": {
+"no": 2,
+"puan": 0.177,
+"uyum": 0.224,
+"yakin": [
+0.7774524092674255,
+"ykters"
+],
+"sure": 1.6,
+"lufs": -20.7
+},
+"ykrica": {
+"no": 1,
+"puan": 0.284,
+"uyum": 0.266,
+"yakin": [
+0.7008658647537231,
+"ykhedef"
+],
+"sure": 0.79,
+"lufs": -21.0
+},
+"ykalttan": {
+"no": 1,
+"puan": 0.396,
+"uyum": 0.383,
+"yakin": [
+0.8125379085540771,
+"yrcek"
+],
+"sure": 1.0,
+"lufs": -23.7
+},
+"ykgerikoy": {
+"no": 2,
+"puan": 0.369,
+"uyum": 0.366,
+"yakin": [
+0.914259135723114,
+"yfkaristir"
+],
+"sure": 0.83,
+"lufs": -23.9
+},
+"ykver": {
+"no": 1,
+"puan": 0.311,
+"uyum": 0.298,
+"yakin": [
+0.6888355612754822,
+"yupas"
+],
+"sure": 0.9,
+"lufs": -21.0
+},
+"ykcift": {
+"no": 2,
+"puan": 0.225,
+"uyum": 0.251,
+"yakin": [
+0.8022116422653198,
+"ykrica"
+],
+"sure": 1.08,
+"lufs": -19.5
+},
+"ykuc": {
+"no": 1,
+"puan": 0.355,
+"uyum": 0.363,
+"yakin": [
+0.8794785141944885,
+"ykcift"
+],
+"sure": 1.8,
+"lufs": -19.5
+},
+"ykkart": {
+"no": 2,
+"puan": 0.499,
+"uyum": 0.469,
+"yakin": [
+0.7925009727478027,
+"yuarti4"
+],
+"sure": 0.7,
+"lufs": -21.0
+},
+"ykcal": {
+"no": 2,
+"puan": 0.487,
+"uyum": 0.463,
+"yakin": [
+0.8537470102310181,
+"ybal"
+],
+"sure": 1.0,
+"lufs": -23.4
+},
+"ykcek": {
+"no": 1,
+"puan": 0.321,
+"uyum": 0.346,
+"yakin": [
+0.8557260632514954,
+"ybkaristir"
+],
+"sure": 0.76,
+"lufs": -24.5
+},
+"ykal": {
+"no": 1,
+"puan": 0.45,
+"uyum": 0.463,
+"yakin": [
+0.8625105619430542,
+"yrcek"
+],
+"sure": 0.89,
+"lufs": -21.2
+},
+"ykgitti": {
+"no": 42,
+"puan": 0.276,
+"uyum": 0.287,
+"yakin": [
+0.5161221027374268,
+"ux15"
+],
+"sure": 1.0,
+"lufs": -21.0
+},
+"ykkurtar": {
+"no": 2,
+"puan": 0.411,
+"uyum": 0.427,
+"yakin": [
+0.6808835864067078,
+"yrlastik"
+],
+"sure": 1.6,
+"lufs": -19.5
+},
+"ykdur": {
+"no": 42,
+"puan": 0.332,
+"uyum": 0.356,
+"yakin": [
+0.5471334457397461,
+"ytkaybet"
+],
+"sure": 1.0,
+"lufs": -21.0
+},
+"ykpatla": {
+"no": 2,
+"puan": 0.321,
+"uyum": 0.321,
+"yakin": [
+0.44823479652404785,
+"yrkaybet"
+],
+"sure": 2.08,
+"lufs": -19.5
+},
+"ykkaristir": {
+"no": 1,
+"puan": 0.527,
+"uyum": 0.528,
+"yakin": [
+0.9276050925254822,
+"ykgerikoy"
+],
+"sure": 1.46,
+"lufs": -22.5
+},
+"ykbos": {
+"no": 1,
+"puan": 0.283,
+"uyum": 0.308,
+"yakin": [
+0.7023952007293701,
+"ykuc"
+],
+"sure": 1.0,
+"lufs": -21.0
+},
+"ykkazan": {
+"no": 1,
+"puan": 0.223,
+"uyum": 0.198,
+"yakin": [
+0.663236141204834,
+"ykrica"
+],
+"sure": 2.66,
+"lufs": -21.3
+},
+"ykkaybet": {
+"no": 1,
+"puan": 0.299,
+"uyum": 0.315,
+"yakin": [
+0.9384118318557739,
+"ykuc"
+],
+"sure": 1.32,
+"lufs": -19.2
+},
+"yccikar": {
+"no": 41,
+"puan": 0.463,
+"uyum": 0.431,
+"yakin": [
+0.5988245010375977,
+"yndolu"
+],
+"sure": 1.0,
+"lufs": -21.7
+},
+"ycpiyon": {
+"no": 1,
+"puan": 0.353,
+"uyum": 0.337,
+"yakin": [
+0.8278642892837524,
+"ybkoz"
+],
+"sure": 1.0,
+"lufs": -24.6
+},
+"yckir": {
+"no": 1,
+"puan": 0.27,
+"uyum": 0.227,
+"yakin": [
+0.8501713275909424,
+"yvmars"
+],
+"sure": 1.3,
+"lufs": -23.6
+},
+"ychedef": {
+"no": 2,
+"puan": 0.429,
+"uyum": 0.432,
+"yakin": [
+0.6637449264526367,
+"yrkirmizi"
+],
+"sure": 1.8,
+"lufs": -19.5
+},
+"ycalti": {
+"no": 41,
+"puan": 0.405,
+"uyum": 0.375,
+"yakin": [
+0.7024953365325928,
+"yvmars"
+],
+"sure": 1.3,
+"lufs": -21.0
+},
+"yczar": {
+"no": 2,
+"puan": 0.254,
+"uyum": 0.232,
+"yakin": [
+0.6356854438781738,
+"yskaybet"
+],
+"sure": 1.1,
+"lufs": -21.0
+},
+"ycpas": {
+"no": 1,
+"puan": 0.26,
+"uyum": 0.228,
+"yakin": [
+0.8452968597412109,
+"ysal"
+],
+"sure": 0.62,
+"lufs": -21.2
+},
+"yckazan": {
+"no": 2,
+"puan": 0.285,
+"uyum": 0.292,
+"yakin": [
+0.8248271346092224,
+"yzkazan"
+],
+"sure": 3.0,
+"lufs": -19.5
+},
+"yckaybet": {
+"no": 1,
+"puan": 0.253,
+"uyum": 0.278,
+"yakin": [
+0.7218994498252869,
+"yzkaybet"
+],
+"sure": 2.0,
+"lufs": -19.5
+},
+"yttombala": {
+"no": 2,
+"puan": 0.315,
+"uyum": 0.305,
+"yakin": [
+0.8295775651931763,
+"yukazan"
+],
+"sure": 2.38,
+"lufs": -19.5
+},
+"ytcinko": {
+"no": 1,
+"puan": 0.364,
+"uyum": 0.366,
+"yakin": [
+0.6972064971923828,
+"yppisti"
+],
+"sure": 1.58,
+"lufs": -19.9
+},
+"ytvar": {
+"no": 1,
+"puan": 0.184,
+"uyum": 0.188,
+"yakin": [
+0.6743679046630859,
+"yccikar"
+],
+"sure": 0.5,
+"lufs": -21.0
+},
+"ytcek": {
+"no": 2,
+"puan": 0.401,
+"uyum": 0.427,
+"yakin": [
+0.49827519059181213,
+"ydkart"
+],
+"sure": 1.1,
+"lufs": -21.0
+},
+"ytkaristir": {
+"no": 2,
+"puan": 0.375,
+"uyum": 0.37,
+"yakin": [
+0.5995914936065674,
+"ysel"
+],
+"sure": 1.52,
+"lufs": -19.6
+},
+"ytkazan": {
+"no": 1,
+"puan": 0.432,
+"uyum": 0.429,
+"yakin": [
+0.8562220335006714,
+"ybkazan"
+],
+"sure": 3.0,
+"lufs": -19.5
+},
+"ytkaybet": {
+"no": 42,
+"puan": 0.431,
+"uyum": 0.429,
+"yakin": [
+0.8306410908699036,
+"ylkaybet"
+],
+"sure": 2.0,
+"lufs": -19.5
+},
+"ymcok": {
+"no": 1,
+"puan": 0.166,
+"uyum": 0.178,
+"yakin": [
+0.6965331435203552,
+"yokaristir"
+],
+"sure": 1.8,
+"lufs": -20.1
+},
+"ymaz": {
+"no": 2,
+"puan": 0.277,
+"uyum": 0.24,
+"yakin": [
+0.8185889720916748,
+"yvzar"
+],
+"sure": 1.0,
+"lufs": -22.0
+},
+"ymhazine": {
+"no": 2,
+"puan": 0.211,
+"uyum": 0.226,
+"yakin": [
+0.7452787756919861,
+"ymcok"
+],
+"sure": 1.0,
+"lufs": -21.0
+},
+"ymcift": {
+"no": 2,
+"puan": 0.266,
+"uyum": 0.297,
+"yakin": [
+0.7433931231498718,
+"yoberabere"
+],
+"sure": 1.3,
+"lufs": -21.0
+},
+"ymkap": {
+"no": 2,
+"puan": 0.278,
+"uyum": 0.319,
+"yakin": [
+0.8154894709587097,
+"ymcok"
+],
+"sure": 1.3,
+"lufs": -21.0
+},
+"ymbasla": {
+"no": 1,
+"puan": 0.305,
+"uyum": 0.319,
+"yakin": [
+0.7548335790634155,
+"yrbenzin"
+],
+"sure": 1.4,
+"lufs": -21.2
+},
+"ymbosalt": {
+"no": 2,
+"puan": 0.194,
+"uyum": 0.216,
+"yakin": [
+0.8260499238967896,
+"ymcift"
+],
+"sure": 1.6,
+"lufs": -19.8
+},
+"ymkazan": {
+"no": 1,
+"puan": 0.327,
+"uyum": 0.322,
+"yakin": [
+0.8620798587799072,
+"yzkazan"
+],
+"sure": 3.0,
+"lufs": -19.7
+},
+"ymkaybet": {
+"no": 1,
+"puan": 0.189,
+"uyum": 0.202,
+"yakin": [
+0.7875646352767944,
+"yokaristir"
+],
+"sure": 1.83,
+"lufs": -19.6
+},
+"yitek": {
+"no": 1,
+"puan": 0.432,
+"uyum": 0.383,
+"yakin": [
+0.6139585971832275,
+"ybpas"
+],
+"sure": 1.0,
+"lufs": -21.1
+},
+"yibitti": {
+"no": 2,
+"puan": 0.365,
+"uyum": 0.374,
+"yakin": [
+0.7550506591796875,
+"yvmars"
+],
+"sure": 0.84,
+"lufs": -21.5
+},
+"yikoy": {
+"no": 3,
+"puan": 0.252,
+"uyum": 0.215,
+"yakin": [
+0.5140509605407715,
+"yotas"
+],
+"sure": 0.41,
+"lufs": -21.0
+},
+"yicek": {
+"no": 2,
+"puan": 0.244,
+"uyum": 0.225,
+"yakin": [
+0.6569550037384033,
+"yvtopla"
+],
+"sure": 0.32,
+"lufs": -21.0
+},
+"yipas": {
+"no": 1,
+"puan": 0.471,
+"uyum": 0.436,
+"yakin": [
+0.8565309643745422,
+"ybpas"
+],
+"sure": 0.67,
+"lufs": -21.1
+},
+"yiuc": {
+"no": 1,
+"puan": 0.304,
+"uyum": 0.29,
+"yakin": [
+0.6692758798599243,
+"ysel"
+],
+"sure": 1.2,
+"lufs": -21.0
+},
+"yikilit": {
+"no": 1,
+"puan": 0.452,
+"uyum": 0.436,
+"yakin": [
+0.8216937780380249,
+"yoberabere"
+],
+"sure": 1.8,
+"lufs": -19.8
+},
+"yikaristir": {
+"no": 1,
+"puan": 0.361,
+"uyum": 0.34,
+"yakin": [
+0.8126116394996643,
+"ydelendi"
+],
+"sure": 1.8,
+"lufs": -25.6
+},
+"yiel": {
+"no": 2,
+"puan": 0.291,
+"uyum": 0.288,
+"yakin": [
+0.7553670406341553,
+"yukazan"
+],
+"sure": 1.8,
+"lufs": -19.5
+},
+"yikazan": {
+"no": 1,
+"puan": 0.386,
+"uyum": 0.374,
+"yakin": [
+0.7945539355278015,
+"yukazan"
+],
+"sure": 3.0,
+"lufs": -19.9
+},
+"yikaybet": {
+"no": 43,
+"puan": 0.245,
+"uyum": 0.231,
+"yakin": [
+0.5446485280990601,
+"yncikar"
+],
+"sure": 2.0,
+"lufs": -20.1
+},
+"ylacildi": {
+"no": 2,
+"puan": 0.284,
+"uyum": 0.257,
+"yakin": [
+0.7836854457855225,
+"yvtopla"
+],
+"sure": 1.6,
+"lufs": -22.6
+},
+"ylatildi": {
+"no": 2,
+"puan": 0.387,
+"uyum": 0.385,
+"yakin": [
+0.8036577701568604,
+"yikilit"
+],
+"sure": 1.6,
+"lufs": -22.4
+},
+"ylteklif": {
+"no": 41,
+"puan": 0.326,
+"uyum": 0.305,
+"yakin": [
+0.6486710906028748,
+"yesatildi"
+],
+"sure": 0.75,
+"lufs": -21.9
+},
+"yltam": {
+"no": 1,
+"puan": 0.25,
+"uyum": 0.24,
+"yakin": [
+0.7636117935180664,
+"yckir"
+],
+"sure": 1.27,
+"lufs": -21.1
+},
+"ylyalan": {
+"no": 1,
+"puan": 0.288,
+"uyum": 0.239,
+"yakin": [
+0.832751989364624,
+"yuitiraz"
+],
+"sure": 1.2,
+"lufs": -21.0
+},
+"ylelendi": {
+"no": 1,
+"puan": 0.235,
+"uyum": 0.259,
+"yakin": [
+0.6596184372901917,
+"ykpatla"
+],
+"sure": 1.81,
+"lufs": -19.9
+},
+"ylkayip": {
+"no": 2,
+"puan": 0.289,
+"uyum": 0.316,
+"yakin": [
+0.7310033440589905,
+"yrbenzin"
+],
+"sure": 1.18,
+"lufs": -21.3
+},
+"yltambil": {
+"no": 43,
+"puan": 0.351,
+"uyum": 0.354,
+"yakin": [
+0.8167546987533569,
+"yookey"
+],
+"sure": 1.8,
+"lufs": -19.5
+},
+"yltekzar": {
+"no": 2,
+"puan": 0.186,
+"uyum": 0.222,
+"yakin": [
+0.5570785403251648,
+"ykkahin"
+],
+"sure": 1.17,
+"lufs": -19.5
+},
+"ylkazan": {
+"no": 1,
+"puan": 0.348,
+"uyum": 0.33,
+"yakin": [
+0.6827250123023987,
+"yiel"
+],
+"sure": 3.0,
+"lufs": -19.5
+},
+"ylkaybet": {
+"no": 42,
+"puan": 0.347,
+"uyum": 0.352,
+"yakin": [
+0.5344187617301941,
+"ux15"
+],
+"sure": 2.2,
+"lufs": -19.5
+},
+"ygbuyuk": {
+"no": 2,
+"puan": 0.307,
+"uyum": 0.3,
+"yakin": [
+0.7992150783538818,
+"ymcok"
+],
+"sure": 1.4,
+"lufs": -21.6
+},
+"ygayir": {
+"no": 1,
+"puan": 0.347,
+"uyum": 0.329,
+"yakin": [
+0.8581138849258423,
+"yvzar"
+],
+"sure": 0.8,
+"lufs": -21.0
+},
+"ygucfarkle": {
+"no": 1,
+"puan": 0.21,
+"uyum": 0.204,
+"yakin": [
+0.863480806350708,
+"ydtam"
+],
+"sure": 2.2,
+"lufs": -20.2
+},
+"ygfarkle": {
+"no": 2,
+"puan": 0.232,
+"uyum": 0.228,
+"yakin": [
+0.7399402856826782,
+"yoberabere"
+],
+"sure": 1.8,
+"lufs": -19.6
+},
+"ygpuan": {
+"no": 2,
+"puan": 0.248,
+"uyum": 0.249,
+"yakin": [
+0.7950740456581116,
+"ygucfarkle"
+],
+"sure": 1.2,
+"lufs": -21.0
+},
+"ygson": {
+"no": 1,
+"puan": 0.348,
+"uyum": 0.31,
+"yakin": [
+0.797230064868927,
+"yipas"
+],
+"sure": 1.6,
+"lufs": -19.9
+},
+"ygzar": {
+"no": 1,
+"puan": 0.444,
+"uyum": 0.409,
+"yakin": [
+0.7819161415100098,
+"yvpul"
+],
+"sure": 1.07,
+"lufs": -23.1
+},
+"ygkazan": {
+"no": 1,
+"puan": 0.271,
+"uyum": 0.251,
+"yakin": [
+0.8573856353759766,
+"ybkazan"
+],
+"sure": 2.32,
+"lufs": -19.5
+},
+"ygkaybet": {
+"no": 2,
+"puan": 0.238,
+"uyum": 0.218,
+"yakin": [
+0.683147668838501,
+"yzpapaz"
+],
+"sure": 2.2,
+"lufs": -19.9
+},
+"yxrok": {
+"no": 2,
+"puan": 0.434,
+"uyum": 0.391,
+"yakin": [
+0.683667004108429,
+"yogosterge"
+],
+"sure": 0.18,
+"lufs": -21.9
+},
+"yxterfi": {
+"no": 1,
+"puan": 0.351,
+"uyum": 0.319,
+"yakin": [
+0.7185271978378296,
+"yvmars"
+],
+"sure": 0.86,
+"lufs": -22.0
+},
+"yxsah": {
+"no": 1,
+"puan": 0.436,
+"uyum": 0.382,
+"yakin": [
+0.656474232673645,
+"yotas"
+],
+"sure": 1.0,
+"lufs": -21.9
+},
+"yxal": {
+"no": 1,
+"puan": 0.493,
+"uyum": 0.464,
+"yakin": [
+0.8125174045562744,
+"yxrok"
+],
+"sure": 0.9,
+"lufs": -22.2
+},
+"yxat": {
+"no": 1,
+"puan": 0.423,
+"uyum": 0.397,
+"yakin": [
+0.8098618388175964,
+"yxal"
+],
+"sure": 0.9,
+"lufs": -23.0
+},
+"yxkale": {
+"no": 1,
+"puan": 0.387,
+"uyum": 0.364,
+"yakin": [
+0.7642107605934143,
+"ybkoz"
+],
+"sure": 0.9,
+"lufs": -21.0
+},
+"yxfil": {
+"no": 1,
+"puan": 0.27,
+"uyum": 0.242,
+"yakin": [
+0.7571375966072083,
+"ypdagit"
+],
+"sure": 0.42,
+"lufs": -22.6
+},
+"yxvezir": {
+"no": 1,
+"puan": 0.336,
+"uyum": 0.319,
+"yakin": [
+0.664923906326294,
+"yibitti"
+],
+"sure": 0.96,
+"lufs": -21.4
+},
+"yxkral": {
+"no": 1,
+"puan": 0.303,
+"uyum": 0.276,
+"yakin": [
+0.7524073123931885,
+"ygson"
+],
+"sure": 0.92,
+"lufs": -21.0
+},
+"yxpiyon": {
+"no": 2,
+"puan": 0.479,
+"uyum": 0.43,
+"yakin": [
+0.7367227077484131,
+"yvpul"
+],
+"sure": 0.18,
+"lufs": -21.0
+},
+"yxbirak": {
+"no": 2,
+"puan": 0.316,
+"uyum": 0.287,
+"yakin": [
+0.7867992520332336,
+"yckir"
+],
+"sure": 1.4,
+"lufs": -21.8
+},
+"yxtepe": {
+"no": 1,
+"puan": 0.29,
+"uyum": 0.242,
+"yakin": [
+0.8948202133178711,
+"yxpiyon"
+],
+"sure": 0.15,
+"lufs": -21.0
+},
+"yxkazan": {
+"no": 2,
+"puan": 0.423,
+"uyum": 0.402,
+"yakin": [
+0.7322590351104736,
+"yfkazan"
+],
+"sure": 2.8,
+"lufs": -19.6
+},
+"yxkaybet": {
+"no": 2,
+"puan": 0.397,
+"uyum": 0.353,
+"yakin": [
+0.7244130373001099,
+"yocift"
+],
+"sure": 1.79,
+"lufs": -21.1
+},
+"yqcok": {
+"no": 1,
+"puan": 0.317,
+"uyum": 0.287,
+"yakin": [
+0.7454923987388611,
+"yicek"
+],
+"sure": 0.69,
+"lufs": -21.0
+},
+"yqal": {
+"no": 2,
+"puan": 0.409,
+"uyum": 0.373,
+"yakin": [
+0.8380692005157471,
+"yvmars"
+],
+"sure": 0.84,
+"lufs": -21.3
+},
+"yqdama": {
+"no": 2,
+"puan": 0.235,
+"uyum": 0.225,
+"yakin": [
+0.7997928261756897,
+"yvmars"
+],
+"sure": 1.1,
+"lufs": -22.7
+},
+"yqoyna": {
+"no": 3,
+"puan": 0.348,
+"uyum": 0.335,
+"yakin": [
+0.6091824769973755,
+"yotas"
+],
+"sure": 0.6,
+"lufs": -21.0
+},
+"yqbirak": {
+"no": 1,
+"puan": 0.301,
+"uyum": 0.276,
+"yakin": [
+0.7321268320083618,
+"yfac"
+],
+"sure": 0.83,
+"lufs": -22.0
+},
+"yqkazan": {
+"no": 1,
+"puan": 0.259,
+"uyum": 0.242,
+"yakin": [
+0.8054568767547607,
+"yfkazan"
+],
+"sure": 2.8,
+"lufs": -20.8
+},
+"yqkaybet": {
+"no": 2,
+"puan": 0.275,
+"uyum": 0.301,
+"yakin": [
+0.5925650000572205,
+"yskaybet"
+],
+"sure": 2.0,
+"lufs": -19.5
+},
+"yncikar": {
+"no": 42,
+"puan": 0.396,
+"uyum": 0.412,
+"yakin": [
+0.5535497069358826,
+"ux44"
+],
+"sure": 0.9,
+"lufs": -21.3
+},
+"yndus": {
+"no": 2,
+"puan": 0.312,
+"uyum": 0.272,
+"yakin": [
+0.7541911005973816,
+"yvpul"
+],
+"sure": 0.8,
+"lufs": -21.0
+},
+"yndort": {
+"no": 1,
+"puan": 0.189,
+"uyum": 0.169,
+"yakin": [
+0.7879391312599182,
+"yckir"
+],
+"sure": 2.0,
+"lufs": -21.2
+},
+"yndolu": {
+"no": 42,
+"puan": 0.355,
+"uyum": 0.329,
+"yakin": [
+0.5125699639320374,
+"yncikar"
+],
+"sure": 1.2,
+"lufs": -21.0
+},
+"ynbasla": {
+"no": 1,
+"puan": 0.258,
+"uyum": 0.235,
+"yakin": [
+0.8069321513175964,
+"yukaristir"
+],
+"sure": 0.62,
+"lufs": -22.1
+},
+"ynkazan": {
+"no": 1,
+"puan": 0.436,
+"uyum": 0.428,
+"yakin": [
+0.8882205486297607,
+"ychedef"
+],
+"sure": 2.8,
+"lufs": -19.5
+},
+"ynkaybet": {
+"no": 2,
+"puan": 0.332,
+"uyum": 0.351,
+"yakin": [
+0.7248859405517578,
+"ynkazan"
+],
+"sure": 2.0,
+"lufs": -19.5
+},
+"yaucak": {
+"no": 2,
+"puan": 0.268,
+"uyum": 0.304,
+"yakin": [
+0.4866180121898651,
+"yrbitti"
+],
+"sure": 2.45,
+"lufs": -19.5
+},
+"yadenizalti": {
+"no": 1,
+"puan": 0.232,
+"uyum": 0.24,
+"yakin": [
+0.6997015476226807,
+"ylkayip"
+],
+"sure": 2.59,
+"lufs": -19.5
+},
+"yazirhli": {
+"no": 2,
+"puan": 0.297,
+"uyum": 0.307,
+"yakin": [
+0.7637021541595459,
+"ylelendi"
+],
+"sure": 2.77,
+"lufs": -19.5
+},
+"yabatti": {
+"no": 1,
+"puan": 0.181,
+"uyum": 0.189,
+"yakin": [
+0.8488644361495972,
+"yadenizalti"
+],
+"sure": 1.52,
+"lufs": -20.2
+},
+"yaisabet": {
+"no": 2,
+"puan": 0.208,
+"uyum": 0.194,
+"yakin": [
+0.6041593551635742,
+"yltekzar"
+],
+"sure": 0.77,
+"lufs": -21.0
+},
+"yaiska": {
+"no": 43,
+"puan": 0.349,
+"uyum": 0.324,
+"yakin": [
+0.5182569026947021,
+"uk09"
+],
+"sure": 1.5,
+"lufs": -21.0
+},
+"yabasla": {
+"no": 1,
+"puan": 0.454,
+"uyum": 0.482,
+"yakin": [
+0.5764981508255005,
+"yltekzar"
+],
+"sure": 2.0,
+"lufs": -19.5
+},
+"yadizdi": {
+"no": 2,
+"puan": 0.237,
+"uyum": 0.292,
+"yakin": [
+0.5529683232307434,
+"yrbosa"
+],
+"sure": 1.6,
+"lufs": -19.5
+},
+"yayer": {
+"no": 43,
+"puan": 0.313,
+"uyum": 0.314,
+"yakin": [
+0.536532998085022,
+"uk23"
+],
+"sure": 1.4,
+"lufs": -21.2
+},
+"yakazan": {
+"no": 2,
+"puan": 0.331,
+"uyum": 0.313,
+"yakin": [
+0.8781012296676636,
+"ybkazan"
+],
+"sure": 2.98,
+"lufs": -19.3
+},
+"yakaybet": {
+"no": 1,
+"puan": 0.226,
+"uyum": 0.214,
+"yakin": [
+0.695458710193634,
+"yadenizalti"
+],
+"sure": 2.8,
+"lufs": -19.5
+},
+"yhdogru": {
+"no": 42,
+"puan": 0.326,
+"uyum": 0.326,
+"yakin": [
+0.3972764015197754,
+"ydelendi"
+],
+"sure": 1.8,
+"lufs": -19.5
+},
+"yhyanlis": {
+"no": 1,
+"puan": 0.222,
+"uyum": 0.293,
+"yakin": [
+0.5701010227203369,
+"yadizdi"
+],
+"sure": 1.2,
+"lufs": -21.0
+},
+"yhyanit": {
+"no": 1,
+"puan": 0.392,
+"uyum": 0.367,
+"yakin": [
+0.848344624042511,
+"yukaristir"
+],
+"sure": 0.54,
+"lufs": -22.2
+},
+"yhsoru": {
+"no": 2,
+"puan": 0.298,
+"uyum": 0.317,
+"yakin": [
+0.8393548130989075,
+"yltekzar"
+],
+"sure": 1.4,
+"lufs": -21.0
+},
+"yhkazan": {
+"no": 1,
+"puan": 0.44,
+"uyum": 0.434,
+"yakin": [
+0.8017789125442505,
+"ytkazan"
+],
+"sure": 3.0,
+"lufs": -19.5
+},
+"yhkaybet": {
+"no": 2,
+"puan": 0.353,
+"uyum": 0.33,
+"yakin": [
+0.7919331789016724,
+"ypkaybet"
+],
+"sure": 2.0,
+"lufs": -19.5
+},
+"ywbildi": {
+"no": 2,
+"puan": 0.454,
+"uyum": 0.451,
+"yakin": [
+0.917768120765686,
+"ynkazan"
+],
+"sure": 1.8,
+"lufs": -19.5
+},
+"ywvar": {
+"no": 1,
+"puan": 0.382,
+"uyum": 0.35,
+"yakin": [
+0.7326692342758179,
+"yotas"
+],
+"sure": 0.72,
+"lufs": -21.2
+},
+"ywyok": {
+"no": 2,
+"puan": 0.299,
+"uyum": 0.27,
+"yakin": [
+0.8439421653747559,
+"ypel"
+],
+"sure": 0.8,
+"lufs": -21.0
+},
+"ywyanlis": {
+"no": 2,
+"puan": 0.296,
+"uyum": 0.272,
+"yakin": [
+0.7269917726516724,
+"yukaristir"
+],
+"sure": 0.84,
+"lufs": -21.2
+},
+"ywyeni": {
+"no": 2,
+"puan": 0.38,
+"uyum": 0.408,
+"yakin": [
+0.7400602698326111,
+"yabasla"
+],
+"sure": 1.8,
+"lufs": -19.5
+},
+"ywel": {
+"no": 2,
+"puan": 0.402,
+"uyum": 0.375,
+"yakin": [
+0.8403200507164001,
+"ypel"
+],
+"sure": 1.4,
+"lufs": -21.0
+},
+"ywkazan": {
+"no": 2,
+"puan": 0.516,
+"uyum": 0.528,
+"yakin": [
+0.8052834868431091,
+"yzkazan"
+],
+"sure": 2.98,
+"lufs": -19.5
+},
+"ywkaybet": {
+"no": 2,
+"puan": 0.373,
+"uyum": 0.357,
+"yakin": [
+0.815869152545929,
+"ynkaybet"
+],
+"sure": 2.0,
+"lufs": -19.5
+},
+"yjac": {
+"no": 1,
+"puan": 0.222,
+"uyum": 0.195,
+"yakin": [
+0.66642826795578,
+"yotas"
+],
+"sure": 0.7,
+"lufs": -21.7
+},
+"yjdegil": {
+"no": 1,
+"puan": 0.315,
+"uyum": 0.286,
+"yakin": [
+0.7788689136505127,
+"yxkral"
+],
+"sure": 0.9,
+"lufs": -22.7
+},
+"yjesli": {
+"no": 2,
+"puan": 0.269,
+"uyum": 0.273,
+"yakin": [
+0.8294539451599121,
+"ykkahin"
+],
+"sure": 1.6,
+"lufs": -19.5
+},
+"yjdiz": {
+"no": 41,
+"puan": 0.25,
+"uyum": 0.232,
+"yakin": [
+0.6719166040420532,
+"ydelendi"
+],
+"sure": 1.28,
+"lufs": -21.0
+},
+"yjkazan": {
+"no": 1,
+"puan": 0.412,
+"uyum": 0.383,
+"yakin": [
+0.7681431770324707,
+"yfkazan"
+],
+"sure": 2.8,
+"lufs": -19.7
+},
+"yjkaybet": {
+"no": 2,
+"puan": 0.337,
+"uyum": 0.323,
+"yakin": [
+0.63121497631073,
+"ybkaybet"
+],
+"sure": 1.6,
+"lufs": -19.5
+},
+"yytas": {
+"no": 43,
+"puan": 0.329,
+"uyum": 0.316,
+"yakin": [
+0.12331102788448334,
+"ul0"
+],
+"sure": 0.73,
+"lufs": -21.0
+},
+"yymakas": {
+"no": 2,
+"puan": 0.253,
+"uyum": 0.281,
+"yakin": [
+0.6951911449432373,
+"ymcift"
+],
+"sure": 1.0,
+"lufs": -21.0
+},
+"yykagit": {
+"no": 2,
+"puan": 0.375,
+"uyum": 0.402,
+"yakin": [
+0.7970269322395325,
+"ykkaristirkart"
+],
+"sure": 1.2,
+"lufs": -21.1
+},
+"yykuyu": {
+"no": 2,
+"puan": 0.318,
+"uyum": 0.267,
+"yakin": [
+0.7644824981689453,
+"yadenizalti"
+],
+"sure": 1.71,
+"lufs": -19.8
+},
+"yysec": {
+"no": 1,
+"puan": 0.31,
+"uyum": 0.293,
+"yakin": [
+0.7083066701889038,
+"yfblof"
+],
+"sure": 0.15,
+"lufs": -22.4
+},
+"yyac": {
+"no": 2,
+"puan": 0.315,
+"uyum": 0.292,
+"yakin": [
+0.7847474217414856,
+"yfblof"
+],
+"sure": 0.9,
+"lufs": -21.5
+},
+"yyhazir": {
+"no": 2,
+"puan": 0.435,
+"uyum": 0.382,
+"yakin": [
+0.6669635772705078,
+"ycpiyon"
+],
+"sure": 1.0,
+"lufs": -21.0
+},
+"yyberabere": {
+"no": 2,
+"puan": 0.291,
+"uyum": 0.238,
+"yakin": [
+0.7466476559638977,
+"yfpas"
+],
+"sure": 1.02,
+"lufs": -21.7
+},
+"yykazan": {
+"no": 1,
+"puan": 0.381,
+"uyum": 0.384,
+"yakin": [
+0.8961142897605896,
+"yttombala"
+],
+"sure": 2.6,
+"lufs": -19.5
+},
+"yykaybet": {
+"no": 1,
+"puan": 0.35,
+"uyum": 0.349,
+"yakin": [
+0.8773154020309448,
+"ywbildi"
+],
+"sure": 1.8,
+"lufs": -19.5
+},
+"yecift": {
+"no": 2,
+"puan": 0.507,
+"uyum": 0.48,
+"yakin": [
+0.9161489009857178,
+"yvcift"
+],
+"sure": 0.57,
+"lufs": -21.8
+},
+"yezar": {
+"no": 1,
+"puan": 0.49,
+"uyum": 0.448,
+"yakin": [
+0.8970123529434204,
+"ygzar"
+],
+"sure": 0.71,
+"lufs": -21.0
+},
+"yeyol": {
+"no": 1,
+"puan": 0.248,
+"uyum": 0.314,
+"yakin": [
+0.565798282623291,
+"yibitti"
+],
+"sure": 1.6,
+"lufs": -19.5
+},
+"yekendi": {
+"no": 2,
+"puan": 0.228,
+"uyum": 0.233,
+"yakin": [
+0.686780571937561,
+"yibitti"
+],
+"sure": 1.2,
+"lufs": -21.0
+},
+"yesatilik": {
+"no": 43,
+"puan": 0.414,
+"uyum": 0.42,
+"yakin": [
+0.551260232925415,
+"ux41"
+],
+"sure": 1.08,
+"lufs": -21.2
+},
+"yemola": {
+"no": 1,
+"puan": 0.234,
+"uyum": 0.205,
+"yakin": [
+0.5900996923446655,
+"yjesli"
+],
+"sure": 1.6,
+"lufs": -19.5
+},
+"yedurak": {
+"no": 43,
+"puan": 0.173,
+"uyum": 0.223,
+"yakin": [
+0.5061032772064209,
+"ux41"
+],
+"sure": 1.3,
+"lufs": -21.0
+},
+"yetakas": {
+"no": 2,
+"puan": 0.45,
+"uyum": 0.453,
+"yakin": [
+0.7563412189483643,
+"yjkaybet"
+],
+"sure": 1.2,
+"lufs": -21.0
+},
+"yekira": {
+"no": 2,
+"puan": 0.37,
+"uyum": 0.398,
+"yakin": [
+0.8942718505859375,
+"yfkaristir"
+],
+"sure": 1.2,
+"lufs": -24.5
+},
+"yever": {
+"no": 1,
+"puan": 0.505,
+"uyum": 0.49,
+"yakin": [
+0.8375872373580933,
+"ygucfarkle"
+],
+"sure": 1.0,
+"lufs": -21.0
+},
+"yetapu": {
+"no": 2,
+"puan": 0.243,
+"uyum": 0.214,
+"yakin": [
+0.8110901117324829,
+"ydelendi"
+],
+"sure": 0.65,
+"lufs": -21.0
+},
+"yekur": {
+"no": 2,
+"puan": 0.378,
+"uyum": 0.364,
+"yakin": [
+0.6490645408630371,
+"yxsah"
+],
+"sure": 1.11,
+"lufs": -21.0
+},
+"yeboz": {
+"no": 1,
+"puan": 0.256,
+"uyum": 0.249,
+"yakin": [
+0.6670107841491699,
+"yikoy"
+],
+"sure": 1.6,
+"lufs": -19.7
+},
+"yehaber": {
+"no": 2,
+"puan": 0.294,
+"uyum": 0.325,
+"yakin": [
+0.7633782625198364,
+"yykagit"
+],
+"sure": 1.0,
+"lufs": -21.3
+},
+"yekaldir": {
+"no": 1,
+"puan": 0.32,
+"uyum": 0.285,
+"yakin": [
+0.6932023167610168,
+"yuitiraz"
+],
+"sure": 1.6,
+"lufs": -19.5
+},
+"yeipotek": {
+"no": 2,
+"puan": 0.395,
+"uyum": 0.394,
+"yakin": [
+0.6595321893692017,
+"yekendi"
+],
+"sure": 1.52,
+"lufs": -19.5
+},
+"yesatildi": {
+"no": 43,
+"puan": 0.238,
+"uyum": 0.207,
+"yakin": [
+0.6348815560340881,
+"yytas"
+],
+"sure": 1.2,
+"lufs": -21.0
+},
+"yeartir": {
+"no": 41,
+"puan": 0.179,
+"uyum": 0.131,
+"yakin": [
+0.5566241145133972,
+"uk39"
+],
+"sure": 1.0,
+"lufs": -21.0
+},
+"yegise": {
+"no": 2,
+"puan": 0.415,
+"uyum": 0.392,
+"yakin": [
+0.7667888402938843,
+"ux70"
+],
+"sure": 1.36,
+"lufs": -21.0
+},
+"yetipi": {
+"no": 2,
+"puan": 0.434,
+"uyum": 0.378,
+"yakin": [
+0.6173917651176453,
+"ykhedef"
+],
+"sure": 2.4,
+"lufs": -19.5
+},
+"yezincir": {
+"no": 2,
+"puan": 0.256,
+"uyum": 0.258,
+"yakin": [
+0.8776310086250305,
+"ygpuan"
+],
+"sure": 1.4,
+"lufs": -21.0
+},
+"yekurek": {
+"no": 1,
+"puan": 0.264,
+"uyum": 0.273,
+"yakin": [
+0.7873786687850952,
+"ykkaristirkart"
+],
+"sure": 1.4,
+"lufs": -21.0
+},
+"yekumbara": {
+"no": 1,
+"puan": 0.326,
+"uyum": 0.307,
+"yakin": [
+0.9364576935768127,
+"ysel"
+],
+"sure": 1.8,
+"lufs": -19.9
+},
+"yerota": {
+"no": 1,
+"puan": 0.303,
+"uyum": 0.353,
+"yakin": [
+0.5458749532699585,
+"yzkurtul"
+],
+"sure": 2.0,
+"lufs": -19.5
+},
+"yekabul": {
+"no": 1,
+"puan": 0.414,
+"uyum": 0.389,
+"yakin": [
+0.7483469843864441,
+"ypel"
+],
+"sure": 1.2,
+"lufs": -21.0
+},
+"yepas": {
+"no": 2,
+"puan": 0.256,
+"uyum": 0.236,
+"yakin": [
+0.7213829755783081,
+"yekaldir"
+],
+"sure": 0.7,
+"lufs": -21.3
+},
+"yeiflas": {
+"no": 43,
+"puan": 0.082,
+"uyum": 0.078,
+"yakin": [
+0.606869101524353,
+"uo05"
+],
+"sure": 2.0,
+"lufs": -19.7
+},
+"yebasla": {
+"no": 1,
+"puan": 0.248,
+"uyum": 0.23,
+"yakin": [
+0.7447348833084106,
+"yever"
+],
+"sure": 1.31,
+"lufs": -21.3
+},
+"yeson": {
+"no": 1,
+"puan": 0.167,
+"uyum": 0.179,
+"yakin": [
+0.7210688591003418,
+"yesatilik"
+],
+"sure": 2.0,
+"lufs": -19.5
+},
+"yekazan": {
+"no": 2,
+"puan": 0.41,
+"uyum": 0.387,
+"yakin": [
+0.8990991115570068,
+"yhkazan"
+],
+"sure": 3.0,
+"lufs": -19.5
+},
+"yekaybet": {
+"no": 2,
+"puan": 0.214,
+"uyum": 0.208,
+"yakin": [
+0.6399630308151245,
+"yedurak"
+],
+"sure": 2.6,
+"lufs": -19.5
+},
+"uk00": {
+"no": 2,
+"puan": 0.302,
+"uyum": 0.37,
+"yakin": [
+0.5140292048454285,
+"ux71"
+],
+"sure": 2.0,
+"lufs": -20.3
+},
+"uk01": {
+"no": 1,
+"puan": 0.168,
+"uyum": 0.229,
+"yakin": [
+0.3730224668979645,
+"yedurak"
+],
+"sure": 1.66,
+"lufs": -19.5
+},
+"uk02": {
+"no": 1,
+"puan": 0.297,
+"uyum": 0.317,
+"yakin": [
+0.5827895998954773,
+"yqkaybet"
+],
+"sure": 2.0,
+"lufs": -19.6
+},
+"uk03": {
+"no": 1,
+"puan": 0.299,
+"uyum": 0.281,
+"yakin": [
+0.579852819442749,
+"yqkaybet"
+],
+"sure": 2.0,
+"lufs": -20.1
+},
+"uk04": {
+"no": 43,
+"puan": 0.149,
+"uyum": 0.159,
+"yakin": [
+0.6367738246917725,
+"un01"
+],
+"sure": 2.0,
+"lufs": -22.0
+},
+"uk05": {
+"no": 1,
+"puan": 0.307,
+"uyum": 0.326,
+"yakin": [
+0.6082078218460083,
+"yaisabet"
+],
+"sure": 2.0,
+"lufs": -19.5
+},
+"uk06": {
+"no": 2,
+"puan": 0.213,
+"uyum": 0.232,
+"yakin": [
+0.7349456548690796,
+"yrlastik"
+],
+"sure": 1.99,
+"lufs": -19.5
+},
+"uk07": {
+"no": 2,
+"puan": 0.392,
+"uyum": 0.389,
+"yakin": [
+0.7651805877685547,
+"yjdiz"
+],
+"sure": 1.13,
+"lufs": -21.9
+},
+"uk08": {
+"no": 2,
+"puan": 0.305,
+"uyum": 0.362,
+"yakin": [
+0.6742095351219177,
+"uk02"
+],
+"sure": 2.0,
+"lufs": -19.7
+},
+"uk09": {
+"no": 42,
+"puan": 0.133,
+"uyum": 0.139,
+"yakin": [
+0.44503581523895264,
+"uk39"
+],
+"sure": 2.0,
+"lufs": -19.5
+},
+"uk10": {
+"no": 2,
+"puan": 0.291,
+"uyum": 0.321,
+"yakin": [
+0.6162288188934326,
+"yjdiz"
+],
+"sure": 1.42,
+"lufs": -19.7
+},
+"uk11": {
+"no": 1,
+"puan": 0.336,
+"uyum": 0.349,
+"yakin": [
+0.6254440546035767,
+"yqoyna"
+],
+"sure": 1.06,
+"lufs": -19.5
+},
+"uk12": {
+"no": 1,
+"puan": 0.162,
+"uyum": 0.208,
+"yakin": [
+0.5614497661590576,
+"yrbitis"
+],
+"sure": 2.0,
+"lufs": -19.5
+},
+"uk13": {
+"no": 2,
+"puan": 0.243,
+"uyum": 0.236,
+"yakin": [
+0.581188440322876,
+"yaucak"
+],
+"sure": 2.0,
+"lufs": -19.5
+},
+"uk14": {
+"no": 1,
+"puan": 0.342,
+"uyum": 0.344,
+"yakin": [
+0.6980243921279907,
+"uk02"
+],
+"sure": 2.0,
+"lufs": -20.8
+},
+"uk15": {
+"no": 1,
+"puan": 0.401,
+"uyum": 0.396,
+"yakin": [
+0.8264420032501221,
+"yjdiz"
+],
+"sure": 1.42,
+"lufs": -20.4
+},
+"uk16": {
+"no": 2,
+"puan": 0.358,
+"uyum": 0.339,
+"yakin": [
+0.8643399477005005,
+"yever"
+],
+"sure": 2.0,
+"lufs": -19.9
+},
+"uk17": {
+"no": 1,
+"puan": 0.276,
+"uyum": 0.267,
+"yakin": [
+0.7293192148208618,
+"uk14"
+],
+"sure": 1.93,
+"lufs": -19.8
+},
+"uk18": {
+"no": 1,
+"puan": 0.342,
+"uyum": 0.383,
+"yakin": [
+0.5036783814430237,
+"yhyanlis"
+],
+"sure": 2.0,
+"lufs": -20.0
+},
+"uk19": {
+"no": 42,
+"puan": 0.15,
+"uyum": 0.18,
+"yakin": [
+0.6453061103820801,
+"uk00"
+],
+"sure": 2.0,
+"lufs": -20.6
+},
+"uk20": {
+"no": 42,
+"puan": 0.221,
+"uyum": 0.221,
+"yakin": [
+0.5370298624038696,
+"ux21"
+],
+"sure": 1.85,
+"lufs": -19.5
+},
+"uk21": {
+"no": 1,
+"puan": 0.405,
+"uyum": 0.439,
+"yakin": [
+0.662609338760376,
+"uk07"
+],
+"sure": 2.0,
+"lufs": -19.8
+},
+"uk22": {
+"no": 1,
+"puan": 0.238,
+"uyum": 0.231,
+"yakin": [
+0.6221582889556885,
+"yltam"
+],
+"sure": 2.0,
+"lufs": -19.6
+},
+"uk23": {
+"no": 42,
+"puan": 0.301,
+"uyum": 0.297,
+"yakin": [
+0.569437563419342,
+"uo00"
+],
+"sure": 1.86,
+"lufs": -20.2
+},
+"uk24": {
+"no": 42,
+"puan": 0.518,
+"uyum": 0.525,
+"yakin": [
+0.5669706463813782,
+"ux71"
+],
+"sure": 1.22,
+"lufs": -21.4
+},
+"uk25": {
+"no": 2,
+"puan": 0.263,
+"uyum": 0.253,
+"yakin": [
+0.7310523986816406,
+"yfkaybet"
+],
+"sure": 2.0,
+"lufs": -19.7
+},
+"uk26": {
+"no": 2,
+"puan": 0.126,
+"uyum": 0.174,
+"yakin": [
+0.5381375551223755,
+"uk19"
+],
+"sure": 2.0,
+"lufs": -21.4
+},
+"uk27": {
+"no": 41,
+"puan": 0.38,
+"uyum": 0.428,
+"yakin": [
+0.670711874961853,
+"ux44"
+],
+"sure": 2.0,
+"lufs": -19.9
+},
+"uk28": {
+"no": 2,
+"puan": 0.291,
+"uyum": 0.31,
+"yakin": [
+0.7596613168716431,
+"yehaber"
+],
+"sure": 2.0,
+"lufs": -19.5
+},
+"uk29": {
+"no": 1,
+"puan": 0.263,
+"uyum": 0.251,
+"yakin": [
+0.5341235399246216,
+"uk18"
+],
+"sure": 2.0,
+"lufs": -19.5
+},
+"uk30": {
+"no": 43,
+"puan": 0.425,
+"uyum": 0.444,
+"yakin": [
+0.4369804859161377,
+"ul0"
+],
+"sure": 2.0,
+"lufs": -19.6
+},
+"uk31": {
+"no": 1,
+"puan": 0.374,
+"uyum": 0.431,
+"yakin": [
+0.7147544026374817,
+"uk19"
+],
+"sure": 2.0,
+"lufs": -19.5
+},
+"uk32": {
+"no": 43,
+"puan": 0.279,
+"uyum": 0.263,
+"yakin": [
+0.7361846566200256,
+"ux13"
+],
+"sure": 1.16,
+"lufs": -19.7
+},
+"uk33": {
+"no": 2,
+"puan": 0.374,
+"uyum": 0.371,
+"yakin": [
+0.7136962413787842,
+"uk02"
+],
+"sure": 2.0,
+"lufs": -19.5
+},
+"uk34": {
+"no": 1,
+"puan": 0.376,
+"uyum": 0.34,
+"yakin": [
+0.8374350666999817,
+"ygzar"
+],
+"sure": 1.8,
+"lufs": -20.0
+},
+"uk35": {
+"no": 2,
+"puan": 0.324,
+"uyum": 0.339,
+"yakin": [
+0.6364953517913818,
+"yskaroyedi"
+],
+"sure": 2.0,
+"lufs": -19.6
+},
+"uk36": {
+"no": 1,
+"puan": 0.368,
+"uyum": 0.336,
+"yakin": [
+0.7159450054168701,
+"yr75"
+],
+"sure": 2.0,
+"lufs": -19.5
+},
+"uk37": {
+"no": 1,
+"puan": 0.28,
+"uyum": 0.303,
+"yakin": [
+0.6888508796691895,
+"yusira"
+],
+"sure": 2.0,
+"lufs": -19.5
+},
+"uk38": {
+"no": 2,
+"puan": 0.344,
+"uyum": 0.316,
+"yakin": [
+0.7189311385154724,
+"yupas"
+],
+"sure": 2.0,
+"lufs": -20.6
+},
+"uk39": {
+"no": 41,
+"puan": 0.378,
+"uyum": 0.346,
+"yakin": [
+0.41538965702056885,
+"uo00"
+],
+"sure": 2.0,
+"lufs": -19.5
+},
+"ud00": {
+"no": 1,
+"puan": 0.232,
+"uyum": 0.254,
+"yakin": [
+0.5217002630233765,
+"yrusta"
+],
+"sure": 2.2,
+"lufs": -19.5
+},
+"ud01": {
+"no": 2,
+"puan": 0.269,
+"uyum": 0.258,
+"yakin": [
+0.7682884931564331,
+"yr50"
+],
+"sure": 2.2,
+"lufs": -19.5
+},
+"ud02": {
+"no": 1,
+"puan": 0.458,
+"uyum": 0.449,
+"yakin": [
+0.7028638124465942,
+"yakaybet"
+],
+"sure": 2.2,
+"lufs": -19.5
+},
+"ud03": {
+"no": 2,
+"puan": 0.209,
+"uyum": 0.244,
+"yakin": [
+0.5032606720924377,
+"yetipi"
+],
+"sure": 1.1,
+"lufs": -19.5
+},
+"ud04": {
+"no": 1,
+"puan": 0.373,
+"uyum": 0.405,
+"yakin": [
+0.6798535585403442,
+"ymcift"
+],
+"sure": 2.2,
+"lufs": -19.5
+},
+"ud05": {
+"no": 1,
+"puan": 0.308,
+"uyum": 0.252,
+"yakin": [
+0.7171903848648071,
+"yvkazan"
+],
+"sure": 2.2,
+"lufs": -19.5
+},
+"ud06": {
+"no": 1,
+"puan": 0.253,
+"uyum": 0.199,
+"yakin": [
+0.5464462041854858,
+"yczar"
+],
+"sure": 2.2,
+"lufs": -19.8
+},
+"ud07": {
+"no": 2,
+"puan": 0.184,
+"uyum": 0.19,
+"yakin": [
+0.7088108062744141,
+"yqdama"
+],
+"sure": 2.2,
+"lufs": -19.6
+},
+"ud08": {
+"no": 1,
+"puan": 0.384,
+"uyum": 0.392,
+"yakin": [
+0.7310982942581177,
+"yusira"
+],
+"sure": 2.2,
+"lufs": -19.3
+},
+"ud09": {
+"no": 2,
+"puan": 0.356,
+"uyum": 0.345,
+"yakin": [
+0.7254024744033813,
+"ud08"
+],
+"sure": 2.1,
+"lufs": -19.5
+},
+"uo00": {
+"no": 41,
+"puan": 0.323,
+"uyum": 0.356,
+"yakin": [
+0.5715847015380859,
+"uo07"
+],
+"sure": 2.11,
+"lufs": -19.5
+},
+"uo01": {
+"no": 1,
+"puan": 0.418,
+"uyum": 0.4,
+"yakin": [
+0.7239606380462646,
+"ykpatla"
+],
+"sure": 2.2,
+"lufs": -19.5
+},
+"uo02": {
+"no": 2,
+"puan": 0.222,
+"uyum": 0.209,
+"yakin": [
+0.7978106737136841,
+"yeiflas"
+],
+"sure": 2.02,
+"lufs": -19.5
+},
+"uo03": {
+"no": 43,
+"puan": 0.181,
+"uyum": 0.269,
+"yakin": [
+0.5822831392288208,
+"ul1"
+],
+"sure": 2.2,
+"lufs": -19.5
+},
+"uo04": {
+"no": 1,
+"puan": 0.289,
+"uyum": 0.324,
+"yakin": [
+0.666820764541626,
+"uk19"
+],
+"sure": 2.2,
+"lufs": -19.5
+},
+"uo05": {
+"no": 42,
+"puan": 0.267,
+"uyum": 0.261,
+"yakin": [
+0.545380711555481,
+"uo00"
+],
+"sure": 2.2,
+"lufs": -19.5
+},
+"uo06": {
+"no": 2,
+"puan": 0.265,
+"uyum": 0.301,
+"yakin": [
+0.6841400265693665,
+"uk10"
+],
+"sure": 2.2,
+"lufs": -21.5
+},
+"uo07": {
+"no": 43,
+"puan": 0.286,
+"uyum": 0.311,
+"yakin": [
+0.24632485210895538,
+"ul0"
+],
+"sure": 2.2,
+"lufs": -19.5
+},
+"uo08": {
+"no": 1,
+"puan": 0.333,
+"uyum": 0.319,
+"yakin": [
+0.7453130483627319,
+"ykpatla"
+],
+"sure": 2.2,
+"lufs": -19.6
+},
+"uo09": {
+"no": 2,
+"puan": 0.332,
+"uyum": 0.338,
+"yakin": [
+0.6779960989952087,
+"yusira"
+],
+"sure": 2.17,
+"lufs": -19.5
+},
+"uo10": {
+"no": 1,
+"puan": 0.24,
+"uyum": 0.248,
+"yakin": [
+0.6442403793334961,
+"ygucfarkle"
+],
+"sure": 2.2,
+"lufs": -19.5
+},
+"uo11": {
+"no": 2,
+"puan": 0.34,
+"uyum": 0.315,
+"yakin": [
+0.680347740650177,
+"uo01"
+],
+"sure": 2.2,
+"lufs": -19.5
+},
+"uo12": {
+"no": 42,
+"puan": 0.266,
+"uyum": 0.264,
+"yakin": [
+0.6869264841079712,
+"ux67"
+],
+"sure": 2.2,
+"lufs": -19.5
+},
+"uo13": {
+"no": 2,
+"puan": 0.24,
+"uyum": 0.234,
+"yakin": [
+0.6839325428009033,
+"yvpas"
+],
+"sure": 2.2,
+"lufs": -20.6
+},
+"uo14": {
+"no": 1,
+"puan": 0.222,
+"uyum": 0.24,
+"yakin": [
+0.7326954007148743,
+"ygucfarkle"
+],
+"sure": 2.2,
+"lufs": -23.9
+},
+"uo15": {
+"no": 2,
+"puan": 0.331,
+"uyum": 0.312,
+"yakin": [
+0.851873517036438,
+"uo08"
+],
+"sure": 2.2,
+"lufs": -19.5
+},
+"uo16": {
+"no": 2,
+"puan": 0.286,
+"uyum": 0.271,
+"yakin": [
+0.7646546363830566,
+"yncikar"
+],
+"sure": 2.2,
+"lufs": -19.7
+},
+"uo17": {
+"no": 1,
+"puan": 0.277,
+"uyum": 0.261,
+"yakin": [
+0.7087997198104858,
+"uk17"
+],
+"sure": 2.2,
+"lufs": -19.9
+},
+"uo18": {
+"no": 1,
+"puan": 0.221,
+"uyum": 0.198,
+"yakin": [
+0.8129844069480896,
+"yuarti2"
+],
+"sure": 1.25,
+"lufs": -25.4
+},
+"uo19": {
+"no": 1,
+"puan": 0.299,
+"uyum": 0.342,
+"yakin": [
+0.6067513227462769,
+"uk19"
+],
+"sure": 2.2,
+"lufs": -19.5
+},
+"uo20": {
+"no": 2,
+"puan": 0.17,
+"uyum": 0.237,
+"yakin": [
+0.6097780466079712,
+"yaucak"
+],
+"sure": 2.2,
+"lufs": -19.5
+},
+"uo21": {
+"no": 1,
+"puan": 0.236,
+"uyum": 0.297,
+"yakin": [
+0.6190686225891113,
+"yeson"
+],
+"sure": 2.0,
+"lufs": -19.5
+},
+"uo22": {
+"no": 1,
+"puan": 0.3,
+"uyum": 0.358,
+"yakin": [
+0.5379796624183655,
+"yeyol"
+],
+"sure": 2.2,
+"lufs": -19.5
+},
+"uo23": {
+"no": 2,
+"puan": 0.287,
+"uyum": 0.327,
+"yakin": [
+0.7192665934562683,
+"uo06"
+],
+"sure": 2.2,
+"lufs": -19.5
+},
+"uo24": {
+"no": 2,
+"puan": 0.247,
+"uyum": 0.236,
+"yakin": [
+0.546334981918335,
+"uk39"
+],
+"sure": 1.44,
+"lufs": -19.5
+},
+"uo25": {
+"no": 2,
+"puan": 0.185,
+"uyum": 0.236,
+"yakin": [
+0.47425758838653564,
+"ytkaybet"
+],
+"sure": 2.2,
+"lufs": -19.5
+},
+"uo26": {
+"no": 1,
+"puan": 0.228,
+"uyum": 0.228,
+"yakin": [
+0.7565653324127197,
+"yeiflas"
+],
+"sure": 1.97,
+"lufs": -19.5
+},
+"uo27": {
+"no": 41,
+"puan": 0.342,
+"uyum": 0.334,
+"yakin": [
+0.8453342914581299,
+"ux70"
+],
+"sure": 2.2,
+"lufs": -19.8
+},
+"uo28": {
+"no": 43,
+"puan": 0.228,
+"uyum": 0.254,
+"yakin": [
+0.7001444697380066,
+"uk20"
+],
+"sure": 1.45,
+"lufs": -19.5
+},
+"uo29": {
+"no": 2,
+"puan": 0.221,
+"uyum": 0.205,
+"yakin": [
+0.7541324496269226,
+"ylacildi"
+],
+"sure": 2.2,
+"lufs": -28.5
+},
+"un00": {
+"no": 1,
+"puan": 0.341,
+"uyum": 0.344,
+"yakin": [
+0.8630982041358948,
+"yjesli"
+],
+"sure": 2.4,
+"lufs": -20.0
+},
+"un01": {
+"no": 41,
+"puan": 0.353,
+"uyum": 0.358,
+"yakin": [
+0.730738639831543,
+"ux69"
+],
+"sure": 2.4,
+"lufs": -24.7
+},
+"un02": {
+"no": 1,
+"puan": 0.436,
+"uyum": 0.421,
+"yakin": [
+0.6926096677780151,
+"uo11"
+],
+"sure": 2.4,
+"lufs": -19.5
+},
+"un03": {
+"no": 1,
+"puan": 0.303,
+"uyum": 0.358,
+"yakin": [
+0.7157230377197266,
+"uo04"
+],
+"sure": 2.4,
+"lufs": -19.5
+},
+"un04": {
+"no": 1,
+"puan": 0.317,
+"uyum": 0.33,
+"yakin": [
+0.7054768800735474,
+"yadenizalti"
+],
+"sure": 2.4,
+"lufs": -19.5
+},
+"un05": {
+"no": 42,
+"puan": 0.291,
+"uyum": 0.284,
+"yakin": [
+0.43280190229415894,
+"yncikar"
+],
+"sure": 1.52,
+"lufs": -21.9
+},
+"un06": {
+"no": 2,
+"puan": 0.156,
+"uyum": 0.162,
+"yakin": [
+0.7077741026878357,
+"ux06"
+],
+"sure": 2.4,
+"lufs": -20.6
+},
+"un07": {
+"no": 1,
+"puan": 0.241,
+"uyum": 0.26,
+"yakin": [
+0.8046984076499939,
+"ygfarkle"
+],
+"sure": 2.29,
+"lufs": -19.6
+},
+"un08": {
+"no": 1,
+"puan": 0.195,
+"uyum": 0.203,
+"yakin": [
+0.6320174932479858,
+"uk17"
+],
+"sure": 1.74,
+"lufs": -19.5
+},
+"un09": {
+"no": 1,
+"puan": 0.171,
+"uyum": 0.19,
+"yakin": [
+0.6508876085281372,
+"uk00"
+],
+"sure": 2.4,
+"lufs": -19.5
+},
+"un10": {
+"no": 1,
+"puan": 0.187,
+"uyum": 0.171,
+"yakin": [
+0.5788374543190002,
+"uo11"
+],
+"sure": 1.9,
+"lufs": -19.7
+},
+"un11": {
+"no": 2,
+"puan": 0.462,
+"uyum": 0.494,
+"yakin": [
+0.7623586654663086,
+"ydjeton"
+],
+"sure": 2.4,
+"lufs": -19.6
+},
+"un12": {
+"no": 1,
+"puan": 0.421,
+"uyum": 0.396,
+"yakin": [
+0.7546663284301758,
+"ykkazan"
+],
+"sure": 2.4,
+"lufs": -19.6
+},
+"un13": {
+"no": 2,
+"puan": 0.289,
+"uyum": 0.303,
+"yakin": [
+0.8829354047775269,
+"yekumbara"
+],
+"sure": 2.4,
+"lufs": -19.6
+},
+"un14": {
+"no": 42,
+"puan": 0.291,
+"uyum": 0.256,
+"yakin": [
+0.553210973739624,
+"ux59"
+],
+"sure": 2.4,
+"lufs": -19.5
+},
+"un15": {
+"no": 2,
+"puan": 0.341,
+"uyum": 0.358,
+"yakin": [
+0.682862401008606,
+"yr25"
+],
+"sure": 2.4,
+"lufs": -19.5
+},
+"un16": {
+"no": 1,
+"puan": 0.198,
+"uyum": 0.229,
+"yakin": [
+0.7333359718322754,
+"yrhizdur"
+],
+"sure": 2.07,
+"lufs": -19.5
+},
+"un17": {
+"no": 2,
+"puan": 0.361,
+"uyum": 0.348,
+"yakin": [
+0.7996804118156433,
+"yikilit"
+],
+"sure": 2.3,
+"lufs": -20.6
+},
+"ug0": {
+"no": 2,
+"puan": 0.259,
+"uyum": 0.26,
+"yakin": [
+0.7465158700942993,
+"ud01"
+],
+"sure": 2.2,
+"lufs": -19.5
+},
+"ug1": {
+"no": 1,
+"puan": 0.399,
+"uyum": 0.407,
+"yakin": [
+0.8525647521018982,
+"uo15"
+],
+"sure": 2.3,
+"lufs": -19.5
+},
+"ug2": {
+"no": 1,
+"puan": 0.159,
+"uyum": 0.176,
+"yakin": [
+0.7517277598381042,
+"ymbasla"
+],
+"sure": 2.2,
+"lufs": -20.0
+},
+"ug3": {
+"no": 2,
+"puan": 0.28,
+"uyum": 0.286,
+"yakin": [
+0.8594108819961548,
+"yetipi"
+],
+"sure": 2.2,
+"lufs": -19.5
+},
+"ug4": {
+"no": 2,
+"puan": 0.143,
+"uyum": 0.183,
+"yakin": [
+0.6220760941505432,
+"yekaybet"
+],
+"sure": 2.2,
+"lufs": -19.5
+},
+"ul0": {
+"no": 41,
+"puan": 0.358,
+"uyum": 0.396,
+"yakin": [
+0.16804350912570953,
+"ux44"
+],
+"sure": 2.0,
+"lufs": -19.5
+},
+"ul1": {
+"no": 41,
+"puan": 0.357,
+"uyum": 0.341,
+"yakin": [
+0.4708300232887268,
+"yedurak"
+],
+"sure": 2.2,
+"lufs": -19.5
+},
+"ul2": {
+"no": 1,
+"puan": 0.246,
+"uyum": 0.232,
+"yakin": [
+0.721946120262146,
+"uo08"
+],
+"sure": 2.2,
+"lufs": -19.5
+},
+"ul3": {
+"no": 1,
+"puan": 0.485,
+"uyum": 0.461,
+"yakin": [
+0.7565575838088989,
+"ymaz"
+],
+"sure": 2.0,
+"lufs": -22.4
+},
+"ux01": {
+"no": 1,
+"puan": 0.335,
+"uyum": 0.334,
+"yakin": [
+0.8187149167060852,
+"ug1"
+],
+"sure": 1.86,
+"lufs": -19.5
+},
+"ux02": {
+"no": 42,
+"puan": 0.386,
+"uyum": 0.395,
+"yakin": [
+0.6767207384109497,
+"uo05"
+],
+"sure": 1.89,
+"lufs": -19.5
+},
+"ux03": {
+"no": 2,
+"puan": 0.31,
+"uyum": 0.281,
+"yakin": [
+0.8592966794967651,
+"ug1"
+],
+"sure": 0.94,
+"lufs": -19.5
+},
+"ux04": {
+"no": 43,
+"puan": 0.284,
+"uyum": 0.274,
+"yakin": [
+0.7463701963424683,
+"ux80"
+],
+"sure": 1.29,
+"lufs": -19.5
+},
+"ux05": {
+"no": 1,
+"puan": 0.348,
+"uyum": 0.35,
+"yakin": [
+0.7905536890029907,
+"ygkazan"
+],
+"sure": 1.8,
+"lufs": -19.5
+},
+"ux06": {
+"no": 42,
+"puan": 0.397,
+"uyum": 0.384,
+"yakin": [
+0.6651573181152344,
+"uk23"
+],
+"sure": 1.8,
+"lufs": -19.9
+},
+"ux07": {
+"no": 1,
+"puan": 0.367,
+"uyum": 0.373,
+"yakin": [
+0.8277790546417236,
+"yxkazan"
+],
+"sure": 2.4,
+"lufs": -19.8
+},
+"ux08": {
+"no": 1,
+"puan": 0.248,
+"uyum": 0.277,
+"yakin": [
+0.5770636796951294,
+"yrsinir"
+],
+"sure": 1.4,
+"lufs": -21.0
+},
+"ux09": {
+"no": 42,
+"puan": 0.089,
+"uyum": 0.134,
+"yakin": [
+0.7101176977157593,
+"ul0"
+],
+"sure": 1.6,
+"lufs": -19.5
+},
+"ux10": {
+"no": 1,
+"puan": 0.233,
+"uyum": 0.217,
+"yakin": [
+0.8589150309562683,
+"yetipi"
+],
+"sure": 2.2,
+"lufs": -19.5
+},
+"ux11": {
+"no": 2,
+"puan": 0.332,
+"uyum": 0.337,
+"yakin": [
+0.8090813159942627,
+"ud08"
+],
+"sure": 1.8,
+"lufs": -19.5
+},
+"ux12": {
+"no": 2,
+"puan": 0.256,
+"uyum": 0.264,
+"yakin": [
+0.7016957998275757,
+"uo11"
+],
+"sure": 1.6,
+"lufs": -19.5
+},
+"ux13": {
+"no": 41,
+"puan": 0.21,
+"uyum": 0.209,
+"yakin": [
+0.5872913002967834,
+"uo00"
+],
+"sure": 1.0,
+"lufs": -21.0
+},
+"ux14": {
+"no": 1,
+"puan": 0.227,
+"uyum": 0.237,
+"yakin": [
+0.7556751370429993,
+"yukaristir"
+],
+"sure": 0.99,
+"lufs": -21.0
+},
+"ux15": {
+"no": 42,
+"puan": 0.315,
+"uyum": 0.309,
+"yakin": [
+0.34399473667144775,
+"ul1"
+],
+"sure": 1.2,
+"lufs": -21.0
+},
+"ux16": {
+"no": 1,
+"puan": 0.38,
+"uyum": 0.397,
+"yakin": [
+0.7264264225959778,
+"yrkaristir"
+],
+"sure": 1.2,
+"lufs": -22.6
+},
+"ux17": {
+"no": 2,
+"puan": 0.334,
+"uyum": 0.32,
+"yakin": [
+0.8165876865386963,
+"yvel"
+],
+"sure": 1.19,
+"lufs": -24.4
+},
+"ux18": {
+"no": 2,
+"puan": 0.23,
+"uyum": 0.185,
+"yakin": [
+0.7777324914932251,
+"yetipi"
+],
+"sure": 1.4,
+"lufs": -21.0
+},
+"ux19": {
+"no": 2,
+"puan": 0.336,
+"uyum": 0.378,
+"yakin": [
+0.7603742480278015,
+"ud03"
+],
+"sure": 1.2,
+"lufs": -21.0
+},
+"ux20": {
+"no": 41,
+"puan": 0.366,
+"uyum": 0.344,
+"yakin": [
+0.5842609405517578,
+"yvkir"
+],
+"sure": 0.14,
+"lufs": -21.0
+},
+"ux21": {
+"no": 1,
+"puan": 0.337,
+"uyum": 0.338,
+"yakin": [
+0.4203737676143646,
+"ux62"
+],
+"sure": 1.2,
+"lufs": -21.0
+},
+"ux22": {
+"no": 1,
+"puan": 0.166,
+"uyum": 0.179,
+"yakin": [
+0.8180941343307495,
+"ud01"
+],
+"sure": 1.2,
+"lufs": -21.0
+},
+"ux23": {
+"no": 2,
+"puan": 0.277,
+"uyum": 0.259,
+"yakin": [
+0.7091894149780273,
+"yeiflas"
+],
+"sure": 1.59,
+"lufs": -19.5
+},
+"ux24": {
+"no": 42,
+"puan": 0.114,
+"uyum": 0.072,
+"yakin": [
+0.6206338405609131,
+"yayer"
+],
+"sure": 1.16,
+"lufs": -21.0
+},
+"ux25": {
+"no": 2,
+"puan": 0.163,
+"uyum": 0.2,
+"yakin": [
+0.725946307182312,
+"ymkap"
+],
+"sure": 1.4,
+"lufs": -21.0
+},
+"ux26": {
+"no": 1,
+"puan": 0.153,
+"uyum": 0.202,
+"yakin": [
+0.8545001745223999,
+"ux25"
+],
+"sure": 1.4,
+"lufs": -22.1
+},
+"ux27": {
+"no": 1,
+"puan": 0.305,
+"uyum": 0.301,
+"yakin": [
+0.7782469987869263,
+"yaisabet"
+],
+"sure": 1.1,
+"lufs": -21.0
+},
+"ux28": {
+"no": 1,
+"puan": 0.141,
+"uyum": 0.183,
+"yakin": [
+0.7826917171478271,
+"un07"
+],
+"sure": 1.0,
+"lufs": -21.0
+},
+"ux29": {
+"no": 41,
+"puan": 0.172,
+"uyum": 0.161,
+"yakin": [
+0.6524889469146729,
+"ux53"
+],
+"sure": 1.0,
+"lufs": -21.0
+},
+"ux30": {
+"no": 42,
+"puan": 0.398,
+"uyum": 0.373,
+"yakin": [
+0.5324457883834839,
+"uk30"
+],
+"sure": 1.4,
+"lufs": -21.6
+},
+"ux31": {
+"no": 1,
+"puan": 0.22,
+"uyum": 0.258,
+"yakin": [
+0.9017993807792664,
+"yrtamir"
+],
+"sure": 1.24,
+"lufs": -21.0
+},
+"ux32": {
+"no": 1,
+"puan": 0.353,
+"uyum": 0.324,
+"yakin": [
+0.7723453044891357,
+"yever"
+],
+"sure": 1.0,
+"lufs": -21.0
+},
+"ux33": {
+"no": 1,
+"puan": 0.326,
+"uyum": 0.328,
+"yakin": [
+0.8589932918548584,
+"un13"
+],
+"sure": 0.76,
+"lufs": -21.0
+},
+"ux34": {
+"no": 2,
+"puan": 0.353,
+"uyum": 0.337,
+"yakin": [
+0.9281212091445923,
+"yekumbara"
+],
+"sure": 0.52,
+"lufs": -21.0
+},
+"ux35": {
+"no": 1,
+"puan": 0.21,
+"uyum": 0.206,
+"yakin": [
+0.8851690292358398,
+"yekumbara"
+],
+"sure": 1.0,
+"lufs": -21.1
+},
+"ux36": {
+"no": 41,
+"puan": 0.404,
+"uyum": 0.376,
+"yakin": [
+0.6113481521606445,
+"yndolu"
+],
+"sure": 0.61,
+"lufs": -21.1
+},
+"ux37": {
+"no": 1,
+"puan": 0.234,
+"uyum": 0.269,
+"yakin": [
+0.6769170165061951,
+"uk14"
+],
+"sure": 1.13,
+"lufs": -21.0
+},
+"ux38": {
+"no": 2,
+"puan": 0.175,
+"uyum": 0.216,
+"yakin": [
+0.7290394306182861,
+"yedurak"
+],
+"sure": 1.3,
+"lufs": -21.0
+},
+"ux39": {
+"no": 1,
+"puan": 0.215,
+"uyum": 0.252,
+"yakin": [
+0.6261804103851318,
+"uo04"
+],
+"sure": 1.3,
+"lufs": -21.5
+},
+"ux40": {
+"no": 42,
+"puan": 0.244,
+"uyum": 0.267,
+"yakin": [
+0.7962196469306946,
+"ux62"
+],
+"sure": 1.3,
+"lufs": -21.0
+},
+"ux41": {
+"no": 42,
+"puan": 0.341,
+"uyum": 0.376,
+"yakin": [
+0.4689554274082184,
+"yytas"
+],
+"sure": 1.3,
+"lufs": -21.0
+},
+"ux42": {
+"no": 42,
+"puan": 0.192,
+"uyum": 0.179,
+"yakin": [
+0.4560661315917969,
+"yskaybet"
+],
+"sure": 1.2,
+"lufs": -25.5
+},
+"ux43": {
+"no": 2,
+"puan": 0.3,
+"uyum": 0.287,
+"yakin": [
+0.647863507270813,
+"yusira"
+],
+"sure": 1.2,
+"lufs": -21.0
+},
+"ux44": {
+"no": 41,
+"puan": 0.3,
+"uyum": 0.339,
+"yakin": [
+0,
+""
+],
+"sure": 1.4,
+"lufs": -23.1
+},
+"ux45": {
+"no": 41,
+"puan": 0.264,
+"uyum": 0.251,
+"yakin": [
+0.7304793000221252,
+"ux48"
+],
+"sure": 1.4,
+"lufs": -21.0
+},
+"ux46": {
+"no": 1,
+"puan": 0.265,
+"uyum": 0.322,
+"yakin": [
+0.6100264191627502,
+"ux15"
+],
+"sure": 1.4,
+"lufs": -21.0
+},
+"ux47": {
+"no": 2,
+"puan": 0.193,
+"uyum": 0.209,
+"yakin": [
+0.779605507850647,
+"ug3"
+],
+"sure": 1.4,
+"lufs": -19.5
+},
+"ux48": {
+"no": 2,
+"puan": 0.273,
+"uyum": 0.278,
+"yakin": [
+0.7888215184211731,
+"uk23"
+],
+"sure": 1.15,
+"lufs": -21.0
+},
+"ux49": {
+"no": 43,
+"puan": 0.436,
+"uyum": 0.439,
+"yakin": [
+0.6687185168266296,
+"ux69"
+],
+"sure": 0.15,
+"lufs": -21.0
+},
+"ux50": {
+"no": 2,
+"puan": 0.247,
+"uyum": 0.254,
+"yakin": [
+0.6601125001907349,
+"ywvar"
+],
+"sure": 1.11,
+"lufs": -18.1
+},
+"ux51": {
+"no": 42,
+"puan": 0.278,
+"uyum": 0.287,
+"yakin": [
+0.7381736636161804,
+"ydelendi"
+],
+"sure": 1.2,
+"lufs": -22.1
+},
+"ux52": {
+"no": 1,
+"puan": 0.162,
+"uyum": 0.19,
+"yakin": [
+0.6832306981086731,
+"uo12"
+],
+"sure": 1.4,
+"lufs": -21.0
+},
+"ux53": {
+"no": 43,
+"puan": 0.236,
+"uyum": 0.243,
+"yakin": [
+0.6999301910400391,
+"yytas"
+],
+"sure": 1.4,
+"lufs": -21.0
+},
+"ux54": {
+"no": 1,
+"puan": 0.26,
+"uyum": 0.247,
+"yakin": [
+0.6917073726654053,
+"yltekzar"
+],
+"sure": 0.75,
+"lufs": -21.0
+},
+"ux55": {
+"no": 1,
+"puan": 0.31,
+"uyum": 0.301,
+"yakin": [
+0.7739166021347046,
+"yesatildi"
+],
+"sure": 1.0,
+"lufs": -21.0
+},
+"ux56": {
+"no": 41,
+"puan": 0.307,
+"uyum": 0.252,
+"yakin": [
+0.6525384187698364,
+"yeartir"
+],
+"sure": 1.0,
+"lufs": -21.9
+},
+"ux57": {
+"no": 2,
+"puan": 0.226,
+"uyum": 0.235,
+"yakin": [
+0.7605645060539246,
+"ux49"
+],
+"sure": 0.67,
+"lufs": -21.0
+},
+"ux58": {
+"no": 2,
+"puan": 0.193,
+"uyum": 0.232,
+"yakin": [
+0.6100304126739502,
+"ux23"
+],
+"sure": 1.2,
+"lufs": -21.0
+},
+"ux59": {
+"no": 42,
+"puan": 0.15,
+"uyum": 0.132,
+"yakin": [
+0.6203056573867798,
+"ul1"
+],
+"sure": 1.6,
+"lufs": -19.5
+},
+"ux60": {
+"no": 2,
+"puan": 0.311,
+"uyum": 0.333,
+"yakin": [
+0.7493383884429932,
+"ydjeton"
+],
+"sure": 1.6,
+"lufs": -19.5
+},
+"ux61": {
+"no": 1,
+"puan": 0.272,
+"uyum": 0.281,
+"yakin": [
+0.7568418979644775,
+"ylelendi"
+],
+"sure": 1.6,
+"lufs": -20.0
+},
+"ux62": {
+"no": 42,
+"puan": 0.198,
+"uyum": 0.23,
+"yakin": [
+0.49527183175086975,
+"ux44"
+],
+"sure": 1.2,
+"lufs": -21.1
+},
+"ux63": {
+"no": 2,
+"puan": 0.279,
+"uyum": 0.3,
+"yakin": [
+0.8521466255187988,
+"uk28"
+],
+"sure": 1.0,
+"lufs": -21.3
+},
+"ux64": {
+"no": 2,
+"puan": 0.26,
+"uyum": 0.267,
+"yakin": [
+0.7311090230941772,
+"ux45"
+],
+"sure": 1.2,
+"lufs": -21.0
+},
+"ux65": {
+"no": 1,
+"puan": 0.342,
+"uyum": 0.353,
+"yakin": [
+0.8167340755462646,
+"ydtam"
+],
+"sure": 1.0,
+"lufs": -21.0
+},
+"ux66": {
+"no": 2,
+"puan": 0.327,
+"uyum": 0.327,
+"yakin": [
+0.7743924260139465,
+"yayer"
+],
+"sure": 1.04,
+"lufs": -21.0
+},
+"ux67": {
+"no": 42,
+"puan": 0.18,
+"uyum": 0.211,
+"yakin": [
+0.6996556520462036,
+"yedurak"
+],
+"sure": 0.65,
+"lufs": -21.0
+},
+"ux68": {
+"no": 2,
+"puan": 0.149,
+"uyum": 0.189,
+"yakin": [
+0.6986377239227295,
+"ux26"
+],
+"sure": 1.4,
+"lufs": -23.7
+},
+"ux69": {
+"no": 42,
+"puan": 0.31,
+"uyum": 0.3,
+"yakin": [
+0.7179973125457764,
+"ykters"
+],
+"sure": 0.83,
+"lufs": -26.6
+},
+"ux70": {
+"no": 42,
+"puan": 0.257,
+"uyum": 0.245,
+"yakin": [
+0.7396722435951233,
+"yayer"
+],
+"sure": 0.99,
+"lufs": -21.0
+},
+"ux71": {
+"no": 41,
+"puan": 0.346,
+"uyum": 0.361,
+"yakin": [
+0.3924088478088379,
+"ux40"
+],
+"sure": 1.2,
+"lufs": -21.0
+},
+"ux72": {
+"no": 1,
+"puan": 0.246,
+"uyum": 0.312,
+"yakin": [
+0.7196040749549866,
+"ud03"
+],
+"sure": 1.2,
+"lufs": -21.0
+},
+"ux73": {
+"no": 2,
+"puan": 0.217,
+"uyum": 0.198,
+"yakin": [
+0.8075897693634033,
+"ux17"
+],
+"sure": 0.7,
+"lufs": -21.0
+},
+"ux74": {
+"no": 1,
+"puan": 0.297,
+"uyum": 0.295,
+"yakin": [
+0.8515286445617676,
+"ykgitti"
+],
+"sure": 0.52,
+"lufs": -21.0
+},
+"ux75": {
+"no": 2,
+"puan": 0.343,
+"uyum": 0.347,
+"yakin": [
+0.8761405944824219,
+"yuceza"
+],
+"sure": 1.2,
+"lufs": -21.0
+},
+"ux76": {
+"no": 2,
+"puan": 0.272,
+"uyum": 0.25,
+"yakin": [
+0.8598805665969849,
+"yezar"
+],
+"sure": 0.7,
+"lufs": -21.0
+},
+"ux77": {
+"no": 1,
+"puan": 0.288,
+"uyum": 0.307,
+"yakin": [
+0.8840779066085815,
+"yusira"
+],
+"sure": 1.2,
+"lufs": -21.0
+},
+"ux78": {
+"no": 1,
+"puan": 0.209,
+"uyum": 0.215,
+"yakin": [
+0.7565034627914429,
+"ux69"
+],
+"sure": 0.23,
+"lufs": -21.0
+},
+"ux79": {
+"no": 2,
+"puan": 0.227,
+"uyum": 0.206,
+"yakin": [
+0.8085867166519165,
+"ysel"
+],
+"sure": 0.9,
+"lufs": -21.0
+},
+"ux80": {
+"no": 41,
+"puan": 0.222,
+"uyum": 0.214,
+"yakin": [
+0.7447468638420105,
+"uo05"
+],
+"sure": 1.2,
+"lufs": -21.0
+},
+"ux81": {
+"no": 1,
+"puan": 0.283,
+"uyum": 0.299,
+"yakin": [
+0.7315076589584351,
+"ux02"
+],
+"sure": 1.0,
+"lufs": -21.0
+},
+"ux82": {
+"no": 2,
+"puan": 0.359,
+"uyum": 0.351,
+"yakin": [
+0.9075614213943481,
+"yhkazan"
+],
+"sure": 3.0,
+"lufs": -19.5
+},
+"ux83": {
+"no": 2,
+"puan": 0.201,
+"uyum": 0.298,
+"yakin": [
+0.7190176248550415,
+"ux77"
+],
+"sure": 2.34,
+"lufs": -19.5
 }
 }

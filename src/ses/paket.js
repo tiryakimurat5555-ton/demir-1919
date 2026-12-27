@@ -26,5 +26,5 @@ const telefon = async (ad, ozet, modul, icindekiler) => {
   for (const [a, bas, boy, tur] of icindekiler) { const f = dosya(a, tur); if (f.exists) f.delete(); f.create(); await f.write(v.slice(bas, bas + boy)); }
   return y;
 };
-export const { adres, ac, hazirla } = acici({ P, PAKETLER, coz: Platform.OS === 'web' ? web : telefon });
+export const { adres, ac, hazirla } = acici({ P, PAKETLER, coz: Platform.OS === 'web' ? web : telefon, ara: 250 });
 export const paketli = (ad) => !!P[ad];

@@ -1,6 +1,7 @@
 // Ses temaları: her oyunun bir mekânı vardır. Mekân ortam sesini, sıra, kazanma ve kaybetme seslerini verir; oyun kendi olaylarını ekler.
 // Oyunun gönderdiği ses adı (kart, topla, ceza…) burada oyuna özgü sese çevrilir. `soz`: olayın cümlesine göre daha da özel ses.
 // Ayrıntı ve gerekçe: belgeler/SES-TEMALARI.md. Ses adları src/ses/liste.js'te olmalı (testler/ses.test.js denetler).
+import { OZGU } from './ozgu';
 import { KAHRAMAN } from '../oyunlar/kaosveri';
 import { KART as SV_KARTLAR, SINIF, PARCA, HAVA, ORTAM } from '../oyunlar/sonvirajveri';
 import { KART as OU_KARTLAR } from '../oyunlar/olayufkuveri';
@@ -104,39 +105,15 @@ export const kahramanli = (soz, masa) => {
   if (masa.oyun !== 'kaos' || !/kahraman gücünü kullandı/i.test(soz || '') || !masa.g || !masa.g.oyuncular) return soz;
   const i = masa.koltuklar.findIndex((k, x) => x !== masa.ben && soz.startsWith(k.ad + ' ')), g = masa.g.oyuncular[i < 0 ? masa.ben : i]; return g ? `${g.split(', ')[0]} gücünü kullandı.` : soz;
 };
-const OU_KART = { 'Çekim Çapası Kur': 'zincir', 'Sinyal Bozucu At': 'cizirti', 'Acil Kalkan': 'enerjiac', 'Zırhlı Gövde': 'zirhgiy', 'Kara Delik Kalkanı': 'enerjiac', 'Sinyal Temizleyici': 'radyoayar', 'Bölge Tapusu': 'damga', 'Takım Aktarımı': 'telsizbip', 'Yedek Reaktör': 'enerjiac', 'Çift Zar': 'zarbardak', 'Ters İtiş': 'patinaj' };
-const OU_DUSMAN = [[/Hurdacı Drone/, 'dronevizilti'], [/Korsan/, 'alarm'], [/Mayın Gemisi/, 'sonarvur'], [/Sülüğü/, 'elektrikark'], [/Golem/, 'kayadus'], [/Tareti/, 'robotses']];
-const OU_OLAY = [[/Güneş Patlaması|Aşırı Isınması|Süpernova/, 'alevparla'], [/Meteor|Enkaz/, 'kayadus'], [/Enerji Fırtınası/, 'simsek'], [/Kaçak Kargo|Terk Edilmiş/, 'sandik'], [/Yakıt Tüccarı/, 'benzin'], [/Altın Asteroit/, 'kristal'], [/Teknoloji Kapsülü/, 'havalianahtar'], [/Solucan Çatlağı|Paralel/, 'solucan'], [/Kara Delik (Yankısı|Yutması)|Yörünge Sapması/, 'vakum'], [/Kurtarma|Kayıp Uydu/, 'telsizbip'], [/Radyasyon/, 'gayger'], [/Hologram/, 'elektrikark'], [/Kuantum|Şelalesi/, 'enerjiac'], [/Manyetik/, 'miknatis'], [/Vergi İadesi/, 'yazarkasa'], [/Piyango/, 'cipkar'], [/Yıldız Haritası/, 'parsomen']];
-const OU_SOZ = [[/lazer attı|Saldırı Dronu'yla/, 'lazerates'], [/[Mm]ayına çarptı, \d/, 'patlama'], [/[Rr]adyasyon/, 'gayger'], [/[Mm]eteora/, 'kayadus'], [/çekiminde/, 'vakum'], [/[Gg]üneş patlamasında|[Aa]şırı ısındı/, 'alevparla'], [/[Ee]nkaza/, 'kayadus'], [/[Çç]ekim çapasına/, 'zincir'], [/fazla kartını|bir kartını/, 'kart']];
-const OU_SESSIZ = [[/sıyrıldı|hayalet gibi|itildi|fırladı/, 'ucusgec'], [/kilitlendi/, 'gucgit'], [/kredi (yitir|çal)/, 'parasay'], [/bölgesini bıraktı/, 'kepenk'], [/puan topladı/, 'kristal']];
-const ouSes = (soz) => { const k = oynananKart(soz); if (k) return OU_KART[k] || null; if (/kozmik olay|^Kozmik olay/.test(soz)) return ilkUyan(OU_OLAY, soz); if (/ karşısında .*gücü|^Karşında/.test(soz)) return ilkUyan(OU_DUSMAN, soz.split('. Gücü')[0]); return ilkUyan(OU_SOZ, soz); };
 // Demir Taht: 64 kartın her birinin kendi sesi vardır (da01…da40 ortak, da41…da64 imza kartları); hükümdar, konsey, hikâye ve kader sesleri oyundan adıyla gelir
 const DT_NO = new Map(Object.entries(DT_KARTLAR).map(([c, k]) => [k[0], `da${iki((c[0] === 'i' ? 40 : 0) + +c.slice(1), 2)}`]));
 const dtSes = (soz) => { const k = oynananKart(soz); return (k && DT_NO.get(k)) || null; };
 const OYUN = {
-  pisti: ['kahve', { pisti: 'elvurhey', ihale: 'saldiri', teklif: 'pas', elbitti: 'desteduz' }],
-  batak: ['kahve', { teklif: 'pas', pas: 'vurtek', ihale: 'saldiri', ceza: 'kahveoo', elbitti: 'desteduz' }],
-  okey: ['kahve', { tascek: 'okeycek', elbitti: 'istakadevir', pisti: 'kahveey' }],
-  tavla: ['kahve', { saldiri: 'pulkir', topla: 'pultopla', elbitti: 'tavlakapa' }],
-  scopa: ['italya', { pisti: 'supurgebravo', elbitti: 'desteduz' }],
-  doksandokuz: ['casino', { pul: 'cip', pisti: 'cipdok', ceza: 'cipver', elbitti: 'desteduz' }],
-  blof: ['casino', { teklif: 'saldiri', ihale: 'cip', ceza: 'topla', tekkart: 'cipdok' }],
-  renk: ['ev', { saldiri: 'kartvur', ceza: 'cekcok', tekkart: 'islik', elbitti: 'aileey', ihale: 'saldiri' }],
-  papaz: ['ev', { ceza: 'ailegul', tekkart: 'islik' }],
-  kizma: ['soba', { zar: 'karezar', pul: 'piyon', saldiri: 'piyonkir', pisti: 'aileey' }],
-  tombala: ['soba', { taskaristir: 'torba', tascek: 'torbacek', zil: 'fasulye', pisti: 'aileey' }],
-  binkm: ['yol', { yol: 'yol', topla: 'motorac', saldiri: 'fren', ceza: 'fren', pisti: 'motorac', elbitti: 'finis', ihale: 'korna' },
-    [[/Lastik patladı/, 'lastikpat'], [/Kaza/, 'kaza'], [/Benzin bitti/, 'motorsus'], [/Hız sınırı/, 'siren'], [/Kırmızı ışık/, 'fren'], [/Tamir/, 'tamir'], [/Yedek lastik|Patlamaz/, 'bijon'], [/Benzin|Yedek depo/, 'benzin'], [/Yeşil ışık|Geçiş|Usta/, 'motorac'], [/Sınır sonu/, 'yol']], ['saldiri', 'topla', 'pisti']],
-  barut: ['kedi', { batti: 'patlama', su: 'sondur', ihale: 'saldiri', zil: 'pas', ceza: 'fitil' }, [[/patlayan kediyi çek/, 'kedifitil'], [/tur oyna/, 'saldiri']], ['saldiri']],
+  // Kendi sesleri ozgu.js'te olan oyunlarda burada yalnız mekân yazar (ortam sesi ve sıra sesi)
+  pisti: ['kahve', {}], batak: ['kahve', {}], okey: ['kahve', {}], tavla: ['kahve', {}], scopa: ['italya', {}], doksandokuz: ['casino', {}], blof: ['casino', {}], papaz: ['ev', {}], renk: ['ev', {}], binkm: ['yol', {}], barut: ['kedi', {}], kizma: ['soba', {}], tombala: ['soba', {}], mangala: ['bozkir', {}], domino: ['ada', {}], yalanci: ['gemi', {}], acgozlu: ['taverna', {}], satranc: ['kulup', {}], dama: ['park', {}], dorttas: ['okul', {}], amiral: ['deniz', {}], bilgi: ['studyo', {}], kelime: ['sinif', {}], hafiza: ['bahce', {}], tkm: ['okul', {}], emlak: ['gar', {}],
   sonviraj: svSes('sehir'), 'sonviraj:otoyol': svSes('otoyol'), 'sonviraj:buz': svSes('buzdag'), 'sonviraj:orman': svSes('camurorman'), 'sonviraj:col': svSes('colyol'),
-  kaos: ['arena', { kart: 'kxcek', cek: 'kxcek', dagit: 'kxdiz', pas: 'kxpas', yumrukvur: 'kxvur', kalkanvur: 'kxkalkan', zirhgiy: 'kxzirh', sifacan: 'kxsifa', zehirkayna: 'kxzehir', alevparla: 'kxyanma', kesik: 'kxkanama', siyril: 'kxsiyril', kemikdagil: 'kxbirimgit', kurtulu: 'kxbirimgel', kapankapan: 'kxyasak', kapankur: 'kxtuzak', govdedus: 'kxyorgun', buyuruzgar: 'kxtas' }, null, null, KD_EK, kdSes, true], olayufku: ['uzay', {}, null, null, OU_SESSIZ, ouSes], 'olayufku:ic': ['cekirdek', {}, null, null, OU_SESSIZ, ouSes],
+  kaos: ['arena', { kart: 'kxcek', cek: 'kxcek', dagit: 'kxdiz', pas: 'kxpas', yumrukvur: 'kxvur', kalkanvur: 'kxkalkan', zirhgiy: 'kxzirh', sifacan: 'kxsifa', zehirkayna: 'kxzehir', alevparla: 'kxyanma', kesik: 'kxkanama', siyril: 'kxsiyril', kemikdagil: 'kxbirimgit', kurtulu: 'kxbirimgel', kapankapan: 'kxyasak', kapankur: 'kxtuzak', govdedus: 'kxyorgun', buyuruzgar: 'kxtas' }, null, null, KD_EK, kdSes, true], olayufku: ['uzay', {}], 'olayufku:ic': ['cekirdek', {}],
   demirtaht: ['kale', {}, null, null, null, dtSes], 'demirtaht:yaz': ['kaleyaz', {}, null, null, null, dtSes], 'demirtaht:guz': ['kaleguz', {}, null, null, null, dtSes], 'demirtaht:kis': ['kalekis', {}, null, null, null, dtSes],
-  mangala: ['bozkir', { tas: 'cakildag', topla: 'kuyutopla', taskaristir: 'kuyutopla', zil: 'cakilhazine', elbitti: 'kuyutopla' }],
-  domino: ['ada', { tas: 'domino', taskaristir: 'dominokar', tekkart: 'buz', topla: 'cip', ceza: 'kahveoo', elbitti: 'kahveey' }],
-  yalanci: ['gemi', { zar: 'zarbardak', teklif: 'masrapa', saldiri: 'saldiri', ceza: 'mirilti', zil: 'gemizili', pisti: 'korsanhey' }],
-  acgozlu: ['taverna', { topla: 'zartopla', pul: 'kese', ceza: 'tavernagul', ihale: 'masrapa', saldiri: 'mirilti' }],
-  emlak: ['gar', { pul: 'valiz', tas: 'damga', teklif: 'parasay', tekkart: 'madenipara', cek: 'zarf', ihale: 'tokmak', dus: 'insaat', saldiri: 'yikim', kart: 'celikkasa', yol: 'turnike', ceza: 'tipi', topla: 'kurek', pisti: 'garalkis', secildi: 'imza', batti: 'kepenk', elbitti: 'garalkis' },
-    [[/yol parası|lira daha aldı/, 'yazarkasa'], [/takas|karşı teklif/, 'imza'], [/zinciriyle/, 'zincir'], [/kumbara/, 'yazarkasa']], ['pul', 'teklif', 'topla', 'pisti']],
   // Emlak Turu'nun öteki tahtaları: anahtar oyun:tahta
   'emlak:italya': emlakSes('italyan', { pul: 'scooter', tas: 'damga', para: 'madenipara', cek: 'zarf', ihale: 'tokmak', dus: 'mermer', saldiri: 'yikim', yol: 'gisebar', ceza: 'grev', topla: 'bisikletsur', pisti: 'italyahey', batti: 'kepenk', karistir: 'cesmepara' }),
   'emlak:ingiltere': emlakSes('ingiliz', { pul: 'atarabasi', tas: 'muhur', para: 'parasay', cek: 'mektupkapak', ihale: 'tokmak', dus: 'tuglaor', saldiri: 'yikim', yol: 'telefonzil', ceza: 'sisdudugu', topla: 'kibrit', pisti: 'pubhey', batti: 'kepenk', karistir: 'metrotren' }),
@@ -144,27 +121,28 @@ const OYUN = {
   'emlak:japonya': emlakSes('japon', { pul: 'takunya', tas: 'damga', para: 'madenipara', cek: 'cubuksalla', ihale: 'tokmak', dus: 'tokmakahsap', saldiri: 'yikim', yol: 'hemzemin', ceza: 'tayfun', topla: 'semsiyeac', pisti: 'senlikhey', batti: 'kepenk', karistir: 'havaifisek' }),
   'emlak:misir': emlakSes('misir', { pul: 'deveadim', tas: 'muhur', para: 'akce', cek: 'parsomen', ihale: 'pirinctas', dus: 'tasyont', saldiri: 'testikir', yol: 'yelken', ceza: 'kumtipi', topla: 'suicme', pisti: 'zilgit', batti: 'testikir', karistir: 'pazaryeri' }),
   'emlak:amerika': emlakSes('amerikan', { pul: 'kamyongec', tas: 'damga', para: 'yazarkasa', cek: 'radyoayar', ihale: 'tokmak', dus: 'civitabanca', saldiri: 'yikim', yol: 'gazozac', ceza: 'hortum', topla: 'marsbas', pisti: 'stadyum', batti: 'kepenk', karistir: 'dortnal' }),
-  satranc: ['kulup', { tas: 'tahta', topla: 'tahtaal', saldiri: 'sahvur', zil: 'sahvur', elbitti: 'nazikalkis', pas: 'sahdevir' }],
-  dama: ['park', { tas: 'damatas', topla: 'tahtaal', pisti: 'damaust', pas: 'pas' }],
-  dorttas: ['okul', { elbitti: 'diskdok', tas: 'pas' }],
-  amiral: ['deniz', { iska: 'topsu', isabet: 'isabet', ihale: 'alarm', su: 'zincir', birakildi: 'pas' }],
-  bilgi: ['studyo', { tas: 'buton', topla: 'dogrualkis', ceza: 'buzzer', zil: 'zil' }],
-  kelime: ['sinif', { topla: 'tebesir', iska: 'silgi', karistir: 'okulzil', pisti: 'cocukhey', ceza: 'cocukoo', elbitti: 'tebesir' }],
-  hafiza: ['bahce', { kart: 'kalinkart', karistir: 'dagit', pisti: 'ruzgarcan', iska: 'kalinkapa' }],
-  tkm: ['okul', { kart: 'avucvur', topla: 'cocukhey', pas: 'cocukoo', zil: 'avucvur' }, [[/kırar/, 'taskir'], [/keser/, 'makas'], [/sarar/, 'kagitsar'], [/yutar/, 'kuyudus']], ['topla']],
 };
 export const MEKANLAR = MEKAN, OYUN_SESLERI = OYUN;
 // Masanın ses anahtarı: tahtası olan oyunda oyun:tahta, sahnesi değişen oyunda oyun:sahne
 export const sesAnahtari = (oyun, ayar, g) => { const a = `${oyun}:${(g && g.sahne) || (ayar && ayar.tahta)}`; return OYUN[a] ? a : oyun; };
 export const ortamAdi = (oyun) => (OYUN[oyun] ? MEKAN[OYUN[oyun][0]].ortam : null);
-export const sessizSes = (oyun, soz) => { const o = OYUN[oyun], x = o && o[4] && soz && o[4].find(([r]) => r.test(soz)); return x ? x[1] : null; };
+export const sessizSes = (oyun, soz) => { const z = soz && ozguBul(oyun, '-', soz); if (z) return z; const o = OYUN[oyun], x = o && o[4] && soz && o[4].find(([r]) => r.test(soz)); return x ? x[1] : null; };
 // Asıl sesin yanında çalacak ikinci ses (yalnız bunu isteyen oyunda)
 export const ekSes = (oyun, soz) => (OYUN[oyun] && OYUN[oyun][6] ? sessizSes(oyun, soz) : null);
 // Sınama için: söz kurallarının verebileceği bütün sesler
-export const SOZ_SESLERI = [...SV_SOZ, ...SV_SESSIZ, ...Object.values(SV_KOMBO).map((x) => [0, x]), ...[SV_KART, SV_SINIF, SV_PARCA, SV_OLAYLAR, SV_BOLGE, SV_HAVA].flatMap((m) => [...m.values()].map((x) => [0, x])), ...KD_SOZ, ...KD_EK, ...OU_DUSMAN, ...OU_OLAY, ...OU_SOZ, ...OU_SESSIZ].map((x) => x[1]).concat(Object.values(OU_KART), [...KD_NO.values()], [...KG_NO.values(), ...DT_NO.values()]);
-export function sesBul(ad, oyun, soz) {
-  const o = OYUN[oyun]; if (!o) return ad;
+export const OZGU_SESLERI = Object.values(OZGU).flatMap((l) => l.map((x) => x[0]));
+export const SOZ_SESLERI = [...SV_SOZ, ...SV_SESSIZ, ...Object.values(SV_KOMBO).map((x) => [0, x]), ...[SV_KART, SV_SINIF, SV_PARCA, SV_OLAYLAR, SV_BOLGE, SV_HAVA].flatMap((m) => [...m.values()].map((x) => [0, x])), ...KD_SOZ, ...KD_EK].map((x) => x[1]).concat([...KD_NO.values()], [...KG_NO.values(), ...DT_NO.values()]);
+// Oyunun kendi sesleri (ozgu.js): önce olay ve söz kuralına bakılır. Emlak Turu'nun ülke tahtalarında ülkenin kendi sesi öncedir
+const ozguBul = (oyun, ad, soz) => { const l = OZGU[oyun.split(':')[0]]; if (!l) return null; const x = l.find(([, o, r]) => (o.includes(ad) || (ad !== '-' && o[0] === '*')) && (!r || (soz && r.test(soz)))); return x ? x[0] : null; };
+const ULKE = new Set(['italyan', 'ingiliz', 'alman', 'japon', 'misir', 'amerikan']), ULKE_DEGIL = new Set(['damga', 'tokmak', 'yikim', 'kepenk', 'imza', 'zar', 'pas', 'dagit', 'kart', 'celikkasa']);
+const eskiBul = (ad, o, soz) => {
   const oz = soz && o[5] && o[5](soz, ad); if (oz) return oz;
   if (soz && o[2] && o[3].includes(ad)) { const x = o[2].find(([r]) => r.test(soz)); if (x) return x[1]; }
   return o[1][ad] || MEKAN[o[0]][ad] || ad;
+};
+export function sesBul(ad, oyun, soz) {
+  const o = OYUN[oyun]; if (!o) return ad;
+  if (ad === 'sira') return MEKAN[o[0]].sira;
+  if (ULKE.has(o[0])) { const e = eskiBul(ad, o, soz); if (e !== ad && !ULKE_DEGIL.has(e)) return e; }
+  return ozguBul(oyun, ad, soz) || eskiBul(ad, o, soz);
 }
