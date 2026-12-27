@@ -8,7 +8,7 @@ import Kutlama from '../arayuz/kutlama';
 import Bolge, { basilanAl, bolgeOku, satirDuruyor, sessizMi } from '../arayuz/bolgeler';
 import { oyunBul } from '../oyunlar';
 import { cal, ortam } from '../ses/ses';
-import { etk, ham } from '../dil';
+import { dilKodu, etk, ham } from '../dil';
 import { sade } from '../arayuz/sade';
 import { derli } from '../arayuz/derli';
 import { sesAnahtari, sesBul, sessizSes, ekSes, kahramanli } from '../ses/tema';
@@ -232,7 +232,10 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
   const { r } = useTema();
   const kenar = useSafeAreaInsets();
   const o = oyunBul(masa.oyun);
-  const g = useMemo(() => (masa.ara ? masa.g : derli(sade(masa.g, masa.koltuklar.length), masa.oyun)), [masa]);
+  const g = useMemo(() => {
+    const x = masa.ara ? masa.g : derli(sade(masa.g, masa.koltuklar.length), masa.oyun), s = x.oyuncular && x.oyuncular[masa.ben];
+    return s && dilKodu() === 'tr' && /^(seçiyor|seçti)(,|$)/.test(s) ? { ...x, oyuncular: x.oyuncular.map((y, i) => (i !== masa.ben ? y : y.startsWith('seçti') ? `seçtin${y.slice(5)}` : `seçiyorsun${y.slice(7)}`)) } : x; // "Sen seçiyor" denmesin
+  }, [masa]);
   const [kutu, setKutu] = useState(null), [alan, setAlan] = useState(0); // kutu: açık bilgi paneli (Gemin, Harita…); alan: çizim ile elin payı
   const [panel, setPanel] = useState(null);
   const [soru, setSoru] = useState(null);

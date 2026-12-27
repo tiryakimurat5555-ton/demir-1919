@@ -570,6 +570,8 @@ export default [
 "Sacar de la mesa",
 "Mirando: {0}",
 "Volver a la mesa",
+"has elegido{0}",
+"estás eligiendo{0}",
 "Elige primero algo de tu mano.",
 "Puedes elegir {0} como máximo.",
 "Quitado, {0} seleccionados",

@@ -570,6 +570,8 @@ export default [
 "Vom Tisch entfernen",
 "Zuschauer: {0}",
 "Zurück zum Tisch",
+"hast gewählt{0}",
+"wählst{0}",
 "Wähle zuerst aus deiner Hand.",
 "Du kannst höchstens {0} auswählen.",
 "Abgewählt, {0} ausgewählt",

@@ -570,6 +570,8 @@ export default [
 "Remove from the table",
 "Watching: {0}",
 "Back to the table",
+"chose{0}",
+"are choosing{0}",
 "Choose from your hand first.",
 "You can choose at most {0}.",
 "Deselected, {0} selected",

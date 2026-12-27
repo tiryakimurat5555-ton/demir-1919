@@ -570,6 +570,8 @@ export default [
 "Retirer de la table",
 "Spectateurs : {0}",
 "Retour à la table",
+"as choisi{0}",
+"choisis{0}",
 "Choisis d'abord dans ta main.",
 "Tu peux en choisir {0} au plus.",
 "Retiré, {0} sélectionnés",

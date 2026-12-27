@@ -1003,3 +1003,5 @@ karantinada
 Barış yapıldı: {0} ile {1}, {2} tur.
 Barış bitti: {0} ile {1}.
 Karşılaşma: {0} ile {1}, güçler eşit.
+seçiyorsun{0}
+seçtin{0}
