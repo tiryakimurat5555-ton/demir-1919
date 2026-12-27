@@ -1,0 +1,542 @@
+## oyunlar/sonviraj.js 281
+completed a secret mission: {0}, reward {1}
+Your secret mission is complete: {0}. Your reward {1}
+tire
+You received {0}.
+fitted {0}
+You fitted {0}. {1}
+scrapped the {0} part and gained 3 miles
+dropped a card
+You dropped the card {0}
+crossed the finish line
+was stopped by the roadblock of {0:d} ¦ were stopped by the roadblock of {0:d}
+rose to level {0}
+You rose to level {0}: {1}
+entered {0}
+at the finish
+at mile {0}
+will stop for a turn
+You will stop for a turn
+slowed down
+You are slow for {0} turns
+You slowed down
+was set right by the recovery crane ¦ were set right by the recovery crane
+turned the wrong way
+You turned the wrong way, your next move is backwards
+gained {0} shields
+gained a shield
+was safe, the attack was wasted ¦ were safe, the attack was wasted
+You are safe, the attack was wasted
+reflected the attack with a mirror
+stopped the attack with a shield
+protected {0:a} with a shield
+was caught by the radar of {0:d} ¦ were caught by the radar of {0:d}
+pushed {0:a} back {1} miles
+was side by side with {0:d}, {1} and {2} ¦ were side by side with {0:d}, {1} and {2}
+surged ahead, {0}
+You surged ahead, {0}
+got into the slipstream of the car ahead and gained 3 miles
+went bumper to bumper with {0:d}
+gained 3 miles thanks to the bumper cover
+pushed {0:a} back 3 miles with a shield
+waved to {0:d}, there was no swap
+swapped a card with {0:d}
+{0} is gone, {1} arrived.
+scraped against {0:d}, sparks flew
+You scraped against {0}, sparks flew
+shadowed {0:a}, who can't attack for a turn
+You shadowed {0}, who can't attack for a turn
+fog
+The road is clear.
+The trail is closed.
+was fooled by a mirage and went back 3 miles ¦ were fooled by a mirage and went back 3 miles
+Luck didn't smile.
+Gambling Victory
+gained {0} miles and reached mile {1}
+You gained {0} miles, you are at mile {1}
+Combo: {0}!
+was protected from the terrain ¦ were protected from the terrain
+wasn't affected, being the police ¦ weren't affected, being the police
+slipped away with a smuggler's skill
+Green Wave
+Red Light
+Traffic Police
+City Repairs
+Side Street
+Open Lane
+You go 3 extra miles this turn
+Speed Camera
+Whoever goes 10 miles or more this turn slows down.
+Truck Convoy
+Rest Area
+recovered
+Pothole
+Black Ice
+Avalanche Warning
+Glacier Slope
+Mountain Hut
+Extra Chains
+Swamp
+got through the swamp
+Hidden Trail
+Fallen Tree
+Forest Scrapyard
+Fog Rolls In
+Nobody can attack for a turn.
+Mirage
+Dust Devil
+was hurled back {0} miles ¦ were hurled back {0} miles
+Oasis
+Extreme Heat
+can't choose Full Throttle this turn
+You can't choose Full Throttle this turn
+Final Straight Nitro
+The finish is still far.
+The trap under {0:d} exploded.
+Mud on the wet desert.
+A sandstorm has risen.
+event
+Terrain event: {0}.
+got the car back under control
+repaired the car
+formed a convoy with {0:d}, both gained 2 miles
+You formed a convoy with {0}, you both gained 2 miles
+Full Throttle worked
+Full Throttle failed
+Safe Drive
+went back {0} miles in the wrong direction, down to mile {1}
+You went back {0} miles in the wrong direction, you are at mile {1}
+drove {0} miles and reached mile {1}
+{0}, you drove {1} miles, you are at mile {2}
+lock
+The speed camera flashed.
+Boxes blocked the road, you couldn't draw a card.
+found a crate of parts
+The track returned to its own terrain.
+Stage {0} is over. {1} won.
+Stage {0} is over. You won the stage.
+stage
+Weather: {0}. {1}.
+chose their class: {0}
+You are now the {0}. {1}
+Slide on Ice
+Armored Strike
+wasn't affected thanks to the cooling system ¦ weren't affected thanks to the cooling system
+can't play speed cards for a turn
+You can't play speed cards for a turn
+Chase Prey
+fell back {0} miles
+can't choose Full Throttle for a turn
+can't choose Full Throttle for two turns
+You can't choose Full Throttle for a turn
+You can't choose Full Throttle for two turns
+got a delayed trap underneath
+A trap was placed under you, it will explode in two turns
+faced the wind, speed down by 2
+You faced the wind, your speed dropped by 2
+can't draw cards for a turn
+You can't draw cards for a turn
+Double Reflection
+Clean Getaway
+straightened out
+Nitro Burst
+swapped places with {0:d} and reached mile {1}
+You swapped places with {0}, you are at mile {1}
+The whole track became {0} for a turn.
+{0} came up, it couldn't be played.
+No card came up.
+braked, speed down by 2
+Your engine locked, your speed dropped by 2
+lost {0} shields
+was caught without a shield ¦ were caught without a shield
+Scrap Blast
+had a card snatched
+Your card {0} was snatched
+You discarded: {0}.
+was pulled alongside ¦ were pulled alongside
+You were pulled alongside the Captain
+Captain's Order
+The wheel gave you {0}.
+Everyone gave two cards to their neighbor.
+Betting dice: {0} {1}, {2} {3}.
+fell back 3 miles
+Police Pincer
+was startled by the horn and fell back 2 miles ¦ were startled by the horn and fell back 2 miles
+played {0} from the deck
+Last Bend
+Choose your driver, set your gear, stop your opponents with your cards. The first to the finish wins.
+Each player chooses a driver class and a secret mission. The race runs from mile 0 to the finish; the track is divided into five terrains: City, Highway, Icy Mountain, Muddy Forest, Desert.
+At the start of your turn a terrain event may occur. Then you play at most two cards and choose a gear. Safe Drive takes you as far as your speed, that is 5 miles, and lets you draw an extra card. With Full Throttle a die is rolled: on 3 or more you go 9 miles, below that 3 miles.
+You draw a card at the end of each turn. If you hold more than six cards, you discard the extra ones.
+A stopped car doesn't move that turn, a slowed car goes half as far, a car turned the wrong way goes backwards. A car that has recovered from a stop can't be stopped again for a turn.
+When an attack comes, first your mirror is checked, then your shield, then your teammate's cover. A mirror turns the attack back on the attacker, a shield stops one attack.
+If at the end of your turn there are at most 2 miles between you and an opponent, a close contact event may occur: shoulder bump, slipstream, bumper crash, card swap, sparks, shadowing.
+At thirty-five percent of the track you rise to level two, at seventy-five percent to level three; the ability of your class gets stronger. Your level stays even if you fall back.
+Your car has one engine slot and one tire slot. When you find a part, it is fitted into an empty slot; if the slot is full, you swap it or scrap it for 3 miles.
+The weather is set at the start of the match. In heavy rain, slowed cars go less far and Full Throttle works on 4 and above. In night fog, opponents' card counts are hidden and close contact events are more frequent.
+When someone crosses the finish, the turn is completed up to the last player. If several have crossed it, whoever went furthest past it wins. In team play, all cars of the team must cross; a player who has finished plays one support or defense card each turn.
+Class: {0}
+Level {0}: {1}.
+Team convoy
+With four or six people. Players sitting alternately are on the same team. You can't attack a teammate.
+Match with stages
+Three or five races, or a points target. At a full table, first place gets 3 points and second 1; with two people or teams, the winner gets 1 point.
+Combos
+Some cards get stronger at the right moment: Nitro 10 miles while sped up, Shock Wave a range of 5 miles while shielded, Wrong Lane pushes a slowed opponent back 2 miles.
+Track
+60 miles, fast
+New class in each stage
+Weather
+Random
+Heavy rain
+Night fog
+Terrain events
+Secret missions
+Car parts
+Close contact events
+Attack cards
+Legendary cards
+Class cards
+again
+Your secret mission is {0}: {1}.
+rolled again and got {0}
+You rolled again and got {0}
+scrapped the part
+gave up a card
+toppled the tree in front of {0:d}
+stopped and waited out this turn
+{0} shields
+mirror
+stopped
+slow for {0} turns
+fast for {0} turns
+terrain protection
+bumper cover
+crane ready
+hidden shield
+in the fog
+safe
+trap underneath
+can't attack
+Full Throttle locked
+speed cards locked
+can't draw cards
+{0} rerolls
+mile {0}, {1}
+Choose your driver class
+Choose your secret mission
+{0} is choosing
+. You can play one support card
+. You can't move this turn
+You rolled {0}. You have {1} rerolls
+You found {0}: {1}. Fitted now {2}: {3}
+City Repairs: give a card, get a shield
+Extra Chains: give an attack card, get 6 miles
+Fallen Tree: {0} ahead may stop
+Fallen Tree: the car ahead may stop
+Keep it
+Scrap it, 3 miles
+Fit it
+Topple the tree
+Full Throttle
+Wait
+My own car
+Slow the leader
+Swap the engine
+Swap the tire
+Discard {0} cards
+Play the card
+{0}, pull alongside me, at the finish, {1}
+{0}, pull alongside me, at the finish
+{0}, pull alongside me, mile {1}, {2}
+{0}, pull alongside me, mile {1}
+{0}, go alongside, at the finish, {1}
+{0}, go alongside, at the finish
+{0}, go alongside, mile {1}, {2}
+{0}, go alongside, mile {1}
+{0}, at the finish, {1}
+{0}, at the finish
+{0}, mile {1}, {2}
+{0}, mile {1}
+Classes
+Missions
+{0}. Reward {1}
+Not playable, {0}, {1}, {2} of them
+Not playable, {0}, {1}
+{0}, {1}, {2} of them
+You, {0} level {1}
+{0}, {1} level {2}
+very close to you
+Your car and mission
+Track status
+You: {0}, very close to you
+{0}: {1}, very close to you
+Terrain and weather
+choosing, {0} points
+{0} level {1}
+Stage {0}, turn {1}. Weather: {2}.
+Turn {0}. Weather: {1}.
+Tire
+Secret mission, {0}
+Completed
+{0}. {1} / {2}. Reward {3}
+## oyunlar/sonvirajveri.js 259
+Spill Nails
+The opponent you choose stops for a turn
+Wrong Lane
+The opponent you choose goes the wrong way for a turn
+Splash Mud
+The opponent you choose slows down for two turns
+Radar Tip-off
+The leading opponent stops for a turn and discards a random card
+Shock Wave
+All opponents within 3 miles go back 3 miles and slow down for a turn
+Engine Overheat
+The opponent you choose can't play speed cards next turn
+Siphon Fuel
+An opponent within 5 miles goes back 3 miles, you go 3 miles forward
+Ice Trap
+The opponent you choose slows down for a turn, and also goes the wrong way on the Icy Mountain
+Heavy Load
+The opponent you choose can't choose Full Throttle next turn
+Burst Tire
+The opponent you choose stops for a turn and slows down for a turn
+Blinding Headlights
+The opponent you choose discards a random card
+Pile-up
+All opponents within 6 miles stop for a turn
+Delayed Trap
+The opponent you choose goes back 3 miles and stops two turns later
+Crosswind
+The speed of the nearest opponent ahead drops by 2 for a turn
+Rain of Boxes
+The opponent you choose can't draw a card at the end of their next turn
+Fuel Leak
+The opponent you choose can't choose Full Throttle for two turns
+Steel Shield
+You gain a shield
+Double Armor
+You gain two shields
+Insurance Policy
+For two turns you are protected from terrain penalties and going the wrong way
+Mirror Reflection
+The first attack on you turns on the attacker
+Emergency Tow
+Stopping, slowing and going the wrong way are removed
+Bumper Cover
+You win the next close contact crash and gain 3 miles
+Spare Tire
+Slowing is removed, you go 2 miles forward
+Team Cover
+Your teammate's ill effects are removed and they get a shield. Alone: a shield and 2 miles
+Safe Zone
+You can't be attacked until your turn and you draw two cards. You can't attack this turn
+Panic Brake
+Going the wrong way is removed, you go 4 miles forward
+Spare Fuel
+The attack lock and slowing are removed, you go 3 miles forward
+Hidden Shield
+For two turns your shield is renewed at the start of your turn
+Recovery Crane
+Sets you right once, the moment you are turned the wrong way
+Terrain Adapter
+You are protected from terrain penalties for three turns and draw a card
+Nitro Blast
+Light Throttle
+You go 4 miles forward and draw a card
+Supercharge
+5 miles are added to your move for two turns
+Copy and Pass
+You go forward by the speed and last move of the nearest car ahead
+Force the Lucky Die
+Die: 1 and 2 nothing, 3 and 4 six miles, 5 and 6 twelve miles
+Slip Past
+You go 8 miles forward if there is an opponent within 2 miles, otherwise 3
+Swap Places
+You swap places with an unshielded car within 8 miles, but not one on the final straight
+Change the Terrain
+The whole track becomes the terrain you choose for a turn
+Convoy Push
+Your teammate goes 6 miles forward. Alone: you go 5 miles
+Double Move
+You may play up to four cards this turn
+Refresh Hand
+All the cards in your hand change, you go 2 miles forward
+Blind Shot
+A card is drawn from the deck and played at once; if it can't be played, 3 miles
+Draw Power from the Terrain
+You go 2 miles in the city, 4 on the highway, 6 on ice, 8 in the forest, 10 in the desert
+Last Gasp
+If you are 15 miles behind the leader you go 12 miles, otherwise 4
+Emergency Repair
+All ill effects are removed, you go 3 miles forward
+Sabotage Wrench
+Jack and Part
+A fitted part of yours is swapped for another, 3 miles. If your slots are empty, a part is fitted
+Engine Brake Lock
+The speed-up of the opponent you choose is removed, their speed drops by 2 next turn
+Fake Plates
+The first incoming attack turns on the attacker, you go 3 miles forward
+Smuggler's Shortcut
+You are protected from the terrain for a turn and go 8 miles forward
+Smoke Bomb
+Targeted attacks can't find you until your turn, 3 miles. You can't attack this turn
+Border Gate
+You move to the start of the next terrain, at most 10 miles. On the final straight 5 miles
+Sharp Bend
+Opponents within 3 miles slow down for a turn, you go 5 miles forward
+Reverse Drift
+Going the wrong way is removed, you go 4 miles forward, 4 miles are added to your move this turn
+Handbrake Turn
+You pass an opponent up to 4 miles ahead and gain 4 more miles, they slow down
+Burnout
+An immediate close contact event with the nearest opponent within 2 miles, 2 is added to your roll
+Scrap Barricade
+You gain two shields, the leading opponent stops for a turn
+Strip a Part
+The shields of the opponent you choose are removed, you go 6 miles forward
+Magnet Hook
+You take a random card from the opponent you choose
+Recycling
+You discard up to three cards, for each one 2 miles and a new card
+Convoy Tow
+You pull your teammate alongside or move up to them, a shield. Alone: 5 miles and a shield
+Shared Shield
+You and your teammate each get a shield and 3 miles. Alone: two shields and 3 miles
+Convoy Leader
+4 miles are added to your teammate's move for two turns. Alone: to yours
+Radio Warning
+Your team's attack locks and slowing are removed, you draw a card
+Double or Nothing
+Die: 14 miles on 4 or more, otherwise your next turn goes the wrong way
+Wheel of Fate
+Everyone gives two random cards to their neighbor
+Betting Table
+You roll against the opponent you choose: the winner goes 8 miles forward, the loser 3 miles back
+Loaded Die
+Your first roll this turn counts as 5, you go 2 miles forward
+Police Helicopter
+Stopping and slowing are removed from you or your teammate, 6 miles. Or the leader slows down and discards a card
+Tow Truck and Barricade
+Your ill effects are removed, a shield. An opponent within 4 miles goes back 2 miles and stops
+Speeding Ticket
+An opponent who went more than 8 miles in their last turn stops and discards a card
+Roadblock
+A hidden barricade at the next terrain border: the first opponent to cross stops
+Protective Trailer
+Two shields, 3 miles are added to your move this turn
+Block the Road
+Opponents within 5 miles behind you slow down for a turn, you go 3 miles forward
+Heavy Convoy
+This turn Safe Drive goes twice as far and gives a shield
+Horn Shock
+The mirrors and speed-ups of opponents within 5 miles are removed, they go back 2 miles
+Speed
+Mechanic
+Your stop penalty is removed at the start of your turn
+Your slowing is also one turn shorter
+At the start of each turn an ill effect is removed and you gain 1 mile
+Smuggler
+You escape bad terrain events 50 percent of the time
+Escape chance 75 percent, Safe Drive 1 more mile
+You take no terrain penalties, and gain 3 miles after a turn in which you were attacked
+Drifter
+You don't slow down on ice and mud and go 1 more mile
+2 more miles on ice and mud, a successful Full Throttle 1 more mile
+4 miles and a card more if Full Throttle rolls 5 or 6
+Scrapper
+Your first attack or defense in a turn lets you draw a card
+Your chance of finding parts is doubled
+Each fitted part gives 1 mile at the start of your turn
+Captain
+If your teammate is within 4 miles, you both get 2 miles at the start of your turn. Alone: 25 percent for a shield
+Range 8 miles. Alone: 40 percent for a shield
+No distance needed, a shield every three turns. Alone: a shield every two turns
+Gambler
+You can reroll your die three times per match
+Two more rerolls, 2 miles when you roll 5 or 6
+Two more rerolls, 1 and 2 on Full Throttle carry no penalty
+Police
+No bad events in the city. Whoever uses Full Throttle or attacks within 2 miles slows down 40 percent of the time
+Range 3 miles, chance 60 percent
+Chance 75 percent, each opponent you catch gives you 2 miles
+Trucker
+You take no penalty in crashes and push the opponent 2 miles
+Your push is 3 miles, you gain a shield from crashes
+Speed-ups within 3 miles are removed, your push is 4 miles
+City
+Gear moves are at most 10 miles, defense cards come more often
+Highway
+Speed cards give 2 more miles, close contact events are twice as frequent
+Icy Mountain
+On Full Throttle 1 and 2 turn the next turn the wrong way, 5 and 6 give six more miles
+Muddy Forest
+Speed drops by 1, rare cards come more often
+Desert
+One time in four a sandstorm slows you at the start of your turn, a successful attack or defense gives 3 miles
+ice
+Clear weather
+No special rules
+Heavy rainfall
+Slowed cars go less far, Full Throttle only works on 4 and above
+Opponents' card counts are hidden, close contact events are more frequent and a card is drawn after each
+Twin-turbo V6
+Your speed rises by 1 for good
+Silent Exhaust
+You aren't caught by police radar or the Speed Camera
+Cooling System
+Engine Overheat and Extreme Heat don't affect you
+Quick Ignition
+Full Throttle also works on a roll one lower
+Cryogenic Engine
+Your speed-up lasts one turn longer
+Studded Winter Tire
+You don't go the wrong way on ice, and you get the ice reward on a 4 too
+Tracked Mud Tire
+You don't slow down in the forest, the swamp doesn't affect you
+Puncture-proof Tire
+Spill Nails and Burst Tire only slow you down
+Wide Base
+2 is added to your close contact rolls
+Soft Racing Compound
+Safe Drive goes 2 more miles in the city and on the highway
+Clean Driving
+Move three turns in a row without a penalty
+Aggressive Spirit
+Land three attacks
+Iron Wall
+Block or reflect two attacks
+6 miles and a part
+Icebreaker
+Cross the Icy Mountain without ever going the wrong way
+Close Contact
+Go through three close contact events
+Risk Lover
+Succeed with Full Throttle three times
+6 miles and a speed card
+Play It Safe
+Choose Safe Drive four times in a row
+a part and two cards
+Conqueror of the Desert
+Enter the desert with at least two shields or cover
+Flawless Repair
+Remove three ill effects
+an engine part and 5 miles
+Escape the Radar
+Escape two bad terrain events
+7 miles and the Smuggler's Shortcut card
+Slippery Master
+Spend four turns on ice and in the forest
+a tire part and 5 miles
+Recycling Master
+Draw four cards with your ability
+Loyal Convoy
+Play two support cards on your teammate. Alone: raise three shields
+6 miles, for your teammate too
+God of Luck
+Have two rerolled dice come up 5 or 6
+8 miles and a reroll
+Order Restored
+Slow or stop opponents three times
+Ruler of the Road
+Push opponents twice in crashes

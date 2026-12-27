@@ -1,0 +1,36 @@
+satranc	Kale	Rook
+satranc	Fil	Bishop
+satranc	Vezir	Queen
+satranc	Şah	King
+satranc	At	Knight
+satranc	P aldı	captured
+satranc	{0} aldı	captured {0}
+tkm	taş	rock
+tkm	Taş	Rock
+yalanci	bir	ones
+yalanci	iki	twos
+yalanci	üç	threes
+yalanci	dört	fours
+yalanci	beş	fives
+yalanci	altı	sixes
+yalanci	{0} tane {1}	{0} {1}
+yalanci	P {0} tane {1} dedi	said {0} {1}
+yalanci	Zarlar açıldı. {0}. Birlerle birlikte {1} tane {2} var.	The dice were revealed. {0}. With the ones there are {1} {2}.
+yalanci	Zarlar açıldı. {0}. Masada {1} tane {2} var.	The dice were revealed. {0}. There are {1} {2} on the table.
+binkm	yol {0}	route {0}
+batak	kupa	hearts
+batak	Kupa	Hearts
+kelime	Kelime {0}. {1} puan.	The word was {0:h}. {1} points.
+kelime	Kelime {0}.	The word was {0:h}.
+kelime	{0} yanlış, 20 puan kaybettin	{0:h} is wrong, you lost 20 points
+kelime	P {0} dedi, yanlış	said {0:h}, wrong
+bilgi	{0}, {1} dedin	{0}, you said {1}
+yalanci	{0}: {1} tane {2}	{0}: {1} {2}
+yalanci	Sen: {0} tane {1}	You: {0} {1}
+yalanci	{0} tane	{0}
+dama	{0} taş	{0} men
+kaos	{0} attın	You discarded {0}
+kaos	P {0} attı	discarded {0}
+binkm	{0} koruma {1}	{0} safeties {1}
+dama	Taş	Man
+dama	taş	man

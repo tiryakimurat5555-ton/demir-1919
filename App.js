@@ -16,6 +16,7 @@ import { cevrimici, sunucu } from './src/sunucu';
 import { oyunBul } from './src/oyunlar';
 import { cal, sesHazirla } from './src/ses/ses';
 import { soyle } from './src/ses/anlatici';
+import { dilOyunu, ham, useDil } from './src/dil';
 import Giris from './src/ekran/Giris';
 import { Kategori, Kayitli, Kurulu, YeniMasa } from './src/ekran/Ana';
 import Sekmeler, { Arkadaslar, Mesajlar } from './src/ekran/Sekmeler';
@@ -44,6 +45,9 @@ function Uygulama() {
   const zaman = useRef(null);
   const yer = useRef({}); // dinleyicinin göreceği açık ekran
   yer.current = yigin[yigin.length - 1];
+
+  const dil = useDil(); // dil değişince ekranlar baştan çizilir
+  useMemo(() => dilOyunu(masa && masa.oyun), [dil, masa && masa.oyun]);
 
   const bildir = useCallback((m, hata) => {
     setSerit({ m, hata });
@@ -82,7 +86,7 @@ function Uygulama() {
       if (tur === 'masa') setMasa(veri);
       else if (tur === 'profil') setProfil(veri);
       else if (tur === 'lobi' || tur === 'arkadas') { setTik((x) => x + 1); if (tur === 'arkadas') arkadas.current.degisti(); }
-      else if (tur === 'mesaj') { setTik((x) => x + 1); const u = yer.current; if (!(u.e === 'yazisma' && u.p.ad === veri.ad)) { cal('ozelmesaj'); bildir(`${veri.ad} yazdı: ${veri.m}`); } }
+      else if (tur === 'mesaj') { setTik((x) => x + 1); const u = yer.current; if (!(u.e === 'yazisma' && u.p.ad === veri.ad)) { cal('ozelmesaj'); bildir(`${veri.ad} yazdı: ${ham(veri.m)}`); } }
       else if (tur === 'arkadasIstegi') { cal('mesaj'); setTik((x) => x + 1); bildir(`${veri} sana arkadaşlık isteği gönderdi`); }
       else if (tur === 'arkadasGeldi') arkadas.current.geldi(veri);
       else if (tur === 'duyuru') { arkadas.current.degisti(); cal('mesaj'); bildir(veri); setTik((x) => x + 1); }
@@ -136,7 +140,7 @@ function Uygulama() {
 
   if (hazir === 'ag') return <View style={{ flex: 1, justifyContent: 'center' }}><Bekle e="Sunucuya bağlanılamıyor, yeniden deneniyor" /></View>;
   if (!hazir) return <View style={{ flex: 1, justifyContent: 'center' }}><Bekle e="Masabaşı açılıyor" /></View>;
-  if (!profil) return <><Giris istek={istek} girildi={async (v, yeni) => { ayarYaz({ belirtec: v.belirtec }); setProfil(v.profil); if (await masaCek()) git('masa'); bildir(yeni ? `Hoş geldin ${v.profil.ad}` : `Yeniden hoş geldin ${v.profil.ad}`); }} /><Serit s={serit} /></>;
+  if (!profil) return <><Giris key={dil} istek={istek} girildi={async (v, yeni) => { ayarYaz({ belirtec: v.belirtec }); setProfil(v.profil); if (await masaCek()) git('masa'); bildir(yeni ? `Hoş geldin ${v.profil.ad}` : `Yeniden hoş geldin ${v.profil.ad}`); }} /><Serit s={serit} /></>;
 
   const cevapla = async (cevap) => { const c = cagri; setCagri(null); const y = await istek('kayitCevap', { id: c.id, cevap }); if (!y.tamam) return hataSoyle(y.hata); if (cevap === 'ayril') { bildir('Kayıtlı oyundan ayrıldın, kayıt silindi'); setTik((x) => x + 1); } };
   const ust = yigin[yigin.length - 1];
@@ -144,7 +148,7 @@ function Uygulama() {
   const E = { ana: Sekmeler, yeniMasa: YeniMasa, kategori: Kategori, kurulu: Kurulu, kayitli: Kayitli, arkadaslar: Arkadaslar, mesajlar: Mesajlar, yazisma: Yazisma, oyuncular: Oyuncular, oyuncu: Oyuncu, profilDuzenle: ProfilDuzenle, masa: Masa, ayarlar: Ayarlar, siralama: Siralama, turnuva: Turnuva }[ust.e];
   return (
     <>
-      <E key={`${yigin.length}${ust.e}${(ust.p && (ust.p.id || ust.p.ad)) || ''}`} {...p} cikildi={() => cikildi('Çıkış yapıldı')} />
+      <E key={`${dil}${yigin.length}${ust.e}${(ust.p && (ust.p.id || ust.p.ad)) || ''}`} {...p} cikildi={() => cikildi('Çıkış yapıldı')} />
       {ust.e === 'masa' ? <UyanikKal /> : null}
       <Serit s={serit} />
       {/* Oyunu ya da yazıyı kesmesin diye yalnız ana ekranda sorulur */}

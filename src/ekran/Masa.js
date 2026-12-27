@@ -8,6 +8,7 @@ import Kutlama from '../arayuz/kutlama';
 import Bolge, { basilanAl, bolgeOku, satirDuruyor, sessizMi } from '../arayuz/bolgeler';
 import { oyunBul } from '../oyunlar';
 import { cal, ortam } from '../ses/ses';
+import { etk, ham } from '../dil';
 import { sade } from '../arayuz/sade';
 import { derli } from '../arayuz/derli';
 import { sesAnahtari, sesBul, sessizSes, ekSes } from '../ses/tema';
@@ -40,7 +41,7 @@ function useOlaylar(masa) {
     tasinan = null;
     const parca = yeni.filter((o) => !o.sus && !(okunan && okunan.includes(o.m.replace(/\.$/, '')))).map((o) => o.m);
     giden.forEach((a) => parca.push(`${a} masadan ayrıldı.`));
-    mesaj.forEach((s) => parca.push(`${s.ad} yazdı: ${s.m}`));
+    mesaj.forEach((s) => parca.push(`${s.ad} yazdı: ${ham(s.m)}`));
     // Aynı anda çok ses çıkmasın: farklı sesler kısa aralıkla, en çok dört
     const anahtar = sesAnahtari(masa.oyun, masa.ayar, masa.g), duyulan = new Set(), sesler = yeni.flatMap((o) => { const ek = o.ses && ekSes(anahtar, o.m); return [{ ad: o.ses === 'bitis' ? null : o.ses || sessizSes(anahtar, o.m), m: o.m }, ...(ek ? [{ ad: ek }] : [])]; })
       .filter((x) => { const a = x.ad && sesBul(x.ad, anahtar, x.m); if (!a || duyulan.has(a)) return false; duyulan.add(a); return true; }).slice(-4);
@@ -110,7 +111,7 @@ function Sohbet({ masa, istek, hataSoyle, bildir }) {
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: ARA.s }}>{HAZIR.map((x) => <Tas key={x} e={x} ses={null} bas={() => yolla(x)} />)}</View>
       <Girdi ad="Mesaj" value={m} onChangeText={setM} maxLength={200} autoCapitalize="sentences" autoCorrect returnKeyType="send" onSubmitEditing={() => m.trim() && yolla(m)} />
       <Tas e="Gönder" ses={null} bas={() => yolla(m)} />
-      {masa.sohbet.slice(-20).reverse().map((s) => <Satir key={s.no} e={`${s.ben ? 'Sen' : s.ad}: ${s.m}`} bas={s.ben ? undefined : () => setKisi(s.ad)} eylemler={s.ben ? null : kisiEylem(s.ad)} />)}
+      {masa.sohbet.slice(-20).reverse().map((s) => <Satir key={s.no} e={`${s.ben ? 'Sen' : s.ad}: ${ham(s.m)}`} bas={s.ben ? undefined : () => setKisi(s.ad)} eylemler={s.ben ? null : kisiEylem(s.ad)} />)}
     </>
   );
 }
@@ -345,17 +346,17 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
       {sonuc ? <Sabit en={760} stil={{ paddingBottom: ARA.s }}>
             <View style={{ flexDirection: 'row', alignItems: 'center', gap: ARA.l, marginVertical: ARA.s }}>
               <View style={{ width: 56, height: 64, borderRadius: 9, backgroundColor: r.fildisi, borderBottomWidth: 5, borderBottomColor: r.safranKoyu, alignItems: 'center', justifyContent: 'center' }}><AltiNokta boy={9} /></View>
-              <View ref={bas} accessible accessibilityRole="header" accessibilityLabel={`${sonucAdi}${olan ? `. ${olan}` : ''}`} style={{ flex: 1 }}><Yazi {...GIZLI} boy="dev" agirlik="agir">{sonucAdi}</Yazi></View>
+              <View ref={bas} accessible accessibilityRole="header" {...etk(`${sonucAdi}${olan ? `. ${olan}` : ''}`)} style={{ flex: 1 }}><Yazi {...GIZLI} boy="dev" agirlik="agir">{sonucAdi}</Yazi></View>
             </View>
       </Sabit> : bitti ? null : <Sabit en={760} stil={{ paddingBottom: ARA.s }}>
         {/* Oyuncular tek satır ve tek duraktır; dokununca ayrıntılarıyla okunur */}
-        {tek ? null : <Pressable {...(g.oyuncuKisa && g.oyuncuKisa.every((x) => !x) ? GIZLI : null)} accessible accessibilityRole="button" accessibilityLabel={masa.koltuklar.map((k, i) => `${i === masa.ben ? 'Sen' : k.ad} ${g.kutular ? g.oyuncular[i] : kisaDurum(i)}`.trim()).join('. ')} onPress={tamDurum} style={{ flexDirection: 'row', flexWrap: 'wrap', rowGap: 6, marginTop: 4, minHeight: 44, alignItems: 'center' }}>
+        {tek ? null : <Pressable {...(g.oyuncuKisa && g.oyuncuKisa.every((x) => !x) ? GIZLI : null)} accessible accessibilityRole="button" {...etk(masa.koltuklar.map((k, i) => `${i === masa.ben ? 'Sen' : k.ad} ${g.kutular ? g.oyuncular[i] : kisaDurum(i)}`.trim()).join('. '))} onPress={tamDurum} style={{ flexDirection: 'row', flexWrap: 'wrap', rowGap: 6, marginTop: 4, minHeight: 44, alignItems: 'center' }}>
           {masa.koltuklar.map((k, i) => <View key={i} {...GIZLI} style={{ width: `${100 / kisiKol}%`, paddingRight: 6, flexDirection: 'row', alignItems: 'center', gap: 6 }}>
             {kisiKol > 3 ? null : <KisiSimge n={k.simge} boy={28} sirada={!ara && masa.sira === i} />}
             <Yazi boy="kucuk" numberOfLines={altli ? 3 : 2} renk={!ara && masa.sira === i ? r.safran : r.fildisi} stil={{ flex: 1, ...(altli ? { fontSize: 14, lineHeight: 17 } : {}) }}><Yazi boy="kucuk" agirlik="agir" renk={!ara && masa.sira === i ? r.safran : r.fildisi}>{i === masa.ben ? 'Sen' : k.ad}</Yazi>{`${altli ? '\n' : ' '}${kisaDurum(i)}`}</Yazi>
           </View>)}
         </Pressable>}
-        <Pressable ref={durumRef} accessible accessibilityRole="button" accessibilityLabel={satirda} onPress={tamDurum} {...rotor(durumda)} style={{ marginTop: ARA.s, paddingVertical: 10, paddingHorizontal: ARA.m, borderRadius: 4, backgroundColor: benim ? r.safran : r.ortu, minHeight: 58, justifyContent: 'center' }}>
+        <Pressable ref={durumRef} accessible accessibilityRole="button" {...etk(satirda)} onPress={tamDurum} {...rotor(durumda)} style={{ marginTop: ARA.s, paddingVertical: 10, paddingHorizontal: ARA.m, borderRadius: 4, backgroundColor: benim ? r.safran : r.ortu, minHeight: 58, justifyContent: 'center' }}>
           {siraMetni ? <Yazi agirlik="agir" renk={benim ? r.murekkep : r.fildisi}>{siraMetni}{kalan && !ara ? `, ${kalan} saniye` : ''}</Yazi> : null}
           {ara && !ara.hazir ? null : <Yazi renk={benim ? r.murekkep : r.fildisi}>{ara ? 'Diğer oyuncular bekleniyor' : g.durum}</Yazi>}
         </Pressable>

@@ -1,0 +1,837 @@
+## veri/sorular.js 836
+Which is the largest lake in Turkey?
+Lake Van
+Lake Tuz
+Lake Beyşehir
+Lake İznik
+Which is the highest mountain in Turkey?
+Mount Ararat
+Erciyes
+Uludağ
+Mount Süphan
+Which is the longest river that lies entirely within Turkey?
+Kızılırmak
+Sakarya
+Euphrates
+Yeşilırmak
+Which is the largest ocean in the world?
+Pacific Ocean
+Atlantic Ocean
+Indian Ocean
+Arctic Ocean
+What is the capital of Japan?
+Beijing
+What is the capital of Australia?
+Canberra
+Sydney
+Melbourne
+Perth
+What is the capital of Canada?
+Ottawa
+Toronto
+Montreal
+Vancouver
+Which language is spoken most in Brazil?
+Portuguese
+Spanish
+French
+Italian
+Which region of Turkey is famous for its fairy chimneys?
+Cappadocia
+Pamukkale
+In which Turkish province is Pamukkale?
+Denizli
+Aydın
+Muğla
+Burdur
+In which Turkish province is the Sumela Monastery?
+Trabzon
+Rize
+Artvin
+Giresun
+Which two seas are joined by the Dardanelles?
+Aegean and Marmara
+Black Sea and Marmara
+Mediterranean and Aegean
+Black Sea and Aegean
+To which sea does the Bosphorus connect the Sea of Marmara?
+Black Sea
+Aegean Sea
+Mediterranean Sea
+Caspian Sea
+On which continent are the pyramids of Egypt?
+Africa
+Asia
+Europe
+South America
+Which is the highest mountain in the world?
+Everest
+Kilimanjaro
+Mont Blanc
+In which country is Venice?
+Greece
+Spain
+France
+Into how many geographical regions is Turkey divided?
+Seven
+Six
+Eight
+Five
+How many provinces are there in Turkey?
+In which Turkish province are the giant statues of Mount Nemrut?
+Adıyaman
+Malatya
+Van
+Diyarbakır
+What is the capital of Norway?
+Oslo
+Stockholm
+Helsinki
+Copenhagen
+In which year was the Republic of Turkey proclaimed?
+In which year was the Grand National Assembly of Turkey opened?
+In which year was Istanbul taken by the Ottomans?
+In which year was the Battle of Manzikert fought?
+In which year did Atatürk land in Samsun?
+In which year was the Turkish alphabet reform carried out?
+Of which civilization was Hattusa the capital?
+Hittites
+Lydians
+Urartians
+Phrygians
+Which civilization is known as the first to use coins?
+Sumerians
+Assyrians
+Which civilization invented cuneiform writing?
+Egyptians
+Phoenicians
+Persians
+Who was the architect of the Selimiye Mosque?
+Mimar Sinan
+Mimar Kemaleddin
+Sedefkâr Mehmed Ağa
+Vedat Tek
+Who was the first person to set foot on the Moon?
+Neil Armstrong
+Yuri Gagarin
+Buzz Aldrin
+Michael Collins
+Who was the first person in space?
+Alan Shepard
+Valentina Tereshkova
+In which Turkish province is Göbeklitepe, one of the oldest known temple sites in the world?
+Şanlıurfa
+Konya
+In which year did the First World War begin?
+In which year did the Berlin Wall fall?
+What is the chemical formula of water?
+NaCl
+Which planet is closest to the Sun?
+Mercury
+Venus
+Mars
+Earth
+Which is the largest planet in the Solar System?
+Jupiter
+Saturn
+Neptune
+Uranus
+Which one is called the red planet?
+Which gas do plants take from the air for photosynthesis?
+Carbon dioxide
+Oxygen
+Nitrogen
+Hydrogen
+About how many bones does an adult human have?
+What is the chemical symbol of gold?
+Au
+Ag
+Fe
+What is the chemical symbol of iron?
+De
+Cu
+Pb
+At how many degrees Celsius does water boil at sea level?
+Which scientist set out the law of gravity?
+Isaac Newton
+Albert Einstein
+Galileo Galilei
+Nikola Tesla
+Who is associated with the theory of relativity?
+Marie Curie
+Niels Bohr
+Which organ pumps blood around the body?
+Heart
+Lung
+Liver
+Kidney
+Which is the largest organ of the human body?
+Skin
+Brain
+In which of these does sound not travel?
+In a vacuum
+In water
+In air
+In iron
+Who discovered penicillin?
+Alexander Fleming
+Louis Pasteur
+Robert Koch
+Which one is a satellite of the Earth?
+Europa
+Phobos
+Which gas is most abundant in the air?
+Argon
+Which Turkish scientist won the Nobel Prize in Chemistry in 2015?
+Aziz Sancar
+Cahit Arf
+Gazi Yaşargil
+Oktay Sinanoğlu
+Who developed the raised-dot writing system for the blind?
+Louis Braille
+Valentin Haüy
+Helen Keller
+Charles Barbier
+How many dots are there in a braille cell?
+Four
+Nine
+On which date is International White Cane Day?
+3 December
+10 November
+On which date is World Braille Day?
+Which Paralympic sport for blind people is played with a ball that has bells inside?
+Goalball
+Boccia
+Cricket
+Handball
+In which Turkish province was the folk poet Aşık Veysel born?
+Sivas
+Erzincan
+Tokat
+Kayseri
+How many dots make up the letter a in braille?
+One
+Two
+Three
+What is the raised path for blind people on pavements called?
+Tactile paving
+Pedestrian crossing
+Central reservation
+Kerb
+Who wrote the novel Memed, My Hawk?
+Yaşar Kemal
+Orhan Kemal
+Kemal Tahir
+Sabahattin Ali
+Who wrote Madonna in a Fur Coat?
+Peyami Safa
+Reşat Nuri Güntekin
+Who wrote the Turkish novel Çalıkuşu, The Wren?
+Halide Edib Adıvar
+Ömer Seyfettin
+Refik Halit Karay
+Which Turkish writer won the Nobel Prize in Literature?
+Orhan Pamuk
+Elif Shafak
+Ahmet Ümit
+Who is the poet of the Turkish national anthem?
+Mehmet Âkif Ersoy
+Namık Kemal
+Yahya Kemal
+Tevfik Fikret
+Who painted the Mona Lisa?
+Leonardo da Vinci
+Michelangelo
+Pablo Picasso
+Vincent van Gogh
+Who wrote Romeo and Juliet?
+William Shakespeare
+Charles Dickens
+Victor Hugo
+Goethe
+Who wrote the novel Les Misérables?
+Émile Zola
+Balzac
+Tolstoy
+Who wrote Crime and Punishment?
+Dostoevsky
+Chekhov
+Gogol
+Who wrote Don Quixote?
+Cervantes
+Shakespeare
+Dante
+Homer
+Whose folk song is Uzun İnce Bir Yoldayım, I'm on a Long Narrow Road?
+Aşık Veysel
+Neşet Ertaş
+Aşık Mahzuni Şerif
+Pir Sultan Abdal
+Which Turkish musician is known as Bozkırın Tezenesi, the plectrum of the steppe?
+Barış Manço
+Muharrem Ertaş
+Cem Karaca
+Who is Karagöz's friend in the Turkish shadow play?
+Hacivat
+Kavuklu
+Pişekâr
+Keloğlan
+Which composer wrote the Moonlight Sonata?
+Beethoven
+Mozart
+Bach
+Chopin
+How many white and black keys does a standard piano have in total?
+Who wrote the Turkish classic Hababam Sınıfı?
+Rıfat Ilgaz
+Aziz Nesin
+Muzaffer İzgü
+In which Turkish town is the tomb of Nasreddin Hodja?
+Akşehir
+Beyşehir
+Sivrihisar
+Ereğli
+How many players does a football team have on the pitch?
+How many players does a basketball team have on the court?
+How many players does a volleyball team have on the court?
+About how many kilometers is a marathon?
+How many rings are there on the Olympic flag?
+Which Turkish weightlifter was nicknamed Pocket Hercules?
+Naim Süleymanoğlu
+Halil Mutlu
+Taner Sağır
+Hamza Yerlikaya
+Which sport is held at Kırkpınar in Turkey?
+Oil wrestling
+Javelin on horseback
+Archery
+Athletics
+In which Turkish province is Kırkpınar?
+Edirne
+Tekirdağ
+Bursa
+Kırklareli
+In which place did Turkey finish the 2002 Football World Cup?
+Third
+Second
+Fourth
+Quarter-finalist
+What is a score of zero called in tennis?
+Love
+Ace
+Set
+Break
+How many pieces does each player start with in chess?
+How many weeks are there in a year?
+How many are there in a dozen?
+How many letters are there in the Turkish alphabet?
+How many vowels are there in the Turkish alphabet?
+How many days does February have in leap years?
+How many colors are counted in a rainbow?
+Which creature makes honey?
+Bee
+Ant
+Butterfly
+Wasp
+Which is the fastest-running land animal in the world?
+Cheetah
+Lion
+Greyhound
+Which is the largest bird?
+Ostrich
+Eagle
+Vulture
+Pelican
+Which is the largest living animal?
+Blue whale
+Giraffe
+Whale shark
+How many legs does a spider have?
+Ten
+Twelve
+Which country is known as the homeland of tea?
+China
+Brazil
+What is the currency of Japan?
+Yen
+Yuan
+Won
+Dollar
+What is the currency of India?
+Rupee
+Riyal
+Dinar
+How many degrees do the interior angles of a triangle add up to?
+How many meters are there in a kilometer?
+What is Turkey's international dialling code?
+For which nut is the Turkish city of Antep famous?
+Pistachio
+Hazelnut
+Walnut
+Roasted chickpeas
+Which country grows the most hazelnuts in the world?
+For which flower is the Turkish city of Isparta famous?
+Rose
+Carnation
+Daisy
+For which fruit is the Turkish city of Malatya famous?
+Apricot
+Fig
+Cherry
+Apple
+For which fruit is the Turkish city of Amasya famous?
+Pear
+Grape
+Peach
+What is 2 to the 10th power?
+What number is L in Roman numerals?
+Which chess piece moves only diagonally?
+What is the capital of France?
+Paris
+Lyon
+Marseille
+Nice
+What is the capital of Spain?
+Madrid
+Barcelona
+Seville
+Valencia
+What is the capital of Greece?
+Athens
+Thessaloniki
+Patras
+Crete
+What is the capital of Azerbaijan?
+Baku
+Ganja
+Tbilisi
+Yerevan
+What is the capital of Georgia?
+Batumi
+Kutaisi
+What is the capital of Bulgaria?
+Sofia
+Plovdiv
+Varna
+Bucharest
+What is the capital of Egypt?
+Khartoum
+What is the capital of Russia?
+Moscow
+Saint Petersburg
+Kazan
+Minsk
+What is the capital of Poland?
+Warsaw
+Krakow
+Prague
+Budapest
+What is the capital of Hungary?
+Vienna
+Belgrade
+What is the capital of Argentina?
+Buenos Aires
+Santiago
+Lima
+Montevideo
+What is the capital of South Korea?
+Seoul
+Busan
+Pyongyang
+What is the capital of Portugal?
+Lisbon
+Porto
+Faro
+Into which sea does the River Nile flow?
+Red Sea
+Arabian Sea
+On which continent is the River Amazon?
+Australia
+Which country has the largest area?
+Russia
+Canada
+United States of America
+Which country has the smallest area?
+Vatican City
+Monaco
+San Marino
+Malta
+Which continent has the largest area?
+North America
+Which Turkish province has the largest area?
+Erzurum
+In which Turkish province is the ancient city of Ephesus?
+Manisa
+In which Turkish province is the Ishak Pasha Palace?
+Ağrı
+Kars
+Iğdır
+In which Turkish province are the ruins of Ani?
+Ardahan
+In which Turkish province is the ancient city of Troy?
+Çanakkale
+Balıkesir
+In which Turkish province is the Ayder Plateau?
+Ordu
+To which Turkish province does the town of Safranbolu belong?
+Karabük
+Kastamonu
+Bolu
+Zonguldak
+To which Turkish province does the town of Bodrum belong?
+Antalya
+To which Turkish province does the town of Alanya belong?
+Mersin
+Adana
+In which Turkish province is Uludağ?
+Kütahya
+In which Turkish province is Mount Erciyes?
+Niğde
+Nevşehir
+Which of these Turkish provinces has no coast?
+Samsun
+Who was the first president of the Republic of Turkey?
+Mustafa Kemal Atatürk
+İsmet İnönü
+Celâl Bayar
+Fevzi Çakmak
+Who was the second president of the Republic of Turkey?
+Cemal Gürsel
+In which city was Atatürk born?
+Bitola
+In which year did Atatürk die?
+In which year did Ankara become the capital?
+In which year was the Treaty of Lausanne signed?
+On which day is the Çanakkale Naval Victory celebrated in Turkey?
+30 August
+19 May
+On which day is Victory Day celebrated in Turkey?
+On which day is Republic Day celebrated in Turkey?
+In which year did the Great Offensive of the Turkish War of Independence take place?
+In which year was the Surname Law adopted in Turkey?
+In which year did women in Turkey gain the right to vote and stand for parliament?
+Who founded the Ottoman state?
+Osman Bey
+Orhan Bey
+Ertuğrul Gazi
+Murad I
+Which sultan conquered Istanbul?
+Mehmed the Conqueror
+Selim I
+Suleiman the Magnificent
+Bayezid II
+Which sultan stayed on the Ottoman throne the longest?
+Abdul Hamid II
+Murad IV
+Who was the architect of the Süleymaniye Mosque?
+Mimar Hayreddin
+Who was the architect of the Blue Mosque, the Sultan Ahmed Mosque?
+Davut Ağa
+Who led the Seljuk army at the Battle of Manzikert?
+Alp Arslan
+Tughril Bey
+Malik-Shah
+Kilij Arslan
+Who founded the first Turkish printing house?
+İbrahim Müteferrika
+Evliya Çelebi
+Kâtip Çelebi
+Piri Reis
+Which traveler is known for the work called Seyahatname, the Book of Travels?
+Ibn Battuta
+Which seaman drew the famous world map dated 1513?
+Hayreddin Barbarossa
+Turgut Reis
+Seydi Ali Reis
+Which inventor received the patent for the telephone?
+Alexander Graham Bell
+Thomas Edison
+Samuel Morse
+In which year did the Second World War begin?
+In which year did the Second World War end?
+In which year did humans first set foot on the Moon?
+In which year did the French Revolution begin?
+In which year did Columbus reach America?
+How many planets are there in the Solar System?
+Which planet is known for its rings?
+Which planet is farthest from the Sun?
+What is the chemical formula of table salt?
+KCl
+CaCO3
+What is the chemical symbol of silver?
+Gm
+What is the chemical symbol of oxygen?
+Ok
+Ox
+Os
+Which is the first element of the periodic table?
+Helium
+Carbon
+Which metal is liquid at room temperature?
+Mercury
+Lead
+Tin
+Zinc
+Which element is diamond made of?
+Silicon
+Iron
+Calcium
+At how many degrees Celsius does water freeze?
+About how many kilometers does light travel in one second?
+By which name is the scale for the magnitude of earthquakes known?
+Richter
+Beaufort
+Celsius
+Mohs
+What is the unit of electric current?
+Ampere
+Volt
+Watt
+Ohm
+What is the unit of force?
+Newton
+Joule
+Pascal
+Which scientist won two Nobel Prizes, one of them for work on radioactivity?
+Rosalind Franklin
+Who is associated with the theory of evolution?
+Charles Darwin
+Gregor Mendel
+Which scientist developed the rabies vaccine?
+Edward Jenner
+Which organ of the body secretes insulin?
+Pancreas
+Stomach
+Which organ filters the blood and produces urine?
+Spleen
+How many teeth does an adult human have, including wisdom teeth?
+Which vitamin does sunlight help our skin make?
+Vitamin D
+Vitamin C
+Vitamin A
+Vitamin K
+How do bats mostly find their way?
+By echo
+By smell
+By color
+By heat
+To which group of animals do whales belong?
+Mammals
+Fish
+Reptiles
+Amphibians
+What is the instrument that measures temperature called?
+Thermometer
+Barometer
+Hygrometer
+Anemometer
+What is the instrument that measures air pressure called?
+Compass
+Seismograph
+On which date is the International Day of Persons with Disabilities?
+10 May
+In which country was Louis Braille born?
+What is the iPhone's screen reader called?
+VoiceOver
+TalkBack
+Jaws
+Siri
+What is the screen reader of Android phones called?
+Alexa
+How many players does a goalball team have on the court?
+Why do goalball players wear eyeshades?
+So that everyone plays on equal terms
+To protect the ball
+To avoid sweating
+So that the teams can be told apart
+How many dots make up the letter b in braille?
+How many columns are there in a braille cell?
+What is a trained dog that guides blind people called?
+Guide dog
+Sheepdog
+Hunting dog
+Watchdog
+What is it called when the events and images of a film are described aloud?
+Audio description
+Dubbing
+Subtitles
+Voice rehearsal
+Who wrote the Turkish novel Tutunamayanlar, The Disconnected?
+Oğuz Atay
+Yusuf Atılgan
+Ahmet Hamdi Tanpınar
+Who wrote The Time Regulation Institute?
+Who wrote the Turkish novel Sinekli Bakkal, The Clown and His Daughter?
+Yakup Kadri Karaosmanoğlu
+Who wrote the Turkish novel Yaban, The Stranger?
+Who wrote the Turkish novel Dokuzuncu Hariciye Koğuşu, Ward Nine?
+Sait Faik Abasıyanık
+Who was the leading poet of the Turkish Garip movement?
+Orhan Veli Kanık
+Nâzım Hikmet
+Cahit Sıtkı Tarancı
+Yahya Kemal Beyatlı
+Who wrote the Turkish poem Otuz Beş Yaş, Age Thirty-Five?
+Necip Fazıl Kısakürek
+Attilâ İlhan
+Who wrote the Masnavi?
+Rumi
+Yunus Emre
+Haji Bektash Veli
+Fuzuli
+Which Ottoman poet is famous for the long poem Layla and Majnun?
+Baki
+Nedim
+Nef'i
+Who painted The Tortoise Trainer?
+Osman Hamdi Bey
+İbrahim Çallı
+Şeker Ahmed Pasha
+Abidin Dino
+Who painted The Starry Night?
+Claude Monet
+Salvador Dalí
+Who painted Guernica?
+Joan Miró
+Henri Matisse
+Who made the statue of David?
+Donatello
+Rodin
+Who wrote Hamlet?
+Molière
+Sophocles
+Who wrote the novel War and Peace?
+Turgenev
+Who wrote The Little Prince?
+Antoine de Saint-Exupéry
+Jules Verne
+Alexandre Dumas
+Who wrote Twenty Thousand Leagues Under the Seas?
+H. G. Wells
+Daniel Defoe
+Jack London
+Who wrote the novel The Alchemist?
+Paulo Coelho
+Gabriel García Márquez
+Umberto Eco
+José Saramago
+Which composer wrote the piano piece known as the Turkish March?
+Vivaldi
+Which composer wrote The Four Seasons concertos?
+Who composed the ballet Swan Lake?
+Tchaikovsky
+Stravinsky
+Verdi
+How many strings does a standard guitar have?
+How many strings does a violin have?
+Which of these is a wind instrument?
+Ney, the reed flute
+Kanun, the zither
+Oud
+Kemenche
+Which of these is a percussion instrument?
+Goblet drum
+Zurna
+Bağlama
+Clarinet
+Which Turkish artist is known for the song Gülpembe?
+Erkin Koray
+Fikret Kızılok
+Who directed the Turkish film Selvi Boylum Al Yazmalım?
+Atıf Yılmaz
+Yılmaz Güney
+Ertem Eğilmez
+Metin Erksan
+How many minutes is the normal length of a football match?
+What color is the card for being sent off in football?
+How many points is a free throw in basketball?
+Half
+How many points is a basket from outside the arc in basketball?
+How many pins are there in bowling?
+How many players does a handball team have on the court?
+At how many points does a set end in volleyball?
+Every how many years are the Summer Olympics held?
+Every how many years is the Football World Cup held?
+Of which sport is Wimbledon a tournament?
+Tennis
+Golf
+Swimming
+What color jersey does the leader of the Tour de France wear?
+What color is the highest belt in karate?
+Brown
+In which year did Galatasaray win the UEFA Cup?
+In which event did Usain Bolt become famous?
+Sprinting
+High jump
+Marathon
+How many squares are there on a chessboard?
+How many checkers does each player have in backgammon?
+With which animal is the Turkish sport of cirit played?
+Camel
+Dog
+How many hours are there in a day?
+How many seconds are there in an hour?
+How many years are there in a century?
+How many grams are there in a kilogram?
+How many kilograms are there in a tonne?
+How many degrees is a right angle?
+How many sides does a hexagon have?
+What is the smallest prime number?
+What is 12 times 12?
+What is the square root of 81?
+What number is X in Roman numerals?
+What number is C in Roman numerals?
+Which color do yellow and blue make when mixed?
+Purple
+Orange
+Which color do red and yellow make when mixed?
+Pink
+What is the currency of England?
+Pound sterling
+Euro
+Franc
+What is the currency of Switzerland?
+Krone
+What is Turkey's internet domain extension?
+What is the emergency number in Turkey?
+Which animal carries its young in a pouch?
+Kangaroo
+Bear
+Fox
+What is the young of a sheep called?
+Lamb
+Kid
+Calf
+Foal
+What is the young of a goat called?
+Donkey foal
+What is the young of a cow called?
+What is the young of a horse called?
+What is the young of a donkey called?
+Which bird hunts at night and can turn its head very far?
+Owl
+Sparrow
+Stork
+Pigeon
+From which food is cheese made?
+Milk
+Flour
+Egg
+Rice
+From which fruit is olive oil made?
+Olive
+Sunflower
+Of which country is sushi a dish?
+Thailand
+Vietnam
+Of which country is pizza known as a dish?
+With which Turkish province is İskender kebab associated?
+With which Turkish province is mesir paste associated?
+Afyonkarahisar
+With which Turkish province is the sweet pişmaniye associated?
+Kocaeli
+With which Turkish province is meerschaum associated?
+Eskişehir
+To which Turkish province does İznik, famous for its tiles, belong?
+Yalova
+Bilecik

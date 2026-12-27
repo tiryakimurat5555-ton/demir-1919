@@ -1,0 +1,99 @@
+Sinek {0}
+Karo {0}
+Kupa {0}
+Maça {0}
+Kırmızı {0}
+Sarı {0}
+Yeşil {0}
+Mavi {0}
+Siyah {0}
+Okey {0}
+{0} oyuncusundan
+{0} oyuncusuna
+{0} oyuncusunu
+{0} oyuncusunun
+{0} oyuncusunda
+eksi {0}
+{0} kart var
+{0} taş
+kira {0}
+kira zarın {0} katı
+sahibi {0}
+{0} burada
+sen buradasın
+rota tamam
+taş ev
+dükkân
+Tepe şehirleri
+Kuzey ovası
+Sicilya
+Sardinya
+Napoli körfezi
+Çizmenin topuğu
+toplam {0} ya da {1} olur
+almak için {0} gerek
+Biriken {0}
+Zarlar {0}
+{0} can gitti
+{0} can geldi
+{0} kaldı
+{0} oldu
+yanma {0}
+zehir {0}
+zırh {0}
+diken {0}
+kaçınma {0}
+kanama {0}
+{0} bitti
+{0} geldi
+{0} gitti
+Tur başı
+sonraki tur manası {0} eksik
+{0} kart hakkın var
+Kart hakkın bitti
+Takımın {0} puan
+burada {0}
+{0}. hane
+rakibin {0} pulu
+{0} pulun
+P {0}. haneden {1}. haneye oynadı
+P {0}. haneden {1}. haneye oynadı ve pul kırdı
+P {0}. haneden {1}. haneye oynadı ve pul esir aldı
+P {0}. haneden pul topladı
+P {0}. haneden pul topladı ve pul kırdı
+P kırığını {0}. haneye soktu
+P kırığını {0}. haneye soktu ve pul kırdı
+P kırığını {0}. haneye soktu ve pul esir aldı
+P {0} oyuncusuna {1} attı
+P {0} ve {1} takımına {2} attı
+P bilemedi
+P elendi
+P çift oynadı, hedef {0}
+{0} çift oynadı, hedef sensin
+Müzik
+Eşya
+Şehir
+Meslek
+Doğa
+Hayvan
+Kelime {0}
+Konu {0}
+{0} harf
+elenen
+kurtulan
+papazla kalan
+aldığı {0} oyun
+Öne fırladın, {0}. mildesin
+P {0} dedi, yanlış
+P desteden {0} oyuncusuna {1} oynadı
+P {0} birimine {1} oynadı
+P {0} oynadı
+P {0} attı
+{0} hasar
+P bu tur {0} mil fazla gidecek
+{0} attın, toplam {1}
+Göstergeyi gösterdin, {0}
+{0} oyuncusuyla omuz omuza geldin, {1} ve {2}
+P M{0} kilidinden çıktı, {1} puan aldı
+İhaleyi {0} krediyle kazandı: {1}
+{0} tur Kara Delik koruması

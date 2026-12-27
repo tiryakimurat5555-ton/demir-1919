@@ -4,6 +4,7 @@ import { ARA, useTema } from '../arayuz/tema';
 import { Bolum, Girdi, Panel, Sayfa, Satir, SecimSatiri, Tas, Yazi } from '../arayuz/bilesen';
 import { ayarYaz, useAyar } from '../arayuz/ayarlar';
 import { cal, ortam } from '../ses/ses';
+import { DIL_LISTESI, ham, useDil } from '../dil';
 const ortamSus = {};
 import { soyle, sus } from '../ses/anlatici';
 import { cevrimici } from '../sunucu';
@@ -28,10 +29,15 @@ function Bildirimler({ profil, setProfil, istek, hataSoyle, bildir }) {
     </Bolum>
   );
 }
+// Dil adları her dilde kendi yazılışıyla durur, çevrilmez
+export function DilSatiri() {
+  return <SecimSatiri son ad="Dil" v={useDil()} secenekler={DIL_LISTESI.map(([k, ad]) => [k, ham(ad)])} sec={(dil) => { ayarYaz({ dil }); setTimeout(() => soyle('Dil değişti'), 900); }} />;
+}
 function OyunAyarlari({ istek }) {
   const a = useAyar();
   return (
     <>
+      <Bolum stil={{ marginTop: ARA.s }}><DilSatiri /></Bolum>
       <Bolum ad="Ses ve anlatım" stil={{ marginTop: ARA.s }}>
       <SecimSatiri ad="Efekt sesleri" v={a.ses} secenekler={[[0, 'Kapalı'], [0.35, 'Kısık'], [0.8, 'Normal'], [1, 'Yüksek']]} sec={(ses) => { ayarYaz({ ses }); cal('zar'); }} />
       <SecimSatiri ad="Ortam sesi" v={a.ortam} secenekler={[[0, 'Kapalı'], [0.5, 'Kısık'], [1, 'Normal']]} sec={(o) => { ayarYaz({ ortam: o }); clearTimeout(ortamSus.t); ortam('pisti'); ortamSus.t = setTimeout(() => ortam(null), 5000); }} />

@@ -1,0 +1,928 @@
+## oyunlar/emlak.js 181
+collected {1} {2} of travel money {0}
+back
+go
+trap
+deed
+came to {0}, no buying on the first lap
+You came to {0}, no buying on the first lap
+came to {0}, for sale
+You came to {0}. For sale, {1} {2}
+came to {0}, their own place
+You came to {0}, your own place
+came to {0}, paid no rent because it is mortgaged
+came to {0}, paid no rent because the owner is stranded
+paid {2} {3} rent to {1:d} at {0}
+paid {1} {2} {0}
+took the {1} {2} in the piggy bank {0}
+collected {1} {2} more {0}
+rolled {1} {2} {0} and won {3} {4}
+rolled {1} {2} {0} and won 120 {3}
+rolled {1} {2} {0} and paid 40 {3}
+collected 25 {1} {0}
+You owe {0} {1}.
+The last round is over too, the fortunes are being counted.
+{0} is up for auction.
+completed the route {0}
+build
+dismantle
+mortgage
+{0} (mortgaged)
+{1} for {0}
+Property Tour
+Buy deeds, complete your route, build lodgings, collect rent.
+Everyone starts with the same money. You roll two dice and move along a road with thirty-six stops. Each time you land on or pass the starting stop, you collect 200 travel money. The names of the stops, money, buildings and cards change with the chosen board; the names below are those of the Turkey board.
+Whoever rolls a double rolls again after finishing at their stop. Whoever rolls a third double in a row doesn't move and is stranded in the snow.
+When you land on an unowned city, transport line or business, you can pay its price and buy the deed. If you don't, it goes to auction, and you can join in too. The highest bidder gets it; if nobody bids, it stays unowned.
+When you land on someone else's place, you pay rent. There are seven routes with two or three cities each. If one person owns all the cities of a route, the rent of empty plots is doubled.
+Rent on transport lines is 30, 60, 120 or 240 depending on how many the owner has. At a business you pay 5 times the total of your dice, or 12 times if one person owns both businesses.
+On their turn, before rolling, a player with a complete route can develop its cities: camp, guest house, mansion, palace. Each step raises the rent. A route develops evenly: a city can be at most one step ahead of the others. A step you dismantle is sold back at half price.
+On a route without buildings, you can mortgage a deed and get half its price. No rent is collected from a mortgaged place and nothing can be built on that route. To lift the mortgage, you pay the money back plus ten percent.
+Before rolling, you can trade with another player: you can give and take as many deeds, money and snow chains as you like. Deeds of a route with buildings can't be traded. Whoever receives a mortgaged deed pays ten percent of the mortgage to the bank. At most three offers can be made in a turn.
+Whoever lands on the Snowstorm stop or gets such news is stranded at the Mountain pass. You get out by rolling a double, paying 75 lira or using snow chains. If you can't roll a double on the third try either, you pay 75 lira and move on. While stranded, you still collect rent and take part in auctions.
+At the Road news stop, a card is read and applied at once. You keep the Snow chains card; once used, it goes back to the deck.
+If you can't pay a debt, you first dismantle buildings or mortgage. If that isn't enough, you go bankrupt: if you owe a player, everything goes to them; if you owe the bank, your deeds go to auction.
+The last one standing wins. When the round limit is reached, whoever has the greatest fortune wins; in an unlimited game this happens after round 200. A fortune is money, the price of deeds (half if mortgaged) and the building cost of buildings.
+Board: {0}
+Money {0}. Buildings {1}. You are stranded at {2}, {3} gets you out. Special stop {4}: {5}. Rents are slightly higher.
+Money {0}. Buildings {1}. You are stranded at {2}, {3} gets you out. Special stop {4}: {5}.
+Money {0}. Buildings {1}. You are stranded at {2}, {3} gets you out. Rents are slightly higher.
+Money {0}. Buildings {1}. You are stranded at {2}, {3} gets you out.
+Ready deeds
+At the start, everyone is dealt two or three random deeds for free. Routes are completed sooner.
+Piggy bank
+Money paid to the bank at tolls, in news and for rescue collects in the piggy bank. Whoever stops at the rest stop (the Tea garden in Turkey) takes it all.
+Sightseeing first lap
+A player who hasn't passed the start once can't buy deeds.
+No auction
+A place that isn't bought stays unsold.
+Round limit
+Starting money
+Ready deeds
+2 per person
+3 per person
+Auction
+On
+Rest stop
+break
+Just a break
+Landing on the start
+Rent while stranded
+Collected
+Not collected
+first
+First lap
+Buying allowed
+Sightseeing, no buying
+Everyone has {0} {1}. {2} [starts|start].
+Your ready deeds: {0}.
+{0}
+This trade can't be made.
+offered {0:a} a trade: {1}
+You offered {0:a} a trade: {1}
+rolled {0} {1}, a double
+bought the deed of {0} for {1} {2}
+didn't buy it
+bid {0} {1}
+withdrew from the auction
+{0} wasn't sold.
+gave up the trade
+started preparing a counter-offer
+declined the trade
+accepted the trade
+went bankrupt, the deeds went to {0:a}
+went bankrupt, the remaining money went to {0:a}
+You went bankrupt, your deeds went to {0}
+You went bankrupt, your remaining money went to {0}
+went bankrupt
+built a {1} at {0}
+dismantled the {1} at {0} and got {2} {3}
+mortgaged the deed of {0} and got {1} {2}
+lifted the mortgage on {0}
+transport
+business
+for sale {0}
+mortgaged
+{0}, you have {1} {2}. You are stranded, {3} tries left
+{0}, you have {1} {2}
+{0}, {1} {2}, you are stranded
+You are bankrupt, you are watching the game
+{0} for sale, {1} {2}. {3}. You have {4} {5}
+{0} up for auction, price {1}. You bid {2} {3}. {4}. You have {5} {6}
+{0} up for auction, price {1}. You bid {2} {3}. {4}. You have {5} {6}
+{0} up for auction, price {1}. {2} bid {3} {4}. {5}. You have {6} {7}
+{0} up for auction, price {1}. {2} bid {3} {4}. {5}. You have {6} {7}
+{0} up for auction, price {1}. No bids yet. {2}. You have {3} {4}
+{0} offers a trade. You get: {1}. You give: {2}
+{0} is thinking about the trade offer
+You give: {0}. You get: {1}
+You give: {0}. You get: nothing
+You give: nothing. You get: {0}
+You give: nothing. You get: nothing
+{0} is preparing a trade
+You owe {0} {1}. You have nothing left to sell
+You owe {0} {1}. Dismantle a building or mortgage
+{0} is trying to pay a debt
+Don't buy
+Put it up for auction
+Buy, {0} {1}
+Withdraw
+Bid {0} {1}
+Counter-offer
+Decline
+Accept
+Go bankrupt
+Give up the trade
+Add money
+How much will you add to the offer?
+Ask for {0} {1} less
+Ask for money
+How much will you ask for?
+Give {0} {1} less
+Ask for {0} {1}
+Make the offer
+Use {0}
+Trade
+Trade with whom?
+{0}, {1} deeds
+Roll the dice
+{0}: build, {1} {2}
+Dismantle the {0}, get {1} {2}
+Mortgage, get {0} {1}
+Lift the mortgage, {0} {1}
+From you
+You have no deeds to give
+From {0:d}
+There are no deeds you can get
+Your deeds, {0}
+You have no deeds yet
+All stops
+for sale {0} {1}. {2}
+200 {0} travel money
+break, where stranded players wait
+{0} {1} in the piggy bank
+strands you
+you pay {0} {1}
+a card is read
+yours
+{0} {1}, {2}, {3} deeds, stranded, has {4}
+{0} {1}, {2}, {3} deeds, stranded
+{0} {1}, {2}, {3} deeds, has {4}
+{0} {1}, {2}, {3} deeds
+Round {0} of {1}.
+Round {0}.
+{0}, rent {1}, you have {3} of the other {2} places
+{0}, rent {1}
+Transport line, you have {1} of the other {0} places
+Transport line
+Business, you have {1} of the other {0} places
+Business
+Rent 30 {0}, doubled by each new line
+Rent 5 times the dice, 12 times with both businesses
+{0}, rent {1}. {2}. Each step {3} {4}
+## oyunlar/kaos.js 165
+lost {0} health, {1} left
+gained {0} health, now {1}
+the armor is over
+poison
+burn
+bleed
+dodge
+thorns
+stunned
+silenced
+{0} {1} health
+{0} hits {1} harder
+{0} arrived, {1} health
+{0}You: {1}.
+ran out of cards and lost {0} health
+Your deck is empty, you lost {0} health
+Your hand is full, {0} was burned.
+{0} arrived.
+dodged the attack
+You dodged the attack
+couldn't heal, the effect was wasted
+Your healing was wasted
+set off a trap: {0}
+Your trap went off: {0}
+stunned
+unit
+wasn't stunned, having just recovered
+You weren't stunned, you had just recovered
+There are no units left in your deck.
+{0} fell from your hand.
+{0} was shuffled into your deck.
+broke a trap of {0:d}: {1}
+crushing
+glacial
+Skeleton
+Zombie
+wolf
+Wolf Cub
+Small Robot
+Raised Zombie
+acid
+Healing Sapling
+{0} is 1 mana cheaper.
+dimension
+set a secret trap
+You set the trap {0}
+used the hero power
+survived with {0} health
+was beaten
+Both fell at once, this hand is a draw. It will be played again.
+{0} won this hand. Hands: {1} {2}, {3} {4}.
+You won this hand. Hands: you {0}, opponent {1}.
+Start of turn.
+ended their turn
+{0} {1}, {2} {3}. The duel begins.
+Your hand: {0}. Since you go second, you have a Balance Stone that gives 1 mana once.
+Your hand: {0}.
+{0} health, {1}, hits {2} harder, silenced
+{0} health, {1}, hits {2} harder
+{0} health, {1}, silenced
+{0} health, {1}
+{0}, {1} family
+Your family is strong against your opponent's
+Your family is weak against your opponent's
+The families are evenly matched
+Chaos Duel
+Choose one of twenty characters and duel with their twenty-card deck. Whoever brings the opponent's health to zero wins.
+Each of the two players chooses a character. Every character has 20 cards of their own and a hero power. You don't know your opponent's character until both have chosen.
+Everyone starts with 30 health. The first player gets 3 cards, the second 4; the second also has a Balance Stone that gives 1 mana once.
+Your mana grows by one each turn, up to 8. At the start of your turn your units act, the poison and burn on you take effect and you draw a card. Then you play cards as long as you have mana, and use your hero power once for 2 mana.
+Damage comes off armor first. True damage and poison ignore armor. Armor is at most 25.
+Poison and burn take health equal to their stacks at the start of each turn, then drop by one. Burn eats armor first. Whoever is bleeding loses that much health with every card they play that turn.
+Whoever is stunned can't use the hero power that turn and their first card costs 2 more mana; after that they can't be stunned for a turn. The units and combos of a silenced player don't work for a turn.
+Dodge cancels one incoming hit and stacks up to two. Thorns deal that much damage to whoever hits you, at most 6.
+You can have at most two units and two secret traps on the table. If the opponent has a unit, you choose who your attack hits. A trap only goes off on the opponent's turn.
+You can hold at most 7 cards, any more are burned. When your deck runs out, you lose more health with each draw: 1, 2, 3.
+The families form a circle: Fast troubles Combo, Combo troubles Healer, Healer troubles Poisonous, Poisonous troubles Armored, Armored troubles Fast.
+If both of you run out of health at the same time, the hand is a draw.
+{0} family
+{0}, {1}. Power: {2}
+Pick and ban
+The two players take turns picking three characters each, then ban one of the opponent's. Whoever wins two hands with those left wins the match.
+Match
+Single duel
+two
+Win two hands
+Pick and ban, win two hands
+health
+Starting health
+25, short
+mana
+Mana cap
+Character selection. {0} [starts|start].
+picked {0}
+banned the character {0}
+chose a character
+You are {0}
+put a card at the bottom of the deck
+discarded a card
+{0} is at the bottom of the deck
+You discarded {0}
+used the Balance Stone and gained one mana
+You used the Balance Stone and gained one mana
+, {0} hands
+Pick a character
+Ban one of your opponent's characters
+Choose your character
+{0} is choosing
+{0}. Power: {1}
+Characters
+Your characters
+Your opponent's characters
+has chosen{0}
+is choosing{0}
+Hand {0}
+Character selection
+{0} armor
+{0} dodge
+{0} thorns
+{0} poison
+{0} burn
+{0} bleed
+silenced
+{0} less mana next turn
+marked
+can't heal
+next healing wasted
+{0} health
+{0} mana
+{0}. Opponent {1}
+Choose the card to put at the bottom of the deck
+Choose the card to discard
+{0}, {1}, {2} armor
+Balance Stone, 1 mana
+End turn
+Duel
+Your hand, {0} cards
+No cards in your hand
+Not playable, {0}, {1} mana, {2} of them
+Not playable, {0}, {1} mana
+{0}, {1} mana, {2} of them
+{0}, {1} mana
+Hero power
+Not playable, Hero power, 2 mana
+Hero power, 2 mana
+Opponent's units
+Your units
+Your traps
+You, {0}
+{0} family. Power: {1}
+{0} cards, {1} in the deck
+Units: {0}
+No units
+Traps: {0}
+No traps
+{0} secret traps
+Opponent's status
+My status
+Last three events
+Families and powers
+You {0}, your power: {1}. Your opponent {2}, power: {3}. {4}.
+{0}, {1}, {2} armor, {3} cards{4}
+{0}, {1}, {2} cards{3}
+Hand {0}, turn {1}. {2} cards in your deck.
+Turn {0}. {1} cards in your deck.
+## oyunlar/kaosveri.js 579
+Defense
+Tactic
+Unit
+Trap
+Control
+Against armor
+Against speed
+Against poison
+Against healing
+Against combos
+Presses early with cheap attacks
+Armored
+Holds out with armor and thorns, wears the opponent down
+Poisonous
+Ignores armor with poison and true damage
+Healer
+Removes ill effects, restores health
+Combo
+Slows the game down, strikes hard in a single turn
+Shadow Assassin
+Warrior
+Flame Elemental
+Element
+Wolf Warrior
+Storm Elemental
+Iron Knight
+Thorned Warrior
+Ice Elemental
+Titan
+Robot
+Venom Bionic
+Bionic
+Necromancer
+Necrotic
+Acid Robot
+Cyber Parasite
+Priest of Light
+Mage
+Earth Elemental
+Bio-Alchemist
+Chrono-Mech
+Rune Mage
+Illusionist
+Star Oracle
+Dimension AI
+if you already played a card this turn
+if this is your second card this turn or later
+if this is your third card this turn or later
+if the opponent has 15 health or less
+if the opponent has 20 health or more
+if the opponent has armor
+if the opponent has no armor
+if the opponent is burning
+if the opponent is bleeding
+if the opponent is stunned
+if you have a unit on the table
+if you have two units on the table
+if you have thorns
+if you destroy a unit
+if you removed an ill effect this turn or last turn
+if you have at most 5 cards in hand
+{1} damage {0} times
+{0} true damage
+{0} damage to enemy units
+{0} true damage to enemy units
+restore {0} health
+draw {0} cards
+{0} mana this turn
+{0} poison to the opponent
+{0} burn to the opponent
+{0} bleed to the opponent
+stun the opponent
+silence the opponent
+the opponent has {0} less mana next turn
+{0} thorns until your next turn
+{0} thorns for two turns
+reduce the opponent's armor by {0}
+remove all of the opponent's armor
+halve the opponent's armor
+pay {0} of your own health
+add a card to your combo
+your attacks hit {0} harder this turn
+your Attack cards hit {0} harder this turn
+the first damage the opponent takes is {0} higher
+{0} burn to the opponent if your armor breaks
+if the opponent heals next turn, they take half as much burn
+if the opponent heals next turn, they take that much true damage
+the opponent can't heal next turn
+the opponent's next healing is wasted
+the opponent's healing is halved for {0} turns
+half of the opponent's next healing is yours
+the opponent's ongoing healing is removed, their next healing is wasted
+your units' next hit is {0} stronger
+{0} health to your units
+your units always hit {0} harder
+draw a unit from the deck
+draw a unit from the deck, it costs 1 less mana
+the opponent's first spell next turn costs {0} more mana
+the opponent's first card next turn costs {0} more mana
+discard a card from your hand
+put one of your cards at the bottom of the deck
+return an enemy unit to the opponent's hand
+silence an enemy unit
+destroy an enemy unit with {0} health or less
+destroy an enemy unit
+remove the opponent's dodge
+your poison drops by {0}
+your burn drops by {0}
+your bleed drops by {0}
+your poison and burn are halved
+remove your poison
+remove your burn
+remove your bleed
+remove your poison, burn and bleed
+remove your mana loss
+reduce one of your ill effects
+the opponent's attacks hit {0} weaker next turn
+make the opponent drop a card from their hand
+a card from the opponent's hand returns to their deck
+whoever hits you until your next turn takes {0} poison
+break one of the opponent's traps
+raise your last two fallen units
+raise your last fallen unit
+sacrifice one of your units
+restore {0} health at the start of your next turn
+a copy of the card {0} is shuffled into your deck
+your next Attack card this turn works twice
+your next card this turn works twice
+{0} damage to that unit
+halve its effect
+cancel the card
+2 damage for each card you played this turn, at least 4, at most 10
+damage equal to the opponent's burn plus 3
+2 damage, 3 more for each of your units
+damage equal to half your armor plus 2
+damage equal to your armor, at most 10
+your armor grows by half, at most 8
+armor equal to your thorns, at least 2
+damage equal to half the last damage you took, at most 6
+damage equal to your armor, at most 9
+4 armor for each of your units
+true damage equal to the opponent's poison plus 2
+remove all of the opponent's armor, 1 true damage for every 3 removed
+fill your empty unit places with Skeletons of 2 health, each deals 2 damage at the start of your turn
+1 true damage for each of your fallen units, at least 2, at most 6
+summon a Skeleton with 2 health
+if there is room, summon a Zombie with 3 health
+loses health equal to half the armor gained
+true damage equal to the opponent's poison and burn combined, at most 10
+damage equal to the last health you restored, at least 5, at most 10
+remove your poison, restore health equal to it plus 3
+remove your poison, damage equal to it plus 2
+2 damage for each card in your hand, at least 6, at most 14
+the attack turns on the attacker's own unit; with no unit they take 3 damage
+copy a card from the opponent's hand
+summon a Wolf Cub with 2 health, 2 damage at the start of your turn. If there is no room, your units always hit 1 harder
+summon a Small Robot with 4 health, 1 damage and 1 armor at the start of your turn. If there is no room, 3 armor
+summon a Skeleton with 2 health, 1 true damage at the start of your turn. If you have a fallen unit, a Zombie with 3 health and 2 true damage. If there is no room, 2 true damage and restore 1 health
+reduce the opponent's armor by 3, or 2 true damage if they have none
+restore 2 health, summon a Healing Sapling with 3 health, 1 health at the start of your turn. If there is no room, restore 3 health
+restore health equal to half the last damage you took, at least 2, at most 4
+draw 1 card, a spell in your hand costs 1 less mana
+draw 1 card, 2 damage if it costs 4 mana or more
+a card from any character arrives, free if it costs 3 mana or less
+When the opponent plays an Attack card
+When the opponent plays a unit
+When the opponent plays a unit or trap
+When the opponent uses the hero power
+When the opponent plays a healing card, instead of healing
+When the opponent gains armor
+When a unit dies
+When the opponent plays a second card in one turn
+When your health drops below 15
+When the opponent hits you
+When the opponent hits for 4 or more
+When the opponent hits for 5 or more in one blow
+When the opponent plays a card costing 3 mana or more
+When the opponent plays a card costing 4 mana or more
+start of turn
+whenever you play a card
+whenever the opponent plays a card
+whenever you play a spell
+in a turn when you play your second card
+when it dies
+unit with {0} health, {1}
+Quick Slash
+Twin Daggers
+Shadow Step
+Weak Spot
+Bloody Cut
+Backstab
+Rain of Blades
+Shadow Clone
+Veil of Mist
+Combo Spark
+Spell Cutter
+Adrenaline
+Poisoned Tip
+Serial Attack
+Shield Piercer
+Nimble Escape
+Target Mark
+Assassin's Mark
+Deadly Blow
+Last Shadow
+Spark
+Wave of Flame
+Ember Blast
+Spirit of Fire
+Burning Rage
+Ash Barrier
+Circle of Hell
+Healing Burner
+Flame Trap
+Quick Flame
+Magma Spear
+Char
+Firestorm
+Rising Heat
+Lava Totem
+Shower of Sparks
+Rise from the Ashes
+Pour Fuel
+Explosive Core
+Supernova
+Wolf Bite
+Alpha Wolf
+Pack Attack
+Wild Howl
+Fur Armor
+Hunter's Snare
+Double Claw
+Fast Tracking
+Shredding Lunge
+Wild Boar
+Scent of Magic
+Scent of Blood
+Gnaw Armor
+Pack Support
+Wild Ambush
+Doomsday Wolf
+Tit for Tat
+Fast Pursuit
+Wrath of the Pack
+Last Hunt
+Wind Arrow
+Rapid Fire
+Lightning Arrow
+Wind Shield
+Falcon Scout
+Piercing Arrow
+Volley
+Storm Trap
+Quick Quiver
+Shock Arrow
+Double Arrow
+Electric Totem
+Poisoned Arrow
+Retreat
+Sharpshot
+Call the Storm
+Hurricane
+Target Lock
+Thunder
+Last Arrow
+Shield Bash
+Tower Guard
+Thorned Armor
+Heavy Hammer
+Speed Breaker
+Castle Gate
+Armor Repair
+Crushing Shield
+Stone Golem
+Defensive Stance
+Poison Filter
+Double Armoring
+Iron Chain
+Sturdy Body
+Heavy Blow
+Unbreakable Castle
+Last Defense
+Thorn Shell
+Throw Thorn
+Iron Bush
+Recoil
+Armored Charge
+Bleeding Thorn
+Quick Breaker
+Take Root
+Steel Rose
+Heavy Spear
+Wall of Thorns
+Toxin Cleansing
+Armored Beast
+Counterblow
+Crushing Armor
+Renew Shield
+Rain of Thorns
+Spell Shield
+Knight's Oath
+Thorned Doom
+Ice Armor
+Freezing Touch
+Glacier Fortress
+Cold Chain
+Ice Spear
+Frost Trap
+Ice Shield
+Frost Burst
+Deep Freezer
+Blizzard
+Cold Healing
+Ice Totem
+Freeze Poison
+Crystal Shard
+Winter's Decree
+Wall of Ice
+Cracking Cold
+Frozen Heart
+Glacier Collision
+Eternal Winter
+Steel Plate
+Laser Welding
+Defense Turret
+Magnetic Shield
+Hydraulic Fist
+Electroshock
+Automatic Repair
+Metal Storm
+Overcharge
+Short Circuit
+Heavy Cannon
+Armored Drone
+Poison Drain
+Rivet Shot
+Giant Shield
+Spark Ball
+Steel Crusher
+Spare Part
+Fortress Protocol
+Doomsday Machine
+Drop of Poison
+Acid Bottle
+Poison Blast
+Plague Rat
+Poison Mist
+Toxic Shield
+Chemical Trap
+Blood Poison
+Rotting Heal
+Double Dose
+Snake Bite
+Acid Rain
+Poison Totem
+Panic Potion
+Corrosion
+Lethal Potion
+Slowing Poison
+Alchemist's Bag
+Plague Outbreak
+Final Toxin
+Summon Skeleton
+Plague Zombie
+Skeleton Horde
+Raise from the Grave
+Corpse Explosion
+Bone Armor
+Soul Harvest
+Bone Golem
+Armor Decay
+Call of Death
+Blood Sacrifice
+Cursed Soul
+Healing Curse
+Grave Robbing
+Bone Spear
+Undead Army
+Silencing Scream
+Touch of Death
+Dark Resurrection
+Spray Acid
+Rust Bomb
+Chemical Sprayer
+Melting Trap
+Flammable Gas
+Melt Armor
+Protective Glass
+Spell Solvent
+Acid Pool
+Toxic Smoke
+Scrap Acid
+Acid Drone
+Neutralizer
+Healing Sabotage
+Pressure Tank
+Prepare Mixture
+Double Reaction
+Heavy Acid
+Repair Shield
+Acid Flood
+Blood Needle
+Shadow Poison
+Dark Totem
+Blood Trap
+Armor Piercer
+Cloak of Night
+Slowing Curse
+Steal Soul
+Poison the Healing
+Dark Blast
+Shadow Bat
+Blood Ritual
+Double Bleed
+Dark Shield
+Plague Wave
+Power Drainer
+Hidden Dagger
+Spell of Ruin
+Eternal Night
+Black Hole Spell
+Touch of Light
+Purification
+Holy Ray
+Healing Angel
+Shield of Light
+Protection Trap
+Great Healing
+Reflect Spell
+Sunstroke
+Pure Heart
+Totem of Light
+Shatter Armor
+Divine Punishment
+Rebirth
+Wave of Peace
+Holy Chain
+Bright Burst
+Spiritual Balance
+Sun Shield
+Doom of Light
+Healing Herb
+Power of Nature
+Ancient Tree
+Root Trap
+Regeneration
+Ivy Whip
+Forest Spirit
+Poison Absorber
+Leaf Shield
+Storm Silencer
+Wildflower
+Nature's Revenge
+Spring of Life
+Slowing Root
+Sun Shower
+Stone Skin
+Wrath of the Forest
+Living Seed
+Miracle of Nature
+Tree of Life
+Antidote
+Health Potion
+Potion Bench
+Bottle Burst
+Golden Potion
+Potion Trap
+Acid Neutralizer
+Energy Potion
+Spellbreaking Potion
+Healing Bomb
+Spare Bottle
+Armor Potion
+Great Antidote
+Crystal Potion
+Flame Potion
+Full Renewal
+Shieldbreaking Potion
+Quick Mixture
+Healing Storm
+Potion of Immortality
+Time Spiral
+Undo Condition
+Hourglass
+Time Strike
+Delayed Shield
+Chrono Healing
+Time Collapse
+Slow Spell
+See the Future
+Time Bubble
+Reflection Field
+Time Totem
+Armor Unraveling
+Endless Loop
+Quick Rewind
+Time Explosion
+Aging
+Perfect Timing
+Time Lock
+End of Time
+Rune Spark
+Mana Crystal
+Rune Blast
+Library of Magic
+Rune Barrier
+Counterspell
+Healing Lock
+Rune Chain
+Freeze Time
+Cosmic Ray
+Energy Barrier
+Rune Totem
+Armor-breaking Rune
+Slowing Rune
+Spell Duplication
+Starfall
+Flow of Knowledge
+Silencing Rune
+Rune Renewal
+Final Rune
+Mirror Image
+Mind Shock
+Illusion Clone
+Delusion Trap
+Big Bang
+Steal Healing
+Mind Chain
+Illusion Shield
+Copy Card
+Nightmare
+Mirage Totem
+Shadow Push
+Armor Illusion
+Slowing Fog
+Mindstorm
+False Power
+Crack in Reality
+Mental Balance
+Double Illusion
+Final Illusion
+Star Spark
+Line of Fate
+Star Totem
+Cosmic Shield
+Trap of Fate
+Healing Quencher
+Moonlight
+Meteor Shower
+Star Alignment
+Twin of Light
+Armor-piercing Ray
+Slowing Gravity
+Supernova Waves
+Star Energy
+Cosmic Storm
+Spiritual Shield
+Galactic Decree
+End of the Universe
+Dimension Slice
+Parallel Mana
+Dimension Rift
+Portal Gate
+Dimension Shield
+Passage Trap
+Lock Healing
+Reality Warp
+Dimension Bomb
+Time Slip
+Echo Totem
+Armor Remover
+Slowing Portal
+Energy Leak
+Double Dimension
+Rift of Doom
+Zero Point
+Dimension Exile
+Wall of Shields
+Multiverse Explosion

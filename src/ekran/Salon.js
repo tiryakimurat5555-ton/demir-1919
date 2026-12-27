@@ -13,6 +13,7 @@ import { cal } from '../ses/ses';
 import { mikrofonVar } from '../arayuz/telefon';
 import { SesKaydi, dinle, dinlemeyiKes } from './SesliMesaj';
 import { soyle } from '../ses/anlatici';
+import { ham } from '../dil';
 
 const saat = (an) => { const d = new Date(an), i = (x) => String(x).padStart(2, '0'); return `${i(d.getHours())}.${i(d.getMinutes())}`; };
 
@@ -38,13 +39,13 @@ function GenelSohbet(p) {
   useEffect(() => {
     if (!cevrimici) return;
     yukle();
-    return sunucu().dinle((tur, v) => { if (tur === 'surdu') yukle(); if (tur !== 'salon') return; setL((q) => [...(q || []), v].slice(-100)); if (!v.ben) { cal('mesaj'); soyle(`${v.ad}: ${v.m}`); } });
+    return sunucu().dinle((tur, v) => { if (tur === 'surdu') yukle(); if (tur !== 'salon') return; setL((q) => [...(q || []), v].slice(-100)); if (!v.ben) { cal('mesaj'); soyle(`${v.ad}: ${ham(v.m)}`); } });
   }, []);
   if (!cevrimici) return <Bos ikon="sohbet" metin="Uygulama internet sunucusuna bağlanınca bütün oyuncularla burada yazışabileceksin." />;
   return (
     <>
       <Bolum ad="Yazılanlar, yeniden eskiye">
-        {[...(l || [])].reverse().map((x) => <Satir key={x.no} e={`${x.ben ? 'Sen' : x.ad}: ${x.m}`} deger={saat(x.an)} bas={x.ben ? undefined : () => p.git('oyuncu', { ad: x.ad })} eylemler={x.ben ? null : kisiEylemleri(x, { ...p, bitti: yukle })} />)}
+        {[...(l || [])].reverse().map((x) => <Satir key={x.no} e={`${x.ben ? 'Sen' : x.ad}: ${ham(x.m)}`} deger={saat(x.an)} bas={x.ben ? undefined : () => p.git('oyuncu', { ad: x.ad })} eylemler={x.ben ? null : kisiEylemleri(x, { ...p, bitti: yukle })} />)}
         {l && !l.length ? <Bos ikon="sohbet" metin="Henüz kimse bir şey yazmadı." /> : null}
       </Bolum>
     </>
@@ -57,7 +58,7 @@ function OzelMesajlar({ git, istek, tik, hataSoyle, bildir }) {
   const sil = async (x) => { const y = await istek('mesajSil', { ad: x.ad }); if (!y.tamam) return hataSoyle(y.hata); bildir('Yazışma silindi'); yukle(); };
   return (
     <>
-      {(l || []).map((x, i) => <Satir key={x.ad} simge={<KisiSimge n={x.simge} />} e={x.yeni ? `${x.yeni} yeni, ${x.ad}` : x.ad} deger={`${x.benden ? 'Sen: ' : ''}${x.son}`} son={i === l.length - 1} bas={() => git('yazisma', { ad: x.ad })} eylemler={[{ e: 'Profilini gör', bas: () => git('oyuncu', { ad: x.ad }) }, { e: 'Yazışmayı sil', bas: () => sil(x) }]} />)}
+      {(l || []).map((x, i) => <Satir key={x.ad} simge={<KisiSimge n={x.simge} />} e={x.yeni ? `${x.yeni} yeni, ${x.ad}` : x.ad} deger={`${x.benden ? 'Sen: ' : ''}${/^Sesli mesaj/.test(x.son) ? x.son : ham(x.son)}`} son={i === l.length - 1} bas={() => git('yazisma', { ad: x.ad })} eylemler={[{ e: 'Profilini gör', bas: () => git('oyuncu', { ad: x.ad }) }, { e: 'Yazışmayı sil', bas: () => sil(x) }]} />)}
       {l && !l.length ? <Bos ikon="mesaj" metin="Mesajın yok. Bir oyuncuya profilinden ya da adının üstündeki rotor eylemlerinden yazabilirsin." /> : null}
     </>
   );
@@ -67,7 +68,7 @@ export function Yazisma({ geri, istek, ad, tik, hataSoyle, bildir }) {
   const { r } = useTema();
   const [l, setL] = useState([]);
   const yukle = () => istek('mesajOku', { ad }).then((y) => y.tamam && setL(y.veri));
-  useEffect(() => { yukle(); const b = sunucu().dinle((tur, v) => { if (tur === 'mesaj' && v.ad === ad) { cal('ozelmesaj'); soyle(v.m); yukle(); } }); return () => { b(); dinlemeyiKes(); }; }, []);
+  useEffect(() => { yukle(); const b = sunucu().dinle((tur, v) => { if (tur === 'mesaj' && v.ad === ad) { cal('ozelmesaj'); soyle(ham(v.m)); yukle(); } }); return () => { b(); dinlemeyiKes(); }; }, []);
   const calSes = (s) => dinle(s.ses, async () => { const y = await istek('sesAl', { ad, id: s.ses }); if (!y.tamam) hataSoyle(y.hata); return y.tamam && y.veri; }, hataSoyle);
   return (
     <Sayfa ad={ad} geri={geri} ust={<>
@@ -75,7 +76,7 @@ export function Yazisma({ geri, istek, ad, tik, hataSoyle, bildir }) {
       {cevrimici && mikrofonVar ? <SesKaydi hataSoyle={hataSoyle} bildir={bildir} gonder={async (v, sn) => { const y = await istek('sesYolla', { ad, v, sn }); if (!y.tamam) hataSoyle(y.hata); else yukle(); return y.tamam; }} /> : null}
     </>}>
       <Bolum ad="Yazışma, yeniden eskiye">
-        {[...l].reverse().map((s, i) => <Satir key={l.length - i} e={`${s.ben ? 'Sen' : ad}: ${s.m}`} deger={saat(s.an)} ses={null} bas={s.ses ? () => calSes(s) : undefined} />)}
+        {[...l].reverse().map((s, i) => <Satir key={l.length - i} e={`${s.ben ? 'Sen' : ad}: ${ham(s.m)}`} deger={saat(s.an)} ses={null} bas={s.ses ? () => calSes(s) : undefined} />)}
         {!l.length ? <Yazi renk={r.soluk}>Henüz yazışmadınız.</Yazi> : null}
       </Bolum>
       {l.length ? <Tas stil={{ marginTop: ARA.l }} tehlike e="Yazışmayı sil" bas={async () => { const y = await istek('mesajSil', { ad }); if (!y.tamam) return hataSoyle(y.hata); bildir('Yazışma silindi'); geri(); }} /> : null}

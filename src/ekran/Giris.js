@@ -5,6 +5,7 @@ import { ARA, useTema } from '../arayuz/tema';
 import { Girdi, Kaydir, Logo, odakla, Sabit, Tas, Yazi, YaziAlani } from '../arayuz/bilesen';
 import { cal } from '../ses/ses';
 import { soyle } from '../ses/anlatici';
+import { DilSatiri } from './Ayarlar';
 
 export default function Giris({ istek, girildi }) {
   const { r } = useTema();
@@ -49,6 +50,7 @@ export default function Giris({ istek, girildi }) {
           <View style={{ gap: ARA.m, marginTop: 40 }}>
             <Tas tur="ana" e="Hesap oluştur" bas={() => git('kayit')} />
             <Tas e="Giriş yap" bas={() => git('giris')} />
+            <DilSatiri />
           </View>
         </> : kip === 'unuttum' || kip === 'kod' ? <>
           <Yazi stil={{ marginTop: ARA.m }}>{kip === 'kod' ? 'Hesabında kayıtlı mail adresine altı rakamlı bir kod gönderdik. Gelmediyse gereksiz posta klasörüne de bak. Kod 15 dakika geçerli.' : 'Hesabına mail adresi eklediysen oraya bir kod göndeririz.'}</Yazi>

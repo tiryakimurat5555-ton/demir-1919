@@ -70,7 +70,7 @@ export function baglam(m) {
     // Herkese aynı metin
     yaz: (metin, ses, ozel) => olay(buyuk(metin), ses, undefined, ozel),
     // "Murat kupa 5 oynadı" / kendisine "Kupa 5 oynadın". Metin -dı ile biten fiille bitmeli; "geçti ve bitirdi" → "geçtin ve bitirdin"
-    yap: (k, metin, ses, kendine, sus) => olay(`${m.koltuklar[k].ad} ${metin}.`, ses, k, { [k]: buyuk(kendine || metin.replace('sırasını', 'sıranı').replace('filosunu', 'filonu').replace(/([dt][ıiuü])(?= ve |, )/g, '$1n') + 'n') + '.' }, sus),
+    yap: (k, metin, ses, kendine, sus) => olay(`${m.koltuklar[k].ad} ${metin}.`, ses, k, { [k]: buyuk(kendine || metin.replace('sırasını', 'sıranı').replace('filosunu', 'filonu').replace(/([dt][ıiuü])(?= ve |, |: |$)/g, '$1n')) + '.' }, sus),
     // Yalnız bir koltuğun duyacağı bilgi
     ozel: (k, metin, ses, sus) => olay(null, ses, k, { [k]: metin }, sus),
     // Bir tur bitti, yenisi kuruluyor. Yeni turun olayları (no'su bundan büyük olanlar) ve kartları ara bitene dek kimseye gitmez

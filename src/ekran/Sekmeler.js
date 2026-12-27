@@ -7,6 +7,7 @@ import { IKON } from '../arayuz/ikon';
 import { ARA, useTema } from '../arayuz/tema';
 import { GIZLI, Logo, odakla, Sayfa, Yazi, YaziAlani } from '../arayuz/bilesen';
 import { cal } from '../ses/ses';
+import { etk } from '../dil';
 import { MenuDugmesi, UygulamaMenusu } from './Menu';
 import AnaIci from './Ana';
 import { ArkadasIci, ProfilIci } from './Kisiler';
@@ -35,7 +36,7 @@ export default function Sekmeler(p) {
       </YaziAlani>
       <View style={{ flexDirection: 'row', borderTopWidth: 2, borderTopColor: r.kenar, backgroundColor: r.ortuKoyu, paddingBottom: kenar.bottom }}>
         {SEKME.map(([x, e, ikon]) => { const s = x === k, renk = s ? r.cini : r.soluk; return (
-          <Pressable key={x} accessible accessibilityRole="button" accessibilityLabel={`${s ? 'Seçili, ' : ''}${e}${sayi[x] ? `, ${sayi[x]}` : ''}`} onPress={() => sec(x)} style={{ flex: 1, alignItems: 'center', justifyContent: 'center', minHeight: 62, paddingVertical: 6, borderTopWidth: 4, borderTopColor: s ? r.cini : 'transparent' }}>
+          <Pressable key={x} accessible accessibilityRole="button" {...etk(`${s ? 'Seçili, ' : ''}${e}${sayi[x] ? `, ${sayi[x]}` : ''}`)} onPress={() => sec(x)} style={{ flex: 1, alignItems: 'center', justifyContent: 'center', minHeight: 62, paddingVertical: 6, borderTopWidth: 4, borderTopColor: s ? r.cini : 'transparent' }}>
             <View {...GIZLI} style={{ alignItems: 'center' }}>
               <View><Svg width="26" height="26" viewBox="0 0 24 24">{IKON[ikon](renk)}</Svg>{sayi[x] ? <View style={{ position: 'absolute', right: -7, top: -4, width: 13, height: 13, borderRadius: 7, backgroundColor: r.safran }} /> : null}</View>
               <Yazi boy="kucuk" agirlik={s ? 'agir' : 'kalin'} renk={renk} numberOfLines={1} adjustsFontSizeToFit stil={{ marginTop: 2, fontSize: 13, lineHeight: 17 }}>{e}</Yazi>

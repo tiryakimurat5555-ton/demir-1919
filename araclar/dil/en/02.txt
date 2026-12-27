@@ -1,0 +1,1260 @@
+## oyunlar/acgozlu.js 58
+Single
+Two of a kind
+Three of a kind
+Four of a kind
+Five of a kind
+Six of a kind
+Straight, one to six
+Three pairs
+Two triplets
+Four of a kind and a pair
+Single {0}
+Farkle
+Roll six dice, bank your points or push your luck.
+You roll six dice. The scoring dice are listed; the ones you tap are set aside. Once you set at least one aside, you can roll the remaining dice again or bank the accumulated points.
+If none of the dice you rolled score, you farkle, meaning everything accumulated in that turn is lost.
+A single 1 is one hundred points, a single 5 is fifty. Three 1s are one thousand, three of any other number are one hundred times that number. The fourth, fifth and sixth matching die double the score each time. A straight from one to six or three pairs are 1500 points.
+If you set all six dice aside, you can roll all six again.
+If an entry minimum is set in the options, you must accumulate that much to score your first points. If a minimum bank is set, you can't stop in any turn before reaching it.
+When someone reaches the target, everyone else gets one more turn, and the highest score wins.
+Fixed score table
+This is the table of the boxed Farkle game. Three 1s are three hundred points, three of any other number are one hundred times that number. Whatever the number, four of a kind are 1000, five of a kind 2000 and six of a kind 3000 points. Two triplets are 2500, four of a kind and a pair 1500 points.
+Three farkles penalty
+Whoever farkles in three turns in a row loses 1000 points; the score doesn't go below zero.
+Score table
+Each extra die doubles
+Fixed table
+Three farkles in a row
+No penalty
+Costs 1000 points
+target
+Target
+Minimum to enter the game
+None
+Minimum to bank
+{0} [starts|start].
+rolled {0} dice
+Dice {0}.
+farkled, {0} points were lost
+farkled
+You farkled, your {0} points were lost
+You farkled, your turn is over
+farkled three times in a row and lost {0} points
+Three farkles in a row, you lost {0} points
+set aside {0}, accumulated {1}
+Accumulated {0}. All six dice are yours again
+scored {0} points, total {1}
+You scored {0} points, total {1}
+The target was reached, last turn for the others.
+bidding
+Roll {0} dice
+Bank {0} points
+{0}, {1} points
+, {0} needed to bank
+Dice {0}. Accumulated {1}
+Accumulated {0} points{1}
+You have {0} points, target {1}
+{0} points
+Dice
+## oyunlar/amiral.js 62
+Aircraft carrier
+Cruiser
+Destroyer
+Submarine
+Patrol boat
+Battleship
+Battleships
+Hide your fleet, find your opponent's ships and sink them.
+You place five ships on a sea of ten rows and ten columns: aircraft carrier 5, cruiser 4, destroyer 3, submarine 3, patrol boat 2 squares. You can place the ships yourself or have them placed at random.
+You take turns firing at the opponent's sea. Rows are letters and columns are numbers: for example C 7.
+You are told about hits, misses and sunk ships. Whoever hits fires again; the firing rule can be changed in the options.
+The first to sink all of the opponent's ships wins.
+One shot per turn
+This is the rule of the boxed game: the turn passes whether you hit or not.
+Salvo
+Each turn you fire as many shots as you have ships afloat. As your ships sink, you have fewer shots.
+Paper fleet
+The ten-ship fleet played on squared paper: one of four squares, two of three, three of two and four of one. Ships may not touch, not even at the corners.
+Shots
+A hit fires again
+Salvo, one per ship
+Fleet
+Five ships
+Paper fleet, ten ships
+The fleets were placed at random.
+The fleet was placed at random.
+The ship will extend downwards.
+The ship will extend to the right.
+{0} was placed from {1} to {2}.
+placed their fleet
+The battle has begun, {0} [has|have] the first shot.
+fired at {0}, miss
+{0}, miss
+sank the {1} at {0}
+hit square {0}
+hit
+{0}, hit. {1} sunk
+{0}, hit
+{0}, {1} sunk
+{0}, {1} hit
+{0}, sea
+My fleet is ready
+Place at random
+Place differently
+Direction: down
+Direction: right
+I'll place them myself
+{0}, {1} squares, choose its place
+Your fleet is ready
+Your opponent is placing their fleet
+{0} ships placed
+is placing their ships
+Your sea
+Sunk, {0}
+Hit, {0}
+Miss, {0}
+Your opponent has {0} ships left, you have {1} shots
+Your opponent has {0} ships left
+You have {0} shots
+{0} ships, {1} shots
+Opponent's sea
+Opponent's remaining ships: {0}.
+## oyunlar/barut.js 119
+Exploding kitten
+You are out if you have no Defuse card
+Defuse
+Saves you from an exploding kitten
+Nope
+Cancels the last card played
+Attack
+Ends your turn without drawing, the next player takes two turns
+Targeted attack
+You send the attack to whoever you want
+Skip
+Ends one of your turns without drawing
+Reverse
+Ends one of your turns without drawing and reverses the direction
+Favor
+The player you choose gives you one of their cards
+Shuffle
+Shuffles the deck
+See the future
+You see the top three cards of the deck
+Draw from the bottom
+Ends your turn by drawing from the bottom of the deck
+Bead
+No effect on its own, played with matching cards
+Tabby
+Ginger
+Cotton
+Smoky
+reversed
+from the bottom
+You have {0} more turns.
+drew a card, {0} cards left in the deck
+You drew {0}, {1} cards left in the deck
+drew the exploding kitten
+played a Defuse card
+exploded and is out ¦ exploded and are out
+last one standing
+The card had no effect.
+took a card from {0:d}
+You took {0}
+{0} was taken from you.
+will take {0} turns
+You were attacked, you will take {0} turns
+The deck was shuffled.
+From the top of the deck, in order: {0}.
+give
+{0} asks you for a card as a favor.
+{0} [doesn't|don't] have {1}.
+took {1} from {0:d}
+took {0} from the discard pile
+Exploding Kittens
+Don't draw the exploding kitten; if you do, play your Defuse card. The last one standing wins.
+Everyone gets a Defuse card and seven cards. Up to two more Defuse cards and one exploding kitten fewer than the number of players are put in the deck, and it is shuffled.
+On your turn, play as many cards as you like, then end your turn by drawing a card from the deck.
+Whoever draws an exploding kitten survives if they have a Defuse card, and secretly puts the kitten back anywhere in the deck. Without the card, they are out.
+Attack: ends your turn without drawing and the next player takes two turns; if you answer an attack with an attack, the remaining turns are added and passed to the next player. Skip: ends one of your turns without drawing.
+Favor: the player you choose gives you a card of their choice. Shuffle: shuffles the deck. See the future: you see the top three cards.
+Nope: cancels a card someone else played. A Nope can be cancelled by another Nope. It doesn't work against an exploding kitten.
+Playing two of the same card steals a random card from an opponent. Playing three lets you name the card you want; if the opponent has it, you get it. Playing five different cards lets you take any card from the discard pile.
+The last one standing wins.
+Expanded deck
+Three more cards are added. Targeted attack: you choose who takes two turns. Reverse: ends one of your turns without drawing and reverses the direction. Draw from the bottom: you end your turn by drawing from the bottom of the deck.
+Short game
+A third of the deck is removed at random and nobody knows which cards. Recommended for two and three people.
+Deck
+Original deck
+full
+Full deck
+There are {0} cards in the deck, {1} of them exploding kittens.
+put the exploding kitten back in the deck
+gave a card to {0:d}
+You gave {0}
+You got {0}.
+said Nope
+cancelled the Nope with a Nope
+played five different cards and asked for {0} from the discard pile
+played {0}two {1}
+asked {1:a} for {2} with three {0}
+Draw a card
+Play five different cards
+Which card will you take from the discard pile?
+Say Nope
+Let it pass
+At the very bottom
+Somewhere random
+On top
+Position {0} from the top
+{0}, Nope was said
+pair of {0}
+three {0}
+five {0}
+{0} pair of {1}
+{0} three {1}
+{0} five {1}
+you played
+played
+, you are the target
+, target {0:a}
+Where in the deck will you put the exploding kitten?
+The exploding kitten is being put in the deck
+Choose a card for {0:a}
+Waiting for the favor card
+{0} cards in the deck, {1} exploding kittens, {2} turns to take
+{0} cards in the deck, {1} exploding kittens
+You will take {0} turns
+{0} cards
+Last played
+No card played yet
+You are out
+Your hand is empty
+{0} of them
+{0}, {1} of them
+Play
+Play on {0:a}
+Play two, take a random card from {0:d}
+Play three, ask {0:a} for a card
+Which card?
+Direction forward.
+Direction backward.
+## oyunlar/batak.js 79
+Hand {0} was dealt. Spades are trumps. {1} [makes|make] the first call.
+Hand {0} was dealt. {1} [opens|open] the bidding.
+Scores: {0}.
+called {0}, took {1} and made it
+called {0}, took {1} and went down
+You called {0}, took {1} and made it
+You called {0}, took {1} and went down
+The hand is over. {0}
+The hand is over. {0} bid {1} and took {2}; the bid was made. {3}
+The hand is over. {0} bid {1} and took {2}; the bid went down. {3}
+The hand is over. You bid {0} and took {1}; you made your bid. {2}
+The hand is over. You bid {0} and took {1}; you went down. {2}
+Batak
+Win the bidding, choose trumps, take as many tricks as you said.
+Thirteen cards are dealt to each of four players. In turn you say how many tricks you can take. Whoever can't go higher passes. If nobody bids, the bid goes to the dealer at one less than the minimum.
+The winner of the bidding chooses trumps and leads the first card.
+If you have a card of the suit led, you must play it, and beat the highest one if you can. If you have none, you play a trump. If there is already a trump on the table, you try to play a higher one. If you have no trumps either, you may play anything.
+Until a trump has been played, you can't lead trumps while you hold another suit.
+If the bidder keeps their word, they score the tricks they took; if not, they lose as many points as they bid. The others score the tricks they took. If the no-trick penalty is on, whoever takes no tricks also loses the amount of the bid.
+Partners
+Played by four people. Players sitting opposite each other are partners and their tricks are added together.
+Spades are trumps
+There is no bidding, trumps are always spades. Everyone says how many tricks they will take. Whoever makes it gets ten times the number called plus 1 point for each extra trick. Whoever fails loses ten times the number called.
+With a kitty
+Played by three people. Each gets sixteen cards and four remain as the kitty. The winner of the bidding takes the kitty, buries four cards from their hand, then chooses trumps.
+round
+Game type
+Bidding, everyone alone
+Bidding, partners
+Number of hands
+Minimum bid
+side
+Taking no tricks
+Penalty
+No penalty
+Choose four cards to bury.
+You don't have these cards.
+said {0}
+bid
+{0} [plays|play] the first card.
+passed
+won the bidding with {0}
+From the kitty came {0}.
+buried four cards
+chose {0} as trumps
+took the trick
+How many tricks will you take?
+Calls are being made, spades are trumps
+You have the bid, {0}
+{0} has the bid, {1}
+Bidding begins, at least {0}
+Choose four cards to bury
+{0} is burying cards
+Choose trumps, bid {0}
+{0} is choosing trumps, bid {1}
+On the table {0}
+You play the first card
+The table is empty
+Bury the selected cards
+Bury {0} cards
+Pass
+Say {0}
+Trumps {0}
+More
+How many tricks?
+, call {0}
+, bid {0}
+{0} tricks, call {1}
+{0} tricks, bid {1}
+{0} tricks
+{0} points, {1} tricks{2}, passed
+{0} points, {1} tricks{2}
+Table
+Spades are trumps. Hand {0} of {1}. Last trick: {2}.
+Spades are trumps. Hand {0} of {1}.
+Trumps {0}. Bid {1}, {2}. Hand {3} of {4}. Last trick: {5}.
+Trumps {0}. Bid {1}, {2}. Hand {3} of {4}.
+Hand {0} of {1}. Last trick: {2}.
+Hand {0} of {1}.
+## oyunlar/bilgi.js 35
+Question {0}, {1}. {2}
+Quiz
+Listen to the question and choose the right answer.
+Everyone answers the same question in turn. The answers stay hidden until everyone has finished.
+A right answer is 10 points. Each question you get right in a row adds 2 more points; this bonus is at most 10.
+When the questions run out, the highest score wins.
+Wrong answers cost points
+A wrong answer costs 5 points, but the score doesn't go below zero. If you don't know, you can pass; a pass costs nothing but resets your streak bonus.
+Wrong answer
+Costs nothing
+minus
+Costs 5 points
+Number of questions
+Topic
+Mixed
+Geography
+History
+Science
+Art
+Sports
+General knowledge
+Accessibility
+answered
+You passed
+{0}, you said {1}
+The right answer is {0}, {1}.
+got it right and scored {0} points
+passed
+got it wrong and lost {0} points
+You passed
+{0}, question {1} of {2}
+{0} points, {1} right, answered
+{0} points, {1} right
+Choices
+your answer
+## oyunlar/binkm.js 77
+Flat tire
+Out of gas
+Accident
+Speed limit
+Red light
+Spare tire
+Gasoline
+Repairs
+End of limit
+Green light
+Puncture-proof tire
+Extra tank
+Ace driver
+Right of way
+to the team of {0:d}
+The discarded cards were shuffled and put back in the deck.
+You drew {0}.
+{0} safeties
+four safeties at once
+coup fourré
+finishing the route
+finishing after the deck ran out
+opponent never moved
+Hand {0}. The race begins, the route is {1} miles. Six cards were dealt to each.
+The race begins, the route is {0} miles. Six cards were dealt to each.
+The cards ran out, nobody reached the finish.
+{0} {1} points: {2}. Total {3}.
+{0} {1} points: never moved. Total {2}.
+Thousand Miles
+Set off, get past the hazards and be first to the finish.
+You hold six cards. On your turn you draw a card, then play or discard one.
+To set off, you first need a green light. Then you advance with mile cards. You must reach the finish exactly; anything beyond can't be played. You can use the 200-mile card at most twice.
+You can throw hazards at your opponents: flat tire, out of gas, accident and red light stop them; the speed limit blocks cards above 50 miles.
+Every hazard has a remedy: spare tire, gasoline, repairs, green light, end of limit. After a flat tire, running out of gas or an accident, you need a green light again to drive on.
+Safety cards protect you from that hazard for good. Right of way protects you from both the red light and the speed limit and means you need no green light. A safety played while the hazard is active also removes it, and you drive on at once. If a hazard is thrown at you while you hold its safety, it is played automatically and the turn passes to you.
+Original scoring. In each hand, every mile driven is 1 point, each safety 100, four safeties at once 300, and a safety played from the hand the moment a hazard is thrown 300 points. Finishing the route earns 400. Finishing without using any 200-mile card adds 300, finishing after the deck has run out 300, and each opponent who never moved 500 points. A finished deck isn't reshuffled.
+In the original rules, two and three players drive 700 miles. In the scored game, whoever first reaches 700 miles may extend the route to 1000 miles; finishing the extended route earns 200 more points.
+With four people, players sitting opposite each other share their route, hazards and safeties.
+Single race
+Route
+With four people
+Everyone alone
+reached the finish
+extended the route to 1000 miles
+The race went on too long, whoever drove furthest wins.
+discarded {0}
+drove {0} miles, total {1}
+You drove {0} miles, total {1}
+played the {0} safety
+played the {0} card
+<rolled|played> {0} {1}
+cancelled the hazard with {0}
+You can now drive at most 50 miles at a time.
+You were stopped, the remedy is {0}.
+{0} points,
+{0}, speed limit, safeties: {1}
+{0}, speed limit
+{0}, safeties: {1}
+driving, speed limit, safeties: {0}
+driving, speed limit
+driving, safeties: {0}
+driving
+waiting for a green light, speed limit, safeties: {0}
+waiting for a green light, speed limit
+waiting for a green light, safeties: {0}
+waiting for a green light
+You reached 700 miles, will you extend the route?
+You are at mile {0}, {1}
+{0} miles, stopped
+{0} miles, {1}
+Throw at {0:a}, at mile {1}
+Discard, don't play
+Finish the route
+Discard a card
+Which card will you discard?
+There are {0} cards in the deck. Hand {1}, target {2} points.
+There are {0} cards in the deck.
+## oyunlar/blof.js 42
+Bluff
+Play cards face down, lie if you like, don't get caught.
+All the cards are dealt. The first player plays aces, the next twos, the next threes; after kings it goes back to aces.
+On your turn you play one to four cards face down and claim they are all of the current rank. If you don't have any, you play other cards and bluff.
+If you don't believe the player before you, you say “Bluff” and the cards are revealed. If it was a bluff, they take all the cards on the table; if it was true, you do.
+The first to empty their hand wins; but the last cards they played can be called a bluff too.
+The opener chooses the rank
+When the table is empty, the player whose turn it is chooses a rank and plays cards. The next players add cards of the same rank, call a bluff or pass. If everyone passes, the cards on the table leave the game and the last to play chooses a new rank. Whoever is right about a bluff opens again; if they are wrong, the player they accused does.
+Type
+The rank moves up in order
+The cards were dealt. {0} [opens|open].
+The cards were dealt. It starts with aces.
+Choose the rank first.
+Decide about the last cards played first.
+Choose the cards you will play first.
+You can play at most four cards.
+opened with {0}
+passed
+Everyone passed, the {0} cards on the table left the game.
+called a bluff
+Revealed cards: {0}.
+took the {0} cards on the table
+claimed {0} of rank {1}
+played their last card
+Call a bluff, {0}
+I believe it
+Play the selected cards as {0}
+Play {0} cards as {1}
+Pass
+Which rank will you open with?
+{0} is choosing a rank
+Rank in play {0}, {1} cards on the table
+Rank in play {0}, the table is empty
+Next rank {0}, {1} cards on the table
+Next rank {0}, the table is empty
+. You claimed {0} of rank {1}
+. claimed {0} of rank {1}
+. {0} you claimed {1} of rank {2}
+. {0} claimed {1} of rank {2}
+Rank in play {0}
+Next rank {0}
+{0} face-down cards
+## oyunlar/dama.js 34
+Checkers
+Turkish checkers: move straight, you must capture.
+Turkish checkers is played on all 64 squares with sixteen pieces each. Columns are named a to h, rows 1 to 8.
+Pieces move one square forward or sideways, never backwards or diagonally. If the square behind an adjacent opponent's piece is empty, you jump over it and capture it.
+Capturing is compulsory and you must choose the path that captures the most pieces. Successive captures are made in one move.
+A piece that reaches the last row becomes a king; it moves any distance in straight lines and can capture from afar.
+Whoever captures all the opponent's pieces or leaves them without a move wins. If no piece is captured and no man advances for forty moves, the game is a draw. It is also a draw if each side has only one king left.
+English checkers
+Pieces move diagonally on the dark squares, twelve each. A man moves and captures only forwards. Capturing is compulsory, but you don't have to choose the largest capture. A king moves one square in any direction.
+Russian checkers
+Played diagonally with twelve pieces each. A man moves forwards but also captures backwards. A king moves any distance diagonally and captures from afar. A man that touches the last row while capturing becomes a king at once and goes on capturing as a king.
+Turkish checkers
+English checkers, diagonal
+Russian checkers, diagonal
+gave up the game
+captured {1} pieces with {0}
+made a king
+You must capture {0} pieces. Last move {1} {2}
+You must capture {0} pieces. The game begins
+You must capture. Last move {0} {1}
+You must capture. The game begins
+Last move {0} {1}
+The game begins
+You must capture {0} pieces
+You must capture
+{0} men, {1} kings
+Board
+{0}, capture {1} pieces
+Man
+{0}, your king
+{0}, your man
+{0}, opponent's king
+{0}, opponent's man
+{0}, empty
+## oyunlar/doksandokuz.js 33
+Round {0}. Three cards were dealt to each, the total is zero.
+ran out of tokens and is out ¦ ran out of tokens and are out
+You lost {0} tokens, you have {1} left.
+Ninety-Nine
+Raise the total but don't go over 99.
+Everyone has 9 tokens and 3 cards. The pile starts at zero. On your turn you play a card, its value is added to the total and you draw a new card.
+Cards from 3 to 8 are worth their number. 9 doesn't change the total. Jack, queen and king add 10. 10 adds or subtracts 10, as you like. An ace adds 1 or 11.
+A 2 halves the total if it is even and above 49; otherwise it doubles it.
+A jack skips the next player, with two people you play again. A 4 reverses the direction of play, with two people it has no effect.
+If you make the total exactly 33 or 66, everyone else loses 1 token. If you go up past 33 or 66, you lose 1 token.
+Whoever makes exactly 99 wins the round and the others lose 2 tokens. Whoever goes over 99 ends the round and loses 2 tokens.
+Whoever must lose a token but has none is out. The last one standing wins.
+Classic
+Ace is 1 or 11, 4 is zero and reverses the direction, 9 is zero, 10 lowers the total by 10, a king makes the total 99, jack and queen add 10, the others are worth their number. There is no 33 and 66 rule; making 99 is allowed. Whoever goes over 99 loses 1 token and the cards are dealt again.
+With thresholds at 33, 66 and 99
+tokens
+Tokens
+played {0}, the total is {1}
+made exactly {0}, the others lost 1 token
+You made exactly {0}, the others lost 1 token
+went past {0}
+made exactly 99 and won the round
+went over 99 and ended the round
+{0} tokens
+Total {0}
+Pile, total {0}
+The pile is empty
+Total 0
+Add {0}, total {1}
+Subtract {0}, total {1}
+{0}, total becomes {1}
+Round {0}. Direction forward.
+Round {0}. Direction backward.
+## oyunlar/domino.js 45
+Hand {0}. Five tiles were dealt to each, {1} tiles in the boneyard. {2} [starts|start] and will open with {3}.
+Hand {0}. Five tiles were dealt to each, {1} tiles in the boneyard. {2} [starts|start].
+Hand {0}. Five tiles were dealt to each. {1} [starts|start] and will open with {2}.
+Hand {0}. Five tiles were dealt to each. {1} [starts|start].
+Hand {0}. Seven tiles were dealt to each, {1} tiles in the boneyard. {2} [starts|start] and will open with {3}.
+Hand {0}. Seven tiles were dealt to each, {1} tiles in the boneyard. {2} [starts|start].
+Hand {0}. Seven tiles were dealt to each. {1} [starts|start] and will open with {2}.
+Hand {0}. Seven tiles were dealt to each. {1} [starts|start].
+Dominoes
+Match the ends and be first to play all your tiles.
+Seven tiles are dealt to each player. On your turn you put a matching tile at one of the two ends of the line.
+The first hand is opened by the player with the highest double, with that double. Later hands are opened by the winner of the previous one.
+If you have no matching tile, you draw from the boneyard. The last two tiles aren't drawn. If there is nothing left to draw, your turn passes.
+The first to play all their tiles scores the total of the pips left in the opponents' hands. If nobody can play, whoever has the fewest pips scores; if that is a tie, the hand is repeated.
+The first to reach the target score wins.
+No tiles are drawn from the boneyard. A player without a matching tile loses their turn.
+Fives
+If the two open ends add up to 5, 10, 15 or 20 after you play a tile, you score that many points. Both halves of a double at an end count. At the end of the hand, the pips left with the opponents are rounded to the nearest five and scored. With four people, five tiles are dealt to each and the boneyard is drawn to the end.
+With four people, players sitting opposite each other are partners; only the pips left with the other team are scored.
+Draw
+Block, no drawing
+Fives, count the ends
+Single hand
+drew a tile from the boneyard
+You drew {0}
+couldn't find a tile to play
+The game is blocked, whoever has the fewest pips wins.
+The fewest pips were tied, nobody won this hand.
+played {0}; the ends are {1} and {2}
+You played {0}; the ends are {1} and {2}
+scored {0} points from the ends, total {1}
+You scored {0} points from the ends, total {1}
+played all their tiles
+is down to one tile ¦ are down to one tile
+Ends {0} and {1}
+The table is empty, it will be opened with {0}
+The table is empty, start with any tile
+You have no tile to play
+{0} tiles, {1} points
+Line on the table
+At the start, next to {0}
+At the end, next to {0}
+At which end?
+Draw from the boneyard, {0} tiles
+There are {0} tiles in the boneyard.
+## oyunlar/dorttas.js 29
+column {0} row {1}
+Connect 4
+Drop your discs and get four in a row.
+Played on an upright board with seven columns and six rows. You choose a column and your disc falls to the lowest empty space.
+The first to line up four discs horizontally, vertically or diagonally wins.
+If the board fills up, the game is a draw.
+Pop out
+On your turn, instead of dropping a disc, you can remove one of your own discs from the bottom row; the ones above it move down a row. Four in a row wins; if one removal makes four for both sides, whoever removed the disc wins.
+Games needed to win
+removed their disc from the bottom of column {0}
+You removed your disc from the bottom of column {0}
+played in column {0}
+got four in a row
+The game went on too long, it's a draw.
+The board is full, it's a draw.
+you
+opponent
+Last disc {0}
+The board is empty
+games won {0}, {1} discs
+Columns
+Column {0}
+Column {0}, full, from bottom to top {1}
+Column {0}, full, empty
+Column {0}, from bottom to top {1}
+Column {0}, empty
+Remove your disc from the bottom
+Remove a disc from the bottom
+From which column?
+## oyunlar/hafiza.js 27
+Memory
+Turn over the cards and remember their matches.
+There are numbered face-down cards on the table. There are two of each picture.
+On your turn you turn over two cards. If they match, the cards are yours and you play again; if not, they are turned back and the turn passes.
+Listen to the cards your opponents turn over too and remember where they are.
+When the cards run out, whoever found the most pairs wins.
+The turn passes after a pair
+Useful when playing with children: whoever finds a pair takes the cards but doesn't play again, everyone tries in turn.
+After finding a pair
+Plays again
+Gives up the turn
+Number of cards
+{0} cards were laid face down. {1} [starts|start].
+turned over card {0}, {1}
+Card {0} {1}
+found a pair and has {0} pairs ¦ found a pair and have {0} pairs
+You found the match, you have {0} pairs
+pairs
+Not a match.
+Card {0} {1}, find its match
+{0} cards face down
+{0} pairs
+Cards
+Card {0}, {1}, yours
+Card {0}, {1}, found by {2:d}
+Card {0}, {1}
+Card {0}, face down
+## oyunlar/index.js 4
+Playing cards
+Special cards
+Dice
+Board and brain
+## oyunlar/kelime.js 36
+ABCÇDEFGĞHIİJKLMNOÖPRSŞTUÜVYZ
+AEİNRLIKDMYUTSBOÜŞZGÇHVĞCÖPFJ
+Word {0}. Topic {1}, {2} letters, starts with {3}.
+Word {0}. Topic {1}, {2} letters.
+The word was {0}. {1} points.
+Word Hunt, in Turkish
+Find the letters and say the word before anyone else.
+You are given the topic and the number of letters of a hidden Turkish word. On your turn you say a letter.
+If the letter is in the word, you get 10 points for each place it appears and carry on. If not, the turn passes.
+If you think you know the word, type it. If it's right, you get 30 points plus 10 points for each letter not yet revealed. If it's wrong, you lose 20 points and your turn.
+When all the words are done, the highest score wins.
+First letter shown
+The first letter of the word is shown from the start wherever it appears. Good for a short game.
+First letter
+Shown at the start
+Number of words
+letters
+Type the word first.
+The word has {0} letters, you typed {1}.
+guessed the word and scored {0} points
+{0} is wrong, you lost 20 points
+found the letter {0}, position {1}
+{0} is there, position {1}
+said {0}, not there
+{0} is not there
+{0}, {1} letters
+Word, {0} letters
+{0} blanks
+blank
+Letters
+There, {0}
+Not there, {0}
+Say the word
+Word
+Word {0} of {1}. Letters not in the word {2}.
+Word {0} of {1}.
+## oyunlar/kizma.js 43
+Green
+in position {0} at home
+on the way at square {0}
+Ludo
+Roll a six, leave the base, complete the lap.
+You need to roll a six to bring a pawn out of the base. When all your pawns are in the base or at home, you can try three times. When you roll a six and have a pawn in the base, you must bring it out. A pawn on the starting square must move at the first chance while there are other pawns in the base.
+The track is forty squares. A pawn that completes the lap goes home; it must reach its place exactly and can't jump over the pawns already there.
+If you land on a square with an opponent's pawn, that pawn goes back to its base. You can't land on your own pawn.
+Whoever rolls a six rolls again. The first to bring all their pawns home wins.
+Leaving with a one too
+A pawn leaves the base with a six or a one. Only a six gives another roll.
+Compulsory capture
+If you can send an opponent's pawn back to its base, you can't play another pawn.
+Roll needed to leave the base
+Only a six
+Six and one
+Capturing an opponent's pawn
+Optional
+Compulsory
+Number of pawns
+had no pawn to play
+brought pawn {0} out of the base
+brought pawn {0} home
+moved pawn {0} to square {1}
+Your pawn {0} left the base
+Your pawn {0} reached home
+Your pawn {0} is on square {1}
+sent a pawn of {0:d} back to the base
+{0} pawns home
+You rolled a six, roll again
+Roll the dice, you have {0} tries
+Dice {0}
+Your opponent will roll
+Roll again
+You have {0} tries
+{0} home
+{0}, base {1}, on the way {2}, home {3}
+Your pawns
+Pawn {0}
+{0}, goes home, {1} goes back to its base
+{0}, goes home
+{0}, goes to square {1}, {2} goes back to its base
+{0}, goes to square {1}
+## oyunlar/mangala.js 36
+Mangala
+Sow your stones and gather the most in your store.
+Each player has six pits and a store. Every pit starts with four stones.
+You choose one of your pits. The first stone stays in the same pit, the others are dropped one by one into the following pits and your store; the opponent's store is skipped. If there is only one stone in the pit, it moves to the next pit.
+If the last stone lands in your store, you play again.
+If the last stone makes the number of stones in an opponent's pit even, you take all the stones in that pit.
+If the last stone lands in your own empty pit and there are stones in the pit opposite, you take both.
+The first player whose pits are empty also takes the stones left in the opponent's pits. Whoever has more stones in their store wins the hand.
+Kalah
+The most common type in the world. The first stone doesn't stay in the pit, all are sown starting from the next pit. There is no even rule. At the end of the hand, the stones left in the pits go to their owner's store.
+In Turkish tournaments, whoever wins two hands wins, and the players take turns starting. For this, set the hands needed to win to two.
+Turkish mangala
+Hands needed to win
+sowed {1} stones from pit {0}
+made the opponent's pit even and took {0} stones
+landed in an empty pit and took {0} stones with the pit opposite
+The pits of {0:d} are empty. Stores: {1} {2}, {3} {4}.
+Your pits are empty. Stores: {0} {1}, {2} {3}.
+The hand is a draw, the stones are laid out again.
+stones
+dropped the last stone in the store and plays again ¦ dropped the last stone in the store and play again
+Last stone in your store, you play again
+, you play again
+, you take {0} stones
+Your pit {0}, {1} stones{2}
+Your pit {0}, {1} stones
+Your pit {0}, empty{1}
+Your pit {0}, empty
+Pit {0}, {1} stones{2}
+Pit {0}, {1} stones
+Pit {0}, empty{1}
+Pit {0}, empty
+{0} stones in your store, {1} in your opponent's
+{0} stones in the store, hands won {1}
+{0} stones in the store
+Pits
+## oyunlar/okey.js 48
+{0}, standing in for {1}
+By sets
+By color
+By number
+Hand {0}. Indicator {1}, okey {2}. {3} [starts|start].
+Complete your sets and throw your last tile in the middle.
+There are two tiles of each number from 1 to 13 in four colors, and two false jokers. The tile one higher than the indicator is the okey, which can stand in for any tile. The false joker has the value of the tile that is the okey.
+The starter gets 15 tiles, the others 14. On your turn you take a tile from the middle or the one thrown by the player on your left, then throw a tile.
+You finish when all 14 tiles in your hand form sets. A set is at least three consecutive numbers of the same color, or the same number in three or four different colors. 12, 13, 1 is allowed; 13, 1, 2 is not. You can also finish with seven pairs.
+When you are able to finish, the Finish button appears. You can have your tiles arranged by sets, color or number.
+Everyone starts with the same points. With a normal finish the opponents lose 2 points, with a finish by throwing the okey or with pairs 4 points. When a player's points run out, the highest score wins. If the tiles in the middle run out, the hand ends without points.
+If you have the match of the indicator, you can show it before taking your first tile; the opponents lose 1 point.
+Colored okey
+When someone finishes with all tiles of the same color, the points the opponents lose are doubled: 4, or 8 if finished by throwing the okey or with pairs.
+Players sitting opposite each other are partners. When one finishes or shows the indicator, only the other team loses points.
+Starting points
+Showing the indicator
+from the table
+showed the indicator, {0}
+The opponents lost 1 point. {0}.
+drew a tile from the middle
+took {0} from the table
+finished by throwing the okey
+finished with pairs
+finished by throwing {0}
+You finished by throwing the okey
+You finished with pairs
+You finished by throwing {0}
+All tiles are the same color, the points are doubled.
+The opponents lost {0} points. {1}.
+No tiles are left in the middle, the hand is a draw.
+Your pairs, {0} pairs
+Your sets, {0} sets
+Your remaining tiles
+You have no loose tiles
+Your rack
+Show the indicator
+Draw from the middle
+Take {0} from the table
+Finish, throw {0}
+Throw a tile
+Take a tile
+{0} tiles in the middle
+Indicator {0}
+Indicator
+{0} threw: {1}
+Okey {0}. There are {1} tiles in the middle. Hand {2}. Last thrown: {3}.
+Okey {0}. There are {1} tiles in the middle. Hand {2}.
+## oyunlar/papaz.js 31
+Hand {0}. The cards were dealt and the pairs discarded.
+The cards were dealt and the pairs discarded.
+king
+Old Maid with a King
+Discard your pairs and don't be left with the king.
+A single king is left in the deck and all the cards are dealt. Pairs of the same rank in your hand are discarded automatically.
+On your turn you choose and draw one of the face-down cards of the player next to you. If it makes a pair, that pair is discarded too.
+Whoever empties their hand is safe. The one left at the end holding the king loses the game.
+Colors must match too
+To make a pair, the two cards must match in color as well as rank: two red or two black.
+Several hands
+In each hand, the player left with the king gets a penalty. When the hands are over, whoever has the fewest penalties wins.
+To make a pair
+The same rank is enough
+drew a card from {0:d} and discarded a pair
+drew a card from {0:d}
+You drew {0}, it made a pair and you discarded it
+{0} is gone.
+emptied their hand and escaped
+was left with the king
+left with the king {0} times
+always escaped
+Choose a card from {0:d}
+You have the king
+You don't have the king
+{0} cards, {1} penalties
+hand empty, {0} penalties
+hand empty
+{0}, face-down cards
+Face-down card {0}
+Your hand is empty, you escaped
+## oyunlar/pisti.js 39
+Four cards were dealt to each. {0} cards are left in the deck.
+Hand {0}. There are 4 cards on the table, {1} on top.
+took the cards left on the table
+The hand is over. {0}.
+{0} {1} points, total {2}
+Pişti
+Play a card of the same rank as the top card and take the table.
+Four cards are dealt to each player and four cards are placed on the table. Only the top one is visible.
+Players play one card in turn. If your card has the same rank as the top card, you take all the cards on the table. A jack takes any card.
+If there is only one card on the table and you take it with a card of the same rank, it's a pişti: 10 points. Taking a jack with a jack is also a pişti and is worth 20 points; this can be changed in the options. The very last card of the hand can't make a pişti.
+Aces and jacks are 1 point, the two of clubs is two and the ten of diamonds three points. Whoever collects the most cards gets 3 more points; if it's a tie, nobody does.
+When the deck runs out, the cards left on the table go to whoever took last. The first to reach the target score wins.
+With four people, players sitting opposite each other are partners and their cards and points are combined.
+Pişti with bluffing
+When there is a single card on the table, you can play a card face down and say pişti. If the next player believes you, you take the pişti without revealing the card. If they don't, the card is revealed: if it really matches, the points are doubled; if not, double points go to the one who didn't believe and the cards stay on the table.
+With bluffing
+Pişti of jack on jack
+Doesn't count
+played a card face down and said pişti
+You played {0} face down and said pişti
+believed it
+took the pişti, {0} points
+didn't believe it
+The face-down card was {0}.
+really made a pişti and scored {0} points
+caught the bluff and scored {0} points
+made a pişti with {0}
+took {1} cards with {0}
+Face-down cards: {0}.
+{0} cards on the table, {1} on top
+{0} said pişti, do you believe it?
+you said pişti, waiting for the answer
+said pişti, waiting for the answer
+{0} you said pişti, waiting for the answer
+{0} said pişti, waiting for the answer
+Do you believe it?
+{0} points, {1} cards collected
+Play face down, say pişti
+I don't believe it
+## oyunlar/renk.js 65
+Reverse
+Draw 2
+Wild card
+Wild draw 4
+Hand {0}. Seven cards were dealt to each. On the table {1}.
+Uno
+Match the color or the number and be first to empty your hand.
+Seven cards are dealt to each player. On your turn you play a card of the same color or the same number as the one on the table.
+If you have no card to play, you draw one. If the card you drew matches, you can play it at once or pass.
+A skip card skips the next player. A reverse card changes the direction of play; with two people it's your turn again. A draw 2 makes the next player draw two cards and lose their turn.
+A wild card can be played on any card and you choose the new color. A wild draw 4 also makes the next player draw four cards.
+A wild draw 4 may only be played if you have no card of the color on the table. The next player can challenge it if they think the rule was broken. If they are right, the one who played it draws the four cards; if they are wrong, the challenger draws six cards and loses their turn.
+The first to empty their hand scores the cards left in the opponents' hands: numbers their own value, action cards 20, wild cards 50.
+Stacking
+Not in the official rules, but often played at home. Whoever is hit by a draw 2 can add a draw card from their hand and pass the bigger penalty on.
+Seven and zero
+Whoever plays a seven swaps hands with a player of their choice. When a zero is played, everyone gives their hand to their neighbor in the direction of play.
+Draw until you can play
+A player with no card to play draws until a matching card comes and plays it.
+Off, official rule
+Only with the same card
+A draw 4 on a draw 2 is allowed too
+challenge
+Challenging a wild draw 4
+On, official rule
+Seven and zero rule
+Drawing cards
+one
+One card
+Until you can play
+challenged the wild draw 4 of {0:d}
+{0} [has|have] {1}.
+broke the rule and drew {0} cards
+was wrong and drew {0} cards
+The challenge was right, you drew {0} cards: {1}
+Your challenge was wrong, you drew {0} cards: {1}
+drew {0} penalty cards
+You drew {0} penalty cards: {1}
+drew {0} cards
+drew a card
+No cards left to draw
+played {0} and chose {1}
+You played {0}, the color is {1}
+emptied their hand and scored {0} points
+said Uno, one card left
+You said Uno, you have one card left
+swapped hands with {0:d}
+You swapped hands with {0}, you have {1} cards
+You now have {0} cards.
+A zero was played, everyone gave their hand to their neighbor.
+lost their turn
+drew {0} cards and lost their turn
+Penalty: you drew {0} and lost your turn
+Challenge
+Draw the {0} penalty cards
+On the table {0}, color {1}, penalty so far {2} cards
+On the table {0}, color {1}
+On the table {0}, penalty so far {1} cards
+Penalty so far {0} cards
+{0} cards, {1} points
+{0}, {1} cards
+Which color?
+Who will you swap hands with?
+Direction of play forward. Next up: {0}.
+Direction of play backward. Next up: {0}.
+## oyunlar/satranc.js 63
+Pawn
+Knight
+Bishop
+Rook
+Queen
+King
+your pawn
+your knight
+your bishop
+your rook
+your queen
+your king
+Chess
+Checkmate the opponent's king.
+Columns are named a to h, rows 1 to 8. First you choose a piece, then the square to move it to; the squares the chosen piece can go to are also given as a list.
+A pawn moves straight and captures diagonally; on its first move it can go two squares. A knight moves in an L, a bishop diagonally, a rook straight, a queen in every direction. A king moves one square.
+There is castling, en passant, and a pawn on the last row becomes a queen, rook, bishop or knight.
+A player whose king is in check must save it; if they can't, it's checkmate and they lose.
+A player who has no move but isn't in check is stalemated and the game is a draw. It is also a draw when the same position occurs three times, when no piece is captured and no pawn moved for fifty moves, or when there aren't enough pieces for checkmate.
+Chess960
+The pieces of the back row are placed by lot, the same for both sides. The bishops are on different colors and the king is between the two rooks. To castle, choose your king and then your own rook; the king and rook go to their usual castling squares.
+Three checks
+Giving check for the third time also wins.
+King of the hill
+Bringing your king to one of the four center squares, d4, e4, d5 or e5, also wins.
+Color of the table's host
+By chance
+White
+{0} [starts|start] with the white pieces.
+Back row from column a: {0}.
+short castling
+long castling
+{0} {1} {2}, captured {3}, became {4}
+{0} {1} {2}, captured {3}
+{0} {1} {2}, became {3}
+, check
+, checkmate
+brought their king to the top of the hill
+gave check number {0}
+The same position occurred three times.
+There aren't enough pieces or progress for checkmate.
+Castle short
+Castle long
+{0}, capture the {1}
+{0}, promote
+What should the pawn become?
+Your king is in check. Last move {0} {1}
+Your king is in check. The game begins
+You gave check. Last move {0} {1}
+You gave check. The game begins
+, you are white
+, you are black
+White, gave check {0} times, captured: {1}
+White, gave check {0} times
+White, captured: {0}
+Black, gave check {0} times, captured: {1}
+Black, gave check {0} times
+Black, captured: {0}
+{0}, opponent's {1}
+Your pieces {0}. Opponent's {1}.
+Your pieces {0}. Opponent has only the king.
+You have only the king. Opponent's {0}.
+You have only the king. Opponent has only the king.
+## oyunlar/scopa.js 49
+The cards were dealt, {0} cards are left in the deck.
+Hand {0}. On the table {1}.
+{0} scopas
+most cards
+most diamonds
+sevens
+most sevens
+primiera
+seven of diamonds
+both
+king of diamonds
+napola {0}
+{0} {1} points ({2})
+{0} {1} points
+Reverse game: everyone got the points of the others.
+Total: {0}.
+Scopa
+Collect the cards on the table by value and sweep it clean.
+An Italian game played with forty cards from ace to 10; the ace counts as 1. Four cards are placed on the table and three dealt to each player. When the cards run out, more are dealt.
+If the card you play equals a card on the table, or the sum of several cards, you take them. You can't take a sum while a single matching card is there. If there is more than one way, you choose. If nothing matches, your card stays on the table.
+Taking all the cards on the table at once is a scopa, 1 point. The last card played in the hand can't make a scopa.
+Points are counted when the deck runs out: most cards 1, most diamonds 1, seven of diamonds 1 and primiera 1 point. In a tie nobody scores. The cards left on the table go to whoever took last.
+For primiera, your most valuable card of each suit counts: seven 21, six 18, ace 16, five 15, four 14, three 13, two 12, jack, queen and king 10. The highest total scores; whoever has no card of a suit can't score it.
+If three or four kings are on the table after the deal, the cards are dealt again. Whoever reaches the target wins; if the top score is tied, the game goes on.
+Escoba
+The Spanish type. The card you play and the cards you take must add up to 15.
+The ace takes everything
+Whoever plays an ace takes all the cards on the table, but it doesn't count as a scopa. If there is an ace on the table, only the aces are taken; if the table is empty, the ace stays there.
+Napola
+Whoever collects the ace, two and three of diamonds gets 3 points; as long as the run continues unbroken, each further diamond adds 1 point.
+King of diamonds
+Whoever takes the king of diamonds scores 1 more point.
+With four or six people, players sitting alternately play on the same team.
+Reverse game
+All points go to the opponents, so you try not to collect.
+Escoba, sum of 15
+Points for sevens
+Primiera
+Most sevens
+Extra points
+Napola and king of diamonds
+Partner game
+took {1} with {0}
+made a scopa
+{0} points, {1} cards collected, {2} scopas
+{0}, takes {1}
+{0}, {1} ways to take
+Take {0}
+Hand {0}. There are {1} cards in the deck. Target {2}.
+## oyunlar/tavla.js 61
+double twos
+double threes
+double fours
+double fives
+double sixes
+on the bar
+Backgammon
+Bring your checkers home and bear them off before your opponent.
+The points are numbered from your side: 24 is the furthest, 1 the nearest. Your checkers move from 24 towards 1. Points 6 to 1 are your home.
+You roll two dice, and each die moves a checker that many points. A double lets you play four times. You must play all the dice if possible.
+You can't move to a point with two or more of the opponent's checkers. If there is only one, you hit it; a hit checker re-enters from the opponent's home. While you have a checker on the bar, you can't move any other.
+When all your checkers are home, you start bearing off. The first to bear off all fifteen wins the game.
+In your home, you can't hit with a single checker and run on in the same turn; you either bring a second checker onto it or leave it exposed.
+If the opponent has borne off nothing, it's a gammon and counts two points. The winner starts the next game.
+Gülbahar
+All fifteen checkers start on point 24. Both players move in the same direction and there is no hitting: you can't enter a point with even one of the opponent's checkers. After everyone's first three rolls, whoever rolls a double plays that double and then all higher doubles up to six; where they can't play, their turn ends.
+Hapis
+All fifteen checkers start on point 24. If you land on a single checker of your opponent, you don't hit it but capture it: it can't move until you leave, and that point counts as yours. Whoever captures the last checker on the opponent's starting point wins a gammon.
+Backgammon win
+If the opponent has borne off nothing and still has a checker on the bar or in your home, it counts three points.
+Hit and run at home
+Forbidden
+Free
+On, three points
+Points to win
+{0} rolled {1}, {2} rolled {3}. {4} [starts|start].
+rolled {0} {1}, {2}
+had no move
+{0} {1} and captured a checker.
+{0} {1} and hit a checker.
+{0} and captured a checker
+{0} and hit a checker
+captured the opponent's mother checker
+won a backgammon and scored three points
+won a gammon and scored two points
+won the game
+points
+Score {0} {1}, {2} {3}.
+Next {0} {1}.
+couldn't play the remaining dice
+, with your captured checker underneath
+, with an opponent's captured checker underneath
+Point {0}, {1} checkers of yours{2}
+Point {0}, {1} opponent's checkers{2}
+Point {0}, empty
+Dice left {0}, then {1}
+Dice left {0}
+Your opponent is playing
+{0} on the bar
+{0} checkers
+pips {0}
+{0} points, {1} checkers borne off, pips left {2}, {3} on the bar
+{0} points, {1} checkers borne off, pips left {2}
+{0} checkers borne off, pips left {1}, {2} on the bar
+{0} checkers borne off, pips left {1}
+Bear off, with {0}
+To point {0}, with {1}, captures
+To point {0}, with {1}, hits
+To point {0}, with {1}
+To point {0}, with {1}, makes a point
+To point {0}, with {1}, stays exposed
+## oyunlar/tkm.js 41
+Paper
+Scissors
+Lizard
+Spock
+Well
+paper
+breaks scissors
+crushes lizard
+wraps rock
+disproves Spock
+covers the well
+cuts paper
+decapitates lizard
+eats paper
+poisons Spock
+vaporizes rock
+smashes scissors
+swallows rock
+swallows scissors
+Rock Paper Scissors
+Guess what your opponent will choose and be first to win three rounds.
+Both players secretly choose rock, paper or scissors; the choices are revealed together.
+Rock breaks scissors, scissors cut paper, paper wraps rock. If both choose the same, the round is repeated.
+The first to win the set number of rounds wins.
+With the well
+The well swallows rock and scissors, paper covers the well.
+Lizard and Spock
+Lizard eats paper and poisons Spock. Spock smashes scissors and vaporizes rock. Rock crushes lizard, scissors decapitate lizard, paper disproves Spock.
+Rounds needed to win
+The choices are secret and will be revealed together.
+You chose {0}.
+You {0}, {1} {2}.
+A draw, again.
+won the round, {0} {1}. {2} {3}, {4} {5}
+{0} {1}, you won the round. {2} {3}, {4} {5}
+Make your choice
+You chose {0}, waiting for your opponent
+{0} rounds
+Last round
+Not played yet
+Your choice
+## oyunlar/tombala.js 29
+first line
+second line
+Tombala
+Draw numbers from the bag and be first to fill your card.
+Everyone's card has fifteen numbers from 1 to 90, five in each row.
+Players take turns drawing a number from the bag. If it is on your card, it is covered automatically.
+The first to fill one row gets the first line, the first to fill two rows the second line, and the first to fill the whole card the tombala.
+The first line is 1, the second line 2 and the tombala 5 points. If several get it at the same time, they all score.
+Playing with several cards
+Everyone can take two or three cards. Each card counts separately; you win the prize with whichever card fills first.
+Cards per person
+Number of games
+Game {0}. The cards were dealt, there are 90 numbers in the bag.
+drew {0}
+{0} is on your card {1}, {2} numbers left.
+You have {0}, {1} numbers left.
+got the {0}
+Last drawn {0}
+The bag is ready
+{0} numbers left, {1} points
+Last drawn
+No numbers drawn yet
+Your card {0}
+Your card
+Row {0}, left: {1}
+Row {0}, full
+Draw a number
+There are {0} numbers in the bag. Next prize {1}.
+There are {0} numbers in the bag. No next prize.
+## oyunlar/yalanci.js 49
+three
+four
+five
+six
+The dice were rolled, there are {0} dice on the table.
+Your dice {0}.
+Liar's Dice
+Only you know what is under your cup. Make a claim or catch a lie.
+Everyone has five dice and knows only their own.
+You take turns making a claim about all the dice on the table: for example “four fives”. The next claim must raise the quantity, or raise the number at the same quantity.
+Ones are wild and stand in for any number. You can't make claims about ones.
+If you don't believe it, you say “Lie” and the dice are revealed. If the claim is false, the one who made it loses a die; if it's true, the one who called the lie does.
+Whoever has no dice left is out, and the last one standing wins. The round is opened by the last to lose a die.
+No wild ones
+Ones are not wild, they are an ordinary number and claims can be made about them.
+Perudo
+Ones are wild, but claims can be made about them too. When switching to ones, the quantity is halved and rounded up; when switching from ones to another number, it must be at least twice as many plus one. A round can't be opened with ones. A player who drops to one die for the first time opens the round; in that round nothing is wild and only players with one die can change the number.
+Calling exact
+If you think the claim is exactly right, you can call Exact on your turn. If you are right you get a die back, if not you lose one.
+Ones are wild
+Starting dice
+called exact
+called a lie
+The dice were revealed. {0}. With the ones there are {1} of {2}.
+The dice were revealed. {0}. There are {1} of {2} on the table.
+was exactly right and has {0} dice ¦ were exactly right and have {0} dice
+You were exactly right, you have {0} dice
+lost a die
+{0} is down to one die. Nothing is wild this round and the number can't change.
+Lie!
+Exact
+Ones
+How many ones?
+{0} ones
+{0} of what?
+{0} of {1}
+You: {0} of {1}
+{0}: {1} of {2}
+You make the first claim
+Waiting for the first claim
+{0} dice
+Last claim
+No claim yet
+Your dice
+Your dice: {0}
+You have no dice left
+One, wild
+There are {0} dice on the table. Ones are wild.
+There are {0} dice on the table. Nothing is wild.

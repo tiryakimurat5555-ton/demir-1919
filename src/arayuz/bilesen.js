@@ -7,6 +7,7 @@ import { useAyar } from './ayarlar';
 import { cal } from '../ses/ses';
 import { isRunningInExpoGo } from 'expo';
 import { soyle } from '../ses/anlatici';
+import { cv, cvCocuk, etk, ham } from '../dil';
 
 export const GIZLI = { accessible: false, accessibilityElementsHidden: true, importantForAccessibility: 'no-hide-descendants', 'aria-hidden': true };
 export function odakla(ref, bekle = 350) {
@@ -19,7 +20,7 @@ export function odakla(ref, bekle = 350) {
 // iPhone eylemi adından bulur; bu yüzden ad hem anahtardır hem de aynı öğede yinelenmez.
 export function rotor(l) {
   const v = [];
-  (l || []).forEach((x) => { if (!x) return; let e = x.e, n = 1; while (v.some((q) => q.e === e)) e = `${x.e}, ${++n}`; v.push({ e, bas: x.bas }); });
+  (l || []).forEach((x) => { if (!x) return; const ad = cv(x.e); let e = ad, n = 1; while (v.some((q) => q.e === e)) e = `${ad}, ${++n}`; v.push({ e, bas: x.bas }); });
   if (!v.length) return null;
   const p = { accessibilityActions: v.map((x) => ({ name: x.e, label: x.e })), onAccessibilityAction: (o) => { const x = v.find((q) => q.e === o.nativeEvent.actionName); if (x) x.bas(); } };
   // Tarayıcıda rotor yok; sınama için son çizilen eylemler buradan okunur
@@ -32,10 +33,10 @@ let azHareket = false;
 AccessibilityInfo.isReduceMotionEnabled().then((v) => { azHareket = v; }).catch(() => {});
 export const hareketAz = () => azHareket;
 
-export const Yazi = React.forwardRef(function Yazi({ boy = 'metin', agirlik = 'duz', renk, stil, baslik, ...p }, ref) {
+export const Yazi = React.forwardRef(function Yazi({ boy = 'metin', agirlik = 'duz', renk, stil, baslik, children, ...p }, ref) {
   const { r, olcek } = useTema();
   const b = BOY[boy] * olcek;
-  return <Text ref={ref} accessibilityRole={baslik ? 'header' : undefined} maxFontSizeMultiplier={1.5} {...p} style={[{ color: renk || r.fildisi, fontSize: b, lineHeight: Math.round(b * (b > 24 ? 1.18 : 1.36)), fontFamily: YAZI[agirlik] }, stil]} />;
+  return <Text ref={ref} accessibilityRole={baslik ? 'header' : undefined} maxFontSizeMultiplier={1.5} {...p} style={[{ color: renk || r.fildisi, fontSize: b, lineHeight: Math.round(b * (b > 24 ? 1.18 : 1.36)), fontFamily: YAZI[agirlik] }, stil]}>{cvCocuk(children)}</Text>;
 });
 
 // Altı nokta: braille hücresi. noktalar 1-6 (sol sütun 1 2 3, sağ sütun 4 5 6)
@@ -53,7 +54,7 @@ export function Bekle({ e = 'Bekleniyor' }) {
   const { r } = useTema();
   const [a, setA] = useState(1);
   useEffect(() => { const t = setInterval(() => setA((x) => (x % 6) + 1), 260); return () => clearInterval(t); }, []);
-  return <View accessible accessibilityLabel={e} style={{ padding: ARA.xl, alignItems: 'center' }}><AltiNokta boy={16} dolu={'123456'.slice(0, a)} renk={r.safran} bosRenk={r.ortu} /></View>;
+  return <View accessible {...etk(e)} style={{ padding: ARA.xl, alignItems: 'center' }}><AltiNokta boy={16} dolu={'123456'.slice(0, a)} renk={r.safran} bosRenk={r.ortu} /></View>;
 }
 
 // Taş: basılabilen her şey. tur: ana (safran), acik (fildişi), koyu (örtü)
@@ -64,7 +65,7 @@ export const Tas = React.forwardRef(function Tas({ e, etiket, tur = 'koyu', simg
   const [zemin, kenar, yazi] = secili ? [r.cini, r.ciniKoyu, r.murekkep] : tur === 'ana' ? [r.safran, r.safranKoyu, r.murekkep] : tur === 'acik' ? [r.fildisi, r.fildisiKoyu, r.murekkep] : [r.ortu, r.kenar, tehlike ? r.nar : r.fildisi];
   return (
     <Animated.View style={[{ transform: [{ translateY: y }] }, dolgu && { flexGrow: 1 }, stil]}>
-      <Pressable ref={ref} accessible accessibilityRole={rol} accessibilityLabel={etiket || e} accessibilityState={{ disabled: !!pasif, ...durum }} disabled={pasif}
+      <Pressable ref={ref} accessible accessibilityRole={rol} {...etk(etiket || e)} accessibilityState={{ disabled: !!pasif, ...durum }} disabled={pasif}
         onPressIn={() => git(3)} onPressOut={() => git(0)} onPress={() => { if (ses) cal(ses); bas && bas(); }}
         style={[s.tas, { backgroundColor: zemin, borderBottomColor: kenar, justifyContent: orta ? 'center' : 'flex-start', opacity: pasif ? 0.5 : 1, borderWidth: tur === 'koyu' && !secili ? 1 : 0, borderColor: kenar, borderBottomWidth: 4, paddingHorizontal: dar === true ? 4 : dar || 16 }, dolgu && { flexGrow: 1 }, dik && { flexDirection: 'column', justifyContent: 'center', minHeight: 116, gap: 6 }]} {...rotor(eylemler)} {...p}>
         {simge}
@@ -82,7 +83,7 @@ export const AltSekmeler = ({ l, v, sec }) => {
   const cok = l.length > 2;
   return (
     <View style={{ flexDirection: 'row', gap: cok ? 6 : ARA.s }}>
-      {l.map(([k, ad, n]) => { const e = cok ? ad.replace(' ', '\n') + (n ? ` ${n}` : '') : n ? `${ad}, ${n}` : ad; return (
+      {l.map(([k, ad, n]) => { const e = cok ? ham(cv(ad)).replace(' ', '\n') + (n ? ` ${n}` : '') : n ? `${ad}, ${n}` : ad; return (
         <Tas key={k} dolgu dar={cok ? 3 : 8} stil={cok ? { flexShrink: 1 } : { flex: 1 }} e={e} etiket={`${k === v ? 'Seçili, ' : ''}${ad}${n ? `, ${n}` : ''}`} secili={k === v} ses="secildi" bas={() => sec(k)}
           yaziP={cok ? { numberOfLines: e.includes('\n') ? 2 : 1, adjustsFontSizeToFit: true, maxFontSizeMultiplier: 1 } : null} yaziStil={cok ? { fontSize: 13, lineHeight: 17 } : null} />); })}
     </View>
@@ -104,7 +105,7 @@ export function Satir({ refi, e, etiket, deger, yan, tehlike, bas, simge, son, s
     </>
   );
   const st = [s.satir, { borderBottomColor: r.kenar, borderBottomWidth: son ? 0 : StyleSheet.hairlineWidth, opacity: pasif ? 0.55 : 1 }];
-  const ar = { ref: refi, accessible: true, accessibilityLabel: etiket || [e, deger].filter(Boolean).join(', '), accessibilityState: durum };
+  const ar = { ref: refi, accessible: true, ...etk(etiket || [e, deger].filter(Boolean).join(', ')), accessibilityState: durum };
   Object.assign(ar, rotor(eylemler));
   return bas ? <Pressable {...ar} accessibilityRole={rol || 'button'} onPress={() => { if (ses) cal(ses); bas(); }} style={({ pressed }) => [st, pressed && { backgroundColor: r.ortu }]}>{ic}</Pressable> : <View {...ar} style={st}>{ic}</View>;
 }
@@ -198,12 +199,12 @@ export const Girdi = React.forwardRef(function Girdi({ ad, hata, parola, gosters
   return (
     <View style={{ marginTop: ARA.l }}>
       <Yazi {...GIZLI} agirlik="kalin" stil={{ marginBottom: 6 }}>{ad}</Yazi>
-      <TextInput ref={(x) => { ben.current = x; if (typeof ref === 'function') ref(x); else if (ref) ref.current = x; }} accessibilityLabel={ad} autoCapitalize="none" autoCorrect={false} spellCheck={false} secureTextEntry={parola && !goster} selectionColor={r.safran} maxFontSizeMultiplier={1.5}
+      <TextInput ref={(x) => { ben.current = x; if (typeof ref === 'function') ref(x); else if (ref) ref.current = x; }} {...etk(ad)} autoCapitalize="none" autoCorrect={false} spellCheck={false} secureTextEntry={parola && !goster} selectionColor={r.safran} maxFontSizeMultiplier={1.5}
         returnKeyType={devam ? 'next' : 'done'} submitBehavior={devam ? 'submit' : undefined} onSubmitEditing={devam ? () => k.ilerle(ben) : undefined} {...p}
         onFocus={(e) => { setOdak(true); if (k) { k.odak = ben; k.haber(); k.goster(ben); } onFocus && onFocus(e); }}
         onBlur={(e) => { setOdak(false); if (k) setTimeout(() => { if (k.odak === ben && !(ben.current && ben.current.isFocused && ben.current.isFocused())) { k.odak = null; k.haber(); odakla(ben, 250); } }, 250); onBlur && onBlur(e); }}
         style={{ backgroundColor: r.fildisi, color: r.murekkep, fontFamily: YAZI.kalin, fontSize: BOY.orta * olcek, minHeight: 54, borderRadius: 10, paddingHorizontal: ARA.l, borderWidth: 3, borderColor: odak ? r.cini : r.fildisi }} />
-      {parola && !gostersiz ? <Pressable accessibilityRole="switch" accessibilityLabel="Parolayı göster" accessibilityState={{ checked: goster }} onPress={() => setGoster(!goster)} style={{ minHeight: 48, justifyContent: 'center' }}><Yazi renk={r.cini}>{goster ? 'Parolayı gizle' : 'Parolayı göster'}</Yazi></Pressable> : null}
+      {parola && !gostersiz ? <Pressable accessibilityRole="switch" {...etk('Parolayı göster')} accessibilityState={{ checked: goster }} onPress={() => setGoster(!goster)} style={{ minHeight: 48, justifyContent: 'center' }}><Yazi renk={r.cini}>{goster ? 'Parolayı gizle' : 'Parolayı göster'}</Yazi></Pressable> : null}
       {hata ? <Yazi renk={r.nar} accessibilityLiveRegion="polite" stil={{ marginTop: 6 }}>{hata}</Yazi> : null}
     </View>
   );
@@ -217,7 +218,7 @@ export function UstSerit({ sol, ad, geri, geriAd = 'Geri', sag, baslikRef, kucuk
     <View style={{ flexDirection: 'row', alignItems: 'center', minHeight: 60, paddingHorizontal: ARA.l, gap: sol && sag ? ARA.s : ARA.m }}>
       {sol}
       {geri && !sol ? (
-        <Pressable accessibilityRole="button" accessibilityLabel={geriAd} onPress={() => { cal('dugme'); geri(); }} style={{ width: 48, height: 48, borderRadius: 10, backgroundColor: r.ortu, alignItems: 'center', justifyContent: 'center' }}>
+        <Pressable accessibilityRole="button" {...etk(geriAd)} onPress={() => { cal('dugme'); geri(); }} style={{ width: 48, height: 48, borderRadius: 10, backgroundColor: r.ortu, alignItems: 'center', justifyContent: 'center' }}>
           <View {...GIZLI} style={{ width: 13, height: 13, borderLeftWidth: 4, borderBottomWidth: 4, borderColor: r.fildisi, transform: [{ rotate: '45deg' }], marginLeft: 5 }} />
         </Pressable>
       ) : null}

@@ -1,0 +1,91 @@
+{0}. mil
+Vücut
+Yiyecek
+Ülke
+Spor
+Meyve ve sebze
+{0} kare
+{0} bölge
+{0} kredi
+{0} gövde
+ihale {0}
+sözü {0}
+{0} kredi, {1} puan gelir
+{0} kredi gelir
+{0} puan gelir
+{0} kredin, {1} puanın var
+sen beyazsın
+sen siyahsın
+P {0} kredi buldu
+tur başı
+o birime {0} hasar
+kazandığı zırhın yarısı kadar can yitirir
+Rakip bir turda ikinci kartını oynayınca
+rakibin zırhını {0} azalt
+saldırı kendi birimine döner, birimi yoksa {0} hasar alır
+ikinci kartını oynadığın turda
+sen kart oynadıkça
+canın 15 altına inince
+elinde {0} kart varsa
+bu tur elindeki kartlar {0} mana ucuz, en az 1
+bu tur {0} mana
+P {0} kredi yitirdi
+P bir kart yitirdi
+nadir bir kart
+bir parça
+bir kart
+200 mil kullanmama
+uzatma
+Yolu 1000 mile uzat
+1000 mile uzat
+700 mil ve uzatma
+{0} puana kadar
+M87 Kara Delik Galaksisi
+her yeni hat ikiye katlar
+karavan
+üç turda bir kalkan açılır
+kara delik çekmez
+kara delik zarar vermez
+blokta 1 kredi çalar
+giren rakip 2 kredi ya da bir kart verir, veremezse durur
+iki turda bir 1 puan
+zar 6 ise 6 puan, 1 ise 2 hasar, yoksa 2 kredi
+1 kredi yitirirsin
+P sırasını kaybetti
+P filosunu dizdi
+Filonu dizdin
+Sıranı kaybettin
+Piştiyi aldın, {0} puan
+{0} mil ilerlersin
+eksi {0}
+kısa
+uzun
+hızlı
+P {0}, hepyek attı
+{0}, hepyek attın
+hepyek
+evde
+{0} turu aldı, {1}
+Turu aldın, {0}
+aldığı {0} el
+tur başı {0}
+han
+çay evi
+pagoda
+motel
+iPhone’un ekran okuyucusunun adı nedir?
+birimi yoksa {0} hasar alır
+saldırı kendi birimine döner
+birim yok edersen
+vuruşu {0} fazla
+{0} attın
+Son taş {0}. sütun {1}. sıra
+Çift oynadın
+tur başı {0} can yenile
+Yeni oyun birazdan başlıyor
+{0} ve {1} al
+Yeni el birazdan başlıyor
+Yeni tur birazdan başlıyor
+Dil
+Dil değişti
+en çok {0}

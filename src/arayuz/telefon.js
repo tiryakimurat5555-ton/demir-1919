@@ -4,6 +4,7 @@ import { Linking, Platform, Share } from 'react-native';
 import { requireOptionalNativeModule } from 'expo';
 import { masaBaglantisi } from '../sunucu/ayar';
 import { oyunBul } from '../oyunlar';
+import { cv } from '../dil';
 
 const WEB = Platform.OS === 'web';
 const PROJE = 'c16f7fc6-b024-4e29-b55c-b0a304381807';
@@ -16,7 +17,7 @@ export const mikrofonVar = WEB ? typeof navigator !== 'undefined' && !!navigator
 
 export async function panoyaKopyala(m) { try { if (WEB) await navigator.clipboard.writeText(m); else await require('expo-clipboard').setStringAsync(m); return true; } catch (e) { return false; } }
 export async function masaPaylas(masa) {
-  const m = `Masabaşı'nda ${oyunBul(masa.oyun).ad} oynuyoruz, sen de gel. Masa numarası ${masa.id}. ${masaBaglantisi(masa.id)}`;
+  const m = `${cv(`Masabaşı'nda ${oyunBul(masa.oyun).ad} oynuyoruz, sen de gel. Masa numarası ${masa.id}.`)} ${masaBaglantisi(masa.id)}`;
   try { await Share.share({ message: m }); return true; } catch (e) { return e && e.name === 'AbortError'; }
 }
 

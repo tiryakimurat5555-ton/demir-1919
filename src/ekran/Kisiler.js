@@ -11,6 +11,7 @@ import { seviye, seviyePuani } from '../cekirdek/sunucu';
 import { kucukHarf } from '../cekirdek/dil';
 import { cevrimici } from '../sunucu';
 import { cal } from '../ses/ses';
+import { cv, dilKodu, etk } from '../dil';
 import { ULKELER, ulkeAdi } from '../veri/ulkeler';
 
 export const AY = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
@@ -90,7 +91,7 @@ export function ProfilIci({ kayRef, profil, git, alt, setAlt }) {
   return (
     <Govde kayRef={kayRef} ust={<AltSekmeler l={[['bilgi', 'Bilgilerim'], ['oyun', 'Oyunlarım']]} v={alt} sec={setAlt} />}>
       {alt === 'bilgi' ? <>
-        <View accessible accessibilityLabel={`${profil.ad}, ${s}. seviye, ${profil.puan} puan, sonraki seviyeye ${u - profil.puan} puan`} style={{ flexDirection: 'row', alignItems: 'center', gap: ARA.l, marginBottom: ARA.m }}>
+        <View accessible {...etk(`${profil.ad}, ${s}. seviye, ${profil.puan} puan, sonraki seviyeye ${u - profil.puan} puan`)} style={{ flexDirection: 'row', alignItems: 'center', gap: ARA.l, marginBottom: ARA.m }}>
           <KisiSimge n={profil.simge} boy={84} />
           <View style={{ flex: 1 }}>
             <Yazi boy="baslik" agirlik="agir">{profil.ad}</Yazi>
@@ -119,7 +120,7 @@ export function ProfilDuzenle({ geri, profil, setProfil, istek, hataSoyle, bildi
   const b = profil.bilgi;
   const kaydet = async (v, soz) => { const y = await istek('profilDuzenle', v); if (!y.tamam) return hataSoyle(y.hata); setProfil(y.veri); setPanel(null); bildir(soz); };
   const iki = (x) => String(x).padStart(2, '0'), alan = (i) => (x) => setD((q) => q.map((e, n) => (n === i ? x.replace(/\D/g, '') : e)));
-  const q = kucukHarf(ara.trim()), l = ULKELER.filter((x) => !q || kucukHarf(x[1]).includes(q));
+  const q = kucukHarf(ara.trim()), l = (dilKodu() === 'tr' ? ULKELER : ULKELER.map((x) => [x[0], x[1], cv(x[1])]).sort((a, b) => a[2].localeCompare(b[2], dilKodu()))).filter((x) => !q || kucukHarf(x[1]).includes(q) || (x[2] && x[2].toLowerCase().includes(q)));
   if (!q) l.sort((x, y) => (y[0] === 'TR') - (x[0] === 'TR'));
   return (
     <Sayfa ad="Profilini düzenle" geri={geri}>
@@ -142,7 +143,7 @@ export function ProfilDuzenle({ geri, profil, setProfil, istek, hataSoyle, bildi
       </Panel>
       <Panel acik={panel === 'simge'} ad="Simgeni seç" kapat={() => setPanel(null)}>
         <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: ARA.m }}>
-          {KISI_AD.map((ad, i) => <Pressable key={ad} accessible accessibilityRole="button" accessibilityLabel={(profil.simge === i ? 'Seçili, ' : '') + ad} onPress={async () => { cal('secildi'); const y = await istek('simge', { simge: i }); if (!y.tamam) return hataSoyle(y.hata); setProfil(y.veri); setPanel(null); bildir(`Simgen ${ad} oldu`); }} style={{ padding: 4, borderRadius: 14, borderWidth: 4, borderColor: profil.simge === i ? r.cini : 'transparent' }}><KisiSimge n={i} boy={62} /></Pressable>)}
+          {KISI_AD.map((ad, i) => <Pressable key={ad} accessible accessibilityRole="button" {...etk((profil.simge === i ? 'Seçili, ' : '') + ad)} onPress={async () => { cal('secildi'); const y = await istek('simge', { simge: i }); if (!y.tamam) return hataSoyle(y.hata); setProfil(y.veri); setPanel(null); bildir(`Simgen ${ad} oldu`); }} style={{ padding: 4, borderRadius: 14, borderWidth: 4, borderColor: profil.simge === i ? r.cini : 'transparent' }}><KisiSimge n={i} boy={62} /></Pressable>)}
         </View>
       </Panel>
     </Sayfa>

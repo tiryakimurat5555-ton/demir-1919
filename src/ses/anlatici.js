@@ -3,6 +3,7 @@ import { useSyncExternalStore } from 'react';
 import { AccessibilityInfo, Platform } from 'react-native';
 import * as Speech from 'expo-speech';
 import { ayarOku } from '../arayuz/ayarlar';
+import { cv, sesDili } from '../dil';
 
 let okuyucu = false;
 const dinleyen = new Set();
@@ -25,6 +26,7 @@ export function olaySoyle(metin, bekle = 300) {
 export function soyle(metin, { kes = false } = {}) {
   if (!metin) return;
   metin = metin.replace(/(\d+) \/ \d+ puan/g, '$1 puan').replace(/(\d+) \/ (\d+)/g, '$1, hedef $2'); // eğik çizgi okunmasın
+  metin = cv(metin);
   const a = ayarOku().anlatim;
   if (a === 'kapali') return;
   if (okuyucu && a === 'oto') {
@@ -34,6 +36,6 @@ export function soyle(metin, { kes = false } = {}) {
   }
   if (a !== 'kendi') return;
   if (kes) Speech.stop();
-  Speech.speak(metin, { language: 'tr-TR', rate: ayarOku().konusma });
+  Speech.speak(metin, { language: sesDili(), rate: ayarOku().konusma });
 }
 export const sus = () => { Speech.stop(); };
