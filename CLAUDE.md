@@ -162,6 +162,8 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   Android uygulama başına 40 ses kanalı verir, dolunca yeni sesler sessiz kalır. src/ses/havuz.js: en çok 12 (iPhone'da 24) açık oynatıcı, en eskisi kapanır; hata veren atılıp yeniden denenir. Yeni oynatıcıyı elle açma, `cal` kullan. Android telefonda doğrulanmadı. testler/havuz.test.js.
 - 19.4 (27 Aralık, Murat: "Son virajın tüm seslerini yeniden ürettir. Prontu hazırlarken oyunun mantığına göre hazırlat her oyun için"): Son Viraj'ın bütün sesleri yeni: kart vk00…vk75, sınıf vs, olay vo, bölge vr, hava vh, parça vp, kombo vc, oyun olayı vx.
   tema.js `svSoz` sesi olayın sözünden bulur, sunucunun yolladığı ad yalnız yedektir; sunucu değişmedi. Tarifler sonviraj.txt; seçim kaossec.py ile ölçülerek yapıldı, kulakla dinlenmedi. Kural (her yeni oyun ve ses için): tarif oyunun mantığına göre yazılır, SES-TEMALARI "Ses tarifi yazma kuralı".
+- Ses paketleri (27 Aralık): Expo bir güncellemede en çok 1000 dosya kabul eder; 19.4 ilk gönderimde bu yüzden reddedildi. Kart, kahraman, sınıf sesleri assets/paket/*.db dosyalarında yirmişer toplanır (araclar/stable-audio/listele.py yazar, tek tek sesler assets/ses'te kalır).
+  src/ses/paket.js telefonda önbelleğe açar, açılamazsa oyunun genel sesi çalar. Yeni oyunun kart sesleri PAKETLI kalıbına ve ses.js PAKET_ON'a eklenir. Telefonda doğrulanmadı. testler/paket.test.js. Tarayıcı sınaması: window.__calinan.
 
 ## Sunucu
 - Galaktik'in Cloudflare hesabında ayrı Worker `masabasi`, ayrı Durable Object. Adresler src/sunucu/ayar.js (önce alan adı, sonra workers.dev yedeği); Murat yeni alan adı alınca başa eklenir.

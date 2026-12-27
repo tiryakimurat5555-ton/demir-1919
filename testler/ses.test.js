@@ -5,7 +5,7 @@ import { MEKANLAR, OYUN_SESLERI, sesBul, sessizSes, ekSes, ortamAdi, SOZ_SESLERI
 import { KART } from '../src/oyunlar/sonvirajveri';
 import { KAHRAMAN } from '../src/oyunlar/kaosveri';
 import { OYUNLAR } from '../src/oyunlar';
-const var_ = new Set([...readFileSync(new URL('../src/ses/liste.js', import.meta.url), 'utf8').matchAll(/^  (\w+):/gm)].map((x) => x[1]));
+const var_ = new Set([...readFileSync(new URL('../src/ses/liste.js', import.meta.url), 'utf8').matchAll(/^  (\w+): (?:require|\[)/gm)].map((x) => x[1]));
 test('her sesin dosyası var', () => {
   const yok = new Set(); const bak = (a) => { if (!var_.has(a)) yok.add(a); };
   Object.values(MEKANLAR).forEach((m) => Object.values(m).forEach(bak));
