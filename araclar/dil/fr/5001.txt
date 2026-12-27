@@ -1,0 +1,661 @@
+Veau
+Poulain
+Comment s'appelle le petit de la chèvre ?
+Ânon
+Comment s'appelle le petit de la vache ?
+Comment s'appelle le petit du cheval ?
+Comment s'appelle le petit de l'âne ?
+Quel oiseau chasse la nuit et peut tourner la tête très loin ?
+Chouette
+|5010
+Moineau
+Cigogne
+Pigeon
+Avec quel aliment fait-on le fromage ?
+Lait
+Farine
+Œuf
+Riz
+De quel fruit tire-t-on l'huile d'olive ?
+Olive
+|5020
+Tournesol
+De quel pays viennent les sushis ?
+Thaïlande
+=
+De quel pays vient, dit-on, la pizza ?
+De quelle province turque le kebab İskender est-il typique ?
+De quelle province turque la pâte mesir est-elle typique ?
+=
+De quelle province turque la confiserie pişmaniye est-elle typique ?
+=
+|5030
+De quelle province turque l'écume de mer est-elle typique ?
+=
+À quelle province turque appartient İznik, célèbre pour ses faïences ?
+=
+=
+Il n'y a plus de place dans la partie, tu regardes. L'hôte de la table peut te mettre à la place d'un bot.
+{0} est en ligne
+{0} est hors ligne
+Connexion perdue, reconnexion en cours
+Ta table a été fermée car tu es resté longtemps sans connexion
+|5040
+Impossible de joindre le serveur. Vérifie ta connexion, je continue d'essayer.
+Tu es déjà à une table. Quitte-la d'abord pour accepter l'invitation.
+Impossible de joindre le serveur, nouvel essai
+Ouverture de Masabaşı
+Bienvenue {0}
+Content de te revoir {0}
+Déconnexion effectuée
+Nouvelle version prête
+L'application se rouvrira dans quelques secondes.
+Plus tard
+|5050
+Mettre à jour
+Activer les notifications ?
+Ton téléphone te prévient des messages, des invitations et des demandes d'amitié quand l'application est fermée. Tu peux changer cela dans les Réglages.
+Pas maintenant
+{0} veut continuer votre partie enregistrée de {1}
+Rejoindre
+Entaille Rapide
+Dagues Jumelles
+Pas de l'Ombre
+Point Faible
+|5060
+Coupure Sanglante
+Coup dans le Dos
+Pluie de Lames
+Clone d'Ombre
+Voile de Brume
+Étincelle de Combo
+Coupe-Sort
+Adrénaline
+Pointe Empoisonnée
+Attaque en Série
+|5070
+Perce-Bouclier
+Fuite Agile
+Marque de la Cible
+Marque de l'Assassin
+Coup Mortel
+Dernière Ombre
+Étincelle
+Vague de Flammes
+Explosion de Braises
+Esprit du Feu
+|5080
+Fureur Brûlante
+Barrière de Cendres
+Cercle de l'Enfer
+Brûle-Soin
+Piège de Flammes
+Flamme Rapide
+Lance de Magma
+Carboniser
+Tempête de Feu
+Montée de Chaleur
+|5090
+Totem de Lave
+Pluie d'Étincelles
+Renaître des Cendres
+Verser du Carburant
+Noyau Explosif
+Supernova
+Morsure de Loup
+Loup Alpha
+Attaque de la Meute
+Hurlement Sauvage
+|5100
+Armure de Fourrure
+Piège du Chasseur
+Double Griffe
+Pistage Rapide
+Assaut Déchirant
+Sanglier
+Odeur de Magie
+Odeur de Sang
+Ronger l'Armure
+Soutien de la Meute
+|5110
+Embuscade Sauvage
+Loup de l'Apocalypse
+Œil pour Œil
+Poursuite Rapide
+Colère de la Meute
+Dernière Chasse
+Flèche de Vent
+Tir en Rafale
+Flèche de Foudre
+Bouclier de Vent
+|5120
+Faucon Éclaireur
+Flèche Perçante
+Volée de Flèches
+Piège de Tempête
+Carquois Rapide
+Flèche de Choc
+Double Flèche
+Totem Électrique
+Flèche Empoisonnée
+Repli
+|5130
+Tir de Précision
+Appel de la Tempête
+Ouragan
+Cible Verrouillée
+Tonnerre
+Dernière Flèche
+Coup de Bouclier
+Gardien de la Tour
+Armure d'Épines
+Lourd Marteau
+|5140
+Ralentisseur
+Porte du Château
+Réparer l'Armure
+Bouclier Écrasant
+Golem de Pierre
+Posture Défensive
+Filtre à Poison
+Double Blindage
+Chaîne de Fer
+Corps Robuste
+|5150
+Coup Lourd
+Château Imprenable
+Dernière Défense
+Carapace d'Épines
+Lancer d'Épines
+Buisson de Fer
+Recul
+Charge Blindée
+Épine Sanglante
+Briseur Rapide
+|5160
+Prendre Racine
+Rose d'Acier
+Lourde Lance
+Mur d'Épines
+Purge des Toxines
+Bête Blindée
+Contre-Coup
+Armure Écrasante
+Renouveler le Bouclier
+Pluie d'Épines
+|5170
+Bouclier Magique
+Serment du Chevalier
+Apocalypse d'Épines
+Armure de Glace
+Toucher Glacial
+Forteresse de Glace
+Chaîne Froide
+Lance de Glace
+Piège de Givre
+Bouclier de Glace
+|5180
+Explosion de Givre
+Congélateur
+Blizzard
+Soin Froid
+Totem de Glace
+Geler le Poison
+Éclat de Cristal
+Sentence de l'Hiver
+Mur de Glace
+Froid qui Fend
+|5190
+Cœur Gelé
+Choc des Glaciers
+Hiver Éternel
+Plaque d'Acier
+Soudure Laser
+Tourelle de Défense
+Bouclier Magnétique
+Poing Hydraulique
+Électrochoc
+Réparation Automatique
+|5200
+Tempête de Métal
+Surcharge
+Court-Circuit
+Lourd Canon
+Drone Blindé
+Évacuer le Poison
+Tir de Rivets
+Bouclier Géant
+Boule d'Étincelles
+Broyeur d'Acier
+|5210
+Pièce de Rechange
+Protocole Forteresse
+Machine de l'Apocalypse
+Goutte de Poison
+Flacon d'Acide
+Explosion de Poison
+Rat de la Peste
+Brume Empoisonnée
+Bouclier Toxique
+Piège Chimique
+|5220
+Sang Empoisonné
+Soin Pourri
+Double Dose
+Morsure de Serpent
+Pluie Acide
+Totem de Poison
+Potion de Panique
+Corrosion
+Potion Mortelle
+Poison Ralentisseur
+|5230
+Sac de l'Alchimiste
+Épidémie de Peste
+Dernière Toxine
+Appeler un Squelette
+Zombie de la Peste
+Horde de Squelettes
+Réveiller les Tombes
+Explosion de Cadavre
+Armure d'Os
+Moisson des Âmes
+|5240
+Golem d'Os
+Armure Pourrie
+Appel de la Mort
+Sacrifice de Sang
+Âme Maudite
+Malédiction du Soin
+Pillage de Tombe
+Lance d'Os
+Armée de Morts-Vivants
+Cri du Silence
+|5250
+Toucher de la Mort
+Résurrection Obscure
+Pulvériser l'Acide
+Bombe de Rouille
+Pulvérisateur Chimique
+Piège de Fusion
+Gaz Inflammable
+Fondre l'Armure
+Verre Protecteur
+Dissout-Sort
+|5260
+Bassin d'Acide
+Fumée Toxique
+Acide de Ferraille
+Drone d'Acide
+Neutralisant
+Sabotage du Soin
+Réservoir sous Pression
+Préparer un Mélange
+Double Réaction
+Acide Lourd
+|5270
+Bouclier Réparateur
+Déluge d'Acide
+Aiguille de Sang
+Poison de l'Ombre
+Totem Obscur
+Piège de Sang
+Perce-Armure
+Manteau de la Nuit
+Malédiction Ralentissante
+Voler l'Âme
+|5280
+Empoisonner le Soin
+Explosion Obscure
+Chauve-Souris d'Ombre
+Rituel de Sang
+Double Saignement
+Bouclier Obscur
+Vague de Peste
+Aspire-Force
+Dague Cachée
+Sort de Ruine
+|5290
+Nuit Éternelle
+Sort du Trou Noir
+Toucher de Lumière
+Purification
+Rayon Sacré
+Ange Guérisseur
+Bouclier de Lumière
+Piège Protecteur
+Grand Soin
+Renvoi de Sort
+|5300
+Coup de Soleil
+Cœur Pur
+Totem de Lumière
+Briser l'Armure
+Châtiment Divin
+Renaissance
+Vague de Paix
+Chaîne Sacrée
+Éclat Brillant
+Équilibre Spirituel
+|5310
+Bouclier Solaire
+Apocalypse de Lumière
+Herbe de Soin
+Force de la Nature
+Arbre Ancestral
+Piège de Racines
+Régénération
+Fouet de Lierre
+Esprit de la Forêt
+Absorbe-Poison
+|5320
+Bouclier de Feuilles
+Calme-Tempête
+Fleur Sauvage
+Vengeance de la Nature
+Source de Vie
+Racine Ralentissante
+Pluie de Soleil
+Peau de Pierre
+Colère de la Forêt
+Graine Vivante
+|5330
+Miracle de la Nature
+Arbre de Vie
+Antidote
+Potion de Vie
+Table à Potions
+Flacon Explosif
+Potion Dorée
+Piège à Potions
+Neutralisant d'Acide
+Potion d'Énergie
+|5340
+Potion Coupe-Sort
+Bombe de Soin
+Flacon de Réserve
+Potion d'Armure
+Grand Antidote
+Potion de Cristal
+Potion de Flammes
+Renouveau Total
+Potion Brise-Bouclier
+Mélange Rapide
+|5350
+Tempête de Soin
+Potion d'Immortalité
+Spirale du Temps
+Annuler l'État
+Sablier
+Frappe du Temps
+Bouclier Différé
+Chrono-Soin
+Effondrement du Temps
+Ralentir un Sort
+|5360
+Voir l'Avenir
+Bulle de Temps
+Champ Réfléchissant
+Totem du Temps
+Armure Défaite
+Boucle Infinie
+Rembobinage Rapide
+Explosion du Temps
+Vieillissement
+Juste à Temps
+|5370
+Verrou du Temps
+Fin des Temps
+Étincelle Runique
+Cristal de Mana
+Explosion Runique
+Bibliothèque des Sorts
+Barrière Runique
+Contre-Sort
+Verrou de Soin
+Chaîne Runique
+|5380
+Geler le Temps
+Rayon Cosmique
+Barrière d'Énergie
+Totem Runique
+Rune Brise-Armure
+Rune Ralentissante
+Multiplier un Sort
+Chute d'Étoiles
+Flux de Savoir
+Rune du Silence
+|5390
+Renouveau Runique
+Dernière Rune
+Image Miroir
+Choc Mental
+Clone Illusoire
+Piège Illusoire
+Big Bang
+Voler le Soin
+Chaîne Mentale
+Bouclier Illusoire
+|5400
+Copier une Carte
+Cauchemar
+Totem du Mirage
+Poussée de l'Ombre
+Armure Illusoire
+Brouillard Ralentisseur
+Tempête Mentale
+Faux Pouvoir
+Fissure dans la Réalité
+Équilibre Mental
+|5410
+Double Illusion
+Dernière Illusion
+Étincelle Stellaire
+Ligne du Destin
+Totem Stellaire
+Bouclier Cosmique
+Piège du Destin
+Éteint-Soin
+Clair de Lune
+Pluie de Météores
+|5420
+Alignement des Étoiles
+Jumeau de Lumière
+Rayon Perce-Armure
+Gravité Ralentissante
+Vagues de Supernova
+Énergie Stellaire
+Tempête Cosmique
+Bouclier Spirituel
+Sentence Galactique
+Fin de l'Univers
+|5430
+Coupe Dimensionnelle
+Mana Parallèle
+Déchirure Dimensionnelle
+Porte du Portail
+Bouclier Dimensionnel
+Piège de Passage
+Verrouiller le Soin
+Réalité Tordue
+Bombe Dimensionnelle
+Glissement du Temps
+|5440
+Totem de l'Écho
+Ôte-Armure
+Portail Ralentisseur
+Fuite d'Énergie
+Double Dimension
+Faille de l'Apocalypse
+Point Zéro
+Exil Dimensionnel
+Mur de Boucliers
+Explosion du Multivers
+|5450
+{0} de trèfle
+{0} de carreau
+{0} de cœur
+{0} de pique
+{0} rouge
+{0} jaune
+{0} vert
+{0} bleu
+{0} noir
+Okey {0}
+|5460
+de {0:d}
+{0:a}
+de {0:d}
+chez {0:d}
+moins {0}
+il y a {0} cartes
+Villes des collines
+Plaine du nord
+Sicile
+Sardaigne
+|5470
+Golfe de Naples
+Talon de la botte
+le total sera {0} ou {1}
+il faut {0} pour garder
+{0} vies perdues
+{0} vies gagnées
+reste {0}
+maintenant {0}
+brûlure {0}
+poison {0}
+|5480
+épines {0}
+esquive {0}
+saignement {0}
+{0} en jeu
+Début du tour
+Tu peux jouer encore {0} cartes
+Tu ne peux plus jouer de carte
+Ton équipe {0} points
+{0} pions adverses
+{0} pions à toi
+|5490
+a joué de la case {0} à la case {1} et a frappé un pion
+a joué de la case {0} à la case {1} et a fait un prisonnier
+a sorti un pion de la case {0} et a frappé un pion
+a rentré son pion à la case {0} et a frappé un pion
+a rentré son pion à la case {0} et a fait un prisonnier
+a lancé {1} sur {0:d}
+a lancé {2} sur l'équipe de {0:d} et {1:d}
+n'a pas trouvé
+est hors jeu
+a joué une paire, cible {0}
+|5500
+{0} a joué une paire, la cible c'est toi
+Musique
+Objet
+Ville
+Métier
+Nature
+Animal
+Mot {0}
+Sujet {0}
+{0} lettres
+|5510
+hors jeu
+sauvé
+parties gagnées {0}
+Tu as bondi en avant, tu es au mile {0}
+a joué {1} contre {0:d} depuis la pioche
+avance de {0} miles de plus ce tour
+Tu as montré l'indicateur, {0}
+Tu es au coude à coude avec {0:d}, {1} et {2}
+est sorti du verrou M{0} et a reçu {1} points
+Enchère gagnée avec {0} crédits : {1}
+|5520
+mile {0}
+Corps
+Nourriture
+Fruits et légumes
+{0} cases
+enchère {0}
+annonce {0}
+Revenu {0} crédits, {1} points
+Revenu {0} crédits
+Revenu {0} points
+|5530
+Tu as {0} crédits, {1} points
+tu as les blancs
+tu as les noirs
+a trouvé {0} crédits
+l'attaque se retourne contre sa propre unité ; sans unité, il subit {0} dégâts
+quand tes vies passent sous 15
+si tu as {0} cartes en main
+ce tour, tes cartes coûtent {0} mana de moins, 1 au minimum
+a perdu {0} crédits
+a perdu une carte
+|5540
+une carte rare
+une pièce
+une carte
+aucune carte 200 miles
+prolongation
+Prolonger la route à 1000 miles
+Prolonger à 1000 miles
+700 miles et prolongation
+jusqu'à {0} points
+Galaxie du Trou Noir M87
+|5550
+double à chaque nouvelle ligne
+caravane
+un bouclier s'ouvre tous les trois tours
+le trou noir n'attire pas
+le trou noir ne blesse pas
+vole 1 crédit en cas de blocage
+l'adversaire qui entre paie 2 crédits ou une carte, sinon il s'arrête
+1 point tous les deux tours
+sur un 6, 6 points ; sur un 1, 2 dégâts ; sinon 2 crédits
+tu perds 1 crédit
+|5560
+Tu as placé ta flotte
+Tu as perdu ton tour
+Tu as gagné le Pişti, {0} points
+tu avances de {0} miles
+court
+long
+rapide
+{0}, a fait un double un
+{0}, tu as fait un double un
+double un
+|5570
+à la maison
+{0} a gagné le tour, {1}
+Tu as gagné le tour, {0}
+plis gagnés {0}
+{0} au début du tour
+auberge
+pagode
+motel
+sans unité, il subit {0} dégâts
+l'attaque se retourne contre sa propre unité
+|5580
+sa frappe fait {0} de plus
+Dernier jeton colonne {0} rangée {1}
+Tu as joué une paire
+rend {0} vies au début du tour
+La nouvelle partie commence bientôt
+Prendre {0} et {1}
+La nouvelle manche commence bientôt
+Le nouveau tour commence bientôt
+au plus {0}
+environ {0} minutes
+|5590
+{0} personnes, environ {1} minutes
+{0} à {1} personnes, environ {2} minutes
+{0} minutes
+ton pion
+Tes titres, {0}, repliés
+Tes titres, {0}, dépliés
+Trou {0} adverse, {1} pierres
+Trou {0} adverse, vide
+Où aller depuis la case {0} ?
+{0} tu as les blancs
+|5600
+{0} tu as les noirs
+a choisi

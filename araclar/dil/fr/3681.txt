@@ -256,7 +256,6 @@ pour prendre un guide du désert
 Prendre un guide du désert
 a pris un guide du désert
 a trouvé la route avec sa boussole et s'est libéré
-boussole
 La jarre de tes fouilles est au musée. Reçois 120 {0}
 Ton chameau est têtu, tu lui as acheté un sac de dattes. Paie 40 {0}
 Tu as gagné le concours de pêche du Nil. Reçois 70 {0}

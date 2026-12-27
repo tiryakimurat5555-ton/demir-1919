@@ -256,7 +256,6 @@ für einen Wüstenführer
 Wüstenführer nehmen
 hat einen Wüstenführer genommen
 hat mit dem Kompass den Weg gefunden und ist frei
-Kompass
 Der Krug aus deiner Ausgrabung kam ins Museum. Nimm 120 {0}
 Dein Kamel war stur, du hast ihm einen Sack Datteln gekauft. Zahl 40 {0}
 Du hast das Wettangeln am Nil gewonnen. Nimm 70 {0}

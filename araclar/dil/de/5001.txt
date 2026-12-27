@@ -1,0 +1,661 @@
+Kalb
+Fohlen
+Wie heißt das Junge der Ziege?
+Eselfohlen
+Wie heißt das Junge der Kuh?
+Wie heißt das Junge des Pferdes?
+Wie heißt das Junge des Esels?
+Welcher Vogel jagt nachts und kann den Kopf sehr weit drehen?
+Eule
+|5010
+Spatz
+Storch
+Taube
+Aus welchem Lebensmittel macht man Käse?
+Milch
+Mehl
+Ei
+Reis
+Aus welcher Frucht gewinnt man Olivenöl?
+Olive
+|5020
+Sonnenblume
+Aus welchem Land kommt Sushi?
+Thailand
+=
+Welches Land ist für Pizza bekannt?
+Für welche türkische Provinz ist der İskender Kebab typisch?
+Für welche türkische Provinz ist die Mesir-Paste typisch?
+=
+Für welche türkische Provinz ist die Süßigkeit Pişmaniye typisch?
+=
+|5030
+Für welche türkische Provinz ist Meerschaum typisch?
+=
+Zu welcher türkischen Provinz gehört das für seine Fliesen berühmte İznik?
+=
+=
+Im Spiel ist kein Platz frei, du schaust zu. Wer den Tisch eröffnet hat, kann dich für einen Bot einsetzen.
+{0} ist online
+{0} ist offline
+Verbindung verloren, wird wiederhergestellt
+Du warst zu lange nicht verbunden, dein Tisch wurde geschlossen
+|5040
+Keine Verbindung zum Server. Prüfe dein Internet, ich versuche es weiter.
+Du sitzt schon an einem Tisch. Verlasse ihn zuerst, um die Einladung anzunehmen.
+Keine Verbindung zum Server, neuer Versuch läuft
+Masabaşı wird geöffnet
+Willkommen {0}
+Willkommen zurück {0}
+Abgemeldet
+Neue Version bereit
+Die App öffnet sich in wenigen Sekunden neu.
+Später
+|5050
+Jetzt aktualisieren
+Mitteilungen einschalten?
+Dein Telefon meldet Nachrichten, Tischeinladungen und Freundschaftsanfragen, auch wenn die App geschlossen ist. Du kannst das in den Einstellungen ändern.
+Nicht jetzt
+{0} möchte euer gespeichertes Spiel {1} fortsetzen
+Beitreten
+Schneller Schnitt
+Doppeldolch
+Schattenschritt
+Schwachstelle
+|5060
+Blutiger Schnitt
+Dolchstoß
+Klingenregen
+Schattenklon
+Nebelschleier
+Combo-Funke
+Zauberschneider
+Adrenalin
+Vergiftete Spitze
+Serienangriff
+|5070
+Schildbohrer
+Flinke Flucht
+Zielmarkierung
+Zeichen des Assassinen
+Tödlicher Hieb
+Letzter Schatten
+Funke
+Flammenwelle
+Glutexplosion
+Feuergeist
+|5080
+Brennender Zorn
+Aschebarriere
+Höllenkreis
+Heilungsbrenner
+Flammenfalle
+Schnelle Flamme
+Magmaspeer
+Verkohlen
+Feuersturm
+Steigende Hitze
+|5090
+Lavatotem
+Funkenregen
+Aus der Asche
+Öl ins Feuer
+Explosiver Kern
+Supernova
+Wolfsbiss
+Alphawolf
+Rudelangriff
+Wildes Heulen
+|5100
+Pelzrüstung
+Jägerschlinge
+Doppelkralle
+Schnelle Fährte
+Reißender Sprung
+Wildschwein
+Zauberwitterung
+Blutwitterung
+Rüstung annagen
+Hilfe des Rudels
+|5110
+Wilder Hinterhalt
+Wolf der Endzeit
+Auge um Auge
+Schnelle Verfolgung
+Zorn des Rudels
+Letzte Jagd
+Windpfeil
+Schnellfeuer
+Blitzpfeil
+Windschild
+|5120
+Falkenspäher
+Durchbohrender Pfeil
+Salve
+Sturmfalle
+Schneller Köcher
+Schockpfeil
+Doppelpfeil
+Elektrototem
+Giftpfeil
+Rückzug
+|5130
+Scharfschuss
+Sturm rufen
+Orkan
+Zielerfassung
+Donner
+Letzter Pfeil
+Schildstoß
+Turmwächter
+Dornenrüstung
+Schwerer Hammer
+|5140
+Tempobremse
+Burgtor
+Rüstung reparieren
+Zermalmender Schild
+Steingolem
+Verteidigungshaltung
+Giftfilter
+Doppelpanzerung
+Eisenkette
+Zäher Körper
+|5150
+Schwerer Hieb
+Unbezwingbare Burg
+Letzte Verteidigung
+Dornenpanzer
+Dornenwurf
+Eisenbusch
+Rückstoß
+Gepanzerter Sturmangriff
+Blutender Dorn
+Schneller Brecher
+|5160
+Wurzeln schlagen
+Stahlrose
+Schwerer Speer
+Dornenwand
+Toxinreinigung
+Gepanzerte Bestie
+Gegenschlag
+Zermalmende Rüstung
+Schild erneuern
+Dornenregen
+|5170
+Zauberschild
+Rittereid
+Dorniges Verhängnis
+Eisrüstung
+Frostberührung
+Gletscherfestung
+Kalte Kette
+Eisspeer
+Frostfalle
+Eisschild
+|5180
+Frostausbruch
+Tiefkühler
+Schneesturm
+Kalte Heilung
+Eistotem
+Gift einfrieren
+Kristallsplitter
+Urteil des Winters
+Wand aus Eis
+Berstende Kälte
+|5190
+Gefrorenes Herz
+Gletscherkollision
+Ewiger Winter
+Stahlplatte
+Laserschweißen
+Verteidigungsturm
+Magnetschild
+Hydraulikfaust
+Elektroschock
+Automatische Reparatur
+|5200
+Metallsturm
+Überladung
+Kurzschluss
+Schwere Kanone
+Gepanzerte Drohne
+Gift ablassen
+Nietenschuss
+Riesenschild
+Funkenball
+Stahlbrecher
+|5210
+Ersatzteil
+Festungsprotokoll
+Weltuntergangsmaschine
+Gifttropfen
+Säureflasche
+Giftexplosion
+Pestratte
+Giftnebel
+Giftiger Schild
+Chemische Falle
+|5220
+Blutvergiftung
+Faulende Heilung
+Doppelte Dosis
+Schlangenbiss
+Säureregen
+Gifttotem
+Paniktrank
+Korrosion
+Tödlicher Trank
+Lähmendes Gift
+|5230
+Alchemistentasche
+Pestausbruch
+Letztes Toxin
+Skelett rufen
+Pestzombie
+Skeletthorde
+Aus dem Grab erwecken
+Leichenexplosion
+Knochenrüstung
+Seelenernte
+|5240
+Knochengolem
+Rüstungsfäule
+Ruf des Todes
+Blutopfer
+Verfluchte Seele
+Heilungsfluch
+Grabraub
+Knochenspeer
+Untote Armee
+Verstummender Schrei
+|5250
+Todesberührung
+Dunkle Auferstehung
+Säure sprühen
+Rostbombe
+Chemiesprüher
+Schmelzfalle
+Brennbares Gas
+Rüstung schmelzen
+Schutzglas
+Zauberlöser
+|5260
+Säurebecken
+Giftiger Rauch
+Schrottsäure
+Säuredrohne
+Neutralisator
+Heilungssabotage
+Drucktank
+Mischung ansetzen
+Doppelreaktion
+Schwere Säure
+|5270
+Reparaturschild
+Säureflut
+Blutnadel
+Schattengift
+Dunkles Totem
+Blutfalle
+Rüstungsbrecher
+Mantel der Nacht
+Lähmender Fluch
+Seele stehlen
+|5280
+Heilung vergiften
+Dunkle Explosion
+Schattenfledermaus
+Blutritual
+Doppelblutung
+Dunkler Schild
+Pestwelle
+Kraftsauger
+Verborgener Dolch
+Zauber der Zerstörung
+|5290
+Ewige Nacht
+Zauber des Schwarzen Lochs
+Berührung des Lichts
+Läuterung
+Heiliger Strahl
+Heilengel
+Lichtschild
+Schutzfalle
+Große Heilung
+Zauber zurückwerfen
+|5300
+Sonnenstich
+Reines Herz
+Lichttotem
+Rüstung zerschlagen
+Göttliche Strafe
+Wiedergeburt
+Welle des Friedens
+Heilige Kette
+Heller Ausbruch
+Seelisches Gleichgewicht
+|5310
+Sonnenschild
+Licht der Endzeit
+Heilkraut
+Kraft der Natur
+Uralter Baum
+Wurzelfalle
+Regeneration
+Efeupeitsche
+Waldgeist
+Giftsauger
+|5320
+Blätterschild
+Sturmstiller
+Wildblume
+Rache der Natur
+Quelle des Lebens
+Lähmende Wurzel
+Sonnenregen
+Steinhaut
+Zorn des Waldes
+Lebender Samen
+|5330
+Wunder der Natur
+Baum des Lebens
+Gegengift
+Lebenstrank
+Trankwerkstatt
+Flaschenexplosion
+Goldener Trank
+Trankfalle
+Säureneutralisator
+Energietrank
+|5340
+Zauberbrechender Trank
+Heilbombe
+Ersatzflasche
+Rüstungstrank
+Großes Gegengift
+Kristalltrank
+Flammentrank
+Volle Erneuerung
+Schildbrechender Trank
+Schnelle Mischung
+|5350
+Heilender Sturm
+Trank der Unsterblichkeit
+Zeitspirale
+Zustand rückgängig
+Sanduhr
+Zeitschlag
+Verzögerter Schild
+Chronoheilung
+Zeitkollaps
+Zauber verlangsamen
+|5360
+Blick in die Zukunft
+Zeitblase
+Spiegelfeld
+Zeittotem
+Rüstungsauflösung
+Endlosschleife
+Schnelles Zurückspulen
+Zeitexplosion
+Alterung
+Genau im Moment
+|5370
+Zeitschloss
+Ende der Zeit
+Runenfunke
+Manakristall
+Runenexplosion
+Zauberbibliothek
+Runenbarriere
+Gegenzauber
+Heilungssperre
+Runenkette
+|5380
+Zeit einfrieren
+Kosmischer Strahl
+Energiebarriere
+Runentotem
+Rüstungsbrechende Rune
+Lähmende Rune
+Zauber vervielfachen
+Sternensturz
+Wissensfluss
+Verstummende Rune
+|5390
+Runenerneuerung
+Letzte Rune
+Spiegelbild
+Gedankenschock
+Illusionsklon
+Trugfalle
+Urknall
+Heilung stehlen
+Gedankenkette
+Illusionsschild
+|5400
+Karte kopieren
+Albtraum
+Totem der Fata Morgana
+Schattenstoß
+Rüstungsillusion
+Lähmender Nebel
+Gedankensturm
+Falsche Macht
+Riss in der Wirklichkeit
+Geistige Balance
+|5410
+Doppelillusion
+Letzte Illusion
+Sternenfunke
+Schicksalslinie
+Sternentotem
+Kosmischer Schild
+Schicksalsfalle
+Heilungslöscher
+Mondlicht
+Meteorschauer
+|5420
+Sternenkonstellation
+Lichtzwilling
+Rüstungsbrechender Strahl
+Lähmende Schwerkraft
+Supernovawellen
+Sternenenergie
+Kosmischer Sturm
+Geistiger Schild
+Galaktisches Urteil
+Ende des Universums
+|5430
+Dimensionsschnitt
+Paralleles Mana
+Dimensionsriss
+Portaltor
+Dimensionsschild
+Übergangsfalle
+Heilung sperren
+Verzerrte Wirklichkeit
+Dimensionsbombe
+Zeitverschiebung
+|5440
+Echototem
+Rüstungslöser
+Lähmendes Portal
+Energieleck
+Doppeldimension
+Spalt der Endzeit
+Nullpunkt
+Dimensionsverbannung
+Schildmauer
+Multiversum-Explosion
+|5450
+Kreuz {0}
+Karo {0}
+Herz {0}
+Pik {0}
+Rot {0}
+Gelb {0}
+Grün {0}
+Blau {0}
+Schwarz {0}
+Okey {0}
+|5460
+von {0:d}
+{0:a}
+von {0:d}
+bei {0:d}
+minus {0}
+{0} Karten sind da
+Hügelstädte
+Nordebene
+Sizilien
+Sardinien
+|5470
+Golf von Neapel
+Stiefelabsatz
+Summe wird {0} oder {1}
+{0} zum Sichern nötig
+{0} Leben verloren
+{0} Leben dazu
+{0} übrig
+jetzt {0}
+Verbrennung {0}
+Gift {0}
+|5480
+Dornen {0}
+Ausweichen {0}
+Blutung {0}
+{0} gekommen
+Zugbeginn
+Du kannst noch {0} Karten spielen
+Keine Karte mehr spielbar
+Dein Team {0} Punkte
+{0} Steine des Gegners
+{0} deiner Steine
+|5490
+ist von Feld {0} auf Feld {1} gezogen und hat einen Stein geschlagen
+ist von Feld {0} auf Feld {1} gezogen und hat einen Stein gefangen
+hat einen Stein von Feld {0} herausgenommen und einen Stein geschlagen
+hat den geschlagenen Stein auf Feld {0} eingesetzt und einen Stein geschlagen
+hat den geschlagenen Stein auf Feld {0} eingesetzt und einen Stein gefangen
+hat {1} auf {0:a} geworfen
+hat {2} auf das Team von {0:d} und {1:d} geworfen
+hat es nicht gewusst
+ist ausgeschieden
+hat ein Paar gespielt, Ziel ist {0}
+|5500
+{0} hat ein Paar gespielt, das Ziel bist du
+Musik
+Gegenstand
+Stadt
+Beruf
+Natur
+Tier
+Wort {0}
+Thema {0}
+{0} Buchstaben
+|5510
+ausgeschieden
+gerettet
+gewonnene Spiele {0}
+Du bist nach vorn gestürmt, du bist bei Meile {0}
+hat vom Stapel {1} gegen {0:a} gespielt
+fährt diese Runde {0} Meilen weiter
+Du hast den Anzeiger gezeigt, {0}
+Du fährst Schulter an Schulter mit {0:d}, {1} und {2}
+ist aus der Sperre von M{0} heraus und hat {1} Punkte bekommen
+Hat die Auktion mit {0} Credits gewonnen: {1}
+|5520
+Meile {0}
+Körper
+Essen
+Obst und Gemüse
+{0} Felder
+Gebot {0}
+Ansage {0}
+Einnahmen {0} Credits, {1} Punkte
+Einnahmen {0} Credits
+Einnahmen {0} Punkte
+|5530
+Du hast {0} Credits, {1} Punkte
+du spielst Weiß
+du spielst Schwarz
+hat {0} Credits gefunden
+der Angriff trifft die eigene Einheit, ohne Einheit gibt es {0} Schaden
+wenn dein Leben unter 15 fällt
+wenn du {0} Karten auf der Hand hast
+deine Handkarten kosten diese Runde {0} Mana weniger, mindestens 1
+hat {0} Credits verloren
+hat eine Karte verloren
+|5540
+eine seltene Karte
+ein Teil
+eine Karte
+keine 200 Meilen benutzt
+Verlängerung
+Strecke auf 1000 Meilen verlängern
+Auf 1000 Meilen verlängern
+700 Meilen und Verlängerung
+bis {0} Punkte
+Galaxie des Schwarzen Lochs M87
+|5550
+verdoppelt sich mit jeder weiteren Linie
+Wohnwagen
+alle drei Runden öffnet sich ein Schild
+das Schwarze Loch zieht nicht an
+das Schwarze Loch schadet nicht
+stiehlt bei einem Block 1 Credit
+wer eindringt, zahlt 2 Credits oder eine Karte, sonst muss er anhalten
+alle zwei Runden 1 Punkt
+bei einer 6 gibt es 6 Punkte, bei einer 1 2 Schaden, sonst 2 Credits
+du verlierst 1 Credit
+|5560
+Du hast deine Flotte aufgestellt
+Du hast deinen Zug verloren
+Du hast den Pişti gewonnen, {0} Punkte
+du kommst {0} Meilen voran
+kurz
+lang
+schnell
+{0}, hat einen Einserpasch geworfen
+{0}, du hast einen Einserpasch geworfen
+Einserpasch
+|5570
+zu Hause
+{0} hat die Runde gewonnen, {1}
+Du hast die Runde gewonnen, {0}
+gewonnene Stiche {0}
+{0} zu Zugbeginn
+Herberge
+Pagode
+Motel
+ohne Einheit gibt es {0} Schaden
+der Angriff trifft die eigene Einheit
+|5580
+ihr Treffer macht {0} mehr
+Letzter Stein Spalte {0} Reihe {1}
+Du hast ein Paar gespielt
+{0} Leben zu Zugbeginn heilen
+Das neue Spiel beginnt gleich
+{0} und {1} nehmen
+Die neue Hand beginnt gleich
+Die neue Runde beginnt gleich
+höchstens {0}
+etwa {0} Minuten
+|5590
+{0} Personen, etwa {1} Minuten
+{0} bis {1} Personen, etwa {2} Minuten
+{0} Minuten
+dein Stein
+Deine Besitzkarten, {0}, zugeklappt
+Deine Besitzkarten, {0}, aufgeklappt
+Mulde {0} des Gegners, {1} Steine
+Mulde {0} des Gegners, leer
+Wohin von Feld {0}?
+{0} du spielst Weiß
+|5600
+{0} du spielst Schwarz
+hat gewählt

@@ -256,7 +256,6 @@ para tomar un guía del desierto
 Tomar un guía del desierto
 ha tomado un guía del desierto
 ha encontrado el camino con la brújula y se ha librado
-brújula
 La vasija de tu excavación está en el museo. Recibe 120 {0}
 Tu camello es terco y le has comprado un saco de dátiles. Paga 40 {0}
 Has ganado el concurso de pesca del Nilo. Recibe 70 {0}
