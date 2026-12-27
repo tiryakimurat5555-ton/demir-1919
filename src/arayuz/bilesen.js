@@ -40,7 +40,7 @@ export const Yazi = React.forwardRef(function Yazi({ boy = 'metin', agirlik = 'd
 });
 
 // Altı nokta: braille hücresi. noktalar 1-6 (sol sütun 1 2 3, sağ sütun 4 5 6)
-export const BRAILLE = { A: '1', B: '12', C: '14', Ç: '16', D: '145', E: '15', F: '124', G: '1245', Ğ: '126', H: '125', I: '35', İ: '24', J: '245', K: '13', L: '123', M: '134', N: '1345', O: '135', Ö: '246', P: '1234', R: '1235', S: '234', Ş: '146', T: '2345', U: '136', Ü: '1256', V: '1236', Y: '13456', Z: '1356' };
+export const BRAILLE = { A: '1', B: '12', C: '14', Ç: '16', D: '145', E: '15', F: '124', G: '1245', Ğ: '126', H: '125', I: '35', İ: '24', J: '245', K: '13', L: '123', M: '134', N: '1345', O: '135', Ö: '246', P: '1234', R: '1235', S: '234', Ş: '146', T: '2345', U: '136', Ü: '1256', V: '1236', Y: '13456', Z: '1356', W: '2456', X: '1346', Q: '12345' };
 export function AltiNokta({ harf, dolu = harf ? BRAILLE[harf] || '' : '123456', boy = 6, renk, bosRenk = 'transparent' }) {
   const { r } = useTema();
   const n = (i) => <View key={i} style={{ width: boy, height: boy, borderRadius: boy, margin: boy * 0.22, backgroundColor: dolu.includes(String(i)) ? renk || r.murekkep : bosRenk }} />;

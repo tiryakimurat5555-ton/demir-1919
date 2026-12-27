@@ -1,5 +1,5 @@
 // araclar/dil/derle.js yazar, elle değiştirme; kaynak araclar/dil/en.tsv
-export const OZEL = {"satranc":[["Kale","Rook"],["Fil","Bishop"],["Vezir","Queen"],["Şah","King"],["At","Knight"],["aldı","captured",1],["{0} aldı","captured {0}"]],"tkm":[["taş","rock"],["Taş","Rock"]],"yalanci":[["bir","ones"],["iki","twos"],["üç","threes"],["dört","fours"],["beş","fives"],["altı","sixes"],["{0} tane {1}","{0} {1}"],["{0} tane {1} dedi","said {0} {1}",1],["Zarlar açıldı. {0}. Birlerle birlikte {1} tane {2} var.","The dice were revealed. {0}. With the ones there are {1} {2}."],["Zarlar açıldı. {0}. Masada {1} tane {2} var.","The dice were revealed. {0}. There are {1} {2} on the table."],["{0}: {1} tane {2}","{0}: {1} {2}"],["Sen: {0} tane {1}","You: {0} {1}"],["{0} tane","{0}"]],"binkm":[["yol {0}","route {0}"],["{0} koruma {1}","{0} safeties {1}"]],"batak":[["kupa","hearts"],["Kupa","Hearts"]],"kelime":[["Kelime {0}. {1} puan.","The word was {0:h}. {1} points."],["Kelime {0}.","The word was {0:h}."],["{0} yanlış, 20 puan kaybettin","{0:h} is wrong, you lost 20 points"],["{0} dedi, yanlış","said {0:h}, wrong",1]],"bilgi":[["{0}, {1} dedin","{0}, you said {1}"]],"dama":[["{0} taş","{0} men"],["Taş","Man"],["taş","man"]],"kaos":[["{0} attın","You discarded {0}"],["{0} attı","discarded {0}",1]]};
+export const OZEL = {"satranc":[["Kale","Rook"],["Fil","Bishop"],["Vezir","Queen"],["Şah","King"],["At","Knight"],["aldı","captured",1],["{0} aldı","captured {0}"],["mat","checkmate"]],"tkm":[["taş","rock"],["Taş","Rock"]],"yalanci":[["bir","ones"],["iki","twos"],["üç","threes"],["dört","fours"],["beş","fives"],["altı","sixes"],["{0} tane {1}","{0} {1}"],["{0} tane {1} dedi","said {0} {1}",1],["Zarlar açıldı. {0}. Birlerle birlikte {1} tane {2} var.","The dice were revealed. {0}. With the ones there are {1} {2}."],["Zarlar açıldı. {0}. Masada {1} tane {2} var.","The dice were revealed. {0}. There are {1} {2} on the table."],["{0}: {1} tane {2}","{0}: {1} {2}"],["Sen: {0} tane {1}","You: {0} {1}"],["{0} tane","{0}"]],"binkm":[["yol {0}","route {0}"],["{0} koruma {1}","{0} safeties {1}"]],"batak":[["kupa","hearts"],["Kupa","Hearts"]],"kelime":[["Kelime {0}. {1} puan.","The word was {0:h}. {1} points."],["Kelime {0}.","The word was {0:h}."],["{0} yanlış, 20 puan kaybettin","{0:h} is wrong, you lost 20 points"],["{0} dedi, yanlış","said {0:h}, wrong",1]],"bilgi":[["{0}, {1} dedin","{0}, you said {1}"]],"dama":[["{0} taş","{0} men"],["Taş","Man"],["taş","man"]],"kaos":[["{0} attın","You discarded {0}"],["{0} attı","discarded {0}",1]]};
 export default [
 "Waiting",
 "Selected, {0}, {1}",
@@ -2356,7 +2356,7 @@ export default [
 "{0}. {1}. {2}. No drones. You have no places.",
 "My square and ahead",
 "choosing, {0} matches",
-"choosing",
+"is choosing",
 "{0}, {1} matches",
 "out, {0} matches",
 "{0} {1}, {2}, {3} matches",
@@ -5589,6 +5589,19 @@ export default [
 "A new hand is about to start",
 "A new round is about to start",
 "at most {0}",
+"about {0} minutes",
+"{0} people, about {1} minutes",
+"{0} to {1} people, about {2} minutes",
+"{0} minutes",
+"your man",
+"Your deeds, {0}, collapsed",
+"Your deeds, {0}, expanded",
+"Opponent's pit {0}, {1} stones",
+"Opponent's pit {0}, empty",
+"Where to from point {0}?",
+"{0} are white",
+"{0} are black",
+"chose",
 "Afghanistan",
 "Andorra",
 "Angola",

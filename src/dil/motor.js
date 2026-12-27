@@ -36,7 +36,8 @@ export function motorKur({ anahtar, ceviri, yuklem = [], dil, ozel = {}, eksik }
     a.forEach((x, j) => { const n = [...new Set(x.match(/\{\d/g) || [])]; if (/^\{\d\}[.!?]?$/.test(x) || [...new Set(b[j].match(/\{\d/g) || [])].some((q) => !n.includes(q)) || n.some((q) => !b[j].includes(q))) return;
       const no = (t) => t.replace(/\{(\d)/g, (_, q) => `{${n.indexOf('{' + q)}`); yeni.push([no(x), no(b[j])]); });
   });
-  for (const [k, c] of yeni) if (!T0.D.has(k) && !kalip.some((x) => x.k === k)) { ekle(k, c); const n = k.replace(/\.$/, ''); if (n !== k && !T0.D.has(n)) ekle(n, c.replace(/\.$/, '')); }
+  const varOlan = new Set(anahtar.map((k) => k.replace(/\.$/, '')));
+  for (const [k, c] of yeni) if (!varOlan.has(k.replace(/\.$/, ''))) { ekle(k, c); const n = k.replace(/\.$/, ''); if (n !== k && !T0.D.has(n)) ekle(n, c.replace(/\.$/, '')); }
   for (const o in ozel) ozel[o].forEach(([k, c, y]) => ekle(k, c, !!y, o));
   // Her kalıp en seyrek tam sözcüğüyle bulunur, metinde o sözcük yoksa hiç denenmez; sabit harfi çok olan önce denenir
   for (let i = kalip.length - 1; i >= 0; i--) if (!R(`[${L}]{2}`).test(kalip[i].k.replace(/\{\d\}/g, ' '))) kalip.splice(i, 1);

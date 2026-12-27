@@ -14,6 +14,9 @@ export const dilKodu = () => sec(ayarOku());
 export const useDil = () => sec(useAyar());
 export const sesDili = () => { const d = dilKodu(); return d === 'tr' ? 'tr-TR' : DILLER[d].ses; };
 
+// Vale, kız, papazın kart üstündeki harfi
+export const dilKarti = () => { const d = dilKodu(); return d === 'tr' ? {} : { 11: DILLER[d].kart[0], 12: DILLER[d].kart[1], 13: DILLER[d].kart[2] }; };
+
 const motorlar = {}, adlar = new Set();
 let oyun = '';
 function motor() {

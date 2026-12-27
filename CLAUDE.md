@@ -149,6 +149,9 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - 18.7 (27 Aralık, Murat: "başka uygulamaya geçmesi oyuncuyu uygulamadan mı atıyor… Uygulamayı kapatırsa bu ses çalmalı. Sunucu bu iki durumu birbirinden ayırabilir herhalde"): sunucu.js `ayrilis` ve `hali`. Uygulama arka plana geçerken `arkaplan` {v, p: işletim sistemi} yollar.
   Kapanış birkaç saniyede duyurulur; başka uygulamadaki ("Başka uygulamada", x.uzakta) 10 dakika çıkmış sayılmaz; önde kopan 15, susan 30 saniye bekler. Android'de arka plandayken kapanan bağlantı da çıkıştır; iPhone'da ilk 3 saniyeden sonrası belirsizdir
   (sistem uyuttuğu uygulamanın bağlantısını kendisi de kapatır), uzakta sayılır. 3 saniye sınırı tahmindir: telefonda denenince düzelt. Oyundaki 45 saniye kuralı değişmedi. testler/hal.test.js.
+- 19.0 (27 Aralık, Murat: "Oyuna şimdiden en yaygın dilleri ekle ve en doğru şekilde çevirelerini yap"): uygulama dilleri. Çeviri yalnız uygulamada, `src/dil` (yol: araclar/dil/OKU.md). Yeni Türkçe metin eklenince cikar.js ve derle.js çalıştırılır,
+  eksik çeviri dil.test.js'i düşürür. Etiket `{...etk('…')}` ile, oyuncunun yazdığı söz `ham()` ile verilir. İlk açılışta telefonun dili, listede yoksa İngilizce; Ayarlar'da ve giriş ekranında "Dil" satırı.
+  Türkçe kalanlar: Kelime Avı'nın sözcükleri ve telefon bildirimleri (sunucudan gelir).
 
 ## Sunucu
 - Galaktik'in Cloudflare hesabında ayrı Worker `masabasi`, ayrı Durable Object. Adresler src/sunucu/ayar.js (önce alan adı, sonra workers.dev yedeği); Murat yeni alan adı alınca başa eklenir.
@@ -162,7 +165,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - Murat (26 Aralık): "Dakika yemeyen güncellemeleri bana tekrardan sormadan yayınlayabilirsin… düzelttikten sonra tekrar sormana gerek yok". İstediği düzeltme bitip sınanınca main'e sormadan gönderilir (bu depo herkese açık, dakika gitmez).
   Kapsam yalnız uygulama güncellemesi: sunucu yenilemesi (gizli Deneme deposu, yaklaşık 2 dakika) ve APK derlemesi için yine sorulur.
 - Murat (27 Aralık): "Dakika harcayan güncellemeleri biriktirip toptan göndeririz". Sunucu işi bitince hemen yenileme teklif etme; burada biriktir, o isteyince ya da birkaç iş olunca tek seferde sor.
-  SUNUCUDA BEKLEYEN: 18.5 (turlar arası 10 saniye, Bin Mil el sonu sözü), 18.7 (çıkan ile başka uygulamaya geçeni ayırma). Yenilenince bu satırı boşalt.
+  SUNUCUDA BEKLEYEN: 18.5 (turlar arası 10 saniye, Bin Mil el sonu sözü), 18.7 (çıkan ile başka uygulamaya geçeni ayırma), 19.0 (masa.js: "toplam 7n" gibi sayı sonuna yapışan n). Yenilenince bu satırı boşalt.
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,
   EXPO_GO_BAGLANTISI satırı. Anahtar yoksa atlar; o zaman Expo iş akışı yayin.yml (mcp workflow_run).
 - runtimeVersion = sürüm 1.0.0. Aethelis APK'sı main kanalı 0.1.0'da; ona güncelleme gitmez.

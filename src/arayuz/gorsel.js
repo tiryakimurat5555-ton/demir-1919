@@ -1,4 +1,5 @@
 // Çizimler: kart, taş, zar, domino, satranç taşı, oyun ve kişi simgeleri. Hepsi kodla (SVG) çizilir.
+import { cv, dilKarti } from '../dil';
 import { buyukHarf } from '../cekirdek/dil';
 import React, { useEffect, useRef } from 'react';
 import { Animated, Platform, View } from 'react-native';
@@ -32,7 +33,7 @@ export function Kart({ g, en = 58 }) {
   const renk = g.s === 1 || g.s === 2 ? r.kirmizi : r.siyah, resimli = g.d > 10;
   return (
     <View style={kutu(r, en, boy)}>
-      <T renk={renk} boy={en * 0.5} stil={{ position: 'absolute', left: en * 0.1, top: en * 0.04, letterSpacing: g.d === 10 ? -2 : 0 }}>{KISA[g.d]}</T>
+      <T renk={renk} boy={en * 0.5} stil={{ position: 'absolute', left: en * 0.1, top: en * 0.04, letterSpacing: g.d === 10 ? -2 : 0 }}>{dilKarti()[g.d] || KISA[g.d]}</T>
       {resimli ? <>
         <View style={{ position: 'absolute', left: en * 0.09, top: en * 0.62 }}><TurSimge s={g.s} boy={en * 0.36} /></View>
         <View style={{ position: 'absolute', right: en * 0.05, bottom: 0, overflow: 'hidden', borderBottomRightRadius: en * 0.1 }}><Svg width={en * 0.66} height={en * 0.8} viewBox="0 0 60 72">{RESIMLI[g.d](renk)}</Svg></View>
@@ -269,7 +270,7 @@ const CIZ = {
 const BUYUT = { pisti: 1.28, papaz: 1.12, yirmibir: 1.28, renk: 1.2, batak: 0.84, blof: 1.12, okey: 1.15 };
 export function OyunSimge({ o, boy = 76 }) {
   const { r } = useTema();
-  const harf = o.ad[0] === '1' ? 'O' : buyukHarf(o.ad[0]);
+  const ad = cv(o.ad), harf = ad[0] === '1' ? 'O' : buyukHarf(ad[0]);
   return (
     <View style={{ width: boy, height: boy * 1.2, borderRadius: boy * 0.13, backgroundColor: r.fildisi, borderBottomWidth: boy * 0.08, borderBottomColor: TUR_RENK[o.tur], alignItems: 'center', justifyContent: 'center' }}>
       <Svg width={boy * 0.8} height={boy * 0.8} viewBox="0 0 100 100" style={{ marginBottom: boy * 0.08 }}><G transform={BUYUT[o.id] ? `translate(50 50) scale(${BUYUT[o.id]}) translate(-50 -50)` : undefined}>{CIZ[o.id]}</G></Svg>

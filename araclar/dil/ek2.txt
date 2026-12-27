@@ -89,3 +89,19 @@ Yeni tur birazdan başlıyor
 Dil
 Dil değişti
 en çok {0}
+{0} kişi
+{0} ile {1} kişi
+yaklaşık {0} dakika
+{0} kişi, yaklaşık {1} dakika
+{0} ile {1} kişi, yaklaşık {2} dakika
+{0} dakika
+taşın
+Tapuların, {0}, kapalı
+Tapuların, {0}, açık
+Rakibin {0}. kuyusu, {1} taş
+Rakibin {0}. kuyusu, boş
+{0}. hane nereye?
+{0} beyazsın
+{0} siyahsın
+P seçti
+P seçiyor

@@ -2351,7 +2351,7 @@ Kendi gemim	My ship
 {0}. {1}. {2}. Drone yok. Bölgen yok.	{0}. {1}. {2}. No drones. You have no places.
 Bulunduğum kare ve önüm	My square and ahead
 seçiyor, {0} maç	choosing, {0} matches
-seçiyor	choosing
+seçiyor	is choosing
 {0}, {1} maç	{0}, {1} matches
 elendi, {0} maç	out, {0} matches
 {0} {1}, {2}, {3} maç	{0} {1}, {2}, {3} matches
@@ -5529,7 +5529,6 @@ sözü {0}	call {0}
 Kart hakkın bitti. Kara Delik iç kat {0}	No card plays left. Black Hole at inner ring {0}
 sen beyazsın	you are white
 sen siyahsın	you are black
-{0} tur kilitli	locked for {0} turns
 {0} kredi buldu	found {0} credits
 saldırı kendi birimine döner, birimi yoksa {0} hasar alır	the attack turns on their own unit, or if they have none, they take {0} damage
 canın 15 altına inince	when your health falls below 15
@@ -5589,3 +5588,16 @@ Dil	Language
 Dil değişti	Language changed
 Masabaşı'nda {0} oynuyoruz, sen de gel. Masa numarası {1}.	We're playing {0} on Masabaşı, come and join us. Table number {1}.
 en çok {0}	at most {0}
+yaklaşık {0} dakika	about {0} minutes
+{0} kişi, yaklaşık {1} dakika	{0} people, about {1} minutes
+{0} ile {1} kişi, yaklaşık {2} dakika	{0} to {1} people, about {2} minutes
+{0} dakika	{0} minutes
+taşın	your man
+Tapuların, {0}, kapalı	Your deeds, {0}, collapsed
+Tapuların, {0}, açık	Your deeds, {0}, expanded
+Rakibin {0}. kuyusu, {1} taş	Opponent's pit {0}, {1} stones
+Rakibin {0}. kuyusu, boş	Opponent's pit {0}, empty
+{0}. hane nereye?	Where to from point {0}?
+{0} beyazsın	{0} are white
+{0} siyahsın	{0} are black
+seçti	chose
