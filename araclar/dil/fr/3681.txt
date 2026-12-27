@@ -1,0 +1,683 @@
+Salon de thé
+Brouillard épais
+Passage du pont
+Métro
+à la Tour de l'horloge
+s'est arrêté à la Tour de l'horloge
+en s'arrêtant à la Tour de l'horloge
+au Passage du pont
+s'est promené sur le Chemin du marais
+|3690
+s'est reposé au Salon de thé
+au Salon de thé
+a ouvert la boîte aux lettres
+a pris le métro jusqu'à l'autre station
+t'emmène à l'autre station de Métro
+s'est perdu dans le brouillard épais et reste bloqué au Chemin du marais
+est sorti du brouillard et a retrouvé la route
+a attendu que le brouillard se lève
+pour prendre un guide
+Prendre un guide
+|3700
+a pris un guide
+a trouvé la route avec sa lampe antibrouillard et s'est libéré
+lampe antibrouillard
+Ta citrouille a gagné à la foire du village. Reçois 120 {0}
+Le vent a retourné ton parapluie. Paie 30 {0}
+Tu as monté la garde au clocher. Reçois 60 {0}
+Tu as rendu un livre à la bibliothèque avec dix ans de retard. Paie 50 {0}
+Tu as trouvé un tableau de valeur au grenier. Reçois 180 {0}
+Une mouette a volé ton poisson, tu en as racheté un. Paie 40 {0}
+Chaque lecteur de ton histoire policière t'a donné 30 {0}
+|3710
+Tu as offert thé et biscuits à toute la table. Paie 20 {0} à chaque joueur
+Midi a sonné. Va à la Tour de l'horloge
+Tu as oublié de rouler à gauche. Recule de trois étapes
+Un gardien aimable t'emmène à la ligne de transport la plus proche
+À York, il y a une balade sur les remparts. Vas-y
+À Liverpool, la fête du port commence. Vas-y
+On n'y voit rien
+Les cheminées de tes constructions ont été ramonées. Paie 30 {0} par niveau
+Tes jardins sont élus jardins de l'année. Reçois 15 {0} par titre
+Tu as ramené des moutons égarés. Reçois 80 {0}
+|3720
+Ta bouilloire a explosé, il a fallu repeindre la cuisine. Paie 70 {0}
+Le gardien du phare t'a donné une lampe antibrouillard. Garde-la pour te libérer
+Tu as trouvé une bonne lampe antibrouillard aux puces. Garde-la pour te libérer
+Allemagne
+maison de vigneron
+château allemand
+=
+=
+=
+=
+|3730
+=
+Dresde
+=
+Fribourg
+=
+Hamelin
+Brême
+Coblence
+=
+Cologne
+|3740
+=
+Nuremberg
+=
+Hambourg
+Munich
+=
+Téléphérique
+Bateau du Rhin
+Ligne de tram
+Train rapide
+|3750
+Atelier d'horlogerie
+Usine de pain
+Gare centrale
+Petite annonce
+Longue file
+Pâtisserie
+Travaux routiers
+Autobahn
+à la Gare centrale
+s'est arrêté à la Gare centrale
+|3760
+en s'arrêtant à la Gare centrale
+a mangé un bretzel dans la Longue file
+s'est reposé à la Pâtisserie
+à la Pâtisserie
+a lu une petite annonce
+a pris l'autoroute et avance de quatre étapes
+fait avancer de quatre étapes
+est tombé sur des travaux et reste bloqué dans la Longue file
+est sorti de la file et repart
+attend toujours dans la file
+|3770
+pour appeler une dépanneuse
+Appeler une dépanneuse
+a appelé une dépanneuse
+a trouvé une déviation sur la carte et s'est libéré
+carte routière
+Ton coucou a gagné un prix à l'exposition. Reçois 120 {0}
+Tu as jeté des bouteilles dans le mauvais conteneur. Paie 30 {0}
+Tu as compté trois cents sortes de pain à la boulangerie. Reçois 70 {0}
+Tu as oublié de composter ton billet. Paie 60 {0}
+Un collectionneur a acheté la vieille voiture de ton garage. Reçois 190 {0}
+|3780
+Tu as tondu la pelouse un dimanche, les voisins se sont plaints. Paie 50 {0}
+Tu as dirigé la chorale de la forêt, chaque joueur t'a donné 30 {0}
+Tu as offert à tous un gâteau aux marrons. Paie 20 {0} à chaque joueur
+Le train part à l'heure. Va à la Gare centrale
+Tu as pris la mauvaise sortie. Recule de deux étapes
+Les renseignements t'envoient à la ligne de transport la plus proche
+À Brême, les musiciens de rue se retrouvent. Vas-y
+À Cologne, le carnaval a commencé. Vas-y
+Des cônes orange apparaissent
+Les poutres de tes constructions ont été refaites. Paie 30 {0} par niveau
+|3790
+Tes panneaux solaires ont gagné un prix. Reçois 15 {0} par titre
+Ton chien est le plus vieux à finir la course cycliste. Reçois 80 {0}
+Tu as cassé un verre consigné. Paie 40 {0}
+Tu as trouvé une carte routière précise à la station-service. Garde-la pour te libérer
+Un chauffeur à la retraite t'a donné sa carte routière. Garde-la pour te libérer
+Japon
+maison de thé
+Abashiri
+=
+=
+|3800
+=
+=
+=
+=
+Kagoshima
+Nagasaki
+=
+=
+Hiroshima
+=
+|3810
+=
+Kanazawa
+=
+=
+=
+=
+=
+Train de montagne
+Ferry de l'île
+Métro de la ville
+|3820
+Moulin à riz
+Atelier de papier
+Porte rouge
+Papier de la chance
+Temple de la montagne
+Typhon
+Fête des cerisiers en fleurs
+à la Porte rouge
+s'est arrêté à la Porte rouge
+en s'arrêtant à la Porte rouge
+|3830
+s'est promené au jardin du Temple de la montagne
+s'est reposé aux Thermes
+aux Thermes
+a tiré un papier de la chance
+a accroché une lanterne à la Fête des cerisiers en fleurs, de chaque joueur
+te rapporte 25 yens de chaque joueur
+a été pris dans le typhon et reste bloqué au Temple de la montagne
+a vu la pluie s'arrêter et repart
+a attendu au temple que la pluie s'arrête
+pour appeler le véhicule de montagne
+|3840
+Appeler le véhicule de montagne
+a appelé le véhicule de montagne
+a ouvert son parapluie solide et s'est libéré
+parapluie solide
+Ta grue en papier est exposée. Reçois 120 {0}
+Tu t'es endormi dans le train jusqu'au terminus. Paie 40 {0}
+On t'a applaudi à la soirée poésie. Reçois 60 {0}
+Les cerfs ont mangé ta carte, tu en as racheté une. Paie 30 {0}
+Ton petit pin a remporté le premier prix. Reçois 180 {0}
+Dix canettes sont tombées d'un coup du distributeur. Paie 60 {0}
+|3850
+Chaque spectateur de ton concert de tambour a donné 30 {0}
+Tu as rapporté des cadeaux de voyage à tous. Paie 20 {0} à chaque joueur
+C'est le nouvel an. Va à la Porte rouge
+Tu as oublié tes chaussons à l'auberge. Recule de trois étapes
+Un agent de la gare t'emmène à la ligne de transport la plus proche
+À Kyoto, une cérémonie du thé t'attend. Vas-y
+À Sapporo, on sculpte la neige. Vas-y
+Les nuages tournent vite
+Les portes en papier de tes constructions ont été refaites. Paie 30 {0} par niveau
+Ta rue est la plus propre du quartier. Reçois 15 {0} par titre
+|3860
+Tu as rapporté un portefeuille perdu. Reçois 90 {0}
+En aspirant tes nouilles, tu as éclaboussé la cravate du voisin. Paie 50 {0}
+Un artisan t'a fabriqué un parapluie solide. Garde-le pour te libérer
+Les objets trouvés ont retrouvé ton parapluie solide. Garde-le pour te libérer
+Égypte
+tente
+Bahariya
+Siwa
+Tanta
+Mansourah
+|3870
+Rosette
+Minya
+Assiout
+Sohag
+Suez
+Ismaïlia
+Port-Saïd
+=
+Hurghada
+=
+|3880
+Edfou
+Assouan
+Louxor
+Gizeh
+Alexandrie
+Le Caire
+Caravane de chameaux
+Train du désert
+Barque à voile
+Bateau du Nil
+|3890
+Palmeraie
+Atelier de papyrus
+Embarcadère du Nil
+Papyrus
+Oasis isolée
+Jardin du thé à la menthe
+Tempête de sable
+Passage du canal
+Bazar couvert
+à l'Embarcadère du Nil
+|3900
+s'est arrêté à l'Embarcadère du Nil
+en s'arrêtant à l'Embarcadère du Nil
+au Passage du canal
+a bu de l'eau à l'Oasis isolée
+s'est reposé au Jardin du thé à la menthe
+au Jardin du thé à la menthe
+a déroulé un papyrus
+au Bazar couvert
+rapporte dix fois ton lancer
+a été pris dans la tempête de sable et reste bloqué à l'Oasis isolée
+|3910
+s'est dégagé du sable et repart
+a attendu la fin de la tempête
+pour prendre un guide du désert
+Prendre un guide du désert
+a pris un guide du désert
+a trouvé la route avec sa boussole et s'est libéré
+boussole
+La jarre de tes fouilles est au musée. Reçois 120 {0}
+Ton chameau est têtu, tu lui as acheté un sac de dattes. Paie 40 {0}
+Tu as gagné le concours de pêche du Nil. Reçois 70 {0}
+Tu as perdu en marchandant. Paie 60 {0}
+|3920
+Tu as déchiffré une écriture ancienne, les savants te récompensent. Reçois 180 {0}
+Ton chapeau s'est envolé en haut de la pyramide. Paie 30 {0}
+Chaque auditeur de ton concert d'oud a donné 30 {0}
+Tu as offert le thé à la menthe à tous. Paie 20 {0} à chaque joueur
+Le bateau part. Va à l'Embarcadère du Nil
+Tu as confondu les dunes. Recule de trois étapes
+Un guide du désert te dépose à la ligne de transport la plus proche
+À Louxor, il y a un tour en montgolfière. Vas-y
+À Rosette, on a trouvé une pierre ancienne. Vas-y
+L'horizon a jauni
+|3930
+On a déblayé le sable devant tes constructions. Paie 30 {0} par niveau
+Tes auvents ont ravi les voyageurs. Reçois 15 {0} par titre
+Tu as retrouvé le chat du musée. Reçois 80 {0}
+La voile de ta barque s'est déchirée. Paie 70 {0}
+Tu as trouvé une boussole dans le sable. Garde-la pour te libérer
+Le capitaine t'a donné sa boussole. Garde-la pour te libérer
+États-Unis
+dollars
+dollars
+dollars
+|3940
+ranch
+gratte-ciel
+=
+=
+=
+=
+=
+=
+=
+=
+|3950
+La Nouvelle-Orléans
+=
+=
+=
+=
+=
+=
+=
+=
+=
+|3960
+=
+=
+Car longue distance
+Bateau à vapeur
+Train transcontinental
+Vol intérieur
+Silo à maïs
+Puits de pétrole
+Station-service du bourg
+Annonce radio
+|3970
+Abri souterrain
+Restaurant routier
+Tornade
+Rodéo
+à la Station-service du bourg
+s'est arrêté à la Station-service du bourg
+en s'arrêtant à la Station-service du bourg
+a fait une pause devant l'Abri souterrain
+s'est reposé au Restaurant routier
+au Restaurant routier
+|3980
+a écouté une annonce radio
+au Rodéo
+rapporte 120 si tu fais sept ou plus, sinon coûte 40
+a fui la tornade et reste bloqué à l'Abri souterrain
+a ouvert la trappe et repart
+attend toujours dans l'abri
+pour appeler le pick-up de secours
+Appeler le pick-up
+a appelé le pick-up
+a entendu à la radio à piles que le ciel se dégage et s'est libéré
+|3990
+radio à piles
+Ta citrouille géante a battu le record de la foire. Reçois 130 {0}
+Un pneu de ta caravane a crevé. Paie 50 {0}
+Tu as vendu tes vieux disques au vide-grenier. Reçois 70 {0}
+Un raton laveur a vidé le frigo. Paie 40 {0}
+Ta bande dessinée est publiée. Reçois 180 {0}
+Tu as roulé trop vite dans le bourg. Paie 80 {0}
+Tu as joué de la trompette dans la fanfare, chaque joueur t'a donné 30 {0}
+Tu as offert à tous une tarte aux pommes. Paie 20 {0} à chaque joueur
+C'est l'heure de faire le plein. Va à la Station-service du bourg
+|4000
+Tu as raté la sortie. Recule de deux étapes
+Un camionneur te dépose à la ligne de transport la plus proche
+À La Nouvelle-Orléans, c'est la fête dans la rue. Vas-y
+À Seattle, on court sous la pluie. Vas-y
+Le ciel est devenu vert
+Les enseignes de tes constructions ont été changées. Paie 30 {0} par niveau
+Tu es élu hôte le plus souriant de la route. Reçois 15 {0} par titre
+Tu as rattrapé un veau échappé. Reçois 80 {0}
+Tu t'es perdu dans le labyrinthe de maïs. Paie 30 {0}
+Tu as trouvé dans un tiroir une radio à piles qui marche. Garde-la pour te libérer
+|4010
+Le shérif t'a laissé sa radio à piles. Garde-la pour te libérer
+double deux
+double trois
+double quatre
+double cinq
+double six
+sur la barre
+Backgammon
+Ramène tes pions chez toi et sors-les avant ton adversaire.
+Les cases sont numérotées de ton côté : 24 est la plus loin, 1 la plus proche. Tes pions vont de 24 vers 1. De 6 à 1, c'est ta maison.
+|4020
+Tu lances deux dés, chacun fait avancer un pion d'autant de cases. Avec un double, tu joues quatre fois. Si c'est possible, tu dois jouer tous les dés.
+Tu ne peux pas aller sur une case tenue par deux pions adverses ou plus. S'il n'y en a qu'un, tu le frappes ; il rentre par la maison adverse. Tant que tu as un pion sur la barre, tu ne peux pas en jouer un autre.
+Quand tous tes pions sont dans ta maison, tu commences à les sortir. Le premier qui sort ses quinze pions gagne la partie.
+Si tu frappes dans ta maison avec un pion seul, tu ne peux pas repartir avec lui au même tour ; tu le couvres avec un autre ou tu le laisses découvert.
+Si l'adversaire n'a sorti aucun pion, c'est un gammon et deux points. Le gagnant commence la partie suivante.
+Gülbahar
+Les quinze pions partent de la case 24. Les deux joueurs vont dans le même sens et on ne frappe pas : un seul pion adverse ferme une case. Après les trois premiers lancers de chacun, qui fait un double le joue, puis joue tous les doubles supérieurs jusqu'au six ; quand il est bloqué, son tour s'arrête.
+Prison
+Les quinze pions partent de la case 24. Si tu arrives sur un pion adverse seul, tu ne le frappes pas, tu le fais prisonnier : il ne bouge plus tant que tu restes, et la case compte comme à toi. Faire prisonnier le dernier pion de la case de départ adverse donne un gammon.
+Backgammon à trois points
+|4030
+Si l'adversaire n'a sorti aucun pion et en a encore un sur la barre ou dans ta maison, cela vaut trois points.
+Frapper et repartir chez soi
+Interdit
+Permis
+Oui, trois points
+Points pour gagner
+{0} a fait {1}, {2} a fait {3}. {4} commence.
+a fait {0} {1}, {2}
+ne peut jouer nulle part
+a sorti un pion de la case {0}
+|4040
+a rentré son pion à la case {0}
+a joué de la case {0} à la case {1}
+{0} {1} et a fait un prisonnier.
+{0} {1} et a frappé un pion.
+{0} et a fait un prisonnier
+{0} et a frappé un pion
+a fait prisonnier le pion mère adverse
+a gagné un backgammon et marqué trois points
+a gagné un gammon et marqué deux points
+a gagné la partie
+|4050
+points
+Score {0} {1}, {2} {3}.
+Ensuite {0} {1}.
+ne peut pas jouer le dé restant
+, dessous ton pion prisonnier
+, dessous un pion adverse prisonnier
+Case {0}, {1} pions à toi{2}
+Case {0}, {1} pions adverses{2}
+Case {0}, vide
+Dé restant {0}, puis {1}
+|4060
+Dé restant {0}
+L'adversaire joue
+{0} sur la barre
+{0} pions
+chemin {0}
+{0} points, {1} pions sortis, chemin restant {2}, {3} sur la barre
+{0} points, {1} pions sortis, chemin restant {2}
+{0} pions sortis, chemin restant {1}, {2} sur la barre
+{0} pions sortis, chemin restant {1}
+Sortir, avec {0}
+|4070
+À la case {0}, avec {1}, fait un prisonnier
+À la case {0}, avec {1}, frappe
+À la case {0}, avec {1}
+À la case {0}, avec {1}, fait une porte
+À la case {0}, avec {1}, reste découvert
+Papier
+Ciseaux
+Lézard
+Spock
+Puits
+|4080
+papier
+casse ciseaux
+écrase lézard
+enveloppe pierre
+réfute Spock
+couvre le puits
+coupe papier
+décapite lézard
+mange papier
+empoisonne Spock
+|4090
+vaporise pierre
+brise ciseaux
+avale pierre
+avale ciseaux
+Pierre, papier, ciseaux
+Devine le choix de ton adversaire et gagne trois tours en premier.
+Les deux joueurs choisissent en secret pierre, papier ou ciseaux ; les choix sont révélés en même temps.
+Pierre casse ciseaux, ciseaux coupe papier, papier enveloppe pierre. Si les choix sont pareils, on rejoue le tour.
+Le premier qui gagne le nombre de tours fixé l'emporte.
+Avec puits
+|4100
+Le puits avale pierre et ciseaux, le papier couvre le puits.
+Lézard et Spock
+Lézard mange papier et empoisonne Spock. Spock brise ciseaux et vaporise pierre. Pierre écrase lézard, ciseaux décapite lézard, papier réfute Spock.
+Tours à gagner
+Les choix sont secrets et révélés ensemble.
+Tu as choisi {0}.
+Toi {0}, {1} {2}.
+Égalité, on recommence.
+a gagné le tour, {0} {1}. {2} {3}, {4} {5}
+{0} {1}, tu as gagné le tour. {2} {3}, {4} {5}
+|4110
+Fais ton choix
+Tu as choisi {0}, en attente de l'adversaire
+{0} tours
+Dernier tour
+Pas encore joué
+Ton choix
+première ligne
+deux lignes
+Tombola
+Tire des numéros du sac et remplis ta carte en premier.
+|4120
+Chaque carte porte quinze numéros de 1 à 90, cinq par ligne.
+Chacun tire à son tour un numéro du sac. S'il est sur ta carte, il se couvre tout seul.
+Le premier qui remplit une ligne gagne la première ligne, le premier à deux lignes gagne les deux lignes, et qui remplit toute la carte fait tombola.
+La première ligne vaut 1 point, deux lignes 2 et la tombola 5. Ceux qui y arrivent en même temps marquent tous.
+Jouer avec plusieurs cartes
+Chacun peut prendre deux ou trois cartes. Chaque carte compte à part ; tu gagnes le prix avec la première remplie.
+Cartes par personne
+Nombre de parties
+Partie {0}. Les cartes sont distribuées, 90 numéros dans le sac.
+a tiré {0}
+|4130
+{0} est sur ta carte {1}, il reste {2} numéros.
+Tu as {0}, il reste {1} numéros.
+a fait {0}
+Dernier numéro {0}
+Le sac est prêt
+encore {0} numéros, {1} points
+Derniers numéros
+Aucun numéro tiré pour l'instant
+Ta carte {0}
+Ta carte
+|4140
+Ligne {0}, reste : {1}
+Ligne {0}, remplie
+Tirer un numéro
+{0} numéros dans le sac. Prochain prix : {1}.
+{0} numéros dans le sac. Plus de prix.
+trois
+quatre
+cinq
+six
+Les dés sont lancés, {0} dés sur la table.
+|4150
+Tes dés {0}.
+Dés Menteurs
+Toi seul sais ce qu'il y a sous ton gobelet. Annonce ou démasque.
+Chacun a cinq dés et ne connaît que les siens.
+À tour de rôle, vous annoncez quelque chose sur tous les dés de la table : par exemple « quatre cinq ». L'annonce suivante doit augmenter la quantité ou, à quantité égale, le chiffre.
+Les un sont des jokers et valent n'importe quel chiffre. On n'annonce pas les un.
+Si tu n'y crois pas, tu dis « Menteur » et les dés sont révélés. Si l'annonce est fausse, son auteur perd un dé ; sinon c'est celui qui a douté.
+Qui n'a plus de dés est éliminé, le dernier en jeu gagne. Le dernier à avoir perdu un dé ouvre le tour.
+Sans joker
+Les un ne sont pas des jokers mais un chiffre normal que l'on peut annoncer.
+|4160
+Perudo
+Les un sont des jokers, mais on peut aussi les annoncer. En passant aux un, la quantité est divisée par deux, arrondie au-dessus ; pour revenir à un autre chiffre, il faut le double plus un. On n'ouvre pas avec les un. Qui tombe pour la première fois à un seul dé ouvre le tour ; pendant ce tour il n'y a pas de joker et seuls ceux qui ont un dé peuvent changer de chiffre.
+Dire Exact
+Si tu penses à ton tour que l'annonce est exacte, tu dis Exact. Si c'est juste, tu récupères un dé, sinon tu en perds un.
+Les un sont jokers
+Dés au départ
+a dit Exact
+a dit Menteur
+Les dés sont révélés. {0}. Avec les un, il y a {1} {2}.
+Les dés sont révélés. {0}. Sur la table, il y a {1} {2}.
+|4170
+a trouvé juste et a {0} dés
+C'est exact, tu as {0} dés
+a perdu un dé
+{0} n'a plus qu'un dé. Pas de joker pendant ce tour, le chiffre ne change pas.
+Menteur !
+Exact
+Les un
+Combien de un ?
+{0} un
+{0} de quel chiffre ?
+|4180
+{0} {1}
+Toi : {0} {1}
+{0} : {1} {2}
+Fais la première annonce
+En attente de la première annonce
+{0} dés
+Dernière annonce
+Aucune annonce pour l'instant
+Tes dés
+Tes dés : {0}
+|4190
+Tu n'as plus de dés
+Un, joker
+{0} dés sur la table. Les un sont jokers.
+{0} dés sur la table. Pas de joker.
+léger
+maison
+Connexion perdue, reconnexion en cours.
+Le serveur ne répond pas, réessaie.
+Pas de connexion internet.
+Quel est le plus grand lac de Turquie ?
+|4200
+Lac de Van
+Lac Tuz
+Lac de Beyşehir
+Lac d'İznik
+Quelle est la plus haute montagne de Turquie ?
+Mont Ararat
+=
+=
+Mont Süphan
+Quel est le plus long fleuve entièrement en Turquie ?
+|4210
+=
+=
+Euphrate
+=
+Quel est le plus grand océan du monde ?
+Océan Pacifique
+Océan Atlantique
+Océan Indien
+Océan Arctique
+Quelle est la capitale du Japon ?
+|4220
+Pékin
+Quelle est la capitale de l'Australie ?
+=
+Sydney
+=
+=
+Quelle est la capitale du Canada ?
+=
+=
+Montréal
+|4230
+=
+Quelle langue parle-t-on le plus au Brésil ?
+Portugais
+Espagnol
+Français
+Italien
+Quelle région de Turquie est connue pour ses cheminées de fées ?
+Cappadoce
+=
+Dans quelle province de Turquie se trouve Pamukkale ?
+|4240
+=
+=
+=
+=
+Dans quelle province de Turquie se trouve le monastère de Sumela ?
+=
+=
+=
+=
+Quelles deux mers relie le détroit des Dardanelles ?
+|4250
+Égée et Marmara
+Noire et Marmara
+Méditerranée et Égée
+Noire et Égée
+À quelle mer le Bosphore relie-t-il la mer de Marmara ?
+Mer Noire
+Mer Égée
+Mer Méditerranée
+Mer Caspienne
+Sur quel continent sont les pyramides d'Égypte ?
+|4260
+Afrique
+Asie
+Europe
+Amérique du Sud
+Quelle est la plus haute montagne du monde ?
+=
+Kilimandjaro
+=
+Dans quel pays se trouve Venise ?
+Grèce
+|4270
+Espagne
+France
+En combien de régions géographiques la Turquie est-elle divisée ?
+Sept
+Six
+Huit
+Cinq
+Combien de provinces compte la Turquie ?
+Dans quelle province de Turquie sont les statues géantes du mont Nemrut ?
+=
+|4280
+=
+=
+=
+Quelle est la capitale de la Norvège ?
+=
+=
+=
+Copenhague
+En quelle année la République de Turquie a-t-elle été proclamée ?
+En quelle année la Grande Assemblée nationale de Turquie a-t-elle ouvert ?
+|4290
+En quelle année les Ottomans ont-ils pris Istanbul ?
+En quelle année a eu lieu la bataille de Manzikert ?
+En quelle année Atatürk a-t-il débarqué à Samsun ?
+En quelle année l'alphabet turc a-t-il été réformé ?
+De quelle civilisation Hattusa était-elle la capitale ?
+Hittites
+Lydiens
+Ourartéens
+Phrygiens
+Quelle civilisation est connue pour avoir utilisé la première des pièces de monnaie ?
+|4300
+Sumériens

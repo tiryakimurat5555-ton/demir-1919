@@ -3678,3 +3678,624 @@ Yün fabrikası	Wollfabrik
 Saat kulesi	Uhrturm
 Posta kutusu	Briefkasten
 Bataklık yolu	Moorweg
+Çay salonu	Teestube
+Yoğun sis	Dichter Nebel
+Köprü geçişi	Brückenübergang
+Yeraltı treni	U-Bahn
+Saat kulesinden	am Uhrturm
+Saat kulesinde durdu	hat am Uhrturm gehalten
+Saat kulesinde durup	beim Halt am Uhrturm
+Köprü geçişinde	am Brückenübergang
+Bataklık yolu kıyısında yürüyüş yaptı	ist am Moorweg spazieren gegangen
+Çay salonunda dinlendi	hat sich in der Teestube ausgeruht
+Çay salonunda	in der Teestube
+posta kutusunu açtı	hat den Briefkasten geöffnet
+yeraltı trenine bindi, öteki istasyonda indi	ist mit der U-Bahn zur anderen Station gefahren
+öteki Yeraltı treni istasyonuna götürür	bringt dich zur anderen U-Bahn-Station
+yoğun siste yolunu yitirdi, Bataklık yolu durağında mahsur kaldı	hat sich im dichten Nebel verirrt und sitzt am Moorweg fest
+sisin içinden çıktı, yolu buldu	hat aus dem Nebel herausgefunden
+sisin dağılmasını bekledi	hat gewartet, bis sich der Nebel lichtet
+rehber tutmak için	für einen Führer
+Rehber tut	Führer nehmen
+rehber tuttu	hat einen Führer genommen
+sis feneriyle yolu buldu, kurtuldu	hat mit der Nebellampe den Weg gefunden und ist frei
+sis feneri	Nebellampe
+Balkabağın köy fuarında birinci oldu. 120 {0} al	Dein Kürbis hat auf der Dorfschau gewonnen. Nimm 120 {0}
+Şemsiyen rüzgârda ters döndü. 30 {0} öde	Der Wind hat deinen Regenschirm umgestülpt. Zahl 30 {0}
+Çan kulesinde nöbet tuttun. 60 {0} al	Du hast im Glockenturm Wache gehalten. Nimm 60 {0}
+Kütüphane kitabını on yıl geç getirdin. 50 {0} öde	Du hast ein Bibliotheksbuch zehn Jahre zu spät zurückgebracht. Zahl 50 {0}
+Tavan arasında değerli bir tablo buldun. 180 {0} al	Du hast auf dem Dachboden ein wertvolles Gemälde gefunden. Nimm 180 {0}
+Martı balığını kaptı, yenisini aldın. 40 {0} öde	Eine Möwe hat dir den Fisch geklaut, du hast einen neuen gekauft. Zahl 40 {0}
+Dedektif hikâyeni okuyan herkes sana 30 {0} verdi	Alle haben deine Detektivgeschichte gelesen und dir 30 {0} gegeben
+Bütün masaya çay ve kurabiye ısmarladın. Oyunculara 20’şer {0} öde	Du hast dem ganzen Tisch Tee und Gebäck spendiert. Zahl jedem Spieler 20 {0}
+Çan on ikiyi vurdu. Saat kulesine git	Die Glocke hat zwölf geschlagen. Geh zum Uhrturm
+Yolun solundan gitmeyi unuttun. Üç durak geri dön	Du hast den Linksverkehr vergessen. Geh drei Stationen zurück
+Nazik bir bekçi seni en yakın ulaşım hattına götürüyor	Ein freundlicher Wachmann bringt dich zur nächsten Verkehrslinie
+York’ta eski surlar yürüyüşü var. Oraya git	In York gibt es einen Rundgang auf der alten Stadtmauer. Geh dorthin
+Liverpool’da rıhtım şenliği başlıyor. Oraya git	In Liverpool beginnt das Hafenfest. Geh dorthin
+Göz gözü görmüyor	Man sieht die Hand vor Augen nicht
+Yapılarının bacaları temizlendi. Her basamak için 30 {0} öde	Die Schornsteine deiner Bauten wurden gefegt. Zahl 30 {0} je Stufe
+Bahçelerin yılın bahçesi seçildi. Her tapun için 15 {0} al	Deine Gärten sind die Gärten des Jahres. Nimm 15 {0} je Besitzkarte
+Kaçan koyunları ağıla soktun. 80 {0} al	Du hast entlaufene Schafe zurückgetrieben. Nimm 80 {0}
+Düdüklü çaydanlığın patladı, mutfağı boyattın. 70 {0} öde	Dein Wasserkessel ist geplatzt, die Küche musste gestrichen werden. Zahl 70 {0}
+Deniz fenerinin bekçisi sana bir sis feneri verdi. Mahsur kalınca kullanmak için sakla	Der Leuchtturmwärter hat dir eine Nebellampe gegeben. Heb sie auf, falls du festsitzt
+Bitpazarında sağlam bir sis feneri buldun. Mahsur kalınca kullanmak için sakla	Du hast auf dem Flohmarkt eine gute Nebellampe gefunden. Heb sie auf, falls du festsitzt
+Almanya	Deutschland
+bağ evi	Winzerhaus
+şato	Schloss
+Emden	Emden
+Husum	Husum
+Kiel	Kiel
+Erfurt	Erfurt
+Leipzig	Leipzig
+Dresden	Dresden
+Triberg	Triberg
+Freiburg	Freiburg
+Kassel	Kassel
+Hameln	Hameln
+Bremen	Bremen
+Koblenz	Koblenz
+Bonn	Bonn
+Köln	Köln
+Ulm	Ulm
+Nürnberg	Nürnberg
+Stuttgart	Stuttgart
+Hamburg	Hamburg
+Münih	München
+Berlin	Berlin
+Teleferik	Seilbahn
+Ren gemisi	Rheinschiff
+Tramvay hattı	Straßenbahn
+Hızlı tren	Schnellzug
+Saat atölyesi	Uhrmacherwerkstatt
+Ekmek fabrikası	Brotfabrik
+Merkez garı	Hauptbahnhof
+Gazete ilanı	Zeitungsanzeige
+Uzun kuyruk	Lange Schlange
+Pasta evi	Konditorei
+Yol çalışması	Baustelle
+Otoban	Autobahn
+Merkez garından	am Hauptbahnhof
+Merkez garında durdu	hat am Hauptbahnhof gehalten
+Merkez garında durup	beim Halt am Hauptbahnhof
+Uzun kuyruk durağında simit yedi	hat in der Langen Schlange eine Brezel gegessen
+Pasta evinde dinlendi	hat sich in der Konditorei ausgeruht
+Pasta evinde	in der Konditorei
+gazete ilanı okudu	hat eine Zeitungsanzeige gelesen
+otobana çıktı, dört durak ileri gitti	ist auf die Autobahn gefahren, vier Stationen vor
+dört durak ileri götürür	bringt dich vier Stationen vor
+yol çalışmasına takıldı, Uzun kuyruk durağında mahsur kaldı	steckt an der Baustelle fest und sitzt in der Langen Schlange
+kuyruktan sıyrıldı, yola çıktı	ist der Schlange entkommen und unterwegs
+kuyrukta beklemeyi sürdürdü	wartet weiter in der Schlange
+çekici çağırmak için	für den Abschleppwagen
+Çekici çağır	Abschleppwagen rufen
+çekici çağırdı	hat den Abschleppwagen gerufen
+haritadan yan yolu buldu, kurtuldu	hat auf der Karte einen Umweg gefunden und ist frei
+yol haritası	Straßenkarte
+Guguklu saatin sergide ödül aldı. 120 {0} al	Deine Kuckucksuhr hat auf der Ausstellung einen Preis gewonnen. Nimm 120 {0}
+Şişeleri yanlış kutuya attın. 30 {0} öde	Du hast Flaschen in den falschen Container geworfen. Zahl 30 {0}
+Fırında üç yüz çeşit ekmeği saydın. 70 {0} al	Du hast in der Bäckerei dreihundert Brotsorten gezählt. Nimm 70 {0}
+Bileti makineye bastırmayı unuttun. 60 {0} öde	Du hast vergessen, die Fahrkarte zu entwerten. Zahl 60 {0}
+Garajındaki eski arabaya koleksiyoncu talip oldu. 190 {0} al	Ein Sammler hat deinen Oldtimer aus der Garage gekauft. Nimm 190 {0}
+Pazar günü çim biçtin, komşular şikâyet etti. 50 {0} öde	Du hast am Sonntag den Rasen gemäht, die Nachbarn haben sich beschwert. Zahl 50 {0}
+Orman korosunu yönettin, oyuncular 30’ar {0} verdi	Du hast den Waldchor geleitet, jeder Spieler hat dir 30 {0} gegeben
+Herkese kestaneli pasta ısmarladın. Oyunculara 20’şer {0} öde	Du hast allen Kastanientorte spendiert. Zahl jedem Spieler 20 {0}
+Tren tam vaktinde kalkıyor. Merkez garına git	Der Zug fährt pünktlich ab. Geh zum Hauptbahnhof
+Yanlış çıkıştan saptın. İki durak geri dön	Du hast die falsche Ausfahrt genommen. Geh zwei Stationen zurück
+Yolcu danışma seni en yakın ulaşım hattına yolluyor	Die Auskunft schickt dich zur nächsten Verkehrslinie
+Bremen’de sokak çalgıcıları buluşuyor. Oraya git	In Bremen treffen sich die Straßenmusikanten. Geh dorthin
+Köln’de karnaval başladı. Oraya git	In Köln hat der Karneval begonnen. Geh dorthin
+Turuncu huniler göründü	Orange Hütchen sind in Sicht
+Yapılarının ahşap kirişleri yenilendi. Her basamak için 30 {0} öde	Die Holzbalken deiner Bauten wurden erneuert. Zahl 30 {0} je Stufe
+Güneş panellerin ödül getirdi. Her tapun için 15 {0} al	Deine Solarpaneele haben einen Preis gewonnen. Nimm 15 {0} je Besitzkarte
+Bisiklet yarışını bitiren en yaşlı köpeğin sahibisin. 80 {0} al	Dein Hund war der älteste im Ziel des Radrennens. Nimm 80 {0}
+Depozitolu bardağı kırdın. 40 {0} öde	Du hast einen Pfandbecher zerbrochen. Zahl 40 {0}
+Benzinlikte ayrıntılı bir yol haritası buldun. Mahsur kalınca kullanmak için sakla	Du hast an der Tankstelle eine genaue Straßenkarte gefunden. Heb sie auf, falls du festsitzt
+Emekli şoför sana yol haritasını verdi. Mahsur kalınca kullanmak için sakla	Ein pensionierter Fahrer hat dir seine Straßenkarte gegeben. Heb sie auf, falls du festsitzt
+Japonya	Japan
+çay evi	Teehaus
+Abaşiri	Abashiri
+Hakodate	Hakodate
+Sapporo	Sapporo
+Aomori	Aomori
+Akita	Akita
+Sendai	Sendai
+Naha	Naha
+Kagoşima	Kagoshima
+Nagazaki	Nagasaki
+Matsue	Matsue
+Okayama	Okayama
+Hiroşima	Hiroshima
+Takayama	Takayama
+Nagano	Nagano
+Kanazava	Kanazawa
+Nara	Nara
+Kyoto	Kyoto
+Yokohama	Yokohama
+Osaka	Osaka
+Tokyo	Tokio
+Dağ treni	Bergbahn
+Ada feribotu	Inselfähre
+Şehir metrosu	Stadtmetro
+Pirinç değirmeni	Reismühle
+Kâğıt atölyesi	Papierwerkstatt
+Kırmızı kapı	Rotes Tor
+Talih kâğıdı	Glückszettel
+Dağ tapınağı	Bergtempel
+Tayfun	Taifun
+Kiraz çiçeği şenliği	Kirschblütenfest
+Kırmızı kapıdan	am Roten Tor
+Kırmızı kapıda durdu	hat am Roten Tor gehalten
+Kırmızı kapıda durup	beim Halt am Roten Tor
+Dağ tapınağı bahçesinde yürüdü	ist im Garten des Bergtempels spazieren gegangen
+Kaplıcada dinlendi	hat sich im Thermalbad ausgeruht
+Kaplıcada	im Thermalbad
+talih kâğıdı çekti	hat einen Glückszettel gezogen
+Kiraz çiçeği şenliğinde fener astı, her oyuncudan	hat auf dem Kirschblütenfest eine Laterne aufgehängt, von jedem Spieler
+her oyuncudan 25 yen aldırır	bringt dir von jedem Spieler 25 Yen
+tayfuna yakalandı, Dağ tapınağı durağında mahsur kaldı	ist in den Taifun geraten und sitzt am Bergtempel fest
+yağmurun dindiğini gördü, yola çıktı	hat gesehen, dass der Regen aufhört, und ist unterwegs
+tapınakta yağmurun dinmesini bekledi	hat im Tempel gewartet, bis der Regen aufhört
+dağ aracını çağırmak için	für das Bergfahrzeug
+Dağ aracı çağır	Bergfahrzeug rufen
+dağ aracı çağırdı	hat das Bergfahrzeug gerufen
+sağlam şemsiyesini açtı, kurtuldu	hat den stabilen Regenschirm aufgespannt und ist frei
+sağlam şemsiye	stabiler Regenschirm
+Kâğıttan katladığın turna sergiye alındı. 120 {0} al	Dein gefalteter Kranich kam in die Ausstellung. Nimm 120 {0}
+Trende uyuyup son durağa gittin. 40 {0} öde	Du bist im Zug eingeschlafen und bis zur Endstation gefahren. Zahl 40 {0}
+Şiir akşamında alkış aldın. 60 {0} al	Du hast am Gedichtabend Applaus bekommen. Nimm 60 {0}
+Geyikler haritanı yedi, yenisini aldın. 30 {0} öde	Die Hirsche haben deine Karte gefressen, du hast eine neue gekauft. Zahl 30 {0}
+Yetiştirdiğin minik çam ağacı birinci seçildi. 180 {0} al	Deine kleine Kiefer wurde zur schönsten gewählt. Nimm 180 {0}
+İçecek makinesinden on kutu birden düştü. 60 {0} öde	Aus dem Getränkeautomaten fielen zehn Dosen auf einmal. Zahl 60 {0}
+Davul gösterine gelen herkes 30 {0} verdi	Jeder Gast deiner Trommelvorführung hat 30 {0} gegeben
+Yolculuktan herkese armağan getirdin. Oyunculara 20’şer {0} öde	Du hast allen von der Reise Geschenke mitgebracht. Zahl jedem Spieler 20 {0}
+Yeni yıl geldi. Kırmızı kapıya git	Das neue Jahr ist da. Geh zum Roten Tor
+Terliklerini handa unuttun. Üç durak geri dön	Du hast deine Hausschuhe im Gasthaus vergessen. Geh drei Stationen zurück
+İstasyon görevlisi seni en yakın ulaşım hattına götürüyor	Ein Bahnmitarbeiter bringt dich zur nächsten Verkehrslinie
+Kyoto’da çay töreni seni bekliyor. Oraya git	In Kyoto wartet eine Teezeremonie auf dich. Geh dorthin
+Sapporo’da kardan heykeller yapılıyor. Oraya git	In Sapporo entstehen Schneeskulpturen. Geh dorthin
+Bulutlar hızla dönüyor	Die Wolken drehen sich schnell
+Yapılarının kâğıt kapıları yenilendi. Her basamak için 30 {0} öde	Die Papiertüren deiner Bauten wurden erneuert. Zahl 30 {0} je Stufe
+Mahallenin en temiz sokağı seninki. Her tapun için 15 {0} al	Deine Straße ist die sauberste im Viertel. Nimm 15 {0} je Besitzkarte
+Kayıp cüzdanı görevliye teslim ettin. 90 {0} al	Du hast eine verlorene Geldbörse abgegeben. Nimm 90 {0}
+Makarnayı höpürdetirken komşunun kravatına sıçrattın. 50 {0} öde	Beim Nudelschlürfen hast du die Krawatte des Nachbarn bespritzt. Zahl 50 {0}
+Usta sana sağlam bir şemsiye yaptı. Mahsur kalınca kullanmak için sakla	Ein Meister hat dir einen stabilen Regenschirm gemacht. Heb ihn auf, falls du festsitzt
+Kayıp eşya bürosu sağlam şemsiyeni buldu. Mahsur kalınca kullanmak için sakla	Das Fundbüro hat deinen stabilen Regenschirm gefunden. Heb ihn auf, falls du festsitzt
+Mısır	Ägypten
+çadır	Zelt
+Bahariye	Bahariyya
+Siva	Siwa
+Tanta	Tanta
+Mansura	Mansura
+Reşid	Rosette
+Minya	Minya
+Asyut	Assiut
+Sohag	Sohag
+Süveyş	Sues
+İsmailiye	Ismailia
+Port Said	Port Said
+Safaga	Safaga
+Hurgada	Hurgada
+Dahab	Dahab
+Edfu	Edfu
+Asvan	Assuan
+Luksor	Luxor
+Gize	Gizeh
+İskenderiye	Alexandria
+Kahire	Kairo
+Deve kervanı	Kamelkarawane
+Çöl treni	Wüstenzug
+Yelkenli kayık	Segelboot
+Nil gemisi	Nilschiff
+Hurma bahçesi	Dattelgarten
+Papirüs atölyesi	Papyruswerkstatt
+Nil iskelesi	Nilanleger
+Papirüs	Papyrus
+Issız vaha	Einsame Oase
+Nane çayı bahçesi	Minzteegarten
+Kum fırtınası	Sandsturm
+Kanal geçişi	Kanalüberfahrt
+Kapalı çarşı	Überdachter Basar
+Nil iskelesinden	am Nilanleger
+Nil iskelesinde durdu	hat am Nilanleger gehalten
+Nil iskelesinde durup	beim Halt am Nilanleger
+Kanal geçişinde	an der Kanalüberfahrt
+Issız vaha kıyısında su içti	hat an der Einsamen Oase Wasser getrunken
+Nane çayı bahçesinde dinlendi	hat sich im Minzteegarten ausgeruht
+Nane çayı bahçesinde	im Minzteegarten
+papirüs açtı	hat einen Papyrus aufgerollt
+Kapalı çarşıda	im Überdachten Basar
+zarın on katı para kazandırır	bringt das Zehnfache deines Wurfs
+kum fırtınasına yakalandı, Issız vaha durağında mahsur kaldı	ist in den Sandsturm geraten und sitzt an der Einsamen Oase fest
+kumdan sıyrıldı, yola çıktı	hat sich aus dem Sand befreit und ist unterwegs
+fırtınanın dinmesini bekledi	hat gewartet, bis der Sturm nachlässt
+kılavuz tutmak için	für einen Wüstenführer
+Kılavuz tut	Wüstenführer nehmen
+kılavuz tuttu	hat einen Wüstenführer genommen
+pusulayla yolunu buldu, kurtuldu	hat mit dem Kompass den Weg gefunden und ist frei
+Kazıda bulduğun çömlek müzeye konuldu. 120 {0} al	Kompass
+Deven inatlaştı, bir çuval hurma aldın. 40 {0} öde	Der Krug aus deiner Ausgrabung kam ins Museum. Nimm 120 {0}
+Nil kıyısında balık tutma yarışını kazandın. 70 {0} al	Dein Kamel war stur, du hast ihm einen Sack Datteln gekauft. Zahl 40 {0}
+Pazarlıkta yenildin. 60 {0} öde	Du hast das Wettangeln am Nil gewonnen. Nimm 70 {0}
+Eski yazıyı çözdün, bilginler seni ödüllendirdi. 180 {0} al	Du hast beim Feilschen verloren. Zahl 60 {0}
+Şapkan piramidin tepesine uçtu. 30 {0} öde	Du hast eine alte Schrift entziffert, Gelehrte haben dich belohnt. Nimm 180 {0}
+Ud dinletine gelen herkes 30 {0} verdi	Dein Hut ist auf die Pyramide geflogen. Zahl 30 {0}
+Herkese nane çayı ısmarladın. Oyunculara 20’şer {0} öde	Jeder Gast deines Oud-Konzerts hat 30 {0} gegeben
+Gemi kalkıyor. Nil iskelesine git	Du hast allen Minztee spendiert. Zahl jedem Spieler 20 {0}
+Kum tepelerini karıştırdın. Üç durak geri dön	Das Schiff legt ab. Geh zum Nilanleger
+Çöl kılavuzu seni en yakın ulaşım hattına bırakıyor	Du hast die Dünen verwechselt. Geh drei Stationen zurück
+Luksor’da balon turu var. Oraya git	Ein Wüstenführer bringt dich zur nächsten Verkehrslinie
+Reşid’de eski bir taş bulundu. Oraya git	In Luxor gibt es eine Ballonfahrt. Geh dorthin
+Ufuk sarardı	In Rosette wurde ein alter Stein gefunden. Geh dorthin
+Yapılarının önündeki kum temizlendi. Her basamak için 30 {0} öde	Der Horizont ist gelb geworden
+Gölgeliklerin yolcuları sevindirdi. Her tapun için 15 {0} al	Vor deinen Bauten wurde der Sand weggeräumt. Zahl 30 {0} je Stufe
+Müzenin kedisini buldun. 80 {0} al	Deine Sonnendächer haben die Reisenden erfreut. Nimm 15 {0} je Besitzkarte
+Kayığın yelkeni yırtıldı. 70 {0} öde	Du hast die Katze des Museums gefunden. Nimm 80 {0}
+Kumda bir pusula buldun. Mahsur kalınca kullanmak için sakla	Das Segel deines Bootes ist gerissen. Zahl 70 {0}
+Kaptan sana pusulasını verdi. Mahsur kalınca kullanmak için sakla	Du hast im Sand einen Kompass gefunden. Heb ihn auf, falls du festsitzt
+Amerika	Der Kapitän hat dir seinen Kompass gegeben. Heb ihn auf, falls du festsitzt
+dolar	Amerika
+doları	Dollar
+doların	Dollar
+çiftlik	Dollar
+gökdelen	Ranch
+Tucson	Wolkenkratzer
+Santa Fe	Santa Fe
+Phoenix	Phoenix
+Omaha	Omaha
+Tulsa	Tulsa
+Denver	Denver
+Memphis	Memphis
+Nashville	Nashville
+New Orleans	New Orleans
+Cleveland	Cleveland
+Detroit	Detroit
+Chicago	Chicago
+Boise	Boise
+Portland	Portland
+Seattle	Seattle
+San Diego	San Diego
+San Francisco	San Francisco
+Los Angeles	Los Angeles
+Boston	Boston
+New York	New York
+Uzun yol otobüsü	Uzun yol otobüsü
+Nehir vapuru	Fernbus
+Kıta treni	Flussdampfer
+İç hat uçağı	Kontinentalzug
+Mısır silosu	Inlandsflug
+Petrol kuyusu	Maissilo
+Kasaba benzinliği	Ölquelle
+Radyo anonsu	Tankstelle der Kleinstadt
+Yeraltı sığınağı	Radiodurchsage
+Yol lokantası	Schutzbunker
+Hortum	Raststätte
+Rodeo	Tornado
+Kasaba benzinliğinden	Kasaba benzinliğinden
+Kasaba benzinliğinde durdu	an der Tankstelle der Kleinstadt
+Kasaba benzinliğinde durup	hat an der Tankstelle der Kleinstadt gehalten
+Yeraltı sığınağı kapısında mola verdi	beim Halt an der Tankstelle der Kleinstadt
+Yol lokantasında dinlendi	hat vor dem Schutzbunker Rast gemacht
+Yol lokantasında	hat sich in der Raststätte ausgeruht
+radyo anonsu dinledi	in der Raststätte
+Rodeoda	hat eine Radiodurchsage gehört
+zar yedi ya da üstüyse 120 kazandırır, değilse 40 ödetir	beim Rodeo
+hortumdan kaçtı, Yeraltı sığınağı durağında mahsur kaldı	bringt 120 bei sieben oder mehr, kostet sonst 40
+kapağı açtı, yola çıktı	ist vor dem Tornado geflohen und sitzt im Schutzbunker fest
+sığınakta beklemeyi sürdürdü	hat die Luke geöffnet und ist unterwegs
+kurtarma kamyoneti çağırmak için	wartet weiter im Bunker
+Kamyonet çağır	für den Rettungswagen
+kamyonet çağırdı	Pick-up rufen
+pilli radyodan havanın açıldığını duydu, kurtuldu	hat einen Pick-up gerufen
+pilli radyo	hat im Batterieradio gehört, dass es aufklart, und ist frei
+Dev balkabağın fuarda rekor kırdı. 130 {0} al	Batterieradio
+Karavanının lastiği patladı. 50 {0} öde	Dein Riesenkürbis hat auf dem Jahrmarkt einen Rekord gebrochen. Nimm 130 {0}
+Garaj satışında eski plaklarını sattın. 70 {0} al	An deinem Wohnwagen ist ein Reifen geplatzt. Zahl 50 {0}
+Rakun buzdolabını boşalttı. 40 {0} öde	Du hast beim Garagenflohmarkt alte Schallplatten verkauft. Nimm 70 {0}
+Çizgi romanın yayımlandı. 180 {0} al	Ein Waschbär hat den Kühlschrank geleert. Zahl 40 {0}
+Kasabada hız sınırını aştın. 80 {0} öde	Dein Comic wurde veröffentlicht. Nimm 180 {0}
+Bandoda trompet çaldın, oyuncular 30’ar {0} verdi	Du bist in der Stadt zu schnell gefahren. Zahl 80 {0}
+Herkese elmalı turta ısmarladın. Oyunculara 20’şer {0} öde	Du hast in der Kapelle Trompete gespielt, jeder Spieler hat dir 30 {0} gegeben
+Depoyu doldurma zamanı. Kasaba benzinliğine git	Du hast allen Apfelkuchen spendiert. Zahl jedem Spieler 20 {0}
+Çıkışı kaçırdın. İki durak geri dön	Zeit zum Volltanken. Geh zur Tankstelle der Kleinstadt
+Kamyoncu seni en yakın ulaşım hattına bırakıyor	Du hast die Ausfahrt verpasst. Geh zwei Stationen zurück
+New Orleans’ta sokak şenliği var. Oraya git	Ein Lkw-Fahrer bringt dich zur nächsten Verkehrslinie
+Seattle’da yağmurda koşu düzenleniyor. Oraya git	In New Orleans gibt es ein Straßenfest. Geh dorthin
+Gökyüzü yeşile döndü	In Seattle gibt es einen Lauf im Regen. Geh dorthin
+Yapılarının tabela ışıkları değişti. Her basamak için 30 {0} öde	Der Himmel ist grün geworden
+Yol boyunun en güler yüzlü ev sahibi seçildin. Her tapun için 15 {0} al	Die Leuchtschilder deiner Bauten wurden erneuert. Zahl 30 {0} je Stufe
+Kaçan buzağıyı yakaladın. 80 {0} al	Du wurdest zum freundlichsten Gastgeber der Strecke gewählt. Nimm 15 {0} je Besitzkarte
+Mısır tarlasındaki labirentte kayboldun. 30 {0} öde	Du hast ein entlaufenes Kalb gefangen. Nimm 80 {0}
+Çekmecede çalışan bir pilli radyo buldun. Mahsur kalınca kullanmak için sakla	Du hast dich im Maislabyrinth verirrt. Zahl 30 {0}
+Şerif sana pilli radyosunu bıraktı. Mahsur kalınca kullanmak için sakla	Du hast in der Schublade ein funktionierendes Batterieradio gefunden. Heb es auf, falls du festsitzt
+dubara	Der Sheriff hat dir sein Batterieradio überlassen. Heb es auf, falls du festsitzt
+dü se	Zweierpasch
+dört cihar	Dreierpasch
+dü beş	Viererpasch
+dü şeş	Fünferpasch
+kırık	Sechserpasch
+Tavla	geschlagen
+Pullarını evine topla, rakibinden önce dışarı çıkar.	Backgammon
+Haneler sana göre numaralıdır: 24 en uzak, 1 en yakın hanedir. Pulların 24’ten 1’e doğru ilerler. 6 ile 1 arası senin evindir.	Bring deine Steine nach Hause und nimm sie vor deinem Gegner heraus.
+İki zar atarsın, her zar bir pulu o kadar hane ilerletir. Çift atınca dört kez oynarsın. Mümkünse bütün zarları oynamak zorundasın.	Die Felder sind aus deiner Sicht nummeriert: 24 ist am weitesten weg, 1 am nächsten. Deine Steine ziehen von 24 nach 1. Feld 6 bis 1 ist dein Heimfeld.
+Rakibin iki ya da daha çok pulu olan haneye giremezsin. Tek pulu varsa kırarsın; kırılan pul oyuna rakibin evinden yeniden girer. Kırığın varken başka pul oynayamazsın.	Du wirfst zwei Würfel, jeder bewegt einen Stein so viele Felder. Bei einem Pasch ziehst du viermal. Wenn möglich, musst du alle Würfel spielen.
+Bütün pulların evine girince toplamaya başlarsın. On beş pulunu ilk toplayan oyunu alır.	Auf ein Feld mit zwei oder mehr gegnerischen Steinen darfst du nicht. Steht dort nur einer, schlägst du ihn; er muss vom Heimfeld des Gegners neu ins Spiel. Solange du einen geschlagenen Stein hast, darfst du keinen anderen ziehen.
+Evinde pul kırdığın tek pulla aynı elde kaçamazsın; ya üstüne ikinci pul getirirsin ya da açık bırakırsın.	Sind alle deine Steine im Heimfeld, beginnst du herauszunehmen. Wer zuerst alle fünfzehn herausgenommen hat, gewinnt das Spiel.
+Rakip hiç pul toplayamadıysa mars olur ve iki sayı yazılır. Oyunu alan sonraki oyuna başlar.	Hast du im eigenen Heimfeld mit einem einzelnen Stein geschlagen, darfst du mit ihm im selben Zug nicht weiterlaufen; du deckst ihn mit einem zweiten oder lässt ihn offen.
+Gülbahar	Hat der Gegner noch keinen Stein herausgenommen, ist es ein Gammon und zählt zwei Punkte. Wer gewinnt, beginnt das nächste Spiel.
+On beş pulun hepsi 24. hanede başlar. İki oyuncu da aynı yöne gider, pul kırmak yoktur: rakibin tek pulu bile olan haneye girilmez. Herkesin ilk üç zarından sonra çift atan, o çifti ve ardından altıya kadar bütün büyük çiftleri oynar; oynayamadığı yerde sırası biter.	Gülbahar
+Hapis	Alle fünfzehn Steine beginnen auf Feld 24. Beide ziehen in dieselbe Richtung, geschlagen wird nicht: Schon ein gegnerischer Stein sperrt ein Feld. Nach den ersten drei Würfen spielt, wer einen Pasch wirft, diesen und danach alle höheren Pasche bis zur Sechs; geht einer nicht, endet der Zug.
+On beş pulun hepsi 24. hanede başlar. Rakibin tek pulunun üstüne gelirsen onu kırmaz, esir alırsın: sen oradan çekilene kadar oynayamaz ve o hane senin kapın sayılır. Rakibin başlangıç hanesindeki son pulunu esir alan mars yapar.	Gefängnis
+Katmerli mars	Alle fünfzehn Steine beginnen auf Feld 24. Kommst du auf einen einzelnen gegnerischen Stein, schlägst du ihn nicht, sondern hältst ihn gefangen: Er kann nicht ziehen, bis du weggehst, und das Feld gehört so lange dir. Wer den letzten Stein auf dem Startfeld des Gegners fängt, macht ein Gammon.
+Rakip hiç pul toplayamamışken kırık pulu ya da senin evinde pulu varsa üç sayı yazılır.	Backgammon mit drei Punkten
+Evinde vur kaç	Hat der Gegner keinen Stein herausgenommen und noch einen geschlagenen Stein oder einen in deinem Heimfeld, zählt das Spiel drei Punkte.
+Yasak	Im Heimfeld schlagen und weiterlaufen
+Serbest	Verboten
+Açık, üç sayı	Erlaubt
+Kaç sayıda biter	An, drei Punkte
+{0} {1}, {2} {3} attı. {4} başlıyor.	Punkte zum Sieg
+{0} {1}, {2} attı	{0} hat {1} geworfen, {2} hat {3} geworfen. {4} beginnt.
+oynayacak yer bulamadı	hat {0} {1} geworfen, {2}
+{0}. haneden pul topladı	kann nirgends ziehen
+kırığını {0}. haneye soktu	hat einen Stein von Feld {0} herausgenommen
+{0}. haneden {1}. haneye oynadı	hat den geschlagenen Stein auf Feld {0} eingesetzt
+{0} {1} ve pul esir aldı.	ist von Feld {0} auf Feld {1} gezogen
+{0} {1} ve pul kırdı.	{0} {1} und hat einen Stein gefangen.
+{0} ve pul esir aldı	{0} {1} und hat einen Stein geschlagen.
+{0} ve pul kırdı	{0} und hat einen Stein gefangen
+rakibin ana pulunu esir aldı	{0} und hat einen Stein geschlagen
+katmerli mars yaptı ve üç sayı aldı	hat den Mutterstein des Gegners gefangen
+mars yaptı ve iki sayı aldı	hat ein Backgammon geschafft und drei Punkte bekommen
+oyunu aldı	hat ein Gammon geschafft und zwei Punkte bekommen
+sayı	hat das Spiel gewonnen
+Durum {0} {1}, {2} {3}.	Punkte
+Sırada {0} {1}.	Stand {0} {1}, {2} {3}.
+kalan zarı oynayamadı	Als Nächstes {0} {1}.
+, altında esir pulun	kann den restlichen Würfel nicht spielen
+, altında rakibin esir pulu	, darunter dein gefangener Stein
+{0}. hane, {1} pulun{2}	, darunter ein gefangener Stein des Gegners
+{0}. hane, rakibin {1} pulu{2}	Feld {0}, {1} deiner Steine{2}
+{0}. hane, boş	Feld {0}, {1} Steine des Gegners{2}
+Kalan zar {0}, sonra {1}	Feld {0}, leer
+Kalan zar {0}	Übrige Würfel {0}, dann {1}
+Rakip oynuyor	Übrige Würfel {0}
+{0} kırık	Der Gegner ist am Zug
+{0} pul	{0} geschlagen
+yol {0}	{0} Steine
+{0} sayı, toplanan {1} pul, kalan yol {2}, {3} kırık	Weg {0}
+{0} sayı, toplanan {1} pul, kalan yol {2}	{0} Punkte, {1} Steine herausgenommen, restlicher Weg {2}, {3} geschlagen
+toplanan {0} pul, kalan yol {1}, {2} kırık	{0} Punkte, {1} Steine herausgenommen, restlicher Weg {2}
+toplanan {0} pul, kalan yol {1}	{0} Steine herausgenommen, restlicher Weg {1}, {2} geschlagen
+Topla, {0} ile	{0} Steine herausgenommen, restlicher Weg {1}
+{0}. haneye, {1} ile, esir alır	Herausnehmen, mit {0}
+{0}. haneye, {1} ile, kırar	Auf Feld {0}, mit {1}, fängt
+{0}. haneye, {1} ile	Auf Feld {0}, mit {1}, schlägt
+{0}. haneye, {1} ile, kapı olur	Auf Feld {0}, mit {1}
+{0}. haneye, {1} ile, açık kalır	Auf Feld {0}, mit {1}, bildet ein Band
+Kâğıt	Auf Feld {0}, mit {1}, bleibt offen
+Makas	Papier
+Kertenkele	Schere
+Spock	Echse
+Kuyu	Spock
+kâğıt	Brunnen
+makası kırar	Papier
+kertenkeleyi ezer	schleift Schere
+taşı sarar	zerquetscht Echse
+Spock’u çürütür	wickelt Stein ein
+kuyuyu örter	widerlegt Spock
+kâğıdı keser	deckt Brunnen ab
+kertenkelenin başını keser	schneidet Papier
+kâğıdı yer	köpft Echse
+Spock’u zehirler	frisst Papier
+taşı buharlaştırır	vergiftet Spock
+makası parçalar	verdampft Stein
+taşı yutar	zertrümmert Schere
+makası yutar	verschluckt Stein
+Taş Kâğıt Makas	verschluckt Schere
+Rakibin ne seçeceğini sez, üç turu ilk sen al.	Schere, Stein, Papier
+İki oyuncu da gizlice taş, kâğıt ya da makas seçer; seçimler birlikte açılır.	Errate, was dein Gegner wählt, und gewinn zuerst drei Runden.
+Taş makası kırar, makas kâğıdı keser, kâğıt taşı sarar. Aynı seçilirse tur yinelenir.	Beide wählen heimlich Stein, Papier oder Schere; dann wird gleichzeitig aufgedeckt.
+Belirlenen sayıda turu ilk alan kazanır.	Stein schleift Schere, Schere schneidet Papier, Papier wickelt Stein ein. Bei gleicher Wahl wird die Runde wiederholt.
+Kuyulu	Wer zuerst die festgelegte Zahl von Runden gewinnt, siegt.
+Kuyu taşı ve makası yutar, kâğıt kuyuyu örter.	Mit Brunnen
+Kertenkele ve Spock	Der Brunnen verschluckt Stein und Schere, das Papier deckt den Brunnen ab.
+Kertenkele kâğıdı yer ve Spock’u zehirler. Spock makası parçalar ve taşı buharlaştırır. Taş kertenkeleyi ezer, makas kertenkelenin başını keser, kâğıt Spock’u çürütür.	Echse und Spock
+Kaç tur alan kazanır	Echse frisst Papier und vergiftet Spock. Spock zertrümmert Schere und verdampft Stein. Stein zerquetscht Echse, Schere köpft Echse, Papier widerlegt Spock.
+Seçimler gizli, birlikte açılacak.	Runden zum Sieg
+{0} seçtin.	Die Wahl ist geheim und wird gleichzeitig aufgedeckt.
+Sen {0}, {1} {2}.	Du hast {0} gewählt.
+Berabere, yeniden.	Du {0}, {1} {2}.
+turu aldı, {0} {1}. {2} {3}, {4} {5}	Unentschieden, noch einmal.
+{0} {1}, turu aldın. {2} {3}, {4} {5}	hat die Runde gewonnen, {0} {1}. {2} {3}, {4} {5}
+Seçimini yap	{0} {1}, du hast die Runde gewonnen. {2} {3}, {4} {5}
+{0} seçtin, rakip bekleniyor	Triff deine Wahl
+{0} tur	Du hast {0} gewählt, warten auf den Gegner
+Son tur	{0} Runden
+Henüz oynanmadı	Letzte Runde
+Seçimin	Noch nicht gespielt
+birinci çinko	Deine Wahl
+ikinci çinko	erste Reihe
+Tombala	zwei Reihen
+Torbadan taş çek, kartını ilk sen doldur.	Tombola
+Herkesin kartında 1 ile 90 arasından on beş sayı vardır; her satırda beş sayı bulunur.	Zieh Zahlen aus dem Beutel und füll deine Karte zuerst.
+Oyuncular sırayla torbadan taş çeker. Çekilen sayı kartında varsa kendiliğinden kapanır.	Auf jeder Karte stehen fünfzehn Zahlen von 1 bis 90, fünf in jeder Reihe.
+Bir satırı ilk dolduran birinci çinkoyu, iki satırı ilk dolduran ikinci çinkoyu, bütün kartı ilk dolduran tombalayı yapar.	Reihum zieht jeder eine Zahl aus dem Beutel. Steht sie auf deiner Karte, wird sie von selbst abgedeckt.
+Birinci çinko 1, ikinci çinko 2, tombala 5 puandır. Aynı anda yapanların hepsi puan alır.	Wer zuerst eine Reihe voll hat, bekommt den ersten Preis, wer zuerst zwei Reihen voll hat, den zweiten, und wer die ganze Karte füllt, macht Tombola.
+Birkaç kartla oynama	Die erste Reihe zählt 1, zwei Reihen 2, die Tombola 5 Punkte. Alle, die gleichzeitig fertig sind, bekommen die Punkte.
+Herkes iki ya da üç kart alabilir. Her kart ayrı sayılır, hangi kartında önce dolarsa ödülü onunla alırsın.	Spiel mit mehreren Karten
+Kişi başına kart	Jeder kann zwei oder drei Karten nehmen. Jede Karte zählt für sich; den Preis bekommst du mit der, die zuerst voll ist.
+Oyun sayısı	Karten pro Person
+{0}. oyun. Kartlar dağıtıldı, torbada 90 taş var.	Anzahl der Spiele
+{0} çekti	Spiel {0}. Die Karten sind ausgeteilt, 90 Zahlen im Beutel.
+{0} {1}. kartında var, {2} sayı kaldı.	hat {0} gezogen
+{0} sende var, {1} sayı kaldı.	{0} steht auf deiner Karte {1}, noch {2} Zahlen.
+{0} yaptı	{0} hast du, noch {1} Zahlen.
+Son çıkan {0}	hat geschafft: {0}
+Torba hazır	Zuletzt gezogen {0}
+{0} sayı kaldı, {1} puan	Der Beutel ist bereit
+Son çıkanlar	noch {0} Zahlen, {1} Punkte
+Henüz taş çekilmedi	Zuletzt gezogen
+{0}. kartın	Noch keine Zahl gezogen
+Kartın	Deine Karte {0}
+{0}. satır, kalan: {1}	Deine Karte
+{0}. satır, doldu	Reihe {0}, übrig: {1}
+Taş çek	Reihe {0}, voll
+Torbada {0} taş var. Sıradaki ödül {1}.	Zahl ziehen
+Torbada {0} taş var. Sıradaki ödül yok.	{0} Zahlen im Beutel. Nächster Preis: {1}.
+üç	{0} Zahlen im Beutel. Kein weiterer Preis.
+dört	Dreien
+beş	Vieren
+altı	Fünfen
+Zarlar atıldı, masada {0} zar var.	Sechsen
+Zarların {0}.	Die Würfel sind gefallen, {0} Würfel auf dem Tisch.
+Yalancı Zar	Deine Würfel {0}.
+Bardağın altını yalnız sen biliyorsun. Söyle ya da yakala.	Lügenwürfel
+Herkesin beş zarı vardır ve yalnız kendi zarlarını bilir.	Nur du weißt, was unter deinem Becher liegt. Behaupte etwas oder entlarve eine Lüge.
+Sırayla masadaki bütün zarlar için iddia söylersin: örneğin “dört tane beş”. Sonraki iddia ya adedi artırmalı ya da aynı adette sayıyı yükseltmelidir.	Jeder hat fünf Würfel und kennt nur die eigenen.
+Birler jokerdir ve her sayının yerine geçer. Birler üzerine iddia söylenmez.	Reihum behauptet ihr etwas über alle Würfel auf dem Tisch: zum Beispiel „vier Fünfen“. Die nächste Behauptung muss die Anzahl erhöhen oder bei gleicher Anzahl eine höhere Zahl nennen.
+İnanmıyorsan “Yalan” dersin ve zarlar açılır. İddia tutmuyorsa söyleyen, tutuyorsa yalan diyen bir zar kaybeder.	Einsen sind Joker und zählen für jede Zahl. Auf Einsen wird nichts behauptet.
+Zarı kalmayan elenir, son kalan kazanır. Turu, son zar kaybeden açar.	Glaubst du es nicht, sagst du „Lüge“ und die Würfel werden aufgedeckt. Stimmt die Behauptung nicht, verliert, wer sie aufgestellt hat, einen Würfel, sonst, wer gezweifelt hat.
+Jokersiz	Wer keine Würfel mehr hat, scheidet aus; wer übrig bleibt, gewinnt. Die Runde eröffnet, wer zuletzt einen Würfel verloren hat.
+Birler joker değildir, sıradan bir sayıdır ve üzerine iddia söylenir.	Ohne Joker
+Perudo	Einsen sind keine Joker, sondern eine normale Zahl, auf die man auch bieten kann.
+Birler jokerdir ama üzerine iddia da söylenir. Birlere geçerken adet yarıya iner, yukarı yuvarlanır; birlerden başka sayıya dönerken adet iki katından bir fazla olmalıdır. Tur birlerle açılmaz. İlk kez tek zara düşen oyuncu turu açar; o turda joker yoktur ve sayıyı yalnız tek zarı olanlar değiştirebilir.	Perudo
+Tam demek	Einsen sind Joker, man kann aber auch auf sie bieten. Beim Wechsel zu Einsen halbiert sich die Anzahl, aufgerundet; zurück zu anderen Zahlen muss sie das Doppelte plus eins sein. Mit Einsen wird nicht eröffnet. Wer zum ersten Mal nur noch einen Würfel hat, eröffnet; in dieser Runde gibt es keine Joker, und nur wer einen Würfel hat, darf die Zahl ändern.
+Sırası gelen, iddianın tam tuttuğunu düşünüyorsa Tam der. Bilirse bir zar geri alır, bilemezse bir zar kaybeder.	Genau sagen
+Birler joker	Wer dran ist und glaubt, dass die Behauptung genau stimmt, sagt Genau. Stimmt es, bekommt er einen Würfel zurück, sonst verliert er einen.
+Başlangıç zarı	Einsen sind Joker
+tam dedi	Würfel zu Beginn
+yalan dedi	hat Genau gesagt
+Zarlar açıldı. {0}. Birlerle birlikte {1} tane {2} var.	hat Lüge gesagt
+Zarlar açıldı. {0}. Masada {1} tane {2} var.	Die Würfel sind aufgedeckt. {0}. Mit den Einsen sind es {1} {2}.
+tam bildi, {0} zarı oldu	Die Würfel sind aufgedeckt. {0}. Auf dem Tisch sind {1} {2}.
+Tam bildin, {0} zarın var	hatte genau recht und hat jetzt {0} Würfel
+bir zar kaybetti	Genau richtig, du hast {0} Würfel
+{0} tek zara düştü. Bu tur joker yok, sayı değişmez.	hat einen Würfel verloren
+Yalan!	{0} hat nur noch einen Würfel. In dieser Runde keine Joker, die Zahl bleibt gleich.
+Tam	Lüge!
+Birler	Genau
+Kaç tane bir?	Einsen
+{0} tane bir	Wie viele Einsen?
+{0} tane kaç?	{0} Einsen
+{0} tane {1}	{0} von welcher Zahl?
+Sen: {0} tane {1}	{0} {1}
+{0}: {1} tane {2}	Du: {0} {1}
+İlk iddiayı sen söyle	{0}: {1} {2}
+İlk iddia bekleniyor	Du machst die erste Behauptung
+{0} zar	Warten auf die erste Behauptung
+Son iddia	{0} Würfel
+Henüz iddia yok	Letzte Behauptung
+Zarların	Noch keine Behauptung
+Zarların: {0}	Deine Würfel
+Zarın kalmadı	Deine Würfel: {0}
+Bir, joker	Du hast keine Würfel mehr
+Masada {0} zar var. Birler joker.	Eins, Joker
+Masada {0} zar var. Joker yok.	{0} Würfel auf dem Tisch. Einsen sind Joker.
+hafif	{0} Würfel auf dem Tisch. Keine Joker.
+ev	leicht
+Bağlantı koptu, yeniden bağlanılıyor.	Haus
+Sunucu yanıt vermedi, yeniden dene.	Die Verbindung ist abgebrochen, sie wird wiederhergestellt.
+İnternet bağlantısı yok.	Der Server antwortet nicht, versuche es noch einmal.
+Türkiye’nin en büyük gölü hangisidir?	Keine Internetverbindung.
+Van Gölü	Welcher ist der größte See der Türkei?
+Tuz Gölü	Vansee
+Beyşehir Gölü	Tuzsee
+İznik Gölü	Beyşehirsee
+Türkiye’nin en yüksek dağı hangisidir?	İzniksee
+Ağrı Dağı	Welcher ist der höchste Berg der Türkei?
+Erciyes	Ararat
+Uludağ	Uludağ
+Süphan Dağı	Süphan Dağı
+Tamamı Türkiye sınırları içinde kalan en uzun akarsu hangisidir?	Süphan
+Kızılırmak	Welcher ist der längste Fluss, der ganz in der Türkei verläuft?
+Sakarya	Sakarya
+Fırat	Fırat
+Yeşilırmak	Euphrat
+Dünyanın en büyük okyanusu hangisidir?	Dünyanın en büyük okyanusu hangisidir?
+Büyük Okyanus	Welcher ist der größte Ozean der Erde?
+Atlas Okyanusu	Pazifischer Ozean
+Hint Okyanusu	Atlantischer Ozean
+Arktik Okyanusu	Indischer Ozean
+Japonya’nın başkenti neresidir?	Arktischer Ozean
+Pekin	Was ist die Hauptstadt von Japan?
+Avustralya’nın başkenti neresidir?	Peking
+Canberra	Was ist die Hauptstadt von Australien?
+Sidney	Sidney
+Melbourne	Sydney
+Perth	Perth
+Kanada’nın başkenti neresidir?	Kanada’nın başkenti neresidir?
+Ottawa	Was ist die Hauptstadt von Kanada?
+Toronto	Toronto
+Montreal	Montreal
+Vancouver	Vancouver
+Brezilya’da en çok konuşulan dil hangisidir?	Brezilya’da en çok konuşulan dil hangisidir?
+Portekizce	Welche Sprache wird in Brasilien am meisten gesprochen?
+İspanyolca	Portugiesisch
+Fransızca	Spanisch
+İtalyanca	Französisch
+Peribacalarıyla ünlü bölgemiz hangisidir?	Italienisch
+Kapadokya	Welche türkische Region ist für ihre Feenkamine berühmt?
+Pamukkale	Kappadokien
+Pamukkale hangi ilimizdedir?	Pamukkale hangi ilimizdedir?
+Denizli	In welcher türkischen Provinz liegt Pamukkale?
+Aydın	Aydın
+Muğla	Muğla
+Burdur	Burdur
+Sümela Manastırı hangi ilimizdedir?	Sümela Manastırı hangi ilimizdedir?
+Trabzon	In welcher türkischen Provinz liegt das Sumela-Kloster?
+Rize	Trabzon
+Artvin	Artvin
+Giresun	Giresun
+Çanakkale Boğazı hangi iki denizi birleştirir?	Çanakkale Boğazı hangi iki denizi birleştirir?
+Ege ve Marmara	Welche zwei Meere verbinden die Dardanellen?
+Karadeniz ve Marmara	Ägäis und Marmarameer
+Akdeniz ve Ege	Schwarzes Meer und Marmarameer
+Karadeniz ve Ege	Mittelmeer und Ägäis
+İstanbul Boğazı Marmara’yı hangi denize bağlar?	Schwarzes Meer und Ägäis
+Karadeniz	Mit welchem Meer verbindet der Bosporus das Marmarameer?
+Ege Denizi	Schwarzes Meer
+Akdeniz	Ägäis
+Hazar Denizi	Mittelmeer
+Mısır piramitleri hangi kıtadadır?	Kaspisches Meer
+Afrika	Auf welchem Kontinent stehen die ägyptischen Pyramiden?
+Asya	Afrika
+Avrupa	Asien
+Güney Amerika	Europa
+Dünyanın en yüksek dağı hangisidir?	Südamerika
+Everest	Welcher ist der höchste Berg der Erde?
+Kilimanjaro	Mount Everest
+Mont Blanc	Kilimandscharo
+Venedik hangi ülkededir?	Venedik hangi ülkededir?
+Yunanistan	In welchem Land liegt Venedig?
+İspanya	Griechenland
+Fransa	Spanien
+Türkiye kaç coğrafi bölgeye ayrılır?	Frankreich
+Yedi	In wie viele geografische Regionen ist die Türkei gegliedert?
+Altı	Sieben
+Sekiz	Sechs
+Beş	Acht
+Türkiye’de kaç il vardır?	Fünf
+Nemrut Dağı’ndaki dev heykeller hangi ilimizdedir?	Wie viele Provinzen hat die Türkei?
+Adıyaman	In welcher türkischen Provinz stehen die Riesenstatuen vom Berg Nemrut?
+Malatya	Malatya
+Van	Van
+Diyarbakır	Diyarbakır
+Norveç’in başkenti neresidir?	Norveç’in başkenti neresidir?
+Oslo	Was ist die Hauptstadt von Norwegen?
+Stockholm	Stockholm
+Helsinki	Helsinki
+Kopenhag	Kopenhag
+Türkiye Cumhuriyeti hangi yıl ilan edildi?	Kopenhagen
+Türkiye Büyük Millet Meclisi hangi yıl açıldı?	In welchem Jahr wurde die Republik Türkei ausgerufen?
+İstanbul hangi yıl Osmanlılar tarafından alındı?	In welchem Jahr wurde die Große Nationalversammlung der Türkei eröffnet?
+Malazgirt Savaşı hangi yıl yapıldı?	In welchem Jahr eroberten die Osmanen Istanbul?
+Atatürk Samsun’a hangi yıl çıktı?	In welchem Jahr fand die Schlacht bei Manzikert statt?
+Harf Devrimi hangi yıl yapıldı?	In welchem Jahr landete Atatürk in Samsun?
+Hattuşa hangi uygarlığın başkentiydi?	In welchem Jahr wurde das türkische Alphabet reformiert?
+Hititler	Von welcher Kultur war Hattuscha die Hauptstadt?
+Lidyalılar	Hethiter
+Urartular	Lyder
+Frigler	Urartäer
+Madeni parayı ilk kullanan uygarlık olarak bilinen hangisidir?	Phryger
+Sümerler	Welche Kultur gilt als erste, die Münzen benutzte?
+Asurlular	Sumerer
