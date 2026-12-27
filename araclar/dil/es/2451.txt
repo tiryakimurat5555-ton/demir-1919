@@ -1,0 +1,704 @@
+Lanzar un inhibidor de señal
+En 2 casillas alrededor no funcionan el sensor ni el escudo de los rivales
+Asalto Pirata
+El rival más rico pierde 2 créditos y una carta
+Empujón Orbital
+El objetivo retrocede 3 casillas
+Sobrecarga del Sistema
+Daño igual a lo que la suma de módulos del objetivo supera a la tuya, mínimo 1, rompe el escudo
+Ladrón de Tecnología
+|2460
+Roba un nivel de un módulo más alto que el tuyo
+Anulador de Drones
+Los drones del objetivo duermen 2 vueltas
+Torpedo de Antimateria
+3 de daño a un rival a 5 casillas como máximo en el mismo anillo, 3 créditos
+Bloqueo de Órbita
+El objetivo no puede usar puertas durante un turno
+Señal Falsa
+El objetivo pierde 2 créditos en el primer sector al que llegue
+Subida del Impuesto
+|2470
+Hasta tu próximo turno el impuesto de tus lugares es doble
+Mina Múltiple
+Minas en la casilla de delante y en la de detrás
+Escudo de Emergencia
+El escudo se activa
+Carga del Reactor
+4 de casco reparado
+Módulo Gratis
+Mejora gratis un módulo a tu elección hasta el nivel 3
+Limpiador de Señal
+|2480
+Se quitan el bloqueo y la lentitud, 2 de casco
+Escritura de un Lugar
+Toma gratis el sector libre en el que estás
+Casco Blindado
+Durante 2 vueltas no te afectan el impuesto ni las minas
+Traspaso de Equipo
+3 créditos o un escudo para tu equipo; sin equipo, 2 puntos
+Teletransporte de Emergencia
+Ve a la estación de reparación más cercana y repara
+Desplegar Dron
+|2490
+Toma uno de los cuatro drones estándar
+Reparación de Casco Urgente
+4 de casco reparado, se quita la lentitud
+Bolsa de Créditos
+1 crédito por cada 2 puntos tuyos, máximo 5
+Escudo contra el Agujero Negro
+2 vueltas de protección contra el Agujero Negro
+Reactor de Reserva
+Este turno láser y módulos cuestan la mitad
+Hipersalto
+|2500
+Avanza 5 casillas sin tirar el dado
+Cambio de Anillo
+Pasa al punto equivalente del otro anillo
+Girar la Órbita
+El anillo interior gira 2 casillas
+Dado Doble
+Tira dos dados, vale el mayor
+Cosecha del Núcleo
+1 punto por cada lugar tuyo
+Retropropulsión
+|2510
+Este turno puedes retroceder lo que marque el dado
+Salto a la Velocidad de la Luz
+Salta la suma de dos dados por encima de los obstáculos
+Honda Gravitatoria
+Si el Agujero Negro está a 3 casillas o menos, avanza 6 casillas, 2 puntos
+Trueque de Sectores
+Cambia un lugar tuyo por uno del rival en el mismo anillo
+Corbeta de Exploración
+Las puertas y los agujeros de gusano dan 1 punto más, el primer motor cuesta 1 crédito menos
+Motor de Hipersalto
+|2520
+teletransportarse de 1 a 8 casillas adelante sin tirar el dado
+Crucero Pesado
+Su casco sube a 14 y su láser hace 1 de daño más
+Salva Total
+2 de daño a todos los rivales a 5 casillas como máximo en el mismo anillo
+Nave Minera
+Hasta 3 créditos más de tus lugares al comenzar el turno, conquistar cuesta 1 crédito menos
+Bonanza Minera
+otra ronda de ingresos de tus lugares, máximo 6 créditos
+Fragata Fantasma
+|2530
+Esquiva minas y anclas el 60 por ciento de las veces, se esconde de un ataque cada tres vueltas
+Velo de Invisibilidad
+durante una vuelta nadie te apunta, no pagas impuesto ni haces estallar minas
+Nave de Mando
+Lleva tres drones; por equipos, los módulos de los tuyos cuestan 1 crédito menos
+Enjambre de Drones
+tus drones actúan otra vez
+Motor
+Láser
+Escudo
+|2540
+Sensor
+Avanza lo que marque el dado
+Suma 1 al dado, las puertas son gratis
+Suma 2 al dado y puedes variarlo en 1
+1 más al dado cada dos niveles
+Sin disparo láser
+2 de daño por 2 créditos a 3 casillas como máximo en el mismo anillo
+También alcanza el punto equivalente del otro anillo
+El escudo para un ataque
+Un escudo nuevo cada tres vueltas, el Agujero Negro no te atrae
+|2550
+El Agujero Negro no te daña, al bloquear robas 1 crédito
+Cada nivel sube en 1 el límite de casco
+Sin efecto adicional
+Una vez por turno cambia un mal suceso por 2 créditos
+Llevas 7 cartas y ves las minas a 4 casillas
+1 crédito al comenzar el turno, con una probabilidad que crece un 15 por ciento
+Dron de Reparación
+1 de casco al comenzar el turno
+Dron Minero
+1 crédito al comenzar el turno
+|2560
+Dron de Ataque
+1 de daño al comenzar el turno a un rival a 3 casillas como máximo
+Dron Escudo
+un escudo cada dos vueltas
+Dron Espía
+1 crédito cada dos vueltas de un rival a 4 casillas como máximo
+Dron Explorador
+una carta cada tres vueltas, limpia las minas que tienes delante
+Dron de Gravedad
+empuja 1 casilla el Agujero Negro cuando se acerca
+|2570
+Dron del Núcleo
+Mina de Iones
+el rival que entra recibe 2 de daño y se detiene
+Ancla de Gravedad
+el rival que entra va lento el próximo turno
+Barrera de Aduana
+Inhibidor de Señal
+en 2 casillas alrededor no funcionan el sensor ni el escudo de los rivales
+Meteorito
+quien entra recibe 1 de daño
+|2580
+Espacio en Calma
+reglas normales
+Viento Solar
+en el anillo exterior se avanza 1 casilla más, la Granja de Paneles Solares da 2 créditos más
+Tormenta de Iones
+las cartas de láser y escudo cuestan 1 crédito más, hay más buenos sucesos
+Cinturón de Meteoritos
+al final de cada vuelta cae un meteorito en una casilla
+Restos Antiguos
+Erupción Solar
+|2590
+todos pierden 1 de casco, en el anillo exterior se apagan los escudos
+Carga de Contrabando
+Piratas Espaciales
+Aceleración Cuántica
+tira otro dado y avanza
+Lluvia de Micrometeoritos
+se rompe tu escudo; si no tienes, vas más lento
+Satélite Perdido
+un sector libre pasa a ser tuyo
+Desvío de Órbita
+|2600
+con 4 o más, 3 puntos; si no, acabas en el anillo interior
+Tormenta de Energía
+el más pobre recibe 4 créditos, el más rico pierde 2
+Grieta de Gusano
+salta 4 casillas adelante o atrás
+Cápsula de Tecnología
+sube tu módulo más bajo
+Eco del Agujero Negro
+el Agujero Negro avanza 2 casillas
+Colonia Abandonada
+|2610
+Fuga de Radiación
+en el anillo interior todos pierden 2 de casco
+Vendedor de Combustible Ilegal
+cambio de créditos por casco
+Réplica de Supernova
+todos descartan una carta
+Antiguo Mapa Estelar
+las minas ocultas se ven durante 2 vueltas, 2 puntos
+Lluvia de Restos Espaciales
+quien va primero pierde 2 de casco, quien va último encuentra 3 créditos
+|2620
+Trampa de Holograma
+si tu próximo dado es 3 o menos, no te mueves durante un turno
+Carga Cuántica
+tus módulos valen un nivel más este turno
+El Agujero Negro Devora
+la nave más cercana al Agujero Negro en el anillo interior se acerca 2 casillas
+Devolución de Impuestos Galácticos
+1 crédito y 1 de casco por cada lugar tuyo
+Virus Cibernético
+el módulo más avanzado no funciona durante un turno
+|2630
+Cascada de Iones
+un escudo; si ya tienes, 2 puntos
+Grieta Paralela
+tiras el dado contra tu punto equivalente del otro anillo, quien gana recibe 2 créditos
+Señal de Socorro
+3 de casco y 2 créditos para la nave más débil
+Inversión Magnética
+el anillo interior gira una casilla al revés
+Asteroide Dorado
+Sobrecalentamiento
+|2640
+quien tiene un módulo de nivel 4 pierde 2 de casco
+Lotería Cósmica
+Enjambre de Drones Chatarreros
+Explorador Pirata
+Gusano Espacial Ácido
+1 de daño, vas más lento
+2 de casco, 2 puntos
+Nave Minera Fantasma
+una carta de mina, 2 puntos
+Sanguijuela de Iones
+|2650
+1 de daño, se apaga tu escudo
+Capitán Pirata
+Satélite Gólem de Cristal
+Torreta de Defensa Antigua
+Cazador de Materia Oscura
+Leviatán Galáctico
+Galaxia de Andrómeda
+Galaxia del Triángulo
+sube el módulo que elijas
+2 turnos sin moverte, al salir 4 puntos
+|2660
+Galaxia del Cigarro
+tu módulo más alto baja un nivel
+Galaxia del Remolino
+da 3 créditos o baja uno de tus módulos
+Zona de Cygnus X-1
+Gran Nube de Magallanes
+un dron a tu elección
+Galaxia del Sombrero
+Nebulosa del Cangrejo
+3 de daño; si tienes escudo, se rompe en su lugar
+|2670
+Galaxia del Ojo Negro
+espera un turno por 5 puntos o sigue por 1 crédito
+Nebulosa de Orión
+3 vueltas de protección contra el Agujero Negro, 2 puntos
+Galaxia Centaurus A
+con 4 o más, 4 puntos y 3 créditos; si no, 2 de daño
+Nebulosa Ojo de Gato
+tu casco se llena y se activa el escudo
+Galaxia del Molinete
+paga 1 crédito por cada lugar tuyo; si no te llega, 1 de daño
+|2680
+Pequeña Nube de Magallanes
+teletranspórtate a una puerta del otro anillo a tu elección
+Nebulosa Cabeza de Caballo
+sensor apagado 2 vueltas, vas más lento
+Nebulosa del Águila
+Nebulosa de la Hélice
+con 5 o más 6 puntos, con 3 y 4 3 créditos, con menos 2 turnos sin moverte y 2 de daño
+Dron raro
+Mejora de módulo gratis
+Cápsula del núcleo, 4 puntos
+|2690
+Cartas Torpedo de Antimateria y Escudo de Emergencia
+Mano {0}. Cartas repartidas y parejas descartadas.
+Cartas repartidas y parejas descartadas.
+rey
+El Rey Solitario
+Descarta tus parejas y no te quedes con el rey.
+Se deja un solo rey en la baraja y se reparten todas las cartas. Las parejas del mismo valor se descartan solas.
+En tu turno eliges y robas una de las cartas tapadas del jugador de al lado. Si forma pareja, también se descarta.
+Quien se queda sin cartas se salva. Quien se queda al final con el rey pierde.
+También el color
+|2700
+Para formar pareja, las dos cartas deben tener el mismo valor y también el mismo color: dos rojas o dos negras.
+Varias manos
+En cada mano, quien se queda con el rey recibe una penalización. Al final gana quien tenga menos.
+Para formar pareja
+Basta el mismo valor
+ha robado una carta a {0:d} y ha descartado una pareja
+ha robado una carta a {0:d}
+Has robado {0}, ha formado pareja y la has descartado
+{0} se ha ido.
+se ha quedado sin cartas y se ha salvado
+|2710
+se ha quedado con el rey
+{0} veces con el rey en la mano
+siempre a salvo
+con el rey en la mano
+Elige una carta de {0}
+Tienes el rey
+No tienes el rey
+{0} cartas, {1} penalizaciones
+sin cartas, {0} penalizaciones
+sin cartas
+|2720
+{0}, cartas boca abajo
+Carta boca abajo {0}
+Te has quedado sin cartas, estás a salvo
+Cuatro cartas para cada uno. Quedan {0} cartas en el mazo.
+Mano {0}. Hay 4 cartas en la mesa, encima {1}.
+se ha llevado las cartas que quedaban en la mesa
+La mano ha terminado. {0}.
+{0} {1} puntos, total {2}
+Pişti
+Juega una carta del mismo valor que la de encima y llévate la mesa.
+|2730
+Se reparten cuatro cartas a cada uno y se ponen cuatro en la mesa. Solo se ve la de encima.
+Por turnos se juega una carta. Si tiene el mismo valor que la de encima, te llevas todas las cartas de la mesa. La jota se lleva cualquier carta.
+Si en la mesa hay una sola carta y te la llevas con otra del mismo valor, haces pişti: 10 puntos. Jota sobre jota también es pişti y vale 20; se cambia en Opciones. Con la última carta de la mano no hay pişti.
+Ases y jotas valen 1, el 2 de tréboles dos y el 10 de diamantes tres puntos. Quien junta más cartas gana 3 puntos más; si hay empate, nadie.
+Cuando se acaba el mazo, las cartas de la mesa son para quien se llevó las últimas. Gana quien llegue primero a la meta.
+Con cuatro personas, quienes se sientan enfrente son pareja y juntan cartas y puntos.
+Pişti con mentira
+Si hay una sola carta en la mesa, puedes jugar una carta tapada y decir pişti. Si el siguiente te cree, ganas el pişti sin enseñarla. Si no te cree, se descubre: si coincide, ganas el doble; si no, gana el doble quien no te creyó y las cartas se quedan en la mesa.
+Con mentira
+Pişti de jota con jota
+|2740
+No cuenta
+ha jugado una carta tapada y ha dicho pişti
+Has jugado {0} tapada y has dicho pişti
+se lo ha creído
+ha ganado el pişti, {0} puntos
+no se lo ha creído
+La carta tapada era {0}.
+tenía pişti de verdad y ha ganado {0} puntos
+ha descubierto la mentira y ha ganado {0} puntos
+ha hecho pişti con {0}
+|2750
+se ha llevado {1} cartas con {0}
+Cartas tapadas: {0}.
+{0} cartas en la mesa, encima {1}
+{0} ha dicho pişti, ¿te lo crees?
+has dicho pişti, se espera respuesta
+ha dicho pişti, se espera respuesta
+{0}, has dicho pişti, se espera respuesta
+{0} ha dicho pişti, se espera respuesta
+¿Te lo crees?
+{0} puntos, {1} cartas juntadas
+|2760
+Jugar tapada y decir pişti
+No me lo creo
+Cambio de sentido
+Más 2
+Comodín
+Comodín más 4
+Mano {0}. Siete cartas para cada uno. En la mesa {1}.
+Uno
+Acierta el color o el número y quédate sin cartas antes que nadie.
+Cada uno recibe siete cartas. En tu turno juegas una carta del mismo color o número que la de la mesa.
+|2770
+Si no tienes carta que jugar, robas una. Si te sirve, puedes jugarla enseguida o pasar.
+Salta deja sin turno al siguiente. Cambio de sentido invierte la dirección; con dos personas vuelves a jugar. Más 2 hace robar dos cartas al siguiente y le quita el turno.
+El comodín se juega sobre cualquier carta y eliges el color. El comodín más 4 además hace robar cuatro cartas al siguiente.
+El más 4 solo se juega si no tienes cartas del color de la mesa. El siguiente puede protestar. Si tiene razón, roba las cuatro quien lo jugó; si no, quien protesta roba seis y pierde el turno.
+Quien se queda antes sin cartas gana los puntos de las cartas rivales: los números su valor, las especiales 20 y los comodines 50.
+Acumular
+No está en las reglas oficiales, pero se juega mucho en casa. Quien recibe un más puede echar otro y pasar el castigo mayor al siguiente.
+Siete y cero
+Quien juega un siete cambia su mano con el jugador que elija. Con un cero, todos pasan su mano al vecino en el sentido del juego.
+Robar hasta poder jugar
+|2780
+Quien no tiene carta que jugar roba hasta que salga una que sirva y la juega.
+No, regla oficial
+Solo con la misma carta
+También más 4 sobre más 2
+protesta
+Protestar el comodín más 4
+Sí, regla oficial
+Regla del siete y el cero
+Robar cartas
+una
+|2790
+Una carta
+Hasta poder jugar
+ha protestado el comodín más 4 de {0:d}
+{0} tiene en la mano {1}.
+no había cumplido la regla y ha robado {0} cartas
+no tenía razón y ha robado {0} cartas
+La protesta era justa, has robado {0} cartas: {1}
+Tu protesta no era justa, has robado {0} cartas: {1}
+ha robado {0} cartas de castigo
+Has robado {0} cartas de castigo: {1}
+|2800
+ha robado {0} cartas
+ha robado una carta
+No quedan cartas que robar
+ha jugado {0} y ha elegido el color {1}
+Has jugado {0}, el color es {1}
+se ha quedado sin cartas y ha ganado {0} puntos
+ha dicho Uno, le queda una carta
+Has dicho Uno, te queda una carta
+ha cambiado su mano con {0:d}
+Has cambiado tu mano con {0}, tienes {1} cartas
+|2810
+Ahora tienes {0} cartas.
+Ha salido un cero, todos pasan su mano al vecino.
+ha perdido su turno
+ha robado {0} cartas y ha perdido su turno
+Castigo: has robado {0} y has perdido el turno
+Protestar
+Robar {0} cartas de castigo
+En la mesa {0}, color {1}, castigo acumulado {2} cartas
+En la mesa {0}, color {1}
+En la mesa {0}, castigo acumulado {1} cartas
+|2820
+Castigo acumulado {0} cartas
+{0} cartas, {1} puntos
+{0}, {1} cartas
+¿Qué color?
+¿Con quién cambias tu mano?
+Sentido hacia delante. Siguen: {0}.
+Sentido hacia atrás. Siguen: {0}.
+Peón
+Caballo
+Alfil
+|2830
+Torre
+Dama
+Rey
+tu peón
+tu caballo
+tu alfil
+tu torre
+tu dama
+tu rey
+Ajedrez
+|2840
+Da jaque mate al rey rival.
+Las columnas van de la a a la h y las filas del 1 al 8. Eliges primero la pieza y luego la casilla; las casillas posibles también se dan en una lista.
+El peón avanza recto y captura en diagonal; en su primera jugada puede avanzar dos casillas. El caballo se mueve en L, el alfil en diagonal, la torre en línea recta y la dama en todas las direcciones. El rey se mueve una casilla.
+Hay enroque, captura al paso y coronación del peón en la última fila como dama, torre, alfil o caballo.
+Si tu rey está en jaque tienes que salvarlo; si no puedes, es jaque mate y pierdes.
+Quien no tiene jugada pero no está en jaque está ahogado: tablas. También son tablas la misma posición tres veces, cincuenta jugadas sin capturas ni avances de peón y no tener piezas suficientes para el mate.
+Chess960
+Las piezas de la última fila se sortean, igual para los dos lados. Los alfiles van en colores distintos y el rey entre las dos torres. Para enrocar eliges el rey y luego tu torre; los dos acaban en sus sitios de siempre.
+Tres jaques
+También gana quien da jaque por tercera vez.
+|2850
+Rey de la colina
+También gana quien lleva su rey a una de las cuatro casillas centrales: d4, e4, d5 o e5.
+Color de quien crea la mesa
+Al azar
+Blancas
+{0} empieza con blancas.
+Última fila desde la columna a: {0}.
+enroque corto
+enroque largo
+{0} {1} {2}, captura {3}, pasa a {4}
+|2860
+{0} {1} {2}, captura {3}
+{0} {1} {2}, pasa a {3}
+, jaque
+, jaque mate
+ha llevado su rey a la colina
+ha dado su jaque número {0}
+La misma posición se ha repetido tres veces.
+No hay avance suficiente para el mate.
+Enroque corto
+Enroque largo
+|2870
+{0}, captura {1}
+{0}, coronar
+¿En qué se convierte el peón?
+Tu rey está en jaque. Última jugada {0} {1}
+Tu rey está en jaque. Empieza la partida
+Has dado jaque. Última jugada {0} {1}
+Has dado jaque. Empieza la partida
+, llevas blancas
+, llevas negras
+Blancas, {0} jaques dados, capturado: {1}
+|2880
+Blancas, {0} jaques dados
+Blancas, capturado: {0}
+Negras, {0} jaques dados, capturado: {1}
+Negras, {0} jaques dados
+Negras, capturado: {0}
+{0}, {1} rival
+Tus piezas: {0}. Del rival: {1}.
+Tus piezas: {0}. Del rival: solo el rey.
+Tus piezas: solo el rey. Del rival: {0}.
+Tus piezas: solo el rey. Del rival: solo el rey.
+|2890
+Cartas repartidas, quedan {0} cartas en el mazo.
+Mano {0}. En la mesa {1}.
+{0} scopa
+más cartas
+más diamantes
+sietes
+más sietes
+primiera
+7 de diamantes
+los dos
+|2900
+rey de diamantes
+napola {0}
+{0} {1} puntos ({2})
+{0} {1} puntos
+Juego inverso: todos se llevan los puntos de los demás.
+Total: {0}.
+Scopa
+Recoge por su valor las cartas de la mesa y barre la mesa.
+Juego italiano con cuarenta cartas, del as al 10; el as vale 1. Se ponen cuatro cartas en la mesa y se reparten tres a cada uno. Cuando se acaban, se reparten más.
+Si tu carta vale lo mismo que una de la mesa o que la suma de varias, te las llevas. Si hay una carta sola que coincide, no se puede sumar. Si hay varias formas, eliges. Si nada coincide, tu carta se queda en la mesa.
+|2910
+Si te llevas todas las cartas de una vez, haces scopa: 1 punto. Con la última carta de la mano no hay scopa.
+Al acabar el mazo se cuenta: más cartas 1, más diamantes 1, 7 de diamantes 1 y primiera 1 punto. Con empate no se lo lleva nadie. Las cartas que quedan en la mesa son para quien se llevó las últimas.
+Para la primiera cuenta tu carta más valiosa de cada palo: siete 21, seis 18, as 16, cinco 15, cuatro 14, tres 13, dos 12, y jota, reina y rey 10. La gana la suma más alta; quien no tiene cartas de algún palo no puede ganarla.
+Si al repartir quedan tres o cuatro reyes en la mesa, se reparte de nuevo. Gana quien llegue a la meta; con empate en lo más alto, se sigue jugando.
+Escoba
+La variante española. Tu carta y las que te llevas deben sumar 15.
+El as se lo lleva todo
+Quien juega un as se lleva todas las cartas de la mesa, pero no cuenta como scopa. Si ya hay un as, solo se lleva los ases; con la mesa vacía, el as se queda.
+Napola
+Quien junta el as, el dos y el tres de diamantes gana 3 puntos, y 1 más por cada diamante que siga la serie sin huecos.
+|2920
+Rey de diamantes
+Quien tiene el rey de diamantes suma 1 punto más.
+Con cuatro o seis personas, se forman equipos alternando asientos.
+Juego inverso
+Cada punto se anota a los rivales, así que intentas no recoger.
+Escoba, suma 15
+Punto de los sietes
+Primiera
+Más sietes
+Puntos extra
+|2930
+Napola y rey de diamantes
+Juego por equipos
+se ha llevado {1} con {0}
+ha hecho scopa
+{0} puntos, {1} cartas juntadas, {2} scopa
+{0}, se lleva {1}
+{0}, {1} formas de recoger
+Llevarse {0}
+Mano {0}. {1} cartas en el mazo. Meta {2}.
+ha cumplido su misión secreta: {0}, premio {1}
+|2940
+Has cumplido tu misión secreta: {0}. Tu premio: {1}
+neumático
+Has recibido {0}.
+ha montado {0}
+Has montado {0}. {1}
+ha vendido como chatarra la pieza {0} y ha ganado 3 millas
+ha perdido una carta
+Has perdido la carta {0}
+ha cruzado la línea de meta
+se ha topado con el control de carretera de {0:d}
+|2950
+ha subido al nivel {0}
+Has subido al nivel {0}: {1}
+ha entrado en la zona {0}
+en la meta
+en la milla {0}
+se quedará en parada un turno
+Te quedarás en parada un turno
+ha perdido velocidad
+Irás más lento {0} turnos
+Vas más lento
+|2960
+se ha recuperado con la grúa de rescate
+ha girado en sentido contrario
+Vas en sentido contrario, tu próximo movimiento será hacia atrás
+ha ganado {0} escudos
+ha ganado un escudo
+tenía protección, el ataque se ha perdido
+Tienes protección, el ataque se ha perdido
+ha devuelto el ataque con el espejo
+ha parado el ataque con su escudo
+ha protegido con su escudo a {0:d}
+|2970
+ha caído en el radar de {0:d}
+ha empujado {1} millas atrás a {0:d}
+va hombro con hombro con {0:d}, {1} y {2}
+ha salido disparado hacia delante, {0}
+Has salido disparado hacia delante, {0}
+ha aprovechado el rebufo y ha ganado 3 millas
+ha chocado parachoques con parachoques con {0:d}
+ha ganado 3 millas con el seguro de parachoques
+ha empujado con su escudo 3 millas atrás a {0:d}
+ha saludado a {0:d}, no hay cambio
+|2980
+ha cambiado una carta con {0:d}
+Se va {0}, llega {1}.
+ha rozado a {0:d}, han saltado chispas
+Has rozado a {0}, han saltado chispas
+ha tapado a {0:d}, un turno sin poder atacar
+Has tapado a {0}, un turno sin poder atacar
+niebla
+El camino está libre.
+El sendero está cerrado.
+ha caído en un espejismo y ha retrocedido 3 millas
+|2990
+No ha habido suerte.
+Victoria en el Juego
+ha ganado {0} millas y ha llegado a la milla {1}
+Has ganado {0} millas, estás en la milla {1}
+¡Combo: {0}!
+tenía protección contra el terreno
+es policía, no le afecta
+se ha librado con su maña de contrabandista
+Onda Verde
+Semáforo Rojo
+|3000
+Policía de Tráfico
+Obras Municipales
+Calle Lateral
+Carril Libre
+Este turno avanzas 3 millas más
+Radar de Velocidad
+Quien avance 10 millas o más este turno irá más lento.
+Convoy de Camiones
+Área de Descanso
+se ha recuperado
+|3010
+Bache en el Asfalto
+Hielo Negro
+Aviso de Avalancha
+Cuesta Glaciar
+Refugio de Montaña
+Refuerzo de Cadenas
+Pantano
+ha cruzado el pantano
+Sendero Secreto
+Árbol Caído
+|3020
+Desguace del Bosque
+Niebla Cerrada
+Durante un turno nadie puede atacar.
+Espejismo
+Remolino de Arena
+ha retrocedido {0} millas por el viento
+Oasis
+Calor Extremo
+no puede elegir A Todo Gas este turno
+Este turno no puedes elegir A Todo Gas
+|3030
+Nitro de la Recta Final
+Todavía falta para la meta.
+Ha estallado la trampa que había debajo de {0}.
+En el desierto mojado todo se ha hundido en el barro.
+Se ha levantado una tormenta de arena.
+suceso
+Suceso del terreno: {0}.
+ha recuperado el control del coche
+ha reparado su coche
+ha formado un convoy con {0:d}, 2 millas para cada coche
+|3040
+Has formado un convoy con {0}, 2 millas para cada coche
+A Todo Gas ha funcionado
+A Todo Gas no ha funcionado
+Conducción Segura
+ha retrocedido {0} millas en sentido contrario, está en la milla {1}
+Has retrocedido {0} millas en sentido contrario, estás en la milla {1}
+ha avanzado {0} millas y ha llegado a la milla {1}
+{0}, has avanzado {1} millas, estás en la milla {2}
+bloqueo
+El radar ha saltado.
+|3050
+Las cajas han cortado el camino, no has podido robar carta.
+ha encontrado una caja de piezas
+La pista ha vuelto a su terreno normal.
+Etapa {0} terminada. Ha ganado {1}.
+Etapa {0} terminada. Has ganado la etapa.
+etapa
+Tiempo: {0}. {1}.
+ha elegido su clase: {0}
+Eres {0}. {1}
+Derrape en el Hielo
+|3060
+Golpe Blindado
+tiene sistema de refrigeración, no le afecta
+no puede jugar cartas de velocidad durante un turno
+No puedes jugar cartas de velocidad durante un turno
+Caza en Persecución
+ha retrocedido {0} millas
+no puede elegir A Todo Gas durante un turno
+no puede elegir A Todo Gas durante dos turnos
+No puedes elegir A Todo Gas durante un turno
+No puedes elegir A Todo Gas durante dos turnos
+|3070
+tiene una trampa retardada debajo
+Tienes una trampa debajo, estallará dentro de dos turnos
+va con el viento en contra, avanza 2 menos
+Vas con el viento en contra, avanzas 2 menos
+no puede robar cartas durante un turno
+No puedes robar cartas durante un turno
+Doble Reflejo
+Salida Limpia
+ha corregido su dirección
+Explosión de Nitro
+|3080
+ha cambiado de sitio con {0:d}, está en la milla {1}
+Has cambiado de sitio con {0}, estás en la milla {1}
+Toda la pista es durante un turno: {0}.
+Ha salido {0}, no se ha podido jugar.
+No ha salido carta.
+ha frenado, avanza 2 menos
+Se ha bloqueado tu motor, avanzas 2 menos
+ha perdido {0} escudos
+no tenía escudo y se ha llevado el golpe
+Explosión de Chatarra
+|3090
+ha perdido una carta a manos del rival

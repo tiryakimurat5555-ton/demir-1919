@@ -2448,3 +2448,643 @@ Bölge Sabotajı	Sabotaje de Lugar
 Rakibin bir bölgesi 2 tur gelir vermez	Un lugar del rival no da ingresos durante 2 vueltas
 Katman Fırlatması	Lanzamiento de Anillo
 İç kattaki rakibi dış kattaki en yakın kapıya at	Lanza a un rival del anillo interior a la puerta más cercana del exterior
+Sinyal Bozucu At	Lanzar un inhibidor de señal
+Çevresindeki 2 karede rakibin sensör ve kalkanı çalışmaz	En 2 casillas alrededor no funcionan el sensor ni el escudo de los rivales
+Korsan Baskını	Asalto Pirata
+En zengin rakip 2 kredi ve bir kart yitirir	El rival más rico pierde 2 créditos y una carta
+Yörünge İtmesi	Empujón Orbital
+Hedef 3 kare geri itilir	El objetivo retrocede 3 casillas
+Sistem Aşırı Yüklemesi	Sobrecarga del Sistema
+Hedefin modül toplamı seninkinden ne kadar fazlaysa o kadar hasar, en az 1, kalkan kırar	Daño igual a lo que la suma de módulos del objetivo supera a la tuya, mínimo 1, rompe el escudo
+Teknoloji Hırsızı	Ladrón de Tecnología
+Senden yüksek bir modülünü bir seviye çal	Roba un nivel de un módulo más alto que el tuyo
+Drone Bozucu	Anulador de Drones
+Hedefin droneları 2 tur uyur	Los drones del objetivo duermen 2 vueltas
+Antimadde Torpidosu	Torpedo de Antimateria
+Aynı katta 5 kare içindeki rakibe 3 hasar, 3 kredi	3 de daño a un rival a 5 casillas como máximo en el mismo anillo, 3 créditos
+Yörünge Kilidi	Bloqueo de Órbita
+Hedef bir tur kapı kullanamaz	El objetivo no puede usar puertas durante un turno
+Sahte Sinyal	Señal Falsa
+Hedef ilk bastığı sektörde 2 kredi yitirir	El objetivo pierde 2 créditos en el primer sector al que llegue
+Bölge Vergisi Artışı	Subida del Impuesto
+Sonraki turuna dek bölgelerinin vergisi iki kat	Hasta tu próximo turno el impuesto de tus lugares es doble
+Çoklu Mayın	Mina Múltiple
+Bir önündeki ve bir arkandaki kareye mayın	Minas en la casilla de delante y en la de detrás
+Acil Kalkan	Escudo de Emergencia
+Kalkan açılır	El escudo se activa
+Reaktör Şarjı	Carga del Reactor
+4 gövde tamir	4 de casco reparado
+Ücretsiz Modül	Módulo Gratis
+Seçtiğin bir modülü 3. seviyeye kadar bedava yükselt	Mejora gratis un módulo a tu elección hasta el nivel 3
+Sinyal Temizleyici	Limpiador de Señal
+Kilit ve yavaşlama silinir, 2 gövde	Se quitan el bloqueo y la lentitud, 2 de casco
+Bölge Tapusu	Escritura de un Lugar
+Üstünde durduğun boş sektörü bedava al	Toma gratis el sector libre en el que estás
+Zırhlı Gövde	Casco Blindado
+2 tur vergi ve mayın işlemez	Durante 2 vueltas no te afectan el impuesto ni las minas
+Takım Aktarımı	Traspaso de Equipo
+Arkadaşına 3 kredi ya da kalkan; takım yoksa 2 puan	3 créditos o un escudo para tu equipo; sin equipo, 2 puntos
+Acil Işınlanma	Teletransporte de Emergencia
+En yakın tamir istasyonuna git, onarıl	Ve a la estación de reparación más cercana y repara
+Drone Konuşlandır	Desplegar Dron
+Standart dört dronedan birini al	Toma uno de los cuatro drones estándar
+Acil Gövde Onarımı	Reparación de Casco Urgente
+4 gövde tamir, yavaşlama silinir	4 de casco reparado, se quita la lentitud
+Kredi Borsası	Bolsa de Créditos
+Her 2 puanın için 1 kredi, en çok 5	1 crédito por cada 2 puntos tuyos, máximo 5
+Kara Delik Kalkanı	Escudo contra el Agujero Negro
+2 tur Kara Delik'ten korunursun	2 vueltas de protección contra el Agujero Negro
+Yedek Reaktör	Reactor de Reserva
+Bu tur lazer ve modül yarı fiyat	Este turno láser y módulos cuestan la mitad
+Hiper Sıçrama	Hipersalto
+Zar atmadan 5 kare ilerle	Avanza 5 casillas sin tirar el dado
+Katman Geçişi	Cambio de Anillo
+Karşı kattaki hizana geç	Pasa al punto equivalente del otro anillo
+Yörüngeyi Çevir	Girar la Órbita
+İç kat 2 kare döner	El anillo interior gira 2 casillas
+Çift Zar	Dado Doble
+İki zar at, büyüğü geçerli	Tira dos dados, vale el mayor
+Çekirdek Hasadı	Cosecha del Núcleo
+Her bölgen için 1 puan	1 punto por cada lugar tuyo
+Ters İtiş	Retropropulsión
+Bu tur zarın kadar geri gidebilirsin	Este turno puedes retroceder lo que marque el dado
+Işık Hızı Sıçraması	Salto a la Velocidad de la Luz
+İki zarın toplamı kadar sıçra, engelleri atla	Salta la suma de dos dados por encima de los obstáculos
+Çekim Sapanı	Honda Gravitatoria
+Kara Delik 3 kare yakındaysa 6 kare fırla, 2 puan	Si el Agujero Negro está a 3 casillas o menos, avanza 6 casillas, 2 puntos
+Sektör Takası	Trueque de Sectores
+Aynı katta bir bölgeni rakibinkiyle değiştir	Cambia un lugar tuyo por uno del rival en el mismo anillo
+Keşif Korveti	Corbeta de Exploración
+Kapı ve solucan deliği 1 puan fazla verir, ilk motor 1 kredi ucuz	Las puertas y los agujeros de gusano dan 1 punto más, el primer motor cuesta 1 crédito menos
+Hiper Sıçrama Motoru	Motor de Hipersalto
+zar atmadan 1 ile 8 kare ileri ışınlan	teletransportarse de 1 a 8 casillas adelante sin tirar el dado
+Ağır Kruvazör	Crucero Pesado
+Gövdesi 14'e çıkar, lazeri 1 fazla vurur	Su casco sube a 14 y su láser hace 1 de daño más
+Tam Salvo	Salva Total
+aynı katta 5 kare içindeki bütün rakiplere 2 hasar	2 de daño a todos los rivales a 5 casillas como máximo en el mismo anillo
+Madenci Gemisi	Nave Minera
+Bölgelerinden tur başı en çok 3 fazla kredi, ele geçirme 1 kredi ucuz	Hasta 3 créditos más de tus lugares al comenzar el turno, conquistar cuesta 1 crédito menos
+Maden Patlaması	Bonanza Minera
+bölgelerinden bir kez daha gelir, en çok 6 kredi	otra ronda de ingresos de tus lugares, máximo 6 créditos
+Hayalet Fırkateyn	Fragata Fantasma
+Mayın ve çapadan yüzde 60 sıyrılır, üç turda bir tek saldırıdan gizlenir	Esquiva minas y anclas el 60 por ciento de las veces, se esconde de un ataque cada tres vueltas
+Görünmezlik Perdesi	Velo de Invisibilidad
+bir tur hedef alınmaz, vergi ödemez, mayın patlatmazsın	durante una vuelta nadie te apunta, no pagas impuesto ni haces estallar minas
+Komuta Gemisi	Nave de Mando
+Üç drone taşır; takımda arkadaşının modülleri 1 kredi ucuz	Lleva tres drones; por equipos, los módulos de los tuyos cuestan 1 crédito menos
+Drone Sürüsü	Enjambre de Drones
+droneların bir kez daha çalışır	tus drones actúan otra vez
+Motor	Motor
+Lazer	Láser
+Kalkan	Escudo
+Sensör	Sensor
+Zar kadar gider	Avanza lo que marque el dado
+Zara 1 ekler, kapılar bedava	Suma 1 al dado, las puertas son gratis
+Zara 2 ekler, zarı 1 oynatabilirsin	Suma 2 al dado y puedes variarlo en 1
+Her iki seviyede zara 1 daha	1 más al dado cada dos niveles
+Lazer atışı yok	Sin disparo láser
+Aynı katta 3 kare içine 2 krediye 2 hasar	2 de daño por 2 créditos a 3 casillas como máximo en el mismo anillo
+Karşı kattaki hizana da vurur	También alcanza el punto equivalente del otro anillo
+Kalkan bir saldırıyı tutar	El escudo para un ataque
+Üç turda bir kalkan açılır, Kara Delik çekmez	Un escudo nuevo cada tres vueltas, el Agujero Negro no te atrae
+Kara Delik zarar vermez, blokta 1 kredi çalar	El Agujero Negro no te daña, al bloquear robas 1 crédito
+Her seviyede gövde sınırı 1 artar	Cada nivel sube en 1 el límite de casco
+Ek özelliği yok	Sin efecto adicional
+Turda bir, kötü olayı 2 krediye değiştirir	Una vez por turno cambia un mal suceso por 2 créditos
+Elde 7 kart durur, 4 kare ötedeki mayını görür	Llevas 7 cartas y ves las minas a 4 casillas
+Tur başı yüzde 15 artan şansla 1 kredi	1 crédito al comenzar el turno, con una probabilidad que crece un 15 por ciento
+Tamir Dronu	Dron de Reparación
+tur başı 1 gövde	1 de casco al comenzar el turno
+Maden Dronu	Dron Minero
+tur başı 1 kredi	1 crédito al comenzar el turno
+Saldırı Dronu	Dron de Ataque
+3 kare içindeki bir rakibe tur başı 1 hasar	1 de daño al comenzar el turno a un rival a 3 casillas como máximo
+Kalkan Dronu	Dron Escudo
+iki turda bir kalkan	un escudo cada dos vueltas
+Casus Dronu	Dron Espía
+4 kare içindeki rakipten iki turda bir 1 kredi	1 crédito cada dos vueltas de un rival a 4 casillas como máximo
+Keşif Dronu	Dron Explorador
+üç turda bir kart, önündeki mayınları temizler	una carta cada tres vueltas, limpia las minas que tienes delante
+Çekim Dronu	Dron de Gravedad
+yaklaşan Kara Delik'i 1 kare iter	empuja 1 casilla el Agujero Negro cuando se acerca
+Çekirdek Dronu	Dron del Núcleo
+İyon Mayını	Mina de Iones
+giren rakip 2 hasar alır ve durur	el rival que entra recibe 2 de daño y se detiene
+Çekim Çapası	Ancla de Gravedad
+giren rakip sonraki tur yavaşlar	el rival que entra va lento el próximo turno
+Gümrük Kilidi	Barrera de Aduana
+Sinyal Bozucu	Inhibidor de Señal
+2 kare çevresinde rakibin sensör ve kalkanı çalışmaz	en 2 casillas alrededor no funcionan el sensor ni el escudo de los rivales
+Meteor	Meteorito
+giren 1 hasar alır	quien entra recibe 1 de daño
+Sakin Uzay	Espacio en Calma
+standart kurallar	reglas normales
+Güneş Rüzgârı	Viento Solar
+dış kattakiler 1 kare fazla gider, Güneş Paneli 2 kredi fazla verir	en el anillo exterior se avanza 1 casilla más, la Granja de Paneles Solares da 2 créditos más
+İyon Fırtınası	Tormenta de Iones
+lazer ve kalkan kartları 1 kredi pahalı, iyi olay şansı artar	las cartas de láser y escudo cuestan 1 crédito más, hay más buenos sucesos
+Meteor Kuşağı	Cinturón de Meteoritos
+her tur sonu bir kareye meteor düşer	al final de cada vuelta cae un meteorito en una casilla
+Antik Uzay Enkazı	Restos Antiguos
+Güneş Patlaması	Erupción Solar
+herkes 1 gövde yitirir, dış kattakilerin kalkanı söner	todos pierden 1 de casco, en el anillo exterior se apagan los escudos
+Kaçak Kargo	Carga de Contrabando
+Uzay Korsanları	Piratas Espaciales
+Kuantum Hızlanması	Aceleración Cuántica
+bir zar daha at, ilerle	tira otro dado y avanza
+Mikro Meteor Yağmuru	Lluvia de Micrometeoritos
+kalkanın kırılır, kalkanın yoksa yavaşlarsın	se rompe tu escudo; si no tienes, vas más lento
+Kayıp Uydu	Satélite Perdido
+boş bir sektör senin olur	un sector libre pasa a ser tuyo
+Yörünge Sapması	Desvío de Órbita
+zar 4 ve üstüyse 3 puan, değilse iç kata çekilirsin	con 4 o más, 3 puntos; si no, acabas en el anillo interior
+Enerji Fırtınası	Tormenta de Energía
+en yoksul 4 kredi alır, en zengin 2 yitirir	el más pobre recibe 4 créditos, el más rico pierde 2
+Solucan Çatlağı	Grieta de Gusano
+4 kare ileri ya da geri sıçra	salta 4 casillas adelante o atrás
+Teknoloji Kapsülü	Cápsula de Tecnología
+en düşük modülün yükselir	sube tu módulo más bajo
+Kara Delik Yankısı	Eco del Agujero Negro
+Kara Delik 2 kare ilerler	el Agujero Negro avanza 2 casillas
+Terk Edilmiş Koloni	Colonia Abandonada
+Radyasyon Sızıntısı	Fuga de Radiación
+iç kattakiler 2 gövde yitirir	en el anillo interior todos pierden 2 de casco
+Kaçak Yakıt Tüccarı	Vendedor de Combustible Ilegal
+kredi ile gövde takası	cambio de créditos por casco
+Süpernova Artçısı	Réplica de Supernova
+herkes bir kart atar	todos descartan una carta
+Antik Yıldız Haritası	Antiguo Mapa Estelar
+gizli mayınlar 2 tur görünür, 2 puan	las minas ocultas se ven durante 2 vueltas, 2 puntos
+Uzay Enkazı Yağmuru	Lluvia de Restos Espaciales
+öndeki 2 gövde yitirir, sondaki 3 kredi bulur	quien va primero pierde 2 de casco, quien va último encuentra 3 créditos
+Hologram Tuzağı	Trampa de Holograma
+sonraki zarın 3 ve altıysa bir tur kilitlenirsin	si tu próximo dado es 3 o menos, no te mueves durante un turno
+Kuantum Şarjı	Carga Cuántica
+modüllerin bu tur bir seviye yüksek	tus módulos valen un nivel más este turno
+Kara Delik Yutması	El Agujero Negro Devora
+iç katta Kara Delik'e en yakın gemi 2 kare çekilir	la nave más cercana al Agujero Negro en el anillo interior se acerca 2 casillas
+Galaktik Vergi İadesi	Devolución de Impuestos Galácticos
+her bölgen için 1 kredi, 1 gövde	1 crédito y 1 de casco por cada lugar tuyo
+Siber Virüs	Virus Cibernético
+en gelişmiş modül bir tur çalışmaz	el módulo más avanzado no funciona durante un turno
+İyon Şelalesi	Cascada de Iones
+kalkan, kalkanın varsa 2 puan	un escudo; si ya tienes, 2 puntos
+Paralel Çatlak	Grieta Paralela
+karşı kattaki hizanla zar atarsın, kazanan 2 kredi alır	tiras el dado contra tu punto equivalente del otro anillo, quien gana recibe 2 créditos
+Acil Kurtarma Sinyali	Señal de Socorro
+en zayıf gemiye 3 gövde, 2 kredi	3 de casco y 2 créditos para la nave más débil
+Manyetik Terslenme	Inversión Magnética
+iç kat bir kare ters döner	el anillo interior gira una casilla al revés
+Altın Asteroit	Asteroide Dorado
+Gemi Aşırı Isınması	Sobrecalentamiento
+4. seviye modülü olanlar 2 gövde yitirir	quien tiene un módulo de nivel 4 pierde 2 de casco
+Kozmik Piyango	Lotería Cósmica
+Hurdacı Drone Sürüsü	Enjambre de Drones Chatarreros
+Korsan İzcisi	Explorador Pirata
+Asit Uzay Solucanı	Gusano Espacial Ácido
+1 hasar, yavaşlarsın	1 de daño, vas más lento
+2 gövde, 2 puan	2 de casco, 2 puntos
+Hayalet Mayın Gemisi	Nave Minera Fantasma
+mayın kartı, 2 puan	una carta de mina, 2 puntos
+İyon Sülüğü	Sanguijuela de Iones
+1 hasar, kalkanın söner	1 de daño, se apaga tu escudo
+Korsan Kaptanı	Capitán Pirata
+Kristal Golem Uydusu	Satélite Gólem de Cristal
+Antik Savunma Tareti	Torreta de Defensa Antigua
+Karanlık Madde Avcısı	Cazador de Materia Oscura
+Galaktik Leviathan	Leviatán Galáctico
+Andromeda Galaksisi	Galaxia de Andrómeda
+Üçgen Galaksisi	Galaxia del Triángulo
+seçtiğin modül yükselir	sube el módulo que elijas
+2 tur kilit, çıkınca 4 puan	2 turnos sin moverte, al salir 4 puntos
+Puro Galaksisi	Galaxia del Cigarro
+en yüksek modülün bir seviye düşer	tu módulo más alto baja un nivel
+Girdap Galaksisi	Galaxia del Remolino
+3 kredi ver ya da bir modülün düşsün	da 3 créditos o baja uno de tus módulos
+Kuğu X-1 Bölgesi	Zona de Cygnus X-1
+Büyük Macellan Bulutu	Gran Nube de Magallanes
+seçtiğin bir drone	un dron a tu elección
+Sombrero Galaksisi	Galaxia del Sombrero
+Yengeç Nebulası	Nebulosa del Cangrejo
+3 hasar, kalkanın varsa kalkan kırılır	3 de daño; si tienes escudo, se rompe en su lugar
+Siyah Göz Galaksisi	Galaxia del Ojo Negro
+bir tur bekle 5 puan al ya da geç 1 kredi al	espera un turno por 5 puntos o sigue por 1 crédito
+Orion Bulutsusu	Nebulosa de Orión
+3 tur Kara Delik'ten korunursun, 2 puan	3 vueltas de protección contra el Agujero Negro, 2 puntos
+Centaurus A Galaksisi	Galaxia Centaurus A
+zar 4 ve üstüyse 4 puan, 3 kredi, değilse 2 hasar	con 4 o más, 4 puntos y 3 créditos; si no, 2 de daño
+Kedi Gözü Nebulası	Nebulosa Ojo de Gato
+gövden dolar, kalkan açılır	tu casco se llena y se activa el escudo
+Fırıldak Galaksisi	Galaxia del Molinete
+her bölgen için 1 kredi öde, kredin yetmezse 1 hasar	paga 1 crédito por cada lugar tuyo; si no te llega, 1 de daño
+Küçük Macellan Bulutu	Pequeña Nube de Magallanes
+karşı katta seçtiğin kapıya ışınlan	teletranspórtate a una puerta del otro anillo a tu elección
+Atbaşı Nebulası	Nebulosa Cabeza de Caballo
+sensör 2 tur kapalı, yavaşlarsın	sensor apagado 2 vueltas, vas más lento
+Kartal Nebulası	Nebulosa del Águila
+Helix Nebulası	Nebulosa de la Hélice
+zar 5 ve üstü 6 puan, 3 ve 4 3 kredi, altı 2 tur kilit ve 2 hasar	con 5 o más 6 puntos, con 3 y 4 3 créditos, con menos 2 turnos sin moverte y 2 de daño
+Nadir drone	Dron raro
+Bedava modül yükseltme	Mejora de módulo gratis
+Çekirdek kapsülü, 4 puan	Cápsula del núcleo, 4 puntos
+Antimadde Torpidosu ve Acil Kalkan kartları	Cartas Torpedo de Antimateria y Escudo de Emergencia
+{0}. el. Kartlar dağıtıldı, çiftler atıldı.	Mano {0}. Cartas repartidas y parejas descartadas.
+Kartlar dağıtıldı, çiftler atıldı.	Cartas repartidas y parejas descartadas.
+papaz	rey
+Papaz Kaçtı	El Rey Solitario
+Çiftlerini at, papaz elinde kalmasın.	Descarta tus parejas y no te quedes con el rey.
+Destede tek bir papaz bırakılır ve bütün kartlar dağıtılır. Elindeki aynı değerde çiftler kendiliğinden atılır.	Se deja un solo rey en la baraja y se reparten todas las cartas. Las parejas del mismo valor se descartan solas.
+Sıran gelince yanındaki oyuncunun kapalı kartlarından birini seçip çekersin. Çift olursa o çift de atılır.	En tu turno eliges y robas una de las cartas tapadas del jugador de al lado. Si forma pareja, también se descarta.
+Elini bitiren kurtulur. Sona kalan ve papazı elinde tutan oyunu kaybeder.	Quien se queda sin cartas se salva. Quien se queda al final con el rey pierde.
+Renkler de tutmalı	También el color
+Çift olması için iki kartın değeri gibi rengi de aynı olmalıdır: iki kırmızı ya da iki siyah.	Para formar pareja, las dos cartas deben tener el mismo valor y también el mismo color: dos rojas o dos negras.
+Birkaç el	Varias manos
+Her elde papazla kalana bir ceza yazılır. Eller bitince en az cezası olan kazanır.	En cada mano, quien se queda con el rey recibe una penalización. Al final gana quien tenga menos.
+Çift olması için	Para formar pareja
+Aynı değer yeter	Basta el mismo valor
+{0} oyuncusundan kart çekti ve bir çift attı	ha robado una carta a {0:d} y ha descartado una pareja
+{0} oyuncusundan kart çekti	ha robado una carta a {0:d}
+{0} çektin, çift oldu ve attın	Has robado {0}, ha formado pareja y la has descartado
+{0} gitti.	{0} se ha ido.
+elini bitirdi ve kurtuldu	se ha quedado sin cartas y se ha salvado
+papazla kaldı	se ha quedado con el rey
+{0} kez papazla kaldı	{0} veces con el rey en la mano
+hep kurtuldu	siempre a salvo
+papazla kalan	con el rey en la mano
+{0} oyuncusundan kart seç	Elige una carta de {0}
+Papaz sende	Tienes el rey
+Papaz sende değil	No tienes el rey
+{0} kart, {1} ceza	{0} cartas, {1} penalizaciones
+elini bitirdi, {0} ceza	sin cartas, {0} penalizaciones
+elini bitirdi	sin cartas
+{0}, kapalı kartlar	{0}, cartas boca abajo
+Kapalı kart {0}	Carta boca abajo {0}
+Elin bitti, kurtuldun	Te has quedado sin cartas, estás a salvo
+Dörder kart dağıtıldı. Destede {0} kart kaldı.	Cuatro cartas para cada uno. Quedan {0} cartas en el mazo.
+{0}. el. Yerde 4 kart var, üstte {1}.	Mano {0}. Hay 4 cartas en la mesa, encima {1}.
+yerde kalan kartları aldı	se ha llevado las cartas que quedaban en la mesa
+El bitti. {0}.	La mano ha terminado. {0}.
+{0} {1} puan, toplam {2}	{0} {1} puntos, total {2}
+Pişti	Pişti
+Yerdeki üst kartla aynı değerde kart at, yeri topla.	Juega una carta del mismo valor que la de encima y llévate la mesa.
+Her oyuncuya dörder kart dağıtılır, yere dört kart açılır. Yalnız en üstteki kart görünür.	Se reparten cuatro cartas a cada uno y se ponen cuatro en la mesa. Solo se ve la de encima.
+Sırayla birer kart atılır. Attığın kart yerdeki üst kartla aynı değerdeyse yerdeki bütün kartları alırsın. Vale her kartı alır.	Por turnos se juega una carta. Si tiene el mismo valor que la de encima, te llevas todas las cartas de la mesa. La jota se lleva cualquier carta.
+Yerde tek kart varken onu aynı değerde kartla alırsan pişti olur: 10 puan. Valeyi valeyle almak da piştidir ve 20 puandır; seçeneklerden değişir. Elin en son kartıyla pişti olmaz.	Si en la mesa hay una sola carta y te la llevas con otra del mismo valor, haces pişti: 10 puntos. Jota sobre jota también es pişti y vale 20; se cambia en Opciones. Con la última carta de la mano no hay pişti.
+As ve vale 1, sinek 2 iki, karo 10 üç puandır. En çok kart toplayan ayrıca 3 puan alır; eşitse kimse almaz.	Ases y jotas valen 1, el 2 de tréboles dos y el 10 de diamantes tres puntos. Quien junta más cartas gana 3 puntos más; si hay empate, nadie.
+Deste bitince yerde kalan kartlar son alana gider. Hedef puana ilk ulaşan kazanır.	Cuando se acaba el mazo, las cartas de la mesa son para quien se llevó las últimas. Gana quien llegue primero a la meta.
+Dört kişiyle oynarken karşılıklı oturanlar ortaktır, kartları ve puanları birleşir.	Con cuatro personas, quienes se sientan enfrente son pareja y juntan cartas y puntos.
+Blöflü pişti	Pişti con mentira
+Yerde tek kart varken kapalı kart atıp pişti diyebilirsin. Sıradaki oyuncu inanırsa kart açılmadan piştiyi alırsın. İnanmazsa kart açılır: gerçekten uyuyorsa puan iki katına çıkar, uymuyorsa iki kat puan inanmayana yazılır ve kartlar yerde kalır.	Si hay una sola carta en la mesa, puedes jugar una carta tapada y decir pişti. Si el siguiente te cree, ganas el pişti sin enseñarla. Si no te cree, se descubre: si coincide, ganas el doble; si no, gana el doble quien no te creyó y las cartas se quedan en la mesa.
+Blöflü	Con mentira
+Vale ile vale pişti	Pişti de jota con jota
+Sayılmaz	No cuenta
+kapalı kart atıp pişti dedi	ha jugado una carta tapada y ha dicho pişti
+{0} kartını kapalı atıp pişti dedin	Has jugado {0} tapada y has dicho pişti
+inandı	se lo ha creído
+piştiyi aldı, {0} puan	ha ganado el pişti, {0} puntos
+inanmadı	no se lo ha creído
+Kapalı kart {0}.	La carta tapada era {0}.
+gerçekten pişti yaptı, {0} puan aldı	tenía pişti de verdad y ha ganado {0} puntos
+blöfü yakaladı, {0} puan aldı	ha descubierto la mentira y ha ganado {0} puntos
+{0} ile pişti yaptı	ha hecho pişti con {0}
+{0} ile {1} kartı aldı	se ha llevado {1} cartas con {0}
+Kapalı kartlar: {0}.	Cartas tapadas: {0}.
+Yerde {0} kart, üstte {1}	{0} cartas en la mesa, encima {1}
+{0} pişti dedi, inanıyor musun?	{0} ha dicho pişti, ¿te lo crees?
+pişti dedin, yanıt bekleniyor	has dicho pişti, se espera respuesta
+pişti dedi, yanıt bekleniyor	ha dicho pişti, se espera respuesta
+{0} pişti dedin, yanıt bekleniyor	{0}, has dicho pişti, se espera respuesta
+{0} pişti dedi, yanıt bekleniyor	{0} ha dicho pişti, se espera respuesta
+İnanıyor musun?	¿Te lo crees?
+{0} puan, toplanan {1} kart	{0} puntos, {1} cartas juntadas
+Kapalı at, pişti de	Jugar tapada y decir pişti
+İnanmıyorum	No me lo creo
+Yön değiştir	Cambio de sentido
+Artı 2	Más 2
+Renk jokeri	Comodín
+Artı 4 jokeri	Comodín más 4
+{0}. el. Yedişer kart dağıtıldı. Yerde {1}.	Mano {0}. Siete cartas para cada uno. En la mesa {1}.
+Uno	Uno
+Rengi ya da sayıyı tuttur, elindeki kartları ilk sen bitir.	Acierta el color o el número y quédate sin cartas antes que nadie.
+Herkese yedi kart dağıtılır. Sıran gelince yerdeki kartla aynı renkte ya da aynı sayıda bir kart atarsın.	Cada uno recibe siete cartas. En tu turno juegas una carta del mismo color o número que la de la mesa.
+Atacak kartın yoksa bir kart çekersin. Çektiğin kart uyuyorsa hemen atabilir ya da pas geçebilirsin.	Si no tienes carta que jugar, robas una. Si te sirve, puedes jugarla enseguida o pasar.
+Pas kartı sonraki oyuncuyu atlar. Yön kartı oyunun yönünü çevirir; iki kişilik oyunda sıra yine sana gelir. Artı 2, sonraki oyuncuya iki kart çektirir ve sırasını atlatır.	Salta deja sin turno al siguiente. Cambio de sentido invierte la dirección; con dos personas vuelves a jugar. Más 2 hace robar dos cartas al siguiente y le quita el turno.
+Renk jokeri her karta atılır ve yeni rengi seçersin. Artı 4 jokeri ayrıca sonraki oyuncuya dört kart çektirir.	El comodín se juega sobre cualquier carta y eliges el color. El comodín más 4 además hace robar cuatro cartas al siguiente.
+Artı 4 ancak elinde yerdeki renkten kart yoksa atılır. Kurala uymadığını düşünen sıradaki oyuncu itiraz edebilir. Haklıysa dört kartı atan çeker, haksızsa itiraz eden altı kart çeker ve sırasını kaybeder.	El más 4 solo se juega si no tienes cartas del color de la mesa. El siguiente puede protestar. Si tiene razón, roba las cuatro quien lo jugó; si no, quien protesta roba seis y pierde el turno.
+Elini ilk bitiren, rakiplerin elinde kalan kartların puanını alır: sayılar kendi değeri, özel kartlar 20, jokerler 50.	Quien se queda antes sin cartas gana los puntos de las cartas rivales: los números su valor, las especiales 20 y los comodines 50.
+Üst üste ekleme	Acumular
+Resmî kuralda yoktur, evlerde çok oynanır. Artı 2 yiyen, elindeki artı kartla cezayı büyütüp sonrakine geçirir.	No está en las reglas oficiales, pero se juega mucho en casa. Quien recibe un más puede echar otro y pasar el castigo mayor al siguiente.
+Yedi ve sıfır	Siete y cero
+Yedi atan, seçtiği oyuncuyla elini değiştirir. Sıfır atılınca herkes elini oyun yönündeki komşusuna verir.	Quien juega un siete cambia su mano con el jugador que elija. Con un cero, todos pasan su mano al vecino en el sentido del juego.
+Oynayana kadar çek	Robar hasta poder jugar
+Atacak kartı olmayan, uyan bir kart gelene kadar çeker ve onu atar.	Quien no tiene carta que jugar roba hasta que salga una que sirva y la juega.
+Kapalı, resmî kural	No, regla oficial
+Yalnız aynı kartla	Solo con la misma carta
+Artı 2 üstüne artı 4 de olur	También más 4 sobre más 2
+itiraz	protesta
+Artı 4 jokerine itiraz	Protestar el comodín más 4
+Var, resmî kural	Sí, regla oficial
+Yedi ve sıfır kuralı	Regla del siete y el cero
+Kart çekme	Robar cartas
+bir	una
+Bir kart	Una carta
+Oynayana kadar	Hasta poder jugar
+{0} oyuncusunun artı 4 jokerine itiraz etti	ha protestado el comodín más 4 de {0:d}
+{0} oyuncusunun elinde {1} var.	{0} tiene en la mano {1}.
+kurala uymamıştı, {0} kart çekti	no había cumplido la regla y ha robado {0} cartas
+haksız çıktı, {0} kart çekti	no tenía razón y ha robado {0} cartas
+İtiraz haklıydı, {0} kart çektin: {1}	La protesta era justa, has robado {0} cartas: {1}
+İtirazın haksızdı, {0} kart çektin: {1}	Tu protesta no era justa, has robado {0} cartas: {1}
+ceza olarak {0} kart çekti	ha robado {0} cartas de castigo
+Ceza olarak {0} kart çektin: {1}	Has robado {0} cartas de castigo: {1}
+{0} kart çekti	ha robado {0} cartas
+kart çekti	ha robado una carta
+Çekecek kart kalmadı	No quedan cartas que robar
+{0} attı, rengi {1} seçti	ha jugado {0} y ha elegido el color {1}
+{0} attın, renk {1}	Has jugado {0}, el color es {1}
+elini bitirdi ve {0} puan aldı	se ha quedado sin cartas y ha ganado {0} puntos
+Uno dedi, tek kartı kaldı	ha dicho Uno, le queda una carta
+Uno dedin, tek kartın kaldı	Has dicho Uno, te queda una carta
+{0} oyuncusuyla elini değiştirdi	ha cambiado su mano con {0:d}
+{0} ile elini değiştirdin, {1} kartın var	Has cambiado tu mano con {0}, tienes {1} cartas
+Artık {0} kartın var.	Ahora tienes {0} cartas.
+Sıfır atıldı, herkes elini komşusuna verdi.	Ha salido un cero, todos pasan su mano al vecino.
+sırasını kaybetti	ha perdido su turno
+{0} kart çekti ve sırasını kaybetti	ha robado {0} cartas y ha perdido su turno
+Ceza: {0} çektin ve sıranı kaybettin	Castigo: has robado {0} y has perdido el turno
+İtiraz et	Protestar
+{0} kart cezayı çek	Robar {0} cartas de castigo
+Yerde {0}, renk {1}, biriken ceza {2} kart	En la mesa {0}, color {1}, castigo acumulado {2} cartas
+Yerde {0}, renk {1}	En la mesa {0}, color {1}
+Yerde {0}, biriken ceza {1} kart	En la mesa {0}, castigo acumulado {1} cartas
+Biriken ceza {0} kart	Castigo acumulado {0} cartas
+{0} kart, {1} puan	{0} cartas, {1} puntos
+{0}, {1} kart	{0}, {1} cartas
+Hangi renk olsun?	¿Qué color?
+Kiminle el değiştireceksin?	¿Con quién cambias tu mano?
+Oyun yönü ileri. Sırada bekleyen: {0}.	Sentido hacia delante. Siguen: {0}.
+Oyun yönü geri. Sırada bekleyen: {0}.	Sentido hacia atrás. Siguen: {0}.
+Piyon	Peón
+At	Caballo
+Fil	Alfil
+Kale	Torre
+Vezir	Dama
+Şah	Rey
+piyonun	tu peón
+atın	tu caballo
+filin	tu alfil
+kalen	tu torre
+vezirin	tu dama
+şahın	tu rey
+Satranç	Ajedrez
+Rakip şahı mat et.	Da jaque mate al rey rival.
+Sütunlar a’dan h’ye, satırlar 1’den 8’e adlandırılır. Önce taşını, sonra gideceği kareyi seçersin; seçtiğin taşın gidebileceği kareler ayrıca liste olarak verilir.	Las columnas van de la a a la h y las filas del 1 al 8. Eliges primero la pieza y luego la casilla; las casillas posibles también se dan en una lista.
+Piyon düz ilerler, çapraz alır; ilk hamlesinde iki kare gidebilir. At L biçiminde, fil çapraz, kale düz, vezir her yöne gider. Şah bir kare gider.	El peón avanza recto y captura en diagonal; en su primera jugada puede avanzar dos casillas. El caballo se mueve en L, el alfil en diagonal, la torre en línea recta y la dama en todas las direcciones. El rey se mueve una casilla.
+Rok, geçerken alma ve piyonun son satırda vezir, kale, fil ya da ata dönüşmesi vardır.	Hay enroque, captura al paso y coronación del peón en la última fila como dama, torre, alfil o caballo.
+Şahı tehdit edilen oyuncu şahını kurtarmak zorundadır; kurtaramazsa mat olur ve kaybeder.	Si tu rey está en jaque tienes que salvarlo; si no puedes, es jaque mate y pierdes.
+Hamlesi kalmayan ama şah çekilmemiş oyuncu pattır, oyun berabere biter. Aynı konumun üç kez oluşması, elli hamle boyunca taş alınmaması ve piyon sürülmemesi ve mat için yetersiz taş da beraberliktir.	Quien no tiene jugada pero no está en jaque está ahogado: tablas. También son tablas la misma posición tres veces, cincuenta jugadas sin capturas ni avances de peón y no tener piezas suficientes para el mate.
+Chess960	Chess960
+Arka sıradaki taşlar kurayla dizilir, iki tarafta aynıdır. Filler ayrı renkte, şah iki kalenin arasında olur. Rok yapmak için şahı seçip kendi kaleni seçersin; şah ve kale rokta her zamanki yerlerine gider.	Las piezas de la última fila se sortean, igual para los dos lados. Los alfiles van en colores distintos y el rey entre las dos torres. Para enrocar eliges el rey y luego tu torre; los dos acaban en sus sitios de siempre.
+Üç şah	Tres jaques
+Rakibine üçüncü kez şah çeken de kazanır.	También gana quien da jaque por tercera vez.
+Tepenin kralı	Rey de la colina
+Şahını ortadaki dört kareden birine, yani d4, e4, d5 ya da e5 karesine getiren de kazanır.	También gana quien lleva su rey a una de las cuatro casillas centrales: d4, e4, d5 o e5.
+Masayı kuranın rengi	Color de quien crea la mesa
+Şansa	Al azar
+Beyaz	Blancas
+{0} beyaz taşlarla başlıyor.	{0} empieza con blancas.
+Arka sıra a sütunundan başlayarak: {0}.	Última fila desde la columna a: {0}.
+kısa rok	enroque corto
+uzun rok	enroque largo
+{0} {1} {2}, {3} aldı, {4} oldu	{0} {1} {2}, captura {3}, pasa a {4}
+{0} {1} {2}, {3} aldı	{0} {1} {2}, captura {3}
+{0} {1} {2}, {3} oldu	{0} {1} {2}, pasa a {3}
+, şah	, jaque
+, mat	, jaque mate
+şahını tepeye çıkardı	ha llevado su rey a la colina
+{0}. şahını çekti	ha dado su jaque número {0}
+Aynı konum üç kez oluştu.	La misma posición se ha repetido tres veces.
+Mat için yeterli ilerleme yok.	No hay avance suficiente para el mate.
+Kısa rok	Enroque corto
+Uzun rok	Enroque largo
+{0}, {1} al	{0}, captura {1}
+{0}, dönüştür	{0}, coronar
+Piyon ne olsun?	¿En qué se convierte el peón?
+Şahın tehdit altında. Son hamle {0} {1}	Tu rey está en jaque. Última jugada {0} {1}
+Şahın tehdit altında. Oyun başlıyor	Tu rey está en jaque. Empieza la partida
+Şah çektin. Son hamle {0} {1}	Has dado jaque. Última jugada {0} {1}
+Şah çektin. Oyun başlıyor	Has dado jaque. Empieza la partida
+, sen beyazsın	, llevas blancas
+, sen siyahsın	, llevas negras
+Beyaz, {0} şah çekti, aldığı: {1}	Blancas, {0} jaques dados, capturado: {1}
+Beyaz, {0} şah çekti	Blancas, {0} jaques dados
+Beyaz, aldığı: {0}	Blancas, capturado: {0}
+Siyah, {0} şah çekti, aldığı: {1}	Negras, {0} jaques dados, capturado: {1}
+Siyah, {0} şah çekti	Negras, {0} jaques dados
+Siyah, aldığı: {0}	Negras, capturado: {0}
+{0}, rakip {1}	{0}, {1} rival
+Senin taşların {0}. Rakibin {1}.	Tus piezas: {0}. Del rival: {1}.
+Senin taşların {0}. Rakibin yalnız şah.	Tus piezas: {0}. Del rival: solo el rey.
+Senin taşların yalnız şah. Rakibin {0}.	Tus piezas: solo el rey. Del rival: {0}.
+Senin taşların yalnız şah. Rakibin yalnız şah.	Tus piezas: solo el rey. Del rival: solo el rey.
+Kartlar dağıtıldı, destede {0} kart kaldı.	Cartas repartidas, quedan {0} cartas en el mazo.
+{0}. el. Yerde {1}.	Mano {0}. En la mesa {1}.
+{0} scopa	{0} scopa
+en çok kart	más cartas
+en çok karo	más diamantes
+yedili	sietes
+en çok yedili	más sietes
+primiera	primiera
+karo yedili	7 de diamantes
+ikisi	los dos
+karo papaz	rey de diamantes
+napola {0}	napola {0}
+{0} {1} puan ({2})	{0} {1} puntos ({2})
+{0} {1} puan	{0} {1} puntos
+Ters oyun: herkes başkalarının puanını aldı.	Juego inverso: todos se llevan los puntos de los demás.
+Toplam: {0}.	Total: {0}.
+Scopa	Scopa
+Yerdeki kartları değerleriyle topla, masayı süpür.	Recoge por su valor las cartas de la mesa y barre la mesa.
+İtalyan oyunudur, astan 10’a kadar kırk kartla oynanır; as 1 sayılır. Yere dört kart açılır, herkese üçer kart dağıtılır. Kartlar bitince yeniden dağıtılır.	Juego italiano con cuarenta cartas, del as al 10; el as vale 1. Se ponen cuatro cartas en la mesa y se reparten tres a cada uno. Cuando se acaban, se reparten más.
+Attığın kart yerdeki bir karta ya da toplamı ona eşit birkaç karta denkse onları alırsın. Tek başına denk kart varken toplam yapılmaz. Birden çok yol varsa seçersin. Denk kart yoksa kartın yerde kalır.	Si tu carta vale lo mismo que una de la mesa o que la suma de varias, te las llevas. Si hay una carta sola que coincide, no se puede sumar. Si hay varias formas, eliges. Si nada coincide, tu carta se queda en la mesa.
+Yerdeki bütün kartları tek seferde alırsan scopa olur, 1 puan. Elin en son atılan kartıyla scopa olmaz.	Si te llevas todas las cartas de una vez, haces scopa: 1 punto. Con la última carta de la mano no hay scopa.
+Deste bitince sayılır: en çok kart 1, en çok karo 1, karo yedili 1 ve primiera 1 puan. Eşitlikte kimse almaz. Yerde kalanlar son alana gider.	Al acabar el mazo se cuenta: más cartas 1, más diamantes 1, 7 de diamantes 1 y primiera 1 punto. Con empate no se lo lleva nadie. Las cartas que quedan en la mesa son para quien se llevó las últimas.
+Primiera için her türden en değerli kartın sayılır: yedili 21, altılı 18, as 16, beşli 15, dörtlü 14, üçlü 13, ikili 12, vale kız papaz 10. Toplamı en yüksek olan alır; bir türden hiç kartı olmayan alamaz.	Para la primiera cuenta tu carta más valiosa de cada palo: siete 21, seis 18, as 16, cinco 15, cuatro 14, tres 13, dos 12, y jota, reina y rey 10. La gana la suma más alta; quien no tiene cartas de algún palo no puede ganarla.
+Dağıtımda yerde üç ya da dört papaz varsa kartlar yeniden dağıtılır. Hedefe ulaşan kazanır; en yüksek puan eşitse oyun sürer.	Si al repartir quedan tres o cuatro reyes en la mesa, se reparte de nuevo. Gana quien llegue a la meta; con empate en lo más alto, se sigue jugando.
+Escoba	Escoba
+İspanyol türüdür. Attığın kart ile aldıkların toplam 15 etmelidir.	La variante española. Tu carta y las que te llevas deben sumar 15.
+As hepsini alır	El as se lo lleva todo
+As atan yerdeki bütün kartları alır ama bu scopa sayılmaz. Yerde as varsa yalnız asları alır, yer boşsa as yerde kalır.	Quien juega un as se lleva todas las cartas de la mesa, pero no cuenta como scopa. Si ya hay un as, solo se lleva los ases; con la mesa vacía, el as se queda.
+Napola	Napola
+Karo as, iki ve üçü toplayan 3 puan alır; dizi kesintisiz uzadıkça her karo için 1 puan daha eklenir.	Quien junta el as, el dos y el tres de diamantes gana 3 puntos, y 1 más por cada diamante que siga la serie sin huecos.
+Karo papaz	Rey de diamantes
+Karo papazı alan 1 puan daha yazar.	Quien tiene el rey de diamantes suma 1 punto más.
+Dört ya da altı kişiyle, bir atlayarak oturanlar aynı takımda oynar.	Con cuatro o seis personas, se forman equipos alternando asientos.
+Ters oyun	Juego inverso
+Her puan rakiplere yazılır, yani toplamamaya çalışırsın.	Cada punto se anota a los rivales, así que intentas no recoger.
+Escoba, toplam 15	Escoba, suma 15
+Yedili puanı	Punto de los sietes
+Primiera	Primiera
+En çok yedili	Más sietes
+Ek puanlar	Puntos extra
+Napola ve karo papaz	Napola y rey de diamantes
+Eşli oyun	Juego por equipos
+{0} ile {1} aldı	se ha llevado {1} con {0}
+scopa yaptı	ha hecho scopa
+{0} puan, toplanan {1} kart, {2} scopa	{0} puntos, {1} cartas juntadas, {2} scopa
+{0}, {1} alır	{0}, se lleva {1}
+{0}, {1} alma yolu	{0}, {1} formas de recoger
+{0} al	Llevarse {0}
+{0}. el. Destede {1} kart var. Hedef {2}.	Mano {0}. {1} cartas en el mazo. Meta {2}.
+gizli görevini tamamladı: {0}, ödülü {1}	ha cumplido su misión secreta: {0}, premio {1}
+Gizli görevin tamamlandı: {0}. Ödülün {1}	Has cumplido tu misión secreta: {0}. Tu premio: {1}
+lastik	neumático
+Eline {0} geldi.	Has recibido {0}.
+{0} taktı	ha montado {0}
+{0} taktın. {1}	Has montado {0}. {1}
+bulduğu {0} parçasını hurdaya verdi, 3 mil aldı	ha vendido como chatarra la pieza {0} y ha ganado 3 millas
+bir kartını düşürdü	ha perdido una carta
+{0} kartını düşürdün	Has perdido la carta {0}
+bitiş çizgisini geçti	ha cruzado la línea de meta
+{0} oyuncusunun yol çevirmesine takıldı	se ha topado con el control de carretera de {0:d}
+{0}. seviyeye yükseldi	ha subido al nivel {0}
+{0}. seviyeye yükseldin: {1}	Has subido al nivel {0}: {1}
+{0} bölgesine girdi	ha entrado en la zona {0}
+bitişte	en la meta
+{0}. milde	en la milla {0}
+bir tur duracak	se quedará en parada un turno
+Bir tur duracaksın	Te quedarás en parada un turno
+yavaşladı	ha perdido velocidad
+{0} tur yavaşsın	Irás más lento {0} turnos
+Yavaşladın	Vas más lento
+kurtarma vinciyle düzeldi	se ha recuperado con la grúa de rescate
+ters yöne döndü	ha girado en sentido contrario
+Ters yöne döndün, sonraki hareketin geriye	Vas en sentido contrario, tu próximo movimiento será hacia atrás
+{0} kalkan aldı	ha ganado {0} escudos
+bir kalkan aldı	ha ganado un escudo
+güvendeydi, saldırı boşa gitti	tenía protección, el ataque se ha perdido
+Güvendesin, saldırı boşa gitti	Tienes protección, el ataque se ha perdido
+saldırıyı aynayla geri yansıttı	ha devuelto el ataque con el espejo
+saldırıyı kalkanıyla durdurdu	ha parado el ataque con su escudo
+{0} oyuncusunu kalkanıyla korudu	ha protegido con su escudo a {0:d}
+{0} oyuncusunun radarına yakalandı	ha caído en el radar de {0:d}
+{0} oyuncusunu {1} mil geri itti	ha empujado {1} millas atrás a {0:d}
+{0} oyuncusuyla omuz omuza geldi, {1} ve {2}	va hombro con hombro con {0:d}, {1} y {2}
+öne fırladı, {0}	ha salido disparado hacia delante, {0}
+Öne fırladın, {0}	Has salido disparado hacia delante, {0}
+öndekinin rüzgârına girdi, 3 mil aldı	ha aprovechado el rebufo y ha ganado 3 millas
+{0} oyuncusuyla tampon tampona çarpıştı	ha chocado parachoques con parachoques con {0:d}
+tampon güvencesiyle 3 mil aldı	ha ganado 3 millas con el seguro de parachoques
+kalkanıyla {0} oyuncusunu 3 mil geri itti	ha empujado con su escudo 3 millas atrás a {0:d}
+{0} oyuncusuna selam verdi, takas olmadı	ha saludado a {0:d}, no hay cambio
+{0} oyuncusuyla bir kart değiştirdi	ha cambiado una carta con {0:d}
+{0} gitti, {1} geldi.	Se va {0}, llega {1}.
+{0} oyuncusuyla sürtündü, kıvılcımlar çıktı	ha rozado a {0:d}, han saltado chispas
+{0} oyuncusuyla sürtündün, kıvılcımlar çıktı	Has rozado a {0}, han saltado chispas
+{0} oyuncusunu gölgeledi, bir tur saldıramaz	ha tapado a {0:d}, un turno sin poder atacar
+{0} oyuncusunu gölgeledin, bir tur saldıramaz	Has tapado a {0}, un turno sin poder atacar
+sis	niebla
+Yol açık.	El camino está libre.
+Patika kapalı.	El sendero está cerrado.
+seraba aldandı, 3 mil geri gitti	ha caído en un espejismo y ha retrocedido 3 millas
+Şans gülmedi.	No ha habido suerte.
+Kumarda Zafer	Victoria en el Juego
+{0} mil aldı, {1}. mile geldi	ha ganado {0} millas y ha llegado a la milla {1}
+{0} mil aldın, {1}. mildesin	Has ganado {0} millas, estás en la milla {1}
+Kombo: {0}!	¡Combo: {0}!
+ortamdan korundu	tenía protección contra el terreno
+polis olduğu için etkilenmedi	es policía, no le afecta
+kaçakçı ustalığıyla sıyrıldı	se ha librado con su maña de contrabandista
+Yeşil Dalga	Onda Verde
+Kırmızı Işık	Semáforo Rojo
+Trafik Polisi	Policía de Tráfico
+Belediye Tamiri	Obras Municipales
+Ara Sokak	Calle Lateral
+Açık Şerit	Carril Libre
+Bu tur 3 mil fazla gidersin	Este turno avanzas 3 millas más
+Hız Radarı	Radar de Velocidad
+Bu tur 10 mil ve üstü giden yavaşlar.	Quien avance 10 millas o más este turno irá más lento.
+Tır Konvoyu	Convoy de Camiones
+Dinlenme Tesisi	Área de Descanso
+toparlandı	se ha recuperado
+Asfalt Çukuru	Bache en el Asfalto
+Kara Buz	Hielo Negro
+Çığ Uyarısı	Aviso de Avalancha
+Buzul Yokuşu	Cuesta Glaciar
+Dağ Kulübesi	Refugio de Montaña
+Zincir Takviyesi	Refuerzo de Cadenas
+Bataklık	Pantano
+bataklıktan geçti	ha cruzado el pantano
+Gizli Patika	Sendero Secreto
+Düşen Ağaç	Árbol Caído
+Orman Hurdalığı	Desguace del Bosque
+Sis Çökmesi	Niebla Cerrada
+Bir tur boyunca kimse saldıramaz.	Durante un turno nadie puede atacar.
+Serap	Espejismo
+Kum Hortumu	Remolino de Arena
+{0} mil geri savruldu	ha retrocedido {0} millas por el viento
+Vaha	Oasis
+Aşırı Sıcak	Calor Extremo
+bu tur Tam Gaz seçemez	no puede elegir A Todo Gas este turno
+Bu tur Tam Gaz seçemezsin	Este turno no puedes elegir A Todo Gas
+Son Düzlük Nitrosu	Nitro de la Recta Final
+Bitişe daha var.	Todavía falta para la meta.
+{0} oyuncusunun altındaki tuzak patladı.	Ha estallado la trampa que había debajo de {0}.
+Islak çölde çamura saplanıldı.	En el desierto mojado todo se ha hundido en el barro.
+Kum fırtınası çıktı.	Se ha levantado una tormenta de arena.
+olay	suceso
+Ortam olayı: {0}.	Suceso del terreno: {0}.
+aracını toparladı	ha recuperado el control del coche
+aracını tamir etti	ha reparado su coche
+{0} oyuncusuyla konvoy kurdu, ikisi de 2 mil aldı	ha formado un convoy con {0:d}, 2 millas para cada coche
+{0} oyuncusuyla konvoy kurdun, ikiniz de 2 mil aldınız	Has formado un convoy con {0}, 2 millas para cada coche
+Tam Gaz tuttu	A Todo Gas ha funcionado
+Tam Gaz tutmadı	A Todo Gas no ha funcionado
+Güvenli Sürüş	Conducción Segura
+ters yönde {0} mil geri gitti, {1}. mile düştü	ha retrocedido {0} millas en sentido contrario, está en la milla {1}
+Ters yönde {0} mil geri gittin, {1}. mildesin	Has retrocedido {0} millas en sentido contrario, estás en la milla {1}
+{0} mil gitti, {1}. mile geldi	ha avanzado {0} millas y ha llegado a la milla {1}
+{0}, {1} mil gittin, {2}. mildesin	{0}, has avanzado {1} millas, estás en la milla {2}
+kilit	bloqueo
+Hız radarı flaş patlattı.	El radar ha saltado.
+Kutular yolu kapattı, kart çekemedin.	Las cajas han cortado el camino, no has podido robar carta.
+parça sandığı buldu	ha encontrado una caja de piezas
+Pist kendi ortamına döndü.	La pista ha vuelto a su terreno normal.
+{0}. etap bitti. {1} kazandı.	Etapa {0} terminada. Ha ganado {1}.
+{0}. etap bitti. Etabı kazandın.	Etapa {0} terminada. Has ganado la etapa.
+etap	etapa
+Hava: {0}. {1}.	Tiempo: {0}. {1}.
+sınıfını seçti: {0}	ha elegido su clase: {0}
+{0} oldun. {1}	Eres {0}. {1}
+Buzda Kaydır	Derrape en el Hielo
+Zırhlı Darbe	Golpe Blindado
+soğutma sistemiyle etkilenmedi	tiene sistema de refrigeración, no le afecta
+bir tur hız kartı oynayamaz	no puede jugar cartas de velocidad durante un turno
+Bir tur hız kartı oynayamazsın	No puedes jugar cartas de velocidad durante un turno
+Takip Avı	Caza en Persecución
+{0} mil geri düştü	ha retrocedido {0} millas
+bir tur Tam Gaz seçemez	no puede elegir A Todo Gas durante un turno
+iki tur Tam Gaz seçemez	no puede elegir A Todo Gas durante dos turnos
+Bir tur Tam Gaz seçemezsin	No puedes elegir A Todo Gas durante un turno
+İki tur Tam Gaz seçemezsin	No puedes elegir A Todo Gas durante dos turnos
+altına gecikmeli tuzak aldı	tiene una trampa retardada debajo
+Altına tuzak kondu, iki tur sonra patlayacak	Tienes una trampa debajo, estallará dentro de dos turnos
+rüzgâra karşı kaldı, hızı 2 azaldı	va con el viento en contra, avanza 2 menos
+Rüzgâra karşı kaldın, hızın 2 azaldı	Vas con el viento en contra, avanzas 2 menos
+bir tur kart çekemez	no puede robar cartas durante un turno
+Bir tur kart çekemezsin	No puedes robar cartas durante un turno
+Çift Yansıma	Doble Reflejo
+Temiz Çıkış	Salida Limpia
+yönünü düzeltti	ha corregido su dirección
+Nitro Patlama	Explosión de Nitro
+{0} oyuncusuyla yer değiştirdi, {1}. mile geldi	ha cambiado de sitio con {0:d}, está en la milla {1}
+{0} oyuncusuyla yer değiştirdin, {1}. mildesin	Has cambiado de sitio con {0}, estás en la milla {1}
+Bütün pist bir tur {0} oldu.	Toda la pista es durante un turno: {0}.
+{0} çıktı, oynanamadı.	Ha salido {0}, no se ha podido jugar.
+Kart çıkmadı.	No ha salido carta.
+frene bastı, hızı 2 azaldı	ha frenado, avanza 2 menos
+Motorun kilitlendi, hızın 2 azaldı	Se ha bloqueado tu motor, avanzas 2 menos
+{0} kalkanını yitirdi	ha perdido {0} escudos
+kalkansız yakalandı	no tenía escudo y se ha llevado el golpe
+Hurda Patlaması	Explosión de Chatarra
+bir kartını kaptırdı	ha perdido una carta a manos del rival
