@@ -1010,3 +1010,4 @@ Yerden al
 Depodan çek
 Blöf de
 Seçilenleri at
+{0} masadan ayrıldı, yerine Bot {1} oturdu.

@@ -36,6 +36,7 @@ Eksikler: belirteçlere son kullanma tarihi (hesap başına son 5 geçerli), şi
 ## Bağlantısı kopan oyuncu (`kopanlar`)
 - Masa bağlı oyuncusu kalmayınca listeden hemen kalkar.
 - Oyun beklerken ya da bitince: 10 dakika dönmeyen masadan kalkar, boş kalan masa silinir, kuran gittiyse masa bağlı oyuncuya geçer.
+- Süren oyundan isteyerek ayrılanın koltuğu botun adını alır (`asil`: gerçek sahibi, `ayrildi`: true); `katil` ile dönen yerini geri alır.
 - Oyun sürerken, masada bağlı başka oyuncu varsa: 45 saniye sonra yerine bot oynar (`vekil`), dönünce yerini geri alır. Kimse bağlı değilse oyun bekler, 10 dakika sonra kayıtlı masalara taşınır; dönünce `duyuru` gider. Turnuva maçı bekler.
 - Kopma anı koltukta (`kopAn`) saklanır, sunucu yeniden başlasa da süre işler. Telefon içi sunucuda (kopmaBekle 0) bunların hiçbiri yoktur.
 - Yoklama: uygulama 10 saniyede bir `ping` yollar, sunucu `pong` döner; 35 saniye ses çıkmazsa bağlantı kopmuş sayılır, 45 saniye bundan sonra işler. Yeniden bağlanınca uygulama içi `surdu` bildirimi masayı tazeler.

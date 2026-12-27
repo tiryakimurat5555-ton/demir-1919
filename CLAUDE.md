@@ -179,6 +179,9 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - 20.3 (27 Aralık, Murat: "farklede zar düğmesi var, zar atınca kayboluyor, bir puan toplayınca geri geliyor, okey de taşlar düğmeye göre bir yukarı bir aşağı kayıyor"): düğmeler yerinde durur. src/arayuz/yerinde.js oyunun sabit düğmelerini tanımlar, basılamayan soluk çizilir;
   değişen seçenekler (Farkle'de alınacak zarlar) yeri hep ayrılmış alandadır (EK). Durum satırı ve oyuncular satırı büyür, küçülmez (`useEnBuyuk`). Yeni oyuna YER satırı eklenir. Sınama: tarayıcıda düğme alanının üst kenarı oyun boyunca değişmemeli. Yalnız uygulama. testler/yerinde.test.js.
 
+- 20.4 (27 Aralık, Murat: "masadan ayrıldım ama benim yerime bot geçmedi sanırım… aktif masalar listesinde benim ismim yazıyordu halen"): bot oynuyordu ama koltukta ayrılanın adı kalıyordu. Artık koltuk botun adını ve simgesini alır
+  (sunucu.js `botaBirak`, `yerineDon`; asıl sahibi koltukta `asil`), listede "Bot Ali" yazar; ayrılan dönerse yerini alır. Bağlantısı kopup yerine bot geçenin adı da listede "Bot" olur. Eski masalar sunucu açılınca düzelir. SUNUCU İŞİ.
+
 ## Ses kuralı
 - Murat (27 Aralık): "bu kuralı mevcut tüm oyunlara uygulayıp yeniden efektler üretmelisin ve bundan sonra da". Bütün oyunlarda ses tarifi kartın, taşın, hamlenin oyunda yaptığı işe göre yazılır (belgeler/SES-TEMALARI.md "Ses tarifi yazma kuralı"). Yeni oyunda sorulmadan uygulanır.
 
@@ -194,7 +197,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - Murat (26 Aralık): "Dakika yemeyen güncellemeleri bana tekrardan sormadan yayınlayabilirsin… düzelttikten sonra tekrar sormana gerek yok". İstediği düzeltme bitip sınanınca main'e sormadan gönderilir (bu depo herkese açık, dakika gitmez).
   Kapsam yalnız uygulama güncellemesi: sunucu yenilemesi (gizli Deneme deposu, yaklaşık 2 dakika) ve APK derlemesi için yine sorulur.
 - Murat (27 Aralık): "Dakika harcayan güncellemeleri biriktirip toptan göndeririz". Sunucu işi bitince hemen yenileme teklif etme; burada biriktir, o isteyince ya da birkaç iş olunca tek seferde sor.
-  SUNUCUDA BEKLEYEN: yok (27 Aralık 17.03'te 20.0'a kadar hepsi yüklendi).
+  SUNUCUDA BEKLEYEN: 20.4 (masadan ayrılanın yerine adıyla bot oturması). 27 Aralık 17.03'te 20.0'a kadar hepsi yüklendi.
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,
   EXPO_GO_BAGLANTISI satırı. Anahtar yoksa atlar; o zaman Expo iş akışı yayin.yml (mcp workflow_run).
 - runtimeVersion = sürüm 1.0.0. Aethelis APK'sı main kanalı 0.1.0'da; ona güncelleme gitmez.

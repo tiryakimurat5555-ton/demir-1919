@@ -46,6 +46,9 @@ export class SunucuCekirdegi {
   dok() { return { hesaplar: this.hesaplar, belirtecler: this.belirtecler, masalar: this.masalar, sikayetler: this.sikayetler, salon: this.salon }; }
   yaz() { this.kaydet(this.dok()); }
 
+  // Süren oyundan ayrılanın koltuğuna kendi adıyla bir bot oturur; asıl sahibi `asil`de durur, dönerse yerini geri alır
+  botaBirak(m, k) { k.ayrildi = true; delete k.vekil; if (k.asil) return; const b = this.botYap(m); k.asil = { ad: k.ad, simge: k.simge }; k.ad = b.ad; k.simge = b.simge; k.zorluk = b.zorluk; }
+  yerineDon(k) { if (k.asil) { const x = this.hesaplar[k.h] || k.asil; k.ad = x.ad; k.simge = x.simge; delete k.asil; delete k.zorluk; } k.ayrildi = false; }
   // Masanın açık kalan koltuğu: ayrılan ya da kayıttan açılan masada yeri duran oyuncu
   bosYeri(m, h) { return m.koltuklar.findIndex((k) => k.h === h && k.ayrildi); }
 
@@ -219,7 +222,7 @@ export class SunucuCekirdegi {
     return g;
   }
   masaIlet(m) { for (const k of m.koltuklar) if (k.h && !k.ayrildi) this.ilet(k.h, 'masa', this.masaGoster(m, k.h)); for (const h of m.izleyen || []) this.ilet(h, 'masa', this.masaGoster(m, h)); }
-  masaOzeti(m) { return { id: m.id, oyun: m.oyun, kuran: m.kuran, dolu: m.koltuklar.length, enCok: oyunBul(m.oyun).enCok, durum: m.durum, ayar: Object.fromEntries(Object.entries(m.ayar).filter(([a]) => !a.startsWith('y_'))), adlar: m.koltuklar.map((k) => k.ad) }; }
+  masaOzeti(m) { return { id: m.id, oyun: m.oyun, kuran: m.kuran, dolu: m.koltuklar.length, enCok: oyunBul(m.oyun).enCok, durum: m.durum, ayar: Object.fromEntries(Object.entries(m.ayar).filter(([a]) => !a.startsWith('y_'))), adlar: m.koltuklar.map((k) => (k.vekil ? 'Bot' : k.bot || k.asil ? `Bot ${k.ad}` : k.ad)) }; }
 
   oturumAc(h, oturum) {
     for (const o in this.oturumlar) if (this.oturumlar[o] === h && o !== oturum) { this.gonder(o, 'cikarildin', 'Hesabına başka bir cihazdan girildi.'); delete this.oturumlar[o]; }
@@ -314,7 +317,7 @@ export class SunucuCekirdegi {
     const i = this.koltugu(m, h);
     if (m.turnuva && m.durum === 'oynaniyor') { const t = this.hesaplar[h].turnuva; if (t) t.durum = 'elendi'; }
     if (m.durum === 'oynaniyor' && m.koltuklar.some((k) => k.h && k.h !== h && !k.ayrildi)) this.hesaplar[h].yarim = (this.hesaplar[h].yarim || 0) + 1;
-    if (m.durum === 'oynaniyor') { m.koltuklar[i].ayrildi = true; m.olaylar.push({ no: ++m.no, m: `${m.koltuklar[i].ad} masadan ayrıldı, yerine bot oynuyor.`, ses: 'ayrildi' }); } else if (m.durum === 'bitti') m.koltuklar[i].ayrildi = true; /* sonuç ekranı bozulmasın */ else m.koltuklar.splice(i, 1);
+    if (m.durum === 'oynaniyor') { const q = m.koltuklar[i], ad = q.ad; this.botaBirak(m, q); m.olaylar.push({ no: ++m.no, m: `${ad} masadan ayrıldı, yerine Bot ${q.ad} oturdu.`, ses: 'ayrildi' }); } else if (m.durum === 'bitti') m.koltuklar[i].ayrildi = true; /* sonuç ekranı bozulmasın */ else m.koltuklar.splice(i, 1);
     const insan = m.koltuklar.filter((k) => k.h && !k.ayrildi);
     if (!insan.length) this.masaSil(m, 'İzlediğin masa kapandı.'); else {
       if (m.kuranH === h) { m.kuranH = insan[0].h; m.kuran = insan[0].ad; }
@@ -361,7 +364,7 @@ export class SunucuCekirdegi {
     while (this.masalar[m.id]) m.id = String(1000 + (parseInt(this.rasgeleMetin().slice(0, 8), 16) % 9000));
     if (!gelen.includes(m.kuranH)) m.kuranH = isteyen;
     m.kuran = this.hesaplar[m.kuranH].ad; m.sonAn = 0; m.izleyen = [];
-    m.koltuklar.forEach((q) => { if (!q.h) return; const x = this.hesaplar[q.h]; if (x && gelen.includes(q.h)) { q.ad = x.ad; q.simge = x.simge; q.ayrildi = false; } else q.ayrildi = true; });
+    m.koltuklar.forEach((q) => { if (!q.h) return; const x = this.hesaplar[q.h]; if (x && gelen.includes(q.h)) { this.yerineDon(q); q.ad = x.ad; q.simge = x.simge; } else if (m.durum === 'oynaniyor') this.botaBirak(m, q); else q.ayrildi = true; });
     m.olaylar.push({ no: ++m.no, m: m.durum === 'oynaniyor' ? 'Kayıtlı oyun kaldığı yerden sürüyor.' : 'Kayıtlı masa açıldı.' });
     this.masalar[m.id] = m;
     for (const h of gelen) this.izlemeBirak(h);
@@ -369,7 +372,7 @@ export class SunucuCekirdegi {
     return m;
   }
   // Kayıttan dönünce yarım kalan masaların saatini yeniden kurar
-  uyan() { this.acilis = this.simdi(); for (const id in this.masalar) this.masalar[id].izleyen = []; for (const id in this.masalar) this.zamanla(this.masalar[id]); }
+  uyan() { this.acilis = this.simdi(); for (const id in this.masalar) { const m = this.masalar[id]; m.izleyen = []; if (m.durum === 'oynaniyor') for (const k of m.koltuklar) if (k.ayrildi) this.botaBirak(m, k); } for (const id in this.masalar) this.zamanla(this.masalar[id]); }
 }
 
 const ACIK = new Set(['kayit', 'giris', 'surdur', 'parolaKodu', 'parolaSifirla']);
@@ -578,7 +581,7 @@ const ISTEK = {
     const yer = this.bosYeri(m, ben);
     if (yer >= 0 && m.durum === 'oynaniyor') {
       this.izlemeBirak(ben);
-      m.koltuklar[yer].ayrildi = false;
+      this.yerineDon(m.koltuklar[yer]);
       m.olaylar.push({ no: ++m.no, m: `${m.koltuklar[yer].ad} masaya geri döndü.`, ses: 'katildi' });
       this.zamanla(m); this.masaIlet(m); this.lobiHaber(); this.yaz();
       return this.masaGoster(m, ben);
@@ -634,7 +637,7 @@ const ISTEK = {
       if (m.durum === 'bitti') { x.ayrildi = false; this.bekleyeDon(m); }
       m.koltuklar[m.koltuklar.indexOf(x)] = yeni;
       m.izleyen = m.izleyen.filter((q) => q !== h);
-      return this.masaDegisti(m, `${y.ad} ${x.bot ? 'Bot ' : ''}${x.ad} yerine oyuna girdi.`, 'katildi');
+      return this.masaDegisti(m, `${y.ad} ${x.bot || x.asil ? 'Bot ' : ''}${x.ad} yerine oyuna girdi.`, 'katildi');
     }
     if (m.durum === 'oynaniyor') olmaz('Oyun sürerken oyuncular yer değiştiremez.');
     const y = m.koltuklar[k2];

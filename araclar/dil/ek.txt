@@ -97,3 +97,4 @@ Göstergeyi gösterdin, {0}
 P M{0} kilidinden çıktı, {1} puan aldı
 İhaleyi {0} krediyle kazandı: {1}
 {0} tur Kara Delik koruması
+P {0} masadan ayrıldı, yerine bot oynuyor.
