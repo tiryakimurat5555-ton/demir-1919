@@ -1,5 +1,5 @@
 # Kaos Düellosu ve Demir Taht sesleri: her tarifin denemelerinden en uygununu seçer, keser, assets/ses'e koyar, src/ses/liste.js'i yeniler.
-# python kaossec.py liste.txt <üretim klasörü> [ad,ad]  · Tarifler kaos.txt (400 kart), kaosolay.txt, demirtaht.txt ve sonviraj.txt (üretimden önce ', cinematic medieval fantasy sound effect, …' eki konur, bkz. demirtaht.txt başı). Seçim kaossecim.json'da durur; yerlestir.py bu dosyalara dokunmaz.
+# python kaossec.py liste.txt <üretim klasörü> [ad,ad]  · Tarifler kaos.txt (400 kart), kaosolay.txt, demirtaht.txt, bogaz.txt ve sonviraj.txt (üretimden önce ', cinematic medieval fantasy sound effect, …' eki konur, bkz. demirtaht.txt başı). Seçim kaossecim.json'da durur; yerlestir.py bu dosyalara dokunmaz.
 import sys, glob, os, re, wave, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ortak import *
@@ -19,10 +19,12 @@ YAPAY, KONUS, MUZIK, HISIR = (metin(x) for x in ('artificial electronic synthesi
 MANA = [int(l.split('|')[1]) for l in open(os.path.join(KOK, 'src/oyunlar/kaosveri.js'), encoding='utf-8') if l.count('|') == 3 and '//' not in l]; assert len(MANA) == 400
 from ozgu import oku as ozgu_oku
 OZ = {x['ad']: x for x in ozgu_oku()}  # oyunların kendi sesleri: saniyesi ve çeşit sayısı ozgu.txt'te
-KISA = lambda ad: ad[:2] in ('kx', 'dx', 'vx') or (ad in OZ and OZ[ad]['sure'] < 1.6)
+KISA = lambda ad: ad[:2] in ('kx', 'dx', 'vx') or bool(re.match(r'yb[a-z]', ad)) or (ad in OZ and OZ[ad]['sure'] < 1.6)
 DT = {'dxzar': 1.1, 'dxadim': 1.1, 'dxcek': .7, 'dxdiz': 1.1, 'dxkalkan': .9, 'dxkayip': 1.0, 'dxvergi': 1.0, 'dxgelir': 1.0, 'dxtamir': 1.0, 'dxkonsey': .9, 'dxelendi': 2.8, 'dxejder': 2.6, 'dxkale': 2.4, 'dxbahar': 2.4, 'dxyaz': 2.2, 'dxsonbahar': 2.6, 'dxkis': 2.6, 'dxgorevson': 2.0, 'dxmeydan': 1.9, 'dxkov': 2.0}
 SV = {'vxsira': 1.0, 'vxkazan': 3.2, 'vxkaybet': 2.6, 'vxzar': 1.1, 'vxkisa': 1.6, 'vxuzun': 2.1, 'vxbekle': 1.5, 'vxkalkan': .8, 'vxkalkantut': 1.0, 'vxkalkangit': 1.2, 'vxayna': 1.2, 'vxcek': .6, 'vxat': .6, 'vxdagit': 1.2, 'vxdus': 1.0, 'vxtakas': 1.0, 'vxsans': 1.2, 'vxfinis': 2.8, 'vxetap': 2.6, 'vxtuzakpat': 2.0, 'vxagac': 2.0, 'vxkum': 1.8, 'vxgazyok': 1.6}
+YB = {'ybal': .8, 'ybcek': .6, 'ybat': .6, 'ybsil': .5, 'ybhareket': 1.0, 'ybkilit': 1.1, 'ybseviye': 1.3, 'ybop': 1.8, 'ybmayin': 1.9, 'ybborda': 2.0, 'ybada': 2.0, 'ybbat': 3.0, 'ybkazan': 3.2, 'ybuzul': 2.8, 'ybgorevson': 1.6, 'ybsira': .8, 'ybtur': 1.4, 'ybhasar': 1.0, 'ybkalkan': .9, 'ybyol': 1.4}
 def sure(ad):
+    if ad[0] == 'y' and ad not in OZ: return YB.get(ad, 1.3 if re.match(r'yb[a-z]', ad) else 2.8 if ad[:2] == 'yu' else 2.4 if ad[:2] in ('yg', 'yo', 'yk', 'yq') else 2.0)
     if ad in OZ: return OZ[ad]['sure']
     # pahalı kart daha uzun, oyunun sık olayları kısa
     if ad[:2] == 'kd': return 2.3 if MANA[int(ad[2:])] >= 5 else 1.9 if MANA[int(ad[2:])] >= 3 else 1.6

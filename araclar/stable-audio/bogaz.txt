@@ -1,0 +1,173 @@
+# Yılan Boğazı sesleri: yb01-36 taktik kartlar, yb41-60 imza kartları, yb61-65 prototipler, yu ulti, yg komutan, yq cep, yo yol olayı, ys S.O.S., yk iklim, yb+söz oyunun olayları: ad|tarif
+# Üretirken her tarifin sonuna eklenen: , cinematic modern naval warfare sound effect, realistic organic foley, starts immediately, close microphone, detailed, high quality, no music, no speech
+yb01|Quick welding torch sparks and a hammer patching a steel ship hull
+yb02|Ship turbine engine suddenly revving up to full speed, water rushing
+yb03|Ship engine thrown into reverse, propeller churning water backwards
+yb04|Liquid fuel pouring and gurgling through a hose into a metal tank
+yb05|Two propeller fighter planes flying past together in formation
+yb06|Liquid glugging out of a jerry can
+yb07|Heavy metal shells clanking as they are stacked one after another
+yb08|Torpedo launched underwater, then a dull underwater shock wave
+yb09|Radio static burst and radar screen losing power, electric crackle
+yb10|Machine gun being reloaded, metal clicks
+yb11|Thick armored steel plates sliding and slamming shut
+yb12|Metal shrapnel fragments ricocheting off steel plates
+yb13|Speedboat rushing out of a cove with waves splashing
+yb14|Second swarm of small drones taking off, buzzing propellers rising
+yb15|Magnesium flares fired from a plane, several quick hissing pops
+yb16|Two inflatable decoys inflating rapidly with compressed air
+yb17|Electrical transformer overloading, humming louder then a big spark
+yb18|Several heavy naval mines dropped into the sea one after another, splashes
+yb19|Minesweeper cable dragging and metal chain cutting underwater
+yb20|Muffled silenced rocket launch, soft whoosh fading away
+yb21|High altitude jet passing far above with camera shutter clicks
+yb22|Seaplane landing on calm water and coming to a stop
+yb23|Damaged warship firing all its deck guns angrily in rapid sequence
+yb24|Salvo of several rockets launched rapidly one after another
+yb25|Group of drones buzzing by and dropping objects into the sea
+yb26|Small explosive bursting a floating metal buoy, water splash
+yb27|Ratchet wrench tightening bolts, then a machine powering back on
+yb28|Heavy crane lifting a rusty shipwreck and throwing it into water with a huge splash
+yb29|Quadcopter drone flying past with buzzing propellers
+yb30|Heavy cargo box dropped with a loud thud on a wooden deck, rope creaking
+yb31|Strong ocean current swirling, whirlpool water rushing around
+yb32|Electric generator charging up with a rising powerful hum
+yb33|Mechanical targeting optics rotating and clicking into lock
+yb34|Hand crank generator turning and an old radar antenna starting to rotate
+yb35|Heavy canvas storm cover pulled tight over a deck in strong wind
+yb36|Large cargo helicopter landing with supplies, crates dropping
+yb41|Large flag hoisted up a mast and snapping in the wind
+yb42|Hull plate riveted with a pneumatic rivet gun
+yb43|Swarm of buzzing drones flying around
+yb44|Battery pack snapped into a device with a click and charging hum
+yb45|Radar dish smashed, glass and electronics breaking
+yb46|Stealth jet gliding by almost silently, faint dark whoosh
+yb47|Two heavy missile batteries raised by hydraulics side by side
+yb48|Heavy ship anchor chain dropping and locking with a massive clank
+yb49|Old tape machine copying data, clicking relays and spinning reels
+yb50|Pressurized pipe leaking, hissing steam and dripping fluid
+yb51|Heavy metal clank and pneumatic wrench tightening bolts
+yb52|Metal chain rattling fast
+yb53|Heavy object splashing into water, then underwater bubbles
+yb54|Submarine diving fast, ballast tanks flooding, bubbles
+yb55|Lightning bolts striking repeatedly near the sea, sharp thunder cracks
+yb56|Violent gust of storm wind pushing sails and waves
+yb57|Hammer striking a very thick steel hull, deep resonant clang
+yb58|Barrage of heavy naval cannons firing, big booms
+yb59|Grappling hook thrown, chain rattling and biting into metal
+yb60|Treasure chest opened, coins and loot scooped out
+yb61|Electromagnetic pulse blast, huge electric discharge and everything powering down
+yb62|Big diesel generator starting up, then loud electric humming
+yb63|Giant water vortex roaring with crackling electricity
+yb64|Powerful laser beam from above striking and burning metal, sizzling
+yb65|Large heavy combat drone hovering with deep rotor thumping
+yu00|Fleet of warships sounding deep horns together, steel armor closing
+yu01|Hundreds of drones diving in a screaming swarm and exploding
+yu02|Invisible stealth bombers rushing by and sudden bomb blasts
+yu03|Huge steel dome closing overhead with a massive final slam
+yu04|Entire city power grid shutting down, deep power down and silence
+yu05|Massive salvo of heavy missiles launching with roaring rockets
+yu06|Heavy torpedo speeding underwater and a gigantic underwater explosion
+yu07|Super typhoon roaring wind, giant waves crashing
+yu08|Battleship main guns firing one enormous thunderous broadside
+yu09|Pirates raiding a ship, crates smashed, chains and wood breaking
+yg00|Proud ship horn, big flagship cutting through waves
+yg01|Several small quadcopter drones buzzing and taking off
+yg02|Quiet stealth boat gliding through night water
+yg03|Fortress gun turrets rotating with heavy machinery
+yg04|Computer keyboard typing fast and electronic relay clicks
+yg05|Missile silo hatch opening with heavy hydraulics
+yg06|Submarine sonar room, hull creaking deep underwater
+yg07|Weather balloon released in the wind with distant thunder
+yg08|Extremely heavy dreadnought engine rumbling, steel groaning
+yg09|Old pirate ship wood creaking and sword drawn
+yq00|Squeaky metal valve wheel turning, then liquid gushing out of a pipe
+yq01|Convoy of cargo ships sounding horns and engines passing
+yq02|Giant armored airship engines droning low overhead
+yq03|Hidden shipyard, welding, hammers and a crane working
+yq04|Old radar station generator starting, antenna squeaking as it turns
+yq05|Boat hitting a hidden mine in a cave, explosion and debris falling
+yo00|Violent sea storm, rain and wind battering a steel deck
+yo01|Strong reverse current pushing a ship, water rushing and hull groaning
+yo02|Floating wooden fuel crate bumping a hull and hauled on deck
+yo03|Solar flare interference, loud electric crackling and radio noise
+yo04|Clear calm sky with a single plane flying by
+yo05|Steady strong tailwind blowing past an aircraft wing
+yo06|Squeaky metal box lid opening
+yo07|Thick fog rolling in, distant foghorn
+yo08|Morse distress signal key tapping quickly on a telegraph
+yo09|Loose sea mine chain snapping and mine bobbing to the surface
+ys00|Burning ship at sea, fire crackling and metal collapsing
+ys01|Creaky wooden door opening
+ys02|Smugglers small boat engine and crates dragged quietly
+ys03|Signal lamp shutters clacking rapidly
+ys04|Metal door forced open with a crowbar, then water gushing out
+ys05|Heavy metal black box dropped on a table and locks turning
+ys06|Bag of coins thrown on a wooden table
+ys07|Torn hot air balloon burner roaring and fabric flapping
+ys08|Heavy shells rolled carefully over a rocky shore
+ys09|Magnetic storm shimmering, soft electrical crackles in cold air
+yk00|Seagulls calling over ocean waves
+yk01|Deep foghorn in thick fog
+yk02|Close thunder clap and heavy wave crashing
+yk03|Small waves splashing on a beach
+ybal|Supply crate placed on a steel deck
+ybcek|Folded paper order pulled from an envelope
+ybat|Paper crumpled and thrown away
+ybhareket|Ship engine telegraph lever moved with a bell ding
+ybkurfuze|Missile loaded onto a launcher with a metal lock
+ybkurhayalet|Jet turbine starting up with a rising whine
+ybkurbomba|Heavy bomb hoisted into a bomb bay with a clunk
+ybkuravci|Propeller fighter engine starting on a deck
+ybkuriha|Quadcopter drone propellers spinning up
+ybkurdevriye|Propeller airplane flying by
+ybkursam|Air defense launcher rising with hydraulics
+ybkurjammer|Electric transformer switched on with a loud buzz and hum
+ybkuryem|Inflatable decoy filling with air
+ybsil|Metal switch flipped off
+ybkilit|Heavy safe lock turning and closing
+ybmayinkoy|Heavy mine dropped into water with a quiet splash
+ybbariyer|Floating steel barrier dropped in the water, chain rattling
+ybsam|Big splash in water
+ybsambat|Metal buoy crushed and sinking with bubbles
+ybzirh|Steel armor plate bolted on
+ybmodul|Ratchet wrench tightening a bolt, then an engine revving up
+ybseviye|Ship bell struck twice proudly
+ybultihazir|Emergency weapon cover flipped open and big switch armed
+ybradar|Submarine sonar ping echo underwater
+ybkor|Electronic screen fizzling out with static
+ybgorev|Wax sealed envelope torn open
+ybgorevson|Ship bell rung twice
+ybcep|Small boat entering an echoing sea cave
+ybenkaz|Loud metal scraping and screeching against metal
+ybtur|Naval ship bell single strike
+ybop|Alarm klaxon on a warship and running boots on a metal deck
+ybada|Large iron gate creaking open, chains rattling
+ybadaates|Coastal cannon firing once from a distance
+ybborda|Two large steel ships colliding, metal crunching
+ybbariyerkir|Ship ramming through a steel chain barrier, metal snapping
+ybmayin|Underwater mine explosion with deep boom and water falling
+ybyol|Large ship moving forward through waves
+ybitme|Ship pushed sideways by a big wave, hull groaning
+ybhasar|Explosion hitting a steel hull
+ybkalkan|Shell bouncing off thick armor with a metallic clang
+ybatfuze|Missile launching with a roaring whoosh
+ybathayalet|Stealth jet taking off with a smooth jet whoosh
+ybatbomba|Heavy bomber planes flying over, deep propellers
+ybatavci|Fighter jet flying past very fast with a loud roar
+ybatiha|Quadcopter drones buzzing past fast
+ybvurfuze|Missile hitting a ship with a sharp heavy explosion
+ybvurhayalet|Precision bomb hitting steel, short intense blast
+ybvurbomba|Several heavy bombs exploding on a ship deck
+ybvuravci|Fighter plane machine guns strafing a metal deck
+ybvuriha|Small explosive drones crashing one after another
+ybsamvur|Anti aircraft missile exploding in the sky
+ybkubbe|Projectile exploding against a giant steel dome, deep ringing
+ybjam|Missile losing control, sputtering and splashing into the sea
+ybyem|Balloon decoy bursting with a loud pop
+ybdusur|Explosion, then a propeller plane falling with a howling engine
+ybkanca|Metal hook clanking onto metal, chain dragging heavy steel across the floor
+ybbat|Deep underwater bubbles and rumbling
+ybsira|Two short boatswain metal taps on a ship rail
+ybkazan|Ship horns celebrating together and a crowd cheering in a harbor
+ybuzul|Lonely ship creaking and slowly sinking, last bubbles

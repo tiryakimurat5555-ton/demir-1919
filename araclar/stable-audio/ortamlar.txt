@@ -36,3 +36,7 @@ ortkale 3
 ortkaleyaz 3
 ortkaleguz 2
 ortkalekis 1
+ortbogaz 1
+ortbogazsis 2
+ortbogazfir 2
+ortbogazsak 2

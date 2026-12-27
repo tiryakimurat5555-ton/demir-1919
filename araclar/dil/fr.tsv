@@ -6505,3 +6505,632 @@ Depodan çek	Piocher dans la réserve
 Blöf de	Dire Bluff
 Seçilenleri at	Poser la sélection
 {0} masadan ayrıldı, yerine Bot {1} oturdu.	{0} a quitté la table, le bot {1} prend sa place.
+Silahlar	Armes
+Operasyonu başlat	Lancer l'opération
+mühimmat	munitions
+{0}. seviyeye çıktı	a atteint le niveau {0}
+Ultin hazır: {0}.	Ton ultime est prêt : {0}.
+bütün modülleri tam olduğu için onarım aldı	a reçu des réparations car tous les modules sont complets
+kalan kalkan {0}	bouclier restant {0}
+kalan can {0}	vies restantes {0}
+{0} ile {1} oyuncusuna {2} hasar verdi, {3}	a infligé {2} dégâts à {1:d} avec {0}, {3}
+{0} ile {1} oyuncusuna hasar veremedi, {2}	n'a infligé aucun dégât à {1:d} avec {0}, {2}
+{0} hasar aldı, {1}	a subi {0} dégâts, {1}
+hasar almadı, {0}	n'a subi aucun dégât, {0}
+radarı kör olduğu için bir şey göremedi	n'a rien vu car le radar est aveugle
+{0}. karede {1}	{1} sur la case {0}
+{0}. karede mayın	une mine sur la case {0}
+{0}. karedeki cepte {1}	{1} dans la crique de la case {0}
+Tarama: {0}.	Balayage : {0}.
+Tarama: yolda bir şey yok, cepler karıştırıcı yüzünden görünmedi.	Balayage : rien sur la route, les criques sont restées cachées à cause du brouilleur.
+Tarama: yeni bir şey yok.	Balayage : rien de nouveau.
+şimdilik bir şey yok	rien pour l'instant
+bir şey yok	rien
+{0}. karedeki cebi boş buldu	a trouvé vide la crique de la case {0}
+{0}. karedeki cepte {1} buldu	a trouvé quelque chose dans la crique de la case {0} : {1}
+mayın pususuna düştü	est tombé dans l'embuscade de mines
+Cepler: {0}.	Criques : {0}.
+Cepler: hepsi açıldı.	Criques : toutes sont ouvertes.
+{0} oynadın.	Tu as joué {0}.
+{0} mayın temizledin.	Tu as déminé {0} mines.
+Önünde mayın yoktu.	Il n'y avait pas de mines devant toi.
+{0}. karedeki cebin ödülünü uzaktan aldı	a pris à distance la récompense de la crique de la case {0}
+{0} oyuncusunun şamandırasını patlattı	a fait sauter [0:la bouée de {0:d}|ta bouée]
+{0} oyuncusuna 3 komuta ve 2 mühimmat yolladın.	Tu as envoyé 3 commandement et 2 munitions à {0}.
+ultisini kullandı: {0}	a utilisé l'ultime : {0}
+Ultini kullandın: {0}.	Tu as utilisé ton ultime : {0}.
+Görevin: {0}. {1}.	Ta mission : {0}. {1}.
+Seçtin: {0}.	Tu as choisi : {0}.
+bir yardım çağrısına yanıt verdi	a répondu à un appel de détresse
+Çatışmada 2 hasar aldın.	Tu as subi 2 dégâts dans l'affrontement.
+Cephane patladı, 3 hasar aldın.	Les munitions ont explosé, tu as subi 3 dégâts.
+modülünü yükseltti: {0}, {1}. seviye	a amélioré un module : {0}, niveau {1}
+bir modülünü yükseltti	a amélioré un module
+Hareket: {0}.	Déplacement : {0}.
+{0} hazır, hedef {1}.	{0}, tout est prêt, cible {1}.
+{0} kuruldu.	Mis en place : {0}.
+{0} geri alındı.	Annulé : {0}.
+{0}. kareye gizli mayın bıraktın.	Tu as posé une mine cachée sur la case {0}.
+{0}. kareye çelik bariyer bıraktın.	Tu as posé une barrière d'acier sur la case {0}.
+{0}. kareye şamandıra kurdun.	Tu as placé une bouée sur la case {0}.
+{0}. kareye ikmal şamandırası kurdu	a placé une bouée de ravitaillement sur la case {0}
+Önündeki enkazı temizledin.	Tu as dégagé l'épave devant toi.
+Hazır bir bataryan oldu.	Tu as maintenant une batterie en réserve.
+Adayı onardın, canı {0}.	Tu as réparé l'île, elle a {0} vies.
+Adaya batarya kurdun.	Tu as installé une batterie sur l'île.
+Adayı tahkim ettin, garnizonu 4 hasar verir.	Tu as fortifié l'île, sa garnison inflige 4 dégâts.
+adanın savunmasını güçlendirdi	a renforcé la défense de l'île
+İklimi değiştirdin: {0}.	Tu as changé la météo : {0}.
+iklimi değiştirdi: {0}	a changé la météo : {0}
+Rakibin planını dinleyeceksin.	Tu vas écouter le plan de l'adversaire.
+yerinde dur	rester sur place
+cebe gir	entrer dans la crique
+hızlı dönüş, 3 kare ileri	manœuvre rapide, 3 cases en avant
+hızlı dönüş, 3 kare geri	manœuvre rapide, 3 cases en arrière
+{0} oyuncusunun {1}. karedeki şamandırasını ezdi	a écrasé [0:la bouée de {0:d}|ta bouée] sur la case {1}
+Merkez Hava Adası'nı ele geçirdi	a capturé l'Île Aérienne Centrale
+ada garnizonundan ateş yedi	a essuyé le feu de la garnison de l'île
+Borda çarpışması: {0} ile {1}.	Collision bord à bord : {0} et {1}.
+gövdesiyle çarptı	a heurté avec la coque
+{0}. karede batık enkaza takıldı	est resté bloqué par l'épave de la case {0}
+{0}. karede çelik bariyeri kırdı	a brisé la barrière d'acier de la case {0}
+{0}. karede {1} oyuncusundan kalan mayına bastı	a touché sur la case {0} [1:une mine de {1:d}|ta mine]
+{0}. karede mayına bastı	a touché une mine sur la case {0}
+{0}. karedeki cebe girdi	est entré dans la crique de la case {0}
+{0}. karede kaldı	est resté sur la case {0}
+siste yavaşladı	a ralenti dans le brouillard
+Gemiler burun buruna durdu.	Les navires se sont arrêtés proue contre proue.
+cepte olduğu için itilmedi	n'a pas été repoussé grâce à la crique
+{0} yüzünden geri itildi, {1}. karede	a été repoussé par {0}, maintenant sur la case {1}
+{0} yollayamadı, hedef artık yok	n'a pas pu envoyer {0}, la cible a disparu
+{0} yollayamadı, hedef {1} kare uzakta	n'a pas pu envoyer {0}, la cible est à {1} cases
+{0} yolladı, hedef {1}	a envoyé {0}, cible {1}
+{0} yolladı, hedef ada	a envoyé {0}, cible l'île
+{0} yolladı, hedef {1}. kare	a envoyé {0}, cible case {1}
+adadaki bataryayla {0} oyuncusundan gelen saldırıyı durdurdu: {1}	a arrêté l'attaque de {0:d} avec la batterie de l'île : {1}
+{0} ile adaya {1} hasar verdi, adada kalan can {2}	a infligé {1} dégâts à l'île avec {0}, il reste {2} vies à l'île
+ikmal konvoyuna	le convoi de ravitaillement
+zırhlı zepline	le zeppelin blindé
+{0} ile {1} {2} hasar verdi, kalan can {3}	a infligé {2} dégâts avec {0}, cible {1}, vies restantes {3}
+{0} ile {1} son darbeyi vurdu	a porté le coup final avec {0}, cible {1}
+{0} ile {1} oyuncusunun {2}. karedeki şamandırasını batırdı	a coulé avec {0} [1:la bouée de {1:d}|ta bouée] sur la case {2}
+{0} ile {1}. karedeki şamandıraya {2} hasar verdi, kalan can {3}	a infligé {2} dégâts à la bouée de la case {1} avec {0}, vies restantes {3}
+{0} {1} oyuncusundan gelen saldırıyı durdurdu: {2}	a arrêté l'attaque de {1:d} avec {0} : {2}
+şarapnel	les éclats
+ikinci dalgayı kaldırdı	a lancé la deuxième vague
+demir kubbeyle	le dôme de fer
+karıştırıcıyla	le brouilleur
+sahte yemle	le leurre
+devriye avcısıyla	le chasseur de patrouille
+hava bataryasıyla	la batterie antiaérienne
+vurulan {0}	{0}, déjà touché
+bir modülü sustu: {0}	a un module réduit au silence : {0}
+Bir modülün sustu: {0}	Un de tes modules est réduit au silence : {0}
+Planlar kilitlendi, operasyon başladı.	Les plans sont verrouillés, l'opération a commencé.
+{0} sulara gizli bir şey bıraktı.	{0} a laissé quelque chose de caché dans l'eau.
+ters akıntı	le contre-courant
+{0} oyuncusundan bir savunma çaldı: {1}	a volé une défense à {0:d} : {1}
+{0} oyuncusunda çalacak savunma bulamadı	n'a trouvé aucune défense à voler à {0:d}
+demir kubbeyle {0} oyuncusundan gelen saldırıyı durdurdu: {1}	a arrêté l'attaque de {0:d} avec le dôme de fer : {1}
+{0} ile vuramadı, hedef {1} kare uzakta	a raté avec {0}, la cible est à {1} cases
+{0} oyuncusundan 3 komuta ve {1} mühimmat çaldı	a volé 3 commandement et {1} munitions à {0:d}
+{0} kartını çaldırdın.	On t'a volé la carte {0}.
+otonom dron	le drone autonome
+ada bataryaları	les batteries de l'île
+fırtına geçidinde savruldu, {0}. karede	a été emporté dans le passage de la tempête, maintenant sur la case {0}
+görevini tamamladı: {0}	a accompli une mission : {0}
+tam donanım füzesi	le missile d'armement complet
+Yeni görevin: {0}. {1}.	Ta nouvelle mission : {0}. {1}.
+gemisini yitirdi	a perdu le navire
+Gemini yitirdin	Tu as perdu ton navire
+{0}. tur bitti, gemilerin durumuna bakılıyor.	La manche {0} est finie, l'état des navires décide.
+İklim: {0}, {1}.	Météo : {0}, {1}.
+{0}. karedeki cepte {1} belirdi, {2} can.	Quelque chose est apparu dans la crique de la case {0} : {1}, {2} vies.
+Yol olayı: {0}, {1}.	Événement sur la route : {0}, {1}.
+Kartların bu tur kilitli.	Tes cartes sont bloquées pendant cette manche.
+Radarın bu tur çalışmıyor.	Ton radar ne marche pas pendant cette manche.
+{0}: hareketi gizli, savunması hava savunma bataryası	{0} : déplacement caché, défense batterie antiaérienne
+{0}: hareketi gizli, savunması {1}	{0} : déplacement caché, défense {1}
+{0}: hareketi gizli, savunması yok	{0} : déplacement caché, aucune défense
+{0}: {1}, savunması hava savunma bataryası	{0} : {1}, défense batterie antiaérienne
+{0}: {1}, savunması {2}	{0} : {1}, défense {2}
+{0}: {1}, savunması yok	{0} : {1}, aucune défense
+komutanını seçti: {0}	a choisi un commandant : {0}
+Komutanın: {0}	Ton commandant : {0}
+Yılan Boğazı	Détroit du Serpent
+Uçak geminle dar boğazda rakibe doğru ilerle. Planını gizlice kur, operasyonda saldırılar ve savunmalar birlikte çözülsün.	Avance avec ton porte-avions dans un détroit vers l'adversaire. Prépare ton plan en secret, puis les attaques et les défenses se résolvent ensemble dans l'opération.
+Gemiler 35 karelik yolun iki ucundan birbirine doğru yürür. Rakibin gemisini batıran kazanır. Tur sınırı dolarsa canı çok olan, eşitse adayı tutan kazanır.	Les navires avancent l'un vers l'autre depuis les deux bouts d'une route de 35 cases. Celui qui coule le navire adverse gagne. Si la limite de manches est atteinte, le navire qui a le plus de vies gagne et, en cas d'égalité, celui qui tient l'île.
+Tur iki evredir. Önce herkes planını gizlice kurar: hareket, en çok iki saldırı, en çok iki savunma, kartlar ve yükseltmeler. Herkes kilitleyince operasyon başlar: önce gemiler ilerler, sonra saldırılar uçar.	Une manche a deux phases. D'abord chacun prépare son plan en secret : déplacement, deux attaques au plus, deux défenses au plus, cartes et améliorations. Quand tout le monde a verrouillé, l'opération commence : les navires avancent, puis les attaques partent.
+Komuta puanı her işin bedelidir. Her tur yenilenir ve her tur 1 artar, en çok 10 olur. Kalanın 2 puanı sonraki tura geçer. Mühimmat her tur 3 artar, en çok 12 olur.	Tout se paie en points de commandement. Ils se renouvellent à chaque manche et augmentent de 1 par manche, jusqu'à 10. Jusqu'à 2 points restants passent à la manche suivante. Les munitions augmentent de 3 par manche, jusqu'à 12.
+Bir kare ilerlemek ücretsizdir. İki kare ileri ya da bir kare geri gitmek 1 komutadır. Bir şey seçmezsen 1 kare ilerlersin.	Avancer d'une case est gratuit. Avancer de deux cases ou reculer d'une case coûte 1 commandement. Si tu ne choisis rien, tu avances d'une case.
+{0}: {1} komuta, {2} mühimmat, menzili {3}, hasarı {4}. {5}.	{0} : {1} commandement, {2} munitions, portée {3}, dégâts {4}. {5}.
+{0}: {1} komuta, {2} mühimmat. {3}.	{0} : {1} commandement, {2} munitions. {3}.
+Savunma yalnız kurulduğu turun operasyonunda durur. 6 kare ve daha yakından her saldırı 1 fazla vurur. Menzil dışında kalan saldırı kalkmaz, bedeli geri gelir.	Une défense ne tient que pendant l'opération de la manche où elle est mise en place. À 6 cases ou moins, chaque attaque inflige 1 de plus. Une attaque hors de portée ne part pas et son coût est rendu.
+Ortadaki Merkez Hava Adası'na ilk varan onu ele geçirir: her tur 2 komuta, 1 mühimmat alır ve rakibe 1 hasar verir. Adayı saldırıyla canını bitirerek alırsın, yeni sahibinde 8 canla başlar. Sahibi adayı onarabilir, batarya kurabilir, tahkim edebilir.	Le premier qui atteint l'Île Aérienne Centrale, au milieu, la capture : 2 commandement et 1 munition par manche, et 1 dégât à l'adversaire. On prend l'île en réduisant ses vies à zéro avec des attaques, et elle repart avec 8 vies chez son nouveau maître. Son maître peut la réparer, y installer une batterie et la fortifier.
+Altı yan cebin içi her oyunda karışıktır. Cep karesindeyken ücretsiz girersin, içindekini ilk giren alır. {0}.	Le contenu des six criques latérales est mélangé à chaque partie. Depuis la case d'une crique tu entres gratuitement, et le premier qui entre prend ce qu'elle contient. {0}.
+Konvoy 5., zeplin 9. turda bir cepte belirir. Cebe girerek ya da uzaktan vurarak alınır.	Le convoi apparaît dans une crique à la manche 5, le zeppelin à la manche 9. On les prend en entrant dans la crique ou en les abattant de loin.
+Mayın, bariyer ve şamandıra 2 komutadır, dronunun uçtuğu yere bırakılır. Mayına basan 2 hasar alır, geri itilir. Bariyer durdurur ve 2 hasar verir. Batık enkaz 1 komutaya temizlenmeden geçilmez, sis o tur durdurur. Şamandıra her tur 1 komuta ya da mühimmat getirir.	Les mines, les barrières et les bouées coûtent 2 commandement et se déposent là où ton drone peut voler. Celui qui touche une mine subit 2 dégâts et recule. Une barrière arrête et inflige 2 dégâts. On ne passe pas une épave avant de la dégager pour 1 commandement, et le brouillard t'arrête pour cette manche. Une bouée rapporte 1 commandement ou munition par manche.
+{0}: 2. seviye {1} komuta, {2}. 3. seviye {3} komuta, {4}.	{0} : le niveau 2 coûte {1} commandement, {2}. Le niveau 3 coûte {3} commandement, {4}.
+İki gemi aynı kareye gelirse borda çarpışması olur: ikisi de 2 hasar alır ve geri seker.	Si deux navires arrivent sur la même case, c'est la collision bord à bord : les deux subissent 2 dégâts et rebondissent.
+Her tur, isabet eden saldırı ve düşürdüğün birim deneyim verir. Seviye 5 deneyimdir. 3. seviyede ikinci imza kartın, 5. seviyede bir prototip, 6. seviyede ultin gelir. Ulti maçta bir kez kullanılır.	Chaque manche, chaque attaque réussie et chaque unité abattue rapportent de l'expérience. Un niveau demande 5 expérience. Ta deuxième carte signature arrive au niveau 3, un prototype au niveau 5 et ton ultime au niveau 6. L'ultime s'utilise une fois par partie.
+Herkesin bir gizli görevi vardır, bitince yenisi gelir. Yolda S.O.S. çağrıları ve yol olayları çıkabilir. Elinde en çok 5 kart durur.	Chacun a une mission secrète, et une nouvelle arrive quand elle est accomplie. Des appels de détresse et des événements peuvent survenir en route. Tu peux garder 5 cartes au plus.
+Komutan: {0}	Commandant : {0}
+{0}, {1} can, {2} komuta, {3} mühimmat. {4}. {5}. Ulti, {6}: {7}.	{0}, {1} vies, {2} commandement, {3} munitions. {4}. {5}. Ultime, {6} : {7}.
+İklim	Météo
+Üç turda bir değişir. {0}.	Elle change toutes les trois manches. {0}.
+Dört kişiyle. Birer atlayarak oturanlar takımdır ve aynı uçtan başlar. Arkadaşının mayını ve bariyeri sana işlemez. Gemisi batanın mühimmatı arkadaşına kalır.	À quatre. Ceux qui sont assis un siège sur deux forment une équipe et partent du même bout. Les mines et barrières de ton coéquipier ne te touchent pas. Quand un navire coule, ses munitions vont au coéquipier.
+Uzun boğaz	Long détroit
+41 kare. Adanın iki yanında üçer açık deniz karesi fazladır.	41 cases. Il y a trois cases de haute mer de plus de chaque côté de l'île.
+Sınırsız	Sans limite
+Gemi canı	Vies du navire
+Komutana göre	Selon le commandant
+Başlangıç kaynağı	Ressources de départ
+Ada canı	Vies de l'île
+Komutan seçimi	Choix du commandant
+Herkes birini yasaklar	Chacun en interdit un
+Herkese aynı komutan	Le même commandant pour tous
+Ceplerin içi	Contenu des criques
+Gizli	Caché
+Baştan görünür	Visible dès le début
+Konvoy ve zeplin	Convoi et zeppelin
+Prototip silahlar	Armes prototypes
+S.O.S. çağrıları	Appels de détresse
+Borda çarpışması	Collision bord à bord
+bir komutanı yasakladı: {0}	a interdit un commandant : {0}
+Planın kilitlendi, rakip bekleniyor.	Ton plan est verrouillé, en attente de l'adversaire.
+{0} komuta	{0} commandement
+ücretsiz	gratuit
+{0} mühimmat	{0} munitions
+{0}, {1} kare	{0}, {1} cases
+Ada, {0} can, {1} kare	Île, {0} vies, {1} cases
+{0}, {1}. karedeki şamandıra, {2} kare	{0}, bouée sur la case {1}, {2} cases
+{0}, {1} can, {2} kare	{0}, {1} vies, {2} cases
+İki mayın, {0}, {1}	Deux mines, {0}, {1}
+Bariyer, {0}, {1}	Barrière, {0}, {1}
+{0}, senin	{0}, à toi
+gizli mayının	ta mine cachée
+mayın	mine
+şamandıran, {0} can	ta bouée, {0} vies
+{0}, şamandıra, {1} can	{0}, bouée, {1} vies
+bataryalı	avec batterie
+cebi açıldı, boş	crique ouverte, vide
+cepte {0}, {1} can	dans la crique {0}, {1} vies
+cepte {0}	dans la crique {0}
+cebin içi bilinmiyor	contenu de la crique inconnu
+Gemin battı, oyunu izliyorsun	Ton navire a coulé, tu regardes la partie
+{0}. kare, cepte, {1}.	Case {0}, dans une crique, {1}.
+{0}. kare, cepte, {1}. {2} {3} kare uzakta	Case {0}, dans une crique, {1}. {2} est à {3} cases
+{0}. kare, {1}.	Case {0}, {1}.
+{0}. kare, {1}. {2} {3} kare uzakta	Case {0}, {1}. {2} est à {3} cases
+Yasaklayacağın komutanı seç	Choisis le commandant à interdire
+{0} bir komutan yasaklıyor	{0} interdit un commandant
+Komutanını seç	Choisis ton commandant
+{0} komutanını seçiyor	{0} choisit un commandant
+Ücretsiz yükselteceğin modülü seç	Choisis le module à améliorer gratuitement
+{0}. Senin hareketin: {1}	{0}. Ton déplacement : {1}
+Planın kilitli: {0}. {1} planını kuruyor	Ton plan est verrouillé : {0}. {1} prépare son plan
+Komutanlar	Commandants
+{0}, {1} can, {2} komuta, {3} mühimmat. {4}. {5}. Ulti, {6}: {7}	{0}, {1} vies, {2} commandement, {3} munitions. {4}. {5}. Ultime, {6} : {7}
+Karar	Décision
+Hareketin	Ton déplacement
+Planım kalsın	Garder mon plan
+Boğaz	Détroit
+{0}, {1} komuta, {2} tane	{0}, {1} commandement, {2} fois
+{0}, {1} komuta	{0}, {1} commandement
+{0}. {1}. {2} mühimmat	{0}. {1}. {2} munitions
+Önündeki enkazı temizle	Dégager l'épave devant toi
+Enkaz alanını topla	Fouiller le champ d'épaves
+1 komuta, 2 mühimmat verir	1 commandement, donne 2 munitions
+Hedef {0}. kare. Dokununca geri alınır	Cible case {0}. Touche pour annuler
+Hedef {0}. kare	Cible case {0}
+Hedef {0}. Dokununca geri alınır	Cible {0}. Touche pour annuler
+Hedef {0}	Cible {0}
+Dokununca geri alınır	Touche pour annuler
+{0}, menzili {1}. {2}	{0}, portée {1}. {2}
+{0}, menzil dışında	{0}, hors de portée
+Ulti, {0}	Ultime, {0}
+Saldırı ve savunma	Attaque et défense
+{0} yükselt, {1}. seviye	Améliorer {0}, niveau {1}
+En üst seviye	Niveau maximal
+Mayın bırak	Poser une mine
+{0} mayının var, en çok 3	Tu as {0} mines, 3 au plus
+Çelik bariyer bırak	Poser une barrière d'acier
+Çarpanı durdurur, 2 hasar verir	Arrête celui qui la heurte, inflige 2 dégâts
+Şamandıra kur	Placer une bouée
+Her tur 1 komuta ya da mühimmat getirir	Rapporte 1 commandement ou munition par manche
+Tarama yap	Balayer
+ücretsiz. Önündeki 5 kareyi ve en yakın cebi gösterir	gratuit. Montre les 5 cases devant toi et la crique la plus proche
+2 komuta. Önündeki 5 kareyi ve en yakın cebi gösterir	2 commandement. Montre les 5 cases devant toi et la crique la plus proche
+Hazır batarya kur	Installer une batterie en réserve
+2 komuta. Bir saldırı vurana dek durur	2 commandement. Reste jusqu'à ce qu'elle abatte une attaque
+Rakibin planını dinle	Écouter le plan de l'adversaire
+Adayı onar	Réparer l'île
+Adaya batarya kur	Installer une batterie sur l'île
+3 komuta, 1 mühimmat. Bir füzeyi ya da bombardımanı durdurur	3 commandement, 1 munition. Arrête un missile ou un bombardement
+Adayı tahkim et	Fortifier l'île
+4 komuta, 1 mühimmat. 4 can, garnizonu 4 vurur	4 commandement, 1 munition. 4 vies, sa garnison frappe à 4
+İklimi değiştir	Changer la météo
+Görevin, {0}	Ta mission, {0}
+Deneyimin {0}, gereken {1}	Ton expérience est de {0}, il te faut {1}
+6. seviyede açılır. {0}	S'ouvre au niveau 6. {0}
+battı	coulé
+{0} kare uzakta	à {0} cases
+{0} komuta, {1} mühimmat	{0} commandement, {1} munitions
+son turda {0}	dernière manche {0}
+Mesafe ve menzildekiler	Distance et portée
+{0}. Menzilin yeten: {1}. En yakın cep {2}. kare.	{0}. À ta portée : {1}. Crique la plus proche, case {2}.
+{0}. Menzilin yeten: {1}. Açılmamış cep yok.	{0}. À ta portée : {1}. Plus de crique à ouvrir.
+{0}. Menzilin yeten: yok. En yakın cep {1}. kare.	{0}. À ta portée : rien. Crique la plus proche, case {1}.
+{0}. Menzilin yeten: yok. Açılmamış cep yok.	{0}. À ta portée : rien. Plus de crique à ouvrir.
+{0} {1} kare uzakta	{0} est à {1} cases
+Gemim ve planım	Mon navire et mon plan
+{0}. {1}. seviye. Ultin kullanıldı. Plan: {2}.	{0}. Niveau {1}. Ultime utilisé. Plan : {2}.
+{0}. {1}. seviye. Ultin hazır. Plan: {2}.	{0}. Niveau {1}. Ultime prêt. Plan : {2}.
+{0}. {1}. seviye. Deneyimin {2}. Plan: {3}.	{0}. Niveau {1}. Ton expérience est de {2}. Plan : {3}.
+Ada ve iklim	Île et météo
+Ada {0}. {1}, {2}.	Île {0}. {1}, {2}.
+Ada {0}. İklim kapalı.	Île {0}. La météo est désactivée.
+Son olaylar	Derniers événements
+Ana Liman	Port d'attache
+geri dönene 1 can	1 vie pour qui revient
+Sığ Körfez	Baie Peu Profonde
+ilk geçene 1 komuta	1 commandement pour le premier passage
+Kayalık Boğaz	Passe Rocheuse
+burada mayın ve bariyer 1 komuta ucuz	mines et barrières coûtent ici 1 commandement de moins
+Batı Deniz Feneri	Phare Ouest
+geçene ücretsiz tarama	un balayage gratuit au passage
+Batı Fırtına Geçidi	Passage des Tempêtes Ouest
+tur sonunda bir kare ileri ya da geri savurabilir	peut te déplacer d'une case en avant ou en arrière en fin de manche
+Sol Cep	Crique Gauche
+Batı Gözetleme Kulesi	Tour de Guet Ouest
+ilk geçene bir kart	une carte pour le premier passage
+Sıcak Akıntı	Courant Chaud
+buradan çıkan 1 kare fazla gider	on en sort avec 1 case de plus
+Batı Enkaz Alanı	Champ d'Épaves Ouest
+1 komutaya 2 mühimmat	2 munitions pour 1 commandement
+Terk Edilmiş Batarya	Batterie Abandonnée
+2 komutaya bir hava savunma bataryası	une batterie antiaérienne pour 2 commandement
+Sağ Cep	Crique Droite
+Batı Çatışma Sınırı	Ligne de Combat Ouest
+buradaki batarya bir hedef fazla vurur	une batterie abat ici une cible de plus
+Sisli Resifler	Récifs Brumeux
+12 kareden uzak füzeler 2 eksik vurur	les missiles tirés de 12 cases ou plus infligent 2 de moins
+Batı Devriye Suları	Eaux de Patrouille Ouest
+Kuzey Rüzgâr Koridoru	Couloir de Vent Nord
+uçakların menzili 1 fazla	les avions ont 1 de portée en plus
+Batı Mayınlı Akıntı	Courant Miné Ouest
+her tur mayın düşebilir	une mine peut arriver à chaque manche
+Merkez Hava Adası	Île Aérienne Centrale
+Doğu Mayınlı Akıntı	Courant Miné Est
+Güney Rüzgâr Koridoru	Couloir de Vent Sud
+Doğu Devriye Suları	Eaux de Patrouille Est
+Mercan Siperi	Abri de Corail
+Doğu Çatışma Sınırı	Ligne de Combat Est
+Cephane Enkazı	Épave de Munitions
+ilk geçene 2 mühimmat	2 munitions pour le premier passage
+Doğu Gözetleme Suları	Eaux de Guet Est
+Ters Akıntı	Contre-courant
+Doğu Enkaz Alanı	Champ d'Épaves Est
+Doğu Fırtına Geçidi	Passage des Tempêtes Est
+Doğu Deniz Feneri	Phare Est
+Mercan Boğazı	Passe de Corail
+Derin Körfez	Baie Profonde
+Açık Deniz	Haute Mer
+Gemi savar füze	Missile antinavire
+Hayalet uçak	Avion furtif
+Ağır bombardıman	Bombardier lourd
+Avcı filosu	Escadron de chasse
+İHA sürüsü	Essaim de drones
+Karıştırıcı saptırır, yem kandırır, batarya vurur	Le brouilleur le dévie, le leurre le trompe, la batterie l'abat
+Bataryaya görünmez, yalnız devriye avcısı düşürür	Invisible pour les batteries, seul un chasseur de patrouille l'abat
+Devriye avcısı ve batarya düşürür	Les chasseurs de patrouille et les batteries l'abattent
+Devriye avcısıyla çarpışınca ikisi de düşer, yem kandırır	S'il croise un chasseur de patrouille, les deux tombent, le leurre le trompe
+Batarya vursa bile 1 hasar geçer	Même touché par une batterie, il inflige 1 dégât
+Devriye avcısı	Chasseur de patrouille
+Gelen bir uçağı düşürür	Abat un avion en approche
+Hava savunma bataryası	Batterie antiaérienne
+Bir bombardımanı, füzeyi ya da İHA sürüsünü vurur, hayaleti göremez	Abat un bombardier, un missile ou un essaim de drones, ne voit pas les avions furtifs
+Elektronik karıştırıcı	Brouilleur électronique
+Gelen bütün füzeleri saptırır, rakibin taramasını bozar	Dévie tous les missiles en approche, gêne le balayage de l'adversaire
+Sahte yem	Leurre
+Gelen ilk füzeyi ya da avcıyı kandırır	Trompe le premier missile ou escadron en approche
+iki kare ücretsiz, dron 4 kareye uçar	deux cases gratuites, le drone vole à 4 cases
+üç kare ya da bir kare geri ücretsiz, dron 6 kareye uçar	trois cases en avant ou une en arrière gratuites, le drone vole à 6 cases
+Radar	Radar
+önündeki beş kareyi ve en yakın cebi kendiliğinden görür, dron 4 kareye uçar	voit tout seul les cinq cases devant toi et la crique la plus proche, le drone vole à 4 cases
+rakibin kaynaklarını ve son tur ne yaptığını gösterir, dron 6 kareye uçar	montre les ressources de l'adversaire et ce qu'il a fait à la dernière manche, le drone vole à 6 cases
+Silah güvertesi	Pont d'armement
+saldırıların menzili 3 fazla	tes attaques ont 3 de portée en plus
+saldırıların hasarı 1 fazla	tes attaques infligent 1 dégât de plus
+Açık gökyüzü	Ciel dégagé
+uçaklar 1 fazla vurur	les avions infligent 1 de plus
+saldırı menzilleri 3 kısa	les attaques portent 3 cases de moins
+Şiddetli fırtına	Violente tempête
+hızlanmak pahalı, mayınlar sürüklenir	accélérer coûte cher, les mines dérivent
+Sakin deniz	Mer calme
+modüller 1 komuta ucuz	les modules coûtent 1 commandement de moins
+Yakıt Tankeri	Pétrolier
+Büyük İkmal Konvoyu	Grand Convoi de Ravitaillement
+ücretsiz modül, bir kart, iki tur 3 komuta ve 2 mühimmat	un module gratuit, une carte, 3 commandement et 2 munitions pendant deux manches
+Dev Zırhlı Zeplin	Zeppelin Blindé Géant
+bir prototip silah, üç tur saldırılara 2 hasar	une arme prototype, 2 dégâts de plus aux attaques pendant trois manches
+Gizli Tersane	Chantier Naval Caché
+5 can ve 2 mühimmat	5 vies et 2 munitions
+Eski Radar Üssü	Vieille Base Radar
+bütün cepleri açar, bir kart	révèle toutes les criques, une carte
+Mayın Pususu	Embuscade de Mines
+2 hasar, sonra 4 komuta ve ücretsiz bir mayın	2 dégâts, puis 4 commandement et une mine gratuite
+batık enkaz	épave
+çelik bariyer	barrière d'acier
+yoğun sis	brouillard épais
+Amiral Demirel	Amiral Demirel
+Sancak Uçak Gemisi	Porte-avions Amiral
+Üç turda bir avcı filosu komutasız kalkar. Adayı tutarken her tur 1 can alır	Toutes les trois manches, un escadron de chasse décolle sans commandement. Gagne 1 vie par manche tant qu'il tient l'île
+İki kare gitmek 1 komuta pahalı	Avancer de deux cases coûte 1 commandement de plus
+Filo Kalkanı	Bouclier de la Flotte
+6 can alır, bu tur gelen hasar yarıya iner	Gagne 6 vies, les dégâts subis cette manche sont divisés par deux
+İHA Komutanı Aras	Commandant de Drones Aras
+Hafif İHA Taşıyıcısı	Porte-drones Léger
+Bir turda üç İHA sürüsü yollar. Sürülerin menzili 8, hasarı 4	Envoie trois essaims de drones en une manche. Ils ont 8 de portée et 4 de dégâts
+Ağır bombardıman çıkaramaz	Ne peut pas lancer de bombardier lourd
+Sürü Kıyameti	Apocalypse de l'Essaim
+Her mesafeden üç İHA sürüsü yollar	Envoie trois essaims de drones à n'importe quelle distance
+Hayalet Filo Pilotu	Pilote de la Flotte Fantôme
+Hayalet Korvet	Corvette Fantôme
+Hayalet uçak 1 komuta ucuz. İlk gelen füze yarı vurur	Les avions furtifs coûtent 1 commandement de moins. Le premier missile qui le touche inflige la moitié des dégâts
+Gövdesi ince, 27 canla başlar	Coque mince, commence avec 27 vies
+Görünmez Baskın	Raid Invisible
+Bu tur saldırıları batarya ve devriye avcısı durduramaz	Cette manche, ni les batteries ni les chasseurs de patrouille n'arrêtent les attaques
+Savunma Generali	Général de la Défense
+Yüzer Kale	Forteresse Flottante
+Bataryası iki hedef vurur, bir bataryayla başlar. Mayın 1 komuta ucuz, İHA sürüleri ona 1 eksik vurur	Sa batterie abat deux cibles, commence avec une batterie. Les mines coûtent 1 commandement de moins, les essaims de drones lui infligent 1 de moins
+Füzesi ve bombardımanı 1 eksik vurur	Ses missiles et bombardiers infligent 1 de moins
+Demir Kubbe	Dôme de Fer
+Bu tur gelen bütün saldırılar boşa gider	Toutes les attaques reçues cette manche sont annulées
+Siber Harp Uzmanı	Expert en Cyberguerre
+Elektronik İstihbarat Gemisi	Navire de Renseignement Électronique
+Her tur ücretsiz bir sahte yemi olur. İki turda bir, 1 komutaya rakibin planını görür	A un leurre gratuit à chaque manche. Toutes les deux manches, voit le plan de l'adversaire pour 1 commandement
+En çok 9 mühimmat taşır	Porte 9 munitions au plus
+Tam Karartma	Black-out Total
+Rakibin karıştırıcısı bu tur, kartları ve radarı sonraki tur çalışmaz	Le brouilleur de l'adversaire tombe en panne cette manche, ses cartes et son radar la suivante
+Füze Komutanı	Commandant des Missiles
+Füze Kruvazörü	Croiseur Lance-missiles
+Bir turda iki füze atar, menzili 35, hasarı 6. Her tur 1 mühimmat fazla alır	Tire deux missiles en une manche, avec 35 de portée et 6 de dégâts. Reçoit 1 munition de plus par manche
+Avcı filosu ve devriye avcısı 1 komuta pahalı	Les escadrons de chasse et les chasseurs de patrouille coûtent 1 commandement de plus
+Kıyamet Salvosu	Salve de l'Apocalypse
+Karıştırıcıyı delen 8 hasar vurur, rakibi 2 kare geri iter	Inflige 8 dégâts malgré le brouilleur et repousse l'adversaire de 2 cases
+Abis Kaptanı	Capitaine des Abysses
+Denizaltı Ana Gemisi	Vaisseau-mère Sous-marin
+Mayınları 4 hasar vurur, bir mayınla başlar. İki kare gitmek ona ücretsiz, sis ve fırtına onu yavaşlatmaz	Ses mines infligent 4 dégâts, commence avec une mine. Avancer de deux cases est gratuit, le brouillard et la tempête ne le ralentissent pas
+Ağır bombardıman 1 mühimmat pahalı	Les bombardiers lourds coûtent 1 munition de plus
+Derin Torpido	Torpille des Profondeurs
+15 kare içinde savunmayı atlayan 7 hasar vurur	À 15 cases ou moins, inflige 7 dégâts qui évitent les défenses
+Fırtına Meteoroloğu	Météorologue des Tempêtes
+İklim Araştırma Gemisi	Navire de Recherche Climatique
+İklim cezaları ona işlemez, fırtınada her tur 1 komuta fazla alır. Üç turda bir, 2 komutaya iklimi değiştirir	Les malus de la météo ne le touchent pas, il gagne 1 commandement de plus par manche dans la tempête. Toutes les trois manches, change la météo pour 2 commandement
+Hayalet uçak çıkaramaz	Ne peut pas lancer d'avion furtif
+Süper Tayfun	Super Typhon
+Rakibi 3 kare geri savurur, savunmalarını siler	Projette l'adversaire 3 cases en arrière et efface ses défenses
+Zırhlı Kruvazör	Croiseur Cuirassé
+Dretnot Zırhlısı	Cuirassé Dreadnought
+Her tur ilk 1 hasarı emer, 6 kareden yakın saldırılar 1 eksik vurur. Borda çarpışmasında 1 alır, 3 vurur	Absorbe le premier dégât, 1 par manche ; les attaques à 6 cases ou moins infligent 1 de moins. Lors d'une collision bord à bord, subit 1 et inflige 3
+Motoru en çok 2. seviye, iki kare gitmek hep 2 komuta	Le moteur s'arrête au niveau 2, avancer de deux cases coûte toujours 2 commandement
+Ana Top Ateşi	Tir des Canons Principaux
+10 kare içinde durdurulamayan 9 hasar vurur	À 10 cases ou moins, inflige 9 dégâts imparables
+Korsan Amiral	Amiral Pirate
+Hızlı Baskın Firkateyni	Frégate d'Assaut Rapide
+Ceplerden 2 komuta fazla alır, cepten çıkınca 1 kare fazla gider. Deneyimi dörtte bir hızlı artar	Reçoit 2 commandement de plus dans les criques et avance d'1 case de plus en sortant. Son expérience monte un quart plus vite
+Ada ona kaynak vermez	L'île ne lui donne pas de ressources
+Büyük Yağma	Grand Pillage
+Rakipten 3 komuta, 3 mühimmat ve bir kart çalar	Vole à l'adversaire 3 commandement, 3 munitions et une carte
+Keşif	Exploration
+Prototip	Prototype
+Ani Tamir	Réparation Rapide
+Turbo Motor	Moteur Turbo
+Bu tur 2 kare fazla git	Avance de 2 cases de plus cette manche
+Acil Geri Çekilme	Retraite d'Urgence
+Bu tur 2 kare geri çekil, 2 komuta al	Recule de 2 cases cette manche, gagne 2 commandement
+Uzun Menzil Yakıtı	Carburant Longue Portée
+Bu tur uçaklarının ve sürülerinin menzili 4 fazla	Tes avions et essaims ont 4 de portée en plus cette manche
+Eskort Koruması	Escorte
+Bu tur bombardımanının yanında ücretsiz bir avcı filosu kalkar	Un escadron de chasse gratuit décolle avec ton bombardier cette manche
+Cephane İkmali	Ravitaillement en Munitions
+3 mühimmat al	Gagne 3 munitions
+Geri İtme Torpidosu	Torpille de Recul
+Rakibi 2 kare geri it	Repousse l'adversaire de 2 cases
+Siber Körlük	Cécité Cybernétique
+Rakibin radarı ve taraması sonraki tur çalışmaz	Le radar et le balayage de l'adversaire ne marchent pas à la prochaine manche
+Güçlendirilmiş Batarya	Batterie Renforcée
+Bu tur bataryaların ikişer hedef vurur	Tes batteries abattent deux cibles chacune cette manche
+Çelik Güverte	Pont d'Acier
+Bu tur gelen ilk hasar 3 eksik	Les premiers dégâts subis cette manche sont réduits de 3
+Şarapnel Tepmesi	Retour d'Éclats
+Bu tur düşürdüğün her uçak rakibe 2 hasar verir	Chaque avion que tu abats cette manche inflige 2 dégâts à l'adversaire
+Cep Baskını	Raid sur la Crique
+Bu tur cepteki rakibe saldırıların 3 fazla vurur	Tes attaques contre un adversaire dans une crique infligent 3 de plus cette manche
+İkinci Dalga	Deuxième Vague
+Bu tur düşen ilk saldırının yerine 6 kare içinde bir İHA sürüsü kalkar	À la place de ta première attaque abattue cette manche, un essaim de drones décolle à 6 cases ou moins
+Termal Fişek	Fusée Thermique
+Bu tur bir uçağını devriye avcısı düşüremez	Un chasseur de patrouille ne peut pas abattre un de tes avions cette manche
+Çifte Yem	Double Leurre
+Bu tur gemine iki sahte yem kur	Installe deux leurres sur ton navire cette manche
+Aşırı Yükleme	Surcharge
+Karıştırıcın bu tur İHA sürülerini de durdurur	Ton brouilleur arrête aussi les essaims de drones cette manche
+Mayın Tarlası	Champ de Mines
+Önündeki ve arkandaki kareye birer gizli mayın bırak	Pose une mine cachée sur la case devant toi et sur celle derrière toi
+Mayın Temizleme	Déminage
+Önündeki 4 karedeki mayınları temizle, bir kart çek	Déminage des 4 cases devant toi, pioche une carte
+Sessiz Fırlatma	Lancement Silencieux
+Bu tur füzelerini karıştırıcı saptıramaz	Les brouilleurs ne dévient pas tes missiles cette manche
+Yüksek İrtifa Keşfi	Reconnaissance en Altitude
+Rakip planını kilitleyince gideceği yeri ve savunmasını gör, hareketini değiştirebilirsin	Quand l'adversaire verrouille son plan, tu vois où il va et ses défenses, et tu peux changer ton déplacement
+Hızlı İniş Cebi	Atterrissage Rapide
+Açılmamış bir cebin ödülünü uzaktan al	Prends à distance la récompense d'une crique non ouverte
+İntikam Ateşi	Tir de Vengeance
+Canın 15 altındaysa bu tur saldırıların 2 fazla vurur	Si tu as moins de 15 vies, tes attaques infligent 2 de plus cette manche
+Bu tur fazladan bir füze at	Tire un missile de plus cette manche
+Dron Sürüsü	Flotte de Drones
+Dronunun uçtuğu yere yan yana iki gizli mayın ya da bir bariyer bırak	Pose là où vole ton drone deux mines cachées côte à côte ou une barrière
+Şamandıra Sabotajı	Sabotage de Bouée
+Rakibin bir şamandırasını patlat, 2 komuta al	Fais sauter une bouée de l'adversaire, gagne 2 commandement
+Acil Modül Tamiri	Réparation d'Urgence des Modules
+Susturulan modüllerini aç, sonraki yükseltme 2 komuta ucuz	Réactive tes modules réduits au silence, ta prochaine amélioration coûte 2 commandement de moins
+Enkaz Fırlatma	Lancer d'Épave
+Önündeki batık enkazı kaldır, rakip bu tur 1 kare az gider	Retire l'épave devant toi, l'adversaire avance d'1 case de moins cette manche
+Çift Dron Keşfi	Reconnaissance à Deux Drones
+Önündeki 8 kareyi ve en yakın iki cebi gör	Vois les 8 cases devant toi et les deux criques les plus proches
+İkmal Hattı	Ligne de Ravitaillement
+2 komuta ve 1 mühimmat al. Takımda arkadaşına 3 komuta ve 2 mühimmat gider	Gagne 2 commandement et 1 munition. En équipe, ton coéquipier reçoit 3 commandement et 2 munitions
+Geri Dönüş Akıntısı	Courant de Retour
+Rakip 1 kare geri gider, sen 1 kare fazla gidersin	L'adversaire recule d'1 case, tu avances d'1 case de plus
+Kalkan Şarjı	Charge de Bouclier
+Hedef Kilitleme	Verrouillage de Cible
+Bu tur bir füzen ya da bombardımanın kalkanı deler	Un de tes missiles ou bombardiers perce le bouclier cette manche
+Yedek Radar	Radar de Secours
+Karıştırma olsa da önündeki 5 kareyi ve en yakın cebi gör	Vois les 5 cases devant toi et la crique la plus proche, même en cas de brouillage
+Fırtına Kalkanı	Bouclier de Tempête
+Bu tur iklim sana işlemez	La météo ne te touche pas cette manche
+Büyük Takviye	Grand Renfort
+3 komuta ve 3 mühimmat al	Gagne 3 commandement et 3 munitions
+Amiral Sancağı	Bannière de l'Amiral
+Modüllerin iki tur 1 seviye üstün sayılır	Tes modules comptent 1 niveau de plus pendant deux manches
+Sancak Onarımı	Réparation du Navire Amiral
+Otonom Sürü	Essaim Autonome
+Bu tur İHA sürülerini batarya vuramaz	Les batteries ne peuvent pas abattre tes essaims de drones cette manche
+Yedek Batarya	Pile de Rechange
+Bu tur yolladığın her İHA sürüsü sana 1 komuta geri verir	Chaque essaim de drones envoyé cette manche te rend 1 commandement
+Radar Körü	Radar Aveugle
+Rakibin radarı ve taraması iki tur çalışmaz	Le radar et le balayage de l'adversaire ne marchent pas pendant deux manches
+Gölge Sızması	Infiltration de l'Ombre
+Bu tur hayalet uçağın 2 fazla vurur	Ton avion furtif inflige 2 de plus cette manche
+Çifte Batarya	Double Batterie
+İki tur boyunca fazladan bir bataryan olur	Tu as une batterie de plus pendant deux manches
+Kale Kilidi	Verrou de Forteresse
+Bu tur yerinde dur, 5 kalkan al	Reste sur place cette manche, gagne 5 de bouclier
+Sinyal Klonu	Clone de Signal
+Rakibin bir kartının kopyasını al	Reçois une copie d'une carte de l'adversaire
+Veri Sızıntısı	Fuite de Données
+Rakip sonraki tura 2 komuta eksik başlar, komuta devredemez	L'adversaire commence la prochaine manche avec 2 commandement de moins et n'en garde pas
+Taktik Başlık	Ogive Tactique
+Bu tur füzen karıştırıcıyı deler, vurursa rakibin bir modülünü iki tur susturur	Ton missile passe les brouilleurs cette manche et, s'il touche, réduit un module de l'adversaire au silence pendant deux manches
+Cephe Doldurma	Recharge du Front
+4 mühimmat al	Gagne 4 munitions
+Sessiz Mayın Ağı	Filet de Mines Silencieux
+Rakibin önündeki iki kareye gizli mayın döşe	Pose des mines cachées sur les deux cases devant l'adversaire
+Acil Dalış	Plongée d'Urgence
+Bu tur bombardıman ve avcı sana hasar veremez	Les bombardiers et escadrons de chasse ne peuvent pas te blesser cette manche
+Yıldırım Koridoru	Couloir de Foudre
+Bu tur sana gelen uçaklar 2 eksik vurur	Les avions qui t'attaquent infligent 2 de moins cette manche
+Fırtına İtkisi	Poussée de la Tempête
+Sen 2 kare fazla git, rakip 1 kare geri gitsin	Avance de 2 cases de plus, l'adversaire recule d'1 case
+Çelik Gövde	Coque d'Acier
+3 can al, bu tur en çok 4 hasar alırsın	Gagne 3 vies, subis 4 dégâts au plus cette manche
+Ağır Baraj	Barrage Lourd
+Rakip 8 kare içindeyse 5 hasar vur	Si l'adversaire est à 8 cases ou moins, inflige 5 dégâts
+Korsan Kancası	Crochet Pirate
+Rakip 8 kare içindeyse bir savunmasını çal	Si l'adversaire est à 8 cases ou moins, vole une de ses défenses
+Ganimet Payı	Part du Butin
+Rakip geçen tur bir cebe girdiyse 3 komuta ve 2 mühimmat al	Si l'adversaire est entré dans une crique à la dernière manche, gagne 3 commandement et 2 munitions
+EMP Füzesi	Missile EMP
+Rakibe 3 hasar vur, modülleri bir tur 1. seviyeye düşer	Inflige 3 dégâts à l'adversaire, ses modules tombent au niveau 1 pendant une manche
+Çift Kalkan Jeneratörü	Générateur de Double Bouclier
+Plazma Anaforu	Vortex de Plasma
+Rakibi 4 kare geri savur, 4 hasar vur, önündeki mayınları ve engelleri temizle	Projette l'adversaire 4 cases en arrière, inflige 4 dégâts, dégage les mines et obstacles devant toi
+Yörünge Lazeri	Laser Orbital
+Savunma ve mesafe dinlemeden 7 hasar vur	Inflige 7 dégâts malgré les défenses et la distance
+Otonom Savaş Dronu	Drone de Guerre Autonome
+Üç tur boyunca her tur rakibe 2 hasar verir	Inflige 2 dégâts par manche à l'adversaire pendant trois manches
+Yoğun Fırtına	Forte Tempête
+gemiler en çok 1 kare ilerler, bataryalar yarı yarıya ıskalar	les navires avancent d'1 case au plus, les batteries ratent une fois sur deux
+merkeze yakın olan gemi 1 kare geri itilir	le navire le plus proche du centre recule d'1 case
+Yakıt Sandığı	Caisse de Carburant
+en az 2 kare ilerleyen 2 komuta alır	avancer d'au moins 2 cases rapporte 2 commandement
+karıştırıcı ve sahte yem çalışmaz	les brouilleurs et les leurres ne marchent pas
+Açık Gök	Ciel Ouvert
+devriye avcıları iki uçak düşürebilir	les chasseurs de patrouille peuvent abattre deux avions
+Kuyruk Rüzgârı	Vent Arrière
+uçakların menzili 3 fazla	les avions ont 3 de portée en plus
+Kayıp Cephane	Munitions Perdues
+herkes 2 mühimmat bulur	tout le monde trouve 2 munitions
+10 kareden uzak füzeler 2 eksik vurur	les missiles tirés de 10 cases ou plus infligent 2 de moins
+Acil Yardım Sinyali	Signal de Secours
+canı az olan gemi 3 can alır	le navire qui a le moins de vies en gagne 3
+Kararsız Mayın Bölgesi	Zone de Mines Instable
+adanın batısına sahipsiz bir mayın düşer	une mine sans maître tombe à l'ouest de l'île
+Yanan müttefik muhribi	Destroyer allié en flammes
+2 komuta verirsin, 3 deneyim ve güçlü bir kart alırsın	tu paies 2 commandement, tu gagnes 3 expérience et une carte forte
+Enkazı yağmala	Piller l'épave
+3 mühimmat	3 munitions
+Terk edilmiş bilim gemisi	Navire scientifique abandonné
+Verileri al	Prendre les données
+sonraki modül 2 komuta ucuz	ton prochain module coûte 2 commandement de moins
+Yakıtı çek	Pomper le carburant
+Kaçakçı konvoyu	Convoi de contrebandiers
+Rüşvet al	Accepter le pot-de-vin
+4 komuta, sonraki tur radarın kapalı	4 commandement, ton radar est coupé à la prochaine manche
+2 hasar alabilirsin, prototip çıkabilir	tu risques 2 dégâts, un prototype peut apparaître
+Fırtınada kaybolan filo	Flotte perdue dans la tempête
+Işıkları yak	Allumer les feux
+iki kart, rakip planını görür	deux cartes, l'adversaire voit ton plan
+Sessiz kal	Rester silencieux
+Çökmüş denizaltı	Sous-marin échoué
+Mürettebatı kurtar	Sauver l'équipage
+Torpidoları al	Prendre les torpilles
+4 mühimmat	4 munitions
+Gizemli siyah kutu	Mystérieuse boîte noire
+Şifreyi kır	Casser le code
+1 komuta verirsin, rakibin elini görürsün	tu paies 1 commandement, tu vois la main de l'adversaire
+Denize at	La jeter à la mer
+Korsan pazarlığı	Marché avec les pirates
+Öde	Payer
+3 komutaya 5 mühimmat	5 munitions pour 3 commandement
+Arızalı hava balonu	Ballon en panne
+Tamir et	Le réparer
+2 mühimmat verirsin, iki ücretsiz tarama alırsın	tu paies 2 munitions, tu gagnes deux balayages gratuits
+Düşür	L'abattre
+Eski cephane adacığı	Vieil îlot de munitions
+Dikkatli taşı	Transporter avec soin
+2 mühimmat	2 munitions
+Hızlı yükle	Charger vite
+çoğunlukla 5 mühimmat, bazen 3 hasar	souvent 5 munitions, parfois 3 dégâts
+Kutup ışıkları	Aurores polaires
+Enerji topla	Récolter l'énergie
+Kalkan yükle	Charger le bouclier
+Mayın Tuzağı	Piège à Mines
+Bir rakibi mayınına bastır	Fais toucher ta mine par un adversaire
+Cep Kaşifi	Explorateur des Criques
+İki yan cebe gir	Entre dans deux criques latérales
+ücretsiz bir modül	un module gratuit
+Ada Hakimi	Maître de l'Île
+Adayı iki tur tut	Tiens l'île pendant deux manches
+5 can, 3 mühimmat	5 vies, 3 munitions
+Göklerin Efendisi	Seigneur des Cieux
+Üç saldırı birimi düşür	Abats trois unités d'attaque
+Sessiz Sızma	Infiltration Silencieuse
+Bataryası olan gemiyi hayalet uçakla vur	Touche avec un avion furtif un navire qui a une batterie
+3 komuta, 2 mühimmat	3 commandement, 2 munitions
+Blöf Ustası	Maître du Bluff
+Sahte yemle bir saldırıyı boşa harcat	Fais perdre une attaque grâce à un leurre
+Tam Donanım	Armement Complet
+İki modülünü 2. seviyeye çıkar	Amène deux modules au niveau 2
+Konvoy Avcısı	Chasseur de Convois
+Konvoyu ya da zeplini ele geçir	Capture le convoi ou le zeppelin
+Yakın Çarpışma	Combat Rapproché
+4 kareden yakındaki rakibe iki kez isabet ettir	Touche deux fois un adversaire à 4 cases ou moins
+Şamandıra Ağı	Réseau de Bouées
+Aynı anda iki şamandıran olsun	Aie deux bouées en même temps
+{0} attın.	-
+{0} kare ileri	{0} cases en avant
+{0} kare geri	{0} cases en arrière
+{0} deneyim	{0} expérience
+şamandıra	bouée
+, cepte	, dans une crique
+cepte	dans une crique
+şamandıran	ta bouée
+buradan 2 kare yerine 1 kare gidilir	d'ici on avance d'1 case au lieu de 2
+{0} fazla	{0} de plus
+{0} eksik	{0} de moins
+rakibe 4 hasar	4 dégâts à l'adversaire
+Yardım çağrısı: {0}	Appel de détresse : {0}
+tahkimli	fortifiée
+Hava adası, {0} can, {1} kare	Île aérienne, {0} vies, {1} cases

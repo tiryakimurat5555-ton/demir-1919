@@ -14,7 +14,7 @@ def bitir(y, sure, duzey):
     # Vuruşun canlılığı bozulmasın: tepe en çok 5 dB bastırılır, düzey gerekirse hedefin altında kalır
     g = min(10 ** ((duzey - lufs(y)) / 20), .8 * 1.78 / np.abs(y).max()); z = y * g; e = maximum_filter1d(np.abs(z), 221); return z * uniform_filter1d(np.minimum(1, .8 / (e + 1e-9)), 221)
 for f in glob.glob(C + '/*.wav') + glob.glob(C + '/*.m4a'):
-    if not YALNIZ and not f.endswith('sessiz.wav') and not re.match(r'k(d\d|g\d|x)|d(x|[agkzem]\d\d)|v(x|c|[ksorhp]\d\d)|' + '|'.join(x['ad'] + r'[._]' for x in ozgu_oku()), os.path.basename(f)): os.remove(f)  # Kaos Düellosu, Demir Taht ve Son Viraj'ınkileri kaossec.py koyar
+    if not YALNIZ and not f.endswith('sessiz.wav') and not re.match(r'y[bugqosk]\d\d|yb[a-z]|k(d\d|g\d|x)|d(x|[agkzem]\d\d)|v(x|c|[ksorhp]\d\d)|' + '|'.join(x['ad'] + r'[._]' for x in ozgu_oku()), os.path.basename(f)): os.remove(f)  # Kaos Düellosu, Demir Taht ve Son Viraj'ınkileri kaossec.py koyar
 for l in open(os.path.join(B, 'secilen.txt'), encoding='utf-8'):
     if YALNIZ or not l.strip() or l[0] == '#': continue
     ad, t, sure, dz = l.split(); P = [parca(x) for x in t.split('+')]; y = np.zeros(max(g + len(p) for p, g in P))

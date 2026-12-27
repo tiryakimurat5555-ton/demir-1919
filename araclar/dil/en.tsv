@@ -6507,3 +6507,632 @@ Depodan çek	Draw from the boneyard
 Blöf de	Call a bluff
 Seçilenleri at	Play the selected cards
 {0} masadan ayrıldı, yerine Bot {1} oturdu.	{0} left the table, Bot {1} took their place.
+Silahlar	Weapons
+Operasyonu başlat	Start the operation
+mühimmat	ammo
+{0}. seviyeye çıktı	reached level {0}
+Ultin hazır: {0}.	Your ultimate is ready: {0}.
+bütün modülleri tam olduğu için onarım aldı	got repairs because every module is complete
+kalan kalkan {0}	{0} shield left
+kalan can {0}	{0} health left
+{0} ile {1} oyuncusuna {2} hasar verdi, {3}	dealt {2} damage to {1:d} with {0}, {3}
+{0} ile {1} oyuncusuna hasar veremedi, {2}	dealt no damage to {1:d} with {0}, {2}
+{0} hasar aldı, {1}	took {0} damage, {1}
+hasar almadı, {0}	took no damage, {0}
+radarı kör olduğu için bir şey göremedi	saw nothing because the radar is blind
+{0}. karede {1}	{1} on square {0}
+{0}. karede mayın	a mine on square {0}
+{0}. karedeki cepte {1}	{1} in the cove at square {0}
+Tarama: {0}.	Scan: {0}.
+Tarama: yolda bir şey yok, cepler karıştırıcı yüzünden görünmedi.	Scan: nothing on the route, the coves could not be seen because of the jammer.
+Tarama: yeni bir şey yok.	Scan: nothing new.
+şimdilik bir şey yok	nothing for now
+bir şey yok	nothing
+{0}. karedeki cebi boş buldu	found the cove at square {0} empty
+{0}. karedeki cepte {1} buldu	found {1} in the cove at square {0}
+mayın pususuna düştü	fell into the mine ambush
+Cepler: {0}.	Coves: {0}.
+Cepler: hepsi açıldı.	Coves: all of them are open.
+{0} oynadın.	You played {0}.
+{0} mayın temizledin.	You cleared {0} mines.
+Önünde mayın yoktu.	There were no mines ahead of you.
+{0}. karedeki cebin ödülünü uzaktan aldı	took the reward of the cove at square {0} from afar
+{0} oyuncusunun şamandırasını patlattı	blew up [0:the buoy of {0:d}|your buoy]
+{0} oyuncusuna 3 komuta ve 2 mühimmat yolladın.	You sent 3 command and 2 ammo to {0}.
+ultisini kullandı: {0}	used the ultimate: {0}
+Ultini kullandın: {0}.	You used your ultimate: {0}.
+Görevin: {0}. {1}.	Your mission: {0}. {1}.
+Seçtin: {0}.	You chose: {0}.
+bir yardım çağrısına yanıt verdi	answered a distress call
+Çatışmada 2 hasar aldın.	You took 2 damage in the clash.
+Cephane patladı, 3 hasar aldın.	The ammunition exploded, you took 3 damage.
+modülünü yükseltti: {0}, {1}. seviye	upgraded a module: {0}, level {1}
+bir modülünü yükseltti	upgraded a module
+Hareket: {0}.	Movement: {0}.
+{0} hazır, hedef {1}.	{0} ready, target {1}.
+{0} kuruldu.	Set up: {0}.
+{0} geri alındı.	Taken back: {0}.
+{0}. kareye gizli mayın bıraktın.	You left a hidden mine on square {0}.
+{0}. kareye çelik bariyer bıraktın.	You left a steel barrier on square {0}.
+{0}. kareye şamandıra kurdun.	You placed a buoy on square {0}.
+{0}. kareye ikmal şamandırası kurdu	placed a supply buoy on square {0}
+Önündeki enkazı temizledin.	You cleared the wreck ahead of you.
+Hazır bir bataryan oldu.	You now have a standby battery.
+Adayı onardın, canı {0}.	You repaired the island, its health is {0}.
+Adaya batarya kurdun.	You set up a battery on the island.
+Adayı tahkim ettin, garnizonu 4 hasar verir.	You fortified the island, its garrison deals 4 damage.
+adanın savunmasını güçlendirdi	strengthened the island's defence
+İklimi değiştirdin: {0}.	You changed the climate: {0}.
+iklimi değiştirdi: {0}	changed the climate: {0}
+Rakibin planını dinleyeceksin.	You will listen in on your opponent's plan.
+yerinde dur	stay put
+cebe gir	enter the cove
+hızlı dönüş, 3 kare ileri	quick turn, 3 squares forward
+hızlı dönüş, 3 kare geri	quick turn, 3 squares back
+{0} oyuncusunun {1}. karedeki şamandırasını ezdi	crushed [0:the buoy of {0:d}|your buoy] on square {1}
+Merkez Hava Adası'nı ele geçirdi	captured the Central Air Island
+ada garnizonundan ateş yedi	came under fire from the island garrison
+Borda çarpışması: {0} ile {1}.	Broadside collision: {0} and {1}.
+gövdesiyle çarptı	rammed with the hull
+{0}. karede batık enkaza takıldı	got stuck at the sunken wreck on square {0}
+{0}. karede çelik bariyeri kırdı	broke through the steel barrier on square {0}
+{0}. karede {1} oyuncusundan kalan mayına bastı	hit [1:a mine left by {1:d}|your mine] on square {0}
+{0}. karede mayına bastı	hit a mine on square {0}
+{0}. karedeki cebe girdi	entered the cove at square {0}
+{0}. karede kaldı	stayed on square {0}
+siste yavaşladı	slowed down in the fog
+Gemiler burun buruna durdu.	The ships stopped nose to nose.
+cepte olduğu için itilmedi	was not pushed because of the cove ¦ were not pushed because of the cove
+{0} yüzünden geri itildi, {1}. karede	was pushed back by {0}, now on square {1} ¦ were pushed back by {0}, now on square {1}
+{0} yollayamadı, hedef artık yok	could not send {0}, the target is gone
+{0} yollayamadı, hedef {1} kare uzakta	could not send {0}, the target is {1} squares away
+{0} yolladı, hedef {1}	sent {0}, target {1}
+{0} yolladı, hedef ada	sent {0}, target the island
+{0} yolladı, hedef {1}. kare	sent {0}, target square {1}
+adadaki bataryayla {0} oyuncusundan gelen saldırıyı durdurdu: {1}	stopped the attack from {0:d} with the island battery: {1}
+{0} ile adaya {1} hasar verdi, adada kalan can {2}	dealt {1} damage to the island with {0}, the island has {2} health left
+ikmal konvoyuna	the supply convoy
+zırhlı zepline	the armoured airship
+{0} ile {1} {2} hasar verdi, kalan can {3}	hit {1} with {0} for {2} damage, {3} health left
+{0} ile {1} son darbeyi vurdu	finished off {1} with {0}
+{0} ile {1} oyuncusunun {2}. karedeki şamandırasını batırdı	sank [1:the buoy of {1:d}|your buoy] on square {2} with {0}
+{0} ile {1}. karedeki şamandıraya {2} hasar verdi, kalan can {3}	dealt {2} damage to the buoy on square {1} with {0}, {3} health left
+{0} {1} oyuncusundan gelen saldırıyı durdurdu: {2}	stopped the attack from {1:d} with {0}: {2}
+şarapnel	shrapnel
+ikinci dalgayı kaldırdı	sent up the second wave
+demir kubbeyle	the iron dome
+karıştırıcıyla	the jammer
+sahte yemle	the decoy
+devriye avcısıyla	the patrol fighter
+hava bataryasıyla	the air defence battery
+vurulan {0}	damaged {0}
+bir modülü sustu: {0}	has a silenced module: {0} ¦ have a silenced module: {0}
+Bir modülün sustu: {0}	One of your modules went silent: {0}
+Planlar kilitlendi, operasyon başladı.	The plans are locked, the operation has begun.
+{0} sulara gizli bir şey bıraktı.	{0} left something hidden in the water.
+ters akıntı	the reverse current
+{0} oyuncusundan bir savunma çaldı: {1}	stole a defence from {0:d}: {1}
+{0} oyuncusunda çalacak savunma bulamadı	found no defence to steal from {0:d}
+demir kubbeyle {0} oyuncusundan gelen saldırıyı durdurdu: {1}	stopped the attack from {0:d} with the iron dome: {1}
+{0} ile vuramadı, hedef {1} kare uzakta	missed with {0}, the target is {1} squares away
+{0} oyuncusundan 3 komuta ve {1} mühimmat çaldı	stole 3 command and {1} ammo from {0:d}
+{0} kartını çaldırdın.	Your card {0} was stolen.
+otonom dron	the autonomous drone
+ada bataryaları	the island batteries
+fırtına geçidinde savruldu, {0}. karede	was thrown about in the storm passage, now on square {0} ¦ were thrown about in the storm passage, now on square {0}
+görevini tamamladı: {0}	completed a mission: {0}
+tam donanım füzesi	the full armament missile
+Yeni görevin: {0}. {1}.	Your new mission: {0}. {1}.
+gemisini yitirdi	lost their ship ¦ lost your ship
+Gemini yitirdin	You lost your ship
+{0}. tur bitti, gemilerin durumuna bakılıyor.	Round {0} is over, the state of the ships decides.
+İklim: {0}, {1}.	Climate: {0}, {1}.
+{0}. karedeki cepte {1} belirdi, {2} can.	{1} has appeared in the cove at square {0}, {2} health.
+Yol olayı: {0}, {1}.	Route event: {0}, {1}.
+Kartların bu tur kilitli.	Your cards are locked this round.
+Radarın bu tur çalışmıyor.	Your radar does not work this round.
+{0}: hareketi gizli, savunması hava savunma bataryası	{0}: movement hidden, defence air defence battery
+{0}: hareketi gizli, savunması {1}	{0}: movement hidden, defence {1}
+{0}: hareketi gizli, savunması yok	{0}: movement hidden, no defence
+{0}: {1}, savunması hava savunma bataryası	{0}: {1}, defence air defence battery
+{0}: {1}, savunması {2}	{0}: {1}, defence {2}
+{0}: {1}, savunması yok	{0}: {1}, no defence
+komutanını seçti: {0}	chose a commander: {0}
+Komutanın: {0}	Your commander: {0}
+Yılan Boğazı	Snake Strait
+Uçak geminle dar boğazda rakibe doğru ilerle. Planını gizlice kur, operasyonda saldırılar ve savunmalar birlikte çözülsün.	Sail your aircraft carrier through a narrow strait towards your opponent. Make your plan in secret, then attacks and defences are resolved together in the operation.
+Gemiler 35 karelik yolun iki ucundan birbirine doğru yürür. Rakibin gemisini batıran kazanır. Tur sınırı dolarsa canı çok olan, eşitse adayı tutan kazanır.	The ships sail towards each other from the two ends of a 35 square route. Whoever sinks the opponent's ship wins. If the round limit runs out, the ship with more health wins, and if they are equal, whoever holds the island.
+Tur iki evredir. Önce herkes planını gizlice kurar: hareket, en çok iki saldırı, en çok iki savunma, kartlar ve yükseltmeler. Herkes kilitleyince operasyon başlar: önce gemiler ilerler, sonra saldırılar uçar.	A round has two phases. First everyone makes a secret plan: movement, up to two attacks, up to two defences, cards and upgrades. When everyone has locked it, the operation begins: first the ships move, then the attacks fly.
+Komuta puanı her işin bedelidir. Her tur yenilenir ve her tur 1 artar, en çok 10 olur. Kalanın 2 puanı sonraki tura geçer. Mühimmat her tur 3 artar, en çok 12 olur.	Command points pay for everything. They refill every round and grow by 1 each round, up to 10. Up to 2 unused points carry over. Ammo grows by 3 each round, up to 12.
+Bir kare ilerlemek ücretsizdir. İki kare ileri ya da bir kare geri gitmek 1 komutadır. Bir şey seçmezsen 1 kare ilerlersin.	Moving one square is free. Moving two squares forward or one square back costs 1 command. If you choose nothing, you move 1 square forward.
+{0}: {1} komuta, {2} mühimmat, menzili {3}, hasarı {4}. {5}.	{0}: {1} command, {2} ammo, range {3}, damage {4}. {5}.
+{0}: {1} komuta, {2} mühimmat. {3}.	{0}: {1} command, {2} ammo. {3}.
+Savunma yalnız kurulduğu turun operasyonunda durur. 6 kare ve daha yakından her saldırı 1 fazla vurur. Menzil dışında kalan saldırı kalkmaz, bedeli geri gelir.	A defence only stands in the operation of the round it was set up in. From 6 squares or closer every attack hits for 1 more. An attack that is out of range does not take off and its cost is returned.
+Ortadaki Merkez Hava Adası'na ilk varan onu ele geçirir: her tur 2 komuta, 1 mühimmat alır ve rakibe 1 hasar verir. Adayı saldırıyla canını bitirerek alırsın, yeni sahibinde 8 canla başlar. Sahibi adayı onarabilir, batarya kurabilir, tahkim edebilir.	The first to reach the Central Air Island in the middle captures it: 2 command and 1 ammo each round, and 1 damage to the opponent. You take the island by bringing its health to zero with attacks, and it starts with 8 health under its new owner. The owner can repair it, set up a battery and fortify it.
+Altı yan cebin içi her oyunda karışıktır. Cep karesindeyken ücretsiz girersin, içindekini ilk giren alır. {0}.	The contents of the six side coves are shuffled every game. You enter for free from a cove square, and the first to enter takes what is inside. {0}.
+Konvoy 5., zeplin 9. turda bir cepte belirir. Cebe girerek ya da uzaktan vurarak alınır.	The convoy appears in a cove in round 5, the airship in round 9. Take them by entering the cove or by hitting them from afar.
+Mayın, bariyer ve şamandıra 2 komutadır, dronunun uçtuğu yere bırakılır. Mayına basan 2 hasar alır, geri itilir. Bariyer durdurur ve 2 hasar verir. Batık enkaz 1 komutaya temizlenmeden geçilmez, sis o tur durdurur. Şamandıra her tur 1 komuta ya da mühimmat getirir.	Mines, barriers and buoys cost 2 command and are dropped where your drone can fly. Whoever hits a mine takes 2 damage and is pushed back. A barrier stops a ship and deals 2 damage. A sunken wreck cannot be passed until it is cleared for 1 command, and fog stops you for that round. A buoy brings 1 command or ammo each round.
+{0}: 2. seviye {1} komuta, {2}. 3. seviye {3} komuta, {4}.	{0}: level 2 costs {1} command, {2}. Level 3 costs {3} command, {4}.
+İki gemi aynı kareye gelirse borda çarpışması olur: ikisi de 2 hasar alır ve geri seker.	If two ships come to the same square there is a broadside collision: both take 2 damage and bounce back.
+Her tur, isabet eden saldırı ve düşürdüğün birim deneyim verir. Seviye 5 deneyimdir. 3. seviyede ikinci imza kartın, 5. seviyede bir prototip, 6. seviyede ultin gelir. Ulti maçta bir kez kullanılır.	Every round, every attack that hits and every unit you shoot down gives experience. A level takes 5 experience. Your second signature card comes at level 3, a prototype at level 5 and your ultimate at level 6. The ultimate can be used once per match.
+Herkesin bir gizli görevi vardır, bitince yenisi gelir. Yolda S.O.S. çağrıları ve yol olayları çıkabilir. Elinde en çok 5 kart durur.	Everyone has a secret mission, and a new one comes when it is done. S.O.S. calls and route events can happen on the way. You can hold up to 5 cards.
+Komutan: {0}	Commander: {0}
+{0}, {1} can, {2} komuta, {3} mühimmat. {4}. {5}. Ulti, {6}: {7}.	{0}, {1} health, {2} command, {3} ammo. {4}. {5}. Ultimate, {6}: {7}.
+İklim	Climate
+Üç turda bir değişir. {0}.	It changes every three rounds. {0}.
+Dört kişiyle. Birer atlayarak oturanlar takımdır ve aynı uçtan başlar. Arkadaşının mayını ve bariyeri sana işlemez. Gemisi batanın mühimmatı arkadaşına kalır.	For four players. Those sitting in alternate seats are a team and start at the same end. Your teammate's mines and barriers do not affect you. When a ship sinks, its ammo goes to the teammate.
+Uzun boğaz	Long strait
+41 kare. Adanın iki yanında üçer açık deniz karesi fazladır.	41 squares. There are three more open sea squares on each side of the island.
+Sınırsız	Unlimited
+Gemi canı	Ship health
+Komutana göre	Depends on the commander
+Başlangıç kaynağı	Starting resources
+Ada canı	Island health
+Komutan seçimi	Choosing commanders
+Herkes birini yasaklar	Everyone bans one
+Herkese aynı komutan	Same commander for everyone
+Ceplerin içi	Inside the coves
+Gizli	Hidden
+Baştan görünür	Visible from the start
+Konvoy ve zeplin	Convoy and airship
+Prototip silahlar	Prototype weapons
+S.O.S. çağrıları	S.O.S. calls
+Borda çarpışması	Broadside collision
+bir komutanı yasakladı: {0}	banned a commander: {0}
+Planın kilitlendi, rakip bekleniyor.	Your plan is locked, waiting for your opponent.
+{0} komuta	{0} command
+ücretsiz	free
+{0} mühimmat	{0} ammo
+{0}, {1} kare	{0}, {1} squares
+Ada, {0} can, {1} kare	Island, {0} health, {1} squares
+{0}, {1}. karedeki şamandıra, {2} kare	{0}, buoy on square {1}, {2} squares
+{0}, {1} can, {2} kare	{0}, {1} health, {2} squares
+İki mayın, {0}, {1}	Two mines, {0}, {1}
+Bariyer, {0}, {1}	Barrier, {0}, {1}
+{0}, senin	{0}, yours
+gizli mayının	your hidden mine
+mayın	mine
+şamandıran, {0} can	your buoy, {0} health
+{0}, şamandıra, {1} can	{0}, buoy, {1} health
+bataryalı	with a battery
+cebi açıldı, boş	its cove is open, empty
+cepte {0}, {1} can	in the cove {0}, {1} health
+cepte {0}	in the cove {0}
+cebin içi bilinmiyor	contents of the cove unknown
+Gemin battı, oyunu izliyorsun	Your ship has sunk, you are watching the game
+{0}. kare, cepte, {1}.	Square {0}, in a cove, {1}.
+{0}. kare, cepte, {1}. {2} {3} kare uzakta	Square {0}, in a cove, {1}. {2} is {3} squares away
+{0}. kare, {1}.	Square {0}, {1}.
+{0}. kare, {1}. {2} {3} kare uzakta	Square {0}, {1}. {2} is {3} squares away
+Yasaklayacağın komutanı seç	Choose a commander to ban
+{0} bir komutan yasaklıyor	{0} is banning a commander
+Komutanını seç	Choose your commander
+{0} komutanını seçiyor	{0} is choosing a commander
+Ücretsiz yükselteceğin modülü seç	Choose the module to upgrade for free
+{0}. Senin hareketin: {1}	{0}. Your movement: {1}
+Planın kilitli: {0}. {1} planını kuruyor	Your plan is locked: {0}. {1} is making a plan
+Komutanlar	Commanders
+{0}, {1} can, {2} komuta, {3} mühimmat. {4}. {5}. Ulti, {6}: {7}	{0}, {1} health, {2} command, {3} ammo. {4}. {5}. Ultimate, {6}: {7}
+Karar	Decision
+Hareketin	Your movement
+Planım kalsın	Keep my plan
+Boğaz	Strait
+{0}, {1} komuta, {2} tane	{0}, {1} command, {2} of them
+{0}, {1} komuta	{0}, {1} command
+{0}. {1}. {2} mühimmat	{0}. {1}. {2} ammo
+Önündeki enkazı temizle	Clear the wreck ahead
+Enkaz alanını topla	Search the wreck field
+1 komuta, 2 mühimmat verir	1 command, gives 2 ammo
+Hedef {0}. kare. Dokununca geri alınır	Target square {0}. Tap to take it back
+Hedef {0}. kare	Target square {0}
+Hedef {0}. Dokununca geri alınır	Target {0}. Tap to take it back
+Hedef {0}	Target {0}
+Dokununca geri alınır	Tap to take it back
+{0}, menzili {1}. {2}	{0}, range {1}. {2}
+{0}, menzil dışında	{0}, out of range
+Ulti, {0}	Ultimate, {0}
+Saldırı ve savunma	Attack and defence
+{0} yükselt, {1}. seviye	Upgrade {0}, level {1}
+En üst seviye	Highest level
+Mayın bırak	Drop a mine
+{0} mayının var, en çok 3	You have {0} mines, 3 at most
+Çelik bariyer bırak	Drop a steel barrier
+Çarpanı durdurur, 2 hasar verir	Stops whoever hits it, deals 2 damage
+Şamandıra kur	Place a buoy
+Her tur 1 komuta ya da mühimmat getirir	Brings 1 command or ammo each round
+Tarama yap	Scan
+ücretsiz. Önündeki 5 kareyi ve en yakın cebi gösterir	free. Shows the 5 squares ahead of you and the nearest cove
+2 komuta. Önündeki 5 kareyi ve en yakın cebi gösterir	2 command. Shows the 5 squares ahead of you and the nearest cove
+Hazır batarya kur	Set up a standby battery
+2 komuta. Bir saldırı vurana dek durur	2 command. Stands until it shoots down an attack
+Rakibin planını dinle	Listen in on the opponent's plan
+Adayı onar	Repair the island
+Adaya batarya kur	Set up a battery on the island
+3 komuta, 1 mühimmat. Bir füzeyi ya da bombardımanı durdurur	3 command, 1 ammo. Stops one missile or bomber
+Adayı tahkim et	Fortify the island
+4 komuta, 1 mühimmat. 4 can, garnizonu 4 vurur	4 command, 1 ammo. 4 health, its garrison hits for 4
+İklimi değiştir	Change the climate
+Görevin, {0}	Your mission, {0}
+Deneyimin {0}, gereken {1}	Your experience is {0}, you need {1}
+6. seviyede açılır. {0}	Unlocks at level 6. {0}
+battı	sunk
+{0} kare uzakta	{0} squares away
+{0} komuta, {1} mühimmat	{0} command, {1} ammo
+son turda {0}	last round {0}
+Mesafe ve menzildekiler	Distance and targets in range
+{0}. Menzilin yeten: {1}. En yakın cep {2}. kare.	{0}. In range: {1}. Nearest cove square {2}.
+{0}. Menzilin yeten: {1}. Açılmamış cep yok.	{0}. In range: {1}. No unopened coves.
+{0}. Menzilin yeten: yok. En yakın cep {1}. kare.	{0}. In range: none. Nearest cove square {1}.
+{0}. Menzilin yeten: yok. Açılmamış cep yok.	{0}. In range: none. No unopened coves.
+{0} {1} kare uzakta	{0} is {1} squares away
+Gemim ve planım	My ship and plan
+{0}. {1}. seviye. Ultin kullanıldı. Plan: {2}.	{0}. Level {1}. Ultimate used. Plan: {2}.
+{0}. {1}. seviye. Ultin hazır. Plan: {2}.	{0}. Level {1}. Ultimate ready. Plan: {2}.
+{0}. {1}. seviye. Deneyimin {2}. Plan: {3}.	{0}. Level {1}. Your experience is {2}. Plan: {3}.
+Ada ve iklim	Island and climate
+Ada {0}. {1}, {2}.	Island {0}. {1}, {2}.
+Ada {0}. İklim kapalı.	Island {0}. Climate is off.
+Son olaylar	Recent events
+Ana Liman	Home Port
+geri dönene 1 can	1 health for coming back
+Sığ Körfez	Shallow Bay
+ilk geçene 1 komuta	1 command for the first to pass
+Kayalık Boğaz	Rocky Narrows
+burada mayın ve bariyer 1 komuta ucuz	mines and barriers are 1 command cheaper here
+Batı Deniz Feneri	Western Lighthouse
+geçene ücretsiz tarama	a free scan for passing
+Batı Fırtına Geçidi	Western Storm Passage
+tur sonunda bir kare ileri ya da geri savurabilir	can throw you one square forward or back at the end of the round
+Sol Cep	Left Cove
+Batı Gözetleme Kulesi	Western Watchtower
+ilk geçene bir kart	a card for the first to pass
+Sıcak Akıntı	Warm Current
+buradan çıkan 1 kare fazla gider	you leave it 1 square faster
+Batı Enkaz Alanı	Western Wreck Field
+1 komutaya 2 mühimmat	2 ammo for 1 command
+Terk Edilmiş Batarya	Abandoned Battery
+2 komutaya bir hava savunma bataryası	an air defence battery for 2 command
+Sağ Cep	Right Cove
+Batı Çatışma Sınırı	Western Battle Line
+buradaki batarya bir hedef fazla vurur	a battery here shoots one more target
+Sisli Resifler	Foggy Reefs
+12 kareden uzak füzeler 2 eksik vurur	missiles from 12 squares or more hit for 2 less
+Batı Devriye Suları	Western Patrol Waters
+Kuzey Rüzgâr Koridoru	Northern Wind Corridor
+uçakların menzili 1 fazla	planes have 1 more range
+Batı Mayınlı Akıntı	Western Mined Current
+her tur mayın düşebilir	a mine can drift in every round
+Merkez Hava Adası	Central Air Island
+Doğu Mayınlı Akıntı	Eastern Mined Current
+Güney Rüzgâr Koridoru	Southern Wind Corridor
+Doğu Devriye Suları	Eastern Patrol Waters
+Mercan Siperi	Coral Shelter
+Doğu Çatışma Sınırı	Eastern Battle Line
+Cephane Enkazı	Ammunition Wreck
+ilk geçene 2 mühimmat	2 ammo for the first to pass
+Doğu Gözetleme Suları	Eastern Watch Waters
+Ters Akıntı	Reverse Current
+Doğu Enkaz Alanı	Eastern Wreck Field
+Doğu Fırtına Geçidi	Eastern Storm Passage
+Doğu Deniz Feneri	Eastern Lighthouse
+Mercan Boğazı	Coral Narrows
+Derin Körfez	Deep Bay
+Açık Deniz	Open Sea
+Gemi savar füze	Anti-ship missile
+Hayalet uçak	Stealth plane
+Ağır bombardıman	Heavy bomber
+Avcı filosu	Fighter squadron
+İHA sürüsü	Drone swarm
+Karıştırıcı saptırır, yem kandırır, batarya vurur	A jammer diverts it, a decoy fools it, a battery shoots it
+Bataryaya görünmez, yalnız devriye avcısı düşürür	Invisible to batteries, only a patrol fighter shoots it down
+Devriye avcısı ve batarya düşürür	Patrol fighters and batteries shoot it down
+Devriye avcısıyla çarpışınca ikisi de düşer, yem kandırır	If it meets a patrol fighter both go down, a decoy fools it
+Batarya vursa bile 1 hasar geçer	Even if a battery hits it, 1 damage gets through
+Devriye avcısı	Patrol fighter
+Gelen bir uçağı düşürür	Shoots down one incoming plane
+Hava savunma bataryası	Air defence battery
+Bir bombardımanı, füzeyi ya da İHA sürüsünü vurur, hayaleti göremez	Shoots one bomber, missile or drone swarm, cannot see stealth planes
+Elektronik karıştırıcı	Electronic jammer
+Gelen bütün füzeleri saptırır, rakibin taramasını bozar	Diverts every incoming missile, disturbs the opponent's scans
+Sahte yem	Decoy
+Gelen ilk füzeyi ya da avcıyı kandırır	Fools the first incoming missile or fighter squadron
+iki kare ücretsiz, dron 4 kareye uçar	two squares are free, the drone flies 4 squares
+üç kare ya da bir kare geri ücretsiz, dron 6 kareye uçar	three squares forward or one square back are free, the drone flies 6 squares
+Radar	Radar
+önündeki beş kareyi ve en yakın cebi kendiliğinden görür, dron 4 kareye uçar	sees the five squares ahead and the nearest cove by itself, the drone flies 4 squares
+rakibin kaynaklarını ve son tur ne yaptığını gösterir, dron 6 kareye uçar	shows the opponent's resources and what they did last round, the drone flies 6 squares
+Silah güvertesi	Weapon deck
+saldırıların menzili 3 fazla	your attacks have 3 more range
+saldırıların hasarı 1 fazla	your attacks deal 1 more damage
+Açık gökyüzü	Clear sky
+uçaklar 1 fazla vurur	planes hit for 1 more
+saldırı menzilleri 3 kısa	attack ranges are 3 shorter
+Şiddetli fırtına	Violent storm
+hızlanmak pahalı, mayınlar sürüklenir	speeding up is expensive, mines drift
+Sakin deniz	Calm sea
+modüller 1 komuta ucuz	modules are 1 command cheaper
+Yakıt Tankeri	Fuel Tanker
+Büyük İkmal Konvoyu	Great Supply Convoy
+ücretsiz modül, bir kart, iki tur 3 komuta ve 2 mühimmat	a free module, a card, 3 command and 2 ammo for two rounds
+Dev Zırhlı Zeplin	Giant Armoured Airship
+bir prototip silah, üç tur saldırılara 2 hasar	a prototype weapon, attacks deal 2 more damage for three rounds
+Gizli Tersane	Hidden Shipyard
+5 can ve 2 mühimmat	5 health and 2 ammo
+Eski Radar Üssü	Old Radar Base
+bütün cepleri açar, bir kart	reveals every cove, a card
+Mayın Pususu	Mine Ambush
+2 hasar, sonra 4 komuta ve ücretsiz bir mayın	2 damage, then 4 command and a free mine
+batık enkaz	sunken wreck
+çelik bariyer	steel barrier
+yoğun sis	thick fog
+Amiral Demirel	Admiral Demirel
+Sancak Uçak Gemisi	Flagship Carrier
+Üç turda bir avcı filosu komutasız kalkar. Adayı tutarken her tur 1 can alır	Every three rounds a fighter squadron takes off without command. Gets 1 health each round while holding the island
+İki kare gitmek 1 komuta pahalı	Moving two squares costs 1 command more
+Filo Kalkanı	Fleet Shield
+6 can alır, bu tur gelen hasar yarıya iner	Gets 6 health, damage taken this round is halved
+İHA Komutanı Aras	Drone Commander Aras
+Hafif İHA Taşıyıcısı	Light Drone Carrier
+Bir turda üç İHA sürüsü yollar. Sürülerin menzili 8, hasarı 4	Sends three drone swarms in one round. The swarms have range 8 and damage 4
+Ağır bombardıman çıkaramaz	Cannot launch heavy bombers
+Sürü Kıyameti	Swarm Apocalypse
+Her mesafeden üç İHA sürüsü yollar	Sends three drone swarms from any distance
+Hayalet Filo Pilotu	Ghost Fleet Pilot
+Hayalet Korvet	Ghost Corvette
+Hayalet uçak 1 komuta ucuz. İlk gelen füze yarı vurur	Stealth planes are 1 command cheaper. The first missile that hits deals half damage
+Gövdesi ince, 27 canla başlar	A thin hull, starts with 27 health
+Görünmez Baskın	Invisible Raid
+Bu tur saldırıları batarya ve devriye avcısı durduramaz	Batteries and patrol fighters cannot stop the attacks this round
+Savunma Generali	Defence General
+Yüzer Kale	Floating Fortress
+Bataryası iki hedef vurur, bir bataryayla başlar. Mayın 1 komuta ucuz, İHA sürüleri ona 1 eksik vurur	The battery shoots two targets, starts with one battery. Mines are 1 command cheaper, drone swarms hit for 1 less
+Füzesi ve bombardımanı 1 eksik vurur	Missiles and bombers hit for 1 less
+Demir Kubbe	Iron Dome
+Bu tur gelen bütün saldırılar boşa gider	Every incoming attack this round is wasted
+Siber Harp Uzmanı	Cyber Warfare Expert
+Elektronik İstihbarat Gemisi	Electronic Intelligence Ship
+Her tur ücretsiz bir sahte yemi olur. İki turda bir, 1 komutaya rakibin planını görür	Has a free decoy every round. Every two rounds sees the opponent's plan for 1 command
+En çok 9 mühimmat taşır	Carries 9 ammo at most
+Tam Karartma	Total Blackout
+Rakibin karıştırıcısı bu tur, kartları ve radarı sonraki tur çalışmaz	The opponent's jammer fails this round, their cards and radar fail next round
+Füze Komutanı	Missile Commander
+Füze Kruvazörü	Missile Cruiser
+Bir turda iki füze atar, menzili 35, hasarı 6. Her tur 1 mühimmat fazla alır	Fires two missiles in one round, with range 35 and damage 6. Gets 1 extra ammo each round
+Avcı filosu ve devriye avcısı 1 komuta pahalı	Fighter squadrons and patrol fighters cost 1 command more
+Kıyamet Salvosu	Doomsday Salvo
+Karıştırıcıyı delen 8 hasar vurur, rakibi 2 kare geri iter	Deals 8 damage through jammers and pushes the opponent back 2 squares
+Abis Kaptanı	Captain of the Abyss
+Denizaltı Ana Gemisi	Submarine Mothership
+Mayınları 4 hasar vurur, bir mayınla başlar. İki kare gitmek ona ücretsiz, sis ve fırtına onu yavaşlatmaz	The mines deal 4 damage, starts with one mine. Moving two squares is free, fog and storm do not cause delays
+Ağır bombardıman 1 mühimmat pahalı	Heavy bombers cost 1 ammo more
+Derin Torpido	Deep Torpedo
+15 kare içinde savunmayı atlayan 7 hasar vurur	Within 15 squares deals 7 damage that bypasses defences
+Fırtına Meteoroloğu	Storm Meteorologist
+İklim Araştırma Gemisi	Climate Research Ship
+İklim cezaları ona işlemez, fırtınada her tur 1 komuta fazla alır. Üç turda bir, 2 komutaya iklimi değiştirir	Climate penalties have no effect, storms give 1 extra command each round. Every three rounds changes the climate for 2 command
+Hayalet uçak çıkaramaz	Cannot launch stealth planes
+Süper Tayfun	Super Typhoon
+Rakibi 3 kare geri savurur, savunmalarını siler	Hurls the opponent back 3 squares and wipes out their defences
+Zırhlı Kruvazör	Armoured Cruiser
+Dretnot Zırhlısı	Dreadnought
+Her tur ilk 1 hasarı emer, 6 kareden yakın saldırılar 1 eksik vurur. Borda çarpışmasında 1 alır, 3 vurur	Absorbs the first 1 damage each round, attacks from 6 squares or closer hit for 1 less. In a broadside collision takes 1 and deals 3
+Motoru en çok 2. seviye, iki kare gitmek hep 2 komuta	The engine goes up to level 2 only, moving two squares always costs 2 command
+Ana Top Ateşi	Main Gun Fire
+10 kare içinde durdurulamayan 9 hasar vurur	Within 10 squares deals 9 damage that cannot be stopped
+Korsan Amiral	Pirate Admiral
+Hızlı Baskın Firkateyni	Fast Raiding Frigate
+Ceplerden 2 komuta fazla alır, cepten çıkınca 1 kare fazla gider. Deneyimi dörtte bir hızlı artar	Gets 2 extra command from coves and moves 1 square more after leaving one. Experience grows a quarter faster
+Ada ona kaynak vermez	The island gives no resources
+Büyük Yağma	Great Plunder
+Rakipten 3 komuta, 3 mühimmat ve bir kart çalar	Steals 3 command, 3 ammo and a card from the opponent
+Keşif	Scouting
+Prototip	Prototype
+Ani Tamir	Quick Repair
+Turbo Motor	Turbo Engine
+Bu tur 2 kare fazla git	Move 2 extra squares this round
+Acil Geri Çekilme	Emergency Retreat
+Bu tur 2 kare geri çekil, 2 komuta al	Move back 2 squares this round, get 2 command
+Uzun Menzil Yakıtı	Long Range Fuel
+Bu tur uçaklarının ve sürülerinin menzili 4 fazla	Your planes and swarms have 4 more range this round
+Eskort Koruması	Escort
+Bu tur bombardımanının yanında ücretsiz bir avcı filosu kalkar	A free fighter squadron takes off beside your bomber this round
+Cephane İkmali	Ammo Resupply
+3 mühimmat al	Get 3 ammo
+Geri İtme Torpidosu	Pushback Torpedo
+Rakibi 2 kare geri it	Push the opponent back 2 squares
+Siber Körlük	Cyber Blindness
+Rakibin radarı ve taraması sonraki tur çalışmaz	The opponent's radar and scans do not work next round
+Güçlendirilmiş Batarya	Reinforced Battery
+Bu tur bataryaların ikişer hedef vurur	Your batteries shoot two targets each this round
+Çelik Güverte	Steel Deck
+Bu tur gelen ilk hasar 3 eksik	The first damage you take this round is 3 less
+Şarapnel Tepmesi	Shrapnel Recoil
+Bu tur düşürdüğün her uçak rakibe 2 hasar verir	Every plane you shoot down this round deals 2 damage to the opponent
+Cep Baskını	Cove Raid
+Bu tur cepteki rakibe saldırıların 3 fazla vurur	Your attacks on an opponent in a cove hit for 3 more this round
+İkinci Dalga	Second Wave
+Bu tur düşen ilk saldırının yerine 6 kare içinde bir İHA sürüsü kalkar	In place of your first attack shot down this round, a drone swarm takes off within 6 squares
+Termal Fişek	Thermal Flare
+Bu tur bir uçağını devriye avcısı düşüremez	A patrol fighter cannot shoot down one of your planes this round
+Çifte Yem	Double Decoy
+Bu tur gemine iki sahte yem kur	Set up two decoys on your ship this round
+Aşırı Yükleme	Overload
+Karıştırıcın bu tur İHA sürülerini de durdurur	Your jammer also stops drone swarms this round
+Mayın Tarlası	Minefield
+Önündeki ve arkandaki kareye birer gizli mayın bırak	Drop a hidden mine on the squares ahead of and behind you
+Mayın Temizleme	Mine Clearing
+Önündeki 4 karedeki mayınları temizle, bir kart çek	Clear the mines on the 4 squares ahead of you, draw a card
+Sessiz Fırlatma	Silent Launch
+Bu tur füzelerini karıştırıcı saptıramaz	Jammers cannot divert your missiles this round
+Yüksek İrtifa Keşfi	High Altitude Recon
+Rakip planını kilitleyince gideceği yeri ve savunmasını gör, hareketini değiştirebilirsin	When the opponent locks their plan, see where they are going and their defences, you may change your movement
+Hızlı İniş Cebi	Quick Landing
+Açılmamış bir cebin ödülünü uzaktan al	Take the reward of an unopened cove from afar
+İntikam Ateşi	Vengeance Fire
+Canın 15 altındaysa bu tur saldırıların 2 fazla vurur	If your health is below 15, your attacks hit for 2 more this round
+Bu tur fazladan bir füze at	Fire one extra missile this round
+Dron Sürüsü	Drone Fleet
+Dronunun uçtuğu yere yan yana iki gizli mayın ya da bir bariyer bırak	Drop two hidden mines side by side or one barrier where your drone flies
+Şamandıra Sabotajı	Buoy Sabotage
+Rakibin bir şamandırasını patlat, 2 komuta al	Blow up one of the opponent's buoys, get 2 command
+Acil Modül Tamiri	Emergency Module Repair
+Susturulan modüllerini aç, sonraki yükseltme 2 komuta ucuz	Reactivate your silenced modules, your next upgrade is 2 command cheaper
+Enkaz Fırlatma	Wreck Throw
+Önündeki batık enkazı kaldır, rakip bu tur 1 kare az gider	Remove the sunken wreck ahead of you, the opponent moves 1 square less this round
+Çift Dron Keşfi	Double Drone Recon
+Önündeki 8 kareyi ve en yakın iki cebi gör	See the 8 squares ahead of you and the two nearest coves
+İkmal Hattı	Supply Line
+2 komuta ve 1 mühimmat al. Takımda arkadaşına 3 komuta ve 2 mühimmat gider	Get 2 command and 1 ammo. In a team, your teammate gets 3 command and 2 ammo
+Geri Dönüş Akıntısı	Return Current
+Rakip 1 kare geri gider, sen 1 kare fazla gidersin	The opponent moves back 1 square, you move 1 square more
+Kalkan Şarjı	Shield Charge
+Hedef Kilitleme	Target Lock
+Bu tur bir füzen ya da bombardımanın kalkanı deler	One of your missiles or bombers pierces shields this round
+Yedek Radar	Backup Radar
+Karıştırma olsa da önündeki 5 kareyi ve en yakın cebi gör	See the 5 squares ahead of you and the nearest cove, even when jammed
+Fırtına Kalkanı	Storm Shield
+Bu tur iklim sana işlemez	The climate does not affect you this round
+Büyük Takviye	Great Reinforcement
+3 komuta ve 3 mühimmat al	Get 3 command and 3 ammo
+Amiral Sancağı	Admiral's Banner
+Modüllerin iki tur 1 seviye üstün sayılır	Your modules count as 1 level higher for two rounds
+Sancak Onarımı	Flagship Repair
+Otonom Sürü	Autonomous Swarm
+Bu tur İHA sürülerini batarya vuramaz	Batteries cannot shoot your drone swarms this round
+Yedek Batarya	Spare Battery Pack
+Bu tur yolladığın her İHA sürüsü sana 1 komuta geri verir	Every drone swarm you send this round gives you back 1 command
+Radar Körü	Radar Blackout
+Rakibin radarı ve taraması iki tur çalışmaz	The opponent's radar and scans do not work for two rounds
+Gölge Sızması	Shadow Infiltration
+Bu tur hayalet uçağın 2 fazla vurur	Your stealth plane hits for 2 more this round
+Çifte Batarya	Double Battery
+İki tur boyunca fazladan bir bataryan olur	You have an extra battery for two rounds
+Kale Kilidi	Castle Lock
+Bu tur yerinde dur, 5 kalkan al	Stay put this round, get 5 shield
+Sinyal Klonu	Signal Clone
+Rakibin bir kartının kopyasını al	Get a copy of one of the opponent's cards
+Veri Sızıntısı	Data Leak
+Rakip sonraki tura 2 komuta eksik başlar, komuta devredemez	The opponent starts next round with 2 less command and carries none over
+Taktik Başlık	Tactical Warhead
+Bu tur füzen karıştırıcıyı deler, vurursa rakibin bir modülünü iki tur susturur	Your missile gets past jammers this round, and if it hits it silences one of the opponent's modules for two rounds
+Cephe Doldurma	Front Reload
+4 mühimmat al	Get 4 ammo
+Sessiz Mayın Ağı	Silent Mine Net
+Rakibin önündeki iki kareye gizli mayın döşe	Lay hidden mines on the two squares ahead of the opponent
+Acil Dalış	Emergency Dive
+Bu tur bombardıman ve avcı sana hasar veremez	Bombers and fighter squadrons cannot damage you this round
+Yıldırım Koridoru	Lightning Corridor
+Bu tur sana gelen uçaklar 2 eksik vurur	Planes attacking you hit for 2 less this round
+Fırtına İtkisi	Storm Thrust
+Sen 2 kare fazla git, rakip 1 kare geri gitsin	Move 2 squares more, the opponent moves back 1 square
+Çelik Gövde	Steel Hull
+3 can al, bu tur en çok 4 hasar alırsın	Get 3 health, take 4 damage at most this round
+Ağır Baraj	Heavy Barrage
+Rakip 8 kare içindeyse 5 hasar vur	If the opponent is within 8 squares deal 5 damage
+Korsan Kancası	Pirate Hook
+Rakip 8 kare içindeyse bir savunmasını çal	If the opponent is within 8 squares steal one of their defences
+Ganimet Payı	Share of the Loot
+Rakip geçen tur bir cebe girdiyse 3 komuta ve 2 mühimmat al	If the opponent entered a cove last round, get 3 command and 2 ammo
+EMP Füzesi	EMP Missile
+Rakibe 3 hasar vur, modülleri bir tur 1. seviyeye düşer	Deal 3 damage to the opponent, their modules drop to level 1 for one round
+Çift Kalkan Jeneratörü	Double Shield Generator
+Plazma Anaforu	Plasma Vortex
+Rakibi 4 kare geri savur, 4 hasar vur, önündeki mayınları ve engelleri temizle	Hurl the opponent back 4 squares, deal 4 damage, clear the mines and obstacles ahead of you
+Yörünge Lazeri	Orbital Laser
+Savunma ve mesafe dinlemeden 7 hasar vur	Deal 7 damage regardless of defence and distance
+Otonom Savaş Dronu	Autonomous War Drone
+Üç tur boyunca her tur rakibe 2 hasar verir	Deals 2 damage to the opponent each round for three rounds
+Yoğun Fırtına	Raging Storm
+gemiler en çok 1 kare ilerler, bataryalar yarı yarıya ıskalar	ships move 1 square at most, batteries miss half the time
+merkeze yakın olan gemi 1 kare geri itilir	the ship closer to the centre is pushed back 1 square
+Yakıt Sandığı	Fuel Crate
+en az 2 kare ilerleyen 2 komuta alır	moving at least 2 squares forward gives 2 command
+karıştırıcı ve sahte yem çalışmaz	jammers and decoys do not work
+Açık Gök	Open Sky
+devriye avcıları iki uçak düşürebilir	patrol fighters can shoot down two planes
+Kuyruk Rüzgârı	Tailwind
+uçakların menzili 3 fazla	planes have 3 more range
+Kayıp Cephane	Lost Ammunition
+herkes 2 mühimmat bulur	everyone finds 2 ammo
+10 kareden uzak füzeler 2 eksik vurur	missiles from 10 squares or more hit for 2 less
+Acil Yardım Sinyali	Emergency Aid Signal
+canı az olan gemi 3 can alır	the ship with less health gets 3 health
+Kararsız Mayın Bölgesi	Unstable Mine Zone
+adanın batısına sahipsiz bir mayın düşer	a stray mine drops west of the island
+Yanan müttefik muhribi	Burning allied destroyer
+2 komuta verirsin, 3 deneyim ve güçlü bir kart alırsın	you pay 2 command, you get 3 experience and a strong card
+Enkazı yağmala	Loot the wreck
+3 mühimmat	3 ammo
+Terk edilmiş bilim gemisi	Abandoned science ship
+Verileri al	Take the data
+sonraki modül 2 komuta ucuz	your next module is 2 command cheaper
+Yakıtı çek	Drain the fuel
+Kaçakçı konvoyu	Smuggler convoy
+Rüşvet al	Take the bribe
+4 komuta, sonraki tur radarın kapalı	4 command, your radar is off next round
+2 hasar alabilirsin, prototip çıkabilir	you may take 2 damage, a prototype may turn up
+Fırtınada kaybolan filo	Fleet lost in the storm
+Işıkları yak	Turn on the lights
+iki kart, rakip planını görür	two cards, the opponent sees your plan
+Sessiz kal	Stay silent
+Çökmüş denizaltı	Crushed submarine
+Mürettebatı kurtar	Rescue the crew
+Torpidoları al	Take the torpedoes
+4 mühimmat	4 ammo
+Gizemli siyah kutu	Mysterious black box
+Şifreyi kır	Break the code
+1 komuta verirsin, rakibin elini görürsün	you pay 1 command, you see the opponent's hand
+Denize at	Throw it into the sea
+Korsan pazarlığı	Pirate bargain
+Öde	Pay
+3 komutaya 5 mühimmat	5 ammo for 3 command
+Arızalı hava balonu	Broken air balloon
+Tamir et	Repair it
+2 mühimmat verirsin, iki ücretsiz tarama alırsın	you pay 2 ammo, you get two free scans
+Düşür	Shoot it down
+Eski cephane adacığı	Old ammunition islet
+Dikkatli taşı	Carry it carefully
+2 mühimmat	2 ammo
+Hızlı yükle	Load quickly
+çoğunlukla 5 mühimmat, bazen 3 hasar	mostly 5 ammo, sometimes 3 damage
+Kutup ışıkları	Polar lights
+Enerji topla	Collect energy
+Kalkan yükle	Charge the shield
+Mayın Tuzağı	Mine Trap
+Bir rakibi mayınına bastır	Make an opponent hit your mine
+Cep Kaşifi	Cove Explorer
+İki yan cebe gir	Enter two side coves
+ücretsiz bir modül	a free module
+Ada Hakimi	Master of the Island
+Adayı iki tur tut	Hold the island for two rounds
+5 can, 3 mühimmat	5 health, 3 ammo
+Göklerin Efendisi	Lord of the Skies
+Üç saldırı birimi düşür	Shoot down three attack units
+Sessiz Sızma	Silent Infiltration
+Bataryası olan gemiyi hayalet uçakla vur	Hit a ship that has a battery with a stealth plane
+3 komuta, 2 mühimmat	3 command, 2 ammo
+Blöf Ustası	Master of Bluff
+Sahte yemle bir saldırıyı boşa harcat	Waste an attack with a decoy
+Tam Donanım	Full Armament
+İki modülünü 2. seviyeye çıkar	Bring two modules to level 2
+Konvoy Avcısı	Convoy Hunter
+Konvoyu ya da zeplini ele geçir	Capture the convoy or the airship
+Yakın Çarpışma	Close Combat
+4 kareden yakındaki rakibe iki kez isabet ettir	Hit an opponent within 4 squares twice
+Şamandıra Ağı	Buoy Network
+Aynı anda iki şamandıran olsun	Have two buoys at the same time
+{0} attın.	-
+{0} kare ileri	{0} squares forward
+{0} kare geri	{0} squares back
+{0} deneyim	{0} experience
+şamandıra	buoy
+, cepte	, in a cove
+cepte	in a cove
+şamandıran	your buoy
+buradan 2 kare yerine 1 kare gidilir	you go 1 square instead of 2 from here
+{0} fazla	{0} more
+{0} eksik	{0} less
+rakibe 4 hasar	4 damage to the opponent
+Yardım çağrısı: {0}	Distress call: {0}
+tahkimli	fortified
+Hava adası, {0} can, {1} kare	Air island, {0} health, {1} squares

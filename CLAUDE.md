@@ -24,7 +24,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 
 ## Yapı
 - src/cekirdek/masa.js: oyun modülü sözleşmesi (dosya başında), olaylar (b.yap → "Defne attı" / "attın"), hamle denetimi, kişiye özel görünüm.
-- src/oyunlar/*.js: 30 oyun; her biri kur, hamleler, dogrula?, serbest?, oyna, bot(0 kolay 1 orta 2 zor), gorunum. index.js listeler.
+- src/oyunlar/*.js: 31 oyun; her biri kur, hamleler, dogrula?, serbest?, oyna, bot(0 kolay 1 orta 2 zor), gorunum. index.js listeler.
   gorunum → {durum, oyuncular[], bolgeler[], eylemler[], bilgi, duzen}. Bölge türleri src/arayuz/bolgeler.js'te:
   sira (coklu, grup, istaka, masa, el, kolon, buyuk, tekOge), siralar (satirlar), tahta dogrudan (tek adımlık hamle listesi), mangala (benim, rakip, hz), liste, tahta (gidis: kaynak → hedef), tavla, dort, zincir, perler, tombala, yol, kizma, emlak, kelime, harfler, soru.
 - src/cekirdek/sunucu.js: SunucuCekirdegi (hesap, lobi, masa, sohbet, arkadaş, engel, şikâyet, davet, seviye). Telefonda src/sunucu/yerel.js
@@ -185,6 +185,12 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   yani key değiştirmek VoiceOver için yeni öğe demek DEĞİL. bilesen.js `Yuva`: her ad kendi görünümünde kalır, geçersiz olan gizlenir. Oyun ekranının bütün düğmeleri Yuva içindedir; adı değişebilen yeni düğme de öyle yapılır. Kartlarda hâlâ key yolu var, Murat kartta eski ad duyarsa aynı neden.
   Sınama: aynı DOM düğümünün aria-label'ı düğmelerde değişmiyor (21 oyun). iPhone'da doğrulanmadı.
 
+- 21.0 (27 Aralık, Murat kendi tasarımını yazısız gönderdi: yilan_bogazi_tasarim.zip; önceki dördü gibi oyuna eklendi): Yılan Boğazı (src/oyunlar/bogaz.js, bogazveri.js; şartname belgeler/YILAN-BOGAZI.md, -HARITA, -KARTLAR, -METINLER). 2 ya da 4 kişi.
+  Benim yorumlarım bogaz.js'in başında yazılı. Plan gizlidir (`d.gizli`, yalnız b.ozel); ağ oyununda sırayla kurulur, rakibin ne yaptığı söylenmez. Bot bütün turunu tek hamlede yollar ({k:'plan'}), kopya masada gizli bilgiyi silip (`gizle`) dener.
+  Yapılmayanlar: kart yasaklama ayarı, başlangıç komuta ve mühimmatının ayrı ayrı seçilmesi, iki parmakla kaydırma kısayolları (yerine durum satırının rotorunda dört okuma). `surum: 21`. Denge (botlarla): Korsan, Hayalet, Zırhlı, Füze biraz güçlü; Siber, Amiral, İHA biraz zayıf.
+  Dosya sayısı 941 oldu (sınır 1000): sıradaki oyunun olay sesleri de pakete konmalı.
+  Yeni: `b.ara(ad, oy)` (ara beklemesinde kimin oyu gerektiği), çizim `tur: 'bogaz'`. Sesler bogaz.txt (yb, yu, yg, yq, yo, ys, yk), kart sesleri bogaz paketinde, ortam iklime göre değişir (oyun:sis, firtina, sakin). testler/bogaz.test.js.
+
 ## Ses kuralı
 - Murat (27 Aralık): "bu kuralı mevcut tüm oyunlara uygulayıp yeniden efektler üretmelisin ve bundan sonra da". Bütün oyunlarda ses tarifi kartın, taşın, hamlenin oyunda yaptığı işe göre yazılır (belgeler/SES-TEMALARI.md "Ses tarifi yazma kuralı"). Yeni oyunda sorulmadan uygulanır.
 
@@ -200,7 +206,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - Murat (26 Aralık): "Dakika yemeyen güncellemeleri bana tekrardan sormadan yayınlayabilirsin… düzelttikten sonra tekrar sormana gerek yok". İstediği düzeltme bitip sınanınca main'e sormadan gönderilir (bu depo herkese açık, dakika gitmez).
   Kapsam yalnız uygulama güncellemesi: sunucu yenilemesi (gizli Deneme deposu, yaklaşık 2 dakika) ve APK derlemesi için yine sorulur.
 - Murat (27 Aralık): "Dakika harcayan güncellemeleri biriktirip toptan göndeririz". Sunucu işi bitince hemen yenileme teklif etme; burada biriktir, o isteyince ya da birkaç iş olunca tek seferde sor.
-  SUNUCUDA BEKLEYEN: 20.5 (masadan ayrılanın yerine bot oturması, dönenin izleyici olması). 27 Aralık 17.03'te 20.0'a kadar hepsi yüklendi.
+  SUNUCUDA BEKLEYEN: 20.5 (masadan ayrılanın yerine bot oturması, dönenin izleyici olması). 21.0 (Yılan Boğazı; sunucu uygulamadan ÖNCE yüklenmeli). 27 Aralık 17.03'te 20.0'a kadar hepsi yüklendi.
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,
   EXPO_GO_BAGLANTISI satırı. Anahtar yoksa atlar; o zaman Expo iş akışı yayin.yml (mcp workflow_run).
 - runtimeVersion = sürüm 1.0.0. Aethelis APK'sı main kanalı 0.1.0'da; ona güncelleme gitmez.

@@ -44,6 +44,11 @@ const MEKAN = {
   kaleyaz: { ortam: 'ortkaleyaz', sira: 'dxsira', kazandin: 'dxkazan', bitis: 'dxkazan', kaybettin: 'dxuzul' },
   kaleguz: { ortam: 'ortkaleguz', sira: 'dxsira', kazandin: 'dxkazan', bitis: 'dxkazan', kaybettin: 'dxuzul' },
   kalekis: { ortam: 'ortkalekis', sira: 'dxsira', kazandin: 'dxkazan', bitis: 'dxkazan', kaybettin: 'dxuzul' },
+  // Yılan Boğazı: ortam sesi iklime göre değişir
+  bogaz: { ortam: 'ortbogaz', sira: 'ybsira', kazandin: 'ybkazan', bitis: 'ybkazan', kaybettin: 'ybuzul' },
+  bogazsis: { ortam: 'ortbogazsis', sira: 'ybsira', kazandin: 'ybkazan', bitis: 'ybkazan', kaybettin: 'ybuzul' },
+  bogazfir: { ortam: 'ortbogazfir', sira: 'ybsira', kazandin: 'ybkazan', bitis: 'ybkazan', kaybettin: 'ybuzul' },
+  bogazsak: { ortam: 'ortbogazsak', sira: 'ybsira', kazandin: 'ybkazan', bitis: 'ybkazan', kaybettin: 'ybuzul' },
   bahce: { ortam: 'ortbahce', sira: 'sira', kazandin: 'nazikalkis', bitis: 'nazikalkis', kaybettin: 'kahveoo' },
 };
 // Tahtanın sesleri: takas ve ipotek imzası her tahtada aynıdır, gerisi tahtaya özgüdür
@@ -113,6 +118,8 @@ const OYUN = {
   pisti: ['kahve', {}], batak: ['kahve', {}], okey: ['kahve', {}], tavla: ['kahve', {}], scopa: ['italya', {}], doksandokuz: ['casino', {}], blof: ['casino', {}], papaz: ['ev', {}], renk: ['ev', {}], binkm: ['yol', {}], barut: ['kedi', {}], kizma: ['soba', {}], tombala: ['soba', {}], mangala: ['bozkir', {}], domino: ['ada', {}], yalanci: ['gemi', {}], acgozlu: ['taverna', {}], satranc: ['kulup', {}], dama: ['park', {}], dorttas: ['okul', {}], amiral: ['deniz', {}], bilgi: ['studyo', {}], kelime: ['sinif', {}], hafiza: ['bahce', {}], tkm: ['okul', {}], emlak: ['gar', {}],
   sonviraj: svSes('sehir'), 'sonviraj:otoyol': svSes('otoyol'), 'sonviraj:buz': svSes('buzdag'), 'sonviraj:orman': svSes('camurorman'), 'sonviraj:col': svSes('colyol'),
   kaos: ['arena', { kart: 'kxcek', cek: 'kxcek', dagit: 'kxdiz', pas: 'kxpas', yumrukvur: 'kxvur', kalkanvur: 'kxkalkan', zirhgiy: 'kxzirh', sifacan: 'kxsifa', zehirkayna: 'kxzehir', alevparla: 'kxyanma', kesik: 'kxkanama', siyril: 'kxsiyril', kemikdagil: 'kxbirimgit', kurtulu: 'kxbirimgel', kapankapan: 'kxyasak', kapankur: 'kxtuzak', govdedus: 'kxyorgun', buyuruzgar: 'kxtas' }, null, null, KD_EK, kdSes, true], olayufku: ['uzay', {}], 'olayufku:ic': ['cekirdek', {}],
+  // Olayların ve kartların sesi oyundan adıyla gelir (yb01…yb65 kartlar, yu ulti, yg komutan, yq cep, yo olay, ys S.O.S., yk iklim, yb+söz)
+  bogaz: ['bogaz', {}], 'bogaz:sis': ['bogazsis', {}], 'bogaz:firtina': ['bogazfir', {}], 'bogaz:sakin': ['bogazsak', {}],
   demirtaht: ['kale', {}, null, null, null, dtSes], 'demirtaht:yaz': ['kaleyaz', {}, null, null, null, dtSes], 'demirtaht:guz': ['kaleguz', {}, null, null, null, dtSes], 'demirtaht:kis': ['kalekis', {}, null, null, null, dtSes],
   // Emlak Turu'nun öteki tahtaları: anahtar oyun:tahta
   'emlak:italya': emlakSes('italyan', { pul: 'scooter', tas: 'damga', para: 'madenipara', cek: 'zarf', ihale: 'tokmak', dus: 'mermer', saldiri: 'yikim', yol: 'gisebar', ceza: 'grev', topla: 'bisikletsur', pisti: 'italyahey', batti: 'kepenk', karistir: 'cesmepara' }),

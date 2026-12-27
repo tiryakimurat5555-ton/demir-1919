@@ -74,3 +74,8 @@ test('Demir Taht: 64 kartın, 12 hükümdarın, konseyin, hikâyelerin ve kaderi
   const k = readFileSync(new URL('../src/oyunlar/demirtaht.js', import.meta.url), 'utf8'); expect([...new Set([...k.matchAll(/'(dx[a-z]+)'/g)].map((x) => x[1]))].filter((x) => !var_.has(x))).toEqual([]);
   expect(sesBul('dxcek', 'demirtaht', 'Ada sana Mancınık Atışı oynadı.')).toBe('da12'); expect(sesBul('dxcek', 'demirtaht', 'Kızıl Yıkım oynadın.')).toBe('da45');
 });
+test('Yılan Boğazı: 61 kartın, komutanların, ultilerin, ceplerin, olayların ve çağrıların ayrı sesi var', () => {
+  const n = (a, x, b = 0) => Array.from({ length: x }, (_, i) => `${a}${String(i + b).padStart(2, '0')}`), k = readFileSync(new URL('../src/oyunlar/bogaz.js', import.meta.url), 'utf8');
+  const l = [...n('yb', 36, 1), ...n('yb', 20, 41), ...n('yb', 5, 61), ...n('yu', 10), ...n('yg', 10), ...n('yq', 6), ...n('yo', 10), ...n('ys', 10), ...n('yk', 4), ...['fuze', 'hayalet', 'bomba', 'avci', 'iha'].flatMap((a) => [`ybkur${a}`, `ybat${a}`, `ybvur${a}`]), ...['devriye', 'sam', 'jammer', 'yem'].map((a) => `ybkur${a}`), ...[...k.matchAll(/'(yb[a-z]+)'/g)].map((x) => x[1]).filter((x) => !['ybkur', 'ybvur'].includes(x))];
+  expect(l.filter((x) => !var_.has(x))).toEqual([]); expect(sesBul('ybmayin', 'bogaz:sis', 'Ada 5. karede mayına bastı.')).toBe('ybmayin'); expect(sesBul('sira', 'bogaz')).toBe('ybsira');
+});

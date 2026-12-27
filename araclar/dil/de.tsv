@@ -6505,3 +6505,632 @@ Depodan çek	Aus dem Vorrat ziehen
 Blöf de	Bluff sagen
 Seçilenleri at	Auswahl legen
 {0} masadan ayrıldı, yerine Bot {1} oturdu.	{0} hat den Tisch verlassen, Bot {1} hat übernommen.
+Silahlar	Waffen
+Operasyonu başlat	Operation starten
+mühimmat	Munition
+{0}. seviyeye çıktı	hat Stufe {0} erreicht
+Ultin hazır: {0}.	Deine Ulti ist bereit: {0}.
+bütün modülleri tam olduğu için onarım aldı	hat eine Reparatur bekommen, weil alle Module voll sind
+kalan kalkan {0}	noch {0} Schild
+kalan can {0}	noch {0} Leben
+{0} ile {1} oyuncusuna {2} hasar verdi, {3}	hat {1:d} mit {0} {2} Schaden zugefügt, {3}
+{0} ile {1} oyuncusuna hasar veremedi, {2}	hat {1:d} mit {0} keinen Schaden zugefügt, {2}
+{0} hasar aldı, {1}	hat {0} Schaden genommen, {1}
+hasar almadı, {0}	hat keinen Schaden genommen, {0}
+radarı kör olduğu için bir şey göremedi	hat nichts gesehen, weil das Radar blind ist
+{0}. karede {1}	{1} auf Feld {0}
+{0}. karede mayın	eine Mine auf Feld {0}
+{0}. karedeki cepte {1}	{1} in der Bucht bei Feld {0}
+Tarama: {0}.	Suche: {0}.
+Tarama: yolda bir şey yok, cepler karıştırıcı yüzünden görünmedi.	Suche: nichts auf der Strecke, die Buchten waren wegen des Störsenders nicht zu sehen.
+Tarama: yeni bir şey yok.	Suche: nichts Neues.
+şimdilik bir şey yok	vorerst nichts
+bir şey yok	nichts
+{0}. karedeki cebi boş buldu	hat die Bucht bei Feld {0} leer vorgefunden
+{0}. karedeki cepte {1} buldu	hat in der Bucht bei Feld {0} etwas gefunden: {1}
+mayın pususuna düştü	ist in den Minenhinterhalt geraten
+Cepler: {0}.	Buchten: {0}.
+Cepler: hepsi açıldı.	Buchten: alle sind geöffnet.
+{0} oynadın.	Du hast {0} gespielt.
+{0} mayın temizledin.	Du hast {0} Minen geräumt.
+Önünde mayın yoktu.	Vor dir lagen keine Minen.
+{0}. karedeki cebin ödülünü uzaktan aldı	hat die Belohnung der Bucht bei Feld {0} aus der Ferne geholt
+{0} oyuncusunun şamandırasını patlattı	hat [0:die Boje von {0:d}|deine Boje] gesprengt
+{0} oyuncusuna 3 komuta ve 2 mühimmat yolladın.	Du hast {0} 3 Kommando und 2 Munition geschickt.
+ultisini kullandı: {0}	hat die Ulti eingesetzt: {0}
+Ultini kullandın: {0}.	Du hast deine Ulti eingesetzt: {0}.
+Görevin: {0}. {1}.	Deine Mission: {0}. {1}.
+Seçtin: {0}.	Du hast gewählt: {0}.
+bir yardım çağrısına yanıt verdi	hat auf einen Notruf geantwortet
+Çatışmada 2 hasar aldın.	Du hast im Gefecht 2 Schaden genommen.
+Cephane patladı, 3 hasar aldın.	Die Munition ist explodiert, du hast 3 Schaden genommen.
+modülünü yükseltti: {0}, {1}. seviye	hat ein Modul verbessert: {0}, Stufe {1}
+bir modülünü yükseltti	hat ein Modul verbessert
+Hareket: {0}.	Bewegung: {0}.
+{0} hazır, hedef {1}.	{0} bereit, Ziel {1}.
+{0} kuruldu.	Aufgestellt: {0}.
+{0} geri alındı.	Zurückgenommen: {0}.
+{0}. kareye gizli mayın bıraktın.	Du hast auf Feld {0} eine verborgene Mine gelegt.
+{0}. kareye çelik bariyer bıraktın.	Du hast auf Feld {0} eine Stahlsperre gelegt.
+{0}. kareye şamandıra kurdun.	Du hast auf Feld {0} eine Boje gesetzt.
+{0}. kareye ikmal şamandırası kurdu	hat auf Feld {0} eine Versorgungsboje gesetzt
+Önündeki enkazı temizledin.	Du hast das Wrack vor dir geräumt.
+Hazır bir bataryan oldu.	Du hast jetzt eine Batterie in Bereitschaft.
+Adayı onardın, canı {0}.	Du hast die Insel repariert, sie hat {0} Leben.
+Adaya batarya kurdun.	Du hast auf der Insel eine Batterie aufgestellt.
+Adayı tahkim ettin, garnizonu 4 hasar verir.	Du hast die Insel befestigt, ihre Garnison macht 4 Schaden.
+adanın savunmasını güçlendirdi	hat die Verteidigung der Insel verstärkt
+İklimi değiştirdin: {0}.	Du hast das Wetter geändert: {0}.
+iklimi değiştirdi: {0}	hat das Wetter geändert: {0}
+Rakibin planını dinleyeceksin.	Du wirst den Plan des Gegners abhören.
+yerinde dur	stehen bleiben
+cebe gir	in die Bucht fahren
+hızlı dönüş, 3 kare ileri	Schnellfahrt, 3 Felder vor
+hızlı dönüş, 3 kare geri	Schnellfahrt, 3 Felder zurück
+{0} oyuncusunun {1}. karedeki şamandırasını ezdi	hat [0:die Boje von {0:d}|deine Boje] auf Feld {1} überfahren
+Merkez Hava Adası'nı ele geçirdi	hat die Zentrale Luftinsel erobert
+ada garnizonundan ateş yedi	ist von der Inselgarnison beschossen worden
+Borda çarpışması: {0} ile {1}.	Bordkollision: {0} und {1}.
+gövdesiyle çarptı	hat mit dem Rumpf gerammt
+{0}. karede batık enkaza takıldı	ist am Wrack auf Feld {0} hängen geblieben
+{0}. karede çelik bariyeri kırdı	hat die Stahlsperre auf Feld {0} durchbrochen
+{0}. karede {1} oyuncusundan kalan mayına bastı	ist auf Feld {0} auf [1:eine Mine von {1:d}|deine Mine] gelaufen
+{0}. karede mayına bastı	ist auf Feld {0} auf eine Mine gelaufen
+{0}. karedeki cebe girdi	ist in die Bucht bei Feld {0} gefahren
+{0}. karede kaldı	ist auf Feld {0} geblieben
+siste yavaşladı	ist im Nebel langsamer geworden
+Gemiler burun buruna durdu.	Die Schiffe stehen Bug an Bug.
+cepte olduğu için itilmedi	ist wegen der Bucht nicht zurückgeschoben worden
+{0} yüzünden geri itildi, {1}. karede	ist zurückgeschoben worden durch {0}, jetzt auf Feld {1}
+{0} yollayamadı, hedef artık yok	hat {0} nicht losgeschickt, das Ziel ist weg
+{0} yollayamadı, hedef {1} kare uzakta	hat {0} nicht losgeschickt, das Ziel ist {1} Felder entfernt
+{0} yolladı, hedef {1}	hat {0} losgeschickt, Ziel {1}
+{0} yolladı, hedef ada	hat {0} losgeschickt, Ziel die Insel
+{0} yolladı, hedef {1}. kare	hat {0} losgeschickt, Ziel Feld {1}
+adadaki bataryayla {0} oyuncusundan gelen saldırıyı durdurdu: {1}	hat mit der Inselbatterie den Angriff von {0:d} abgewehrt: {1}
+{0} ile adaya {1} hasar verdi, adada kalan can {2}	hat der Insel mit {0} {1} Schaden zugefügt, die Insel hat noch {2} Leben
+ikmal konvoyuna	Versorgungskonvoi
+zırhlı zepline	Panzerzeppelin
+{0} ile {1} {2} hasar verdi, kalan can {3}	hat mit {0} {2} Schaden gemacht, Ziel {1}, noch {3} Leben
+{0} ile {1} son darbeyi vurdu	hat mit {0} den letzten Treffer gelandet, Ziel {1}
+{0} ile {1} oyuncusunun {2}. karedeki şamandırasını batırdı	hat mit {0} [1:die Boje von {1:d}|deine Boje] auf Feld {2} versenkt
+{0} ile {1}. karedeki şamandıraya {2} hasar verdi, kalan can {3}	hat der Boje auf Feld {1} mit {0} {2} Schaden zugefügt, noch {3} Leben
+{0} {1} oyuncusundan gelen saldırıyı durdurdu: {2}	hat den Angriff von {1:d} abgewehrt, {0}: {2}
+şarapnel	Schrapnell
+ikinci dalgayı kaldırdı	hat die zweite Welle gestartet
+demir kubbeyle	Eisenkuppel
+karıştırıcıyla	Störsender
+sahte yemle	Täuschkörper
+devriye avcısıyla	Patrouillenjäger
+hava bataryasıyla	Flugabwehrbatterie
+vurulan {0}	angeschossen: {0}
+bir modülü sustu: {0}	hat ein stummes Modul: {0}
+Bir modülün sustu: {0}	Eines deiner Module ist verstummt: {0}
+Planlar kilitlendi, operasyon başladı.	Die Pläne stehen fest, die Operation hat begonnen.
+{0} sulara gizli bir şey bıraktı.	{0} hat etwas Verborgenes ins Wasser gelegt.
+ters akıntı	die Gegenströmung
+{0} oyuncusundan bir savunma çaldı: {1}	hat {0:d} eine Verteidigung gestohlen: {1}
+{0} oyuncusunda çalacak savunma bulamadı	hat bei {0:d} keine Verteidigung zum Stehlen gefunden
+demir kubbeyle {0} oyuncusundan gelen saldırıyı durdurdu: {1}	hat mit der Eisenkuppel den Angriff von {0:d} abgewehrt: {1}
+{0} ile vuramadı, hedef {1} kare uzakta	hat mit {0} nicht getroffen, das Ziel ist {1} Felder entfernt
+{0} oyuncusundan 3 komuta ve {1} mühimmat çaldı	hat {0:d} 3 Kommando und {1} Munition gestohlen
+{0} kartını çaldırdın.	Deine Karte {0} wurde gestohlen.
+otonom dron	autonome Drohne
+ada bataryaları	Inselbatterien
+fırtına geçidinde savruldu, {0}. karede	ist in der Sturmpassage abgetrieben worden, jetzt auf Feld {0}
+görevini tamamladı: {0}	hat eine Mission erfüllt: {0}
+tam donanım füzesi	Vollausrüstungsrakete
+Yeni görevin: {0}. {1}.	Deine neue Mission: {0}. {1}.
+gemisini yitirdi	hat das Schiff verloren
+Gemini yitirdin	Du hast dein Schiff verloren
+{0}. tur bitti, gemilerin durumuna bakılıyor.	Runde {0} ist vorbei, der Zustand der Schiffe entscheidet.
+İklim: {0}, {1}.	Wetter: {0}, {1}.
+{0}. karedeki cepte {1} belirdi, {2} can.	In der Bucht bei Feld {0} ist etwas aufgetaucht: {1}, {2} Leben.
+Yol olayı: {0}, {1}.	Ereignis auf der Strecke: {0}, {1}.
+Kartların bu tur kilitli.	Deine Karten sind diese Runde gesperrt.
+Radarın bu tur çalışmıyor.	Dein Radar arbeitet diese Runde nicht.
+{0}: hareketi gizli, savunması hava savunma bataryası	{0}: Bewegung verborgen, Verteidigung Flugabwehrbatterie
+{0}: hareketi gizli, savunması {1}	{0}: Bewegung verborgen, Verteidigung {1}
+{0}: hareketi gizli, savunması yok	{0}: Bewegung verborgen, keine Verteidigung
+{0}: {1}, savunması hava savunma bataryası	{0}: {1}, Verteidigung Flugabwehrbatterie
+{0}: {1}, savunması {2}	{0}: {1}, Verteidigung {2}
+{0}: {1}, savunması yok	{0}: {1}, keine Verteidigung
+komutanını seçti: {0}	hat einen Kommandanten gewählt: {0}
+Komutanın: {0}	Dein Kommandant: {0}
+Yılan Boğazı	Schlangenenge
+Uçak geminle dar boğazda rakibe doğru ilerle. Planını gizlice kur, operasyonda saldırılar ve savunmalar birlikte çözülsün.	Fahre mit deinem Flugzeugträger durch eine enge Meerenge auf den Gegner zu. Plane heimlich, dann werden Angriffe und Verteidigungen in der Operation zusammen ausgewertet.
+Gemiler 35 karelik yolun iki ucundan birbirine doğru yürür. Rakibin gemisini batıran kazanır. Tur sınırı dolarsa canı çok olan, eşitse adayı tutan kazanır.	Die Schiffe fahren von den beiden Enden einer Strecke mit 35 Feldern aufeinander zu. Wer das gegnerische Schiff versenkt, gewinnt. Ist das Rundenlimit erreicht, gewinnt das Schiff mit mehr Leben, bei Gleichstand wer die Insel hält.
+Tur iki evredir. Önce herkes planını gizlice kurar: hareket, en çok iki saldırı, en çok iki savunma, kartlar ve yükseltmeler. Herkes kilitleyince operasyon başlar: önce gemiler ilerler, sonra saldırılar uçar.	Eine Runde hat zwei Phasen. Zuerst plant jeder heimlich: Bewegung, höchstens zwei Angriffe, höchstens zwei Verteidigungen, Karten und Verbesserungen. Haben alle bestätigt, beginnt die Operation: Erst fahren die Schiffe, dann fliegen die Angriffe.
+Komuta puanı her işin bedelidir. Her tur yenilenir ve her tur 1 artar, en çok 10 olur. Kalanın 2 puanı sonraki tura geçer. Mühimmat her tur 3 artar, en çok 12 olur.	Alles kostet Kommandopunkte. Sie werden jede Runde aufgefüllt und wachsen jede Runde um 1, höchstens auf 10. Bis zu 2 übrige Punkte gehen in die nächste Runde. Munition wächst jede Runde um 3, höchstens auf 12.
+Bir kare ilerlemek ücretsizdir. İki kare ileri ya da bir kare geri gitmek 1 komutadır. Bir şey seçmezsen 1 kare ilerlersin.	Ein Feld vorzufahren ist kostenlos. Zwei Felder vor oder ein Feld zurück kosten 1 Kommando. Wählst du nichts, fährst du 1 Feld vor.
+{0}: {1} komuta, {2} mühimmat, menzili {3}, hasarı {4}. {5}.	{0}: {1} Kommando, {2} Munition, Reichweite {3}, Schaden {4}. {5}.
+{0}: {1} komuta, {2} mühimmat. {3}.	{0}: {1} Kommando, {2} Munition. {3}.
+Savunma yalnız kurulduğu turun operasyonunda durur. 6 kare ve daha yakından her saldırı 1 fazla vurur. Menzil dışında kalan saldırı kalkmaz, bedeli geri gelir.	Eine Verteidigung steht nur in der Operation der Runde, in der sie aufgestellt wurde. Aus 6 Feldern oder näher trifft jeder Angriff um 1 stärker. Ein Angriff außer Reichweite startet nicht, seine Kosten kommen zurück.
+Ortadaki Merkez Hava Adası'na ilk varan onu ele geçirir: her tur 2 komuta, 1 mühimmat alır ve rakibe 1 hasar verir. Adayı saldırıyla canını bitirerek alırsın, yeni sahibinde 8 canla başlar. Sahibi adayı onarabilir, batarya kurabilir, tahkim edebilir.	Wer die Zentrale Luftinsel in der Mitte zuerst erreicht, erobert sie: jede Runde 2 Kommando und 1 Munition und 1 Schaden für den Gegner. Du nimmst die Insel, indem du ihr Leben mit Angriffen auf null bringst, beim neuen Besitzer beginnt sie mit 8 Leben. Der Besitzer kann sie reparieren, eine Batterie aufstellen und sie befestigen.
+Altı yan cebin içi her oyunda karışıktır. Cep karesindeyken ücretsiz girersin, içindekini ilk giren alır. {0}.	Der Inhalt der sechs Seitenbuchten ist in jedem Spiel neu gemischt. Von einem Buchtfeld fährst du kostenlos hinein, wer zuerst hineinfährt, bekommt den Inhalt. {0}.
+Konvoy 5., zeplin 9. turda bir cepte belirir. Cebe girerek ya da uzaktan vurarak alınır.	Der Konvoi erscheint in Runde 5 in einer Bucht, der Zeppelin in Runde 9. Du bekommst sie, indem du in die Bucht fährst oder sie aus der Ferne abschießt.
+Mayın, bariyer ve şamandıra 2 komutadır, dronunun uçtuğu yere bırakılır. Mayına basan 2 hasar alır, geri itilir. Bariyer durdurur ve 2 hasar verir. Batık enkaz 1 komutaya temizlenmeden geçilmez, sis o tur durdurur. Şamandıra her tur 1 komuta ya da mühimmat getirir.	Minen, Sperren und Bojen kosten 2 Kommando und werden dort abgelegt, wohin deine Drohne fliegt. Wer auf eine Mine läuft, nimmt 2 Schaden und wird zurückgeschoben. Eine Sperre hält an und macht 2 Schaden. An einem Wrack kommt man erst vorbei, wenn es für 1 Kommando geräumt ist, Nebel hält dich in dieser Runde an. Eine Boje bringt jede Runde 1 Kommando oder Munition.
+{0}: 2. seviye {1} komuta, {2}. 3. seviye {3} komuta, {4}.	{0}: Stufe 2 kostet {1} Kommando, {2}. Stufe 3 kostet {3} Kommando, {4}.
+İki gemi aynı kareye gelirse borda çarpışması olur: ikisi de 2 hasar alır ve geri seker.	Kommen zwei Schiffe auf dasselbe Feld, gibt es eine Bordkollision: Beide nehmen 2 Schaden und prallen zurück.
+Her tur, isabet eden saldırı ve düşürdüğün birim deneyim verir. Seviye 5 deneyimdir. 3. seviyede ikinci imza kartın, 5. seviyede bir prototip, 6. seviyede ultin gelir. Ulti maçta bir kez kullanılır.	Jede Runde, jeder Treffer und jede abgeschossene Einheit gibt Erfahrung. Eine Stufe braucht 5 Erfahrung. Auf Stufe 3 kommt deine zweite Signaturkarte, auf Stufe 5 ein Prototyp, auf Stufe 6 deine Ulti. Die Ulti kannst du einmal pro Partie einsetzen.
+Herkesin bir gizli görevi vardır, bitince yenisi gelir. Yolda S.O.S. çağrıları ve yol olayları çıkabilir. Elinde en çok 5 kart durur.	Jeder hat eine geheime Mission, danach kommt eine neue. Unterwegs kann es Notrufe und Ereignisse geben. Du kannst höchstens 5 Karten halten.
+Komutan: {0}	Kommandant: {0}
+{0}, {1} can, {2} komuta, {3} mühimmat. {4}. {5}. Ulti, {6}: {7}.	{0}, {1} Leben, {2} Kommando, {3} Munition. {4}. {5}. Ulti, {6}: {7}.
+İklim	Wetter
+Üç turda bir değişir. {0}.	Es wechselt alle drei Runden. {0}.
+Dört kişiyle. Birer atlayarak oturanlar takımdır ve aynı uçtan başlar. Arkadaşının mayını ve bariyeri sana işlemez. Gemisi batanın mühimmatı arkadaşına kalır.	Zu viert. Wer sich gegenübersitzt, ist ein Team und startet am selben Ende. Minen und Sperren deines Partners schaden dir nicht. Sinkt ein Schiff, geht seine Munition an den Partner.
+Uzun boğaz	Lange Meerenge
+41 kare. Adanın iki yanında üçer açık deniz karesi fazladır.	41 Felder. Auf jeder Seite der Insel gibt es drei Felder offene See mehr.
+Sınırsız	Unbegrenzt
+Gemi canı	Schiffsleben
+Komutana göre	Je nach Kommandant
+Başlangıç kaynağı	Startvorräte
+Ada canı	Inselleben
+Komutan seçimi	Wahl der Kommandanten
+Herkes birini yasaklar	Jeder sperrt einen
+Herkese aynı komutan	Derselbe Kommandant für alle
+Ceplerin içi	Inhalt der Buchten
+Gizli	Verborgen
+Baştan görünür	Von Anfang an sichtbar
+Konvoy ve zeplin	Konvoi und Zeppelin
+Prototip silahlar	Prototypwaffen
+S.O.S. çağrıları	Notrufe
+Borda çarpışması	Bordkollision
+bir komutanı yasakladı: {0}	hat einen Kommandanten gesperrt: {0}
+Planın kilitlendi, rakip bekleniyor.	Dein Plan steht fest, warte auf den Gegner.
+{0} komuta	{0} Kommando
+ücretsiz	kostenlos
+{0} mühimmat	{0} Munition
+{0}, {1} kare	{0}, {1} Felder
+Ada, {0} can, {1} kare	Insel, {0} Leben, {1} Felder
+{0}, {1}. karedeki şamandıra, {2} kare	{0}, Boje auf Feld {1}, {2} Felder
+{0}, {1} can, {2} kare	{0}, {1} Leben, {2} Felder
+İki mayın, {0}, {1}	Zwei Minen, {0}, {1}
+Bariyer, {0}, {1}	Sperre, {0}, {1}
+{0}, senin	{0}, von dir
+gizli mayının	deine verborgene Mine
+mayın	Mine
+şamandıran, {0} can	deine Boje, {0} Leben
+{0}, şamandıra, {1} can	{0}, Boje, {1} Leben
+bataryalı	mit Batterie
+cebi açıldı, boş	Bucht geöffnet, leer
+cepte {0}, {1} can	in der Bucht {0}, {1} Leben
+cepte {0}	in der Bucht {0}
+cebin içi bilinmiyor	Inhalt der Bucht unbekannt
+Gemin battı, oyunu izliyorsun	Dein Schiff ist gesunken, du siehst dem Spiel zu
+{0}. kare, cepte, {1}.	Feld {0}, in einer Bucht, {1}.
+{0}. kare, cepte, {1}. {2} {3} kare uzakta	Feld {0}, in einer Bucht, {1}. {2} ist {3} Felder entfernt
+{0}. kare, {1}.	Feld {0}, {1}.
+{0}. kare, {1}. {2} {3} kare uzakta	Feld {0}, {1}. {2} ist {3} Felder entfernt
+Yasaklayacağın komutanı seç	Wähle einen Kommandanten zum Sperren
+{0} bir komutan yasaklıyor	{0} sperrt einen Kommandanten
+Komutanını seç	Wähle deinen Kommandanten
+{0} komutanını seçiyor	{0} wählt einen Kommandanten
+Ücretsiz yükselteceğin modülü seç	Wähle das Modul, das du kostenlos verbesserst
+{0}. Senin hareketin: {1}	{0}. Deine Bewegung: {1}
+Planın kilitli: {0}. {1} planını kuruyor	Dein Plan steht fest: {0}. {1} plant noch
+Komutanlar	Kommandanten
+{0}, {1} can, {2} komuta, {3} mühimmat. {4}. {5}. Ulti, {6}: {7}	{0}, {1} Leben, {2} Kommando, {3} Munition. {4}. {5}. Ulti, {6}: {7}
+Karar	Entscheidung
+Hareketin	Deine Bewegung
+Planım kalsın	Mein Plan bleibt
+Boğaz	Meerenge
+{0}, {1} komuta, {2} tane	{0}, {1} Kommando, {2} Stück
+{0}, {1} komuta	{0}, {1} Kommando
+{0}. {1}. {2} mühimmat	{0}. {1}. {2} Munition
+Önündeki enkazı temizle	Wrack vor dir räumen
+Enkaz alanını topla	Trümmerfeld absuchen
+1 komuta, 2 mühimmat verir	1 Kommando, bringt 2 Munition
+Hedef {0}. kare. Dokununca geri alınır	Ziel Feld {0}. Tippen zum Zurücknehmen
+Hedef {0}. kare	Ziel Feld {0}
+Hedef {0}. Dokununca geri alınır	Ziel {0}. Tippen zum Zurücknehmen
+Hedef {0}	Ziel {0}
+Dokununca geri alınır	Tippen zum Zurücknehmen
+{0}, menzili {1}. {2}	{0}, Reichweite {1}. {2}
+{0}, menzil dışında	{0}, außer Reichweite
+Ulti, {0}	Ulti, {0}
+Saldırı ve savunma	Angriff und Verteidigung
+{0} yükselt, {1}. seviye	{0} verbessern, Stufe {1}
+En üst seviye	Höchste Stufe
+Mayın bırak	Mine legen
+{0} mayının var, en çok 3	Du hast {0} Minen, höchstens 3
+Çelik bariyer bırak	Stahlsperre legen
+Çarpanı durdurur, 2 hasar verir	Hält jeden an, der sie rammt, macht 2 Schaden
+Şamandıra kur	Boje setzen
+Her tur 1 komuta ya da mühimmat getirir	Bringt jede Runde 1 Kommando oder Munition
+Tarama yap	Suchen
+ücretsiz. Önündeki 5 kareyi ve en yakın cebi gösterir	kostenlos. Zeigt die 5 Felder vor dir und die nächste Bucht
+2 komuta. Önündeki 5 kareyi ve en yakın cebi gösterir	2 Kommando. Zeigt die 5 Felder vor dir und die nächste Bucht
+Hazır batarya kur	Bereitschaftsbatterie aufstellen
+2 komuta. Bir saldırı vurana dek durur	2 Kommando. Bleibt, bis sie einen Angriff abschießt
+Rakibin planını dinle	Plan des Gegners abhören
+Adayı onar	Insel reparieren
+Adaya batarya kur	Batterie auf der Insel aufstellen
+3 komuta, 1 mühimmat. Bir füzeyi ya da bombardımanı durdurur	3 Kommando, 1 Munition. Hält eine Rakete oder einen Bomber auf
+Adayı tahkim et	Insel befestigen
+4 komuta, 1 mühimmat. 4 can, garnizonu 4 vurur	4 Kommando, 1 Munition. 4 Leben, ihre Garnison trifft mit 4
+İklimi değiştir	Wetter ändern
+Görevin, {0}	Deine Mission, {0}
+Deneyimin {0}, gereken {1}	Deine Erfahrung ist {0}, du brauchst {1}
+6. seviyede açılır. {0}	Ab Stufe 6. {0}
+battı	gesunken
+{0} kare uzakta	{0} Felder entfernt
+{0} komuta, {1} mühimmat	{0} Kommando, {1} Munition
+son turda {0}	letzte Runde {0}
+Mesafe ve menzildekiler	Entfernung und Reichweite
+{0}. Menzilin yeten: {1}. En yakın cep {2}. kare.	{0}. In Reichweite: {1}. Nächste Bucht Feld {2}.
+{0}. Menzilin yeten: {1}. Açılmamış cep yok.	{0}. In Reichweite: {1}. Keine ungeöffnete Bucht.
+{0}. Menzilin yeten: yok. En yakın cep {1}. kare.	{0}. In Reichweite: nichts. Nächste Bucht Feld {1}.
+{0}. Menzilin yeten: yok. Açılmamış cep yok.	{0}. In Reichweite: nichts. Keine ungeöffnete Bucht.
+{0} {1} kare uzakta	{0} ist {1} Felder entfernt
+Gemim ve planım	Mein Schiff und Plan
+{0}. {1}. seviye. Ultin kullanıldı. Plan: {2}.	{0}. Stufe {1}. Ulti verbraucht. Plan: {2}.
+{0}. {1}. seviye. Ultin hazır. Plan: {2}.	{0}. Stufe {1}. Ulti bereit. Plan: {2}.
+{0}. {1}. seviye. Deneyimin {2}. Plan: {3}.	{0}. Stufe {1}. Deine Erfahrung ist {2}. Plan: {3}.
+Ada ve iklim	Insel und Wetter
+Ada {0}. {1}, {2}.	Insel {0}. {1}, {2}.
+Ada {0}. İklim kapalı.	Insel {0}. Wetter ist aus.
+Son olaylar	Letzte Ereignisse
+Ana Liman	Heimathafen
+geri dönene 1 can	1 Leben für Rückkehrer
+Sığ Körfez	Flache Bucht
+ilk geçene 1 komuta	1 Kommando für den Ersten
+Kayalık Boğaz	Felsenge
+burada mayın ve bariyer 1 komuta ucuz	Minen und Sperren sind hier 1 Kommando billiger
+Batı Deniz Feneri	Westlicher Leuchtturm
+geçene ücretsiz tarama	kostenlose Suche beim Durchfahren
+Batı Fırtına Geçidi	Westliche Sturmpassage
+tur sonunda bir kare ileri ya da geri savurabilir	kann dich am Rundenende ein Feld vor oder zurück treiben
+Sol Cep	Linke Bucht
+Batı Gözetleme Kulesi	Westlicher Wachturm
+ilk geçene bir kart	eine Karte für den Ersten
+Sıcak Akıntı	Warme Strömung
+buradan çıkan 1 kare fazla gider	beim Verlassen 1 Feld mehr
+Batı Enkaz Alanı	Westliches Trümmerfeld
+1 komutaya 2 mühimmat	2 Munition für 1 Kommando
+Terk Edilmiş Batarya	Verlassene Batterie
+2 komutaya bir hava savunma bataryası	eine Flugabwehrbatterie für 2 Kommando
+Sağ Cep	Rechte Bucht
+Batı Çatışma Sınırı	Westliche Kampflinie
+buradaki batarya bir hedef fazla vurur	eine Batterie trifft hier ein Ziel mehr
+Sisli Resifler	Nebelriffe
+12 kareden uzak füzeler 2 eksik vurur	Raketen aus 12 Feldern oder mehr treffen um 2 schwächer
+Batı Devriye Suları	Westliche Patrouillengewässer
+Kuzey Rüzgâr Koridoru	Nördlicher Windkorridor
+uçakların menzili 1 fazla	Flugzeuge haben 1 mehr Reichweite
+Batı Mayınlı Akıntı	Westliche Minenströmung
+her tur mayın düşebilir	jede Runde kann eine Mine antreiben
+Merkez Hava Adası	Zentrale Luftinsel
+Doğu Mayınlı Akıntı	Östliche Minenströmung
+Güney Rüzgâr Koridoru	Südlicher Windkorridor
+Doğu Devriye Suları	Östliche Patrouillengewässer
+Mercan Siperi	Korallenschutz
+Doğu Çatışma Sınırı	Östliche Kampflinie
+Cephane Enkazı	Munitionswrack
+ilk geçene 2 mühimmat	2 Munition für den Ersten
+Doğu Gözetleme Suları	Östliche Beobachtungsgewässer
+Ters Akıntı	Gegenströmung
+Doğu Enkaz Alanı	Östliches Trümmerfeld
+Doğu Fırtına Geçidi	Östliche Sturmpassage
+Doğu Deniz Feneri	Östlicher Leuchtturm
+Mercan Boğazı	Korallenenge
+Derin Körfez	Tiefe Bucht
+Açık Deniz	Offene See
+Gemi savar füze	Antischiffsrakete
+Hayalet uçak	Tarnkappenflugzeug
+Ağır bombardıman	Schwerer Bomber
+Avcı filosu	Jagdstaffel
+İHA sürüsü	Drohnenschwarm
+Karıştırıcı saptırır, yem kandırır, batarya vurur	Ein Störsender lenkt sie ab, ein Täuschkörper täuscht sie, eine Batterie trifft sie
+Bataryaya görünmez, yalnız devriye avcısı düşürür	Für Batterien unsichtbar, nur ein Patrouillenjäger schießt es ab
+Devriye avcısı ve batarya düşürür	Patrouillenjäger und Batterien schießen ihn ab
+Devriye avcısıyla çarpışınca ikisi de düşer, yem kandırır	Trifft sie auf einen Patrouillenjäger, stürzen beide ab, ein Täuschkörper täuscht sie
+Batarya vursa bile 1 hasar geçer	Auch wenn eine Batterie trifft, kommt 1 Schaden durch
+Devriye avcısı	Patrouillenjäger
+Gelen bir uçağı düşürür	Schießt ein anfliegendes Flugzeug ab
+Hava savunma bataryası	Flugabwehrbatterie
+Bir bombardımanı, füzeyi ya da İHA sürüsünü vurur, hayaleti göremez	Trifft einen Bomber, eine Rakete oder einen Drohnenschwarm, sieht keine Tarnkappenflugzeuge
+Elektronik karıştırıcı	Elektronischer Störsender
+Gelen bütün füzeleri saptırır, rakibin taramasını bozar	Lenkt alle anfliegenden Raketen ab, stört die Suche des Gegners
+Sahte yem	Täuschkörper
+Gelen ilk füzeyi ya da avcıyı kandırır	Täuscht die erste anfliegende Rakete oder Jagdstaffel
+iki kare ücretsiz, dron 4 kareye uçar	zwei Felder sind kostenlos, die Drohne fliegt 4 Felder
+üç kare ya da bir kare geri ücretsiz, dron 6 kareye uçar	drei Felder vor oder ein Feld zurück sind kostenlos, die Drohne fliegt 6 Felder
+Radar	Radar
+önündeki beş kareyi ve en yakın cebi kendiliğinden görür, dron 4 kareye uçar	sieht die fünf Felder vor dir und die nächste Bucht von selbst, die Drohne fliegt 4 Felder
+rakibin kaynaklarını ve son tur ne yaptığını gösterir, dron 6 kareye uçar	zeigt die Vorräte des Gegners und was er letzte Runde getan hat, die Drohne fliegt 6 Felder
+Silah güvertesi	Waffendeck
+saldırıların menzili 3 fazla	deine Angriffe haben 3 mehr Reichweite
+saldırıların hasarı 1 fazla	deine Angriffe machen 1 mehr Schaden
+Açık gökyüzü	Klarer Himmel
+uçaklar 1 fazla vurur	Flugzeuge treffen um 1 stärker
+saldırı menzilleri 3 kısa	Angriffe reichen 3 Felder weniger weit
+Şiddetli fırtına	Heftiger Sturm
+hızlanmak pahalı, mayınlar sürüklenir	schnelles Fahren ist teuer, Minen treiben ab
+Sakin deniz	Ruhige See
+modüller 1 komuta ucuz	Module sind 1 Kommando billiger
+Yakıt Tankeri	Tankschiff
+Büyük İkmal Konvoyu	Großer Versorgungskonvoi
+ücretsiz modül, bir kart, iki tur 3 komuta ve 2 mühimmat	ein kostenloses Modul, eine Karte, zwei Runden lang 3 Kommando und 2 Munition
+Dev Zırhlı Zeplin	Riesiger Panzerzeppelin
+bir prototip silah, üç tur saldırılara 2 hasar	eine Prototypwaffe, drei Runden lang 2 Schaden mehr
+Gizli Tersane	Geheime Werft
+5 can ve 2 mühimmat	5 Leben und 2 Munition
+Eski Radar Üssü	Alte Radarstation
+bütün cepleri açar, bir kart	deckt alle Buchten auf, eine Karte
+Mayın Pususu	Minenhinterhalt
+2 hasar, sonra 4 komuta ve ücretsiz bir mayın	2 Schaden, dann 4 Kommando und eine kostenlose Mine
+batık enkaz	Wrack
+çelik bariyer	Stahlsperre
+yoğun sis	dichter Nebel
+Amiral Demirel	Admiral Demirel
+Sancak Uçak Gemisi	Flaggschiff-Träger
+Üç turda bir avcı filosu komutasız kalkar. Adayı tutarken her tur 1 can alır	Alle drei Runden startet eine Jagdstaffel ohne Kommando. Bekommt jede Runde 1 Leben, solange er die Insel hält
+İki kare gitmek 1 komuta pahalı	Zwei Felder fahren kostet 1 Kommando mehr
+Filo Kalkanı	Flottenschild
+6 can alır, bu tur gelen hasar yarıya iner	Bekommt 6 Leben, der Schaden dieser Runde wird halbiert
+İHA Komutanı Aras	Drohnenkommandant Aras
+Hafif İHA Taşıyıcısı	Leichter Drohnenträger
+Bir turda üç İHA sürüsü yollar. Sürülerin menzili 8, hasarı 4	Schickt in einer Runde drei Drohnenschwärme. Sie haben Reichweite 8 und Schaden 4
+Ağır bombardıman çıkaramaz	Kann keine schweren Bomber starten
+Sürü Kıyameti	Schwarm-Apokalypse
+Her mesafeden üç İHA sürüsü yollar	Schickt aus jeder Entfernung drei Drohnenschwärme
+Hayalet Filo Pilotu	Pilot der Geisterflotte
+Hayalet Korvet	Geisterkorvette
+Hayalet uçak 1 komuta ucuz. İlk gelen füze yarı vurur	Tarnkappenflugzeuge sind 1 Kommando billiger. Die erste Rakete, die trifft, macht halben Schaden
+Gövdesi ince, 27 canla başlar	Dünner Rumpf, beginnt mit 27 Leben
+Görünmez Baskın	Unsichtbarer Überfall
+Bu tur saldırıları batarya ve devriye avcısı durduramaz	Batterien und Patrouillenjäger halten die Angriffe dieser Runde nicht auf
+Savunma Generali	Verteidigungsgeneral
+Yüzer Kale	Schwimmende Festung
+Bataryası iki hedef vurur, bir bataryayla başlar. Mayın 1 komuta ucuz, İHA sürüleri ona 1 eksik vurur	Die Batterie trifft zwei Ziele, beginnt mit einer Batterie. Minen sind 1 Kommando billiger, Drohnenschwärme treffen um 1 schwächer
+Füzesi ve bombardımanı 1 eksik vurur	Raketen und Bomber treffen um 1 schwächer
+Demir Kubbe	Eisenkuppel
+Bu tur gelen bütün saldırılar boşa gider	Alle Angriffe gegen ihn verpuffen in dieser Runde
+Siber Harp Uzmanı	Experte für Cyberkrieg
+Elektronik İstihbarat Gemisi	Schiff für elektronische Aufklärung
+Her tur ücretsiz bir sahte yemi olur. İki turda bir, 1 komutaya rakibin planını görür	Hat jede Runde einen kostenlosen Täuschkörper. Sieht alle zwei Runden für 1 Kommando den Plan des Gegners
+En çok 9 mühimmat taşır	Trägt höchstens 9 Munition
+Tam Karartma	Totaler Blackout
+Rakibin karıştırıcısı bu tur, kartları ve radarı sonraki tur çalışmaz	Der Störsender des Gegners fällt diese Runde aus, Karten und Radar in der nächsten
+Füze Komutanı	Raketenkommandant
+Füze Kruvazörü	Raketenkreuzer
+Bir turda iki füze atar, menzili 35, hasarı 6. Her tur 1 mühimmat fazla alır	Feuert in einer Runde zwei Raketen mit Reichweite 35 und Schaden 6. Bekommt jede Runde 1 Munition mehr
+Avcı filosu ve devriye avcısı 1 komuta pahalı	Jagdstaffeln und Patrouillenjäger kosten 1 Kommando mehr
+Kıyamet Salvosu	Salve des Untergangs
+Karıştırıcıyı delen 8 hasar vurur, rakibi 2 kare geri iter	Macht 8 Schaden trotz Störsender und schiebt den Gegner 2 Felder zurück
+Abis Kaptanı	Kapitän des Abgrunds
+Denizaltı Ana Gemisi	U-Boot-Mutterschiff
+Mayınları 4 hasar vurur, bir mayınla başlar. İki kare gitmek ona ücretsiz, sis ve fırtına onu yavaşlatmaz	Die Minen machen 4 Schaden, beginnt mit einer Mine. Zwei Felder fahren ist kostenlos, Nebel und Sturm bremsen nicht
+Ağır bombardıman 1 mühimmat pahalı	Schwere Bomber kosten 1 Munition mehr
+Derin Torpido	Tiefentorpedo
+15 kare içinde savunmayı atlayan 7 hasar vurur	Macht innerhalb von 15 Feldern 7 Schaden an der Verteidigung vorbei
+Fırtına Meteoroloğu	Sturmmeteorologe
+İklim Araştırma Gemisi	Klimaforschungsschiff
+İklim cezaları ona işlemez, fırtınada her tur 1 komuta fazla alır. Üç turda bir, 2 komutaya iklimi değiştirir	Wetternachteile wirken nicht, im Sturm gibt es jede Runde 1 Kommando mehr. Ändert alle drei Runden für 2 Kommando das Wetter
+Hayalet uçak çıkaramaz	Kann keine Tarnkappenflugzeuge starten
+Süper Tayfun	Supertaifun
+Rakibi 3 kare geri savurur, savunmalarını siler	Schleudert den Gegner 3 Felder zurück und löscht seine Verteidigungen
+Zırhlı Kruvazör	Panzerkreuzer
+Dretnot Zırhlısı	Schlachtschiff Dreadnought
+Her tur ilk 1 hasarı emer, 6 kareden yakın saldırılar 1 eksik vurur. Borda çarpışmasında 1 alır, 3 vurur	Schluckt jede Runde den ersten 1 Schaden, Angriffe aus 6 Feldern oder näher treffen um 1 schwächer. Nimmt bei einer Bordkollision 1 und macht 3
+Motoru en çok 2. seviye, iki kare gitmek hep 2 komuta	Der Motor geht nur bis Stufe 2, zwei Felder fahren kostet immer 2 Kommando
+Ana Top Ateşi	Hauptgeschützfeuer
+10 kare içinde durdurulamayan 9 hasar vurur	Macht innerhalb von 10 Feldern 9 Schaden, der nicht aufzuhalten ist
+Korsan Amiral	Piratenadmiral
+Hızlı Baskın Firkateyni	Schnelle Kaperfregatte
+Ceplerden 2 komuta fazla alır, cepten çıkınca 1 kare fazla gider. Deneyimi dörtte bir hızlı artar	Bekommt aus Buchten 2 Kommando mehr und fährt nach dem Verlassen 1 Feld weiter. Erfahrung wächst ein Viertel schneller
+Ada ona kaynak vermez	Die Insel bringt keine Vorräte
+Büyük Yağma	Große Plünderung
+Rakipten 3 komuta, 3 mühimmat ve bir kart çalar	Stiehlt dem Gegner 3 Kommando, 3 Munition und eine Karte
+Keşif	Aufklärung
+Prototip	Prototyp
+Ani Tamir	Schnelle Reparatur
+Turbo Motor	Turbomotor
+Bu tur 2 kare fazla git	Fahre diese Runde 2 Felder mehr
+Acil Geri Çekilme	Notrückzug
+Bu tur 2 kare geri çekil, 2 komuta al	Fahre diese Runde 2 Felder zurück, bekomme 2 Kommando
+Uzun Menzil Yakıtı	Langstreckentreibstoff
+Bu tur uçaklarının ve sürülerinin menzili 4 fazla	Deine Flugzeuge und Schwärme haben diese Runde 4 mehr Reichweite
+Eskort Koruması	Geleitschutz
+Bu tur bombardımanının yanında ücretsiz bir avcı filosu kalkar	Neben deinem Bomber startet diese Runde eine kostenlose Jagdstaffel
+Cephane İkmali	Munitionsnachschub
+3 mühimmat al	Bekomme 3 Munition
+Geri İtme Torpidosu	Rückstoßtorpedo
+Rakibi 2 kare geri it	Schiebe den Gegner 2 Felder zurück
+Siber Körlük	Cyberblindheit
+Rakibin radarı ve taraması sonraki tur çalışmaz	Radar und Suche des Gegners arbeiten nächste Runde nicht
+Güçlendirilmiş Batarya	Verstärkte Batterie
+Bu tur bataryaların ikişer hedef vurur	Deine Batterien treffen diese Runde je zwei Ziele
+Çelik Güverte	Stahldeck
+Bu tur gelen ilk hasar 3 eksik	Der erste Schaden dieser Runde ist um 3 geringer
+Şarapnel Tepmesi	Schrapnellrückschlag
+Bu tur düşürdüğün her uçak rakibe 2 hasar verir	Jedes Flugzeug, das du diese Runde abschießt, macht dem Gegner 2 Schaden
+Cep Baskını	Buchtüberfall
+Bu tur cepteki rakibe saldırıların 3 fazla vurur	Deine Angriffe auf einen Gegner in einer Bucht treffen diese Runde um 3 stärker
+İkinci Dalga	Zweite Welle
+Bu tur düşen ilk saldırının yerine 6 kare içinde bir İHA sürüsü kalkar	Für deinen ersten abgeschossenen Angriff dieser Runde startet innerhalb von 6 Feldern ein Drohnenschwarm
+Termal Fişek	Wärmefackel
+Bu tur bir uçağını devriye avcısı düşüremez	Ein Patrouillenjäger kann diese Runde eines deiner Flugzeuge nicht abschießen
+Çifte Yem	Doppelter Täuschkörper
+Bu tur gemine iki sahte yem kur	Stelle diese Runde zwei Täuschkörper an deinem Schiff auf
+Aşırı Yükleme	Überladung
+Karıştırıcın bu tur İHA sürülerini de durdurur	Dein Störsender hält diese Runde auch Drohnenschwärme auf
+Mayın Tarlası	Minenfeld
+Önündeki ve arkandaki kareye birer gizli mayın bırak	Lege auf das Feld vor dir und hinter dir je eine verborgene Mine
+Mayın Temizleme	Minenräumung
+Önündeki 4 karedeki mayınları temizle, bir kart çek	Räume die Minen auf den 4 Feldern vor dir, ziehe eine Karte
+Sessiz Fırlatma	Lautloser Start
+Bu tur füzelerini karıştırıcı saptıramaz	Störsender können deine Raketen diese Runde nicht ablenken
+Yüksek İrtifa Keşfi	Höhenaufklärung
+Rakip planını kilitleyince gideceği yeri ve savunmasını gör, hareketini değiştirebilirsin	Wenn der Gegner seinen Plan bestätigt, siehst du sein Ziel und seine Verteidigung und kannst deine Bewegung ändern
+Hızlı İniş Cebi	Schnelle Landung
+Açılmamış bir cebin ödülünü uzaktan al	Hole die Belohnung einer ungeöffneten Bucht aus der Ferne
+İntikam Ateşi	Feuer der Vergeltung
+Canın 15 altındaysa bu tur saldırıların 2 fazla vurur	Hast du weniger als 15 Leben, treffen deine Angriffe diese Runde um 2 stärker
+Bu tur fazladan bir füze at	Feuere diese Runde eine zusätzliche Rakete ab
+Dron Sürüsü	Drohnenflotte
+Dronunun uçtuğu yere yan yana iki gizli mayın ya da bir bariyer bırak	Lege dort, wohin deine Drohne fliegt, zwei verborgene Minen nebeneinander oder eine Sperre
+Şamandıra Sabotajı	Bojensabotage
+Rakibin bir şamandırasını patlat, 2 komuta al	Sprenge eine Boje des Gegners, bekomme 2 Kommando
+Acil Modül Tamiri	Notreparatur der Module
+Susturulan modüllerini aç, sonraki yükseltme 2 komuta ucuz	Schalte deine verstummten Module wieder ein, die nächste Verbesserung ist 2 Kommando billiger
+Enkaz Fırlatma	Wrackwurf
+Önündeki batık enkazı kaldır, rakip bu tur 1 kare az gider	Entferne das Wrack vor dir, der Gegner fährt diese Runde 1 Feld weniger
+Çift Dron Keşfi	Doppelte Drohnenaufklärung
+Önündeki 8 kareyi ve en yakın iki cebi gör	Sieh die 8 Felder vor dir und die zwei nächsten Buchten
+İkmal Hattı	Nachschublinie
+2 komuta ve 1 mühimmat al. Takımda arkadaşına 3 komuta ve 2 mühimmat gider	Bekomme 2 Kommando und 1 Munition. Im Team bekommt dein Partner 3 Kommando und 2 Munition
+Geri Dönüş Akıntısı	Rückströmung
+Rakip 1 kare geri gider, sen 1 kare fazla gidersin	Der Gegner fährt 1 Feld zurück, du fährst 1 Feld mehr
+Kalkan Şarjı	Schildladung
+Hedef Kilitleme	Zielerfassung
+Bu tur bir füzen ya da bombardımanın kalkanı deler	Eine deiner Raketen oder ein Bomber durchschlägt diese Runde Schilde
+Yedek Radar	Ersatzradar
+Karıştırma olsa da önündeki 5 kareyi ve en yakın cebi gör	Sieh die 5 Felder vor dir und die nächste Bucht, auch bei Störung
+Fırtına Kalkanı	Sturmschild
+Bu tur iklim sana işlemez	Das Wetter betrifft dich diese Runde nicht
+Büyük Takviye	Große Verstärkung
+3 komuta ve 3 mühimmat al	Bekomme 3 Kommando und 3 Munition
+Amiral Sancağı	Banner des Admirals
+Modüllerin iki tur 1 seviye üstün sayılır	Deine Module zählen zwei Runden lang 1 Stufe höher
+Sancak Onarımı	Reparatur des Flaggschiffs
+Otonom Sürü	Autonomer Schwarm
+Bu tur İHA sürülerini batarya vuramaz	Batterien können deine Drohnenschwärme diese Runde nicht treffen
+Yedek Batarya	Ersatzakku
+Bu tur yolladığın her İHA sürüsü sana 1 komuta geri verir	Jeder Drohnenschwarm, den du diese Runde schickst, bringt dir 1 Kommando zurück
+Radar Körü	Radarausfall
+Rakibin radarı ve taraması iki tur çalışmaz	Radar und Suche des Gegners arbeiten zwei Runden lang nicht
+Gölge Sızması	Schatteninfiltration
+Bu tur hayalet uçağın 2 fazla vurur	Dein Tarnkappenflugzeug trifft diese Runde um 2 stärker
+Çifte Batarya	Doppelbatterie
+İki tur boyunca fazladan bir bataryan olur	Du hast zwei Runden lang eine zusätzliche Batterie
+Kale Kilidi	Festungsriegel
+Bu tur yerinde dur, 5 kalkan al	Bleib diese Runde stehen, bekomme 5 Schild
+Sinyal Klonu	Signalklon
+Rakibin bir kartının kopyasını al	Bekomme eine Kopie einer Karte des Gegners
+Veri Sızıntısı	Datenleck
+Rakip sonraki tura 2 komuta eksik başlar, komuta devredemez	Der Gegner beginnt die nächste Runde mit 2 Kommando weniger und nimmt keines mit
+Taktik Başlık	Taktischer Sprengkopf
+Bu tur füzen karıştırıcıyı deler, vurursa rakibin bir modülünü iki tur susturur	Deine Rakete überwindet diese Runde Störsender und legt bei einem Treffer ein Modul des Gegners zwei Runden lang still
+Cephe Doldurma	Frontnachladung
+4 mühimmat al	Bekomme 4 Munition
+Sessiz Mayın Ağı	Lautloses Minennetz
+Rakibin önündeki iki kareye gizli mayın döşe	Lege verborgene Minen auf die zwei Felder vor dem Gegner
+Acil Dalış	Alarmtauchen
+Bu tur bombardıman ve avcı sana hasar veremez	Bomber und Jagdstaffeln können dir diese Runde nicht schaden
+Yıldırım Koridoru	Blitzkorridor
+Bu tur sana gelen uçaklar 2 eksik vurur	Flugzeuge treffen dich diese Runde um 2 schwächer
+Fırtına İtkisi	Sturmschub
+Sen 2 kare fazla git, rakip 1 kare geri gitsin	Fahre 2 Felder mehr, der Gegner fährt 1 Feld zurück
+Çelik Gövde	Stahlrumpf
+3 can al, bu tur en çok 4 hasar alırsın	Bekomme 3 Leben, nimm diese Runde höchstens 4 Schaden
+Ağır Baraj	Schweres Sperrfeuer
+Rakip 8 kare içindeyse 5 hasar vur	Ist der Gegner höchstens 8 Felder entfernt, mach 5 Schaden
+Korsan Kancası	Piratenhaken
+Rakip 8 kare içindeyse bir savunmasını çal	Ist der Gegner höchstens 8 Felder entfernt, stiehl eine seiner Verteidigungen
+Ganimet Payı	Beuteanteil
+Rakip geçen tur bir cebe girdiyse 3 komuta ve 2 mühimmat al	Ist der Gegner letzte Runde in eine Bucht gefahren, bekomme 3 Kommando und 2 Munition
+EMP Füzesi	EMP-Rakete
+Rakibe 3 hasar vur, modülleri bir tur 1. seviyeye düşer	Mach dem Gegner 3 Schaden, seine Module fallen eine Runde lang auf Stufe 1
+Çift Kalkan Jeneratörü	Doppelter Schildgenerator
+Plazma Anaforu	Plasmawirbel
+Rakibi 4 kare geri savur, 4 hasar vur, önündeki mayınları ve engelleri temizle	Schleudere den Gegner 4 Felder zurück, mach 4 Schaden, räume Minen und Hindernisse vor dir
+Yörünge Lazeri	Orbitallaser
+Savunma ve mesafe dinlemeden 7 hasar vur	Mach 7 Schaden, egal wie weit und wie gut verteidigt
+Otonom Savaş Dronu	Autonome Kampfdrohne
+Üç tur boyunca her tur rakibe 2 hasar verir	Macht dem Gegner drei Runden lang jede Runde 2 Schaden
+Yoğun Fırtına	Schwerer Sturm
+gemiler en çok 1 kare ilerler, bataryalar yarı yarıya ıskalar	Schiffe fahren höchstens 1 Feld, Batterien verfehlen jedes zweite Mal
+merkeze yakın olan gemi 1 kare geri itilir	das Schiff näher an der Mitte wird 1 Feld zurückgeschoben
+Yakıt Sandığı	Treibstoffkiste
+en az 2 kare ilerleyen 2 komuta alır	wer mindestens 2 Felder vorfährt, bekommt 2 Kommando
+karıştırıcı ve sahte yem çalışmaz	Störsender und Täuschkörper wirken nicht
+Açık Gök	Freier Himmel
+devriye avcıları iki uçak düşürebilir	Patrouillenjäger können zwei Flugzeuge abschießen
+Kuyruk Rüzgârı	Rückenwind
+uçakların menzili 3 fazla	Flugzeuge haben 3 mehr Reichweite
+Kayıp Cephane	Verlorene Munition
+herkes 2 mühimmat bulur	jeder findet 2 Munition
+10 kareden uzak füzeler 2 eksik vurur	Raketen aus 10 Feldern oder mehr treffen um 2 schwächer
+Acil Yardım Sinyali	Hilfssignal
+canı az olan gemi 3 can alır	das Schiff mit weniger Leben bekommt 3 Leben
+Kararsız Mayın Bölgesi	Unsichere Minenzone
+adanın batısına sahipsiz bir mayın düşer	westlich der Insel treibt eine herrenlose Mine an
+Yanan müttefik muhribi	Brennender verbündeter Zerstörer
+2 komuta verirsin, 3 deneyim ve güçlü bir kart alırsın	du zahlst 2 Kommando und bekommst 3 Erfahrung und eine starke Karte
+Enkazı yağmala	Wrack plündern
+3 mühimmat	3 Munition
+Terk edilmiş bilim gemisi	Verlassenes Forschungsschiff
+Verileri al	Daten nehmen
+sonraki modül 2 komuta ucuz	dein nächstes Modul ist 2 Kommando billiger
+Yakıtı çek	Treibstoff abpumpen
+Kaçakçı konvoyu	Schmugglerkonvoi
+Rüşvet al	Schmiergeld annehmen
+4 komuta, sonraki tur radarın kapalı	4 Kommando, dein Radar ist nächste Runde aus
+2 hasar alabilirsin, prototip çıkabilir	du nimmst vielleicht 2 Schaden, vielleicht findest du einen Prototyp
+Fırtınada kaybolan filo	Im Sturm verlorene Flotte
+Işıkları yak	Lichter einschalten
+iki kart, rakip planını görür	zwei Karten, der Gegner sieht deinen Plan
+Sessiz kal	Still bleiben
+Çökmüş denizaltı	Zerstörtes U-Boot
+Mürettebatı kurtar	Mannschaft retten
+Torpidoları al	Torpedos nehmen
+4 mühimmat	4 Munition
+Gizemli siyah kutu	Geheimnisvolle Blackbox
+Şifreyi kır	Code knacken
+1 komuta verirsin, rakibin elini görürsün	du zahlst 1 Kommando und siehst die Karten des Gegners
+Denize at	Ins Meer werfen
+Korsan pazarlığı	Piratenhandel
+Öde	Bezahlen
+3 komutaya 5 mühimmat	5 Munition für 3 Kommando
+Arızalı hava balonu	Defekter Ballon
+Tamir et	Reparieren
+2 mühimmat verirsin, iki ücretsiz tarama alırsın	du zahlst 2 Munition und bekommst zwei kostenlose Suchen
+Düşür	Abschießen
+Eski cephane adacığı	Alte Munitionsinsel
+Dikkatli taşı	Vorsichtig tragen
+2 mühimmat	2 Munition
+Hızlı yükle	Schnell laden
+çoğunlukla 5 mühimmat, bazen 3 hasar	meist 5 Munition, manchmal 3 Schaden
+Kutup ışıkları	Polarlichter
+Enerji topla	Energie sammeln
+Kalkan yükle	Schild laden
+Mayın Tuzağı	Minenfalle
+Bir rakibi mayınına bastır	Lass einen Gegner auf deine Mine laufen
+Cep Kaşifi	Buchtenforscher
+İki yan cebe gir	Fahre in zwei Seitenbuchten
+ücretsiz bir modül	ein kostenloses Modul
+Ada Hakimi	Herr der Insel
+Adayı iki tur tut	Halte die Insel zwei Runden lang
+5 can, 3 mühimmat	5 Leben, 3 Munition
+Göklerin Efendisi	Herr der Lüfte
+Üç saldırı birimi düşür	Schieße drei Angriffseinheiten ab
+Sessiz Sızma	Lautlose Infiltration
+Bataryası olan gemiyi hayalet uçakla vur	Triff ein Schiff mit Batterie mit einem Tarnkappenflugzeug
+3 komuta, 2 mühimmat	3 Kommando, 2 Munition
+Blöf Ustası	Meister des Bluffs
+Sahte yemle bir saldırıyı boşa harcat	Lass einen Angriff an einem Täuschkörper verpuffen
+Tam Donanım	Vollausrüstung
+İki modülünü 2. seviyeye çıkar	Bring zwei Module auf Stufe 2
+Konvoy Avcısı	Konvoijäger
+Konvoyu ya da zeplini ele geçir	Erobere den Konvoi oder den Zeppelin
+Yakın Çarpışma	Nahkampf
+4 kareden yakındaki rakibe iki kez isabet ettir	Triff einen Gegner in höchstens 4 Feldern Abstand zweimal
+Şamandıra Ağı	Bojennetz
+Aynı anda iki şamandıran olsun	Habe zwei Bojen gleichzeitig
+{0} attın.	-
+{0} kare ileri	{0} Felder vor
+{0} kare geri	{0} Felder zurück
+{0} deneyim	{0} Erfahrung
+şamandıra	Boje
+, cepte	, in einer Bucht
+cepte	in einer Bucht
+şamandıran	deine Boje
+buradan 2 kare yerine 1 kare gidilir	von hier fährst du 1 Feld statt 2
+{0} fazla	{0} mehr
+{0} eksik	{0} weniger
+rakibe 4 hasar	4 Schaden für den Gegner
+Yardım çağrısı: {0}	Notruf: {0}
+tahkimli	befestigt
+Hava adası, {0} can, {1} kare	Luftinsel, {0} Leben, {1} Felder

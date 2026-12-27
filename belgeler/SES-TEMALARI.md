@@ -41,6 +41,7 @@ Murat'ın isteği (26 Aralık): her olay ve her oyun, oynanışına ve havasına
 | Yarış pisti | Son Viraj | aracın bulunduğu ortama göre değişir: şehir, otoyol, dağ rüzgârı, ıslak orman, çöl rüzgârı; 76 kartın, 8 sınıfın, 25 olayın, 10 parçanın her birinin kendi sesi | sinyal kolu |
 | Taş arena | Kaos Düellosu | meşaleler, uzak yankı | gong |
 | Kale avlusu | Demir Taht | mevsime göre değişir: bahar avlusu, yaz tarlası, sonbahar yağmuru, kış rüzgârı | kalkana iki vuruş |
+| Savaş gemisi güvertesi | Yılan Boğazı | iklime göre değişir: açık deniz, sis, fırtına, sakin su | küpeşteye iki vuruş |
 | Uzay gemisi | Olay Ufku | kabin havalandırması; iç katta çekirdeğin kalın uğultusu | telsiz bibi |
 
 ## Kaos Düellosu
@@ -58,6 +59,13 @@ Murat'ın tasarımı (27 Aralık). Hiçbir sesi başka oyunla ortak değildir.
 - dx…: zar, adım, sura çarpma (ahşap, taş, diken ayrı), sur dikme, sur yıkılması, kale alma, vergi, gelir, meydan savaşı, Zindan, fidye, barış, ihanet, ejderha, mevsimler, kalkan, kale hasarı, tamir, moral.
 - Gizli hendeğin yeri ve gizli görev sesten anlaşılmaz: görev sesini yalnız sahibi duyar.
 - Kartın sesinden 0,42 saniye sonra sonucu gelir. Tarifler araclar/stable-audio/demirtaht.txt, seçme ve yerleştirme kaossec.py.
+
+## Yılan Boğazı
+Murat'ın tasarımı (27 Aralık). Sunucu sesi adıyla yollar, söz kuralı yoktur.
+- 61 kartın her birinin kendi sesi vardır: yb01…yb36 taktik, yb41…yb60 imza, yb61…yb65 prototip. yu00…yu09 ulti, yg00…yg09 komutan, yq00…yq05 cebin içi, yo00…yo09 yol olayı, ys00…ys09 S.O.S., yk00…yk03 iklim.
+- yb + söz oyunun olaylarıdır: silahın hazırlanması (ybkur…), kalkışı (ybat…) ve vuruşu (ybvur…) ayrı seslerdir; karıştırıcı, yem, batarya ve devriye avcısı saldırıyı ayrı seslerle durdurur.
+- Plan yaparken çalan sesleri yalnız sahibi duyar; rakip mayın bıraktığını tek ortak sesten anlar, yerini anlamaz.
+- Tarifler araclar/stable-audio/bogaz.txt (üretirken ek konur, dosyanın başında yazar).
 
 ## Oyunların kendi sesleri
 Her oyunun sesleri araclar/stable-audio/ozgu.txt'te, oyunun başlığı altında yazılıdır: hangi olayda çaldığı ve tarifi. İki oyun aynı sesi kullanmaz. Mekânın ortam ve sıra sesi ortak kalır.

@@ -335,3 +335,7 @@ ortkale|ortam|30|Field recording of a quiet castle courtyard in spring, distant 
 ortkaleyaz|ortam|30|Field recording of a summer wheat field near a castle, crickets, light warm wind, steady ambience, no music
 ortkaleguz|ortam|30|Field recording of steady autumn rain and wind on stone castle walls, distant thunder, steady ambience, no music
 ortkalekis|ortam|30|Field recording of cold winter wind around a stone tower, steady soft howling, snow, steady ambience, no music
+ortbogaz|ortam|30|Field recording on the deck of a ship in calm sunny open sea, soft waves, distant seagulls, low engine hum, steady ambience, no music
+ortbogazsis|ortam|30|Field recording of thick fog at sea, muffled water, slow creaking hull, very quiet, steady ambience, no music
+ortbogazfir|ortam|30|Field recording of a storm at sea from inside a ship bridge, strong wind, rain and heavy waves, steady ambience, no music
+ortbogazsak|ortam|30|Field recording of very calm water gently lapping a boat at dusk, light breeze, steady ambience, no music

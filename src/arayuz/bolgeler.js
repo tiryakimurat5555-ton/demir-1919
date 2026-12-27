@@ -554,6 +554,30 @@ function Krallik({ b, alan, elSay }) {
   );
 }
 
+// Yılan Boğazı: üç sıra kıvrılan deniz yolu, adası ve yan cepleriyle. Sen sol üstten ya da sağ alttan gelirsin; bilgi listede ve rotorda okunur
+const BG_YER = (n) => { const R = 16, L = [96, Math.PI * R, 96, Math.PI * R, 96], T = L.reduce((a, x) => a + x, 0); return Array.from({ length: n }, (_, i) => { let u = (T * i) / (n - 1), p = 0; while (p < 4 && u > L[p]) { u -= L[p]; p++; } if (p === 0) return [22 + u, 20, 0]; if (p === 2) return [118 - u, 52, 180]; if (p === 4) return [22 + u, 84, 0]; const a = u / R; return p === 1 ? [118 + R * Math.sin(a), 36 - R * Math.cos(a), (a * 180) / Math.PI] : [22 - R * Math.sin(a), 68 - R * Math.cos(a), 180 - (a * 180) / Math.PI]; }); };
+const BG = { 35: BG_YER(35), 41: BG_YER(41) }, BG_YOL = 'M22 20H118A16 16 0 0 1 118 52H22A16 16 0 0 0 22 84H118';
+function Bogaz({ b, alan, elSay }) {
+  const { r, olcek } = useTema(), { width } = useEkran(), bos = b.ust ? (alan || 500) - 60 - b.ust.reduce((a, n) => a + (n < 14 ? 58 : 40 + 21 * Math.ceil((n * olcek) / (width * 0.13))) * (olcek > 1.2 ? 1.15 : 1), 0) : cizimBoy(alan, elSay, olcek), en = Math.min(width - ARA.l * 2, 420, Math.max(118, bos / 0.745)), d = BG[b.kareler.length], SAHIP = ['#E9E2D0', r.safran, '#5FE0CF', '#FF9285'], say = {}, D = ['#1F6F9E', '#5E7786', '#24425E', '#2B86A8'][Math.max(0, b.iklim)];
+  if (b.ust && bos < 105) return null;
+  const ck = b.kareler.map((t, i) => (t === 'cep' ? i : -1)).filter((i) => i >= 0), yan = (i, m) => { const [x, y, a] = d[i], q = ((a - 90) * Math.PI) / 180; return [x + Math.cos(q) * m, y + Math.sin(q) * m]; }, cepYer = (j) => { const q = yan(ck[j], j % 2 ? 10 : -10); return q[0] < 6 || q[0] > 134 ? yan(ck[j], j % 2 ? -10 : 10) : q; };
+  return (
+    <View {...GIZLI} style={{ alignItems: 'center', paddingVertical: 6 }}>
+      <Svg width={en} height={en * 0.745} viewBox="0 0 140 104">
+        <Rect width="140" height="104" rx="4" fill={D} /><Path d="M0 0H140V5Q120 10 100 6T60 7 20 6 0 9ZM0 104V96Q30 100 50 97T100 98 140 95V104Z" fill="#B99A5B" /><Path d="M0 32Q50 40 104 34T104 40Q50 44 0 41ZM140 64Q90 72 36 66T36 72Q90 76 140 73Z" fill="#B99A5B" /><Path d="M0 34Q50 41 98 36 50 43 0 39ZM140 66Q90 73 42 68 90 75 140 71Z" fill="#6E8B4A" />
+        <Path d={BG_YOL} fill="none" stroke="#fff" strokeOpacity=".28" strokeWidth="11" strokeLinecap="round" />
+        {b.iklim === 1 ? <Path d="M0 14q35-8 70 0t70 0v10q-35 8-70 0t-70 0ZM0 78q35-8 70 0t70 0v10q-35 8-70 0t-70 0Z" fill="#DDE6EA" opacity=".38" /> : b.iklim === 2 ? <Path d="M30 8l-5 9h4l-3 9M112 40l-5 9h4l-3 9M60 72l-5 9h4l-3 9" fill="none" stroke="#FFE27A" strokeWidth="1.600" /> : null}
+        {ck.map((i, j) => { const [x, y] = cepYer(j), c = b.cepler[j]; return <G key={`c${i}`}><Path d={`M${d[i][0]} ${d[i][1]}L${x} ${y}`} stroke="#fff" strokeOpacity=".5" strokeWidth="5" /><Circle cx={x} cy={y} r="4.600" fill={c === 0 ? '#3C4A55' : c === 2 ? r.safran : '#6B2E66'} stroke="#fff" strokeWidth="1" />{c === 1 ? <Path d={`M${x - 1.6} ${y - 1.2}a1.700 1.700 0 1 1 2.300 1.600q-.7.3-.7 1.300M${x} ${y + 2.9}v.1`} fill="none" stroke="#fff" strokeWidth="1.100" strokeLinecap="round" /> : c === 2 ? <Path d={`M${x} ${y - 2.8}l.9 1.900 1.900.9-1.900.9-.9 1.900-.9-1.900-1.900-.9 1.900-.9Z`} fill="#1E0A1D" /> : null}</G>; })}
+        {b.kareler.map((t, i) => { const [x, y] = d[i]; return t === 'ada' ? <G key={i} transform={`translate(${x} ${y})`}><Path d="M-9 4C-10-4-4-7 1-6S10-3 9 3 -7 9-9 4Z" fill="#C9AE6B" stroke="#1E0A1D" strokeWidth=".9" /><Rect x="-5" y="-1.500" width="10" height="3" fill="#4B5563" /><Path d="M0-2V-10" stroke="#1E0A1D" strokeWidth="1" /><Path d="M.3-10 6-8 .3-6Z" fill={SAHIP[b.ada]} stroke="#1E0A1D" strokeWidth=".6" /></G> : t === 'liman' ? <Rect key={i} x={x - 4} y={y - 4} width="8" height="8" rx="1.500" fill="#4B5563" stroke="#fff" strokeWidth="1" /> : <Circle key={i} cx={x} cy={y} r="2.900" fill={t === 'deniz' ? '#CFE6F2' : t === 'cep' ? '#E3C6F0' : r.fildisi} stroke="#1E0A1D" strokeWidth=".7" />; })}
+        {b.engeller.map(([y, t]) => { const [x, v, a] = d[y - 1]; return t === 'sis' ? <Path key={`e${y}`} d={`M${x - 6} ${v + 2}a3 3 0 0 1 2-5 4 4 0 0 1 7 0 3 3 0 0 1 2 5Z`} fill="#fff" stroke="#5E7786" strokeWidth=".7" /> : t === 'bariyer' ? <Rect key={`e${y}`} x={x - 1.6} y={v - 6} width="3.200" height="12" fill="#5A5F6E" stroke="#fff" strokeWidth=".8" transform={`rotate(${a} ${x} ${v})`} /> : <Path key={`e${y}`} d={`M${x - 5} ${v + 2}l2-6 3 3 2-5 3 8Z`} fill="#6B4A2B" stroke="#1E0A1D" strokeWidth=".8" />; })}
+        {b.mayinlar.map(([y, s]) => { const [x, v] = d[y - 1]; return <G key={`m${y}`} transform={`translate(${x} ${v})`}><Path d="M0-4.800V4.800M-4.800 0H4.800M-3.400-3.400 3.400 3.400M3.400-3.400-3.400 3.400" stroke="#1E0A1D" strokeWidth="1.300" /><Circle r="3" fill="#1E0A1D" stroke={SAHIP[s]} strokeWidth="1.200" /></G>; })}
+        {b.samlar.map(([y, s]) => { const [x, v] = d[y - 1]; return <Path key={`s${y}`} transform={`translate(${x} ${v})`} d="M-3.500 3h7l-2-4h-3ZM0-1v-5" fill={SAHIP[s]} stroke="#1E0A1D" strokeWidth="1" />; })}
+        {b.gemiler.map((g, i) => { const n = (say[g.y] = (say[g.y] || 0) + 1) - 1, j = ck.indexOf(g.y - 1), [x, y] = g.c && j >= 0 ? cepYer(j) : yan(g.y - 1, n * 7), a = d[g.y - 1][2] + (g.r === 1 || g.r === 2 ? (b.ters ? 180 : 0) : b.ters ? 0 : 180); return <G key={`g${i}`} transform={`translate(${x} ${y}) rotate(${a})`}><Path d="M-8-3.600H4L9 0 4 3.600H-8Z" fill={SAHIP[g.r]} stroke="#1E0A1D" strokeWidth="1.100" strokeLinejoin="round" /><Path d="M-6 0H5" stroke="#1E0A1D" strokeWidth=".9" strokeDasharray="2 1.200" /><Rect x="-2" y="-3" width="4" height="1.700" fill="#1E0A1D" /></G>; })}
+      </Svg>
+    </View>
+  );
+}
+
 // Kaos Düellosu: karşı karşıya iki kalkan, ailenin simgesi, can çubuğu, zırh, birim ve tuzak sayısı
 const AILE_RENK = ['#FF7A3D', '#7FA6C9', '#8CCB3F', '#FFD869', '#B78CFF'], AILE_SIMGE = ['M4-16-10 2H-1L-5 16 10-3H1Z', 'M0-16 13-11V1C13 9 6 14 0 17-6 14-13 9-13 1V-11Z', 'M0-16C8-5 12 0 12 6A12 11 0 0 1-12 6C-12 0-8-5 0-16Z', 'M-5-15H5V-5H15V5H5V15H-5V5H-15V-5H-5Z', 'M0-17 4.500-5 17-4 7 4 11 16 0 9-11 16-7 4-17-4-4.500-5Z'];
 function Duello({ b, alan, elSay }) {
@@ -590,11 +614,11 @@ export default function Bolge({ b, elSay, yap, sor, secim, setSecim, hamleNo, ek
   const [acik, setAcik] = useState(!b.kapali);
   const okuyucu = useOkuyucu();
   const sessiz = !izleyici && sessizMi(b);
-  const adsiz = tekBolge || sessiz || b.adsiz || ['yol', 'kizma', 'emlak', 'pist', 'uzay', 'duello', 'krallik'].includes(b.tur);
+  const adsiz = tekBolge || sessiz || b.adsiz || ['yol', 'kizma', 'emlak', 'pist', 'uzay', 'duello', 'krallik', 'bogaz'].includes(b.tur);
   if (b.gizleBos && !(b.ogeler || b.taslar).length) return null;
   const { olcek } = useTema();
-  if (['uzay', 'duello', 'pist', 'krallik'].includes(b.tur) && alan && cizimBoy(alan, elSay || 0, olcek) < 30) return null; // küçük telefon, büyük yazı: yer kartlara kalır
-  const T = { liste: Liste, tahta: Tahta, tavla: Tavla, dort: Dort, zincir: Zincir, perler: Perler, siralar: Siralar, mangala: Mangala, tombala: TombalaKart, yol: Yol, kizma: Kizma, emlak: Emlak, pist: Pist, uzay: Uzay, krallik: Krallik, duello: Duello, kelime: Kelime, harfler: Harfler, soru: Soru }[b.tur];
+  if (['uzay', 'duello', 'pist', 'krallik', 'bogaz'].includes(b.tur) && alan && cizimBoy(alan, elSay || 0, olcek) < 30) return null; // küçük telefon, büyük yazı: yer kartlara kalır
+  const T = { liste: Liste, tahta: Tahta, tavla: Tavla, dort: Dort, zincir: Zincir, perler: Perler, siralar: Siralar, mangala: Mangala, tombala: TombalaKart, yol: Yol, kizma: Kizma, emlak: Emlak, pist: Pist, uzay: Uzay, krallik: Krallik, bogaz: Bogaz, duello: Duello, kelime: Kelime, harfler: Harfler, soru: Soru }[b.tur];
   const { r } = useTema(), ortu = !izleyici && ((b.masa && !TAHTA.includes(b.tur)) || ORTU.includes(b.tur)), buyur = ortu || (!izleyici && !b.kapali && (TAHTA.includes(b.tur) || b.kolon));
   return (
     <View {...(sessiz ? GIZLI : null)} style={{ marginTop: ARA.m, ...(buyur ? { flexGrow: 1, justifyContent: 'center' } : {}), ...(ortu ? { backgroundColor: r.ortu, borderRadius: 4 } : {}) }}>

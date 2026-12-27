@@ -99,3 +99,20 @@ P M{0} kilidinden çıktı, {1} puan aldı
 {0} tur Kara Delik koruması
 {0} masadan ayrıldı, yerine bot oynuyor.
 {0} masaya geri döndü.
+P ada garnizonundan ateş yedi
+P gövdesiyle çarptı
+P mayın pususuna düştü
+P {0}. karede mayına bastı
+P {0}. karede {1} oyuncusundan kalan mayına bastı
+P {0}. karede çelik bariyeri kırdı
+{0} kare ileri
+{0} kare geri
+{0} deneyim
+şamandıra
+, cepte
+şamandıran
+buradan 2 kare yerine 1 kare gidilir
+{0} fazla
+{0} eksik
+rakibe 4 hasar
+tahkimli

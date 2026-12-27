@@ -120,3 +120,4 @@ dolar
 dubara
 hafif
 ev
+cepte

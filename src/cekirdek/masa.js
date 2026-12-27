@@ -74,7 +74,7 @@ export function baglam(m) {
     // Yalnız bir koltuğun duyacağı bilgi
     ozel: (k, metin, ses, sus) => olay(null, ses, k, { [k]: metin }, sus),
     // Bir tur bitti, yenisi kuruluyor. Yeni turun olayları (no'su bundan büyük olanlar) ve kartları ara bitene dek kimseye gitmez
-    ara: (ad) => { m.ara = { ad, bas: m.hamleBas || 0, no: m.no, hazir: [] }; },
+    ara: (ad, oy) => { m.ara = { ad, bas: m.hamleBas || 0, no: m.no, hazir: [], ...(oy ? { oy } : {}) }; }, // oy: arada oyuncu satırında yazacaklar
     sonraki: (k, adim = 1) => (((k + adim) % b.n) + b.n) % b.n,
     // puanlar: koltuk başına sayı; buyukIyi=false ise düşük puan kazanır
     bitir: (puanlar, { buyukIyi = true, birim = 'puan', takim, guc, notlar } = {}) => {
@@ -186,7 +186,7 @@ function araGorunumu(m, g, k) {
   g.olaylar = g.olaylar.filter((x) => x.no <= a.no); g.no = a.no; g.sira = k < 0 ? -1 : (k + 1) % n;
   g.ara = { ad: a.ad, son: a.son || 0, hazir: a.hazir.includes(k) || undefined };
   const olan = g.olaylar.filter((x) => x.no > a.bas && !x.sus);
-  g.g = { durum: `Yeni ${a.ad} birazdan başlıyor`, kisa: '', oyuncular: g.g.oyuncular.map(arada), bilgi: '',
+  g.g = { durum: `Yeni ${a.ad} birazdan başlıyor`, kisa: '', oyuncular: a.oy || g.g.oyuncular.map(arada), bilgi: '',
     bolgeler: [{ ad: `Biten ${a.ad}`, tur: 'liste', adsiz: true, ogeler: olan.map((x) => ({ id: x.no, e: x.m })) }],
     eylemler: k < 0 || a.hazir.includes(k) ? [] : [{ e: 'Beklemeden başla', h: { k: 'araGec' }, ana: true }] };
   return g;
