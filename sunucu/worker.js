@@ -58,8 +58,8 @@ export class Salon extends DurableObject {
     for (let i = 0; i < silinen.length; i += PARCA) await this.ctx.storage.delete(silinen.slice(i, i + PARCA));
   }
   // 35 saniyedir sesi çıkmayan bağlantı kopmuş sayılır (uygulama 10 saniyede bir ping yollar)
-  yokla() { const an = Date.now(); for (const [o, ws] of this.bag) if (an - ws.sonSes > 35000) { try { ws.close(1001, 'sessiz'); } catch (e) {} this.kapat(o); } if (!this.bag.size) { clearInterval(this.nabiz); this.nabiz = null; } }
-  kapat(o) { if (this.bag.delete(o)) this.c.koptu(o); }
+  yokla() { const an = Date.now(); for (const [o, ws] of this.bag) if (an - ws.sonSes > 35000) { try { ws.close(1001, 'sessiz'); } catch (e) {} this.kapat(o, 'sessiz'); } if (!this.bag.size) { clearInterval(this.nabiz); this.nabiz = null; } }
+  kapat(o, nasil) { if (this.bag.delete(o)) this.c.koptu(o, nasil); }
   // Parola isteyen istekler: bir adresten dakikada en çok 10
   cokMu(ip) { const an = Date.now(), l = (this.deneme.get(ip) || []).filter((x) => an - x < 60000); l.push(an); this.deneme.set(ip, l); if (this.deneme.size > 5000) this.deneme.clear(); return l.length > 10; }
   async fetch(req) {

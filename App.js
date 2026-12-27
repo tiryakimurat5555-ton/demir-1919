@@ -2,7 +2,7 @@
 // Tasarım kuralları: belgeler/TASARIM-DILI.md · Yapı: CLAUDE.md
 import { arkadasIzleyici } from './src/sunucu/arkadas';
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { AppState, BackHandler, View } from 'react-native';
+import { AppState, BackHandler, Platform, View } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
 import { useFonts } from 'expo-font';
 import { useKeepAwake } from 'expo-keep-awake';
@@ -91,7 +91,7 @@ function Uygulama() {
       else if (tur === 'davet') { cal('davetzil'); setDavet(veri); } else if (tur === 'cikarildin') cikildi(veri);
       else if (tur === 'cikarildin_masa') { cal('ayrildi'); setMasa(null); ana(); bildir(veri); } else if (tur === 'baglanti') { if (veri) masaCek(); else bildir('Bağlantı koptu, yeniden bağlanılıyor'); }
       // Biz yokken masa kapandıysa masa ekranında kalınmaz
-      else if (tur === 'surdu') { arkadas.current.basla(); istek('masam').then((y) => { if (!y.tamam) return; setMasa(y.veri); if (!y.veri && yer.current.e === 'masa') { ana(); bildir('Uzun süre bağlanamadığın için masan kapandı'); } }); }
+      else if (tur === 'surdu') { arkadas.current.basla(); if (AppState.currentState === 'background') istek('arkaplan', { v: true, p: Platform.OS }); istek('masam').then((y) => { if (!y.tamam) return; setMasa(y.veri); if (!y.veri && yer.current.e === 'masa') { ana(); bildir('Uzun süre bağlanamadığın için masan kapandı'); } }); }
     });
     (async () => {
       await ayarYukle();
@@ -108,7 +108,7 @@ function Uygulama() {
     })();
     const dokun = dokunusDinle(setHedef);
     // Arka plandaki uygulamaya sunucu telefon bildirimi yollar; öne gelince yollamaz
-    const ap = AppState.addEventListener('change', (s) => { if (cevrimici && (s === 'background' || s === 'active')) istek('arkaplan', { v: s === 'background' }); if (s !== 'active') return; bildirimleriTemizle(); if (sunucu().uyan) sunucu().uyan(); masaCek(); });
+    const ap = AppState.addEventListener('change', (s) => { if (cevrimici && (s === 'background' || s === 'active')) istek('arkaplan', { v: s === 'background', p: Platform.OS }); if (s !== 'active') return; bildirimleriTemizle(); if (sunucu().uyan) sunucu().uyan(); masaCek(); });
     return () => { birak(); ap.remove(); dokun(); };
   }, []);
   useEffect(() => {

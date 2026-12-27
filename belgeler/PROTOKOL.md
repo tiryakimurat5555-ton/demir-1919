@@ -58,3 +58,6 @@ Eksikler: belirteçlere son kullanma tarihi (hesap başına son 5 geçerli), şi
 
 ## Turlar arası (18.5)
 `masa.ara` = {ad: 'el' | 'tur' | …, kalan: milisaniye, hazir?}. Bu sürede `g` yalnız biten turun özetidir. `hamle` isteği {k: 'araGec'} beklemeyi geçer; bağlı bütün oyuncular geçince yeni tur başlar. Eski sürümler `ara`yı bilmez: `sira` başkasını gösterir, özet ve düğme yine görünür.
+
+## Çıktı mı, başka uygulamada mı (18.7)
+`arkadaslar` satırında `uzakta` (başka uygulamada) ve `gitti` (gerçekten çıktı). `gitti` değişince `arkadas` haberi gider. Süreler sunucu.js `ayrilis` içinde.

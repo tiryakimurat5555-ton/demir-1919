@@ -58,6 +58,7 @@ export function Oyuncular(p) {
 
 const BOLUM = [['arkadas', 'Arkadaşlarım'], ['giden', 'Gönderilen istekler'], ['gelen', 'Gelen istekler'], ['engel', 'Engellenenler']];
 const BOS = { arkadas: 'Arkadaş listen boş. Tanıdığın oyuncunun kullanıcı adını yukarıya yazıp istek gönderebilirsin.', gelen: 'Bekleyen istek yok.', giden: 'Cevap bekleyen isteğin yok.', engel: 'Engellediğin kimse yok.' };
+const halSoz = (x) => (x.uzakta ? 'Başka uygulamada' : x.cevrimici ? 'Çevrimiçi' : 'Çevrimdışı');
 export function ArkadasIci(p) {
   const { istek, tik, alt, setAlt, hataSoyle, bildir } = p;
   const [v, setV] = useState(null);
@@ -70,7 +71,7 @@ export function ArkadasIci(p) {
     <Govde kayRef={p.kayRef} ust={<AltSekmeler l={BOLUM.map(([k, a]) => [k, a, v && k !== 'engel' && v[k].length])} v={alt} sec={setAlt} />}>
       {alt === 'arkadas' ? <><Girdi ad="Kullanıcı adıyla ekle" value={ad} onChangeText={setAd} maxLength={16} /><Tas stil={{ marginTop: ARA.s, marginBottom: ARA.m }} e="Arkadaşlık isteği gönder" bas={ekle} /></> : null}
       {l.map((x, i) => (x.engel ? <Satir key={x.ad} e={x.ad} son={i === l.length - 1} yan deger="Engeli kaldır" bas={async () => { const y = await istek('engelKaldir', { ad: x.ad }); if (!y.tamam) return hataSoyle(y.hata); bildir(`${x.ad} için engel kaldırıldı`); yukle(); }} />
-        : <KisiSatiri key={x.ad} x={x} p={p} bitti={yukle} son={i === l.length - 1} alt={alt === 'arkadas' ? [x.cevrimici ? 'Çevrimiçi' : 'Çevrimdışı', nerede(x)].filter(Boolean).join(', ') : `${x.seviye}. seviye`} />))}
+        : <KisiSatiri key={x.ad} x={x} p={p} bitti={yukle} son={i === l.length - 1} alt={alt === 'arkadas' ? [halSoz(x), nerede(x)].filter(Boolean).join(', ') : `${x.seviye}. seviye`} />))}
       {v && !l.length ? <Bos ikon="arkadas" metin={BOS[alt]} /> : null}
     </Govde>
   );
@@ -162,7 +163,7 @@ export function Oyuncu(p) {
       <View accessible style={{ flexDirection: 'row', gap: ARA.l, alignItems: 'center', marginBottom: ARA.m }}>
         <KisiSimge n={x.simge} boy={72} />
         <View style={{ flex: 1 }}>
-          <Yazi agirlik="agir">{[x.engel ? 'Engelledin' : x.arkadas ? 'Arkadaşın' : null, x.cevrimici ? 'Çevrimiçi' : 'Çevrimdışı'].filter(Boolean).join(', ')}</Yazi>
+          <Yazi agirlik="agir">{[x.engel ? 'Engelledin' : x.arkadas ? 'Arkadaşın' : null, halSoz(x)].filter(Boolean).join(', ')}</Yazi>
           <Yazi renk={r.soluk}>{`${x.seviye}. seviye, ${x.puan} puan`}</Yazi>
         </View>
       </View>

@@ -1,5 +1,5 @@
 // Arkadaşların çevrimiçi ve çevrimdışı olduğunu duyurur. Sunucu gelişi kendisi söyler ('arkadasGeldi'); gidişi liste değişince buradan anlaşılır.
-// Kısa kopmalar (uygulama değiştirme, ağ değişimi) duyurulmaz: BEKLE dolmadan dönen gitmemiş sayılır.
+// Uygulamadan çıkanla başka uygulamaya geçeni sunucu ayırır (18.7, x.gitti). Eski sunucu ayırmaz: orada BEKLE dolmadan dönen gitmemiş sayılır.
 export const BEKLE = 30000;
 export function arkadasIzleyici({ istek, geldi, gitti, simdi = () => Date.now(), sonra = (f, ms) => setTimeout(f, ms), iptal = (i) => clearTimeout(i) }) {
   let b = null, saat = null, sessiz = 0, tur = 0;
@@ -12,11 +12,11 @@ export function arkadasIzleyici({ istek, geldi, gitti, simdi = () => Date.now(),
     if (ilk) b = {};
     for (const ad in b) if (!l.some((x) => x.ad === ad)) delete b[ad]; // arkadaşlıktan çıkan
     for (const x of l) {
-      const e = b[x.ad];
-      if (!e) b[x.ad] = { acik: x.cevrimici, gitAn: 0 };
-      else if (x.cevrimici) { e.gitAn = 0; if (!e.acik) { e.acik = true; if (an > sessiz) geldi(x.ad); } } else if (e.acik) {
+      const e = b[x.ad], burada = x.gitti === undefined ? x.cevrimici : !x.gitti, bekle = x.gitti === undefined ? BEKLE : 0;
+      if (!e) b[x.ad] = { acik: burada, gitAn: 0 };
+      else if (burada) { e.gitAn = 0; if (!e.acik) { e.acik = true; if (an > sessiz) geldi(x.ad); } } else if (e.acik) {
         if (!e.gitAn) e.gitAn = an;
-        const k = e.gitAn + BEKLE - an;
+        const k = e.gitAn + bekle - an;
         if (k <= 0) { e.acik = false; e.gitAn = 0; gitti(x.ad); } else kalan = kalan ? Math.min(kalan, k) : k;
       }
     }
