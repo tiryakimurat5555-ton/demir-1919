@@ -169,6 +169,8 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   (altın birikip işe yaramıyordu). Bot kişiliği hükümdara göre kendiliğinden, ayarda sorulmaz (9.0 kuralı). Şartnamedeki ekran çizimi değil bizim düzenimiz kullanıldı. Akış Olay Ufku'nunkidir: d.adim + d.kuyruk; kazanç ve kayıplar `ver()` ile tek cümlede söylenir.
   Yeni bölge türü `krallik`. sade.js: ferman da tek rakibe sorulmadan oynanır, barışı bozacak kart hep sorar. Dil motoru: "35 altın" artık fiil sanılmaz. "Demir Taht" adı tanınmış bir dizinin tahtına benzer: mağazadan önce Murat'a hatırlat. testler/demirtaht.test.js.
   Denge (botlarla): Hazine Düşesi, Kara Yelken, Ejderha Beyi ve Siyah Gül güçlü; Işık Azizesi, Kızıl Simyacı, Ulu Mimar zayıf. Şartnamenin değerleri böyle.
+- 20.1 (27 Aralık, Murat: "VoiceOver konuşurken sesler çok takılıyor, sesin seviyesi birden kısılıyor… başa dönüp duruyor"): 19.3'ün iPhone'da bozduğu iki şey. Sessiz döngünün oynatıcısı değişkende tutulmuyordu, bellekten silinince döngü susuyordu (`sessizP`);
+  havuz oynatıcıları sık sık yeniden açıyor, yeni açılana da seekTo(0) uygulanıyordu, sarma çalma başladıktan sonra işleyince ses başa dönüyordu. iPhone'da sınır 60, kapatma 1,5 saniye sonra. Ses koduna dokununca iki platformu ayrı ayrı düşün. iPhone'da doğrulanmadı.
 
 ## Ses kuralı
 - Murat (27 Aralık): "bu kuralı mevcut tüm oyunlara uygulayıp yeniden efektler üretmelisin ve bundan sonra da". Bütün oyunlarda ses tarifi kartın, taşın, hamlenin oyunda yaptığı işe göre yazılır (belgeler/SES-TEMALARI.md "Ses tarifi yazma kuralı"). Yeni oyunda sorulmadan uygulanır.

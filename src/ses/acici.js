@@ -1,5 +1,5 @@
 // Paket açıcının telefondan bağımsız kısmı: hangi paket açık, hangisi açılıyor. testler/paket.test.js dener
-export function acici({ P, PAKETLER, coz }) {
+export function acici({ P, PAKETLER, coz, ara = 0 }) {
   const acik = {}, suren = {}, icinde = {};
   for (const a in P) (icinde[P[a][0]] = icinde[P[a][0]] || []).push([a, P[a][1], P[a][2], P[a][3]]);
   const ac = (ad) => {
@@ -11,6 +11,6 @@ export function acici({ P, PAKETLER, coz }) {
     adres: (ad) => { const y = P[ad] && acik[P[ad][0]]; return y ? y[ad] : null; },
     ac,
     // Masaya oturunca oyunun paketleri sırayla açılır, ilk kart sesi beklemesin
-    async hazirla(on) { for (let n = 0; n < PAKETLER.length; n++) if (on && PAKETLER[n][0].startsWith(on)) try { await ac(icinde[n][0][0]); } catch (e) { return; } },
+    async hazirla(on) { for (let n = 0; n < PAKETLER.length; n++) if (on && PAKETLER[n][0].startsWith(on)) try { const y = acik[n]; await ac(icinde[n][0][0]); if (!y && ara) await new Promise((r) => setTimeout(r, ara)); } catch (e) { return; } },
   };
 }

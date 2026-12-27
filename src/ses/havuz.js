@@ -3,9 +3,10 @@
 // Hata veren oynatıcı da atılır, yoksa o ses bir daha hiç çalmaz. Telefondan bağımsızdır, testler/havuz.test.js dener.
 // expo-audio'da remove() yalnız kayıttan siler; ses kanalını asıl release() bırakır
 export const birak = (o) => { for (const f of ['pause', 'remove', 'release']) try { o[f] && o[f](); } catch (e) {} };
-export function havuzKur({ yarat, sinir }) {
+// `bekleme`: atılan oynatıcı bu kadar sonra kapatılır; çalan ses yarıda kesilmez, kapatma işi yeni sesin başlangıcına denk gelmez (iPhone)
+export function havuzKur({ yarat, sinir, bekleme = 0 }) {
   const H = new Map(); // anahtar → oynatıcı; en son kullanılan sondadır
-  const kapat = (a) => { const p = H.get(a); H.delete(a); if (!p) return; try { p.abone && p.abone.remove(); } catch (e) {} birak(p.o); };
+  const kapat = (a) => { const p = H.get(a); H.delete(a); if (!p) return; try { p.abone && p.abone.remove(); } catch (e) {} bekleme ? setTimeout(() => birak(p.o), bekleme) : birak(p.o); };
   return {
     al(a) {
       const v = H.get(a); if (v) { H.delete(a); H.set(a, v); return v.o; }
