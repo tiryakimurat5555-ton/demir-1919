@@ -1,0 +1,682 @@
+En attente
+Sélectionné, {0}, {1}
+Sélectionné, {0}
+Champ suivant
+Fermer le clavier
+Afficher le mot de passe
+Masquer le mot de passe
+Retour
+Annuler
+|10
+À toi : {0}
+Adversaire : {0}
+{0} de l'adversaire
+Sélectionné
+Injouable
+Ce que ça fait
+Tu ne peux pas jouer ça maintenant
+Ce n'est pas ton tour
+okey
+dé
+|20
+Ta main
+main
+Vide
+Ta réponse
+Sélection annulée
+Sélectionné. Peut aller en : {0}
+Ce que tu peux jouer
+Où déplacer {0} ?
+Destination possible
+Pion sur la barre
+|30
+Case {0}
+Sortis : toi {0}, adversaire {1}
+Du début à la fin : {0}
+Prendre {0}
+Trous de l'adversaire, de un à six : {0}
+Toi
+{0} miles
+bouclier
+trou de ver
+présent
+|40
+route
+piste
+espace
+{0}, déplié
+{0}, replié
+Ton vaisseau
+Carte
+À la table
+Ta voiture
+Voitures
+|50
+SENS
+Joker
+protection
+miles
+carte
+pion
+Thé
+Tulipe
+Chat
+Poisson
+|60
+Note
+Lune
+Clé
+Oiseau
+Grenade
+Voilier
+Montagne
+Étoile
+On joue à {0} sur Masabaşı, viens aussi. Table numéro {1}.
+Messages et invitations
+|70
+{0} et {1}
+Trèfle
+Carreau
+Cœur
+Pique
+As
+Valet
+Dame
+Roi
+points
+|80
+terminé
+La partie se termine sur une égalité.
+La partie est finie. Tu as gagné !
+La partie est finie. {0} a gagné.
+On ne peut pas commencer avec ce nombre de joueurs.
+La partie n'est pas en cours.
+Coup non valable.
+Ce n'est pas ton tour.
+Ce coup n'est pas possible maintenant.
+Pion sur la barre, {0}
+|90
+Case {0}, {1}
+{0} : aucun
+Commence bientôt : {0}
+Terminé : {0}
+Commencer sans attendre
+question
+Jaune
+Bleu
+Noir
+Rouge
+|100
+Okey
+Faux joker
+Quart de finale
+Demi-finale
+Finale
+On ne peut pas envoyer un message vide.
+Demande inconnue.
+Tu dois d'abord te connecter.
+Un problème inattendu est survenu, réessaie.
+{0} s'est déconnecté, la table enregistrée n'a pas été ouverte.
+|110
+Un joueur s'est déconnecté, la table enregistrée n'a pas été ouverte.
+{0} est de retour, le bot qui jouait à sa place est parti.
+{0} n'est pas revenu, un bot joue à sa place.
+{0} n'est pas revenu et a quitté la table.
+Ta partie de {0} en suspens est dans tes tables enregistrées.
+La table que tu regardais a été fermée.
+Tu écris trop vite, attends quelques secondes.
+personne
+tout le monde
+envoyées
+|120
+Masabaşı
+{0} a envoyé un message vocal
+{0} t'a écrit
+Tu n'es à aucune table en ce moment.
+Quelqu'un s'est connecté à ton compte depuis un autre appareil.
+L'adresse mail semble incorrecte. Vérifie-la ou laisse le champ vide.
+Le mot de passe doit avoir au moins 6 caractères.
+Le mot de passe peut avoir au plus 64 caractères.
+Le temps de {0} est écoulé, un bot a joué à sa place.
+pénalité
+|130
+Ton temps est écoulé, un bot a joué à ta place.
+Le jeu du jour a été gagné.
+Tu as gagné le jeu du jour et reçois 50 points de plus. {0} jours de suite.
+Tu as gagné le jeu du jour et reçois 50 points de plus.
+Le tournoi est fini, tu es éliminé au tour {0}.
+Tu remportes le tournoi et reçois 100 points de plus.
+Tu passes le tour, la suite : {0}.
+{0} a quitté la table, un bot joue à sa place.
+Seule la personne qui a créé la table peut faire ça.
+La table ne peut pas être modifiée pendant un match de tournoi.
+|140
+{0} est venu regarder la partie.
+Cette partie enregistrée est introuvable.
+{0} n'est pas en ligne. La table ne s'ouvre que si vous êtes là tous les deux.
+{0} est à une autre table. Réessaie quand sa place sera libre.
+{0} regarde une autre table. Réessaie ensuite.
+La partie enregistrée reprend là où elle s'était arrêtée.
+La table enregistrée est ouverte.
+Le nom d'utilisateur doit avoir de 3 à 16 caractères : lettres, chiffres, tiret et tiret bas.
+Ce nom d'utilisateur est déjà pris, essaies-en un autre.
+Nom d'utilisateur ou mot de passe incorrect.
+|150
+Écris ton nom d'utilisateur ou ton adresse mail.
+Impossible d'envoyer des mails en ce moment.
+Il n'y a pas de compte à ce nom.
+Aucune adresse mail n'est liée à ce compte, le mot de passe ne peut pas être réinitialisé.
+Trois codes ont été envoyés à ce compte dans la dernière heure. Réessaie plus tard.
+Ton code de mot de passe Masabaşı : {0}
+Bonjour {0},⏎⏎Ton code pour réinitialiser ton mot de passe Masabaşı : {1}⏎⏎Le code est valable 15 minutes. Dans l'application, saisis le code et ton nouveau mot de passe.⏎⏎Si tu n'as rien demandé, supprime simplement ce mail, ton mot de passe ne change pas.
+Le mail n'a pas pu être envoyé. Réessaie plus tard.
+Le code a expiré ou a été essayé trop de fois. Demandes-en un nouveau.
+Code incorrect. Vérifie les six chiffres du mail.
+|160
+Mot de passe incorrect, l'adresse mail n'a pas changé.
+Ta session a expiré, reconnecte-toi.
+Cette icône n'existe pas.
+Ton mot de passe actuel est incorrect.
+Mot de passe incorrect, le compte n'a pas été supprimé.
+blocage
+Les règles ne changent pas dans un match de tournoi.
+Seule la personne qui a créé la table peut changer les options.
+Les règles ne peuvent pas changer pendant la partie.
+Seule la personne qui a créé la table peut l'enregistrer.
+|170
+Un match de tournoi ne s'enregistre pas.
+Cette partie est finie. Tu pourras l'enregistrer après l'avoir relancée.
+Une table s'enregistre une fois la partie commencée.
+Tu peux enregistrer 20 tables au plus. Supprimes-en d'abord une ancienne.
+{0} a enregistré la table. La partie est dans tes tables enregistrées.
+La table que tu regardais a été enregistrée et fermée.
+Tu es déjà à une table. Quitte-la d'abord.
+Il y a déjà un appel pour cette partie, la réponse est attendue.
+Cette partie ne peut pas être ouverte avec {0}.
+{0} t'attend dans votre partie enregistrée de {1}
+|180
+{0} n'est pas en ligne, une notification a été envoyée. Réessaie plus tard.
+{0} n'a pas répondu, la table enregistrée n'a pas été ouverte.
+Cet appel a expiré.
+{0} ne peut pas jouer maintenant. Votre partie enregistrée est conservée.
+Quitte d'abord la table où tu es.
+{0} a quitté votre partie enregistrée de {1}, la table a été supprimée.
+Ce jeu n'existe pas.
+Il n'y a pas de table avec ce numéro.
+Tu ne peux pas rejoindre cette table.
+{0} est de retour à la table.
+|190
+Tu ne peux pas rejoindre un match de tournoi.
+{0} s'est assis à la table.
+On ne peut pas ajouter de bot pendant la partie.
+La table est pleine.
+Le bot {0} s'est assis à la table.
+La personne qui a créé la table t'en a retiré.
+Ce joueur n'est plus à la table.
+{0} a été retiré de la table.
+Cette place ne peut pas être libérée.
+On ne peut pas retirer de bot pendant la partie. Tu peux mettre un vrai joueur à sa place.
+|200
+{0} a été retiré de la table, le bot {1} prend sa place.
+Le bot {0} a été retiré de la table.
+Cette place n'existe plus.
+Un vrai joueur occupe cette place.
+{0} entre dans la partie à la place du bot {1}.
+{0} entre dans la partie à la place de {1}.
+On ne peut pas changer de place pendant la partie.
+{0} et {1} ont échangé leurs places.
+Seule la personne qui a créé la table peut lancer la partie.
+Ce match de tournoi est fini.
+|210
+La partie est déjà en cours.
+Il n'y a pas assez de joueurs à la table pour une nouvelle partie.
+Commence bientôt : {0}.
+Il n'y a pas d'aide à cette table.
+L'aide est donnée quand c'est ton tour.
+Aucun coup à proposer pour l'instant.
+Aucun coup à annuler.
+Le dernier coup a été annulé.
+Il n'y a pas de tournoi avec ce jeu.
+Tu n'as pas de tournoi en cours.
+|220
+Écris d'abord le nom d'utilisateur.
+Tu ne peux pas t'ajouter toi-même.
+Aucun joueur à ce nom.
+Ce joueur est déjà ton ami.
+Tu as bloqué ce joueur. Débloque-le d'abord.
+Tu as déjà envoyé une demande à ce joueur, la réponse est attendue.
+Ce joueur n'accepte pas les demandes d'ami.
+Tu as beaucoup de demandes sans réponse. Retires-en d'abord quelques-unes.
+{0} t'a envoyé une demande d'ami
+Cette demande n'existe plus.
+|230
+{0} a accepté ta demande d'ami
+Ce joueur est introuvable.
+Ce joueur ne peut pas être bloqué.
+Cette date n'est pas valable. Vérifie le jour, le mois et l'année.
+Cette option n'existe pas.
+Ce pays n'est pas dans la liste.
+Ce joueur n'est pas en ligne.
+Ce joueur ne souhaite pas d'invitations.
+{0} t'invite à sa table de {1}
+Ce joueur ne souhaite pas de messages privés.
+|240
+Les messages vocaux sont indisponibles pour l'instant.
+L'enregistrement n'a pas pu être envoyé, réessaie.
+Tu as envoyé trop de messages vocaux en une heure, réessaie plus tard.
+Message vocal, {0} secondes
+Ce message vocal est introuvable.
+Ce message vocal a expiré.
+Les notifications n'ont pas pu être activées.
+On ne peut pas regarder cette table.
+partie en cours
+partie finie
+|250
+attend des joueurs
+Créer une table de {0}
+nouveau
+Créer une nouvelle table
+Jeu du jour : {0}
+gagné aujourd'hui, {0} jours de suite
+gagné aujourd'hui
+50 points si tu gagnes, {0} jours de suite
+50 points si tu gagnes
+Tables ouvertes
+|260
+{0} tables
+Tables enregistrées
+coupes
+Tournoi
+Classement
+Réglages
+Nouvelle table
+Jouer tout de suite avec un bot
+Lire les règles
+Règles de {0}
+|270
+Fermer
+Une table de {0} attend des joueurs
+S'asseoir à la table de {0}, {1} personnes, {2} au plus
+Rejoindre avec un numéro de table
+Ta place t'attend, {0}. À la table : {1}
+Regarder, partie en cours. À la table : {0}
+Regarder, table pleine. À la table : {0}
+Créée par {0}, {1} personnes, {2} au plus
+Aucune table ouverte. Si tu en crées une, les autres la verront ici et pourront la rejoindre.
+Aucune table ouverte. Quand l'application sera connectée au serveur, les tables des joueurs apparaîtront ici.
+|280
+Numéro de table
+Numéro
+S'asseoir à la table
+Quitter la partie enregistrée
+Supprimer la partie
+Tu as quitté la partie enregistrée, elle a été supprimée
+Partie supprimée
+Demande envoyée à {0}. La table s'ouvrira à son arrivée.
+Avec {0}, {1}
+Supprimer une partie
+|290
+Tu n'as pas de table enregistrée. Pendant la partie, tu peux enregistrer la table dans Options ; la partie reprend là où elle s'est arrêtée.
+Quelle partie supprimer ?
+Supprimer la partie de {0} ?
+La partie est aussi supprimée pour {0}, qui sera prévenu.
+Messages privés
+Invitations à une table
+Demandes d'ami
+Appels aux parties enregistrées
+Notifications activées
+Notifications non autorisées
+|300
+Les notifications n'ont pas pu être activées, réessaie plus tard
+Notifications
+Autoriser dans les réglages du téléphone
+Activer les notifications
+Non
+Oui
+Langue
+Langue modifiée
+Son et voix
+Effets sonores
+|310
+Faible
+Normal
+Fort
+Son d'ambiance
+Vibration
+Vitesse du jeu
+Lente
+Rapide
+Annonces
+Avec VoiceOver
+|320
+Avec TalkBack
+Voix de l'application
+Les événements du jeu seront lus ainsi
+Vitesse de la voix
+Très rapide
+La voix aura cette vitesse
+Apparence
+Taille du texte
+Grand
+Très grand
+|330
+Couleurs
+Prune
+Bleu marine
+forêt
+Vert forêt
+Contraste élevé
+Compte
+Qui peut t'écrire et t'inviter
+Tout le monde
+Mes amis seulement
+|340
+Personne
+Adresse mail
+Non ajoutée
+Changer de mot de passe
+Se déconnecter
+Supprimer le compte
+supprimer
+Masabaşı {0}. Créé par Murat. Police Atkinson Hyperlegible Next, Braille Institute.
+Si tu oublies ton mot de passe, le code arrive à cette adresse. Elle n'est montrée à personne.
+Ton mot de passe
+|350
+Enregistrer
+Ton adresse mail est enregistrée
+Ton adresse mail est supprimée
+Mot de passe actuel
+Nouveau mot de passe
+Changer le mot de passe
+Ton mot de passe a changé
+Se déconnecter ?
+Si tu es à une table, tu la quittes aussi. Ton compte et tes points sont conservés.
+Ton compte, tes points et ta liste d'amis seront supprimés définitivement, sans retour possible. Écris ton mot de passe pour confirmer.
+|360
+Mot de passe
+Supprimer définitivement le compte
+Les deux mots de passe sont différents.
+Saisis le code
+Réinitialise ton mot de passe
+Créer un compte
+Se connecter
+Jeux de cartes, de tuiles, de dés et de plateau. Assieds-toi, écoute, joue.
+Nous avons envoyé un code à six chiffres à l'adresse mail de ton compte. S'il n'arrive pas, regarde aussi dans les courriers indésirables. Le code est valable 15 minutes.
+Si ton compte a une adresse mail, nous y enverrons un code.
+|370
+Nom d'utilisateur ou adresse mail
+Code reçu par mail
+Changer le mot de passe et entrer
+Envoyer le code
+Nom d'utilisateur
+De 3 à 16 caractères. Lettres, chiffres, tiret et tiret bas.
+Au moins 6 caractères.
+Mot de passe, encore une fois
+Adresse mail, facultative
+Ton adresse mail sert si tu oublies ton mot de passe. Sans elle, un mot de passe oublié ne peut pas être récupéré. Elle n'est montrée à personne.
+|380
+Créer le compte
+Mot de passe oublié
+janvier
+février
+mars
+avril
+mai
+juin
+juillet
+août
+|390
+septembre
+octobre
+novembre
+décembre
+Non précisé
+Femme
+Homme
+Débloquer
+{0} n'est plus bloqué
+Voir le profil
+|400
+Envoyer un message
+Accepter sa demande
+{0} est maintenant ton ami
+Refuser sa demande
+Demande refusée
+Retirer la demande
+Demande retirée
+Ajouter comme ami
+Demande envoyée à {0}
+Inviter à la table
+|410
+Invitation envoyée à {0}
+S'asseoir à sa table
+Regarder sa partie
+Retirer des amis
+{0} n'est plus dans tes amis
+Signaler
+Ton signalement est enregistré
+Bloquer
+{0} est bloqué et ne peut plus t'écrire ni venir à ta table
+À une table de {0}, attend des joueurs
+|420
+À une table de {0}
+joueurs
+Joueurs en ligne, {0}
+Joueurs en ligne
+Ami
+Libre
+Niveau {0}
+Il n'y a personne d'autre que toi en ce moment.
+Quand l'application sera connectée au serveur, tous les joueurs en ligne apparaîtront ici.
+Mes amis
+|430
+Demandes envoyées
+Demandes reçues
+Bloqués
+Ta liste d'amis est vide. Écris en haut le nom d'utilisateur d'une personne que tu connais et envoie une demande.
+Aucune demande en attente.
+Tu n'as pas de demande sans réponse.
+Tu n'as bloqué personne.
+Dans une autre application
+En ligne
+Hors ligne
+|440
+Ajouter par nom d'utilisateur
+Envoyer une demande d'ami
+{0} parties, {1} victoires
+infos
+Mes informations
+Mes jeux
+{0}, niveau {1}, {2} points, encore {3} points jusqu'au niveau suivant
+Niveau {0}, {1} points
+Date d'inscription
+Date de naissance
+|450
+Genre
+Pays
+Modifier le profil
+Tu as joué {0} parties et gagné {1}, soit {2} pour cent. Tu as {3} coupes de tournoi. Tu as terminé {4} pour cent de tes parties.
+Tu as joué {0} parties et gagné {1}, soit {2} pour cent. Tu as {3} coupes de tournoi.
+Tu as joué {0} parties et gagné {1}, soit {2} pour cent. Tu as terminé {3} pour cent de tes parties.
+Tu as joué {0} parties et gagné {1}, soit {2} pour cent.
+Tu n'as encore terminé aucune partie.
+Icône
+Genre, {0}
+|460
+Rien de tout cela n'est obligatoire. Ton genre et ton pays sont visibles sur ton profil, ton âge seulement par tes amis. Ta date de naissance n'est montrée à personne. Si tu as moins de 18 ans, ton âge non plus.
+Jour
+Mois, en chiffres
+Année
+Ta date de naissance est enregistrée
+Supprimer la date de naissance
+Ta date de naissance est supprimée
+Chercher un pays
+Supprimer le pays
+Ton pays est supprimé
+|470
+Ton pays : {0}
+Aucun pays à ce nom.
+Choisis ton icône
+Ton icône est maintenant : {0}
+Âge
+Jeu
+Aucun pour l'instant
+Parties terminées
+{0} pour cent
+Tu l'as bloqué
+|480
+Ce que tu peux faire
+Ses jeux préférés
+Bonjour
+Bonne chance
+Beau coup
+Un instant
+Bravo
+Merci
+Encore une ?
+À bientôt
+|490
+{0} a quitté la table.
+{0} écrit : {1}
+C'est ton tour. {0}.
+C'est ton tour.
+Table
+Retour aux jeux
+Au tour de {0}
+Partie finie
+En attente d'une nouvelle partie
+{0}, tu regardes
+|500
+Arrêter de regarder
+Joueurs
+Ce qui s'est passé
+Bloquer, masquer ses messages
+{0} est bloqué
+Retour à la discussion
+Message
+Envoyer
+Toi : {0}
+Bot {0}
+|510
+Options
+Ajouter un bot
+Masquer la table
+Rendre la table publique
+Quitter la table
+La table est masquée. Elle n'apparaît pas dans la liste.
+La table est publique. Tout le monde la voit dans la liste.
+{0}, regarde
+À la table {0}, {1} au plus
+Table pleine
+|520
+Mettre un joueur à la place du bot
+Échanger les places
+Retirer un joueur de la table
+Publique en ce moment
+Masquée en ce moment
+Inviter un ami
+Discussion
+Réglages du jeu
+Règles
+Enregistrer la table
+|530
+Table enregistrée. Tu peux la reprendre depuis les tables enregistrées.
+Qui retirer de la table ?
+Si tu retires quelqu'un en pleine partie, un bot prend sa place.
+Qui prend la place de {0} ?
+Avec qui {0} échange sa place ?
+Quel bot remplacer ?
+Qui change de place ?
+L'ami qui arrive regarde d'abord. Dans Options, tu peux le mettre à la place d'un bot.
+Une notification sera envoyée
+Notification envoyée au téléphone de {0}
+|540
+Partager le lien
+Partage impossible
+Copier le numéro de table
+Numéro de table copié
+Copie impossible
+Abandonner la partie
+Si tu abandonnes, ton adversaire gagne.
+Tu ne peux abandonner que quand c'est ton tour.
+La table se ferme.
+La table reste à l'autre joueur.
+|550
+Si tu quittes le match, tu es éliminé du tournoi.
+La partie reste inachevée et tu ne reçois pas de points.
+Quitter
+Pour commencer, il manque {0} joueurs. Attends que quelqu'un arrive ou ajoute un bot dans Options.
+Ce jeu ne se joue pas à autant de personnes.
+Lancer la partie
+{0} lancera la partie.
+Table publique, numéro {0}
+Table masquée, numéro {0}
+Assis, {0}, {1} au plus
+|560
+Bot
+Connexion perdue
+Joueur
+Retirer de la table
+Spectateurs : {0}
+Retour à la table
+Choisis d'abord dans ta main.
+Tu peux en choisir {0} au plus.
+Retiré, {0} sélectionnés
+Retiré, rien de sélectionné
+|570
+Choisi, {0} sélectionnés
+Choisi, rien de sélectionné
+Dans {1} secondes commence : {0}
+C'est ton tour
+{0} joue
+{0}. {1} secondes
+En attente des autres joueurs
+Toi : {0}.
+Terminé
+Égalité
+|580
+Tu as gagné
+Tu as perdu
+Ta place : {0}
+Annuler la sélection
+Sélection effacée
+Annuler ton coup
+Lire ta main
+Lire la table
+Ordre : {0}
+Toi {0}
+|590
+, {0} secondes
+{0}. Toi
+moins {0} {1}
+Tu gagnes {0} points au classement
+Retour au tournoi
+Rejouer
+{0} peut lancer la nouvelle partie.
+Dire
+Retour au jeu
+Ordre des tuiles
+|600
+Menu
+Messages
+{0} nouveaux
+Amis
+{0} demandes
+Sans limite
+{0} jeux
+{0} personnes
+{0} à {1} personnes
+{0} {1}, environ {2}.
+|610
+Variantes
+{0} cartes exclues
+Retour aux réglages
+Réglages de {0}
+Seul {0}, qui a créé la table, peut changer les options.
+Les règles peuvent être changées après la partie.
+{0} cartes autorisées
+Temps par tour
+Discussion générale
+Quand l'application sera connectée au serveur, tu pourras discuter ici avec tous les joueurs.
+|620
+Messages, du plus récent au plus ancien

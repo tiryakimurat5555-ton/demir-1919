@@ -1,0 +1,620 @@
+Bekleniyor	Warten
+Seçili, {0}, {1}	Ausgewählt, {0}, {1}
+Seçili, {0}	Ausgewählt, {0}
+Sonraki kutu	Nächstes Feld
+Klavyeyi kapat	Tastatur schließen
+Parolayı göster	Passwort anzeigen
+Parolayı gizle	Passwort verbergen
+Geri	Zurück
+Vazgeç	Abbrechen
+Senin: {0}	Deine: {0}
+Rakibin: {0}	Gegner: {0}
+Rakibin {0}	Gegner: {0}
+Seçili	Ausgewählt
+Oynanmaz	Nicht spielbar
+Ne işe yarar	Was sie bewirkt
+Bu şimdi oynanmaz	Das kannst du jetzt nicht spielen
+Sıra sende değil	Du bist nicht dran
+okey	Okey
+zar	Würfel
+Elin	Deine Hand
+el	Hand
+Boş	Leer
+Yanıtın	Deine Antwort
+Seçim kaldırıldı	Auswahl aufgehoben
+Seçildi. Gider: {0}	Ausgewählt. Kann ziehen nach: {0}
+Oynayabileceklerin	Was du spielen kannst
+{0} nereye?	Wohin mit {0}?
+Gidilebilir	Mögliches Ziel
+Kırık pul	Stein auf der Bar
+{0}. hane	Feld {0}
+Toplanan: sen {0}, rakip {1}	Herausgenommen: du {0}, Gegner {1}
+Baştan sona: {0}	Von Anfang bis Ende: {0}
+Al, {0}	Nimm {0}
+Rakibin kuyuları, birden altıya: {0}	Mulden des Gegners, eins bis sechs: {0}
+Sen	Du
+{0} mil	{0} Meilen
+kalkan	Schild
+solucan	Wurmloch
+var	vorhanden
+yol	Weg
+pist	Strecke
+uzay	Weltraum
+{0}, açık	{0}, aufgeklappt
+{0}, kapalı	{0}, zugeklappt
+Gemin	Dein Schiff
+Harita	Karte
+Masadakiler	Am Tisch
+Aracın	Dein Auto
+Araçlar	Autos
+YÖN	RICHTUNG
+Joker	Joker
+koruma	Schutz
+mil	Meilen
+kart	Karte
+pul	Stein
+Çay	Tee
+Lale	Tulpe
+Kedi	Katze
+Balık	Fisch
+Nota	Note
+Ay	Mond
+Anahtar	Schlüssel
+Kuş	Vogel
+Nar	Granatapfel
+Yelkenli	Segelboot
+Dağ	Berg
+Yıldız	Stern
+Masabaşı'nda {0} oynuyoruz, sen de gel. Masa numarası {1}.	Wir spielen {0} bei Masabaşı, komm dazu. Tischnummer {1}.
+Mesajlar ve davetler	Nachrichten und Einladungen
+{0} ve {1}	{0} und {1}
+Sinek	Kreuz
+Karo	Karo
+Kupa	Herz
+Maça	Pik
+As	Ass
+Vale	Bube
+Kız	Dame
+Papaz	König
+puan	Punkte
+bitti	beendet
+Oyun berabere bitti.	Das Spiel endet unentschieden.
+Oyun bitti. Kazandın!	Das Spiel ist vorbei. Du hast gewonnen!
+Oyun bitti. {0} kazandı.	Das Spiel ist vorbei. {0} hat gewonnen.
+Bu oyuncu sayısıyla başlanamaz.	Mit dieser Spielerzahl kann nicht begonnen werden.
+Oyun şu anda oynanmıyor.	Das Spiel läuft gerade nicht.
+Geçersiz hamle.	Ungültiger Zug.
+Sıra sende değil.	Du bist nicht dran.
+Bu hamle şu anda yapılamaz.	Dieser Zug ist jetzt nicht möglich.
+Kırık pul, {0}	Stein auf der Bar, {0}
+{0}. hane, {1}	Feld {0}, {1}
+{0}: hiçbiri	{0}: keine
+Yeni {0} birazdan başlıyor	Gleich beginnt: {0}
+Biten {0}	Beendet: {0}
+Beklemeden başla	Ohne Warten beginnen
+soru	Frage
+Sarı	Gelb
+Mavi	Blau
+Siyah	Schwarz
+Kırmızı	Rot
+Okey	Okey
+Sahte okey	Falscher Joker
+Çeyrek final	Viertelfinale
+Yarı final	Halbfinale
+Final	Finale
+Boş mesaj gönderilemez.	Leere Nachrichten können nicht gesendet werden.
+Bilinmeyen istek.	Unbekannte Anfrage.
+Önce giriş yapmalısın.	Du musst dich zuerst anmelden.
+Beklenmeyen bir sorun oldu, yeniden dene.	Ein unerwarteter Fehler ist aufgetreten, versuche es noch einmal.
+{0} çevrimdışı oldu, kayıtlı masa açılmadı.	{0} ist offline gegangen, der gespeicherte Tisch wurde nicht geöffnet.
+Oyuncu çevrimdışı oldu, kayıtlı masa açılmadı.	Ein Spieler ist offline gegangen, der gespeicherte Tisch wurde nicht geöffnet.
+{0} geri döndü, yerine oynayan bot gitti.	{0} ist zurück, der Ersatzbot ist gegangen.
+{0} geri dönmedi, yerine bot oynuyor.	{0} ist nicht zurückgekommen, ein Bot spielt weiter.
+{0} geri dönmedi, masadan kalktı.	{0} ist nicht zurückgekommen und hat den Tisch verlassen.
+Yarım kalan {0} oyunun Kayıtlı masalar listende.	Dein unterbrochenes Spiel {0} steht in deinen gespeicherten Tischen.
+İzlediğin masa kapandı.	Der Tisch, bei dem du zugesehen hast, wurde geschlossen.
+Çok hızlı yazıyorsun, birkaç saniye bekle.	Du schreibst zu schnell, warte ein paar Sekunden.
+kimse	niemand
+herkes	alle
+giden	gesendet
+Masabaşı	Masabaşı
+{0} sesli mesaj gönderdi	{0} hat eine Sprachnachricht geschickt
+{0} sana yazdı	{0} hat dir geschrieben
+Şu anda bir masada değilsin.	Du sitzt gerade an keinem Tisch.
+Hesabına başka bir cihazdan girildi.	Dein Konto wurde auf einem anderen Gerät angemeldet.
+Mail adresi doğru görünmüyor. Kontrol et ya da boş bırak.	Die E-Mail-Adresse scheint nicht zu stimmen. Prüfe sie oder lass das Feld leer.
+Parola en az 6 karakter olmalı.	Das Passwort muss mindestens 6 Zeichen haben.
+Parola en çok 64 karakter olabilir.	Das Passwort darf höchstens 64 Zeichen haben.
+{0} süresini doldurdu, yerine bot oynadı.	Die Zeit von {0} ist abgelaufen, ein Bot hat gespielt.
+ceza	Strafe
+Süren doldu, yerine bot oynadı.	Deine Zeit ist abgelaufen, ein Bot hat für dich gespielt.
+Günün oyunu kazanıldı.	Das Spiel des Tages wurde gewonnen.
+Günün oyununu kazandın, 50 puan daha aldın. {0} gün üst üste.	Du hast das Spiel des Tages gewonnen und bekommst 50 Extrapunkte. {0} Tage in Folge.
+Günün oyununu kazandın, 50 puan daha aldın.	Du hast das Spiel des Tages gewonnen und bekommst 50 Extrapunkte.
+Turnuva bitti, {0} turunda elendin.	Das Turnier ist vorbei, du bist in der Runde {0} ausgeschieden.
+Şampiyon oldun, 100 puan daha aldın.	Du bist Turniersieger und bekommst 100 Extrapunkte.
+Turu geçtin, sırada {0} var.	Du bist eine Runde weiter, als Nächstes kommt: {0}.
+{0} masadan ayrıldı, yerine bot oynuyor.	{0} hat den Tisch verlassen, ein Bot spielt weiter.
+Bunu yalnız masayı kuran yapabilir.	Das kann nur, wer den Tisch eröffnet hat.
+Turnuva maçında masa değiştirilemez.	Während eines Turnierspiels kann der Tisch nicht geändert werden.
+{0} masaya izleyici olarak geldi.	{0} schaut jetzt am Tisch zu.
+Bu kayıt bulunamadı.	Dieser Spielstand wurde nicht gefunden.
+{0} şu anda çevrimiçi değil. Masa ancak o da buradayken açılır.	{0} ist gerade nicht online. Der Tisch lässt sich nur gemeinsam öffnen.
+{0} başka bir masada oturuyor. O masadan kalkınca yeniden dene.	{0} sitzt an einem anderen Tisch. Versuche es noch einmal, wenn der Platz verlassen wurde.
+{0} başka bir masayı izliyor. İzlemeyi bırakınca yeniden dene.	{0} schaut an einem anderen Tisch zu. Versuche es danach noch einmal.
+Kayıtlı oyun kaldığı yerden sürüyor.	Das gespeicherte Spiel geht dort weiter, wo es aufgehört hat.
+Kayıtlı masa açıldı.	Der gespeicherte Tisch wurde geöffnet.
+Kullanıcı adı 3 ile 16 karakter olmalı; harf, rakam, tire ve alt çizgi kullanabilirsin.	Der Benutzername muss 3 bis 16 Zeichen haben; erlaubt sind Buchstaben, Ziffern, Binde- und Unterstrich.
+Bu kullanıcı adı alınmış, başka bir ad dene.	Dieser Benutzername ist vergeben, versuche einen anderen.
+Kullanıcı adı ya da parola yanlış.	Benutzername oder Passwort ist falsch.
+Kullanıcı adını ya da mail adresini yaz.	Gib deinen Benutzernamen oder deine E-Mail-Adresse ein.
+Şu anda mail gönderilemiyor.	Zurzeit können keine E-Mails gesendet werden.
+Bu adda bir hesap yok.	Es gibt kein Konto mit diesem Namen.
+Bu hesaba mail adresi eklenmemiş, parola yenilenemez.	Für dieses Konto ist keine E-Mail-Adresse hinterlegt, das Passwort kann nicht zurückgesetzt werden.
+Bu hesaba son bir saatte üç kod gönderildi. Biraz sonra yeniden dene.	An dieses Konto wurden in der letzten Stunde drei Codes gesendet. Versuche es später noch einmal.
+Masabaşı parola kodun: {0}	Dein Masabaşı-Passwortcode: {0}
+Merhaba {0},⏎⏎Masabaşı parolanı yenilemek için kodun: {1}⏎⏎Kod 15 dakika geçerli. Uygulamada kodu ve yeni parolanı yaz.⏎⏎Bunu sen istemediysen bu maili silmen yeterli, parolan değişmez.	Hallo {0},⏎⏎dein Code zum Zurücksetzen deines Masabaşı-Passworts: {1}⏎⏎Der Code gilt 15 Minuten. Gib in der App den Code und dein neues Passwort ein.⏎⏎Wenn du das nicht angefordert hast, lösche diese E-Mail einfach, dein Passwort bleibt unverändert.
+Mail şu anda gönderilemedi. Biraz sonra yeniden dene.	Die E-Mail konnte gerade nicht gesendet werden. Versuche es später noch einmal.
+Kodun süresi doldu ya da çok deneme yapıldı. Yeni kod iste.	Der Code ist abgelaufen oder wurde zu oft falsch eingegeben. Fordere einen neuen an.
+Kod yanlış. Maildeki altı rakamı kontrol et.	Der Code ist falsch. Prüfe die sechs Ziffern in der E-Mail.
+Parola yanlış, mail adresi değişmedi.	Falsches Passwort, die E-Mail-Adresse wurde nicht geändert.
+Oturumun süresi dolmuş, yeniden giriş yap.	Deine Sitzung ist abgelaufen, melde dich neu an.
+Böyle bir simge yok.	Dieses Symbol gibt es nicht.
+Şu anki parolan yanlış.	Dein aktuelles Passwort ist falsch.
+Parola yanlış, hesap silinmedi.	Falsches Passwort, das Konto wurde nicht gelöscht.
+engel	blockiert
+Turnuva maçında kurallar değişmez.	In einem Turnierspiel ändern sich die Regeln nicht.
+Seçenekleri yalnız masayı kuran değiştirebilir.	Nur wer den Tisch eröffnet hat, kann die Optionen ändern.
+Oyunun kuralları oyun sürerken değiştirilemez.	Die Spielregeln können während des Spiels nicht geändert werden.
+Masayı yalnız kuran kaydedebilir.	Nur wer den Tisch eröffnet hat, kann ihn speichern.
+Turnuva maçı kaydedilmez.	Turnierspiele können nicht gespeichert werden.
+Bu oyun bitti. Yeniden başlatınca kaydedebilirsin.	Dieses Spiel ist vorbei. Nach einem Neustart kannst du es speichern.
+Masa oyun başladıktan sonra kaydedilebilir.	Ein Tisch kann erst nach Spielbeginn gespeichert werden.
+En çok 20 masa kaydedebilirsin. Önce eskilerden birini sil.	Du kannst höchstens 20 Tische speichern. Lösche zuerst einen alten.
+{0} masayı kaydetti. Oyun Kayıtlı masalar listende.	{0} hat den Tisch gespeichert. Das Spiel steht in deinen gespeicherten Tischen.
+İzlediğin masa kaydedilip kapatıldı.	Der Tisch, bei dem du zugesehen hast, wurde gespeichert und geschlossen.
+Zaten bir masadasın. Önce o masadan ayrıl.	Du sitzt schon an einem Tisch. Verlasse ihn zuerst.
+Bu oyun için zaten bir çağrı var, cevap bekleniyor.	Für dieses Spiel läuft schon eine Anfrage, die Antwort steht aus.
+{0} ile bu oyun açılamaz.	Mit {0} kann dieses Spiel nicht geöffnet werden.
+{0} kayıtlı {1} oyununuza seni bekliyor	{0} wartet in eurem gespeicherten Spiel {1} auf dich
+{0} şu anda çevrimiçi değil, telefonuna bildirim gönderildi. Gelince yeniden dene.	{0} ist gerade nicht online, eine Mitteilung wurde gesendet. Versuche es später noch einmal.
+{0} cevap vermedi, kayıtlı masa açılmadı.	{0} hat nicht geantwortet, der gespeicherte Tisch wurde nicht geöffnet.
+Bu çağrının süresi dolmuş.	Diese Anfrage ist abgelaufen.
+{0} şimdi oynayamıyor. Kayıtlı oyununuz duruyor.	{0} kann gerade nicht spielen. Euer gespeichertes Spiel bleibt erhalten.
+Önce bulunduğun masadan ayrıl.	Verlasse zuerst deinen Tisch.
+{0} kayıtlı {1} oyununuzdan ayrıldı, kayıtlı masa silindi.	{0} hat euer gespeichertes Spiel {1} verlassen, der Tisch wurde gelöscht.
+Böyle bir oyun yok.	Dieses Spiel gibt es nicht.
+Bu numarada bir masa yok.	Es gibt keinen Tisch mit dieser Nummer.
+Bu masaya katılamazsın.	Du kannst diesem Tisch nicht beitreten.
+{0} masaya geri döndü.	{0} ist an den Tisch zurückgekehrt.
+Turnuva maçına katılamazsın.	Turnierspielen kannst du nicht beitreten.
+{0} masaya oturdu.	{0} hat sich an den Tisch gesetzt.
+Oyun sürerken bot eklenemez.	Während des Spiels kann kein Bot hinzugefügt werden.
+Masa dolu.	Der Tisch ist voll.
+Bot {0} masaya oturdu.	Bot {0} hat sich an den Tisch gesetzt.
+Masayı kuran seni masadan çıkardı.	Du wurdest vom Tisch entfernt.
+Bu oyuncu artık masada değil.	Dieser Spieler ist nicht mehr am Tisch.
+{0} masadan çıkarıldı.	{0} wurde vom Tisch entfernt.
+Bu koltuk boşaltılamaz.	Dieser Platz kann nicht frei gemacht werden.
+Oyun sürerken bot çıkarılamaz. Yerine gerçek bir oyuncu geçirebilirsin.	Während des Spiels kann kein Bot entfernt werden. Du kannst einen echten Spieler an seine Stelle setzen.
+{0} masadan çıkarıldı, yerine Bot {1} oturdu.	{0} wurde vom Tisch entfernt, Bot {1} hat übernommen.
+Bot {0} masadan çıkarıldı.	Bot {0} wurde vom Tisch entfernt.
+Bu koltuk artık yok.	Diesen Platz gibt es nicht mehr.
+Bu koltukta gerçek bir oyuncu oturuyor.	Auf diesem Platz sitzt ein echter Spieler.
+{0} Bot {1} yerine oyuna girdi.	{0} spielt jetzt anstelle von Bot {1}.
+{0} {1} yerine oyuna girdi.	{0} spielt jetzt anstelle von {1}.
+Oyun sürerken oyuncular yer değiştiremez.	Während des Spiels können keine Plätze getauscht werden.
+{0} ile {1} yer değiştirdi.	{0} und {1} haben die Plätze getauscht.
+Oyunu yalnız masayı kuran başlatabilir.	Nur wer den Tisch eröffnet hat, kann das Spiel starten.
+Bu turnuva maçı bitti.	Dieses Turnierspiel ist vorbei.
+Oyun zaten sürüyor.	Das Spiel läuft schon.
+Yeni oyun için masada yeterli oyuncu yok.	Für ein neues Spiel sitzen nicht genug Spieler am Tisch.
+Yeni {0} birazdan başlıyor.	Gleich beginnt: {0}.
+Bu masada ipucu kullanılmaz.	An diesem Tisch gibt es keine Tipps.
+İpucu sıra sendeyken verilir.	Tipps gibt es nur, wenn du dran bist.
+Şu anda önerecek hamle bulunamadı.	Gerade gibt es keinen Zug, der sich empfehlen lässt.
+Geri alınacak hamle yok.	Es gibt keinen Zug zum Zurücknehmen.
+Son hamle geri alındı.	Der letzte Zug wurde zurückgenommen.
+Bu oyunla turnuva yapılmıyor.	Mit diesem Spiel gibt es kein Turnier.
+Süren bir turnuvan yok.	Du hast kein laufendes Turnier.
+Önce kullanıcı adını yaz.	Gib zuerst den Benutzernamen ein.
+Kendini arkadaş ekleyemezsin.	Du kannst dich nicht selbst als Freund hinzufügen.
+Bu adda bir oyuncu bulunamadı.	Kein Spieler mit diesem Namen gefunden.
+Bu oyuncu zaten arkadaşın.	Ihr seid schon befreundet.
+Bu oyuncuyu engelledin. Önce engeli kaldır.	Du hast diesen Spieler blockiert. Hebe zuerst die Blockierung auf.
+Bu oyuncuya zaten istek gönderdin, cevabı bekleniyor.	Du hast diesem Spieler schon eine Anfrage geschickt, die Antwort steht aus.
+Bu oyuncu arkadaşlık isteği almıyor.	Dieser Spieler nimmt keine Freundschaftsanfragen an.
+Cevap bekleyen çok isteğin var. Önce bazılarını geri çek.	Du hast viele offene Anfragen. Ziehe zuerst einige zurück.
+{0} sana arkadaşlık isteği gönderdi	{0} hat dir eine Freundschaftsanfrage geschickt
+Bu istek artık yok.	Diese Anfrage gibt es nicht mehr.
+{0} arkadaşlık isteğini kabul etti	{0} hat deine Freundschaftsanfrage angenommen
+Bu oyuncu bulunamadı.	Dieser Spieler wurde nicht gefunden.
+Bu oyuncu engellenemez.	Dieser Spieler kann nicht blockiert werden.
+Bu tarih geçerli değil. Günü, ayı ve yılı kontrol et.	Dieses Datum ist ungültig. Prüfe Tag, Monat und Jahr.
+Böyle bir seçenek yok.	Diese Option gibt es nicht.
+Bu ülke listede yok.	Dieses Land steht nicht in der Liste.
+Bu oyuncu şu anda çevrimiçi değil.	Dieser Spieler ist gerade nicht online.
+Bu oyuncu davet almak istemiyor.	Dieser Spieler möchte keine Einladungen.
+{0} seni {1} masasına çağırıyor	{0} lädt dich an den Tisch {1} ein
+Bu oyuncu özel mesaj almak istemiyor.	Dieser Spieler möchte keine privaten Nachrichten.
+Sesli mesaj şu anda kullanılamıyor.	Sprachnachrichten sind gerade nicht verfügbar.
+Ses kaydı gönderilemedi, yeniden dene.	Die Aufnahme konnte nicht gesendet werden, versuche es noch einmal.
+Bir saatte çok sesli mesaj gönderdin, biraz sonra yeniden dene.	Du hast in einer Stunde zu viele Sprachnachrichten geschickt, versuche es später noch einmal.
+Sesli mesaj, {0} saniye	Sprachnachricht, {0} Sekunden
+Bu sesli mesaj bulunamadı.	Diese Sprachnachricht wurde nicht gefunden.
+Bu sesli mesajın süresi doldu.	Diese Sprachnachricht ist abgelaufen.
+Bildirimler açılamadı.	Mitteilungen konnten nicht aktiviert werden.
+Bu masa izlenemez.	Bei diesem Tisch kann man nicht zusehen.
+oyun sürüyor	Spiel läuft
+oyun bitti	Spiel beendet
+oyuncu bekliyor	wartet auf Spieler
+{0} masası kur	Tisch für {0} eröffnen
+yeni	neu
+Yeni masa kur	Neuen Tisch eröffnen
+Günün oyunu: {0}	Spiel des Tages: {0}
+bugün kazandın, {0} gün üst üste	heute gewonnen, {0} Tage in Folge
+bugün kazandın	heute gewonnen
+kazanırsan 50 puan, {0} gün üst üste	50 Punkte bei einem Sieg, {0} Tage in Folge
+kazanırsan 50 puan	50 Punkte bei einem Sieg
+Kurulu masalar	Offene Tische
+{0} masa	{0} Tische
+Kayıtlı masalar	Gespeicherte Tische
+kupa	Pokale
+Turnuva	Turnier
+Sıralama	Rangliste
+Ayarlar	Einstellungen
+Yeni masa	Neuer Tisch
+Botla hemen oyna	Sofort gegen einen Bot spielen
+Kurallarını oku	Regeln lesen
+{0} kuralları	Regeln: {0}
+Kapat	Schließen
+Oyuncu bekleyen {0} masası var	Ein Tisch für {0} wartet auf Spieler
+{0} masasına otur, {1} kişi, en çok {2}	An den Tisch {0} setzen, {1} Personen, höchstens {2}
+Masa numarasıyla otur	Mit Tischnummer beitreten
+Yerin duruyor, {0}. Masada {1}	Dein Platz ist frei, {0}. Am Tisch: {1}
+İzle, oyun sürüyor. Masada {0}	Zusehen, Spiel läuft. Am Tisch: {0}
+İzle, masa dolu. Masada {0}	Zusehen, Tisch voll. Am Tisch: {0}
+{0} kurdu, {1} kişi, en çok {2}	Eröffnet von {0}, {1} Personen, höchstens {2}
+Kurulu masa yok. Yeni masa kurarsan başkaları burada görüp katılabilir.	Keine offenen Tische. Wenn du einen neuen Tisch eröffnest, sehen ihn andere hier und können beitreten.
+Kurulu masa yok. Uygulama internet sunucusuna bağlanınca oyuncuların masaları burada görünecek.	Keine offenen Tische. Sobald die App mit dem Internetserver verbunden ist, erscheinen hier die Tische der Spieler.
+Masa numarası	Tischnummer
+Numara	Nummer
+Masaya otur	An den Tisch setzen
+Kayıtlı oyundan ayrıl	Gespeichertes Spiel verlassen
+Kaydı sil	Spielstand löschen
+Kayıtlı oyundan ayrıldın, kayıt silindi	Du hast das gespeicherte Spiel verlassen, der Spielstand wurde gelöscht
+Kayıt silindi	Spielstand gelöscht
+{0} oyuncusuna soruldu. Katılınca masa açılacak.	{0} wurde gefragt. Der Tisch öffnet sich nach der Zusage.
+{0} ile, {1}	Mit {0}, {1}
+Kayıt sil	Spielstand löschen
+Kayıtlı masan yok. Oyun sürerken Seçenekler'den masayı kaydedebilirsin; oyun kaldığı yerden sürer.	Du hast keine gespeicherten Tische. Während des Spiels kannst du den Tisch unter Optionen speichern; das Spiel geht dort weiter, wo es aufgehört hat.
+Hangi kayıt silinsin?	Welcher Spielstand soll gelöscht werden?
+{0} kaydı silinsin mi?	Spielstand {0} löschen?
+Kayıt {0} için de silinir, ona haber gider.	Der Spielstand wird auch für {0} gelöscht, mit einer Benachrichtigung.
+Özel mesajlar	Private Nachrichten
+Masa davetleri	Tischeinladungen
+Arkadaşlık istekleri	Freundschaftsanfragen
+Kayıtlı oyuna çağrılar	Anfragen zu gespeicherten Spielen
+Bildirimler açıldı	Mitteilungen aktiviert
+Bildirimlere izin verilmedi	Mitteilungen wurden nicht erlaubt
+Bildirimler açılamadı, sonra yeniden dene	Mitteilungen konnten nicht aktiviert werden, versuche es später noch einmal
+Bildirimler	Mitteilungen
+Telefon ayarlarından izin ver	In den Telefoneinstellungen erlauben
+Bildirimleri aç	Mitteilungen aktivieren
+Kapalı	Aus
+Açık	An
+Dil	Sprache
+Dil değişti	Sprache geändert
+Ses ve anlatım	Ton und Ansagen
+Efekt sesleri	Soundeffekte
+Kısık	Leise
+Normal	Normal
+Yüksek	Laut
+Ortam sesi	Hintergrundgeräusche
+Titreşim	Vibration
+Oyun hızı	Spieltempo
+Yavaş	Langsam
+Hızlı	Schnell
+Anlatım	Ansagen
+VoiceOver ile	Mit VoiceOver
+TalkBack ile	Mit TalkBack
+Uygulamanın sesi	Stimme der App
+Oyun olayları böyle okunacak	So werden Spielereignisse vorgelesen
+Konuşma hızı	Sprechtempo
+Çok hızlı	Sehr schnell
+Konuşma hızı böyle olacak	So klingt das Sprechtempo
+Görünüm	Darstellung
+Yazı boyu	Schriftgröße
+Büyük	Groß
+Çok büyük	Sehr groß
+Renkler	Farben
+Mürdüm	Pflaume
+Lacivert	Dunkelblau
+orman	Wald
+Orman yeşili	Waldgrün
+Yüksek karşıtlık	Hoher Kontrast
+Hesap	Konto
+Kimler yazabilir ve davet edebilir	Wer dir schreiben und dich einladen kann
+Herkes	Alle
+Yalnız arkadaşlarım	Nur meine Freunde
+Kimse	Niemand
+Mail adresi	E-Mail-Adresse
+Eklenmedi	Nicht hinzugefügt
+Parolanı değiştir	Passwort ändern
+Çıkış yap	Abmelden
+Hesabını sil	Konto löschen
+sil	löschen
+Masabaşı {0}. Yapımcı: Murat. Yazı tipi Atkinson Hyperlegible Next, Braille Institute.	Masabaşı {0}. Entwickelt von Murat. Schrift: Atkinson Hyperlegible Next, Braille Institute.
+Parolanı unutursan yenileme kodu bu adrese gelir. Kimseye gösterilmez.	Wenn du dein Passwort vergisst, kommt der Code an diese Adresse. Sie wird niemandem gezeigt.
+Parolan	Dein Passwort
+Kaydet	Speichern
+Mail adresin kaydedildi	Deine E-Mail-Adresse wurde gespeichert
+Mail adresin silindi	Deine E-Mail-Adresse wurde gelöscht
+Şu anki parola	Aktuelles Passwort
+Yeni parola	Neues Passwort
+Parolayı değiştir	Passwort ändern
+Parolan değişti	Dein Passwort wurde geändert
+Çıkış yapılsın mı?	Abmelden?
+Açık bir masan varsa o masadan da ayrılırsın. Hesabın ve puanların kalır.	Wenn du an einem Tisch sitzt, verlässt du ihn dabei. Dein Konto und deine Punkte bleiben erhalten.
+Hesabın, puanların ve arkadaş listen kalıcı olarak silinir, geri alınamaz. Onaylamak için parolanı yaz.	Dein Konto, deine Punkte und deine Freundesliste werden endgültig gelöscht und lassen sich nicht wiederherstellen. Gib zur Bestätigung dein Passwort ein.
+Parola	Passwort
+Hesabı kalıcı olarak sil	Konto endgültig löschen
+İki parola aynı değil.	Die beiden Passwörter stimmen nicht überein.
+Kodu yaz	Code eingeben
+Parolanı yenile	Passwort zurücksetzen
+Hesap oluştur	Konto erstellen
+Giriş yap	Anmelden
+Kart, taş, zar ve tahta oyunları. Otur, dinle, oyna.	Karten-, Stein-, Würfel- und Brettspiele. Setz dich, hör zu, spiel mit.
+Hesabında kayıtlı mail adresine altı rakamlı bir kod gönderdik. Gelmediyse gereksiz posta klasörüne de bak. Kod 15 dakika geçerli.	Wir haben einen sechsstelligen Code an die E-Mail-Adresse deines Kontos geschickt. Falls er nicht ankommt, schau auch im Spam-Ordner nach. Der Code gilt 15 Minuten.
+Hesabına mail adresi eklediysen oraya bir kod göndeririz.	Wenn in deinem Konto eine E-Mail-Adresse steht, schicken wir dir einen Code.
+Kullanıcı adı ya da mail adresi	Benutzername oder E-Mail-Adresse
+Maildeki kod	Code aus der E-Mail
+Parolayı değiştir ve gir	Passwort ändern und anmelden
+Kod gönder	Code senden
+Kullanıcı adı	Benutzername
+3 ile 16 karakter. Harf, rakam, tire ve alt çizgi.	3 bis 16 Zeichen. Buchstaben, Ziffern, Binde- und Unterstrich.
+En az 6 karakter.	Mindestens 6 Zeichen.
+Parola, yeniden	Passwort wiederholen
+Mail adresi, isteğe bağlı	E-Mail-Adresse, freiwillig
+Parolanı unutursan mail adresin gerekli. Yazmazsan unutulan parola kurtarılamaz. Kimseye gösterilmez.	Wenn du dein Passwort vergisst, brauchst du deine E-Mail-Adresse. Ohne sie lässt sich ein vergessenes Passwort nicht zurücksetzen. Sie wird niemandem gezeigt.
+Hesabı oluştur	Konto anlegen
+Parolamı unuttum	Passwort vergessen
+Ocak	Januar
+Şubat	Februar
+Mart	März
+Nisan	April
+Mayıs	Mai
+Haziran	Juni
+Temmuz	Juli
+Ağustos	August
+Eylül	September
+Ekim	Oktober
+Kasım	November
+Aralık	Dezember
+Belirtilmedi	Keine Angabe
+Kadın	Frau
+Erkek	Mann
+Engeli kaldır	Blockierung aufheben
+{0} için engel kaldırıldı	Blockierung für {0} aufgehoben
+Profilini gör	Profil ansehen
+Mesaj gönder	Nachricht senden
+İsteğini kabul et	Anfrage annehmen
+{0} artık arkadaşın	{0} ist jetzt mit dir befreundet
+İsteğini reddet	Anfrage ablehnen
+İstek reddedildi	Anfrage abgelehnt
+İsteği geri çek	Anfrage zurückziehen
+İstek geri çekildi	Anfrage zurückgezogen
+Arkadaş olarak ekle	Als Freund hinzufügen
+{0} oyuncusuna istek gönderildi	Anfrage an {0} gesendet
+Masaya davet et	An den Tisch einladen
+{0} davet edildi	{0} wurde eingeladen
+Masasına otur	An den Tisch dazusetzen
+Oyununu izle	Beim Spiel zusehen
+Arkadaşlıktan çıkar	Aus der Freundesliste entfernen
+{0} arkadaşlıktan çıkarıldı	{0} wurde aus der Freundesliste entfernt
+Şikâyet et	Melden
+Şikâyetin kaydedildi	Deine Meldung wurde gespeichert
+Engelle	Blockieren
+{0} engellendi. Sana yazamaz, masana gelemez	{0} wurde blockiert. Nachrichten und Besuche an deinem Tisch sind nicht mehr möglich
+{0} masasında, oyuncu bekliyor	Am Tisch {0}, wartet auf Spieler
+{0} masasında	Am Tisch {0}
+oyuncular	Spieler
+Online oyuncular, {0}	Spieler online, {0}
+Online oyuncular	Spieler online
+Arkadaşın	Mit dir befreundet
+Boşta	Frei
+{0}. seviye	Stufe {0}
+Şu anda senden başka kimse yok.	Außer dir ist gerade niemand da.
+Uygulama internet sunucusuna bağlanınca o an açık olan bütün oyuncular burada görünecek.	Sobald die App mit dem Internetserver verbunden ist, erscheinen hier alle Spieler, die gerade online sind.
+Arkadaşlarım	Meine Freunde
+Gönderilen istekler	Gesendete Anfragen
+Gelen istekler	Erhaltene Anfragen
+Engellenenler	Blockierte
+Arkadaş listen boş. Tanıdığın oyuncunun kullanıcı adını yukarıya yazıp istek gönderebilirsin.	Deine Freundesliste ist leer. Gib oben den Benutzernamen eines Spielers ein, den du kennst, und schick eine Anfrage.
+Bekleyen istek yok.	Keine offenen Anfragen.
+Cevap bekleyen isteğin yok.	Du hast keine unbeantworteten Anfragen.
+Engellediğin kimse yok.	Du hast niemanden blockiert.
+Başka uygulamada	In einer anderen App
+Çevrimiçi	Online
+Çevrimdışı	Offline
+Kullanıcı adıyla ekle	Per Benutzername hinzufügen
+Arkadaşlık isteği gönder	Freundschaftsanfrage senden
+{0} oyun, {1} galibiyet	{0} Spiele, {1} Siege
+bilgi	Info
+Bilgilerim	Meine Angaben
+Oyunlarım	Meine Spiele
+{0}, {1}. seviye, {2} puan, sonraki seviyeye {3} puan	{0}, Stufe {1}, {2} Punkte, {3} Punkte bis zur nächsten Stufe
+{0}. seviye, {1} puan	Stufe {0}, {1} Punkte
+Kayıt tarihi	Registriert am
+Doğum tarihi	Geburtsdatum
+Cinsiyet	Geschlecht
+Ülke	Land
+Profilini düzenle	Profil bearbeiten
+{0} oyun oynadın, {1} oyun kazandın, yüzde {2}. {3} turnuva kupan var. Oyunlarının yüzde {4} kadarını tamamladın.	Du hast {0} Spiele gespielt und {1} gewonnen, {2} Prozent. Du hast {3} Turnierpokale. {4} Prozent deiner Spiele hast du zu Ende gespielt.
+{0} oyun oynadın, {1} oyun kazandın, yüzde {2}. {3} turnuva kupan var.	Du hast {0} Spiele gespielt und {1} gewonnen, {2} Prozent. Du hast {3} Turnierpokale.
+{0} oyun oynadın, {1} oyun kazandın, yüzde {2}. Oyunlarının yüzde {3} kadarını tamamladın.	Du hast {0} Spiele gespielt und {1} gewonnen, {2} Prozent. {3} Prozent deiner Spiele hast du zu Ende gespielt.
+{0} oyun oynadın, {1} oyun kazandın, yüzde {2}.	Du hast {0} Spiele gespielt und {1} gewonnen, {2} Prozent.
+Henüz bitirdiğin oyun yok.	Du hast noch kein Spiel beendet.
+Simge	Symbol
+Cinsiyet, {0}	Geschlecht, {0}
+Bunların hiçbiri zorunlu değil. Cinsiyetini ve ülkeni profiline bakan herkes, yaşını yalnız arkadaşların görür. Doğum tarihin kimseye gösterilmez. 18 yaşından küçüksen yaşın da gösterilmez.	Alle Angaben sind freiwillig. Geschlecht und Land sehen alle, die dein Profil öffnen, dein Alter nur deine Freunde. Dein Geburtsdatum wird niemandem gezeigt. Wenn du unter 18 bist, wird auch dein Alter nicht gezeigt.
+Gün	Tag
+Ay, sayıyla	Monat als Zahl
+Yıl	Jahr
+Doğum tarihin kaydedildi	Dein Geburtsdatum wurde gespeichert
+Doğum tarihini sil	Geburtsdatum löschen
+Doğum tarihin silindi	Dein Geburtsdatum wurde gelöscht
+Ülke ara	Land suchen
+Ülkeyi sil	Land löschen
+Ülken silindi	Dein Land wurde gelöscht
+Ülken {0}	Dein Land: {0}
+Bu adda ülke bulunamadı.	Kein Land mit diesem Namen gefunden.
+Simgeni seç	Wähle dein Symbol
+Simgen {0} oldu	Dein Symbol ist jetzt {0}
+Yaş	Alter
+Oyun	Spiel
+Henüz yok	Noch keine
+Tamamladığı	Zu Ende gespielt
+yüzde {0}	{0} Prozent
+Engelledin	Von dir blockiert
+Yapabileceklerin	Was du tun kannst
+En çok oynadıkları	Am meisten gespielt
+Merhaba	Hallo
+Bol şans	Viel Glück
+Güzel hamle	Guter Zug
+Bir dakika	Einen Moment
+Tebrikler	Glückwunsch
+Teşekkürler	Danke
+Bir el daha?	Noch eine Runde?
+Görüşürüz	Bis bald
+{0} masadan ayrıldı.	{0} hat den Tisch verlassen.
+{0} yazdı: {1}	{0} schreibt: {1}
+Sıra sende. {0}.	Du bist dran. {0}.
+Sıra sende.	Du bist dran.
+Masa	Tisch
+Oyunlara dön	Zurück zu den Spielen
+Sıra {0} oyuncusunda	{0} ist dran
+Oyun bitti	Spiel beendet
+Yeni oyun bekleniyor	Warten auf ein neues Spiel
+{0}, izliyorsun	{0}, du siehst zu
+İzlemeyi bırak	Zusehen beenden
+Oyuncular	Spieler
+Olan bitenler	Bisheriger Verlauf
+Engelle, mesajlarını gösterme	Blockieren, Nachrichten ausblenden
+{0} engellendi	{0} blockiert
+Sohbete dön	Zurück zum Chat
+Mesaj	Nachricht
+Gönder	Senden
+Sen: {0}	Du: {0}
+Bot {0}	Bot {0}
+Seçenekler	Optionen
+Bot ekle	Bot hinzufügen
+Masayı gizli yap	Tisch verbergen
+Masayı açık yap	Tisch öffentlich machen
+Masadan ayrıl	Tisch verlassen
+Masa gizli. Listede görünmez.	Der Tisch ist verborgen. Er steht nicht in der Liste.
+Masa açık. Herkes listede görür.	Der Tisch ist öffentlich. Alle sehen ihn in der Liste.
+{0}, izliyor	{0}, schaut zu
+Masada {0}, en çok {1}	Am Tisch: {0}, höchstens {1}
+Masa dolu	Tisch voll
+Botun yerine oyuncu geçir	Spieler anstelle des Bots einsetzen
+Oyuncu yerlerini değiştir	Plätze tauschen
+Oyuncuyu masadan at	Spieler vom Tisch entfernen
+Şimdi açık	Jetzt öffentlich
+Şimdi gizli	Jetzt verborgen
+Arkadaş davet et	Freunde einladen
+Sohbet	Chat
+Oyun ayarları	Spieleinstellungen
+Kurallar	Regeln
+Masayı kaydet	Tisch speichern
+Masa kaydedildi. Kayıtlı masalardan sürdürebilirsin.	Tisch gespeichert. Du kannst ihn unter den gespeicherten Tischen fortsetzen.
+Kim masadan atılsın?	Wer soll vom Tisch entfernt werden?
+Oyundaki birini atarsan yerine bot oturur.	Wenn du jemanden aus dem laufenden Spiel entfernst, übernimmt ein Bot.
+{0} yerine kim geçsin?	Wer soll {0} ersetzen?
+{0} kiminle yer değiştirsin?	Mit wem soll {0} den Platz tauschen?
+Hangi botun yerine geçsin?	Welcher Bot soll ersetzt werden?
+Kimin yeri değişsin?	Wessen Platz soll sich ändern?
+Gelen arkadaşın önce izler. Seçenekler'den onu bir botun yerine geçirebilirsin.	Wer dazukommt, schaut zuerst zu. Unter Optionen kannst du die Person anstelle eines Bots einsetzen.
+Bildirim gider	Mitteilung wird gesendet
+{0} için telefonuna bildirim gönderildi	Eine Mitteilung an {0} wurde gesendet
+Bağlantıyı paylaş	Link teilen
+Paylaşılamadı	Teilen nicht möglich
+Masa numarasını kopyala	Tischnummer kopieren
+Masa numarası kopyalandı	Tischnummer kopiert
+Kopyalanamadı	Kopieren nicht möglich
+Oyunu bırak	Spiel aufgeben
+Oyunu bırakırsan rakibin kazanır.	Wenn du aufgibst, gewinnt dein Gegner.
+Oyunu ancak sıran gelince bırakabilirsin.	Du kannst nur aufgeben, wenn du dran bist.
+Masa kapanır.	Der Tisch wird geschlossen.
+Masa öteki oyuncuya kalır.	Der Tisch geht an den anderen Spieler.
+Maçı bırakırsan turnuvadan elenirsin.	Wenn du das Spiel abbrichst, scheidest du aus dem Turnier aus.
+Oyun yarım kalır ve sana puan yazılmaz.	Das Spiel bleibt unvollendet und du bekommst keine Punkte.
+Ayrıl	Verlassen
+Başlamak için {0} oyuncu daha gerek. Birinin katılmasını bekle ya da Seçenekler'den bot ekle.	Zum Start fehlen noch: {0} Spieler. Warte, bis jemand beitritt, oder füge unter Optionen einen Bot hinzu.
+Bu oyun bu kadar kişiyle oynanmaz.	Dieses Spiel geht nicht mit so vielen Personen.
+Oyunu başlat	Spiel starten
+Oyunu {0} başlatacak.	{0} startet das Spiel.
+Açık masa, numarası {0}	Öffentlicher Tisch, Nummer {0}
+Gizli masa, numarası {0}	Verborgener Tisch, Nummer {0}
+Oturanlar, {0}, en çok {1}	Am Tisch: {0}, höchstens {1}
+Bot	Bot
+Bağlantısı koptu	Verbindung getrennt
+Oyuncu	Spieler
+Masadan at	Vom Tisch entfernen
+İzleyen: {0}	Zuschauer: {0}
+Masaya dön	Zurück zum Tisch
+Önce elinden seçim yap.	Wähle zuerst aus deiner Hand.
+En çok {0} tane seçebilirsin.	Du kannst höchstens {0} auswählen.
+Bırakıldı, {0} seçili	Abgewählt, {0} ausgewählt
+Bırakıldı, seçili yok	Abgewählt, nichts ausgewählt
+Seçildi, {0} seçili	Ausgewählt, {0} insgesamt
+Seçildi, seçili yok	Ausgewählt, nichts sonst
+Yeni {0} {1} saniye sonra başlıyor	In {1} Sekunden beginnt: {0}
+Sıra sende	Du bist dran
+{0} oynuyor	{0} ist am Zug
+{0}. {1} saniye	{0}. {1} Sekunden
+Diğer oyuncular bekleniyor	Warten auf die anderen Spieler
+Sen: {0}.	Du: {0}.
+Tamamladın	Erledigt
+Berabere	Unentschieden
+Kazandın	Du hast gewonnen
+Kaybettin	Du hast verloren
+{0}. oldun	Du bist auf Platz {0}
+Seçimi temizle	Auswahl aufheben
+Seçim temizlendi	Auswahl aufgehoben
+Hamleni geri al	Zug zurücknehmen
+Elini oku	Hand vorlesen
+Masayı oku	Tisch vorlesen
+Diziliş: {0}	Reihenfolge: {0}
+Sen {0}	Du {0}
+, {0} saniye	, {0} Sekunden
+{0}. Sen	{0}. Du
+eksi {0} {1}	minus {0} {1}
+Sıralamada {0} puan aldın	Du hast {0} Ranglistenpunkte bekommen
+Turnuvaya dön	Zurück zum Turnier
+Yeniden oyna	Noch einmal spielen
+Yeni oyunu {0} başlatabilir.	{0} kann das neue Spiel starten.
+Söyle	Sagen
+Oyuna dön	Zurück zum Spiel
+Taşların dizilişi	Reihenfolge der Steine
+Menü	Menü
+Mesajlar	Nachrichten
+{0} yeni	{0} neu
+Arkadaşlar	Freunde
+{0} istek	{0} Anfragen
+Süresiz	Ohne Limit
+{0} oyun	{0} Spiele
+{0} kişi	{0} Personen
+{0} ile {1} kişi	{0} bis {1} Personen
+{0} {1}, yaklaşık {2}.	{0} {1}, etwa {2}.
+Çeşitler	Varianten
+{0} kart kapalı	{0} Karten ausgeschlossen
+Ayarlara dön	Zurück zu den Einstellungen
+{0} ayarları	Einstellungen: {0}
+Seçenekleri masayı kuran {0} değiştirebilir.	Nur {0} kann die Optionen ändern, weil der Tisch von dort eröffnet wurde.
+Oyunun kuralları oyun bitince değiştirilebilir.	Die Spielregeln können nach dem Spiel geändert werden.
+{0} kart açık	{0} Karten zugelassen
+Sıra süresi	Bedenkzeit
+Genel sohbet	Allgemeiner Chat
+Uygulama internet sunucusuna bağlanınca bütün oyuncularla burada yazışabileceksin.	Sobald die App mit dem Internetserver verbunden ist, kannst du hier mit allen Spielern schreiben.
+Yazılanlar, yeniden eskiye	Nachrichten, neueste zuerst

@@ -1,0 +1,682 @@
+Warten
+Ausgewählt, {0}, {1}
+Ausgewählt, {0}
+Nächstes Feld
+Tastatur schließen
+Passwort anzeigen
+Passwort verbergen
+Zurück
+Abbrechen
+|10
+Deine: {0}
+Gegner: {0}
+Gegner: {0}
+Ausgewählt
+Nicht spielbar
+Was sie bewirkt
+Das kannst du jetzt nicht spielen
+Du bist nicht dran
+Okey
+Würfel
+|20
+Deine Hand
+Hand
+Leer
+Deine Antwort
+Auswahl aufgehoben
+Ausgewählt. Kann ziehen nach: {0}
+Was du spielen kannst
+Wohin mit {0}?
+Mögliches Ziel
+Stein auf der Bar
+|30
+Feld {0}
+Herausgenommen: du {0}, Gegner {1}
+Von Anfang bis Ende: {0}
+Nimm {0}
+Mulden des Gegners, eins bis sechs: {0}
+Du
+{0} Meilen
+Schild
+Wurmloch
+vorhanden
+|40
+Weg
+Strecke
+Weltraum
+{0}, aufgeklappt
+{0}, zugeklappt
+Dein Schiff
+Karte
+Am Tisch
+Dein Auto
+Autos
+|50
+RICHTUNG
+Joker
+Schutz
+Meilen
+Karte
+Stein
+Tee
+Tulpe
+Katze
+Fisch
+|60
+Note
+Mond
+Schlüssel
+Vogel
+Granatapfel
+Segelboot
+Berg
+Stern
+Wir spielen {0} bei Masabaşı, komm dazu. Tischnummer {1}.
+Nachrichten und Einladungen
+|70
+{0} und {1}
+Kreuz
+Karo
+Herz
+Pik
+Ass
+Bube
+Dame
+König
+Punkte
+|80
+beendet
+Das Spiel endet unentschieden.
+Das Spiel ist vorbei. Du hast gewonnen!
+Das Spiel ist vorbei. {0} hat gewonnen.
+Mit dieser Spielerzahl kann nicht begonnen werden.
+Das Spiel läuft gerade nicht.
+Ungültiger Zug.
+Du bist nicht dran.
+Dieser Zug ist jetzt nicht möglich.
+Stein auf der Bar, {0}
+|90
+Feld {0}, {1}
+{0}: keine
+Gleich beginnt: {0}
+Beendet: {0}
+Ohne Warten beginnen
+Frage
+Gelb
+Blau
+Schwarz
+Rot
+|100
+Okey
+Falscher Joker
+Viertelfinale
+Halbfinale
+Finale
+Leere Nachrichten können nicht gesendet werden.
+Unbekannte Anfrage.
+Du musst dich zuerst anmelden.
+Ein unerwarteter Fehler ist aufgetreten, versuche es noch einmal.
+{0} ist offline gegangen, der gespeicherte Tisch wurde nicht geöffnet.
+|110
+Ein Spieler ist offline gegangen, der gespeicherte Tisch wurde nicht geöffnet.
+{0} ist zurück, der Ersatzbot ist gegangen.
+{0} ist nicht zurückgekommen, ein Bot spielt weiter.
+{0} ist nicht zurückgekommen und hat den Tisch verlassen.
+Dein unterbrochenes Spiel {0} steht in deinen gespeicherten Tischen.
+Der Tisch, bei dem du zugesehen hast, wurde geschlossen.
+Du schreibst zu schnell, warte ein paar Sekunden.
+niemand
+alle
+gesendet
+|120
+Masabaşı
+{0} hat eine Sprachnachricht geschickt
+{0} hat dir geschrieben
+Du sitzt gerade an keinem Tisch.
+Dein Konto wurde auf einem anderen Gerät angemeldet.
+Die E-Mail-Adresse scheint nicht zu stimmen. Prüfe sie oder lass das Feld leer.
+Das Passwort muss mindestens 6 Zeichen haben.
+Das Passwort darf höchstens 64 Zeichen haben.
+Die Zeit von {0} ist abgelaufen, ein Bot hat gespielt.
+Strafe
+|130
+Deine Zeit ist abgelaufen, ein Bot hat für dich gespielt.
+Das Spiel des Tages wurde gewonnen.
+Du hast das Spiel des Tages gewonnen und bekommst 50 Extrapunkte. {0} Tage in Folge.
+Du hast das Spiel des Tages gewonnen und bekommst 50 Extrapunkte.
+Das Turnier ist vorbei, du bist in der Runde {0} ausgeschieden.
+Du bist Turniersieger und bekommst 100 Extrapunkte.
+Du bist eine Runde weiter, als Nächstes kommt: {0}.
+{0} hat den Tisch verlassen, ein Bot spielt weiter.
+Das kann nur, wer den Tisch eröffnet hat.
+Während eines Turnierspiels kann der Tisch nicht geändert werden.
+|140
+{0} schaut jetzt am Tisch zu.
+Dieser Spielstand wurde nicht gefunden.
+{0} ist gerade nicht online. Der Tisch lässt sich nur gemeinsam öffnen.
+{0} sitzt an einem anderen Tisch. Versuche es noch einmal, wenn der Platz verlassen wurde.
+{0} schaut an einem anderen Tisch zu. Versuche es danach noch einmal.
+Das gespeicherte Spiel geht dort weiter, wo es aufgehört hat.
+Der gespeicherte Tisch wurde geöffnet.
+Der Benutzername muss 3 bis 16 Zeichen haben; erlaubt sind Buchstaben, Ziffern, Binde- und Unterstrich.
+Dieser Benutzername ist vergeben, versuche einen anderen.
+Benutzername oder Passwort ist falsch.
+|150
+Gib deinen Benutzernamen oder deine E-Mail-Adresse ein.
+Zurzeit können keine E-Mails gesendet werden.
+Es gibt kein Konto mit diesem Namen.
+Für dieses Konto ist keine E-Mail-Adresse hinterlegt, das Passwort kann nicht zurückgesetzt werden.
+An dieses Konto wurden in der letzten Stunde drei Codes gesendet. Versuche es später noch einmal.
+Dein Masabaşı-Passwortcode: {0}
+Hallo {0},⏎⏎dein Code zum Zurücksetzen deines Masabaşı-Passworts: {1}⏎⏎Der Code gilt 15 Minuten. Gib in der App den Code und dein neues Passwort ein.⏎⏎Wenn du das nicht angefordert hast, lösche diese E-Mail einfach, dein Passwort bleibt unverändert.
+Die E-Mail konnte gerade nicht gesendet werden. Versuche es später noch einmal.
+Der Code ist abgelaufen oder wurde zu oft falsch eingegeben. Fordere einen neuen an.
+Der Code ist falsch. Prüfe die sechs Ziffern in der E-Mail.
+|160
+Falsches Passwort, die E-Mail-Adresse wurde nicht geändert.
+Deine Sitzung ist abgelaufen, melde dich neu an.
+Dieses Symbol gibt es nicht.
+Dein aktuelles Passwort ist falsch.
+Falsches Passwort, das Konto wurde nicht gelöscht.
+blockiert
+In einem Turnierspiel ändern sich die Regeln nicht.
+Nur wer den Tisch eröffnet hat, kann die Optionen ändern.
+Die Spielregeln können während des Spiels nicht geändert werden.
+Nur wer den Tisch eröffnet hat, kann ihn speichern.
+|170
+Turnierspiele können nicht gespeichert werden.
+Dieses Spiel ist vorbei. Nach einem Neustart kannst du es speichern.
+Ein Tisch kann erst nach Spielbeginn gespeichert werden.
+Du kannst höchstens 20 Tische speichern. Lösche zuerst einen alten.
+{0} hat den Tisch gespeichert. Das Spiel steht in deinen gespeicherten Tischen.
+Der Tisch, bei dem du zugesehen hast, wurde gespeichert und geschlossen.
+Du sitzt schon an einem Tisch. Verlasse ihn zuerst.
+Für dieses Spiel läuft schon eine Anfrage, die Antwort steht aus.
+Mit {0} kann dieses Spiel nicht geöffnet werden.
+{0} wartet in eurem gespeicherten Spiel {1} auf dich
+|180
+{0} ist gerade nicht online, eine Mitteilung wurde gesendet. Versuche es später noch einmal.
+{0} hat nicht geantwortet, der gespeicherte Tisch wurde nicht geöffnet.
+Diese Anfrage ist abgelaufen.
+{0} kann gerade nicht spielen. Euer gespeichertes Spiel bleibt erhalten.
+Verlasse zuerst deinen Tisch.
+{0} hat euer gespeichertes Spiel {1} verlassen, der Tisch wurde gelöscht.
+Dieses Spiel gibt es nicht.
+Es gibt keinen Tisch mit dieser Nummer.
+Du kannst diesem Tisch nicht beitreten.
+{0} ist an den Tisch zurückgekehrt.
+|190
+Turnierspielen kannst du nicht beitreten.
+{0} hat sich an den Tisch gesetzt.
+Während des Spiels kann kein Bot hinzugefügt werden.
+Der Tisch ist voll.
+Bot {0} hat sich an den Tisch gesetzt.
+Du wurdest vom Tisch entfernt.
+Dieser Spieler ist nicht mehr am Tisch.
+{0} wurde vom Tisch entfernt.
+Dieser Platz kann nicht frei gemacht werden.
+Während des Spiels kann kein Bot entfernt werden. Du kannst einen echten Spieler an seine Stelle setzen.
+|200
+{0} wurde vom Tisch entfernt, Bot {1} hat übernommen.
+Bot {0} wurde vom Tisch entfernt.
+Diesen Platz gibt es nicht mehr.
+Auf diesem Platz sitzt ein echter Spieler.
+{0} spielt jetzt anstelle von Bot {1}.
+{0} spielt jetzt anstelle von {1}.
+Während des Spiels können keine Plätze getauscht werden.
+{0} und {1} haben die Plätze getauscht.
+Nur wer den Tisch eröffnet hat, kann das Spiel starten.
+Dieses Turnierspiel ist vorbei.
+|210
+Das Spiel läuft schon.
+Für ein neues Spiel sitzen nicht genug Spieler am Tisch.
+Gleich beginnt: {0}.
+An diesem Tisch gibt es keine Tipps.
+Tipps gibt es nur, wenn du dran bist.
+Gerade gibt es keinen Zug, der sich empfehlen lässt.
+Es gibt keinen Zug zum Zurücknehmen.
+Der letzte Zug wurde zurückgenommen.
+Mit diesem Spiel gibt es kein Turnier.
+Du hast kein laufendes Turnier.
+|220
+Gib zuerst den Benutzernamen ein.
+Du kannst dich nicht selbst als Freund hinzufügen.
+Kein Spieler mit diesem Namen gefunden.
+Ihr seid schon befreundet.
+Du hast diesen Spieler blockiert. Hebe zuerst die Blockierung auf.
+Du hast diesem Spieler schon eine Anfrage geschickt, die Antwort steht aus.
+Dieser Spieler nimmt keine Freundschaftsanfragen an.
+Du hast viele offene Anfragen. Ziehe zuerst einige zurück.
+{0} hat dir eine Freundschaftsanfrage geschickt
+Diese Anfrage gibt es nicht mehr.
+|230
+{0} hat deine Freundschaftsanfrage angenommen
+Dieser Spieler wurde nicht gefunden.
+Dieser Spieler kann nicht blockiert werden.
+Dieses Datum ist ungültig. Prüfe Tag, Monat und Jahr.
+Diese Option gibt es nicht.
+Dieses Land steht nicht in der Liste.
+Dieser Spieler ist gerade nicht online.
+Dieser Spieler möchte keine Einladungen.
+{0} lädt dich an den Tisch {1} ein
+Dieser Spieler möchte keine privaten Nachrichten.
+|240
+Sprachnachrichten sind gerade nicht verfügbar.
+Die Aufnahme konnte nicht gesendet werden, versuche es noch einmal.
+Du hast in einer Stunde zu viele Sprachnachrichten geschickt, versuche es später noch einmal.
+Sprachnachricht, {0} Sekunden
+Diese Sprachnachricht wurde nicht gefunden.
+Diese Sprachnachricht ist abgelaufen.
+Mitteilungen konnten nicht aktiviert werden.
+Bei diesem Tisch kann man nicht zusehen.
+Spiel läuft
+Spiel beendet
+|250
+wartet auf Spieler
+Tisch für {0} eröffnen
+neu
+Neuen Tisch eröffnen
+Spiel des Tages: {0}
+heute gewonnen, {0} Tage in Folge
+heute gewonnen
+50 Punkte bei einem Sieg, {0} Tage in Folge
+50 Punkte bei einem Sieg
+Offene Tische
+|260
+{0} Tische
+Gespeicherte Tische
+Pokale
+Turnier
+Rangliste
+Einstellungen
+Neuer Tisch
+Sofort gegen einen Bot spielen
+Regeln lesen
+Regeln: {0}
+|270
+Schließen
+Ein Tisch für {0} wartet auf Spieler
+An den Tisch {0} setzen, {1} Personen, höchstens {2}
+Mit Tischnummer beitreten
+Dein Platz ist frei, {0}. Am Tisch: {1}
+Zusehen, Spiel läuft. Am Tisch: {0}
+Zusehen, Tisch voll. Am Tisch: {0}
+Eröffnet von {0}, {1} Personen, höchstens {2}
+Keine offenen Tische. Wenn du einen neuen Tisch eröffnest, sehen ihn andere hier und können beitreten.
+Keine offenen Tische. Sobald die App mit dem Internetserver verbunden ist, erscheinen hier die Tische der Spieler.
+|280
+Tischnummer
+Nummer
+An den Tisch setzen
+Gespeichertes Spiel verlassen
+Spielstand löschen
+Du hast das gespeicherte Spiel verlassen, der Spielstand wurde gelöscht
+Spielstand gelöscht
+{0} wurde gefragt. Der Tisch öffnet sich nach der Zusage.
+Mit {0}, {1}
+Spielstand löschen
+|290
+Du hast keine gespeicherten Tische. Während des Spiels kannst du den Tisch unter Optionen speichern; das Spiel geht dort weiter, wo es aufgehört hat.
+Welcher Spielstand soll gelöscht werden?
+Spielstand {0} löschen?
+Der Spielstand wird auch für {0} gelöscht, mit einer Benachrichtigung.
+Private Nachrichten
+Tischeinladungen
+Freundschaftsanfragen
+Anfragen zu gespeicherten Spielen
+Mitteilungen aktiviert
+Mitteilungen wurden nicht erlaubt
+|300
+Mitteilungen konnten nicht aktiviert werden, versuche es später noch einmal
+Mitteilungen
+In den Telefoneinstellungen erlauben
+Mitteilungen aktivieren
+Aus
+An
+Sprache
+Sprache geändert
+Ton und Ansagen
+Soundeffekte
+|310
+Leise
+Normal
+Laut
+Hintergrundgeräusche
+Vibration
+Spieltempo
+Langsam
+Schnell
+Ansagen
+Mit VoiceOver
+|320
+Mit TalkBack
+Stimme der App
+So werden Spielereignisse vorgelesen
+Sprechtempo
+Sehr schnell
+So klingt das Sprechtempo
+Darstellung
+Schriftgröße
+Groß
+Sehr groß
+|330
+Farben
+Pflaume
+Dunkelblau
+Wald
+Waldgrün
+Hoher Kontrast
+Konto
+Wer dir schreiben und dich einladen kann
+Alle
+Nur meine Freunde
+|340
+Niemand
+E-Mail-Adresse
+Nicht hinzugefügt
+Passwort ändern
+Abmelden
+Konto löschen
+löschen
+Masabaşı {0}. Entwickelt von Murat. Schrift: Atkinson Hyperlegible Next, Braille Institute.
+Wenn du dein Passwort vergisst, kommt der Code an diese Adresse. Sie wird niemandem gezeigt.
+Dein Passwort
+|350
+Speichern
+Deine E-Mail-Adresse wurde gespeichert
+Deine E-Mail-Adresse wurde gelöscht
+Aktuelles Passwort
+Neues Passwort
+Passwort ändern
+Dein Passwort wurde geändert
+Abmelden?
+Wenn du an einem Tisch sitzt, verlässt du ihn dabei. Dein Konto und deine Punkte bleiben erhalten.
+Dein Konto, deine Punkte und deine Freundesliste werden endgültig gelöscht und lassen sich nicht wiederherstellen. Gib zur Bestätigung dein Passwort ein.
+|360
+Passwort
+Konto endgültig löschen
+Die beiden Passwörter stimmen nicht überein.
+Code eingeben
+Passwort zurücksetzen
+Konto erstellen
+Anmelden
+Karten-, Stein-, Würfel- und Brettspiele. Setz dich, hör zu, spiel mit.
+Wir haben einen sechsstelligen Code an die E-Mail-Adresse deines Kontos geschickt. Falls er nicht ankommt, schau auch im Spam-Ordner nach. Der Code gilt 15 Minuten.
+Wenn in deinem Konto eine E-Mail-Adresse steht, schicken wir dir einen Code.
+|370
+Benutzername oder E-Mail-Adresse
+Code aus der E-Mail
+Passwort ändern und anmelden
+Code senden
+Benutzername
+3 bis 16 Zeichen. Buchstaben, Ziffern, Binde- und Unterstrich.
+Mindestens 6 Zeichen.
+Passwort wiederholen
+E-Mail-Adresse, freiwillig
+Wenn du dein Passwort vergisst, brauchst du deine E-Mail-Adresse. Ohne sie lässt sich ein vergessenes Passwort nicht zurücksetzen. Sie wird niemandem gezeigt.
+|380
+Konto anlegen
+Passwort vergessen
+Januar
+Februar
+März
+April
+Mai
+Juni
+Juli
+August
+|390
+September
+Oktober
+November
+Dezember
+Keine Angabe
+Frau
+Mann
+Blockierung aufheben
+Blockierung für {0} aufgehoben
+Profil ansehen
+|400
+Nachricht senden
+Anfrage annehmen
+{0} ist jetzt mit dir befreundet
+Anfrage ablehnen
+Anfrage abgelehnt
+Anfrage zurückziehen
+Anfrage zurückgezogen
+Als Freund hinzufügen
+Anfrage an {0} gesendet
+An den Tisch einladen
+|410
+{0} wurde eingeladen
+An den Tisch dazusetzen
+Beim Spiel zusehen
+Aus der Freundesliste entfernen
+{0} wurde aus der Freundesliste entfernt
+Melden
+Deine Meldung wurde gespeichert
+Blockieren
+{0} wurde blockiert. Nachrichten und Besuche an deinem Tisch sind nicht mehr möglich
+Am Tisch {0}, wartet auf Spieler
+|420
+Am Tisch {0}
+Spieler
+Spieler online, {0}
+Spieler online
+Mit dir befreundet
+Frei
+Stufe {0}
+Außer dir ist gerade niemand da.
+Sobald die App mit dem Internetserver verbunden ist, erscheinen hier alle Spieler, die gerade online sind.
+Meine Freunde
+|430
+Gesendete Anfragen
+Erhaltene Anfragen
+Blockierte
+Deine Freundesliste ist leer. Gib oben den Benutzernamen eines Spielers ein, den du kennst, und schick eine Anfrage.
+Keine offenen Anfragen.
+Du hast keine unbeantworteten Anfragen.
+Du hast niemanden blockiert.
+In einer anderen App
+Online
+Offline
+|440
+Per Benutzername hinzufügen
+Freundschaftsanfrage senden
+{0} Spiele, {1} Siege
+Info
+Meine Angaben
+Meine Spiele
+{0}, Stufe {1}, {2} Punkte, {3} Punkte bis zur nächsten Stufe
+Stufe {0}, {1} Punkte
+Registriert am
+Geburtsdatum
+|450
+Geschlecht
+Land
+Profil bearbeiten
+Du hast {0} Spiele gespielt und {1} gewonnen, {2} Prozent. Du hast {3} Turnierpokale. {4} Prozent deiner Spiele hast du zu Ende gespielt.
+Du hast {0} Spiele gespielt und {1} gewonnen, {2} Prozent. Du hast {3} Turnierpokale.
+Du hast {0} Spiele gespielt und {1} gewonnen, {2} Prozent. {3} Prozent deiner Spiele hast du zu Ende gespielt.
+Du hast {0} Spiele gespielt und {1} gewonnen, {2} Prozent.
+Du hast noch kein Spiel beendet.
+Symbol
+Geschlecht, {0}
+|460
+Alle Angaben sind freiwillig. Geschlecht und Land sehen alle, die dein Profil öffnen, dein Alter nur deine Freunde. Dein Geburtsdatum wird niemandem gezeigt. Wenn du unter 18 bist, wird auch dein Alter nicht gezeigt.
+Tag
+Monat als Zahl
+Jahr
+Dein Geburtsdatum wurde gespeichert
+Geburtsdatum löschen
+Dein Geburtsdatum wurde gelöscht
+Land suchen
+Land löschen
+Dein Land wurde gelöscht
+|470
+Dein Land: {0}
+Kein Land mit diesem Namen gefunden.
+Wähle dein Symbol
+Dein Symbol ist jetzt {0}
+Alter
+Spiel
+Noch keine
+Zu Ende gespielt
+{0} Prozent
+Von dir blockiert
+|480
+Was du tun kannst
+Am meisten gespielt
+Hallo
+Viel Glück
+Guter Zug
+Einen Moment
+Glückwunsch
+Danke
+Noch eine Runde?
+Bis bald
+|490
+{0} hat den Tisch verlassen.
+{0} schreibt: {1}
+Du bist dran. {0}.
+Du bist dran.
+Tisch
+Zurück zu den Spielen
+{0} ist dran
+Spiel beendet
+Warten auf ein neues Spiel
+{0}, du siehst zu
+|500
+Zusehen beenden
+Spieler
+Bisheriger Verlauf
+Blockieren, Nachrichten ausblenden
+{0} blockiert
+Zurück zum Chat
+Nachricht
+Senden
+Du: {0}
+Bot {0}
+|510
+Optionen
+Bot hinzufügen
+Tisch verbergen
+Tisch öffentlich machen
+Tisch verlassen
+Der Tisch ist verborgen. Er steht nicht in der Liste.
+Der Tisch ist öffentlich. Alle sehen ihn in der Liste.
+{0}, schaut zu
+Am Tisch: {0}, höchstens {1}
+Tisch voll
+|520
+Spieler anstelle des Bots einsetzen
+Plätze tauschen
+Spieler vom Tisch entfernen
+Jetzt öffentlich
+Jetzt verborgen
+Freunde einladen
+Chat
+Spieleinstellungen
+Regeln
+Tisch speichern
+|530
+Tisch gespeichert. Du kannst ihn unter den gespeicherten Tischen fortsetzen.
+Wer soll vom Tisch entfernt werden?
+Wenn du jemanden aus dem laufenden Spiel entfernst, übernimmt ein Bot.
+Wer soll {0} ersetzen?
+Mit wem soll {0} den Platz tauschen?
+Welcher Bot soll ersetzt werden?
+Wessen Platz soll sich ändern?
+Wer dazukommt, schaut zuerst zu. Unter Optionen kannst du die Person anstelle eines Bots einsetzen.
+Mitteilung wird gesendet
+Eine Mitteilung an {0} wurde gesendet
+|540
+Link teilen
+Teilen nicht möglich
+Tischnummer kopieren
+Tischnummer kopiert
+Kopieren nicht möglich
+Spiel aufgeben
+Wenn du aufgibst, gewinnt dein Gegner.
+Du kannst nur aufgeben, wenn du dran bist.
+Der Tisch wird geschlossen.
+Der Tisch geht an den anderen Spieler.
+|550
+Wenn du das Spiel abbrichst, scheidest du aus dem Turnier aus.
+Das Spiel bleibt unvollendet und du bekommst keine Punkte.
+Verlassen
+Zum Start fehlen noch: {0} Spieler. Warte, bis jemand beitritt, oder füge unter Optionen einen Bot hinzu.
+Dieses Spiel geht nicht mit so vielen Personen.
+Spiel starten
+{0} startet das Spiel.
+Öffentlicher Tisch, Nummer {0}
+Verborgener Tisch, Nummer {0}
+Am Tisch: {0}, höchstens {1}
+|560
+Bot
+Verbindung getrennt
+Spieler
+Vom Tisch entfernen
+Zuschauer: {0}
+Zurück zum Tisch
+Wähle zuerst aus deiner Hand.
+Du kannst höchstens {0} auswählen.
+Abgewählt, {0} ausgewählt
+Abgewählt, nichts ausgewählt
+|570
+Ausgewählt, {0} insgesamt
+Ausgewählt, nichts sonst
+In {1} Sekunden beginnt: {0}
+Du bist dran
+{0} ist am Zug
+{0}. {1} Sekunden
+Warten auf die anderen Spieler
+Du: {0}.
+Erledigt
+Unentschieden
+|580
+Du hast gewonnen
+Du hast verloren
+Du bist auf Platz {0}
+Auswahl aufheben
+Auswahl aufgehoben
+Zug zurücknehmen
+Hand vorlesen
+Tisch vorlesen
+Reihenfolge: {0}
+Du {0}
+|590
+, {0} Sekunden
+{0}. Du
+minus {0} {1}
+Du hast {0} Ranglistenpunkte bekommen
+Zurück zum Turnier
+Noch einmal spielen
+{0} kann das neue Spiel starten.
+Sagen
+Zurück zum Spiel
+Reihenfolge der Steine
+|600
+Menü
+Nachrichten
+{0} neu
+Freunde
+{0} Anfragen
+Ohne Limit
+{0} Spiele
+{0} Personen
+{0} bis {1} Personen
+{0} {1}, etwa {2}.
+|610
+Varianten
+{0} Karten ausgeschlossen
+Zurück zu den Einstellungen
+Einstellungen: {0}
+Nur {0} kann die Optionen ändern, weil der Tisch von dort eröffnet wurde.
+Die Spielregeln können nach dem Spiel geändert werden.
+{0} Karten zugelassen
+Bedenkzeit
+Allgemeiner Chat
+Sobald die App mit dem Internetserver verbunden ist, kannst du hier mit allen Spielern schreiben.
+|620
+Nachrichten, neueste zuerst
