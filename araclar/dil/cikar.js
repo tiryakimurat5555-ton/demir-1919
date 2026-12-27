@@ -2,7 +2,7 @@
 // Kalıp: "{0} kart çekti". Koşullu parçalar açılır: `a${x ? ' b' : ''}` → "a b" ve "a". p: b.yap yüklemi (önüne oyuncu adı gelir)
 const fs = require('fs'), path = require('path'), R = path.join(__dirname, '..', '..') + '/';
 const P = require(R + 'node_modules/@babel/parser'), T = require(R + 'node_modules/@babel/traverse').default;
-const L = []; const yuru = (d) => fs.readdirSync(d).forEach((f) => { const p = path.join(d, f); if (/src\/dil$/.test(p)) return; fs.statSync(p).isDirectory() ? yuru(p) : /\.js$/.test(f) && L.push(p); }); yuru(R + 'src'); L.push(R + 'App.js');
+const L = []; const yuru = (d) => fs.readdirSync(d).forEach((f) => { const p = path.join(d, f); if (/src\/(dil|ses\/tema\.js)$/.test(p)) return; fs.statSync(p).isDirectory() ? yuru(p) : /\.js$/.test(f) && L.push(p); }); yuru(R + 'src'); L.push(R + 'App.js');
 const HARF = /[A-Za-zÇĞİÖŞÜçğıöşüâ]{2}/, H = '\u0001';
 const lit = (n) => (n.type === 'StringLiteral' ? n.value : n.type === 'TemplateLiteral' && !n.expressions.length ? n.quasis[0].value.cooked : null);
 // Bir ifadenin alabileceği metin kalıpları (en çok 12)

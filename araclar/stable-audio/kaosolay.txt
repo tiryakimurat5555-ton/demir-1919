@@ -1,0 +1,48 @@
+# Kahramanların kendi sesi (seçilince ve kahraman gücünde): kg00…kg19, sonra oyunun olayları: ad|tarif
+kg00|Assassin drawing two daggers slowly from leather sheaths
+kg01|Fire elemental awakening with a deep flame breath
+kg02|Werewolf warrior roar with chest beat
+kg03|Wind and thunder swirling around a drawn bow
+kg04|Knight in full plate armor slamming sword on shield
+kg05|Warrior in spiked armor stomping, spikes bristling out
+kg06|Ice elemental forming with deep crackling frost breath
+kg07|Giant robot powering up, servos and engine hum
+kg08|Bionic venom creature gurgling hiss
+kg09|Necromancer staff strike with bones rattling and cold wind
+kg10|Tank robot rolling on tracks with sloshing acid
+kg11|Cyber parasite skittering legs with wet metallic clicks
+kg12|Light priest swinging a chiming thurible in a stone cathedral
+kg13|Earth elemental rising from soil with rocks and roots
+kg14|Alchemist shaking a rack of glass bottles and lighting a burner
+kg15|Large clock gears starting to turn and tick
+kg16|Wizard slamming a staff on stone, runes humming
+kg17|Magician snapping fingers with a smoke puff and silk
+kg18|Oracle spinning a crystal sphere with starry shimmer
+kg19|Heavy metal rings spinning and scraping
+kxtuzak|Small metal latch clicking into place
+kxsiyril|Quick swing of a cape in the air
+kxvur|Heavy body blow with leather armor, solid punch
+kxvur_2|Dull hammer hit against a padded chest
+kxvur_3|Sharp heavy impact against an armored body
+kxzirh|Armor plate strapped on with a buckle click
+kxkalkan|Weapon blocked by metal armor with a clank
+kxkirik|Steel armor breaking and pieces falling to stone
+kxzehir|Poison bubbling briefly inside a body with a groan of liquid
+kxyanma|Short burst of crackling fire
+kxkanama|Blood dripping quickly on stone
+kxsersem|Helmet struck by a mace, ringing metal wobble
+kxsus|Mouth muffled by cloth, stifled hush
+kxmana|Glowing energy draining from a crystal with a dull fade
+kxiyiyok|Glass breaking and water spilling on the floor
+kxsifa|Refreshing splash of water
+kxbirimgel|Heavy boots landing on sandy arena ground
+kxbirimvur|Sword chopping into a wooden training dummy
+kxbirimgit|Body collapsing on sand with dropped weapon
+kxcek|Single thick parchment card slid from a stack
+kxdiz|Thick parchment cards dealt fast on a stone table
+kxkartyan|Paper burning quickly with crackling flame
+kxyorgun|Exhausted fighter stumbling and panting
+kxpas|Heavy boot stepping back on sand
+kxtas|Smooth stone cracked in hand releasing energy
+kxyasak|Heavy metal prison door slamming shut
+kxelbitti|Arena gong hit with crowd roar

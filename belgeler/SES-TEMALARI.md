@@ -41,3 +41,11 @@ Murat'ın isteği (26 Aralık): her olay ve her oyun, oynanışına ve havasına
 | Yarış pisti | Son Viraj | aracın bulunduğu ortama göre değişir: şehir, otoyol, dağ rüzgârı, ıslak orman, çöl rüzgârı | sinyal kolu |
 | Taş arena | Kaos Düellosu | meşaleler, uzak yankı | gong |
 | Uzay gemisi | Olay Ufku | kabin havalandırması; iç katta çekirdeğin kalın uğultusu | telsiz bibi |
+
+## Kaos Düellosu
+Murat'ın isteği (27 Aralık): "Özellikle Kaos Düellosu oyunu için benzersiz kaliteli ses efekleri ürettir." O güne dek 400 kart 32 ses paylaşıyordu.
+- Her kartın kendi sesi vardır: kd000…kd399, sıra kaosveri.js'teki karakter × 20 + kart. Tuzak patlayınca kendi kartının sesi çalar, kurulurken hep aynı tuzak sesi (rakip hangisi olduğunu anlamasın).
+- 20 kahramanın sesi kg00…kg19: seçilince ve kahraman gücünde. Rakibin gizli seçiminde herkeste aynı ses.
+- Olaylar kx…: vuruş (3 çeşit), zırh, kırılan zırh, zehir, yanma, kanama, sersemleme, susma, birim gelmesi, vurulması, düşmesi, kart çekme, tur bitirme.
+- Pahalı kart daha uzun sürer: 1,6, 1,9 ya da 2,3 saniye. Kartın sesinden 0,42 saniye sonra vuruş gelir.
+- Tarifler araclar/stable-audio/kaos.txt ve kaosolay.txt, üretim toplu.py, seçme ve yerleştirme kaossec.py. Yeni kart eklenince kaos.txt'ye de satır eklenir.

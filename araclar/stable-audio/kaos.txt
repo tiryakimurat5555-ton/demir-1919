@@ -1,0 +1,421 @@
+# Kaos Düellosu: kart sırasıyla (kaosveri.js) her kartın kendi sesi. Satır başına bir tarif, 20 karakter × 20 kart
+## 0 Gölge Suikastçısı
+Single quick knife slash cutting cloth, thin steel ring
+Two daggers slashing one after the other, two sharp blade cuts
+Soft leather footstep vanishing into an airy dark whoosh
+Dagger tip probing and sticking into a leather armor seam with a creak
+Wet blade cut through flesh with liquid splatter
+Sneaking step then a heavy knife stab in the back with a grunt of leather
+Many small knives raining down and sticking into wood in rapid succession
+Two shadowy whooshes splitting apart, breathy dark double swish
+Thick smoke pouring out with a soft hiss and muffled air
+Tiny flint sparks snapping in quick rising succession
+Blade cutting through a crackling energy thread that fizzles out
+Fast pounding heartbeat with a sharp deep inhale
+Dagger dipped in bubbling venom then flicked, thin blade ring and sizzle
+Rapid flurry of six quick knife slashes
+Thin rapier piercing straight through a metal shield with a high screech
+Agile body roll on gravel with cloth flutter
+Chalk writing on a stone board
+Knife stuck into a wooden post, vibrating with a twang
+Slow blade draw then one huge deadly slash with deep impact
+Cloak swirl, silence, then a final heavy blade strike fading into dark air
+## 1 Alev Elementali
+Single bright spark crackle from flint and steel
+Broad wave of flame rolling past with a deep roar
+Glowing embers bursting apart with crackling pops
+Small fire creature whooshing to life with flickering flame
+Furnace burner igniting fiercely and growling
+Dry ash and cinders sweeping together into a soft gritty wall
+Ring of fire igniting all around, circular roaring flame
+Hot iron dipped in water, loud sizzle
+Hidden fuel trail igniting suddenly under a metal plate
+Quick match strike flaring up
+Molten rock spear hurled and splattering with a heavy sizzle
+Wood charring rapidly with brittle cracking
+Huge firestorm with howling wind and roaring flames
+Boiling water bubbling vigorously in a pot
+Thick lava bubbling and glooping inside a stone column
+Shower of welding sparks falling and bouncing on metal
+Pile of ash bursting open as a phoenix of flame rises with wings
+Gasoline poured from a can and splashing on stone
+Pressurized fiery core rumbling then exploding
+Enormous stellar explosion with deep boom and roaring fire tail
+## 2 Kurt Savaşçısı
+Angry wolf snarl and bark
+Huge alpha wolf with a deep threatening growl and heavy paw step
+Several wolves barking and attacking together
+Long wild wolf howl in the night
+Thick fur pelt thrown over shoulders, heavy hide rustle
+Iron bear trap snapping shut with a metallic clang
+Two claw swipes tearing through leather
+Fast wolf paws running on forest leaves
+Beast lunging with a roar and ripping cloth
+Wild boar grunting and charging with hoof beats
+Wolf sniffing the air intensely then a low growl
+Wolf sniffing wet blood and licking with a hungry snarl
+Dog chewing and crunching on a hard bone
+Pack of wolves howling softly together in the distance
+Leaves rustling, sudden animal roar
+Monstrous giant wolf roar that shakes the ground
+Two beasts clash, bite answered by a bite, snarling
+Wolves chasing at full gallop over snow with panting
+Furious pack of wolves tearing in frenzied attack
+Lone wolf final deep roar and heavy leap impact
+## 3 Fırtına Elementali
+Arrow released from a bow with a gust of wind
+Three arrows shot in rapid fire from a bow
+Bowshot followed by an instant sharp lightning crack
+Swirling wind forming a protective whirl
+Hawk screech in the sky
+Heavy crossbow bolt piercing through a steel plate
+Dozens of arrows volley flying and landing in the ground
+Electric charge building in humid air then a snap of thunder
+Hand grabbing arrows quickly from a leather quiver
+Arrow hitting with an electric zap burst
+Two bowstrings released together with double arrow hits
+Tesla coil humming and arcing on a wooden totem
+Arrow hits flesh with a corrosive sizzle
+Fast backwards footsteps on grass with cloak wind
+Bowstring slowly drawn with creaking tension then one precise shot
+Storm clouds gathering with low rolling thunder and rising wind
+Violent hurricane wind tearing past
+Mechanical crossbow sight clicking into place
+Huge close thunderclap with long rumble
+Last heavy arrow flying a long whistling path then deep thud
+## 4 Demir Şövalye
+Large steel shield raised with a solid metallic clunk
+Shield bash hitting an opponent, heavy metal thump
+Iron wall plates sliding down and locking on stone
+Knight armor footsteps, metal clanking
+Chainmail with metal spikes snapping up one after another
+Blacksmith sledgehammer smashing onto an anvil
+Heavy chain and ball dropped on stone, dragging
+Castle portcullis rattling down and slamming shut
+Hammer tapping rivets into a breastplate
+Massive shield crushing down on rubble
+Stone golem rising with grinding boulders
+Knight setting feet in gravel and shield lock, armor creak
+Liquid dripping through a metal strainer with air suction
+Ground slam shockwave with stone dust and low boom
+Metal buckles clicking shut on armor
+Long iron chain whipping out and wrapping tightly
+Fist knocking on a thick solid metal torso, deep dull ring
+Two handed mace crushing blow on a helmet
+Gigantic fortress gate of steel closing with echoing boom
+Cracked shield raised for a last stand, battered metal and defiant strike
+## 5 Dikenli Savaşçı
+Thorny shell closing with crunchy bristling spikes
+Single thorn dart thrown and pricking into wood
+Iron thornbush scraping its metal branches
+Springy recoil of a bent branch whipping back
+Armored warrior charging with clanking plates and impact
+Barbed thorn pulled out of flesh with a wet rip
+Bone breaker wooden club snapping a stick in one fast hit
+Thick roots digging into soil with earthy crunching
+Steel petals opening one by one with a delicate metallic shimmer
+Wooden door splintered by a battering ram
+Tall wall of brambles growing fast with crackling twigs
+Pure water rinsing and draining toxins from a metal bowl
+Armored rhinoceros snort and heavy stomp
+Parry of a sword followed at once by a heavy counter strike
+Spiked armor crushing against a wall with scraping metal
+New wooden shield hammered into its frame
+Handful of sharp nails falling on a wooden board
+Metal pinging ricochet off a shield
+Sword stabbed into stone ground, ringing steel
+Gigantic mass of thorns erupting from the earth, cracking soil
+## 6 Buz Elementali
+Ice crust growing over armor with fine crackling
+Ice cracking on a frozen lake
+Huge glacier fortress rising with deep ice groans
+Frozen chain dragged and brittle clinks
+Ice spear thrown and shattering into shards
+Thin ice cracking under a step then a snap freeze
+Solid block of ice slammed down as a shield
+Burst of frosty air with tiny ice needles
+Heavy freezer door closing and humming cold fog
+Howling snow blizzard with whipping snow
+Snow gently pressed on skin with a soothing cool breath
+Column of ice humming with slow cracks
+Bubbling liquid freezing solid mid bubble
+Single crystal shard flying and chiming as it hits
+Giant ice gavel strike on a frozen lake
+Row of ice walls growing one after another
+Frozen stone splitting with a loud sharp crack
+Slow heartbeat muffled inside ice
+Two icebergs colliding with a massive grinding crash
+Endless winter wind then the whole world freezing with a deep boom
+## 7 Titan
+Thick steel plate dropped and bolted
+Laser welder buzzing on metal with crackling arc
+Turret servo rotating, deploying and locking
+Electromagnet switching on with a heavy hum and metal objects clanking onto it
+Hydraulic piston punch hissing and slamming metal
+Stun baton electric shock crackling strongly
+Robot arm ratcheting and pneumatic screwdriver repairs
+Storm of metal scraps whirling and clanging
+Turbine engine revving up fast
+Electric panel short circuit pop and dying hum
+Heavy artillery cannon firing with deep blast
+Armored quadcopter drone taking off with thick rotors
+Water pump gurgling and draining a sink
+Pneumatic rivet gun shot into steel
+Colossal metal shield unfolding with many mechanical segments
+Ball of electric sparks rolling and bursting on metal
+Car crushed by a machine, metal crunching
+Spare gear tossed in a toolbox and picked up, metal clatter
+Fortress blast doors locking down in sequence with heavy bolts
+Colossal war machine stomping and powering its giant engine
+## 8 Venom Biyonik
+Single drop of poison falling and sizzling
+Glass bottle of acid shattering and corroding metal
+Poison sac bursting with a wet splash
+Plague rat squeaking and scurrying
+Poison gas seeping out with a sinister soft hiss
+Thick slime squishing
+Aerosol can spraying a short burst of gas
+Blood bubbling and curdling thickly
+Fruit rotting and collapsing with a squishy decay
+Two syringes injecting one after the other, plunger squeaks
+Snake hiss and quick venomous strike
+Water drops hitting a hot frying pan and sizzling
+Venom gurgling in a hollow wooden idol
+Glass vial uncorked, gulped quickly with a gasp
+Rusty metal hinge creaking loudly
+Thick deadly potion boiling over and hissing
+Sticky tar poison pulling at boots, slow squelch
+Leather bag full of glass vials opened and rummaged
+Swarm of flies buzzing around with sick wet air
+Huge toxic vat rupturing and flooding with sizzling slime
+## 9 Nekromanser
+Bones rattling and clattering together
+Zombie groaning and shuffling with wet steps
+Horde of skeletons marching with clattering bones
+Hand bursting out of grave dirt
+Corpse exploding with wet flesh and bone fragments
+Bone plates clicking together over a chest
+Ghostly breath being sucked out with a whispering wind
+Giant bone golem stomping with heavy cracking bones
+Dry sand and gravel crumbling and falling
+Slow church funeral bell toll
+Blade cutting a palm and blood dripping into a bowl
+Tormented ghost wailing softly past
+Dark curse crackle with a stifled dying breath
+Shovel digging in soil
+Sharpened bone spear thrown and splintering
+Undead army rising with many bones and earth cracking
+Piercing banshee scream cut off into silence
+Icy deathly hand grabbing with a hollow low thud
+Dark ritual rumble and body gasping back to life
+Lich lord slamming a skull staff with a deep crypt boom
+## 10 Asit Robotu
+Pressurized acid spray from a nozzle sizzling
+Bag of sand dropped and bursting with a dusty thump
+Garden sprayer pumping and misting chemicals
+Molten metal dripping into water with loud hissing steam
+Gas burner igniting with a whoosh of flame
+Steel armor melting and dripping into a puddle
+Safety glass pane sliding and locking in place
+Fizzy solvent dissolving a sparkling crust
+Large acid pool bubbling and simmering
+Steam valve puffing thick smoke in bursts
+Scrap metal dropped in an acid barrel with violent fizz
+Small drone propellers buzzing in flight
+Alkaline powder poured in acid, foaming and calming down
+Medical machine sabotaged with sparks and failing motor
+High pressure tank hissing and bursting its valve
+Liquids poured and stirred in a glass beaker
+Two chemical reactions fizzing up one after another
+Heavy viscous acid pouring on concrete with deep sizzle
+Metal patch welded over with a hiss of steam
+Tidal wave of acid rushing and corroding everything
+## 11 Siber Parazit
+Needle injection pricking and sucking blood
+Dark ink like liquid slithering with a poison hiss
+Black obelisk pulsing with a low organic throb
+Wet slimy squelch and snap
+Drill bit boring through metal plate
+Heavy dark curtain falling with a hush of night air
+Slow warped dragging whisper with a heavy sticky pull
+Soul ripped away with a reversed gasp
+Medicine bottle spiked with fizzing poison
+Implosion of dark energy with muffled deep blast
+Bat wings flapping fast with a high screech
+Low ritual frame drums with dripping liquid
+Two wet rips and dripping blood
+Dark membrane stretching into a tense shield
+Rolling surge of a sick wet swarm
+Electric motor losing power and winding down
+Small blade sliding secretly from a sleeve and stabbing
+Stone tower collapsing with falling bricks and rubble
+Dark deep cave drone rumble
+Black hole opening with a huge low sucking roar
+## 12 Işık Rahibi
+Warm soft shimmer of small wind chimes with a gentle breath
+Pure water poured in a silver bowl with a clear ring
+Intense beam of light with a bright choir like shimmer and sizzle
+Large feathered angel wings opening gently with soft chimes
+Glass dome of light forming with a singing crystal rim tone
+Bronze temple bowl struck softly and a hidden latch click
+Deep warm healing swell with glowing chimes
+Glass marble bouncing on a mirror
+Blazing sun flash with scorching heat sizzle
+Slow human heartbeat, soft and clear
+Row of candles igniting softly around a stone pillar
+Holy hammer shattering metal armor to pieces
+Lightning strike with loud thunder crack
+Flock of doves taking off with fluttering wings
+Gentle ocean wave with calm bell resonance
+Golden chain links chiming as they bind tight
+Bright light burst with glass sparkles exploding
+Metal weights placed on a balance scale
+Bronze sun shaped shield gong like bloom
+Cathedral bell giant strike with overwhelming blast of light
+## 13 Toprak Elementali
+Fresh herbs crushed in a stone mortar
+Earth cracking open and boulders thrown up
+Ancient giant tree creaking and groaning
+Roots snapping tight around a leg from under leaves
+Rain soaking into soil and plants growing with soft stretching
+Vine whip cracking sharply
+Forest spirit moving with leaves whirling and wooden clacks
+Dry moss absorbing liquid with soft suction
+Many large leaves folding together quickly
+Strong wind gust fading into calm birdsong
+Honey bee buzzing past close
+Swarm of branches and stones lashing out in anger
+Bubbling mountain spring over pebbles
+Thick root dragging through mud slowly
+Light rain on warm leaves with birdsong
+Skin turning to rock with gravelly grinding
+Falling giant tree crashing through forest
+Seed cracking open and a sprout pushing through soil
+Whole meadow blooming in a rush of leaves and soft wind
+Huge tree trunk slamming on the ground
+## 14 Biyo-Simyacı
+Cork pulled from a small vial and quick sip
+Thick potion bubbling and drunk with relief sigh
+Alchemist bench with glassware clinking and burner lighting
+Glass flask thrown and exploding
+Golden coins like sparkle in a fizzy poured liquid
+Tripwire tugging a shelf of bottles that smash
+Baking soda foaming over acid and settling
+Shaken soda bottle opened with a powerful fizz
+Potion splashed on crackling magic putting it out with steam
+Soft splash bomb bursting into refreshing mist
+Glass bottles clinking on a wooden shelf
+Liquid metal potion hardening with a stretch and clink
+Big bronze cauldron ladle stir and long pour
+Crystals growing inside a glass with tiny chimes
+Bottle of fire breaking and flames spreading
+Deep underwater bubbles rising and surfacing with a fresh breath
+Corrosive flask smashing and cracking a wooden shield
+Spoon stirring fast in a glass jar
+Medicinal rainstorm with bubbling drops and wind
+Large cork popping from a heavy jug, thick liquid pouring
+## 15 Krono-Mek
+Clock spring winding in a spiral, gears whirring round
+Tape rewinding short with a mechanical clunk
+Large hourglass flipped with sand pouring
+Loud clock tower bell mechanism clunk
+Slow ticking then a metal shutter snapping up
+Small wind up clock mechanism whirring
+Huge clock tower mechanism collapsing with gears falling
+Gramophone record slowing down heavily to a stop
+Music box gear and telescope lens sliding open with ticks
+Underwater muffled clock ticks inside a bubble
+Glass prism panels rotating and tinging
+Grandfather clock ticking loudly
+Watchmaker unscrewing small screws and plates falling apart
+Repeating gear loop clicking faster in circles
+Fast rewind of cassette with chirpless mechanical flutter
+Alarm clock bell ringing then smashed to pieces
+Old wooden floor creaking slowly
+Stopwatch button click at the perfect moment and bell ding
+Bank vault time lock bolts turning and stopping
+Cathedral clock final strike and all gears grinding to silence
+## 16 Rün Büyücüsü
+Chisel hitting stone with a hammer
+Crystal ringing as energy fills it with a rising glass hum
+Stone slab exploding into rubble with a deep boom
+Large ancient books flying open with pages fluttering
+Deep resonant drone of heavy stones grinding into position
+Quill scratching and a spell snuffed out with a sharp reverse whoosh
+Stone tablet sliding shut and locking
+String of small stone runes clicking one after another
+Ice freezing fast with tiny crackles
+Focused beam tearing down from the sky with low tearing roar
+Buzzing translucent barrier with electric glass texture
+Heavy carved stone pillar set on the ground with resonance
+Glowing chisel splitting a steel plate
+Heavy stone weight pressing down with gritty drag
+Two echoing magic ripples on water, doubled
+Falling star whistling down and hitting the ground
+Pages turning quickly and ink flowing
+Stone seal pressed over a mouth, muffled hush
+Broken ceramic pieces clinking together
+Massive stone block dropped with ground shaking boom
+## 17 İllüzyonist
+Mirror sheets sliding and ringing in unison
+Sudden ringing in the ears with a dull head thump
+Silk cloth pulled fast and a puff of smoke
+Carnival floorboard giving way with a creepy creak
+Fireworks shell exploding close
+Glass of sparkling water snatched away with a reversed slurp
+Ghostly chain wrapped slowly with echoing whispers
+Thin metal foil sheet shaking and rustling
+Card flicked twice with a paper duplicate snap
+Nightmare creaking door and heavy distorted breathing
+Desert wind over hot sand with shimmering glass tones
+Invisible shove of air pushing a body across a floor
+Empty tin armor falling apart hollowly
+Thick fog rolling with distant muffled foghorn
+Swirling storm of whispers and paper
+Inflating balloon like swell that pops into nothing
+Reality cracking like thick glass slowly splitting
+Tibetan singing bowl struck once
+Two silk whooshes in opposite sides with a double puff
+Grand mirror hall shattering completely in cascade
+## 18 Yıldız Kâhini
+Tiny twinkling star chime with a spark crackle
+Single low string of a harp plucked, vibrating
+Solar flare bursting with roaring plasma
+Slow rotating brass astrolabe with crystal tones
+Wide deep space bubble shield forming with low glassy resonance
+Tarot card laid and a thread snapping
+Candle flame pinched out with wet fingers
+Calm night with a soft silver shimmer and owl far away
+Several meteors falling and exploding in sequence
+Brass planetarium gears aligning and clicking in place
+Two crystal glasses ringing in harmony one after another
+Heavy rocks dragged along the ground with a deep rumble
+Needle thin beam burning through steel
+Large metal beam groaning and bending
+Three massive rolling shock waves from an exploding star
+Bright charging swell of stardust grains
+Cosmic wind storm with crackling charged particles
+Slow deep breath with soft wind
+Giant gong of judgment with trembling stone hall
+Universe collapsing inward then one final gigantic explosion
+## 19 Boyut Yapay Zekâsı
+Paper thin slice of space cut with a sharp tearing zip
+Two parallel liquid energy streams humming side by side
+Fabric of thick canvas ripped open with a windy void behind
+Heavy circular portal powering up with swirling air
+Layered glass planes stacking with quick clacks
+Sudden trapdoor of air dropping with a vacuum pop
+Three heavy digital like mechanical locks closing on a cabinet
+Bending and wobbling of a large sheet of metal
+Bomb sucked into silence then huge warped blast
+Skipped record needle and a jump of air
+Knock on a cave wall repeating in long echoes
+Electric screwdriver undoing plates and metal panels falling
+Slow swirling whirlpool of thick air
+Steam and electricity leaking from a cracked conduit
+Two identical door slams overlapping in different rooms
+Earth splitting rift with roaring abyss wind
+Single deep bass drum hit followed by silence
+Airlock ejecting a body in a violent whoosh
+Row of many metal shields slamming down one by one
+Chain of overlapping explosions through collapsing glass worlds

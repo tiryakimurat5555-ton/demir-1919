@@ -1,8 +1,9 @@
 // Ses temaları: çevrilen her adın dosyası var mı, her oyunun mekânı var mı
 import { test, expect } from 'bun:test';
 import { readFileSync, readdirSync } from 'fs';
-import { MEKANLAR, OYUN_SESLERI, sesBul, sessizSes, ekSes, ortamAdi, SOZ_SESLERI } from '../src/ses/tema';
+import { MEKANLAR, OYUN_SESLERI, sesBul, sessizSes, ekSes, ortamAdi, SOZ_SESLERI, kahramanli } from '../src/ses/tema';
 import { KART } from '../src/oyunlar/sonvirajveri';
+import { KAHRAMAN } from '../src/oyunlar/kaosveri';
 import { OYUNLAR } from '../src/oyunlar';
 const var_ = new Set([...readFileSync(new URL('../src/ses/liste.js', import.meta.url), 'utf8').matchAll(/^  (\w+):/gm)].map((x) => x[1]));
 test('her sesin dosyası var', () => {
@@ -39,9 +40,14 @@ test('Kaos Düellosu ve Olay Ufku: söz kuralları', () => {
   expect([...new Set(SOZ_SESLERI)].filter((x) => !var_.has(x))).toEqual([]);
   const k = (a, m) => sesBul(a, 'kaos', m), o = (a, m) => sesBul(a, 'olayufku:ic', m);
   // Hedefin ya da oyuncunun adı değil, oynanan kart sesi belirler
-  expect(k('buzcatla', 'Kurt Ali Buzul Kalesi birimine Alev Dalgası oynadı.')).toBe('alevparla'); expect(k('kart', 'Kurt Ali Yedek Parça oynadı.')).toBe('havalianahtar'); expect(k('kiliccek', 'Şifa Çürütme oynadın.')).toBe('fincankir');
-  expect(k('yumrukvur', 'Tur başı. Sen: 3 can gitti, 20 kaldı, zehir 2.')).toBe('zehirkayna'); expect(k('yumrukvur', 'Ada: 3 can gitti, 20 kaldı.')).toBe('yumrukvur'); expect(ekSes('kaos', 'Ada: 5 can gitti, 9 kaldı, sersemledi.')).toBe('kaskvur');
-  expect(sessizSes('kaos', 'Ada: sonraki tur manası 1 eksik.')).toBe('mumsondur'); expect(sessizSes('kaos', 'Ada: susturuldu.')).toBe('kitapkapa'); expect(sessizSes('kaos', 'Sen: Alfa Kurdu 2 can.')).toBe('tahtavur'); expect(sessizSes('kaos', 'Ada: Alfa Kurdu geldi, 4 can.')).toBe(null); expect(sessizSes('kaos', 'Ada sersemlemedi, az önce toparlandı.')).toBe(null);
+  expect(k('buzcatla', 'Kurt Ali Buzul Kalesi birimine Alev Dalgası oynadı.')).toBe('kd021'); expect(k('kart', 'Kurt Ali Yedek Parça oynadı.')).toBe('kd157'); expect(k('kiliccek', 'Şifa Çürütme oynadın.')).toBe('kd168'); expect(k('kapankapan', 'Tuzağın patladı: Avcı Kapanı.')).toBe('kd045'); expect(k('kapankapan', 'Kurt Ali tuzağını patlattı: Avcı Kapanı.')).toBe('kd045');
+  expect(k('yumrukvur', 'Tur başı. Sen: 3 can gitti, 20 kaldı, zehir 2.')).toBe('kxzehir'); expect(k('yumrukvur', 'Ada: 3 can gitti, 20 kaldı.')).toBe('kxvur'); expect(ekSes('kaos', 'Ada: 5 can gitti, 9 kaldı, sersemledi.')).toBe('kxsersem'); expect(ekSes('kaos', 'Ada: 5 can gitti, 9 kaldı.')).toBe(null); expect(ekSes('kaos', 'Ada: 5 can gitti, 9 kaldı, Alfa Kurdu gitti.')).toBe('kxbirimgit');
+  expect(k('kapankur', 'Ada gizli bir tuzak kurdu.')).toBe('kxtuzak'); expect(k('robotses', 'Titan oldun.')).toBe('kg07'); expect(k('robotses', 'Ada karakterini seçti.')).toBe('kxbirimgel'); // rakibin gizli seçimi sesinden anlaşılmasın
+  const m = { oyun: 'kaos', ben: 0, koltuklar: [{ ad: 'Can' }, { ad: 'Ada' }], g: { oyuncular: ['Titan, 30 can', 'Yıldız Kâhini, 28 can'] } }; expect(k('x', kahramanli('Ada kahraman gücünü kullandı.', m))).toBe('kg18'); expect(k('x', kahramanli('Kahraman gücünü kullandın.', m))).toBe('kg07');
+  expect(sessizSes('kaos', 'Ada: sonraki tur manası 1 eksik.')).toBe('kxmana'); expect(sessizSes('kaos', 'Ada: susturuldu.')).toBe('kxsus'); expect(sessizSes('kaos', 'Sen: Alfa Kurdu 2 can.')).toBe('kxbirimvur'); expect(sessizSes('kaos', 'Ada: Alfa Kurdu geldi, 4 can.')).toBe(null); expect(sessizSes('kaos', 'Ada sersemlemedi, az önce toparlandı.')).toBe(null);
   expect(o('govdecarp', 'Mayına çarptı, 2 hasar aldın, gövden 8.')).toBe('patlama'); expect(o('govdecarp', 'Ada 2 hasar aldı, gövdesi 8.')).toBe('govdecarp'); expect(o('kukreme', 'Karşında İyon Sülüğü. Gücü 5. Yenilirsen 1 hasar.')).toBe('elektrikark'); expect(o('kukreme', 'Ada karşısında Galaktik Leviathan, gücü 8.')).toBe('kukreme');
   expect(o('elektrikark', 'Ada Bora oyuncusuna lazer attı.')).toBe('lazerates'); expect(o('elektrikark', 'Ada Bora oyuncusuna EMP Darbesi oynadı.')).toBe('elektrikark'); expect(sessizSes('olayufku', 'Gemin kilitlendi, sonraki tur gidemezsin.')).toBe('gucgit'); expect(ekSes('olayufku', 'Ada kilitlendi.')).toBe(null);
+});
+test('Kaos Düellosu: 400 kartın 400 ayrı sesi var', () => {
+  const l = KAHRAMAN.flatMap((h) => h.kartlar.map((k) => sesBul('kart', 'kaos', `Ada ${k[0]} oynadı.`))); expect(new Set(l).size).toBe(400); expect(l.filter((x) => !var_.has(x))).toEqual([]);
 });
