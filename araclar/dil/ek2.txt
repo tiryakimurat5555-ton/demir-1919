@@ -1005,3 +1005,8 @@ Barış bitti: {0} ile {1}.
 Karşılaşma: {0} ile {1}, güçler eşit.
 seçiyorsun{0}
 seçtin{0}
+Puanı al
+Yerden al
+Depodan çek
+Blöf de
+Seçilenleri at

@@ -176,6 +176,9 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   ozgu.py src/ses/ozgu.js'i ve üretim listesini yazar, toplu.py üretir, kaossec.py seçer ve yerleştirir. İlk uyan kural geçerlidir, özel söz kuralı üstte durur. Hiçbir ses iki oyunda ortak değildir (test denetler). tema.js'te mekân, ortam ve sıra sesi kaldı.
   Emlak Turu'nun altı ülke tahtası kendi seslerini korur, ülkeye özgü olmayan olaylarda ozgu'daki ses çalar. Kaos Düellosu, Demir Taht ve Son Viraj aynı gün bu kurala göre yapıldığı için yeniden üretilmedi. Yeni oyun: ozgu.txt'ye @oyun bölümü.
 
+- 20.3 (27 Aralık, Murat: "farklede zar düğmesi var, zar atınca kayboluyor, bir puan toplayınca geri geliyor, okey de taşlar düğmeye göre bir yukarı bir aşağı kayıyor"): düğmeler yerinde durur. src/arayuz/yerinde.js oyunun sabit düğmelerini tanımlar, basılamayan soluk çizilir;
+  değişen seçenekler (Farkle'de alınacak zarlar) yeri hep ayrılmış alandadır (EK). Durum satırı ve oyuncular satırı büyür, küçülmez (`useEnBuyuk`). Yeni oyuna YER satırı eklenir. Sınama: tarayıcıda düğme alanının üst kenarı oyun boyunca değişmemeli. Yalnız uygulama. testler/yerinde.test.js.
+
 ## Ses kuralı
 - Murat (27 Aralık): "bu kuralı mevcut tüm oyunlara uygulayıp yeniden efektler üretmelisin ve bundan sonra da". Bütün oyunlarda ses tarifi kartın, taşın, hamlenin oyunda yaptığı işe göre yazılır (belgeler/SES-TEMALARI.md "Ses tarifi yazma kuralı"). Yeni oyunda sorulmadan uygulanır.
 

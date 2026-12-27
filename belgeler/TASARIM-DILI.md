@@ -69,7 +69,8 @@ Bir bilgi ekranda bir kez okunur:
 - Hesap, ayar ve salon işleri satırdır; satırların içinde düğme bulunmaz. Oyunlar her yerde alt alta listedir (`KategoriListesi`, `OyunListesi`): solda küçük oyun çizimi, sağında adı.
 - Boş ekran tek başına yazı değildir: çizim, bir cümle ve yapılacak iş (`BosEkran`).
 - Her ekran olabildiğince tek bakışta görülür; kaydırma son çaredir. Uzun metin, uzun liste ve az kullanılan işler panelde ya da kapalı bölümde durur.
-- Sadelik: işe yaramayacağı anda düğme gösterilmez. Sunucu bağlı değilken davet, masa numarası, sıra süresi; masada başka insan yokken sohbet ve oyunu bırakma çıkmaz.
+- Oyunda hiçbir şey yer değiştirmez (Murat, 27 Aralık): oyunun düğmeleri basılamadığı an kaybolmaz, yerinde soluk durur; elin, taşların ve tahtanın yeri sıra değişince kaymaz (`yerinde.js`).
+- Sadelik (oyun içi düğmeler dışında): işe yaramayacağı anda düğme gösterilmez. Sunucu bağlı değilken davet, masa numarası, sıra süresi; masada başka insan yokken sohbet ve oyunu bırakma çıkmaz.
   Bir iş ekranda bir kez bulunur, iki ayrı düğmesi olmaz.
 - Uygulamanın kökünde altta dört sekme vardır (`Sekmeler.js`): Oyunlar, Mesajlar, Arkadaşlar, Profil. Seçili sekme "Seçili, …" diye okunur, bekleyen varsa sayısı eklenir. Sekmenin içinde üstte alt sekmeler (`AltSekmeler`, hep tek sırada soldan sağa, alt sıraya bölünmez): Mesajlar'da Özel mesajlar ve Genel sohbet; Arkadaşlar'da Arkadaşlarım, Gönderilen istekler, Gelen istekler, Engellenenler; Profil'de Bilgilerim ve Oyunlarım. Sekme değişince odak sekmede kalır.
 - Oyunlar sekmesi alt alta tek sütun listedir (`Satir`, solda ikon): Yeni masa kur, Günün oyunu, Kurulu masalar, Kayıtlı masalar, Turnuva, Sıralama, Ayarlar. Oyun içi Menü ve Seçenekler de aynı biçimde listedir; kutu ve yan yana düğme kullanılmaz (Murat'ın isteği). Sol üstünde Menü durur.

@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Pressable, ScrollView, View } from 'react-native';
+import { Pressable, ScrollView, useWindowDimensions, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { ARA, useTema } from '../arayuz/tema';
 import { AltiNokta, Bolum, GIZLI, Girdi, Izgara, odakla, Panel, rotor, rotorOku, Sabit, Satir, Sayfa, SecimSatiri, Tas, UstSerit, Yazi } from '../arayuz/bilesen';
@@ -11,6 +11,7 @@ import { cal, ortam } from '../ses/ses';
 import { dilKodu, etk, ham } from '../dil';
 import { sade } from '../arayuz/sade';
 import { derli } from '../arayuz/derli';
+import { yerinde } from '../arayuz/yerinde';
 import { sesAnahtari, sesBul, sessizSes, ekSes, kahramanli } from '../ses/tema';
 import { okuyucuAcik, olaySoyle, soyle } from '../ses/anlatici';
 import { ayarMetni, Kurallar, Secenekler } from './OyunSayfasi';
@@ -24,6 +25,16 @@ const HAZIR = ['Merhaba', 'Bol şans', 'Güzel hamle', 'Bir dakika', 'Tebrikler'
 // Basılan düğme hamleden sonra kaybolduysa odak durum satırına taşınır; ekran okuyucunun orada okuyacağı metin
 let tasinan = null;
 
+// Yüksekliği içindeki yazıya göre değişen yer yalnız büyür, küçülmez: altındakiler oyun boyunca kaymasın. Ekran dönerse yeniden ölçülür
+function useEnBuyuk(en) {
+  const [b, ayarla] = useState({ en, v: 0 }), v = b.en === en ? b.v : 0;
+  return [v, (x) => { const y = Math.round(x.nativeEvent.layout.height); if (y > v + 1) ayarla({ en, v: y }); }];
+}
+// Sabit düğme sırası: uzun ad iki satıra sarınca sıra büyür ve öyle kalır
+function SabitSira({ en, children }) {
+  const [boy, olc] = useEnBuyuk(en);
+  return <View onLayout={olc} style={{ flexDirection: 'row', gap: ARA.s, minHeight: boy }}>{React.Children.map(children, (x) => <View style={{ flex: 1 }}>{React.cloneElement(x, { dolgu: true })}</View>)}</View>;
+}
 // Yeni olayları seslendirir ve okur
 function useOlaylar(masa) {
   const son = useRef(null), sohbetSon = useRef(null), siraSon = useRef(null), durumSon = useRef(null);
@@ -305,6 +316,14 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
   const sonda = eylemler.length > 2 && eylemler[eylemler.length - 1].ana ? (eylemler[eylemler.length - 2].yan ? 2 : 1) : 0;
   const alttaki = sonda ? eylemler.slice(0, -sonda) : eylemler, enUzun = Math.max(0, ...alttaki.map((x) => x.e.length));
   const dugme = (x, i) => <Tas key={`${i}:${x.etiket || eylemAdi(x)}`} e={eylemAdi(x)} etiket={x.etiket} dar={enUzun < 9} tur={x.ana && eylemler[eylemler.length - 1] === x ? 'ana' : 'koyu'} ses={x.secenek || x.girdi || x.onay ? 'dugme' : null} bas={() => eylem(x)} />;
+  // Sabit düğmeler: basılamayan soluk durur, yeri değişmez (yerinde.js). Öbür oyunlarda sıra başkasındayken düğmelerin alanı kapanmaz, taşlar kaymaz
+  const yerli = bitti ? null : yerinde(masa.oyun, eylemler, { ayar: masa.ayar || {}, izler: !(masa.ben >= 0), kutular: !!g.kutular });
+  const sabitDugme = (x) => <Tas key={`${x.no}:${x.soluk ? x.e : eylemAdi(x)}`} e={x.soluk ? x.e : eylemAdi(x)} etiket={x.etiket} pasif={x.soluk} tur={(x.soluk ? x.ana : x.renkli) ? 'ana' : 'koyu'} ses={x.secenek || x.girdi || x.onay ? 'dugme' : null} bas={() => eylem(x)} />;
+  const boyut = useWindowDimensions(), yaziBoyu = useAyar().yazi, [ekBoy, ekOlc] = useEnBuyuk(boyut.width), [durumBoy, durumOlc] = useEnBuyuk(boyut.width), [oyuncuBoy, oyuncuOlc] = useEnBuyuk(boyut.width);
+  // Küçük ekranda en büyük yazıda yer çok azdır: boş yer ayrılmaz, tahta ve taşlar görünsün
+  const dar = boyut.height / (yaziBoyu || 1) < 520;
+  const altBoy = useRef(0), tutulan = !yerli && !benim && !bitti ? altBoy.current : 0;
+  if (benim && !eylemler.length && !g.kutular) altBoy.current = 0;
   // Hamlenin sonucu ayrı duyuru olursa taşınan odağın okunuşu onu yutuyor (18.3 kaydı): sonuç, odağın gideceği durum satırının başına yazılır, kesin okunur
   const [olan, setOlan] = useState(''), gorulen = useRef(masa.no);
   const olanAl = () => { const l = masa.olaylar.filter((q) => q.no > gorulen.current && !q.sus).map((q) => q.m); return { l, m: l.filter((q) => !/^Oyun bitti/.test(q)).join(' ') }; };
@@ -354,13 +373,13 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
             </View>
       </Sabit> : bitti ? null : <Sabit en={760} stil={{ paddingBottom: ARA.s }}>
         {/* Oyuncular tek satır ve tek duraktır; dokununca ayrıntılarıyla okunur */}
-        {tek ? null : <Pressable {...(g.oyuncuKisa && g.oyuncuKisa.every((x) => !x) ? GIZLI : null)} accessible accessibilityRole="button" {...etk(masa.koltuklar.map((k, i) => `${i === masa.ben ? 'Sen' : k.ad} ${g.kutular ? g.oyuncular[i] : kisaDurum(i)}`.trim()).join('. '))} onPress={tamDurum} style={{ flexDirection: 'row', flexWrap: 'wrap', rowGap: 6, marginTop: 4, minHeight: 44, alignItems: 'center' }}>
+        {tek ? null : <Pressable {...(g.oyuncuKisa && g.oyuncuKisa.every((x) => !x) ? GIZLI : null)} accessible accessibilityRole="button" {...etk(masa.koltuklar.map((k, i) => `${i === masa.ben ? 'Sen' : k.ad} ${g.kutular ? g.oyuncular[i] : kisaDurum(i)}`.trim()).join('. '))} onPress={tamDurum} onLayout={oyuncuOlc} style={{ flexDirection: 'row', flexWrap: 'wrap', rowGap: 6, marginTop: 4, minHeight: Math.max(44, oyuncuBoy), alignItems: 'center' }}>
           {masa.koltuklar.map((k, i) => <View key={i} {...GIZLI} style={{ width: `${100 / kisiKol}%`, paddingRight: 6, flexDirection: 'row', alignItems: 'center', gap: 6 }}>
             {kisiKol > 3 ? null : <KisiSimge n={k.simge} boy={28} sirada={!ara && masa.sira === i} />}
             <Yazi boy="kucuk" numberOfLines={altli ? 3 : 2} renk={!ara && masa.sira === i ? r.safran : r.fildisi} stil={{ flex: 1, ...(altli ? { fontSize: 14, lineHeight: 17 } : {}) }}><Yazi boy="kucuk" agirlik="agir" renk={!ara && masa.sira === i ? r.safran : r.fildisi}>{i === masa.ben ? 'Sen' : k.ad}</Yazi>{`${altli ? '\n' : ' '}${kisaDurum(i)}`}</Yazi>
           </View>)}
         </Pressable>}
-        <Pressable ref={durumRef} accessible accessibilityRole="button" {...etk(satirda)} onPress={tamDurum} {...rotor(durumda)} style={{ marginTop: ARA.s, paddingVertical: 10, paddingHorizontal: ARA.m, borderRadius: 4, backgroundColor: benim ? r.safran : r.ortu, minHeight: 58, justifyContent: 'center' }}>
+        <Pressable ref={durumRef} accessible accessibilityRole="button" {...etk(satirda)} onPress={tamDurum} onLayout={durumOlc} {...rotor(durumda)} style={{ marginTop: ARA.s, paddingVertical: 10, paddingHorizontal: ARA.m, borderRadius: 4, backgroundColor: benim ? r.safran : r.ortu, minHeight: Math.max(58, dar ? 0 : durumBoy), justifyContent: 'center' }}>
           {siraMetni ? <Yazi agirlik="agir" renk={benim ? r.murekkep : r.fildisi}>{siraMetni}{kalan && !ara ? `, ${kalan} saniye` : ''}</Yazi> : null}
           {ara && !ara.hazir ? null : <Yazi renk={benim ? r.murekkep : r.fildisi}>{ara ? 'Diğer oyuncular bekleniyor' : g.durum}</Yazi>}
         </Pressable>
@@ -384,12 +403,19 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
           {masa.turnuva ? null : <Tas e="Masadan ayrıl" bas={async () => { await istek('ayril'); ana(); }} />}
           {masa.turnuva && !sonuc.berabere ? <Tas tur="ana" e="Turnuvaya dön" bas={async () => { await istek('ayril'); ana(); git('turnuva'); }} /> : masa.kurucu ? <Tas tur="ana" e="Yeniden oyna" bas={async () => { const y = await istek('baslat'); if (!y.tamam) hataSoyle(y.hata); }} /> : <Yazi>Yeni oyunu {masa.kuran} başlatabilir.</Yazi>}
         </View>
-      ) : eylemler.length || g.kutular ? (
-        <View style={{ maxHeight: '38%', borderTopWidth: 1, borderTopColor: r.kenar }}>
+      ) : eylemler.length || g.kutular || yerli || tutulan ? (
+        <View onLayout={(x) => { if (benim && eylemler.length) altBoy.current = x.nativeEvent.layout.height; }} style={{ minHeight: tutulan, maxHeight: '38%', borderTopWidth: 1, borderTopColor: r.kenar }}>
           <ScrollView contentContainerStyle={{ gap: ARA.s, paddingVertical: ARA.m, paddingHorizontal: ARA.l, paddingBottom: Math.max(kenar.bottom, ARA.m) }}>
             {g.kutular ? <Izgara>{g.kutular.map((k) => <Tas key={k.e} e={k.e} bas={() => setKutu(k.e)} />)}</Izgara> : null}
+            {yerli ? <>
+              {yerli.ek.length || yerli.ekSira ? <View onLayout={ekOlc} style={{ minHeight: dar && masa.oyun === 'emlak' ? 0 : Math.max(ekBoy, yerli.ekSira * 54 + Math.max(0, yerli.ekSira - 1) * ARA.s), justifyContent: 'flex-end' }}>
+                {yerli.ek.length ? <Izgara kol={g.eylemKol || (Math.max(...yerli.ek.map((x) => x.e.length)) < 9 ? 4 : 2)}>{yerli.ek.map(dugme)}</Izgara> : null}
+              </View> : null}
+              {yerli.siralar.map((s, i) => <SabitSira key={i} en={boyut.width}>{s.map(sabitDugme)}</SabitSira>)}
+            </> : <>
             <Izgara kol={g.eylemKol && (sonda || !eylemler.some((x) => x.ana)) ? g.eylemKol : enUzun < 9 ? 4 : 2}>{alttaki.map(dugme)}</Izgara>
             {sonda ? <Izgara>{eylemler.slice(-sonda).map((x, i) => dugme(x, `son${i}`))}</Izgara> : null}
+            </>}
           </ScrollView>
         </View>
       ) : <View style={{ height: kenar.bottom }} />}
