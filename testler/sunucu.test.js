@@ -63,7 +63,7 @@ test('iki gerçek oyuncu aynı masada; gizli kartlar sızmaz', async () => {
   iyi(await s.i('a', 'baslat')); // yeniden oyna
   iyi(await s.i('a', 'ayril')); // kuran ayrılınca bilgisayar yerine oynar
   const gb = iyi(await s.i('b', 'masam'));
-  expect(gb.koltuklar[0].ayrildi).toBe(true); expect(gb.kurucu).toBe(true);
+  expect(gb.koltuklar[0].bot).toBe(true); expect(gb.kurucu).toBe(true);
   iyi(await s.i('b', 'ayril'));
   expect(Object.keys(s.c.masalar).length).toBe(0);
 });
@@ -114,9 +114,9 @@ test('seçenekler, kaydetme, kaldığı yerden sürdürme ve geri dönme', async
   expect(iyi(await s.i('a', 'kayitAc', { id: k.id })).sorulan).toEqual(['Bahar']);
   const c = s.gelen.b.findLast((x) => x[0] === 'kayitCagri')[1]; iyi(await s.i('b', 'kayitCevap', { id: c.id, cevap: 'katil' }));
   expect(JSON.stringify(iyi(await s.i('a', 'masam')).g)).toBe(once); expect(iyi(await s.i('a', 'kayitlar')).length).toBe(0);
-  iyi(await s.i('b', 'ayril')); expect(iyi(await s.i('a', 'masam')).koltuklar[1].ayrildi).toBe(true); iyi(await s.i('a', 'ayarDegis', { acik: true }));
-  const l = iyi(await s.i('b', 'masalar')); expect(l[0].yerin).toBe(true);
-  expect(iyi(await s.i('b', 'katil', { id: l[0].id })).koltuklar[1].ayrildi).toBe(false);
+  iyi(await s.i('b', 'ayril')); expect(iyi(await s.i('a', 'masam')).koltuklar[1].bot).toBe(true); iyi(await s.i('a', 'ayarDegis', { acik: true }));
+  const l = iyi(await s.i('b', 'masalar')); expect(l[0].adlar[1]).toStartWith('Bot ');
+  expect(iyi(await s.i('b', 'katil', { id: l[0].id })).izleyici).toBe(true); iyi(await s.i('a', 'yerDegis', { k: 1, ad: 'Bahar' })); expect(iyi(await s.i('b', 'masam')).ben).toBe(1);
   iyi(await s.i('a', 'ayril')); iyi(await s.i('b', 'ayril'));
   iyi(await s.i('a', 'masaKur', { oyun: 'batak', ayar: { eller: '3' } })); kotu(await s.i('a', 'masaKaydet'));
   iyi(await s.i('a', 'baslat', { doldur: true })); expect(iyi(await s.i('a', 'masam')).koltuklar.length).toBe(4); iyi(await s.i('a', 'masaKaydet'));

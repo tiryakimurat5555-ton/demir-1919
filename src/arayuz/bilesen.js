@@ -128,6 +128,17 @@ export function Izgara({ kol = 2, children, stil }) {
   for (let i = 0, k = 0; i < sat; i++) { const n = Math.ceil((l.length - k) / (sat - i)); sira.push(l.slice(k, k + n)); k += n; }
   return <View style={[{ gap: ARA.s }, stil]}>{sira.map((s, i) => <View key={i} style={{ flexDirection: 'row', gap: ARA.s }}>{s.map((x) => <View key={x.key} style={{ flex: 1 }}>{React.cloneElement(x, { dolgu: true })}</View>)}</View>)}</View>;
 }
+// Adı değişen düğmenin yuvası. iPhone silinen düğmenin görünümünü hemen yenisine verir, VoiceOver da o görünümün eski adını aklında tutabilir:
+// "Zar at" okunur ama yeni düğme basılır. Bu yüzden her ad kendi düğmesinde kalır; o an geçerli olmayan silinmez, gizlenir (en çok 4 ad).
+export function Yuva({ children: x, ...p }) {
+  const l = useRef([]), sayac = useRef(0), ad = cv(x.props.etiket || x.props.e);
+  let y = l.current.find((q) => q.ad === ad);
+  if (!y) { l.current.push((y = { ad, no: ++sayac.current })); }
+  y.x = x; y.son = ++sayac.current;
+  if (l.current.length > 4) { const eski = l.current.reduce((a, b) => (a.son < b.son ? a : b)); l.current = l.current.filter((q) => q !== eski); }
+  return <View style={{ flexGrow: 1 }}>{l.current.map((q) => <View key={q.no} collapsable={false} {...(q === y ? { accessibilityElementsHidden: false, importantForAccessibility: 'auto' } : GIZLI)} style={q === y ? { flexGrow: 1 } : { display: 'none' }}>
+    {React.cloneElement(q.x, { ...p, ...(q === y ? null : { pasif: true }) })}</View>)}</View>;
+}
 // Boş ekran: ne olduğunu söyleyen yazı ve yapılacak iş
 export function BosEkran({ simge, metin, children }) {
   const { r } = useTema();

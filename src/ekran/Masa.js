@@ -2,7 +2,7 @@ import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Pressable, ScrollView, useWindowDimensions, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { ARA, useTema } from '../arayuz/tema';
-import { AltiNokta, Bolum, GIZLI, Girdi, Izgara, odakla, Panel, rotor, rotorOku, Sabit, Satir, Sayfa, SecimSatiri, Tas, UstSerit, Yazi } from '../arayuz/bilesen';
+import { AltiNokta, Bolum, GIZLI, Girdi, Izgara, odakla, Panel, rotor, rotorOku, Sabit, Satir, Sayfa, SecimSatiri, Tas, UstSerit, Yazi, Yuva } from '../arayuz/bilesen';
 import { KisiSimge, OyunSimge } from '../arayuz/gorsel';
 import Kutlama from '../arayuz/kutlama';
 import Bolge, { basilanAl, bolgeOku, satirDuruyor, sessizMi } from '../arayuz/bolgeler';
@@ -315,10 +315,10 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
   // `yan` düğmesi (puanı al) ana eylemle en alt sırayı paylaşır, ikisinin yeri hiç değişmez
   const sonda = eylemler.length > 2 && eylemler[eylemler.length - 1].ana ? (eylemler[eylemler.length - 2].yan ? 2 : 1) : 0;
   const alttaki = sonda ? eylemler.slice(0, -sonda) : eylemler, enUzun = Math.max(0, ...alttaki.map((x) => x.e.length));
-  const dugme = (x, i) => <Tas key={`${i}:${x.etiket || eylemAdi(x)}`} e={eylemAdi(x)} etiket={x.etiket} dar={enUzun < 9} tur={x.ana && eylemler[eylemler.length - 1] === x ? 'ana' : 'koyu'} ses={x.secenek || x.girdi || x.onay ? 'dugme' : null} bas={() => eylem(x)} />;
+  const dugme = (x, i) => <Yuva key={i}><Tas e={eylemAdi(x)} etiket={x.etiket} dar={enUzun < 9} tur={x.ana && eylemler[eylemler.length - 1] === x ? 'ana' : 'koyu'} ses={x.secenek || x.girdi || x.onay ? 'dugme' : null} bas={() => eylem(x)} /></Yuva>;
   // Sabit düğmeler: basılamayan soluk durur, yeri değişmez (yerinde.js). Öbür oyunlarda sıra başkasındayken düğmelerin alanı kapanmaz, taşlar kaymaz
   const yerli = bitti ? null : yerinde(masa.oyun, eylemler, { ayar: masa.ayar || {}, izler: !(masa.ben >= 0), kutular: !!g.kutular });
-  const sabitDugme = (x) => <Tas key={`${x.no}:${x.soluk ? x.e : eylemAdi(x)}`} e={x.soluk ? x.e : eylemAdi(x)} etiket={x.etiket} pasif={x.soluk} tur={(x.soluk ? x.ana : x.renkli) ? 'ana' : 'koyu'} ses={x.secenek || x.girdi || x.onay ? 'dugme' : null} bas={() => eylem(x)} />;
+  const sabitDugme = (x, i) => <Yuva key={i}><Tas e={x.soluk ? x.e : eylemAdi(x)} etiket={x.etiket} pasif={x.soluk} tur={(x.soluk ? x.ana : x.renkli) ? 'ana' : 'koyu'} ses={x.secenek || x.girdi || x.onay ? 'dugme' : null} bas={() => eylem(x)} /></Yuva>;
   const boyut = useWindowDimensions(), yaziBoyu = useAyar().yazi, [ekBoy, ekOlc] = useEnBuyuk(boyut.width), [durumBoy, durumOlc] = useEnBuyuk(boyut.width), [oyuncuBoy, oyuncuOlc] = useEnBuyuk(boyut.width);
   // Küçük ekranda en büyük yazıda yer çok azdır: boş yer ayrılmaz, tahta ve taşlar görünsün
   const dar = boyut.height / (yaziBoyu || 1) < 520;

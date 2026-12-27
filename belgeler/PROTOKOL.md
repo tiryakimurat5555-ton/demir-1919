@@ -31,12 +31,11 @@ Eksikler: belirteçlere son kullanma tarihi (hesap başına son 5 geçerli), şi
 - Masa yönetimi (yalnız kuran): `botEkle` (güç rastgele, görünüme hiç yazılmaz), `kaldir` (oyun sürerken yerine bot oturur, atılan davet edilmeden dönemez), `yerDegis` (izleyen bir botun yerine geçer; oyun sürmüyorsa iki koltuk yer değiştirir), `ayarDegis{acik}` (gizli masa listede çıkmaz, izlenmez; numarayla girilir).
 - `katil`: yer yoksa ya da oyun sürüyorsa oyuncu izleyici olur (dönen görünümde `izleyici: true`).
 - `kayitlar` özet döner, el ve deste içermez.
-- Yarım oyunda koltuğu `ayrildi` olan oyuncu masayı `masalar` listesinde `yerin: true` ile görür ve `katil` ile yerine döner; o arada yerine bilgisayar oynar.
 
 ## Bağlantısı kopan oyuncu (`kopanlar`)
 - Masa bağlı oyuncusu kalmayınca listeden hemen kalkar.
 - Oyun beklerken ya da bitince: 10 dakika dönmeyen masadan kalkar, boş kalan masa silinir, kuran gittiyse masa bağlı oyuncuya geçer.
-- Süren oyundan isteyerek ayrılanın koltuğu botun adını alır (`asil`: gerçek sahibi, `ayrildi`: true); `katil` ile dönen yerini geri alır.
+- Süren oyundan isteyerek ayrılanın koltuğuna gerçek bir bot oturur. Dönerse izleyici olur, masayı kuran onu `yerDegis` ile botun yerine geçirebilir.
 - Oyun sürerken, masada bağlı başka oyuncu varsa: 45 saniye sonra yerine bot oynar (`vekil`), dönünce yerini geri alır. Kimse bağlı değilse oyun bekler, 10 dakika sonra kayıtlı masalara taşınır; dönünce `duyuru` gider. Turnuva maçı bekler.
 - Kopma anı koltukta (`kopAn`) saklanır, sunucu yeniden başlasa da süre işler. Telefon içi sunucuda (kopmaBekle 0) bunların hiçbiri yoktur.
 - Yoklama: uygulama 10 saniyede bir `ping` yollar, sunucu `pong` döner; 35 saniye ses çıkmazsa bağlantı kopmuş sayılır, 45 saniye bundan sonra işler. Yeniden bağlanınca uygulama içi `surdu` bildirimi masayı tazeler.

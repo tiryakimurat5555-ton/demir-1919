@@ -66,16 +66,17 @@ test('çağrı: katıl, şimdi değil, ayrıl, cevapsız, kopan', async () => {
   c = await sor('b', 'a'); iyi(await s.i('a', 'kayitCevap', { id: c.id, cevap: 'katil' })); expect(son(s, 'a', 'masayaGit').ben).toBe(0); expect(son(s, 'b', 'masayaGit').ben).toBe(1); expect((await masa(s, 'a')).kurucu).toBe(true); expect(iyi(await s.i('b', 'kayitlar'))).toEqual([]);
   [s, id] = await kayitli(); c = await sor(); iyi(await s.i('b', 'kayitCevap', { id: c.id, cevap: 'ayril' })); expect(son(s, 'a', 'duyuru')).toContain('kayıtlı masa silindi'); expect(iyi(await s.i('a', 'kayitlar'))).toEqual([]); expect(Object.keys(s.cagrilar)).toEqual([]);
 });
-test('süren oyundan ayrılanın yerine kendi adıyla bot oturur, oynar; listede ayrılanın adı görünmez, dönünce yerini alır', async () => {
+test('süren oyundan ayrılanın yerine kendi adıyla bot oturur, oynar; listede ayrılanın adı görünmez, dönünce izler, kuran onu botun yerine geçirir', async () => {
   for (const o of OYUNLAR.filter((x) => x.enAz < 3 && x.enCok > 1 && x.id !== 'bilgi' && x.id !== 'tkm')) {
     const s = await kur(), m = iyi(await s.i('a', 'masaKur', { oyun: o.id })); iyi(await s.i('b', 'katil', { id: m.id })); iyi(await s.i('a', 'baslat')); iyi(await s.i('a', 'ayril'));
     const x = s.masalar[m.id], liste = iyi(await s.i('c', 'masalar', { surum: 99 }))[0]; expect(liste.adlar.length).toBe(2); expect(liste.adlar.join()).not.toContain('Murat'); expect(liste.adlar[0]).toStartWith('Bot '); expect(liste.adlar[1]).toBe('Bahar'); expect(liste.kuran).toBe('Bahar');
-    const b = await masa(s, 'b'); expect(b.koltuklar[0]).toMatchObject({ bot: true, ayrildi: true }); expect(b.koltuklar[0].ad).not.toBe('Murat'); expect(b.olaylar.at(-1).m).toBe(`Murat masadan ayrıldı, yerine Bot ${b.koltuklar[0].ad} oturdu.`);
+    const b = await masa(s, 'b'); expect(b.koltuklar[0]).toMatchObject({ bot: true, ayrildi: false }); expect(b.koltuklar[0].ad).not.toBe('Murat'); expect(b.olaylar.at(-1).m).toBe(`Murat masadan ayrıldı, yerine Bot ${b.koltuklar[0].ad} oturdu.`);
     // Sıra ondayken hamleyi bot yapar
     let n = 0; const once = x.hamleNo; while (x.durum === 'oynaniyor' && x.hamleNo === once && n++ < 40) { if (x.d.sira === 0) { const i = s.isler.findLastIndex((q) => q); const f = s.isler[i]; s.isler[i] = null; f.f(); } else { const y = await s.i('b', 'hamle', { h: (await import('../src/oyunlar')).oyunBul(o.id).hamleler(x.d, 1, (await import('../src/cekirdek/masa')).baglam ? (await import('../src/cekirdek/masa')).baglam(x) : undefined)[0], no: x.hamleNo }); if (!y.tamam) break; } }
     if (x.d.sira !== 0 || x.hamleNo > once) expect(x.botHatasi).toBe(undefined);
     if (x.durum !== 'oynaniyor') continue;
-    const bot = x.koltuklar[0].ad; expect(iyi(await s.i('a', 'masalar', { surum: 99 }))[0]).toMatchObject({ yerin: true }); const a = iyi(await s.i('a', 'katil', { id: m.id })); expect(a.ben).toBe(0); expect(a.koltuklar[0]).toMatchObject({ ad: 'Murat', bot: false, ayrildi: false }); expect(x.koltuklar[0].asil).toBe(undefined); expect(bot).not.toBe('Murat');
+    const a = iyi(await s.i('a', 'katil', { id: m.id })); expect(a.izleyici).toBe(true); expect(x.koltuklar[0].bot).toBe(true); kotu(await s.i('a', 'yerDegis', { k: 0, ad: 'Murat' }));
+    iyi(await s.i('b', 'yerDegis', { k: 0, ad: 'Murat' })); const g = await masa(s, 'a'); expect(g.ben).toBe(0); expect(g.koltuklar[0]).toMatchObject({ ad: 'Murat', bot: false });
   }
 });
-test('eskiden ayrılıp adı kalan koltuk sunucu açılınca düzelir', async () => { const s = await kur(), m = iyi(await s.i('a', 'masaKur', { oyun: 'tavla' })); iyi(await s.i('b', 'katil', { id: m.id })); iyi(await s.i('a', 'baslat')); const x = s.masalar[m.id]; x.koltuklar[0].ayrildi = true; s.uyan(); expect(x.koltuklar[0].ad).not.toBe('Murat'); expect(x.koltuklar[0].asil.ad).toBe('Murat'); });
+test('eskiden ayrılıp adı kalan koltuk sunucu açılınca düzelir', async () => { const s = await kur(), m = iyi(await s.i('a', 'masaKur', { oyun: 'tavla' })); iyi(await s.i('b', 'katil', { id: m.id })); iyi(await s.i('a', 'baslat')); const x = s.masalar[m.id]; x.koltuklar[0].ayrildi = true; s.uyan(); expect(x.koltuklar[0]).toMatchObject({ bot: true }); expect(x.koltuklar[0].h).toBe(undefined); });
