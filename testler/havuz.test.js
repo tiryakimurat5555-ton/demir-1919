@@ -1,0 +1,8 @@
+// Ses oynatıcı havuzu: açık oynatıcı sayısı hiç sınırı aşmaz, hata veren ses sonradan yine çalar
+import { test, expect } from 'bun:test';
+import { havuzKur } from '../src/ses/havuz';
+const sahte = (acilabilir = Infinity) => { const S = { acik: 0, encok: 0, hepsi: [] }; S.yarat = (a) => { if (S.acik >= acilabilir) throw new Error('kanal yok'); S.acik++; S.encok = Math.max(S.encok, S.acik); const o = { a, l: null, kapali: false, pause() {}, addListener(_, f) { o.l = f; return { remove() {} }; }, remove() {}, release() { if (!o.kapali) { o.kapali = true; S.acik--; } } }; S.hepsi.push(o); return o; }; return S; };
+test('1000 farklı ses çalınca en çok 12 oynatıcı açık kalır, hiçbiri sessiz kalmaz', () => { const S = sahte(40), h = havuzKur({ yarat: S.yarat, sinir: 12 }); for (let i = 0; i < 1000; i++) expect(h.al(`s${i}|0`)).toBeTruthy(); expect([S.encok, h.say()]).toEqual([12, 12]); });
+test('aynı ses aynı oynatıcıyı kullanır, en uzun süredir çalmayan kapanır', () => { const S = sahte(), h = havuzKur({ yarat: S.yarat, sinir: 3 }), a = h.al('a'); h.al('b'); h.al('c'); expect(h.al('a')).toBe(a); h.al('d'); expect([a.kapali, S.hepsi.find((x) => x.a === 'b').kapali]).toEqual([false, true]); });
+test('hata veren oynatıcı atılır, ses yeniden denenir', () => { const S = sahte(), h = havuzKur({ yarat: S.yarat, sinir: 3 }), a = h.al('a'); a.l({ error: 'AudioTrack init failed' }); expect(a.kapali).toBe(true); expect(h.al('a')).not.toBe(a); });
+test('telefon kanal vermezse eskiler bırakılıp yeniden denenir', () => { const S = sahte(2), h = havuzKur({ yarat: S.yarat, sinir: 12 }); h.al('a'); h.al('b'); expect(h.al('c')).toBeTruthy(); expect(S.acik).toBe(1); });

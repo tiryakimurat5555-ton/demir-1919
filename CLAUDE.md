@@ -158,6 +158,8 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - 19.2 (27 Aralık, Murat: "Özellikle Kaos Düellosu oyunu için benzersiz kaliteli ses efekleri ürettir. Sanırım çoğu ses efektti ortak"): 400 kart 32 sesi paylaşıyordu; artık her kartın (kd000…kd399), kahramanın (kg00…kg19) ve olayın (kx…) kendi sesi var.
   tema.js'te KD_KART kalktı, KD_NO kart adından ses bulur; `kahramanli` kahraman gücünün kime ait olduğunu görünümden çıkarır. Yalnız uygulama değişti. Tarifler araclar/stable-audio/kaos.txt, kaosolay.txt; üretim toplu.py (4 sn'lik deneme 4,7 sn sürer), seçme kaossec.py (CLAP uyumu, birbirine benzemezlik).
   Denenen: bir kartın iki-üç denemesi; uyumu düşük 75 tarif daha somut yazılıp yeniden üretildi. Seçimler ölçümle yapıldı, kulakla dinlenmedi. Ses 26 MB'tan 36 MB'a çıktı.
+- 19.3 (27 Aralık, Murat: "Bahtiyar sanırım bazı sesleri duyamıyor, ses oynatıcısıyla alakalı bir problem oluyor olabilir. Ard arda çalan efektlerden dolayı"): kök neden bulundu: çalınan her farklı ses kendi oynatıcısını hiç kapatmıyordu,
+  Android uygulama başına 40 ses kanalı verir, dolunca yeni sesler sessiz kalır. src/ses/havuz.js: en çok 12 (iPhone'da 24) açık oynatıcı, en eskisi kapanır; hata veren atılıp yeniden denenir. Yeni oynatıcıyı elle açma, `cal` kullan. Android telefonda doğrulanmadı. testler/havuz.test.js.
 
 ## Sunucu
 - Galaktik'in Cloudflare hesabında ayrı Worker `masabasi`, ayrı Durable Object. Adresler src/sunucu/ayar.js (önce alan adı, sonra workers.dev yedeği); Murat yeni alan adı alınca başa eklenir.
