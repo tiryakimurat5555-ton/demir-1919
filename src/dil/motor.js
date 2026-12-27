@@ -96,7 +96,7 @@ export function motorKur({ anahtar, ceviri, yuklem = [], dil, ozel = {}, eksik }
     // Oyuncu + yüklem: "Defne kart çekti." · kendine: "Kart çektin."
     if (!y && !cumleli) {
       for (const ad of adayAd(s)) if (govde.startsWith(ad + ' ')) { const q = cevir(govde.slice(ad.length + 1), true), z = { ok: q.ok && !!q.y, uz: q.uz + 1, t: Buyuk(`${ad === SEN ? zamir.B : ad} ${kisi(q.t, ad === SEN)}`) + son, puan: q.puan || 0 }; if (z.ok) return z; if (q.y) dene(z); }
-      if (FIIL2.test(govde) || /[dt][ıiuü]n: /.test(govde)) { const g = govde.replace(/([dt][ıiuü])n(?= ve |, |: |$)/g, '$1'), q = cevir(g, true); if (q.y) dene({ ok: q.ok, uz: q.uz, t: Buyuk(`${zamir.B} ${kisi(q.t, true)}`) + son, puan: q.puan || 0 }); }
+      const fg = govde.replace(/(^|\s)altın(?=$|[ ,:])/g, '$1#'); /* "35 altın" fiil değildir */ if (FIIL2.test(fg) || /[dt][ıiuü]n: /.test(fg)) { const g = fg.replace(/([dt][ıiuü])n(?= ve |, |: |$)/g, '$1').replace(/#/g, 'altın'), q = cevir(g, true); if (q.y) dene({ ok: q.ok, uz: q.uz, t: Buyuk(`${zamir.B} ${kisi(q.t, true)}`) + son, puan: q.puan || 0 }); }
     }
     // Koşul + sonuç: "Rakip birim indirince o birime 4 hasar" · virgül ya da noktalı virgül varsa önce oradan bölünür
     if (!y && !/[;:.,] /.test(s)) { const w = s.split(' '); for (let i = Math.min(w.length - 1, 12); i > 1; i--) if (KOSUL.test(w[i - 1])) { const a = sozluk(w.slice(0, i).join(' ')); if (a === undefined) continue; const b = cevir(w.slice(i).join(' ')); if (b.ok) return { t: `${a}, ${b.t}`, ok: true, uz: s.length }; } }

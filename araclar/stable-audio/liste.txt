@@ -331,3 +331,7 @@ arkgeldi|tek|8|Real recording of a small sparrow chirping cheerfully, two bright
 arkgitti|tek|8|Real recording of a pigeon taking off and flying away, wings flapping, with long pauses, close microphone, quiet, no music
 ozelmesaj|tek|8|Real recording of a bicycle bell being rung once, bright ring, with long pauses, close microphone, quiet room, no music
 davetzil|tek|9|Real recording of an old mechanical house doorbell, ding dong, ringing out, with long pauses, indoors, no music
+ortkale|ortam|30|Field recording of a quiet castle courtyard in spring, distant birds, soft breeze, faint far blacksmith, steady ambience, no music
+ortkaleyaz|ortam|30|Field recording of a summer wheat field near a castle, crickets, light warm wind, steady ambience, no music
+ortkaleguz|ortam|30|Field recording of steady autumn rain and wind on stone castle walls, distant thunder, steady ambience, no music
+ortkalekis|ortam|30|Field recording of cold winter wind around a stone tower, steady soft howling, snow, steady ambience, no music

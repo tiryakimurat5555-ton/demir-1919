@@ -111,3 +111,895 @@ toplam {0}
 Gizli görev
 Tapuların
 Duraklar
+Krallığın
+altın
+okçu
+süvari
+kuşatma makinesi
+P {0} yitirdi
+P {0}, {1} yitirdi
+P borcuna karşılık {0} yitirdi
+{0} asker
+P kalesiz, arazisiz ve altınsız kaldı
+P krallığını yitirdi, elendi
+Krallığın yıkıldı, elendin
+P {0} hasar aldı, {1} canı kaldı
+{0} hasar aldın, {1} canın kaldı
+yanan {0}
+P {0}. kareye {1} dikti
+{0}. karedeki {1} {2} hasar aldı, {3} canı kaldı.
+{0}. karedeki {1} yıkıldı.
+P barışı bozdu, 30 altın verdi
+P barışı bozdu, antlaşma bozucu oldu, {0} moral ve 60 altın yitirdi
+P kervanını korudu, yağmalanmadı
+P {0} oyuncusunda alacak bir şey bulamadı
+{0} altın
+P Zindan'a düştü
+P sabotajı önceden öğrendi ve engelledi
+{0}. kareye gizli hendek kurdun
+P {0} oyuncusunun {1} kartını kopyaladı
+{0}: kartı yok.
+{0} ile {1} {2} karesinde karşılaştı, güçler eşit.
+Meydan savaşı: {0} {1}, {2} {3} güçle. {4} kazandı.
+Meydan savaşı: sen {0}, {1} {2} güçle. Kazandın.
+Meydan savaşı: {0} {1}, sen {2} güçle. Yenildin.
+P {0} altın ganimet aldı
+P {0} karesini {1} güçle kuşatıp aldı
+P {0} karesini {1} güçle kuşattı, alamadı, garnizonda {2} can kaldı
+P Başkent'ten geçti
+P {0} oyuncusunun gizli hendeğine düştü
+P {0} karesinde {1} oyuncusunun okçularına yakalandı
+P {0}. karede {1} oyuncusunun suruna çarptı: {2}. {3}. karede kaldı
+{0}. karede {1} oyuncusunun suruna çarptın: {2}. {3}. karedesin
+P yıkılan surdan {0}. kareye girdi
+P {0}. karedeki surun {1} geçti
+altından
+üstünden
+P {0}. kareye geldi: {1}
+{0}. kare, {1}
+P {0}. kareye gitti: {1}
+P bataklığa saplandı, sonraki zarı 2 eksik
+Bataklığa saplandın, sonraki zarın 2 eksik
+Gizli görevin: {0}. {1}.
+P gizli görevini tamamladı: {0}
+Şu anda sur dikecek yerin yok.
+{0} ile {1} arasında {2} turluk barış.
+{0} konseyi topladı: {1}.
+Konsey: {0}.
+P seçti: {0}
+Seçtin: {0}
+asker firar etti
+söylenti doğruymuş
+P turnuvada {0} attı
+{0} için {1}: {2}.
+P {0} hikâyesini bitirdi: {1}
+{0} tamam: {1}, {2}
+P şansı yaver gitti
+P şansı tutmadı
+{0} Mühürlü Kader açtı: {1}, {2}.
+Mühürlü Kader: {0}, {1}.
+P {0} kalesinin {1} altın gelirini aldı
+P gelir topladı: {0}
+Gelirin {0}. {1} altının var
+P moral düşük, 1 piyadesi firar etti
+Moralin düşük, 1 piyaden firar etti
+P Zindan'da
+Zindan'dasın. Çıkmak {0} altın
+P karantinada, bu tur gitmiyor
+Karantinadasın, bu tur yerinde kalıyorsun
+P {0} kaleyi bir tur korudu
+P {0} kaleyi elinde tutuyor, bir tur korursa kazanır
+{0} kale elinde, bir tur korursan kazanırsın
+Takımlar arasındaki barış bitti.
+{0} ile {1} arasındaki barış bitti.
+{0} geldi: {1}.
+Ejderha uçup gitti.
+Kızgın ejderha indi: {0}.
+{0}. karede Mühürlü Kader belirdi.
+P {0}. karedeki surunu Dikenli Sur yaptı
+{0}. karedeki surun Dikenli Sur oldu
+P {0}. karedeki surunu yanan sura çevirdi
+{0}. karedeki surun yanan sur oldu
+P {0} karesindeki binasını yükseltti: {1}
+{0}: {1} oldu
+Gizli hendek {0}. karede.
+P {0}. karedeki surunu onardı, {1} can
+{0}. karedeki surun {1} can oldu
+{0} kartın yandı
+P elini rakibine gösterdi
+Rakibin elini gördü, {0} iki kat pahalandı
+{0} bir tur kalkan vermeyecek.
+P daha çok fidye ödeyecek
+Fidyen {0} altın oldu
+P Zindan'dan çıktı
+P önündeki {0} tuzağı temizledi
+P önünde tuzak bulmadı
+{0} karesindeki bina bir seviye düştü.
+{0} garnizonu {1} hasar aldı, {2} canı kaldı.
+{0} garnizonu dağıldı, kale sahipsiz kaldı.
+P ferman yayımladı: {0}
+Fermanın: {0}
+deney geri tepti
+P {0} karesini {1} altına aldı
+{0} senin oldu. {1} altının kaldı
+P {0} oyuncusuna {1} altın geçiş vergisi ödedi
+P {0} karesini {1} oyuncusundan {2} altına devraldı
+P {0} oyuncusuna 50 altın bıraktı
+P 20 taşı 35 altına çevirdi
+P 40 altına 20 taş aldı
+P bir kartını yeniledi
+P gizli görevini değiştirdi
+P ejderhayı saldı
+P simyacıya iş verdi
+P {0} oyuncusunun barış teklifini geri çevirdi
+P {0} kalesini {1}. seviyeye yükseltti
+P {0} karesine sıçradı
+P hükümdarını seçti: {0}
+Demir Taht
+Krallık yolunda ilerle, kaleleri al, rakiplerinin önüne sur dik. Rakip kaleyi yıkan ya da dört kaleyi tutan kazanır.
+Krallık yolu 40 karedir. Herkes Başkent'ten başlar ve bir hükümdar seçer. Ana kalenin canı biterse elenirsin. Dört sahipsiz kaleyi bir tur boyunca elinde tutan da kazanır.
+Sıran gelince kalelerin ve arazilerin gelir verir. Zardan önce ve sonra kart oynar, barış önerirsin. Turda bir sur diker, bir bina kurar ya da yükseltirsin. 60 altına bir kart alabilirsin, aynı turda ikincisi 120, üçüncüsü 180 altındır. Zar atınca bastığın kare işler. İşin bitince turu bitirirsin.
+Suru bir rakibinin 2 ile 6 kare önüne dikersin. Çarpan rakip bir önceki karede durur, kalan adımları yanar. En çok üç surun olur, yan yana iki kareye sur dikilmez. Kendi surundan ve arkadaşının surundan geçersin.
+{0}: {1} altın, {2} taş, {3} can. Çarpan {4} piyade yitirir, kalesi {5} hasar alır.
+{0}: {1} altın, {2} taş, {3} can. Çarpan {4} piyade yitirir.
+{0}: {1} altın, {2} taş, {3} can.
+Her çarpma sura 5 hasar verir. İki kuşatma makinen varsa önündeki sura turda bir kez saldırabilirsin. İki kuşatma makinesi ve dört piyadesi olan çarparken 4 hasar daha verir.
+Sahipsiz kaleyi altınla ya da orduyla alırsın. Rakibin karesine basınca geçiş vergisi öder, kuşatır ya da değerinin iki katına devralırsın. 3. seviye yapı satın alınamaz.
+Kuşatma gücün: her piyade 1, her kuşatma makinesi 3. Garnizonun canını bitirirsen yapı senin olur. Kuşatma iki askerine mal olur.
+Kale 2. seviyeye 90 altın, 20 taşa, 3. seviyeye 130 altın, 30 taşa çıkar. Garnizonu 10, 16 ve 24 candır.
+Rakiple aynı karede durursan meydan savaşı olur: piyade ve okçu 1, süvari 2 güç. Kaybeden iki asker ve 30 altın yitirir.
+Asker önce piyadeden, sonra süvari, okçu ve kuşatma makinesinden eksilir. İki süvarin varsa zarına 1 ekleyebilirsin. Beş piyade ve üç okçu kalene gelen hasarı 1 azaltır.
+Moralin 80 ve üstündeyse saldırıların 2 fazla vurur. 30'un altındaysa her tur bir piyade firar eder.
+Barış iki ya da üç tur sürer: saldırı ve meydan savaşı olmaz, iki taraf tur başı 30 altın alır. Bozan 25 moral ve 60 altın yitirir, üç tur antlaşma bozucu sayılır.
+30 tur dolarsa krallık puanı en yüksek olan kazanır: can, asker, her 20 altın 1, her yapı 5, her kale 15 fazla.
+Altının yetmezse borcun her 15 altını için bir asker, askerin de yoksa 1 can gider.
+Zindan'a düşen bir tur bekler ya da fidye öder. Mühürlü Kader üç turda bir haritaya düşer, açılana dek içini kimse bilmez. Altı turda bir kızgın ejderha bir bölgeye iner; dört okçuyla ya da 60 altınla kovan 100 altın ve 15 moral alır.
+Herkesin bir gizli görevi vardır. Konsey, kart ve efsane karelerinde hükümdarının üç aşamalı hikâyesi çıkabilir.
+Hükümdar: {0}
+{0} can, {1} altın, {2} taş. {3}. {4}. {5}, üç turda bir: {6}.
+Bina: {0}
+{0}, {1} altın: {2}
+Mevsimler
+Dört turda bir değişir. {0}.
+Dört kişiyle. Birer atlayarak oturanlar takımdır. Arkadaşının surundan ve karesinden bedava geçersin, ona altın ya da asker bırakabilirsin. Burçlar iki kaleye de kalkan verir.
+Kazanma
+Kale yıkımı
+Üç kale tutmak da kazandırır
+Kale canı
+30, hızlı
+Tek zar
+Çift zar
+Barış
+P {0} altına bir kart aldı
+P önündeki sura saldırdı
+P ejderhayı kovdu
+P {0} oyuncusuna {1} turluk barış önerdi
+P {0} altın fidye ödedi, Zindan'dan çıktı
+Yükselt
+Yükseltme
+30 altına iki karttan seç
+Bedava bir kart çek
+Geri çevir
+ordusu yok
+antlaşma bozucu, {0} tur
+sonraki zarı 2 eksik
+sonraki zarı yarım
+kelepçeli, zarı en çok 2
+sonraki tur altın geliri yok
+yağmaya karşı korunuyor
+yarı hasar alıyor
+barış, {0} tur
+{0}, {1}, {2} can
+sahipsiz, {0} altın
+vergisi {0}
+Mühürlü Kader
+ejderha bölgesi
+gizli hendeğin
+{0} oyuncusunun {1} kare önü
+barış bozulur
+25 taşı 60 altına çevir
+40 altını 5 kalkana çevir
+{0}. karedeki {1}, barış bozulur
+{0}. karedeki {1}
+ordu {0}
+moral {0}
+{0}, sende {1}
+Hükümdarını seç
+{0} hükümdarını seçiyor
+{0} attın. Nereye gideceğini seç
+{0} sahipsiz. {1}. Garnizonu {2}, kuşatma gücün {3}
+{0} sahipsiz. {1}
+{0}, {1}. Geçiş vergisi {2}. Garnizonu {3}, kuşatma gücün {4}
+{0}, {1}. Garnizonu {2}, kuşatma gücün {3}
+{0} senin. {1} altın, {2} taşa {3}. seviyeye yükseltilsin mi, sende {4} altın, {5} taş
+{0} senin. Bina kurulsun mu, sende {1} altın
+{0}, {1}. Destek bırakabilirsin
+Konsey: {0}
+Kime karşı olduğunu seç
+Bedava {0}. Dikeceğin kareyi seç
+{0}. {1} altının, {2} askerin var
+Kervansaray. {0} altının, {1} taşın var
+Ejderha Geçidi. Bir suru ya da kaleyi yaktırabilirsin, {0} altının var
+Simyacı Kulesi. Sana bedava
+Simyacı Kulesi. Her iş {0}
+40 altın
+Şifahane. {0}
+25 altın
+Tüccar Loncası. {0} altının var
+İki karttan birini seç
+Kuşatma Kapısı. Sana bedava. Sıçrayacağın kaleyi seç
+Kuşatma Kapısı. {0}. Sıçrayacağın kaleyi seç
+50 altın
+{0} {1} turluk barış öneriyor. {2}
+Önündeki sura saldır
+Ejderhayı okçularla kov
+Ejderhayı 60 altınla kov
+{0} altın fidye öde
+Bu kaleyi yükselt
+Bu tur bekle
+{0}. Ödülü: {1}
+Gideceğin kareler
+yolda sur var: {0}. kare, {1}
+Kuşat
+Vergiyi öde
+Kuşat, barış bozulur
+{0} altına devral
+Binalar
+{0}, {1} altın
+50 altın bırak
+2 piyade bırak
+Kareler
+{0} {1}, {2} altın, {3} taş
+{0} {1}, {2} altın
+sonraki zarın 1 fazla
+20 taş ver, 35 altın al
+40 altın ver, 20 taş al
+Kart yenile, 20 altın
+Değiştireceğin kart
+Gizli görevini değiştir, 30 altın
+Satılanlar
+Hedefler
+{0} altın, 4 hasar
+{0} piyade, 4 hasar
+İşler
+Özel bir kart
+{0}. karedeki surunu yanan sur yap
+4 can tamir, {0} altın
+Kaleler
+Bitir
+Dikme
+Hükümdarlar
+{0} can, {1} altın, {2} taş. {3}. {4}. {5}: {6}
+Krallık
+{0}, {1} altın, {2} tane
+Ferman
+{0} dik
+{0} altın, {1} taş, {2} can
+Bir surunu yanan sur yap
+Yanan sur
+Bir kaleye sıçra
+Kuşatma Kapısı
+Kart al
+Barış öner
+iki taraf tur başı 30 altın alır
+{0}, {1} tur
+Gizli görevin, {0}
+{0}. Şu an {1}, gereken {2}. Ödülü: {3}
+Ordun, {0} asker
+garnizonu {0}
+{0}, {1} altın, {2}
+{0}. karedeki surun
+{0}, {1} can, okçulu
+{0}, {1} can
+{0}. karede gizli hendeğin
+Krallıklar
+{0} kale
+{0} sur
+Bütün harita
+Kendi krallığım
+{0}. {1}. {2}. Moral {3}. Yapıların: {4}. Surların: {5}.
+{0}. {1}. {2}. Moral {3}. Yapıların: {4}. Surun yok.
+{0}. {1}. {2}. Moral {3}. Yapın yok. Surların: {4}.
+{0}. {1}. {2}. Moral {3}. Yapın yok. Surun yok.
+{0}. kare
+Rakipler
+{0}: {1}, {2}, {3}, ordu {4}, kaleleri {5}
+{0}: {1}, {2}, {3}, ordu {4}, kaleleri yok
+{0} can, {1}. kare, {2} altın
+Başkent Meydanı
+geçene 100 altın, 20 taş, 2 piyade
+Taş Ocağı
+tur başı 15 taş
+Kuzey Konseyi
+Demir Madeni
+tur başı 25 altın, 10 taş
+Dağ Geçidi
+burada sur yüzde 20 ucuz
+Kuzey Hisarı
+tur başı 35 altın, 1 piyade
+Eski Cephanelik
+kuşatma makinesi satar
+Hazine Sandığı
+bir kart ya da Mühürlü Kader
+Kuzey Burcu
+tur başı 3 kalkan
+Ejderha Geçidi
+ejderha bir suru ya da kaleyi yakar
+Zindan
+duran bir tur bekler ya da fidye öder
+Balıkçı Köyü
+tur başı 20 altın
+Doğu Kışlası
+piyade ve okçu satar
+Tersane
+tur başı 30 altın
+Gümrük İskelesi
+Liman Kalesi
+tur başı 40 altın, 1 piyade
+Tüccar Loncası
+bir kart, 30 altına iki karttan biri
+Fener Kulesi
+okçu kulesi burada 1 fazla vurur
+Liman Burcu
+Simyacı Kulesi
+tamir, yanan sur ya da özel kart
+Kervansaray
+asker, takas, kart ve görev pazarı
+Buğday Tarlası
+tur başı 15 altın, 3 moral
+Güney Konseyi
+Şifahane
+25 altına 15 moral ya da 4 can
+At Çiftliği
+süvari satar
+Demir Burç Kalesi
+tur başı 40 altın, 1 okçu
+Gezgin Kervan
+Çiftlik Pazarı
+tur başı 25 altın
+Ova Burcu
+Ova Konseyi
+50 altına boş ya da kendi kalene sıçratır
+Kereste Kampı
+tur başı 20 taş
+Okçu Kampı
+okçu satar
+Batı Konseyi
+Lanetli Bataklık
+sonraki zar 2 eksik; buradaki sur 3 can fazla
+Altın Şato
+tur başı 45 altın, 1 piyade
+Kaçakçı İni
+bir kuşatma kartı
+Orman Konseyi
+Orman Burcu
+Kraliyet Gümrüğü
+basan rakip 35 altın öder
+Kuzey Dağları
+Doğu Limanı
+Güney Ovası
+Batı Ormanı
+Bahar
+piyade ve okçu yüzde 20 ucuz, binalar 10 altın fazla verir
+Yaz
+kaleler ve ticaret binaları 15 altın fazla verir
+Sonbahar
+okçu kuleleri 1 az vurur, kuşatma gücü 2 artar
+Kış
+zarlar 1 eksik, tamir pahalı, surlar 2 can sert
+Ahşap Çit
+Taş Sur
+Dikenli Sur
+Ticaret
+Atölye
+tur başı 15 altın, basan rakip 25 altın öder
+Lonca Evi
+tur başı 30 altın, basan rakip 45 altın öder
+Darphane
+tur başı 55 altın, basan rakip 70 altın öder
+Kışla
+Nöbetçi Kulübesi
+Garnizon
+tur başı 1 piyade
+Şövalye Akademisi
+tur başı 1 piyade, iki turda bir 1 okçu
+Okçu Kulesi
+Gözcü Kulesi
+Taş Kule
+basan ya da geçen rakibe 3 hasar, 2 asker
+Ateşli Burç
+basan ya da geçen rakibe 4 hasar, 2 asker
+Kuşatma Atölyesi
+Mancınık Mevzisi
+buraya sen basınca rakibe 3 hasar
+Çifte Mancınık
+buraya sen basınca rakibe 5 hasar
+Büyük Trebuchet
+buraya sen basınca rakibe 8 hasar, bir suru yıkılır
+Demirhisar Lordu
+Surları ve kaleleri yüzde 25 ucuz, surları 2 can fazla
+Kuşatma makinesi yüzde 25 pahalı
+Tahkimat Fermanı
+5 kalkan ve bedava bir Ahşap Çit
+Siyah Gül
+Dört turda bir rakip surun altından geçer
+Kalkanı en çok 10
+Sabotaj Fermanı
+bir rakip sura 4 hasar ya da rakipten 40 altın
+Kızıl Koçbaşı
+Kuşatma makineleri 1 fazla vurur
+Sur dikmesi yüzde 30 pahalı
+Döküm Fermanı
+1 kuşatma makinesi ve önündeki 6 karedeki bir sura 5 hasar
+Hazine Düşesi
+Başkent ve kaleler yüzde 30 fazla altın verir, barış geliri iki kat
+Ordusu en çok 20 asker
+Hazine Fermanı
+90 altın, 20 taş, 10 moral
+Işık Azizesi
+Her tur 1 can yenilenir, konseyde moral kaybı yarıya iner
+En çok 2 kuşatma makinesi, ihanet cezası iki kat
+Şifa Fermanı
+Bora Şövalyesi
+Zardan sonra 1 kare ileri ya da geri kayabilir
+Kalkanı en çok 8, sur onaramaz
+Akın Fermanı
+bu tur iki zar atar, birini seçersin
+Kızıl Simyacı
+Simyacı Kulesi bedava, yanan sur yarı fiyat
+Fermanı yüzde 15 olasılıkla kendi kalesine 1 hasar verir
+Dönüşüm Fermanı
+25 taşı 60 altına ya da 40 altını 5 kalkana çevirir
+Ejderha Beyi
+Dört turda bir surların üstünden uçar, Ejderha Geçidi yarı fiyat
+Kalkanı en çok 10, kuşatma makinesi satın alamaz
+Ateş Fermanı
+bir rakip kaleye kalkanı delen 4 hasar
+Demir Gardiyan
+Rakiplerin fidyesi 90 altın, kendi haraçları 15 altın fazla
+Zarda 6 gelirse 5 gider
+Tutuklama Fermanı
+önündeki 6 karedeki bir rakibi Zindan'a atar
+Kara Yelken Amirali
+Kuşatma Kapısı bedava, Doğu Limanı'nda ordu gücü 2 fazla
+Kuzey Dağları'nda asker ve sur yüzde 25 pahalı
+Yağma Fermanı
+en yakın rakipten 35 altın ve 10 taş
+Kuzgun Vezir
+Barışı bozunca damga yemez, yalnız 30 altın verir
+Morali 55 ile başlar, binaları yüzde 20 pahalı
+Kuzgun Fermanı
+rakibin rastgele bir kartının kopyası
+Ulu Mimar
+Binaları yüzde 30 ucuz ve 3 can sağlam
+Meydan savaşında gücü 2 eksik
+Mimar Fermanı
+bir binan bedava 1 seviye yükselir
+Kuşatma
+Efsane
+İmza
+Hızlı Ahşap Çit
+2 kare önüne ya da arkana dek Ahşap Çit dik
+Sağlam Taş Sur
+Önündeki 4 kareden birine Taş Sur dik
+Kızgın Yağ Kazanı
+Bir surun Dikenli Sur olur
+Kale Burcu Takviyesi
+Taş Ustaları
+5 can tamir, 15 taş
+Gizli Hendek
+Bir kareye gizli tuzak: geçen rakip 30 altın, 1 piyade yitirir
+Okçu Mazgalı
+Bir suruna okçu: çarpan rakip 2 piyade daha yitirir
+Demir Kapı
+Bir surunun canı dolar, 4 can daha alır
+Kraliyet Muhafızları
+4 piyade, 2 okçu
+Acil Tahkimat
+Ağır Koçbaşı
+Önündeki 6 karedeki bir suru yık
+Mancınık Atışı
+Rakip kaleye 6 hasar
+Alevli Ok Yağmuru
+Rakibin 3 askeri düşer, kalesi 3 hasar alır
+Tünel Kazma
+Bu tur bir surun altından geçersin
+Kuşatma Merdiveni
+Bu tur bir suru aşarsın, kuşatma gücün 2 artar
+Lağımcı Patlaması
+Rakibin bir suru yıkılır, 2 askeri düşer
+Kraliyet Kuşatması
+Her kuşatma makinen rakip kaleye 2 hasar vurur
+İkmal Kervanını Bas
+Rakipten 45 altın, 15 taş yağmala
+Sınır Baskını
+Rakibin bir kartı yanar, kalesi 2 hasar alır
+Zehirli Kuyu
+Rakibin morali 20 düşer, bir tur altın geliri olmaz
+Çift Zar Hücumu
+Bu tur fazladan bir zar, kuşatma gücün 3 artar
+Şövalye Hücumu
+8 askerin varsa rakip kaleye 7 hasar; gücün yeterse sahipsiz bir kale de senin olur
+Vergi Fermanı
+Her kalen için 35 altın
+Zorunlu Askerlik
+4 piyade, moralin 10 düşer
+Zafer Şöleni
+Kervan Koruması
+60 altın, bir tur yağmalanmazsın
+Sahte Barış Elçisi
+Rakip bir tur sana saldıramaz, sen ona cezasız saldırırsın
+Müttefik Takviyesi
+Arkadaşına 50 altın, 2 piyade; takım yoksa sana 3 piyade
+Casus Ağı
+Rakibin elini gör, en pahalı kartı iki kat pahalanır
+Zorla Satış
+Rakibin bir burcu bir tur kalkan vermez
+Taş Ocağı Açılışı
+40 taş, sonraki surun bedava
+Fidye Mektubu
+Zindan'dan bedava çık ya da Zindan'daki rakibin fidyesi iki kat olsun
+İhanet Rüşveti
+Rakibin 2 askeri sana geçer
+Stratejik Geri Çekilme
+Zar atmadan 1 ile 3 kare geri git
+Kraliyet Affı
+Antlaşma bozucu cezan silinir, 15 moral
+Yüce Taç Töreni
+Ejderha Nefesi
+Rakibin bir suru erir, kalesi kalkanı delen 5 hasar alır
+Simyacı Ateşi
+Bir surun yanan sur olur: çarpan rakibin kalesi 3 hasar daha alır
+Lanetli Sis
+Rakibin sonraki zarı yarıya iner
+Kule Gözcüsü
+Önündeki 8 karedeki tuzaklar temizlenir, bir kart
+Demirhisar Kalesi
+Bütün surlarına 4 can, kalene 4 kalkan
+Çelik Kapı Kapanı
+Rakibin önüne Dikenli Sur dik
+Siyah Gül Zehri
+Rakibin 3 okçu ya da süvarisi düşer, morali 20 kırılır
+Karanlık Sabotaj
+Rakibin bir binası 1 seviye düşer ya da bir suru yıkılır
+Kızıl Yıkım
+Önündeki 6 karedeki rakip surlar yıkılır, rakip kaleye 5 hasar
+Demir Zincirli Koçbaşı
+1 kuşatma makinesi, bu tur saldırıların kalkanı deler
+Kraliyet Tahvili
+Altınının dörtte biri kadar altın, en çok 100
+Paralı Tümen
+5 piyade, 2 süvari
+Kutsal Sığınak
+Arındıran Işık
+Kötü etkilerin ve Zindan cezan silinir, 5 kalkan
+Yıldırım Akını
+Bu tur 3 kare fazla gidersin, en yakın rakipten 35 altın yağmalarsın
+Bora Mızrağı
+Bu tur meydan savaşında süvarilerin iki kat güçlü
+Kızıl İksir
+25 taşın 75 altın ve 4 kalkan olur
+Patlayıcı Şişe
+Seçtiğin rakip sur yok olur, sahibinin 3 askeri düşer
+Ejderha Pulu
+6 kalkan, sonraki turuna dek yarı hasar alırsın
+Gökyüzü Ateşi
+Rakip kaleye kalkanı delen 6 hasar
+Demir Kelepçe
+Rakibin sonraki zarı en çok 2 olur
+Zindan Haracı
+Zindan'daki ya da senin karendeki rakipten 60 altın al
+Korsan Bordası
+Rakibin bir kalesinin garnizonuna 6 hasar
+Kara Yelken Yağması
+Rakipten 50 altın ve bir kart çal
+Sahte Ferman
+Rakibin fermanı 2 tur gecikir, bir kart
+Kuzgun İhaneti
+Rakibin bir kalesinin sonraki geliri sana gelir
+Şaheser Burç
+Bir binan 1 seviye yükselir, 5 kalkan
+Kraliyet İstihkamı
+Bütün binalarının garnizonuna 4 can, 30 altın
+Kıtlık baş gösterdi
+Vergiyi affet
+40 altın gider, 20 moral
+Zorla topla
+70 altın, moral 25 düşer
+Gezgin şövalyeler kapıda
+Kirala
+50 altın gider, 4 piyade, 1 kuşatma makinesi
+Sınıra gönder
+bedava bir Taş Sur
+Rakip elçi ateşkes istiyor
+2 tur barış, 50 altın
+15 moral, bir kuşatma kartı
+Maden çöktü
+Kurtarma ekibi gönder
+35 altın gider, 10 moral, 25 taş
+Madeni kapat
+sonraki tur taş gelmez
+Korsan baskını
+Savaş
+2 piyade gider, 90 altın ganimet
+Haraç öde
+45 altın gider
+Kale ihaneti söylentisi
+Soruştur
+30 altın gider, sonraki sabotaj engellenir
+Görmezden gel
+bir kart, yarı olasılıkla 3 hasar
+Kraliyet turnuvası
+Düzenle
+40 altın gider, 25 moral, 2 okçu
+zar 4 ve üstüyse 100 altın, değilse 20 altın gider
+Salgın hastalık
+Şifahane kur
+50 altın gider, ordun korunur
+Karantina
+sonraki tur yerinde kalırsın
+Eski savaş haritası bulundu
+Kestirmeyi kullan
+Haritayı sat
+65 altın
+Demirci ustasının teklifi
+Kuşatma makinesi yaptır
+45 altın gider, 2 kuşatma makinesi
+Zırh dövdür
+Asi köylü lideri
+Toprak ver
+Bastır
+1 piyade gider, 40 altın, moral 10 düşer
+Kraliyet evliliği
+Ticaret kutlaması
+80 altın, 10 moral
+Savaş ittifakı
+Dağlarda ejderha görüldü
+Haraç ver
+60 altın gider, rakip kaleye kalkanı delen 4 hasar
+Avcı gönder
+2 piyade gider, 90 altın, 15 moral
+Simyacı Kulesi'nden teklif
+Ateş iksiri al
+40 altın gider, bedava bir yanan sur hakkı
+Taş dönüştür
+25 taş gider, 65 altın
+Demir Kapan
+Rakipler senin surlarına 2 kez çarpsın
+80 altın, bedava bir Taş Sur
+Kale Fatihi
+İki kaleyi aynı anda tut
+1 kuşatma makinesi, 15 moral
+Kalkan Ustası
+İki burcu aynı anda tut
+8 kalkan, 40 altın
+Büyük Ordu
+Ordun 15 asker olsun
+Tüccar Barışı
+Bir barışı sonuna dek sürdür
+110 altın, 20 moral
+Zindan Avcısı
+Bir rakip senin yüzünden Zindan'a düşsün ya da bir rakip fidye ödesin
+70 altın, 2 piyade
+Kuşatma Ustası
+İki rakip sur yık
+2 kuşatma makinesi
+Efsane Gezgini
+Üç efsane karesinden ikisine uğra
+iki kuşatma ya da efsane kartı
+Moral Lideri
+Moralin 95 olsun
+6 can, 50 altın
+Şehir Kurucusu
+İki binan 2. seviye olsun
+90 altın, 30 taş
+İhanet Bıçağı
+Bir barışı boz ya da rakibin bir karesini al
+rakibin bir kartı, 45 altın
+Tam Tur Hükümdarı
+Başkentten 3 kez geç
+100 altın, 3 okçu
+Kayıp Ocak
+Eski bir demir madeni bulundu
+Riskli kaz
+yüzde 65 olasılıkla 40 taş, yoksa 1 piyade gider
+Güvenli kaz
+15 taş
+Madenden dev bir taş çıktı
+Surlara taşı
+surlarına 4 can
+Sat
+60 altın
+Kadim Kapı dövüldü
+surlarına 4 can, 6 kalkan
+Saray Casusluğu
+Rakip ulak yakalandı
+Rüşvet ver
+25 altın gider, rakibin elini görürsün
+Sorgula
+yarı olasılıkla 40 altın
+Gizli geçit haritası bulundu
+Tünel aç
+bir surun altından geçme hakkı
+Tuzak kur
+rakibin önüne gizli hendek
+Gölge Ağı tamamlandı
+rakip kaleye kalkanı delen 5 hasar, iki kart
+Büyük Dökümhane
+Gezgin bir mühendis geldi
+Yatırım yap
+40 altın gider, 1 kuşatma makinesi
+Barut karışımı denenecek
+Dene
+yüzde 70 olasılıkla bedava bir Mancınık Atışı, yoksa 2 hasar
+bir şey olmaz
+Dev Koçbaşı hazır
+rakibin bir suru yıkılır, kalesi 6 hasar alır
+Kraliyet Bankası
+Deniz ticareti fırsatı
+Gemi gönder
+50 altın gider, yüzde 70 olasılıkla 110 altın gelir
+Küçük kervan
+Vergi reformu
+Tüccarı destekle
+35 altın, 10 moral
+Ek vergi
+60 altın, moral 10 düşer
+Altın Kasa doldu
+120 altın, iki tur alımlar yüzde 25 ucuz
+Kutsal Emanet
+Yaralı hacılar geldi
+Bakım yap
+30 altın gider, 20 moral
+Erzak paylaş
+Eski tapınakta bir ışık yandı
+Dua et
+yüzde 75 olasılıkla 5 can
+Şifacı eğit
+Kutsal Kutsama
+Fırtına Atları
+Vahşi bir yılkı sürüsü
+Yakala
+yüzde 65 olasılıkla 2 süvari, yoksa 20 altın gider
+İzle
+Rüzgârlı geçitte yarış
+Hızlan
+Dinlen
+Bora Süvarisi unvanı
+2 süvari, iki tur çift zar atar birini seçersin
+Felsefe Taşı
+Kararsız bir iksir kaynıyor
+yüzde 60 olasılıkla 60 altın, yoksa 20 altın gider
+Söndür
+Simya Loncası çağırıyor
+Ateş yağı formülü
+bedava bir yanan sur hakkı
+Zırh formülü
+Kızıl Taş üretildi
+80 altın, 30 taş, 6 can
+Yavru Ejderha
+Kayıp bir ejderha yumurtası
+Besle
+45 altın gider, 15 moral
+75 altın, zincir biter
+Yavru ateş üflüyor
+Eğit
+yüzde 70 olasılıkla rakibin bir suru yanar, yoksa 25 altın gider
+Koru
+Kanatlı Müttefik
+rakip kaleye kalkanı delen 7 hasar, iki tur surların üstünden uçarsın
+Karanlık Zindan
+İsyan hazırlığı duyuldu
+Baskın yap
+yüzde 70 olasılıkla 50 altın, yoksa 2 piyade gider
+Nöbeti artır
+20 altın gider
+Yeni hücre kanadı
+Genişlet
+35 altın gider, rakiplerin fidyesi 30 altın artar
+20 taş
+bir rakip Zindan'a gider, 50 altını senin olur
+Kayıp Donanma
+Sisli koyda batık bir gemi
+Dalgıç yolla
+yüzde 65 olasılıkla 80 altın, yoksa 1 piyade gider
+15 altın
+Korsan kaptan düello istiyor
+yarı olasılıkla 2 okçu ve 40 altın, yoksa 2 piyade gider
+Anlaş
+Büyük Armada
+rakipten 65 altın, bedava bir Kuşatma Kapısı sıçraması
+Gizli Konsey
+Sahte bir mühür bulundu
+Kullan
+yüzde 70 olasılıkla rakipten bir kart, yoksa moral 15 düşer
+Sakla
+30 altın
+İki saray arasında dedikodu
+Kışkırt
+25 altın gider, rakipler 2 tur barış yapamaz
+Bilgi sat
+Kuzgunun Gölgesi
+rakibin iki kartının kopyası, 50 altını senin olur
+Kadim Harikalar
+Antik mermer ocağı
+İşlet
+30 altın gider, 45 taş
+55 altın
+Kraliyet Köprüsü planı
+İnşa et
+Tasarruf et
+Harika tamamlandı
+7 kalkan, tur başı 25 altın fazla
+Kadim Hazine Sandığı
+120 altın, 25 taş
+Gizli Efsane Parşömeni
+güçlü bir kart
+Kraliyet Muhafız Birliği
+3 piyade, 2 okçu
+Ücretsiz Kale Tahkimatı
+Gezgin Kuşatma Ustası
+İki Kat Hız Fermanı
+sonraki turda iki zar, istersen toplamı
+Bedelsiz Taş Sur
+Ganimet Yağması
+en zengin rakipten 55 altın
+Sahte Sandık Pususu
+Kraliyet Vergi Müfettişi
+50 altın gider
+Zindan Muhafızı Baskını
+Zindan'a gidilir
+Çürük Erzak
+moral 20 düşer, 1 okçu gider
+Hafif Deprem
+bütün surlar 3 can yitirir
+Altın Bolluğu
+herkese 40 altın, iki tur her şey yüzde 25 pahalı
+Zorunlu Ateşkes Borusu
+bir tur kimse saldıramaz, herkese 20 altın
+P kalkanıyla {0} hasarı tuttu
+Kalkanın {0} hasarı tuttu
+P kalkanıyla {0} hasarı tuttu, {1} hasar aldı, {2} canı kaldı
+Kalkanın {0} hasarı tuttu, {1} hasar aldın, {2} canın kaldı
+Sur, {0}, {1}
+{0}. tur
+Ejderha: {0}
+piyade
+moral
+Sur
+ahşap çit
+taş sur
+dikenli sur
+sahipsiz
+atölye
+lonca evi
+darphane
+nöbetçi kulübesi
+garnizon
+şövalye akademisi
+gözcü kulesi
+taş kule
+ateşli burç
+mancınık mevzisi
+çifte mancınık
+büyük trebuchet
+yanan ahşap çit
+yanan taş sur
+yanan dikenli sur
+P {0}. karede {1} oyuncusunun suruna çarptı: {2}, {3}. karede kaldı
+{0}. karede {1} oyuncusunun suruna çarptın: {2}, {3}. karedesin
+{0} tur antlaşma bozucu
+{0} tur barış
+rakip kaleye 5 hasar, bir kart
+iki turda bir 1 piyade
+basan rakibe 2 hasar, 1 piyade
+20 tur sonunda puan
+8 can, moralin 100 olur
+bedava
+sonraki tur arazi geliri yok, 20 moral
+karantinada
+4 kare ileri
+3 kare ileri
+Barış yapıldı: {0} ile {1}, {2} tur.
+Barış bitti: {0} ile {1}.
+Karşılaşma: {0} ile {1}, güçler eşit.

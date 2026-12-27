@@ -1,16 +1,17 @@
-// Çok bilgili oyunlar (Olay Ufku, Kaos Düellosu, Son Viraj, Emlak Turu) tek ekrana sığsın: ekranda yalnız çizim ve elin kalır, öteki listeler alttaki düğmelerin
+// Çok bilgili oyunlar (Olay Ufku, Kaos Düellosu, Son Viraj, Demir Taht, Emlak Turu) tek ekrana sığsın: ekranda yalnız çizim ve elin kalır, öteki listeler alttaki düğmelerin
 // panellerine gider (`kutular`). Yalnız uygulamadadır; sunucunun yolladığı görünüm değişmez. Kartlar ikişerli kutu olarak çizilir (`kartlar`).
 const KUTU = {
   olayufku: [['Gemin', ['gemi', 'bolge']], ['Harita', ['on', 'gemiler', 'kat0', 'kat1']]],
   kaos: [['Masadakiler', ['rb', 'kb', 'tz', 'kr']]],
+  demirtaht: [['Krallığın', ['kral']], ['Harita', ['on', 'krallar', 'harita']]],
   sonviraj: [['Aracın', ['ben']], ['Araçlar', ['arac']]],
 };
-const TUR = /^(Saldırı|Savunma|Hız|Engel|Destek|Drone|Hareket|Taktik|Birim|Tuzak|Kontrol|Zırha karşı|Hıza karşı|Zehre karşı|Şifaya karşı|Komboya karşı)(, |\. )/;
+const TUR = /^(Saldırı|Savunma|Kuşatma|Efsane|İmza|Hız|Engel|Destek|Drone|Hareket|Taktik|Birim|Tuzak|Kontrol|Zırha karşı|Hıza karşı|Zehre karşı|Şifaya karşı|Komboya karşı)(, |\. )/;
 // Kartın çizimi için parçaları; ekran okuyucu yine satırın kendi adını okur
 export function kartParca(o) {
   let ad = String(o.e).replace(/^Oynanmaz, /, ''), metin = o.deger || '', tur = '', m = ad.match(TUR); if (m) { tur = m[1]; ad = ad.slice(m[0].length); } else if ((m = metin.match(TUR))) { tur = m[1]; metin = metin.slice(m[0].length); }
-  const mana = ad.match(/, (\d+) mana/), adet = ad.match(/, (\d+) tane$/);
-  return { ad: ad.replace(/, \d+ mana/, '').replace(/, \d+ tane$/, ''), mana: mana ? mana[1] : null, adet: adet ? +adet[1] : 1, tur, metin, pasif: /^Oynanmaz/.test(o.e) };
+  const mana = ad.match(/, (\d+) (?:mana|altın)/), adet = ad.match(/, (\d+) tane$/);
+  return { ad: ad.replace(/, \d+ (mana|altın)/, '').replace(/, \d+ tane$/, ''), mana: mana ? mana[1] : null, adet: adet ? +adet[1] : 1, tur, metin, pasif: /^Oynanmaz/.test(o.e) };
 }
 // VoiceOver "4 / 30" yazısını "4 eğik çizgi 30" diye okuyor
 export const egiksiz = (t) => t.replace(/(\d+) \/ \d+ puan/g, '$1 puan').replace(/(\d+) \/ (\d+)/g, '$1, hedef $2');
@@ -20,9 +21,13 @@ export function derli(g, oyun) {
     return k.length ? { ...g, kutular: k, bolgeler: g.bolgeler.filter((b) => b.no !== 'benim' && b.no !== 'yol') } : g;
   }
   const K = KUTU[oyun]; if (K && g) g = JSON.parse(egiksiz(JSON.stringify(g)));
-  const elin = K && g && g.bolgeler.find((b) => b.no === 'el'); if (!elin) return g;
+  const elin = K && g && g.bolgeler.find((b) => b.no === 'el'); if (!elin && oyun === 'demirtaht') { // soru sorulurken de Harita düğmesi yerinde kalır, seçenekler çizimden önce gelir
+    const l = ['on', 'krallar', 'harita'].map((no) => g.bolgeler.find((b) => b.no === no)).filter(Boolean), s = g.bolgeler.filter((b) => b.el); if (!l.length) return g;
+    return { ...g, kutular: [{ e: 'Harita', bolgeler: l.map((b) => (b.no === 'harita' ? b : { ...b, kapali: false })) }], bolgeler: [...s.map((b) => ({ ...b, adsiz: true })), ...g.bolgeler.filter((b) => b.tur === 'krallik').map((b) => ({ ...b, ust: s.flatMap((x) => x.ogeler.map((o) => (o.deger || '').length)) }))] };
+  }
+  if (!elin) return g;
   const al = (no) => g.bolgeler.find((b) => b.no === no), guc = al('guc');
-  const kutular = K.map(([e, l]) => ({ e, bolgeler: l.map(al).filter(Boolean).map((b, i, a) => (['gemiler', 'arac', 'ben', 'kr'].includes(b.no) || a.length === 1 ? { ...b, kapali: false } : b)) })).filter((k) => k.bolgeler.length);
+  const kutular = K.map(([e, l]) => ({ e, bolgeler: l.map(al).filter(Boolean).map((b, i, a) => (['gemiler', 'arac', 'ben', 'kr', 'krallar'].includes(b.no) || a.length === 1 ? { ...b, kapali: false } : b)) })).filter((k) => k.bolgeler.length);
   const giden = new Set(['guc', ...K.flatMap(([, l]) => l)]);
   return {
     ...g, kutular,

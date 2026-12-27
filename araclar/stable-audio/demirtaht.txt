@@ -1,0 +1,184 @@
+# Demir Taht sesleri: da kart (01-40 ortak, 41-64 imza), dg hükümdar ve ferman, dk konsey, dz olay zinciri, de zincirin sonu, dm Mühürlü Kader, dx oyunun olayları: ad|tarif
+# Üretirken her tarifin sonuna eklenen: , cinematic medieval fantasy sound effect, realistic organic foley, starts immediately, close microphone, detailed, high quality, no music, no speech
+da01|Hammering wooden stakes into the ground quickly
+da02|Heavy stones dropped on each other
+da03|Boiling oil bubbling in an iron cauldron with a hiss
+da04|Iron plates clanging, hammer on metal
+da05|Stonemason chisel striking stone rhythmically
+da06|Shovel digging a pit in dirt, branches laid over
+da07|Several longbows creaking as they are drawn
+da08|Heavy metal door slamming shut
+da09|Armored knights marching in step on cobblestone
+da10|Sandbags thrown down and a wooden barrier dropped fast
+da11|Battering ram smashing through a stone wall
+da12|Catapult arm releasing with a heavy wooden thud and whoosh
+da13|Volley of flaming arrows whooshing through the air and hitting wood
+da14|Pickaxe digging a tunnel underground with falling dirt
+da15|Wooden siege ladder slamming against a stone wall, boots climbing
+da16|Underground explosion collapsing stone wall with debris
+da17|Many trebuchets firing one after another, heavy ropes and boulders
+da18|Horse cart ambushed, crates breaking and horses neighing
+da19|Fire crackling and horses galloping
+da20|Bucket splashing in a deep well with poisonous bubbling
+da21|Two wooden dice rolling on a table then a sword drawn
+da22|Heavy cavalry charge of armored horses galloping
+da23|Coins poured into a tax collector's chest
+da24|Wooden village alarm rattle and hurried footsteps on gravel
+da25|Medieval feast crowd clinking wooden mugs and cheering
+da26|Covered wagon rolling on a dirt road with creaking wheels
+da27|White flag cloth flapping in the wind
+da28|Group of soldiers arriving on horseback stopping on gravel
+da29|Quiet footsteps in a stone corridor and a door creaking open
+da30|Wooden shutter boarded up with nails
+da31|Rocks tumbling in a quarry after a blast
+da32|Quill pen writing on parchment and a wax seal pressed
+da33|Leather coin pouch dropped on a wooden table and jingling
+da34|Soldiers retreating, boots running away on mud
+da35|Heavy iron chains dropped on stone floor
+da36|Large cathedral bells ringing with a cheering crowd
+da37|Dragon breathing a huge blast of fire
+da38|Fire igniting suddenly on oil with a loud whoosh
+da39|Cold eerie wind blowing through a foggy moor
+da40|Spyglass sliding open and an eagle cry high above
+da41|Stone castle gate grinding closed with heavy chains
+da42|Steel spiked trap snapping shut with a metallic clang
+da43|Poison vial uncorked and liquid dripping
+da44|Wooden scaffold collapsing, planks falling
+da45|Huge battering ram breaking wall after wall with crumbling bricks
+da46|Heavy metal chain rattling and a big wooden impact
+da47|Coins stacked and counted on a marble table
+da48|Large group of mercenaries drawing swords together
+da49|Soft monastery bell and gentle water pouring into a basin
+da50|Holy fire brazier igniting softly with a warm glow of flames
+da51|Single horse galloping very fast with thunder crack
+da52|Wooden lance striking a shield and splintering
+da53|Glass flask bubbling potion and fizzing reaction
+da54|Glass bottle shattering followed by an explosion
+da55|Large reptile scales scraping and rattling
+da56|Fireball falling from the sky and impacting stone
+da57|Iron handcuffs clicking closed on wrists
+da58|Prison cell door opening and coins dropped on stone
+da59|Ship broadside cannons firing in sequence
+da60|Rope creaking, boots landing on wooden deck, coins jingling
+da61|Paper document torn slowly in half
+da62|Raven cawing and flapping wings
+da63|Large wooden crane lifting a stone block into place
+da64|Several builders hammering stone and wood together
+dg00|Blacksmith hammer hitting an anvil, stone gate rumbling
+dg01|Dagger sliding quietly from a leather sheath in the dark
+dg02|Siege engine wheels rolling and wood creaking heavily
+dg03|Large treasure chest opening with gold coins pouring
+dg04|Church candle lighting and calm bell toll
+dg05|Horse rearing and neighing in strong wind
+dg06|Bubbling liquid in glass and a small burst of flame
+dg07|Dragon roaring and flapping giant wings
+dg08|Prison key ring jangling and iron bars slamming
+dg09|Sailing ship sails snapping in the wind with waves
+dg10|Crows cawing
+dg11|Chisel hammering on stone
+dk00|Empty wooden bowls and grain scraped from a sack
+dk01|Knights on horses stopping at a wooden gate and knocking
+dk02|Messenger footsteps and parchment scroll unrolled
+dk03|Mine shaft collapsing with falling rocks
+dk04|Waves and a pirate ship colliding with a wooden dock
+dk05|People whispering in a stone hall
+dk06|Jousting tournament crowd cheering and horses galloping
+dk07|Sick people coughing in a stone room
+dk08|Old dusty map unfolded on a table
+dk09|Blacksmith forge bellows and hammer on hot iron
+dk10|Angry peasant mob shouting with pitchforks clattering
+dk11|Wedding church bells and crowd clapping
+dk12|Distant dragon roar echoing in the mountains
+dk13|Bubbling boiling liquid in a cauldron
+dz00|Mining cart rolling on rails in an old mine
+dz01|Running footsteps on cobblestone then a scuffle
+dz02|Molten metal poured into a foundry mold with sizzling
+dz03|Wooden ship creaking with seagulls and water
+dz04|Pilgrims walking slowly on gravel with wooden staffs
+dz05|Herd of wild horses galloping across a plain
+dz06|Unstable liquid boiling over in a glass flask
+dz07|Large egg cracking open and a baby creature chirping
+dz08|Prisoners banging metal cups on iron bars
+dz09|Underwater wreck wood creaking and bubbles
+dz10|Wax seal broken and parchment opened in a quiet room
+dz11|Marble slab sawed and dragged in a quarry
+de00|Enormous ancient stone gate opening with deep rumble
+de01|Many daggers thrown into wood one after another
+de02|Huge stone wall crashing down
+de03|Vault door opening and huge pile of gold coins falling
+de04|Large temple bells ringing with a choir-like wind
+de05|Cavalry charge in a thunderstorm
+de06|Red crystal forged in fire, bright glass ringing
+de07|Dragon taking off with huge wing beats and fire
+de08|Long heavy iron chains pulled tight and slammed
+de09|Fleet of ships firing cannons at sea
+de10|Large flock of ravens taking flight and cawing
+de11|Crowd applauding as a huge stone monument is set down
+dm00|Old rusty treasure chest creaking open with coins
+dm01|Ancient scroll unrolled with dust falling
+dm02|Royal guards stomping and saluting with spears on stone
+dm03|Bricks stacked quickly, brick on brick knocks
+dm04|Hand saw cutting wood, then hammer hits
+dm05|Horse galloping fast on dirt
+dm06|Large stone falling on the ground with a heavy thud
+dm07|Sack of coins snatched and thief running away
+dm08|Trap sprung, wooden box bursting with arrows shooting
+dm09|Heavy fist knocking on a door and coins counted
+dm10|Guards grabbing a man and dragging chains
+dm11|Rotten food barrel opened with buzzing flies
+dm12|Earthquake shaking stone buildings with rattling and rubble
+dm13|Gold coins raining down on cobblestone street
+dm14|Large war horn blown once across a valley
+dxzar|Two wooden dice thrown on an oak table
+dxadim|Horse walking a few steps on cobblestone
+dxahsap|Body and shield hitting a wooden fence hard
+dxtas|Metal shield crashing into a stone wall
+dxdiken|Crashing into metal spikes with hot oil sizzling
+dxyik|Stone wall collapsing into rubble
+dxsurahsap|Wooden palisade logs dropped into place
+dxsurtas|Large stone block dropped heavily into place
+dxsuryag|Metal spikes hammered in and oil poured sizzling
+dxkale|War horn blast and castle gate opening
+dxvergi|Handful of coins paid onto a wooden counter
+dxgelir|Coins falling into a leather purse
+dxbina|Hammer hitting nails into wood
+dxmeydan|Two armies clashing with swords and shields
+dxzindan|Heavy dungeon door slamming with echo
+dxfidye|Coins dropped and rusty lock opening
+dxbaris|Wax seal stamped on parchment
+dxihanet|Sharp dagger drawn fast and stabbed into wood
+dxejder|Huge angry dragon roar with flames
+dxkov|Dragon screech flying away with wing flaps
+dxkader|Small crystal glass bell shimmer in quiet wind
+dxkaderac|Crystal seal cracking and breaking
+dxbahar|Spring birds chirping with a gentle breeze
+dxyaz|Scythe cutting wheat in a summer field with crickets
+dxsonbahar|Thunder rolling with autumn rain and wind
+dxkis|Icy howling blizzard wind
+dxhasar|Boulder hitting a castle wall with deep impact
+dxkalkan|Dull metal clang on a large steel shield
+dxtamir|Hammer tapping bricks
+dxkalkanal|Heavy steel shield lifted and set down on stone
+dxsevin|Soldiers cheering together briefly
+dxuzul|Crowd of tired soldiers groaning
+dxasker|Group of soldiers marching past with armor rattling
+dxkayip|Armored soldier falling to the ground
+dxbirgec|Horse rider passing by quickly on dirt
+dxkuyu|Branches snapping and body falling with a thud into dirt
+dxkonsey|Wooden gavel knocked in a stone council hall
+dxgorev|Paper scroll rolled up and wax seal stamped
+dxgorevson|Church bell struck twice and crowd clapping
+dxelendi|Whole castle tower collapsing with huge rubble
+dxcek|Thick parchment sheet slid from a stack
+dxdiz|Several parchment sheets dealt onto a wooden table
+dxsifa|Mortar and pestle grinding herbs
+dxsimya|Glass potion flask bubbling
+dxbatak|Boots squelching through deep swamp mud
+dxpazar|Busy market crowd chatter
+dxkapi|Giant wooden portcullis raised with chains
+dxele|Wooden gate broken open and soldiers shouting charge
+dxisabet|Arrow volley striking wood and armor
+dxbos|Empty wooden chest closed
+dxgecit|Dragon growling low inside a cave
+dxsira|Sword pommel knocked twice on a wooden shield
+dxkazan|Trumpet fanfare-like war horn and huge army shouting victory

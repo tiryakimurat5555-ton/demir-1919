@@ -3,6 +3,7 @@
 // Ayrıntı ve gerekçe: belgeler/SES-TEMALARI.md. Ses adları src/ses/liste.js'te olmalı (testler/ses.test.js denetler).
 import { KAHRAMAN } from '../oyunlar/kaosveri';
 import { KART as OU_KARTLAR } from '../oyunlar/olayufkuveri';
+import { KART as DT_KARTLAR } from '../oyunlar/demirtahtveri';
 const MEKAN = {
   kahve: { ortam: 'ortkahve', sira: 'caykasik', kazandin: 'kahvealkis', bitis: 'kahvealkis', kaybettin: 'kahveoo', pas: 'pas' },
   italya: { ortam: 'ortitalya', sira: 'fincan', kazandin: 'bravo', bitis: 'bravo', kaybettin: 'kahveoo' },
@@ -36,6 +37,11 @@ const MEKAN = {
   arena: { ortam: 'ortarena', sira: 'gongvur', kazandin: 'arenahey', bitis: 'arenahey', kaybettin: 'govdedus' },
   uzay: { ortam: 'ortgemiic', sira: 'telsizbip', kazandin: 'kontrolhey', bitis: 'kontrolhey', kaybettin: 'gucgit' },
   cekirdek: { ortam: 'ortcekirdek', sira: 'telsizbip', kazandin: 'kontrolhey', bitis: 'kontrolhey', kaybettin: 'gucgit' },
+  // Demir Taht: ortam sesi mevsime göre değişir
+  kale: { ortam: 'ortkale', sira: 'dxsira', kazandin: 'dxkazan', bitis: 'dxkazan', kaybettin: 'dxuzul' },
+  kaleyaz: { ortam: 'ortkaleyaz', sira: 'dxsira', kazandin: 'dxkazan', bitis: 'dxkazan', kaybettin: 'dxuzul' },
+  kaleguz: { ortam: 'ortkaleguz', sira: 'dxsira', kazandin: 'dxkazan', bitis: 'dxkazan', kaybettin: 'dxuzul' },
+  kalekis: { ortam: 'ortkalekis', sira: 'dxsira', kazandin: 'dxkazan', bitis: 'dxkazan', kaybettin: 'dxuzul' },
   bahce: { ortam: 'ortbahce', sira: 'sira', kazandin: 'nazikalkis', bitis: 'nazikalkis', kaybettin: 'kahveoo' },
 };
 // Tahtanın sesleri: takas ve ipotek imzası her tahtada aynıdır, gerisi tahtaya özgüdür
@@ -53,7 +59,7 @@ const SV_SESSIZ = [[/[Yy]avaşladın?\.|tur yavaşsın/, 'yavasla'], [/arça san
 const svSes = (mekan) => [mekan, { yol: 'motorac', elbitti: 'yarishey', secildi: 'imza', pisti: 'turbo' }, SV_SOZ, ['yol', 'pisti', 'kart', 'zirh', 'zirhkir', 'ruzgartunel', 'svnitro', 'tamir'], SV_SESSIZ];
 // ---- Kaos Düellosu ve Olay Ufku: sesi olayın sözünden seçen kurallar. Kart sözü "… Buz Mızrağı oynadı" ya da "… birimine Çift Ok oynadı" biçimindedir
 // Oyuncunun adı kart adıyla karışmasın diye cümlenin sonundaki bilinen kart aranır
-const KART_ADLARI = new Set([...KAHRAMAN.flatMap((h) => h.kartlar.map((k) => k[0])), ...Object.values(OU_KARTLAR).map((k) => k[0])]);
+const KART_ADLARI = new Set([...KAHRAMAN.flatMap((h) => h.kartlar.map((k) => k[0])), ...Object.values(OU_KARTLAR).map((k) => k[0]), ...Object.values(DT_KARTLAR).map((k) => k[0])]);
 const oynananKart = (soz) => { const m = soz.match(/^(.*) oynad(?:ı|ın)\.$/); if (!m) return null; const l = m[1].split(' '); for (let i = 0; i < l.length; i++) { const a = l.slice(i).join(' '); if (KART_ADLARI.has(a)) return a; } return null; };
 const ilkUyan = (l, x) => { const y = l.find(([r]) => r.test(x)); return y ? y[1] : null; };
 // Kaos Düellosu: 400 kartın her birinin kendi sesi vardır (kd000…kd399, kaosveri.js sırasıyla), 20 kahramanın da (kg00…kg19); kx… oyunun olaylarıdır
@@ -81,6 +87,9 @@ const OU_OLAY = [[/Güneş Patlaması|Aşırı Isınması|Süpernova/, 'alevparl
 const OU_SOZ = [[/lazer attı|Saldırı Dronu'yla/, 'lazerates'], [/[Mm]ayına çarptı, \d/, 'patlama'], [/[Rr]adyasyon/, 'gayger'], [/[Mm]eteora/, 'kayadus'], [/çekiminde/, 'vakum'], [/[Gg]üneş patlamasında|[Aa]şırı ısındı/, 'alevparla'], [/[Ee]nkaza/, 'kayadus'], [/[Çç]ekim çapasına/, 'zincir'], [/fazla kartını|bir kartını/, 'kart']];
 const OU_SESSIZ = [[/sıyrıldı|hayalet gibi|itildi|fırladı/, 'ucusgec'], [/kilitlendi/, 'gucgit'], [/kredi (yitir|çal)/, 'parasay'], [/bölgesini bıraktı/, 'kepenk'], [/puan topladı/, 'kristal']];
 const ouSes = (soz) => { const k = oynananKart(soz); if (k) return OU_KART[k] || null; if (/kozmik olay|^Kozmik olay/.test(soz)) return ilkUyan(OU_OLAY, soz); if (/ karşısında .*gücü|^Karşında/.test(soz)) return ilkUyan(OU_DUSMAN, soz.split('. Gücü')[0]); return ilkUyan(OU_SOZ, soz); };
+// Demir Taht: 64 kartın her birinin kendi sesi vardır (da01…da40 ortak, da41…da64 imza kartları); hükümdar, konsey, hikâye ve kader sesleri oyundan adıyla gelir
+const DT_NO = new Map(Object.entries(DT_KARTLAR).map(([c, k]) => [k[0], `da${iki((c[0] === 'i' ? 40 : 0) + +c.slice(1), 2)}`]));
+const dtSes = (soz) => { const k = oynananKart(soz); return (k && DT_NO.get(k)) || null; };
 const OYUN = {
   pisti: ['kahve', { pisti: 'elvurhey', ihale: 'saldiri', teklif: 'pas', elbitti: 'desteduz' }],
   batak: ['kahve', { teklif: 'pas', pas: 'vurtek', ihale: 'saldiri', ceza: 'kahveoo', elbitti: 'desteduz' }],
@@ -98,6 +107,7 @@ const OYUN = {
   barut: ['kedi', { batti: 'patlama', su: 'sondur', ihale: 'saldiri', zil: 'pas', ceza: 'fitil' }, [[/patlayan kediyi çek/, 'kedifitil'], [/tur oyna/, 'saldiri']], ['saldiri']],
   sonviraj: svSes('sehir'), 'sonviraj:otoyol': svSes('otoyol'), 'sonviraj:buz': svSes('buzdag'), 'sonviraj:orman': svSes('camurorman'), 'sonviraj:col': svSes('colyol'),
   kaos: ['arena', { kart: 'kxcek', cek: 'kxcek', dagit: 'kxdiz', pas: 'kxpas', yumrukvur: 'kxvur', kalkanvur: 'kxkalkan', zirhgiy: 'kxzirh', sifacan: 'kxsifa', zehirkayna: 'kxzehir', alevparla: 'kxyanma', kesik: 'kxkanama', siyril: 'kxsiyril', kemikdagil: 'kxbirimgit', kurtulu: 'kxbirimgel', kapankapan: 'kxyasak', kapankur: 'kxtuzak', govdedus: 'kxyorgun', buyuruzgar: 'kxtas' }, null, null, KD_EK, kdSes, true], olayufku: ['uzay', {}, null, null, OU_SESSIZ, ouSes], 'olayufku:ic': ['cekirdek', {}, null, null, OU_SESSIZ, ouSes],
+  demirtaht: ['kale', {}, null, null, null, dtSes], 'demirtaht:yaz': ['kaleyaz', {}, null, null, null, dtSes], 'demirtaht:guz': ['kaleguz', {}, null, null, null, dtSes], 'demirtaht:kis': ['kalekis', {}, null, null, null, dtSes],
   mangala: ['bozkir', { tas: 'cakildag', topla: 'kuyutopla', taskaristir: 'kuyutopla', zil: 'cakilhazine', elbitti: 'kuyutopla' }],
   domino: ['ada', { tas: 'domino', taskaristir: 'dominokar', tekkart: 'buz', topla: 'cip', ceza: 'kahveoo', elbitti: 'kahveey' }],
   yalanci: ['gemi', { zar: 'zarbardak', teklif: 'masrapa', saldiri: 'saldiri', ceza: 'mirilti', zil: 'gemizili', pisti: 'korsanhey' }],
@@ -128,7 +138,7 @@ export const sessizSes = (oyun, soz) => { const o = OYUN[oyun], x = o && o[4] &&
 // Asıl sesin yanında çalacak ikinci ses (yalnız bunu isteyen oyunda)
 export const ekSes = (oyun, soz) => (OYUN[oyun] && OYUN[oyun][6] ? sessizSes(oyun, soz) : null);
 // Sınama için: söz kurallarının verebileceği bütün sesler
-export const SOZ_SESLERI = [...KD_SOZ, ...KD_EK, ...OU_DUSMAN, ...OU_OLAY, ...OU_SOZ, ...OU_SESSIZ].map((x) => x[1]).concat(Object.values(OU_KART), [...KD_NO.values()], [...KG_NO.values()]);
+export const SOZ_SESLERI = [...KD_SOZ, ...KD_EK, ...OU_DUSMAN, ...OU_OLAY, ...OU_SOZ, ...OU_SESSIZ].map((x) => x[1]).concat(Object.values(OU_KART), [...KD_NO.values()], [...KG_NO.values(), ...DT_NO.values()]);
 export function sesBul(ad, oyun, soz) {
   const o = OYUN[oyun]; if (!o) return ad;
   const oz = soz && o[5] && o[5](soz, ad); if (oz) return oz;

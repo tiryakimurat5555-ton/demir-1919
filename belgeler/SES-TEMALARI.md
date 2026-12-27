@@ -40,6 +40,7 @@ Murat'ın isteği (26 Aralık): her olay ve her oyun, oynanışına ve havasına
 | Bahçe | Hafıza | fıskiye, kuşlar | kadeh |
 | Yarış pisti | Son Viraj | aracın bulunduğu ortama göre değişir: şehir, otoyol, dağ rüzgârı, ıslak orman, çöl rüzgârı | sinyal kolu |
 | Taş arena | Kaos Düellosu | meşaleler, uzak yankı | gong |
+| Kale avlusu | Demir Taht | mevsime göre değişir: bahar avlusu, yaz tarlası, sonbahar yağmuru, kış rüzgârı | kalkana iki vuruş |
 | Uzay gemisi | Olay Ufku | kabin havalandırması; iç katta çekirdeğin kalın uğultusu | telsiz bibi |
 
 ## Kaos Düellosu
@@ -49,3 +50,11 @@ Murat'ın isteği (27 Aralık): "Özellikle Kaos Düellosu oyunu için benzersiz
 - Olaylar kx…: vuruş (3 çeşit), zırh, kırılan zırh, zehir, yanma, kanama, sersemleme, susma, birim gelmesi, vurulması, düşmesi, kart çekme, tur bitirme.
 - Pahalı kart daha uzun sürer: 1,6, 1,9 ya da 2,3 saniye. Kartın sesinden 0,42 saniye sonra vuruş gelir.
 - Tarifler araclar/stable-audio/kaos.txt ve kaosolay.txt, üretim toplu.py, seçme ve yerleştirme kaossec.py. Yeni kart eklenince kaos.txt'ye de satır eklenir.
+
+## Demir Taht
+Murat'ın tasarımı (27 Aralık). Hiçbir sesi başka oyunla ortak değildir.
+- 64 kartın her birinin kendi sesi vardır: da01…da40 ortak kartlar, da41…da64 imza kartları.
+- dg00…dg11 hükümdar (seçilince ve ferman yayımlayınca), dk00…dk13 konsey olayları, dz00…dz11 hükümdarın hikâyesi, de00…de11 hikâyenin sonu, dm00…dm14 Mühürlü Kader.
+- dx…: zar, adım, sura çarpma (ahşap, taş, diken ayrı), sur dikme, sur yıkılması, kale alma, vergi, gelir, meydan savaşı, Zindan, fidye, barış, ihanet, ejderha, mevsimler, kalkan, kale hasarı, tamir, moral.
+- Gizli hendeğin yeri ve gizli görev sesten anlaşılmaz: görev sesini yalnız sahibi duyar.
+- Kartın sesinden 0,42 saniye sonra sonucu gelir. Tarifler araclar/stable-audio/demirtaht.txt, seçme ve yerleştirme kaossec.py.

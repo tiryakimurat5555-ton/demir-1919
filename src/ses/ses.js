@@ -5,16 +5,15 @@ import * as Haptics from 'expo-haptics';
 import { K } from './liste';
 import { ortamAdi, sesBul } from './tema';
 import { ayarOku } from '../arayuz/ayarlar';
+import { birak, havuzKur } from './havuz';
 
 const TITRE = { sira: 'orta', pisti: 'basari', kazandin: 'basari', kaybettin: 'uyari', ceza: 'uyari', hata: 'uyari', secildi: 'hafif', birakildi: 'hafif', saldiri: 'orta', isabet: 'orta', batti: 'uyari' };
-const oynatici = {};
 const sira = {}; // aynı ses üst üste gelince ikinci oynatıcı
 let hazir = false;
 
-const olustur = (ad, i) => {
-  // keepAudioSessionActive: kısa ses bitince iPhone ses kanalını kapatıp konuşmayı kısmasın
-  try { return (oynatici[ad + i] = createAudioPlayer(K[ad], Platform.OS === 'ios' ? { keepAudioSessionActive: true } : undefined)); } catch (e) { return null; }
-};
+// keepAudioSessionActive: kısa ses bitince iPhone ses kanalını kapatıp konuşmayı kısmasın
+const yeniOynatici = (ad) => createAudioPlayer(K[ad], Platform.OS === 'ios' ? { keepAudioSessionActive: true } : undefined);
+const havuz = havuzKur({ yarat: (a) => yeniOynatici(a.split('|')[0]), sinir: Platform.OS === 'android' ? 12 : 24 });
 export const SES_KIPI = { playsInSilentMode: true, interruptionMode: 'mixWithOthers', shouldPlayInBackground: false, allowsRecording: false };
 export async function sesHazirla() {
   if (hazir) return;
@@ -23,8 +22,7 @@ export async function sesHazirla() {
   if (Platform.OS === 'ios') {
     try { await setIsAudioActiveAsync(true); } catch (e) {}
     // Sürekli çalan sessiz döngü: iPhone'da art arda seslerin ve konuşmanın kısık başlamasını önler
-    const p = olustur('sessiz', 0);
-    try { p.loop = true; p.play(); } catch (e) {}
+    try { const p = yeniOynatici('sessiz'); p.loop = true; p.play(); } catch (e) {}
   }
 }
 function basaSar(p) {
@@ -53,7 +51,7 @@ export function cal(ad, oran = 1, oyun, soz) {
   if (!K[ad] || !a.ses) return;
   ad = secCesit(ad);
   const i = (sira[ad] = ((sira[ad] || 0) + 1) % 2);
-  const p = oynatici[ad + i] || olustur(ad, i);
+  const p = havuz.al(`${ad}|${i}`);
   if (!p) return;
   try { p.volume = Math.min(1, a.ses * oran); } catch (e) {}
   basaSar(p);
@@ -65,7 +63,7 @@ function yurut(p, hedef, bitince) {
   clearInterval(ortamZaman); let v = p.volume || 0; const adim = (hedef - v) / 12; let n = 0;
   ortamZaman = setInterval(() => { try { v += adim; p.volume = Math.max(0, Math.min(1, v)); } catch (e) {} if (++n >= 12) { clearInterval(ortamZaman); if (bitince) bitince(); } }, 60);
 }
-const sil = (p) => { try { p.pause(); p.remove(); } catch (e) {} };
+const sil = birak;
 export function ortam(oyun) {
   const ad = oyun ? ortamAdi(oyun) : null, v = ayarOku().ortam || 0, yeni = ad && K[ad] && v ? ad : null;
   if (yeni === ortamAd) { if (ortamP && v !== ortamSes) { ortamSes = v; yurut(ortamP, v); } return; }
@@ -73,6 +71,6 @@ export function ortam(oyun) {
   const eski = ortamP; ortamP = null; ortamAd = yeni; ortamSes = v; clearInterval(ortamZaman);
   if (eski) { if (yeni) sil(eski); else { giden = eski; yurut(eski, 0, () => { sil(eski); giden = null; }); } }
   if (!yeni) return;
-  try { const p = createAudioPlayer(K[yeni], Platform.OS === 'ios' ? { keepAudioSessionActive: true } : undefined); p.loop = true; p.volume = 0; p.play(); ortamP = p; yurut(p, v); } catch (e) { ortamP = null; }
+  try { const p = yeniOynatici(yeni); p.loop = true; p.volume = 0; p.play(); ortamP = p; yurut(p, v); } catch (e) { ortamP = null; }
 }
 AppState.addEventListener('change', (s) => { if (!ortamP) return; try { if (s === 'active') ortamP.play(); else if (s === 'background') ortamP.pause(); } catch (e) {} });

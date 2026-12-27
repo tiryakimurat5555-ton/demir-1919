@@ -5605,3 +5605,895 @@ toplam {0}	total {0}
 Gizli görev	Mission secrète
 Tapuların	Tes titres
 Duraklar	Étapes
+Krallığın	Ton royaume
+altın	or
+okçu	archers
+süvari	cavaliers
+kuşatma makinesi	engins de siège
+{0} yitirdi	a perdu {0}
+{0}, {1} yitirdi	{0}, a perdu {1}
+borcuna karşılık {0} yitirdi	a perdu {0} pour sa dette
+{0} asker	{0} soldats
+kalesiz, arazisiz ve altınsız kaldı	n'a plus ni château, ni terre, ni or
+krallığını yitirdi, elendi	a perdu le royaume et est éliminé
+Krallığın yıkıldı, elendin	Ton royaume est tombé, tu es éliminé
+{0} hasar aldı, {1} canı kaldı	a subi {0} dégâts, il reste {1} vies
+{0} hasar aldın, {1} canın kaldı	Tu as subi {0} dégâts, il te reste {1} vies
+yanan {0}	{0} en feu
+{0}. kareye {1} dikti	a construit sur la case {0} : {1}
+{0}. karedeki {1} {2} hasar aldı, {3} canı kaldı.	Case {0}, {1} : {2} dégâts, il reste {3} vies.
+{0}. karedeki {1} yıkıldı.	Case {0} : destruction, {1}.
+barışı bozdu, 30 altın verdi	a rompu la paix et a payé 30 or
+barışı bozdu, antlaşma bozucu oldu, {0} moral ve 60 altın yitirdi	a rompu la paix, est parjure, a perdu {0} de moral et 60 or
+kervanını korudu, yağmalanmadı	a protégé la caravane et n'a pas été pillé
+{0} oyuncusunda alacak bir şey bulamadı	n'a rien trouvé à prendre à {0:d}
+{0} altın	{0} or
+Zindan'a düştü	est tombé au Cachot
+sabotajı önceden öğrendi ve engelledi	a appris le sabotage et l'a empêché
+{0}. kareye gizli hendek kurdun	Tu as creusé une fosse cachée sur la case {0}
+{0} oyuncusunun {1} kartını kopyaladı	a copié {1} cartes de {0:d}
+{0}: kartı yok.	{0} : aucune carte.
+{0} ile {1} {2} karesinde karşılaştı, güçler eşit.	{0} et {1} se sont croisés : {2}. Forces égales.
+Meydan savaşı: {0} {1}, {2} {3} güçle. {4} kazandı.	Bataille : {0} avec {1}, {2} avec {3} de force. {4} a gagné.
+Meydan savaşı: sen {0}, {1} {2} güçle. Kazandın.	Bataille : toi avec {0}, {1} avec {2} de force. Tu as gagné.
+Meydan savaşı: {0} {1}, sen {2} güçle. Yenildin.	Bataille : {0} avec {1}, toi avec {2} de force. Tu as perdu.
+{0} altın ganimet aldı	a pris {0} or de butin
+{0} karesini {1} güçle kuşatıp aldı	a assiégé et pris {0} avec {1} de force
+{0} karesini {1} güçle kuşattı, alamadı, garnizonda {2} can kaldı	a assiégé {0} avec {1} de force sans succès, la garnison garde {2} vies
+Başkent'ten geçti	est passé par la Capitale
+{0} oyuncusunun gizli hendeğine düştü	est tombé dans [0:la fosse cachée de {0:d}|ta fosse cachée]
+{0} karesinde {1} oyuncusunun okçularına yakalandı	est tombé sous [1:les flèches de {1:d}|tes flèches] : {0}
+{0}. karede {1} oyuncusunun suruna çarptı: {2}. {3}. karede kaldı	a heurté sur la case {0} le mur de {1:d} : {2}. Arrêt sur la case {3}
+{0}. karede {1} oyuncusunun suruna çarptın: {2}. {3}. karedesin	Tu as heurté sur la case {0} le mur de {1} : {2}. Tu es sur la case {3}
+yıkılan surdan {0}. kareye girdi	est passé par la brèche sur la case {0}
+{0}. karedeki surun {1} geçti	a franchi le mur de la case {0} : {1}
+altından	par-dessous
+üstünden	par-dessus
+{0}. kareye geldi: {1}	est arrivé sur la case {0} : {1}
+{0}. kare, {1}	Case {0}, {1}
+{0}. kareye gitti: {1}	est allé sur la case {0} : {1}
+bataklığa saplandı, sonraki zarı 2 eksik	s'est enlisé dans le marais, prochain lancer 2 de moins ¦ t'es enlisé dans le marais, prochain lancer 2 de moins
+Bataklığa saplandın, sonraki zarın 2 eksik	Tu t'es enlisé dans le marais, ton prochain lancer vaut 2 de moins
+Gizli görevin: {0}. {1}.	Ta quête secrète : {0}. {1}.
+gizli görevini tamamladı: {0}	a accompli la quête secrète : {0}
+Şu anda sur dikecek yerin yok.	Il n'y a pas de place pour un mur en ce moment.
+{0} ile {1} arasında {2} turluk barış.	Paix entre {0} et {1} pour {2} tours.
+{0} konseyi topladı: {1}.	{0} a réuni le conseil : {1}.
+Konsey: {0}.	Conseil : {0}.
+seçti: {0}	a choisi : {0}
+Seçtin: {0}	Tu as choisi : {0}
+asker firar etti	des soldats ont déserté
+söylenti doğruymuş	la rumeur était vraie
+turnuvada {0} attı	a fait {0} au tournoi
+{0} için {1}: {2}.	{1} pour {0} : {2}.
+{0} hikâyesini bitirdi: {1}	a terminé l'histoire {0} : {1}
+{0} tamam: {1}, {2}	{0}, terminé : {1}, {2}
+şansı yaver gitti	a eu de la chance
+şansı tutmadı	n'a pas eu de chance
+{0} Mühürlü Kader açtı: {1}, {2}.	{0} a ouvert un Destin scellé : {1}, {2}.
+Mühürlü Kader: {0}, {1}.	Destin scellé : {0}, {1}.
+{0} kalesinin {1} altın gelirini aldı	a pris les revenus de {0} : {1} or
+gelir topladı: {0}	a touché ses revenus : {0}
+Gelirin {0}. {1} altının var	Tes revenus : {0}. Tu as {1} or
+moral düşük, 1 piyadesi firar etti	a le moral bas, 1 fantassin a déserté
+Moralin düşük, 1 piyaden firar etti	Ton moral est bas, 1 fantassin a déserté
+Zindan'da	est au Cachot
+Zindan'dasın. Çıkmak {0} altın	Tu es au Cachot. Sortir coûte {0} or
+karantinada, bu tur gitmiyor	est en quarantaine et ne bouge pas ce tour-ci
+Karantinadasın, bu tur yerinde kalıyorsun	Tu es en quarantaine, tu ne bouges pas ce tour-ci
+{0} kaleyi bir tur korudu	a tenu {0} châteaux pendant un tour entier
+{0} kaleyi elinde tutuyor, bir tur korursa kazanır	a {0} châteaux et gagne en les gardant un tour
+{0} kale elinde, bir tur korursan kazanırsın	Tu as {0} châteaux, garde-les un tour et tu gagnes
+Takımlar arasındaki barış bitti.	La paix entre les équipes est finie.
+{0} ile {1} arasındaki barış bitti.	La paix entre {0} et {1} est finie.
+{0} geldi: {1}.	{0} est là : {1}.
+Ejderha uçup gitti.	Le dragon s'est envolé.
+Kızgın ejderha indi: {0}.	Un dragon furieux s'est posé : {0}.
+{0}. karede Mühürlü Kader belirdi.	Un Destin scellé est apparu sur la case {0}.
+{0}. karedeki surunu Dikenli Sur yaptı	a transformé le mur de la case {0} en Mur à pointes
+{0}. karedeki surun Dikenli Sur oldu	Ton mur de la case {0} est maintenant un Mur à pointes
+{0}. karedeki surunu yanan sura çevirdi	a enflammé le mur de la case {0}
+{0}. karedeki surun yanan sur oldu	Ton mur de la case {0} est maintenant en feu
+{0} karesindeki binasını yükseltti: {1}	a amélioré le bâtiment : {0}, {1}
+{0}: {1} oldu	{0} : maintenant {1}
+Gizli hendek {0}. karede.	Ta fosse cachée est sur la case {0}.
+{0}. karedeki surunu onardı, {1} can	a réparé le mur de la case {0}, {1} vies
+{0}. karedeki surun {1} can oldu	Ton mur de la case {0} a maintenant {1} vies
+{0} kartın yandı	Ta carte a brûlé : {0}
+elini rakibine gösterdi	a montré sa main à un adversaire
+Rakibin elini gördü, {0} iki kat pahalandı	Un adversaire a vu ta main, {0} coûte maintenant le double
+{0} bir tur kalkan vermeyecek.	{0} ne donne pas de bouclier pendant un tour.
+daha çok fidye ödeyecek	va payer une rançon plus élevée ¦ vas payer une rançon plus élevée
+Fidyen {0} altın oldu	Ta rançon est maintenant de {0} or
+Zindan'dan çıktı	est sorti du Cachot
+önündeki {0} tuzağı temizledi	a retiré {0} pièges devant
+önünde tuzak bulmadı	n'a trouvé aucun piège devant
+{0} karesindeki bina bir seviye düştü.	Le bâtiment a perdu un niveau : {0}.
+{0} garnizonu {1} hasar aldı, {2} canı kaldı.	Garnison, {0} : {1} dégâts, il reste {2} vies.
+{0} garnizonu dağıldı, kale sahipsiz kaldı.	La garnison s'est dispersée : {0}. Le château n'a plus de maître.
+ferman yayımladı: {0}	a proclamé un édit : {0}
+Fermanın: {0}	Ton édit : {0}
+deney geri tepti	l'expérience a mal tourné
+{0} karesini {1} altına aldı	a acheté {0} pour {1} or
+{0} senin oldu. {1} altının kaldı	{0} est à toi. Il te reste {1} or
+{0} oyuncusuna {1} altın geçiş vergisi ödedi	a payé {1} or de péage à {0:d}
+{0} karesini {1} oyuncusundan {2} altına devraldı	a repris {0} à {1:d} pour {2} or
+{0} oyuncusuna 50 altın bıraktı	a laissé 50 or pour {0:d}
+20 taşı 35 altına çevirdi	a échangé 20 pierre contre 35 or
+40 altına 20 taş aldı	a acheté 20 pierre pour 40 or
+bir kartını yeniledi	a échangé une carte
+gizli görevini değiştirdi	a changé de quête secrète
+ejderhayı saldı	a lâché le dragon
+simyacıya iş verdi	a engagé l'alchimiste
+{0} oyuncusunun barış teklifini geri çevirdi	a refusé [0:la paix de {0:d}|ta paix]
+{0} kalesini {1}. seviyeye yükseltti	a amélioré {0} au niveau {1}
+{0} karesine sıçradı	a sauté vers : {0}
+hükümdarını seçti: {0}	a choisi son souverain : {0}
+Demir Taht	Trône de Fer
+Krallık yolunda ilerle, kaleleri al, rakiplerinin önüne sur dik. Rakip kaleyi yıkan ya da dört kaleyi tutan kazanır.	Parcours la route royale, prends des châteaux et dresse des murs devant tes adversaires. Gagne en détruisant le château adverse ou en tenant les quatre châteaux.
+Krallık yolu 40 karedir. Herkes Başkent'ten başlar ve bir hükümdar seçer. Ana kalenin canı biterse elenirsin. Dört sahipsiz kaleyi bir tur boyunca elinde tutan da kazanır.	La route royale a 40 cases. Tous partent de la Capitale et choisissent un souverain. Si ton château principal n'a plus de vies, tu es éliminé. Tenir les quatre châteaux libres pendant un tour fait aussi gagner.
+Sıran gelince kalelerin ve arazilerin gelir verir. Zardan önce ve sonra kart oynar, barış önerirsin. Turda bir sur diker, bir bina kurar ya da yükseltirsin. 60 altına bir kart alabilirsin, aynı turda ikincisi 120, üçüncüsü 180 altındır. Zar atınca bastığın kare işler. İşin bitince turu bitirirsin.	À ton tour, tes châteaux et tes terres rapportent. Avant et après le lancer, tu peux jouer des cartes et proposer la paix. À chaque tour, tu peux dresser un mur et construire ou améliorer un bâtiment. Une carte coûte 60 or, la deuxième du même tour 120, la troisième 180. Après le lancer, la case où tu arrives agit. Quand tu as fini, termine ton tour.
+Suru bir rakibinin 2 ile 6 kare önüne dikersin. Çarpan rakip bir önceki karede durur, kalan adımları yanar. En çok üç surun olur, yan yana iki kareye sur dikilmez. Kendi surundan ve arkadaşının surundan geçersin.	Tu dresses un mur de 2 à 6 cases devant un adversaire. Celui qui le heurte s'arrête sur la case d'avant et perd ses pas restants. Tu as trois murs au plus, jamais sur deux cases voisines. Tu passes tes murs et ceux de ton équipe.
+{0}: {1} altın, {2} taş, {3} can. Çarpan {4} piyade yitirir, kalesi {5} hasar alır.	{0} : {1} or, {2} pierre, {3} vies. Celui qui le heurte perd {4} fantassins et son château subit {5} dégâts.
+{0}: {1} altın, {2} taş, {3} can. Çarpan {4} piyade yitirir.	{0} : {1} or, {2} pierre, {3} vies. Celui qui le heurte perd {4} fantassin.
+{0}: {1} altın, {2} taş, {3} can.	{0} : {1} or, {2} pierre, {3} vies.
+Her çarpma sura 5 hasar verir. İki kuşatma makinen varsa önündeki sura turda bir kez saldırabilirsin. İki kuşatma makinesi ve dört piyadesi olan çarparken 4 hasar daha verir.	Chaque choc inflige 5 dégâts au mur. Avec deux engins de siège, tu peux attaquer le mur devant toi une fois par tour. Avec deux engins de siège et quatre fantassins, le choc inflige 4 de plus.
+Sahipsiz kaleyi altınla ya da orduyla alırsın. Rakibin karesine basınca geçiş vergisi öder, kuşatır ya da değerinin iki katına devralırsın. 3. seviye yapı satın alınamaz.	Un château libre se prend avec de l'or ou avec l'armée. Sur la case d'un adversaire, tu paies le péage, tu l'assièges ou tu la reprends au double de sa valeur. Un bâtiment de niveau 3 ne s'achète pas.
+Kuşatma gücün: her piyade 1, her kuşatma makinesi 3. Garnizonun canını bitirirsen yapı senin olur. Kuşatma iki askerine mal olur.	Ta force de siège : 1 par fantassin, 3 par engin de siège. Si tu viens à bout de la garnison, le lieu est à toi. Un siège coûte deux soldats.
+Kale 2. seviyeye 90 altın, 20 taşa, 3. seviyeye 130 altın, 30 taşa çıkar. Garnizonu 10, 16 ve 24 candır.	Un château passe au niveau 2 pour 90 or et 20 pierre, au niveau 3 pour 130 or et 30 pierre. Sa garnison a 10, 16 et 24 vies.
+Rakiple aynı karede durursan meydan savaşı olur: piyade ve okçu 1, süvari 2 güç. Kaybeden iki asker ve 30 altın yitirir.	S'arrêter sur la même case qu'un adversaire lance une bataille : fantassins et archers valent 1, cavaliers 2. Le perdant perd deux soldats et 30 or.
+Asker önce piyadeden, sonra süvari, okçu ve kuşatma makinesinden eksilir. İki süvarin varsa zarına 1 ekleyebilirsin. Beş piyade ve üç okçu kalene gelen hasarı 1 azaltır.	Les pertes touchent d'abord les fantassins, puis les cavaliers, les archers et les engins de siège. Avec deux cavaliers, tu peux ajouter 1 à ton lancer. Cinq fantassins et trois archers réduisent de 1 les dégâts à ton château.
+Moralin 80 ve üstündeyse saldırıların 2 fazla vurur. 30'un altındaysa her tur bir piyade firar eder.	À partir de 80 de moral, tes attaques infligent 2 de plus. En dessous de 30, un fantassin déserte à chaque tour.
+Barış iki ya da üç tur sürer: saldırı ve meydan savaşı olmaz, iki taraf tur başı 30 altın alır. Bozan 25 moral ve 60 altın yitirir, üç tur antlaşma bozucu sayılır.	La paix dure deux ou trois tours : ni attaque ni bataille, et chaque camp touche 30 or par tour. Celui qui la rompt perd 25 de moral et 60 or et reste parjure trois tours.
+30 tur dolarsa krallık puanı en yüksek olan kazanır: can, asker, her 20 altın 1, her yapı 5, her kale 15 fazla.	Après 30 tours, le meilleur score de royaume gagne : vies, soldats, 1 pour 20 or, 5 par bâtiment, 15 de plus par château.
+Altının yetmezse borcun her 15 altını için bir asker, askerin de yoksa 1 can gider.	Si l'or te manque, chaque tranche de 15 or de dette coûte un soldat, ou 1 vie si tu n'en as plus.
+Zindan'a düşen bir tur bekler ya da fidye öder. Mühürlü Kader üç turda bir haritaya düşer, açılana dek içini kimse bilmez. Altı turda bir kızgın ejderha bir bölgeye iner; dört okçuyla ya da 60 altınla kovan 100 altın ve 15 moral alır.	Au Cachot, tu attends un tour ou tu paies une rançon. Tous les trois tours, un Destin scellé tombe sur la carte et personne n'en connaît le contenu avant de l'ouvrir. Tous les six tours, un dragon furieux se pose dans une région ; celui qui le chasse avec quatre archers ou 60 or reçoit 100 or et 15 de moral.
+Herkesin bir gizli görevi vardır. Konsey, kart ve efsane karelerinde hükümdarının üç aşamalı hikâyesi çıkabilir.	Chacun a une quête secrète. Sur les cases conseil, carte et légende, l'histoire en trois parties de ton souverain peut apparaître.
+Hükümdar: {0}	Souverain : {0}
+{0} can, {1} altın, {2} taş. {3}. {4}. {5}, üç turda bir: {6}.	{0} vies, {1} or, {2} pierre. {3}. {4}. {5}, tous les trois tours : {6}.
+Bina: {0}	Bâtiment : {0}
+{0}, {1} altın: {2}	{0}, {1} or : {2}
+Mevsimler	Saisons
+Dört turda bir değişir. {0}.	Elles changent tous les quatre tours. {0}.
+Dört kişiyle. Birer atlayarak oturanlar takımdır. Arkadaşının surundan ve karesinden bedava geçersin, ona altın ya da asker bırakabilirsin. Burçlar iki kaleye de kalkan verir.	À quatre. Les joueurs assis face à face font équipe. Tu passes gratuitement les murs et les cases de ton équipe et tu peux lui laisser de l'or ou des soldats. Les tours donnent du bouclier aux deux châteaux.
+Kazanma	Victoire
+Kale yıkımı	Détruire le château
+Üç kale tutmak da kazandırır	Tenir trois châteaux gagne aussi
+Kale canı	Vies du château
+30, hızlı	30, rapide
+Tek zar	Un dé
+Çift zar	Deux dés
+Barış	Paix
+{0} altına bir kart aldı	a acheté une carte pour {0} or
+önündeki sura saldırdı	a attaqué le mur devant
+ejderhayı kovdu	a chassé le dragon
+{0} oyuncusuna {1} turluk barış önerdi	a proposé à {0:d} une paix de {1} tours
+{0} altın fidye ödedi, Zindan'dan çıktı	a payé {0} or de rançon et est sorti du Cachot
+Yükselt	Améliorer
+Yükseltme	Ne pas améliorer
+30 altına iki karttan seç	Choisir entre deux cartes pour 30 or
+Bedava bir kart çek	Piocher une carte gratuite
+Geri çevir	Refuser
+ordusu yok	pas d'armée
+antlaşma bozucu, {0} tur	parjure, {0} tours
+sonraki zarı 2 eksik	prochain lancer 2 de moins
+sonraki zarı yarım	prochain lancer divisé par deux
+kelepçeli, zarı en çok 2	enchaîné, prochain lancer 2 au plus
+sonraki tur altın geliri yok	pas de revenu en or au prochain tour
+yağmaya karşı korunuyor	protégé du pillage
+yarı hasar alıyor	subit la moitié des dégâts
+barış, {0} tur	paix, {0} tours
+{0}, {1}, {2} can	{0}, {1}, {2} vies
+sahipsiz, {0} altın	libre, {0} or
+vergisi {0}	péage {0}
+Mühürlü Kader	Destin scellé
+ejderha bölgesi	région du dragon
+gizli hendeğin	ta fosse cachée
+{0} oyuncusunun {1} kare önü	{1} cases devant {0:d}
+barış bozulur	rompt la paix
+25 taşı 60 altına çevir	Changer 25 pierre en 60 or
+40 altını 5 kalkana çevir	Changer 40 or en 5 de bouclier
+{0}. karedeki {1}, barış bozulur	Case {0}, {1}, rompt la paix
+{0}. karedeki {1}	Case {0}, {1}
+ordu {0}	armée {0}
+moral {0}	moral {0}
+{0}, sende {1}	{0}, tu as {1}
+Hükümdarını seç	Choisis ton souverain
+{0} hükümdarını seçiyor	{0} choisit un souverain
+{0} attın. Nereye gideceğini seç	Tu as fait {0}. Choisis où aller
+{0} sahipsiz. {1}. Garnizonu {2}, kuşatma gücün {3}	{0} est libre. {1}. Garnison {2}, ta force de siège {3}
+{0} sahipsiz. {1}	{0} est libre. {1}
+{0}, {1}. Geçiş vergisi {2}. Garnizonu {3}, kuşatma gücün {4}	{0}, {1}. Péage {2}. Garnison {3}, ta force de siège {4}
+{0}, {1}. Garnizonu {2}, kuşatma gücün {3}	{0}, {1}. Garnison {2}, ta force de siège {3}
+{0} senin. {1} altın, {2} taşa {3}. seviyeye yükseltilsin mi, sende {4} altın, {5} taş	{0} est à toi. Passer au niveau {3} pour {1} or et {2} pierre ? Tu as {4} or, {5} pierre
+{0} senin. Bina kurulsun mu, sende {1} altın	{0} est à toi. Construire quelque chose ? Tu as {1} or
+{0}, {1}. Destek bırakabilirsin	{0}, {1}. Tu peux laisser du soutien
+Konsey: {0}	Conseil : {0}
+Kime karşı olduğunu seç	Choisis la cible
+Bedava {0}. Dikeceğin kareyi seç	{0} gratuit. Choisis la case
+{0}. {1} altının, {2} askerin var	{0}. Tu as {1} or et {2} soldats
+Kervansaray. {0} altının, {1} taşın var	Caravansérail. Tu as {0} or et {1} pierre
+Ejderha Geçidi. Bir suru ya da kaleyi yaktırabilirsin, {0} altının var	Col du dragon. Tu peux faire brûler un mur ou un château, tu as {0} or
+Simyacı Kulesi. Sana bedava	Tour de l'alchimiste. Gratuit pour toi
+Simyacı Kulesi. Her iş {0}	Tour de l'alchimiste. Chaque travail {0}
+40 altın	40 or
+Şifahane. {0}	Hospice. {0}
+25 altın	25 or
+Tüccar Loncası. {0} altının var	Guilde des marchands. Tu as {0} or
+İki karttan birini seç	Choisis une des deux cartes
+Kuşatma Kapısı. Sana bedava. Sıçrayacağın kaleyi seç	Porte de siège. Gratuit pour toi. Choisis le château où sauter
+Kuşatma Kapısı. {0}. Sıçrayacağın kaleyi seç	Porte de siège. {0}. Choisis le château où sauter
+50 altın	50 or
+{0} {1} turluk barış öneriyor. {2}	{0} propose une paix de {1} tours. {2}
+Önündeki sura saldır	Attaquer le mur devant
+Ejderhayı okçularla kov	Chasser le dragon avec les archers
+Ejderhayı 60 altınla kov	Chasser le dragon pour 60 or
+{0} altın fidye öde	Payer {0} or de rançon
+Bu kaleyi yükselt	Améliorer ce château
+Bu tur bekle	Attendre ce tour
+{0}. Ödülü: {1}	{0}. Récompense : {1}
+Gideceğin kareler	Cases possibles
+yolda sur var: {0}. kare, {1}	mur sur le chemin : case {0}, {1}
+Kuşat	Assiéger
+Vergiyi öde	Payer le péage
+Kuşat, barış bozulur	Assiéger, rompt la paix
+{0} altına devral	Reprendre pour {0} or
+Binalar	Bâtiments
+{0}, {1} altın	{0}, {1} or
+50 altın bırak	Laisser 50 or
+2 piyade bırak	Laisser 2 fantassins
+Kareler	Cases
+{0} {1}, {2} altın, {3} taş	{0} {1}, {2} or, {3} pierre
+{0} {1}, {2} altın	{0} {1}, {2} or
+sonraki zarın 1 fazla	ton prochain lancer vaut 1 de plus
+20 taş ver, 35 altın al	Donner 20 pierre, recevoir 35 or
+40 altın ver, 20 taş al	Donner 40 or, recevoir 20 pierre
+Kart yenile, 20 altın	Échanger une carte, 20 or
+Değiştireceğin kart	Carte à échanger
+Gizli görevini değiştir, 30 altın	Changer ta quête secrète, 30 or
+Satılanlar	En vente
+Hedefler	Cibles
+{0} altın, 4 hasar	{0} or, 4 dégâts
+{0} piyade, 4 hasar	{0} fantassins, 4 dégâts
+İşler	Travaux
+Özel bir kart	Une carte spéciale
+{0}. karedeki surunu yanan sur yap	Enflammer ton mur de la case {0}
+4 can tamir, {0} altın	Réparer 4 vies, {0} or
+Kaleler	Châteaux
+Bitir	Terminer
+Dikme	Ne pas dresser
+Hükümdarlar	Souverains
+{0} can, {1} altın, {2} taş. {3}. {4}. {5}: {6}	{0} vies, {1} or, {2} pierre. {3}. {4}. {5} : {6}
+Krallık	Royaume
+{0}, {1} altın, {2} tane	{0}, {1} or, {2} exemplaires
+Ferman	Édit
+{0} dik	Dresser : {0}
+{0} altın, {1} taş, {2} can	{0} or, {1} pierre, {2} vies
+Bir surunu yanan sur yap	Enflammer un de tes murs
+Yanan sur	Mur en feu
+Bir kaleye sıçra	Sauter vers un château
+Kuşatma Kapısı	Porte de siège
+Kart al	Acheter une carte
+Barış öner	Proposer la paix
+iki taraf tur başı 30 altın alır	chaque camp touche 30 or par tour
+{0}, {1} tur	{0}, {1} tours
+Gizli görevin, {0}	Ta quête secrète, {0}
+{0}. Şu an {1}, gereken {2}. Ödülü: {3}	{0}. Actuellement {1}, il faut {2}. Récompense : {3}
+Ordun, {0} asker	Ton armée, {0} soldats
+garnizonu {0}	garnison {0}
+{0}, {1} altın, {2}	{0}, {1} or, {2}
+{0}. karedeki surun	Ton mur de la case {0}
+{0}, {1} can, okçulu	{0}, {1} vies, avec archers
+{0}, {1} can	{0}, {1} vies
+{0}. karede gizli hendeğin	Ta fosse cachée sur la case {0}
+Krallıklar	Royaumes
+{0} kale	{0} châteaux
+{0} sur	{0} murs
+Bütün harita	Toute la carte
+Kendi krallığım	Mon royaume
+{0}. {1}. {2}. Moral {3}. Yapıların: {4}. Surların: {5}.	{0}. {1}. {2}. Moral {3}. Tes lieux : {4}. Tes murs : {5}.
+{0}. {1}. {2}. Moral {3}. Yapıların: {4}. Surun yok.	{0}. {1}. {2}. Moral {3}. Tes lieux : {4}. Tu n'as pas de mur.
+{0}. {1}. {2}. Moral {3}. Yapın yok. Surların: {4}.	{0}. {1}. {2}. Moral {3}. Tu n'as aucun lieu. Tes murs : {4}.
+{0}. {1}. {2}. Moral {3}. Yapın yok. Surun yok.	{0}. {1}. {2}. Moral {3}. Tu n'as aucun lieu. Tu n'as pas de mur.
+{0}. kare	case {0}
+Rakipler	Adversaires
+{0}: {1}, {2}, {3}, ordu {4}, kaleleri {5}	{0} : {1}, {2}, {3}, armée {4}, châteaux {5}
+{0}: {1}, {2}, {3}, ordu {4}, kaleleri yok	{0} : {1}, {2}, {3}, armée {4}, aucun château
+{0} can, {1}. kare, {2} altın	{0} vies, case {1}, {2} or
+Başkent Meydanı	Place de la Capitale
+geçene 100 altın, 20 taş, 2 piyade	au passage, 100 or, 20 pierre, 2 fantassins
+Taş Ocağı	Carrière
+tur başı 15 taş	15 pierre par tour
+Kuzey Konseyi	Conseil du Nord
+Demir Madeni	Mine de fer
+tur başı 25 altın, 10 taş	25 or, 10 pierre par tour
+Dağ Geçidi	Col de montagne
+burada sur yüzde 20 ucuz	les murs coûtent ici 20 pour cent de moins
+Kuzey Hisarı	Fort du Nord
+tur başı 35 altın, 1 piyade	35 or, 1 fantassin par tour
+Eski Cephanelik	Vieil arsenal
+kuşatma makinesi satar	vend des engins de siège
+Hazine Sandığı	Coffre au trésor
+bir kart ya da Mühürlü Kader	une carte ou un Destin scellé
+Kuzey Burcu	Tour du Nord
+tur başı 3 kalkan	3 de bouclier par tour
+Ejderha Geçidi	Col du dragon
+ejderha bir suru ya da kaleyi yakar	le dragon brûle un mur ou un château
+Zindan	Cachot
+duran bir tur bekler ya da fidye öder	qui s'arrête ici attend un tour ou paie une rançon
+Balıkçı Köyü	Village de pêcheurs
+tur başı 20 altın	20 or par tour
+Doğu Kışlası	Caserne de l'Est
+piyade ve okçu satar	vend des fantassins et des archers
+Tersane	Chantier naval
+tur başı 30 altın	30 or par tour
+Gümrük İskelesi	Quai des douanes
+Liman Kalesi	Château du port
+tur başı 40 altın, 1 piyade	40 or, 1 fantassin par tour
+Tüccar Loncası	Guilde des marchands
+bir kart, 30 altına iki karttan biri	une carte, ou pour 30 or une carte sur deux
+Fener Kulesi	Phare
+okçu kulesi burada 1 fazla vurur	une tour d'archers inflige ici 1 de plus
+Liman Burcu	Tour du port
+Simyacı Kulesi	Tour de l'alchimiste
+tamir, yanan sur ya da özel kart	réparation, mur en feu ou carte spéciale
+Kervansaray	Caravansérail
+asker, takas, kart ve görev pazarı	marché de soldats, troc, cartes et quêtes
+Buğday Tarlası	Champ de blé
+tur başı 15 altın, 3 moral	15 or, 3 de moral par tour
+Güney Konseyi	Conseil du Sud
+Şifahane	Hospice
+25 altına 15 moral ya da 4 can	15 de moral ou 4 vies pour 25 or
+At Çiftliği	Haras
+süvari satar	vend des cavaliers
+Demir Burç Kalesi	Château de la Tour de fer
+tur başı 40 altın, 1 okçu	40 or, 1 archer par tour
+Gezgin Kervan	Caravane errante
+Çiftlik Pazarı	Marché fermier
+tur başı 25 altın	25 or par tour
+Ova Burcu	Tour de la plaine
+Ova Konseyi	Conseil de la plaine
+50 altına boş ya da kendi kalene sıçratır	pour 50 or, saut vers un château libre ou à toi
+Kereste Kampı	Camp de bûcherons
+tur başı 20 taş	20 pierre par tour
+Okçu Kampı	Camp d'archers
+okçu satar	vend des archers
+Batı Konseyi	Conseil de l'Ouest
+Lanetli Bataklık	Marais maudit
+sonraki zar 2 eksik; buradaki sur 3 can fazla	prochain lancer 2 de moins ; un mur ici a 3 vies de plus
+Altın Şato	Château doré
+tur başı 45 altın, 1 piyade	45 or, 1 fantassin par tour
+Kaçakçı İni	Repaire de contrebandiers
+bir kuşatma kartı	une carte de siège
+Orman Konseyi	Conseil de la forêt
+Orman Burcu	Tour de la forêt
+Kraliyet Gümrüğü	Douane royale
+basan rakip 35 altın öder	un adversaire qui s'y arrête paie 35 or
+Kuzey Dağları	Montagnes du Nord
+Doğu Limanı	Port de l'Est
+Güney Ovası	Plaine du Sud
+Batı Ormanı	Forêt de l'Ouest
+Bahar	Printemps
+piyade ve okçu yüzde 20 ucuz, binalar 10 altın fazla verir	fantassins et archers 20 pour cent moins chers, les bâtiments rapportent 10 or de plus
+Yaz	Été
+kaleler ve ticaret binaları 15 altın fazla verir	châteaux et commerces rapportent 15 or de plus
+Sonbahar	Automne
+okçu kuleleri 1 az vurur, kuşatma gücü 2 artar	les tours d'archers infligent 1 de moins, la force de siège gagne 2
+Kış	Hiver
+zarlar 1 eksik, tamir pahalı, surlar 2 can sert	lancers 1 de moins, réparations chères, murs 2 vies de plus
+Ahşap Çit	Palissade en bois
+Taş Sur	Mur de pierre
+Dikenli Sur	Mur à pointes
+Ticaret	Commerce
+Atölye	Atelier
+tur başı 15 altın, basan rakip 25 altın öder	15 or par tour, un adversaire qui s'y arrête paie 25 or
+Lonca Evi	Maison de guilde
+tur başı 30 altın, basan rakip 45 altın öder	30 or par tour, un adversaire qui s'y arrête paie 45 or
+Darphane	Hôtel des monnaies
+tur başı 55 altın, basan rakip 70 altın öder	55 or par tour, un adversaire qui s'y arrête paie 70 or
+Kışla	Caserne
+Nöbetçi Kulübesi	Poste de garde
+Garnizon	Garnison
+tur başı 1 piyade	1 fantassin par tour
+Şövalye Akademisi	Académie des chevaliers
+tur başı 1 piyade, iki turda bir 1 okçu	1 fantassin par tour, 1 archer tous les deux tours
+Okçu Kulesi	Tour d'archers
+Gözcü Kulesi	Tour de guet
+Taş Kule	Tour de pierre
+basan ya da geçen rakibe 3 hasar, 2 asker	3 dégâts et 2 soldats pour l'adversaire qui s'arrête ou passe
+Ateşli Burç	Tour ardente
+basan ya da geçen rakibe 4 hasar, 2 asker	4 dégâts et 2 soldats pour l'adversaire qui s'arrête ou passe
+Kuşatma Atölyesi	Atelier de siège
+Mancınık Mevzisi	Poste de catapulte
+buraya sen basınca rakibe 3 hasar	quand tu t'y arrêtes, 3 dégâts à un adversaire
+Çifte Mancınık	Double catapulte
+buraya sen basınca rakibe 5 hasar	quand tu t'y arrêtes, 5 dégâts à un adversaire
+Büyük Trebuchet	Grand trébuchet
+buraya sen basınca rakibe 8 hasar, bir suru yıkılır	quand tu t'y arrêtes, 8 dégâts à un adversaire et un de ses murs tombe
+Demirhisar Lordu	Seigneur de Fort-Fer
+Surları ve kaleleri yüzde 25 ucuz, surları 2 can fazla	Murs et châteaux 25 pour cent moins chers, murs avec 2 vies de plus
+Kuşatma makinesi yüzde 25 pahalı	Engins de siège 25 pour cent plus chers
+Tahkimat Fermanı	Édit de fortification
+5 kalkan ve bedava bir Ahşap Çit	5 de bouclier et une Palissade en bois gratuite
+Siyah Gül	Rose Noire
+Dört turda bir rakip surun altından geçer	Passe sous un mur adverse tous les quatre tours
+Kalkanı en çok 10	Bouclier 10 au plus
+Sabotaj Fermanı	Édit de sabotage
+bir rakip sura 4 hasar ya da rakipten 40 altın	4 dégâts à un mur adverse ou 40 or pris à un adversaire
+Kızıl Koçbaşı	Bélier Rouge
+Kuşatma makineleri 1 fazla vurur	Les engins de siège infligent 1 de plus
+Sur dikmesi yüzde 30 pahalı	Murs 30 pour cent plus chers
+Döküm Fermanı	Édit de la fonderie
+1 kuşatma makinesi ve önündeki 6 karedeki bir sura 5 hasar	1 engin de siège et 5 dégâts à un mur dans les 6 cases devant
+Hazine Düşesi	Duchesse du Trésor
+Başkent ve kaleler yüzde 30 fazla altın verir, barış geliri iki kat	Capitale et châteaux rapportent 30 pour cent d'or en plus, revenus de paix doublés
+Ordusu en çok 20 asker	Armée de 20 soldats au plus
+Hazine Fermanı	Édit du trésor
+90 altın, 20 taş, 10 moral	90 or, 20 pierre, 10 de moral
+Işık Azizesi	Sainte de Lumière
+Her tur 1 can yenilenir, konseyde moral kaybı yarıya iner	Regagne 1 vie par tour, perd moitié moins de moral au conseil
+En çok 2 kuşatma makinesi, ihanet cezası iki kat	2 engins de siège au plus, double peine pour trahison
+Şifa Fermanı	Édit de guérison
+Bora Şövalyesi	Chevalier de la Bourrasque
+Zardan sonra 1 kare ileri ya da geri kayabilir	Peut avancer ou reculer d'une case après le lancer
+Kalkanı en çok 8, sur onaramaz	Bouclier 8 au plus, ne peut pas réparer les murs
+Akın Fermanı	Édit du raid
+bu tur iki zar atar, birini seçersin	lance deux fois ce tour-ci et choisis
+Kızıl Simyacı	Alchimiste Rouge
+Simyacı Kulesi bedava, yanan sur yarı fiyat	Tour de l'alchimiste gratuite, murs en feu à moitié prix
+Fermanı yüzde 15 olasılıkla kendi kalesine 1 hasar verir	L'édit a 15 pour cent de chances d'infliger 1 dégât à son propre château
+Dönüşüm Fermanı	Édit de transmutation
+25 taşı 60 altına ya da 40 altını 5 kalkana çevirir	change 25 pierre en 60 or ou 40 or en 5 de bouclier
+Ejderha Beyi	Seigneur des Dragons
+Dört turda bir surların üstünden uçar, Ejderha Geçidi yarı fiyat	Survole les murs tous les quatre tours, Col du dragon à moitié prix
+Kalkanı en çok 10, kuşatma makinesi satın alamaz	Bouclier 10 au plus, ne peut pas acheter d'engins de siège
+Ateş Fermanı	Édit du feu
+bir rakip kaleye kalkanı delen 4 hasar	4 dégâts à un château adverse, à travers le bouclier
+Demir Gardiyan	Gardien de Fer
+Rakiplerin fidyesi 90 altın, kendi haraçları 15 altın fazla	Les adversaires paient 90 or de rançon, ses péages valent 15 or de plus
+Zarda 6 gelirse 5 gider	Un 6 compte pour 5
+Tutuklama Fermanı	Édit d'arrestation
+önündeki 6 karedeki bir rakibi Zindan'a atar	envoie au Cachot un adversaire dans les 6 cases devant
+Kara Yelken Amirali	Amiral Voile Noire
+Kuşatma Kapısı bedava, Doğu Limanı'nda ordu gücü 2 fazla	Porte de siège gratuite, 2 de force en plus au Port de l'Est
+Kuzey Dağları'nda asker ve sur yüzde 25 pahalı	Soldats et murs 25 pour cent plus chers dans les Montagnes du Nord
+Yağma Fermanı	Édit de pillage
+en yakın rakipten 35 altın ve 10 taş	35 or et 10 pierre pris à l'adversaire le plus proche
+Kuzgun Vezir	Vizir Corbeau
+Barışı bozunca damga yemez, yalnız 30 altın verir	N'est pas parjure en rompant la paix, paie seulement 30 or
+Morali 55 ile başlar, binaları yüzde 20 pahalı	Commence avec 55 de moral, bâtiments 20 pour cent plus chers
+Kuzgun Fermanı	Édit du corbeau
+rakibin rastgele bir kartının kopyası	copie d'une carte au hasard d'un adversaire
+Ulu Mimar	Grand Architecte
+Binaları yüzde 30 ucuz ve 3 can sağlam	Bâtiments 30 pour cent moins chers et 3 vies plus solides
+Meydan savaşında gücü 2 eksik	2 de force en moins en bataille
+Mimar Fermanı	Édit de l'architecte
+bir binan bedava 1 seviye yükselir	un de tes bâtiments gagne 1 niveau gratuitement
+Kuşatma	Siège
+Efsane	Légende
+İmza	Signature
+Hızlı Ahşap Çit	Palissade rapide
+2 kare önüne ya da arkana dek Ahşap Çit dik	Dresse une Palissade en bois jusqu'à 2 cases devant ou derrière
+Sağlam Taş Sur	Mur solide
+Önündeki 4 kareden birine Taş Sur dik	Dresse un Mur de pierre sur une des 4 cases devant toi
+Kızgın Yağ Kazanı	Chaudron d'huile bouillante
+Bir surun Dikenli Sur olur	Un de tes murs devient un Mur à pointes
+Kale Burcu Takviyesi	Renfort de tour
+Taş Ustaları	Tailleurs de pierre
+5 can tamir, 15 taş	réparer 5 vies, 15 pierre
+Gizli Hendek	Fosse cachée
+Bir kareye gizli tuzak: geçen rakip 30 altın, 1 piyade yitirir	Piège caché sur une case : l'adversaire qui passe perd 30 or et 1 fantassin
+Okçu Mazgalı	Meurtrière
+Bir suruna okçu: çarpan rakip 2 piyade daha yitirir	Archers sur un de tes murs : celui qui le heurte perd 2 fantassins de plus
+Demir Kapı	Porte de fer
+Bir surunun canı dolar, 4 can daha alır	Un de tes murs est entièrement réparé et gagne 4 vies
+Kraliyet Muhafızları	Gardes royaux
+4 piyade, 2 okçu	4 fantassins, 2 archers
+Acil Tahkimat	Fortification d'urgence
+Ağır Koçbaşı	Bélier lourd
+Önündeki 6 karedeki bir suru yık	Détruis un mur dans les 6 cases devant
+Mancınık Atışı	Tir de catapulte
+Rakip kaleye 6 hasar	6 dégâts à un château adverse
+Alevli Ok Yağmuru	Pluie de flèches enflammées
+Rakibin 3 askeri düşer, kalesi 3 hasar alır	Un adversaire perd 3 soldats et son château subit 3 dégâts
+Tünel Kazma	Creuser un tunnel
+Bu tur bir surun altından geçersin	Ce tour-ci, tu passes sous un mur
+Kuşatma Merdiveni	Échelle de siège
+Bu tur bir suru aşarsın, kuşatma gücün 2 artar	Ce tour-ci, tu franchis un mur et ta force de siège gagne 2
+Lağımcı Patlaması	Explosion des sapeurs
+Rakibin bir suru yıkılır, 2 askeri düşer	Un adversaire perd un mur et 2 soldats
+Kraliyet Kuşatması	Siège royal
+Her kuşatma makinen rakip kaleye 2 hasar vurur	Chacun de tes engins de siège inflige 2 dégâts à un château adverse
+İkmal Kervanını Bas	Attaque du convoi
+Rakipten 45 altın, 15 taş yağmala	Pille 45 or et 15 pierre à un adversaire
+Sınır Baskını	Raid frontalier
+Rakibin bir kartı yanar, kalesi 2 hasar alır	Une carte d'un adversaire brûle et son château subit 2 dégâts
+Zehirli Kuyu	Puits empoisonné
+Rakibin morali 20 düşer, bir tur altın geliri olmaz	Un adversaire perd 20 de moral et un tour de revenus en or
+Çift Zar Hücumu	Charge aux deux dés
+Bu tur fazladan bir zar, kuşatma gücün 3 artar	Un dé de plus ce tour-ci, la force de siège gagne 3
+Şövalye Hücumu	Charge des chevaliers
+8 askerin varsa rakip kaleye 7 hasar; gücün yeterse sahipsiz bir kale de senin olur	Avec 8 soldats, 7 dégâts à un château adverse ; si tu es assez fort, un château libre est aussi à toi
+Vergi Fermanı	Édit fiscal
+Her kalen için 35 altın	35 or pour chacun de tes châteaux
+Zorunlu Askerlik	Conscription
+4 piyade, moralin 10 düşer	4 fantassins, ton moral baisse de 10
+Zafer Şöleni	Festin de victoire
+Kervan Koruması	Escorte de caravane
+60 altın, bir tur yağmalanmazsın	60 or, pas de pillage pendant un tour
+Sahte Barış Elçisi	Faux émissaire de paix
+Rakip bir tur sana saldıramaz, sen ona cezasız saldırırsın	Un adversaire ne peut pas t'attaquer pendant un tour, toi si, sans peine
+Müttefik Takviyesi	Renfort allié
+Arkadaşına 50 altın, 2 piyade; takım yoksa sana 3 piyade	50 or et 2 fantassins pour ton équipe ; sans équipe, 3 fantassins pour toi
+Casus Ağı	Réseau d'espions
+Rakibin elini gör, en pahalı kartı iki kat pahalanır	Vois la main d'un adversaire, sa carte la plus chère coûte le double
+Zorla Satış	Vente forcée
+Rakibin bir burcu bir tur kalkan vermez	Une tour d'un adversaire ne donne pas de bouclier pendant un tour
+Taş Ocağı Açılışı	Ouverture de carrière
+40 taş, sonraki surun bedava	40 pierre, ton prochain mur est gratuit
+Fidye Mektubu	Lettre de rançon
+Zindan'dan bedava çık ya da Zindan'daki rakibin fidyesi iki kat olsun	Sors gratuitement du Cachot ou double la rançon d'un adversaire au Cachot
+İhanet Rüşveti	Pot-de-vin
+Rakibin 2 askeri sana geçer	2 soldats d'un adversaire te rejoignent
+Stratejik Geri Çekilme	Repli stratégique
+Zar atmadan 1 ile 3 kare geri git	Recule de 1 à 3 cases au lieu de lancer
+Kraliyet Affı	Grâce royale
+Antlaşma bozucu cezan silinir, 15 moral	Ta peine de parjure est levée, 15 de moral
+Yüce Taç Töreni	Grand couronnement
+Ejderha Nefesi	Souffle du dragon
+Rakibin bir suru erir, kalesi kalkanı delen 5 hasar alır	Un mur d'un adversaire fond et son château subit 5 dégâts à travers le bouclier
+Simyacı Ateşi	Feu alchimique
+Bir surun yanan sur olur: çarpan rakibin kalesi 3 hasar daha alır	Un de tes murs brûle : le château de celui qui le heurte subit 3 dégâts de plus
+Lanetli Sis	Brume maudite
+Rakibin sonraki zarı yarıya iner	Le prochain lancer d'un adversaire est divisé par deux
+Kule Gözcüsü	Guetteur de la tour
+Önündeki 8 karedeki tuzaklar temizlenir, bir kart	Les pièges des 8 cases devant sont retirés, une carte
+Demirhisar Kalesi	Forteresse de Fort-Fer
+Bütün surlarına 4 can, kalene 4 kalkan	4 vies pour tous tes murs, 4 de bouclier pour ton château
+Çelik Kapı Kapanı	Piège d'acier
+Rakibin önüne Dikenli Sur dik	Dresse un Mur à pointes devant un adversaire
+Siyah Gül Zehri	Poison de la Rose Noire
+Rakibin 3 okçu ya da süvarisi düşer, morali 20 kırılır	Un adversaire perd 3 archers ou cavaliers et 20 de moral
+Karanlık Sabotaj	Sabotage obscur
+Rakibin bir binası 1 seviye düşer ya da bir suru yıkılır	Un bâtiment d'un adversaire perd 1 niveau ou un mur tombe
+Kızıl Yıkım	Ruine rouge
+Önündeki 6 karedeki rakip surlar yıkılır, rakip kaleye 5 hasar	Les murs adverses des 6 cases devant tombent, 5 dégâts à un château adverse
+Demir Zincirli Koçbaşı	Bélier aux chaînes
+1 kuşatma makinesi, bu tur saldırıların kalkanı deler	1 engin de siège, tes attaques traversent les boucliers ce tour-ci
+Kraliyet Tahvili	Emprunt royal
+Altınının dörtte biri kadar altın, en çok 100	Un quart de ton or en plus, 100 au plus
+Paralı Tümen	Compagnie de mercenaires
+5 piyade, 2 süvari	5 fantassins, 2 cavaliers
+Kutsal Sığınak	Refuge sacré
+Arındıran Işık	Lumière purifiante
+Kötü etkilerin ve Zindan cezan silinir, 5 kalkan	Tes effets néfastes et ta peine de Cachot disparaissent, 5 de bouclier
+Yıldırım Akını	Raid éclair
+Bu tur 3 kare fazla gidersin, en yakın rakipten 35 altın yağmalarsın	3 cases de plus ce tour-ci, tu pilles 35 or à l'adversaire le plus proche
+Bora Mızrağı	Lance de la bourrasque
+Bu tur meydan savaşında süvarilerin iki kat güçlü	Tes cavaliers sont deux fois plus forts en bataille ce tour-ci
+Kızıl İksir	Élixir rouge
+25 taşın 75 altın ve 4 kalkan olur	25 pierre deviennent 75 or et 4 de bouclier
+Patlayıcı Şişe	Fiole explosive
+Seçtiğin rakip sur yok olur, sahibinin 3 askeri düşer	Le mur adverse de ton choix disparaît, son maître perd 3 soldats
+Ejderha Pulu	Écaille de dragon
+6 kalkan, sonraki turuna dek yarı hasar alırsın	6 de bouclier, moitié des dégâts jusqu'à ton prochain tour
+Gökyüzü Ateşi	Feu du ciel
+Rakip kaleye kalkanı delen 6 hasar	6 dégâts à un château adverse à travers le bouclier
+Demir Kelepçe	Fers aux pieds
+Rakibin sonraki zarı en çok 2 olur	Le prochain lancer d'un adversaire vaut 2 au plus
+Zindan Haracı	Tribut du cachot
+Zindan'daki ya da senin karendeki rakipten 60 altın al	Prends 60 or à un adversaire au Cachot ou sur une de tes cases
+Korsan Bordası	Bordée pirate
+Rakibin bir kalesinin garnizonuna 6 hasar	6 dégâts à la garnison d'un château adverse
+Kara Yelken Yağması	Pillage de Voile Noire
+Rakipten 50 altın ve bir kart çal	Vole 50 or et une carte à un adversaire
+Sahte Ferman	Faux édit
+Rakibin fermanı 2 tur gecikir, bir kart	L'édit d'un adversaire est retardé de 2 tours, une carte
+Kuzgun İhaneti	Trahison du corbeau
+Rakibin bir kalesinin sonraki geliri sana gelir	Tu reçois le prochain revenu d'un château adverse
+Şaheser Burç	Tour chef-d'œuvre
+Bir binan 1 seviye yükselir, 5 kalkan	Un de tes bâtiments gagne 1 niveau, 5 de bouclier
+Kraliyet İstihkamı	Génie royal
+Bütün binalarının garnizonuna 4 can, 30 altın	4 vies pour les garnisons de tous tes bâtiments, 30 or
+Kıtlık baş gösterdi	La famine s'est déclarée
+Vergiyi affet	Renoncer à l'impôt
+40 altın gider, 20 moral	40 or dépensés, 20 de moral
+Zorla topla	Lever l'impôt de force
+70 altın, moral 25 düşer	70 or, le moral baisse de 25
+Gezgin şövalyeler kapıda	Des chevaliers errants à la porte
+Kirala	Les engager
+50 altın gider, 4 piyade, 1 kuşatma makinesi	50 or dépensés, 4 fantassins, 1 engin de siège
+Sınıra gönder	Les envoyer à la frontière
+bedava bir Taş Sur	un Mur de pierre gratuit
+Rakip elçi ateşkes istiyor	Un émissaire adverse demande une trêve
+2 tur barış, 50 altın	2 tours de paix, 50 or
+15 moral, bir kuşatma kartı	15 de moral, une carte de siège
+Maden çöktü	La mine s'est effondrée
+Kurtarma ekibi gönder	Envoyer des secours
+35 altın gider, 10 moral, 25 taş	35 or dépensés, 10 de moral, 25 pierre
+Madeni kapat	Fermer la mine
+sonraki tur taş gelmez	pas de pierre au prochain tour
+Korsan baskını	Raid de pirates
+Savaş	Combattre
+2 piyade gider, 90 altın ganimet	2 fantassins perdus, 90 or de butin
+Haraç öde	Payer le tribut
+45 altın gider	45 or dépensés
+Kale ihaneti söylentisi	Rumeur de trahison au château
+Soruştur	Enquêter
+30 altın gider, sonraki sabotaj engellenir	30 or dépensés, le prochain sabotage est empêché
+Görmezden gel	L'ignorer
+bir kart, yarı olasılıkla 3 hasar	une carte, une chance sur deux de 3 dégâts
+Kraliyet turnuvası	Tournoi royal
+Düzenle	L'organiser
+40 altın gider, 25 moral, 2 okçu	40 or dépensés, 25 de moral, 2 archers
+zar 4 ve üstüyse 100 altın, değilse 20 altın gider	100 or avec 4 ou plus, sinon 20 or perdus
+Salgın hastalık	Épidémie
+Şifahane kur	Monter un hospice
+50 altın gider, ordun korunur	50 or dépensés, ton armée est protégée
+Karantina	Quarantaine
+sonraki tur yerinde kalırsın	tu ne bouges pas au prochain tour
+Eski savaş haritası bulundu	Une vieille carte de guerre a été trouvée
+Kestirmeyi kullan	Prendre le raccourci
+Haritayı sat	Vendre la carte
+65 altın	65 or
+Demirci ustasının teklifi	Offre du maître forgeron
+Kuşatma makinesi yaptır	Commander des engins de siège
+45 altın gider, 2 kuşatma makinesi	45 or dépensés, 2 engins de siège
+Zırh dövdür	Faire forger des armures
+Asi köylü lideri	Chef des paysans révoltés
+Toprak ver	Donner des terres
+Bastır	Réprimer
+1 piyade gider, 40 altın, moral 10 düşer	1 fantassin perdu, 40 or, le moral baisse de 10
+Kraliyet evliliği	Mariage royal
+Ticaret kutlaması	Fête du commerce
+80 altın, 10 moral	80 or, 10 de moral
+Savaş ittifakı	Alliance de guerre
+Dağlarda ejderha görüldü	Un dragon a été vu dans les montagnes
+Haraç ver	Offrir un tribut
+60 altın gider, rakip kaleye kalkanı delen 4 hasar	60 or dépensés, 4 dégâts à un château adverse à travers le bouclier
+Avcı gönder	Envoyer des chasseurs
+2 piyade gider, 90 altın, 15 moral	2 fantassins perdus, 90 or, 15 de moral
+Simyacı Kulesi'nden teklif	Offre de la Tour de l'alchimiste
+Ateş iksiri al	Acheter une potion de feu
+40 altın gider, bedava bir yanan sur hakkı	40 or dépensés, un mur en feu gratuit
+Taş dönüştür	Transmuter la pierre
+25 taş gider, 65 altın	25 pierre dépensées, 65 or
+Demir Kapan	Piège de fer
+Rakipler senin surlarına 2 kez çarpsın	Que des adversaires heurtent tes murs 2 fois
+80 altın, bedava bir Taş Sur	80 or, un Mur de pierre gratuit
+Kale Fatihi	Conquérant de châteaux
+İki kaleyi aynı anda tut	Tiens deux châteaux en même temps
+1 kuşatma makinesi, 15 moral	1 engin de siège, 15 de moral
+Kalkan Ustası	Maître du bouclier
+İki burcu aynı anda tut	Tiens deux tours en même temps
+8 kalkan, 40 altın	8 de bouclier, 40 or
+Büyük Ordu	Grande armée
+Ordun 15 asker olsun	Aie 15 soldats dans ton armée
+Tüccar Barışı	Paix du marchand
+Bir barışı sonuna dek sürdür	Tiens une paix jusqu'au bout
+110 altın, 20 moral	110 or, 20 de moral
+Zindan Avcısı	Chasseur du cachot
+Bir rakip senin yüzünden Zindan'a düşsün ya da bir rakip fidye ödesin	Envoie un adversaire au Cachot ou qu'un adversaire paie une rançon
+70 altın, 2 piyade	70 or, 2 fantassins
+Kuşatma Ustası	Maître du siège
+İki rakip sur yık	Détruis deux murs adverses
+2 kuşatma makinesi	2 engins de siège
+Efsane Gezgini	Voyageur des légendes
+Üç efsane karesinden ikisine uğra	Visite deux des trois cases légende
+iki kuşatma ya da efsane kartı	deux cartes de siège ou de légende
+Moral Lideri	Meneur de troupes
+Moralin 95 olsun	Atteins 95 de moral
+6 can, 50 altın	6 vies, 50 or
+Şehir Kurucusu	Fondateur de cité
+İki binan 2. seviye olsun	Aie deux bâtiments de niveau 2
+90 altın, 30 taş	90 or, 30 pierre
+İhanet Bıçağı	Dague de trahison
+Bir barışı boz ya da rakibin bir karesini al	Romps une paix ou prends une case à un adversaire
+rakibin bir kartı, 45 altın	une carte d'un adversaire, 45 or
+Tam Tur Hükümdarı	Souverain du tour complet
+Başkentten 3 kez geç	Passe 3 fois par la Capitale
+100 altın, 3 okçu	100 or, 3 archers
+Kayıp Ocak	La mine perdue
+Eski bir demir madeni bulundu	Une vieille mine de fer a été trouvée
+Riskli kaz	Creuser avec risque
+yüzde 65 olasılıkla 40 taş, yoksa 1 piyade gider	65 pour cent de chances d'avoir 40 pierre, sinon 1 fantassin perdu
+Güvenli kaz	Creuser prudemment
+15 taş	15 pierre
+Madenden dev bir taş çıktı	Une énorme pierre est sortie de la mine
+Surlara taşı	La porter aux murs
+surlarına 4 can	4 vies pour tes murs
+Sat	Vendre
+60 altın	60 or
+Kadim Kapı dövüldü	La Porte ancienne est forgée
+surlarına 4 can, 6 kalkan	4 vies pour tes murs, 6 de bouclier
+Saray Casusluğu	Espionnage au palais
+Rakip ulak yakalandı	Un messager adverse a été capturé
+Rüşvet ver	Soudoyer
+25 altın gider, rakibin elini görürsün	25 or dépensés, tu vois la main d'un adversaire
+Sorgula	Interroger
+yarı olasılıkla 40 altın	une chance sur deux d'avoir 40 or
+Gizli geçit haritası bulundu	Le plan d'un passage secret a été trouvé
+Tünel aç	Ouvrir un tunnel
+bir surun altından geçme hakkı	passer une fois sous un mur
+Tuzak kur	Poser un piège
+rakibin önüne gizli hendek	une fosse cachée devant un adversaire
+Gölge Ağı tamamlandı	Le Réseau de l'Ombre est complet
+rakip kaleye kalkanı delen 5 hasar, iki kart	5 dégâts à un château adverse à travers le bouclier, deux cartes
+Büyük Dökümhane	La grande fonderie
+Gezgin bir mühendis geldi	Un ingénieur itinérant est arrivé
+Yatırım yap	Investir
+40 altın gider, 1 kuşatma makinesi	40 or dépensés, 1 engin de siège
+Barut karışımı denenecek	Un mélange de poudre va être testé
+Dene	Le tester
+yüzde 70 olasılıkla bedava bir Mancınık Atışı, yoksa 2 hasar	70 pour cent de chances d'avoir un Tir de catapulte gratuit, sinon 2 dégâts
+bir şey olmaz	rien ne se passe
+Dev Koçbaşı hazır	Le Bélier géant est prêt
+rakibin bir suru yıkılır, kalesi 6 hasar alır	un mur d'un adversaire tombe et son château subit 6 dégâts
+Kraliyet Bankası	La banque royale
+Deniz ticareti fırsatı	Une occasion de commerce maritime
+Gemi gönder	Envoyer un navire
+50 altın gider, yüzde 70 olasılıkla 110 altın gelir	50 or dépensés, 70 pour cent de chances d'avoir 110 or
+Küçük kervan	Petite caravane
+Vergi reformu	Réforme fiscale
+Tüccarı destekle	Soutenir les marchands
+35 altın, 10 moral	35 or, 10 de moral
+Ek vergi	Impôt spécial
+60 altın, moral 10 düşer	60 or, le moral baisse de 10
+Altın Kasa doldu	Le Coffre d'or est plein
+120 altın, iki tur alımlar yüzde 25 ucuz	120 or, tout 25 pour cent moins cher pendant deux tours
+Kutsal Emanet	La sainte relique
+Yaralı hacılar geldi	Des pèlerins blessés sont arrivés
+Bakım yap	Les soigner
+30 altın gider, 20 moral	30 or dépensés, 20 de moral
+Erzak paylaş	Partager les vivres
+Eski tapınakta bir ışık yandı	Une lumière s'est allumée dans le vieux temple
+Dua et	Prier
+yüzde 75 olasılıkla 5 can	75 pour cent de chances d'avoir 5 vies
+Şifacı eğit	Former des guérisseurs
+Kutsal Kutsama	Sainte bénédiction
+Fırtına Atları	Les chevaux de la tempête
+Vahşi bir yılkı sürüsü	Une harde de chevaux sauvages
+Yakala	Les capturer
+yüzde 65 olasılıkla 2 süvari, yoksa 20 altın gider	65 pour cent de chances d'avoir 2 cavaliers, sinon 20 or perdus
+İzle	Regarder
+Rüzgârlı geçitte yarış	Une course dans le col venteux
+Hızlan	Accélérer
+Dinlen	Se reposer
+Bora Süvarisi unvanı	Titre de Cavalier de la Bourrasque
+2 süvari, iki tur çift zar atar birini seçersin	2 cavaliers, pendant deux tours tu lances deux fois et tu choisis
+Felsefe Taşı	La pierre philosophale
+Kararsız bir iksir kaynıyor	Une potion instable bout
+yüzde 60 olasılıkla 60 altın, yoksa 20 altın gider	60 pour cent de chances d'avoir 60 or, sinon 20 or perdus
+Söndür	L'éteindre
+Simya Loncası çağırıyor	La guilde d'alchimie t'appelle
+Ateş yağı formülü	Formule d'huile de feu
+bedava bir yanan sur hakkı	un mur en feu gratuit
+Zırh formülü	Formule d'armure
+Kızıl Taş üretildi	La Pierre rouge est créée
+80 altın, 30 taş, 6 can	80 or, 30 pierre, 6 vies
+Yavru Ejderha	Le bébé dragon
+Kayıp bir ejderha yumurtası	Un œuf de dragon perdu
+Besle	Le nourrir
+45 altın gider, 15 moral	45 or dépensés, 15 de moral
+75 altın, zincir biter	75 or, l'histoire s'arrête
+Yavru ateş üflüyor	Le bébé crache du feu
+Eğit	Le dresser
+yüzde 70 olasılıkla rakibin bir suru yanar, yoksa 25 altın gider	70 pour cent de chances de brûler un mur adverse, sinon 25 or perdus
+Koru	Le protéger
+Kanatlı Müttefik	Allié ailé
+rakip kaleye kalkanı delen 7 hasar, iki tur surların üstünden uçarsın	7 dégâts à un château adverse à travers le bouclier, tu survoles les murs pendant deux tours
+Karanlık Zindan	Le sombre cachot
+İsyan hazırlığı duyuldu	Une révolte se prépare
+Baskın yap	Faire une descente
+yüzde 70 olasılıkla 50 altın, yoksa 2 piyade gider	70 pour cent de chances d'avoir 50 or, sinon 2 fantassins perdus
+Nöbeti artır	Renforcer la garde
+20 altın gider	20 or dépensés
+Yeni hücre kanadı	Nouvelle aile de cellules
+Genişlet	L'agrandir
+35 altın gider, rakiplerin fidyesi 30 altın artar	35 or dépensés, les adversaires paient 30 or de rançon en plus
+20 taş	20 pierre
+bir rakip Zindan'a gider, 50 altını senin olur	un adversaire va au Cachot et 50 de son or est à toi
+Kayıp Donanma	La flotte perdue
+Sisli koyda batık bir gemi	Une épave dans une baie brumeuse
+Dalgıç yolla	Envoyer des plongeurs
+yüzde 65 olasılıkla 80 altın, yoksa 1 piyade gider	65 pour cent de chances d'avoir 80 or, sinon 1 fantassin perdu
+15 altın	15 or
+Korsan kaptan düello istiyor	Un capitaine pirate veut un duel
+yarı olasılıkla 2 okçu ve 40 altın, yoksa 2 piyade gider	une chance sur deux d'avoir 2 archers et 40 or, sinon 2 fantassins perdus
+Anlaş	S'entendre
+Büyük Armada	La Grande Armada
+rakipten 65 altın, bedava bir Kuşatma Kapısı sıçraması	65 or pris à un adversaire, un saut gratuit par la Porte de siège
+Gizli Konsey	Le conseil secret
+Sahte bir mühür bulundu	Un faux sceau a été trouvé
+Kullan	L'utiliser
+yüzde 70 olasılıkla rakipten bir kart, yoksa moral 15 düşer	70 pour cent de chances de prendre une carte à un adversaire, sinon le moral baisse de 15
+Sakla	Le garder
+30 altın	30 or
+İki saray arasında dedikodu	Des ragots entre deux cours
+Kışkırt	Les attiser
+25 altın gider, rakipler 2 tur barış yapamaz	25 or dépensés, les adversaires ne peuvent pas faire la paix pendant 2 tours
+Bilgi sat	Vendre l'information
+Kuzgunun Gölgesi	L'ombre du corbeau
+rakibin iki kartının kopyası, 50 altını senin olur	copie de deux cartes d'un adversaire, 50 de son or est à toi
+Kadim Harikalar	Merveilles antiques
+Antik mermer ocağı	Une ancienne carrière de marbre
+İşlet	L'exploiter
+30 altın gider, 45 taş	30 or dépensés, 45 pierre
+55 altın	55 or
+Kraliyet Köprüsü planı	Les plans du Pont royal
+İnşa et	Le construire
+Tasarruf et	Économiser
+Harika tamamlandı	La Merveille est achevée
+7 kalkan, tur başı 25 altın fazla	7 de bouclier, 25 or de plus par tour
+Kadim Hazine Sandığı	Coffre au trésor ancien
+120 altın, 25 taş	120 or, 25 pierre
+Gizli Efsane Parşömeni	Parchemin secret de légende
+güçlü bir kart	une carte puissante
+Kraliyet Muhafız Birliği	Troupe de la garde royale
+3 piyade, 2 okçu	3 fantassins, 2 archers
+Ücretsiz Kale Tahkimatı	Fortification gratuite
+Gezgin Kuşatma Ustası	Maître de siège itinérant
+İki Kat Hız Fermanı	Édit de double vitesse
+sonraki turda iki zar, istersen toplamı	deux dés au prochain tour, ou leur total si tu veux
+Bedelsiz Taş Sur	Mur de pierre gratuit
+Ganimet Yağması	Butin
+en zengin rakipten 55 altın	55 or pris à l'adversaire le plus riche
+Sahte Sandık Pususu	Piège du faux coffre
+Kraliyet Vergi Müfettişi	Inspecteur royal des impôts
+50 altın gider	50 or perdus
+Zindan Muhafızı Baskını	Descente des gardes du Cachot
+Zindan'a gidilir	direction le Cachot
+Çürük Erzak	Vivres pourris
+moral 20 düşer, 1 okçu gider	le moral baisse de 20, 1 archer perdu
+Hafif Deprem	Léger séisme
+bütün surlar 3 can yitirir	tous les murs perdent 3 vies
+Altın Bolluğu	Abondance d'or
+herkese 40 altın, iki tur her şey yüzde 25 pahalı	40 or pour tous, tout 25 pour cent plus cher pendant deux tours
+Zorunlu Ateşkes Borusu	Cor de trêve forcée
+bir tur kimse saldıramaz, herkese 20 altın	personne ne peut attaquer pendant un tour, 20 or pour tous
+kalkanıyla {0} hasarı tuttu	a bloqué {0} dégâts avec le bouclier
+Kalkanın {0} hasarı tuttu	Ton bouclier a bloqué {0} dégâts
+kalkanıyla {0} hasarı tuttu, {1} hasar aldı, {2} canı kaldı	a bloqué {0} dégâts avec le bouclier et a subi {1} dégâts, il reste {2} vies
+Kalkanın {0} hasarı tuttu, {1} hasar aldın, {2} canın kaldı	Ton bouclier a bloqué {0} dégâts, tu as subi {1} dégâts, il te reste {2} vies
+Sur, {0}, {1}	Mur, {0}, {1}
+{0}. tur	Tour {0}
+Ejderha: {0}	Dragon : {0}
+piyade	fantassins
+moral	de moral
+Sur	Mur
+ahşap çit	palissade en bois
+taş sur	mur de pierre
+dikenli sur	mur à pointes
+sahipsiz	libre
+atölye	atelier
+lonca evi	maison de guilde
+darphane	hôtel des monnaies
+nöbetçi kulübesi	poste de garde
+garnizon	garnison
+şövalye akademisi	académie des chevaliers
+gözcü kulesi	tour de guet
+taş kule	tour de pierre
+ateşli burç	tour ardente
+mancınık mevzisi	poste de catapulte
+çifte mancınık	double catapulte
+büyük trebuchet	grand trébuchet
+yanan ahşap çit	palissade en bois en feu
+yanan taş sur	mur de pierre en feu
+yanan dikenli sur	mur à pointes en feu
+{0}. karede {1} oyuncusunun suruna çarptı: {2}, {3}. karede kaldı	a heurté sur la case {0} [1:le mur de {1:d}|ton mur] : {2}, arrêt sur la case {3}
+{0}. karede {1} oyuncusunun suruna çarptın: {2}, {3}. karedesin	Tu as heurté sur la case {0} le mur de {1} : {2}, tu es sur la case {3}
+{0} tur antlaşma bozucu	parjure pendant {0} tours
+{0} tur barış	paix pour {0} tours
+rakip kaleye 5 hasar, bir kart	5 dégâts à un château adverse, une carte
+iki turda bir 1 piyade	1 fantassin tous les deux tours
+basan rakibe 2 hasar, 1 piyade	2 dégâts et 1 fantassin pour l'adversaire qui s'arrête
+20 tur sonunda puan	Score après 20 tours
+8 can, moralin 100 olur	8 vies, ton moral passe à 100
+bedava	gratuit
+sonraki tur arazi geliri yok, 20 moral	pas de revenu des terres au prochain tour, 20 de moral
+karantinada	en quarantaine
+4 kare ileri	4 cases en avant
+3 kare ileri	3 cases en avant
+Barış yapıldı: {0} ile {1}, {2} tur.	Paix conclue : {0} et {1}, {2} tours.
+Barış bitti: {0} ile {1}.	La paix est finie : {0} et {1}.
+Karşılaşma: {0} ile {1}, güçler eşit.	Rencontre : {0} et {1}, forces égales.

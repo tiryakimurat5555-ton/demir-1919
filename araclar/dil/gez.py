@@ -1,6 +1,6 @@
 import asyncio,re,sys,json
 from playwright.async_api import async_playwright
-K={'^İskambil':['Pişti','Batak','Scopa','Doksan Dokuz','Blöf','Papaz'],'^Özel':['Uno','Bin Mil','Exploding','Son Viraj','Kaos'],'^Taş':['.*Okey','Mangala','Domino','Tombala'],'^Zar':['Tavla','Kızma','Yalancı','Farkle','Emlak','Olay'],'^Tahta':['Satranç','Dama','Connect','Amiral','Bilgi','Kelime','Hafıza','Taş K']}
+K={'^İskambil':['Pişti','Batak','Scopa','Doksan Dokuz','Blöf','Papaz'],'^Özel':['Uno','Bin Mil','Exploding','Son Viraj','Kaos'],'^Taş':['.*Okey','Mangala','Domino','Tombala'],'^Zar':['Tavla','Kızma','Yalancı','Farkle','Emlak','Olay','Demir'],'^Tahta':['Satranç','Dama','Connect','Amiral','Bilgi','Kelime','Hafıza','Taş K']}
 D=sys.argv[1]; SEC=sys.argv[2] if len(sys.argv)>2 else ''; W,H,Y=(int(sys.argv[3]),int(sys.argv[4]),float(sys.argv[5])) if len(sys.argv)>5 else (390,800,1)
 KOTU={}
 INIT="window.__sunucu='yerel';window.__m={};window.__k={};window.__dil=(s,t,o)=>{window.__m[s]=t;if(!o)window.__k[s]=t};if(!localStorage['masabasi.ayarlar.v1'])localStorage['masabasi.ayarlar.v1']=JSON.stringify({dil:'%s',yazi:%s,ses:0,ortam:0});"%(D,Y)
@@ -37,7 +37,7 @@ async def main():
         await s.evaluate("history.length"); await bas(s,'^(Geri|Kapat|Masaya dön)$'); 
         await bas(s,'^Oyunu başlat$'); await s.wait_for_timeout(900)
         for x in ('^Mekanik,?','^Titan','^Keşif Korveti'):
-          if o in('Son Viraj','Kaos','Olay'): await s.evaluate(TIK,x); await s.wait_for_timeout(500)
+          if o in('Son Viraj','Kaos','Olay','Demir'): await s.evaluate(TIK,x); await s.wait_for_timeout(500)
         if o=='Son Viraj': await s.evaluate(TIK,'Ödülü'); await s.wait_for_timeout(500)
         await s.wait_for_timeout(2500); ad=re.sub('[^A-Za-z]','',o); await s.screenshot(path=f'/tmp/s/dil_{D}_{ad}.png')
         # birkaç hamle: rastgele basılabilir

@@ -6,6 +6,7 @@ import { ARA } from '../arayuz/tema';
 import { Tas } from '../arayuz/bilesen';
 import { cal, SES_KIPI } from '../ses/ses';
 import { sus } from '../ses/anlatici';
+import { birak } from '../ses/havuz';
 
 const WEB = Platform.OS === 'web', EN_COK = 30;
 // Konuşma için küçük dosya: 30 saniye yaklaşık 90 KB
@@ -61,7 +62,7 @@ export function SesKaydi({ gonder, hataSoyle, bildir }) {
 
 // ---- dinleme: aynı anda tek mesaj çalar, yeniden dokununca durur
 let calan = null;
-export function dinlemeyiKes() { const c = calan; calan = null; if (!c) return; try { c.d && c.d.remove(); c.p.pause(); c.p.remove(); } catch (e) {} if (c.f) try { c.f.delete(); } catch (e) {} }
+export function dinlemeyiKes() { const c = calan; calan = null; if (!c) return; try { c.d && c.d.remove(); birak(c.p); } catch (e) {} if (c.f) try { c.f.delete(); } catch (e) {} }
 const onbellek = {}; // kimlik → base64, bu oturumda yeniden indirilmesin
 export async function dinle(id, getir, hataSoyle) {
   const ayni = calan && calan.id === id; dinlemeyiKes(); if (ayni) return;

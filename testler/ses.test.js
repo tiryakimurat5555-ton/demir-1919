@@ -4,6 +4,7 @@ import { readFileSync, readdirSync } from 'fs';
 import { MEKANLAR, OYUN_SESLERI, sesBul, sessizSes, ekSes, ortamAdi, SOZ_SESLERI, kahramanli } from '../src/ses/tema';
 import { KART } from '../src/oyunlar/sonvirajveri';
 import { KAHRAMAN } from '../src/oyunlar/kaosveri';
+import { KART as DT } from '../src/oyunlar/demirtahtveri';
 import { OYUNLAR } from '../src/oyunlar';
 const var_ = new Set([...readFileSync(new URL('../src/ses/liste.js', import.meta.url), 'utf8').matchAll(/^  (\w+):/gm)].map((x) => x[1]));
 test('her sesin dosyası var', () => {
@@ -29,7 +30,7 @@ test('Son Viraj: hiçbir kart düz kart sesiyle oynanmaz, sessiz sözlerin sesi 
   expect(b('yol', 'Otoyol bölgesine girdin.')).toBe('kamyongec'); expect(sessizSes('sonviraj:col', 'Yavaşladın.')).toBe('yavasla'); expect(sessizSes('sonviraj', 'Bora yavaşladı.')).toBe('yavasla'); expect(sessizSes('sonviraj', 'Parça sandığı buldun.')).toBe('sandik'); expect(sessizSes('pisti', 'Bora yavaşladı.')).toBe(null);
 });
 test('Kaos Düellosu ve Olay Ufku: kodda geçen her sesin dosyası var', () => {
-  for (const o of ['kaos', 'olayufku']) {
+  for (const o of ['kaos', 'olayufku', 'demirtaht']) {
     const k = readFileSync(new URL(`../src/oyunlar/${o}.js`, import.meta.url), 'utf8'), l = [];
     for (const x of k.matchAll(/b\.(yap|yaz|ozel)\(/g)) { const satir = k.slice(x.index, k.indexOf(');', x.index)); for (const y of satir.matchAll(/, '([a-z]+)'(?=,|$)/g)) l.push(y[1]); }
     for (const x of k.matchAll(/(?:SES|BIRIM_SES) = (\[.*?\]);/g)) l.push(...[...x[1].matchAll(/'(\w+)'/g)].map((y) => y[1])); for (const x of k.matchAll(/ses = (.*?);/g)) l.push(...[...x[1].matchAll(/[:?]\s*'([a-z]{3,})'/g)].map((y) => y[1])); for (const x of k.matchAll(/ses = '(\w+)'/g)) l.push(x[1]);
@@ -50,4 +51,10 @@ test('Kaos Düellosu ve Olay Ufku: söz kuralları', () => {
 });
 test('Kaos Düellosu: 400 kartın 400 ayrı sesi var', () => {
   const l = KAHRAMAN.flatMap((h) => h.kartlar.map((k) => sesBul('kart', 'kaos', `Ada ${k[0]} oynadı.`))); expect(new Set(l).size).toBe(400); expect(l.filter((x) => !var_.has(x))).toEqual([]);
+});
+test('Demir Taht: 64 kartın, 12 hükümdarın, konseyin, hikâyelerin ve kaderin ayrı sesi var', () => {
+  const l = Object.values(DT).map((k) => sesBul('dxcek', 'demirtaht:kis', `Ada Bora oyuncusuna ${k[0]} oynadı.`)); expect(new Set(l).size).toBe(64); const n = (a, x) => Array.from({ length: x }, (_, i) => `${a}${String(i).padStart(2, '0')}`);
+  expect([...l, ...n('dg', 12), ...n('dk', 14), ...n('dz', 12), ...n('de', 12), ...n('dm', 15)].filter((x) => !var_.has(x))).toEqual([]);
+  const k = readFileSync(new URL('../src/oyunlar/demirtaht.js', import.meta.url), 'utf8'); expect([...new Set([...k.matchAll(/'(dx[a-z]+)'/g)].map((x) => x[1]))].filter((x) => !var_.has(x))).toEqual([]);
+  expect(sesBul('dxcek', 'demirtaht', 'Ada sana Mancınık Atışı oynadı.')).toBe('da12'); expect(sesBul('dxcek', 'demirtaht', 'Kızıl Yıkım oynadın.')).toBe('da45');
 });

@@ -24,7 +24,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 
 ## Yapı
 - src/cekirdek/masa.js: oyun modülü sözleşmesi (dosya başında), olaylar (b.yap → "Defne attı" / "attın"), hamle denetimi, kişiye özel görünüm.
-- src/oyunlar/*.js: 29 oyun; her biri kur, hamleler, dogrula?, serbest?, oyna, bot(0 kolay 1 orta 2 zor), gorunum. index.js listeler.
+- src/oyunlar/*.js: 30 oyun; her biri kur, hamleler, dogrula?, serbest?, oyna, bot(0 kolay 1 orta 2 zor), gorunum. index.js listeler.
   gorunum → {durum, oyuncular[], bolgeler[], eylemler[], bilgi, duzen}. Bölge türleri src/arayuz/bolgeler.js'te:
   sira (coklu, grup, istaka, masa, el, kolon, buyuk, tekOge), siralar (satirlar), tahta dogrudan (tek adımlık hamle listesi), mangala (benim, rakip, hz), liste, tahta (gidis: kaynak → hedef), tavla, dort, zincir, perler, tombala, yol, kizma, emlak, kelime, harfler, soru.
 - src/cekirdek/sunucu.js: SunucuCekirdegi (hesap, lobi, masa, sohbet, arkadaş, engel, şikâyet, davet, seviye). Telefonda src/sunucu/yerel.js
@@ -158,6 +158,13 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - 19.2 (27 Aralık, Murat: "Özellikle Kaos Düellosu oyunu için benzersiz kaliteli ses efekleri ürettir. Sanırım çoğu ses efektti ortak"): 400 kart 32 sesi paylaşıyordu; artık her kartın (kd000…kd399), kahramanın (kg00…kg19) ve olayın (kx…) kendi sesi var.
   tema.js'te KD_KART kalktı, KD_NO kart adından ses bulur; `kahramanli` kahraman gücünün kime ait olduğunu görünümden çıkarır. Yalnız uygulama değişti. Tarifler araclar/stable-audio/kaos.txt, kaosolay.txt; üretim toplu.py (4 sn'lik deneme 4,7 sn sürer), seçme kaossec.py (CLAP uyumu, birbirine benzemezlik).
   Denenen: bir kartın iki-üç denemesi; uyumu düşük 75 tarif daha somut yazılıp yeniden üretildi. Seçimler ölçümle yapıldı, kulakla dinlenmedi. Ses 26 MB'tan 36 MB'a çıktı.
+- 19.3 (27 Aralık, Murat: "Bahtiyar sanırım bazı sesleri duyamıyor, ses oynatıcısıyla alakalı bir problem oluyor olabilir. Ard arda çalan efektlerden dolayı"): kök neden bulundu: çalınan her farklı ses kendi oynatıcısını hiç kapatmıyordu,
+  Android uygulama başına 40 ses kanalı verir, dolunca yeni sesler sessiz kalır. src/ses/havuz.js: en çok 12 (iPhone'da 24) açık oynatıcı, en eskisi kapanır; hata veren atılıp yeniden denenir. Yeni oynatıcıyı elle açma, `cal` kullan. Android telefonda doğrulanmadı. testler/havuz.test.js.
+- 20.0 (27 Aralık, Murat kendi tasarımını yazısız gönderdi: demir_taht_tasarim.zip; önceki üçü gibi oyuna eklendi. Aynı anda: "Oyunun tasarım dilini unutma ki sürekli aynı şeyleri düzelttirmek zorunda kalmayalım"): Demir Taht (src/oyunlar/demirtaht.js, demirtahtveri.js;
+  şartname belgeler/DEMIR-TAHT.md, -KARTLAR, -HARITA, -METINLER). Benim yorumlarım demirtaht.js'in başında yazılı. Şartnamede olmayıp eklediğim iki kural: çarpma sura 5 hasar verir (yoksa oyuncu surun önünde turlarca kalıyordu, zarların yarısı boşa gidiyordu) ve 60, 120, 180 altına kart alma
+  (altın birikip işe yaramıyordu). Bot kişiliği hükümdara göre kendiliğinden, ayarda sorulmaz (9.0 kuralı). Şartnamedeki ekran çizimi değil bizim düzenimiz kullanıldı. Akış Olay Ufku'nunkidir: d.adim + d.kuyruk; kazanç ve kayıplar `ver()` ile tek cümlede söylenir.
+  Yeni bölge türü `krallik`. sade.js: ferman da tek rakibe sorulmadan oynanır, barışı bozacak kart hep sorar. Dil motoru: "35 altın" artık fiil sanılmaz. "Demir Taht" adı tanınmış bir dizinin tahtına benzer: mağazadan önce Murat'a hatırlat. testler/demirtaht.test.js.
+  Denge (botlarla): Hazine Düşesi, Kara Yelken, Ejderha Beyi ve Siyah Gül güçlü; Işık Azizesi, Kızıl Simyacı, Ulu Mimar zayıf. Şartnamenin değerleri böyle.
 
 ## Sunucu
 - Galaktik'in Cloudflare hesabında ayrı Worker `masabasi`, ayrı Durable Object. Adresler src/sunucu/ayar.js (önce alan adı, sonra workers.dev yedeği); Murat yeni alan adı alınca başa eklenir.
@@ -171,7 +178,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - Murat (26 Aralık): "Dakika yemeyen güncellemeleri bana tekrardan sormadan yayınlayabilirsin… düzelttikten sonra tekrar sormana gerek yok". İstediği düzeltme bitip sınanınca main'e sormadan gönderilir (bu depo herkese açık, dakika gitmez).
   Kapsam yalnız uygulama güncellemesi: sunucu yenilemesi (gizli Deneme deposu, yaklaşık 2 dakika) ve APK derlemesi için yine sorulur.
 - Murat (27 Aralık): "Dakika harcayan güncellemeleri biriktirip toptan göndeririz". Sunucu işi bitince hemen yenileme teklif etme; burada biriktir, o isteyince ya da birkaç iş olunca tek seferde sor.
-  SUNUCUDA BEKLEYEN: 18.5 (turlar arası 10 saniye, Bin Mil el sonu sözü), 18.7 (çıkan ile başka uygulamaya geçeni ayırma), 19.0 (masa.js: "toplam 7n" gibi sayı sonuna yapışan n). Yenilenince bu satırı boşalt.
+  SUNUCUDA BEKLEYEN: 18.5 (turlar arası 10 saniye, Bin Mil el sonu sözü), 18.7 (çıkan ile başka uygulamaya geçeni ayırma), 19.0 (masa.js: "toplam 7n" gibi sayı sonuna yapışan n), 20.0 (Demir Taht; SUNUCU YENİLENMEDEN uygulama güncellemesi main'e GÖNDERİLMEZ, yoksa oyun seçilir ama masa kurulamaz). Yenilenince bu satırı boşalt.
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,
   EXPO_GO_BAGLANTISI satırı. Anahtar yoksa atlar; o zaman Expo iş akışı yayin.yml (mcp workflow_run).
 - runtimeVersion = sürüm 1.0.0. Aethelis APK'sı main kanalı 0.1.0'da; ona güncelleme gitmez.

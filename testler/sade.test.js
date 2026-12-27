@@ -20,3 +20,7 @@ test('Uno, yedi el değiştirir, iki kişi', () => { const [d, s] = gez('renk', 
 test('Son Viraj iki kişi', () => { const [d, s] = gez('sonviraj', 2); expect(d).toBeGreaterThan(5); expect(s).toBe(0); });
 test('Son Viraj dört kişide tek hedef yine sorulur', () => { const g = { bolgeler: [{ ogeler: [{ e: 'x', secenek: [{ e: 'Bora', h: { k: 'kart', c: 'A1', h: 1 } }] }] }], eylemler: [] }; expect(sade(g, 4).bolgeler[0].ogeler[0].h).toBe(undefined); expect(sade(g, 2).bolgeler[0].ogeler[0].h.h).toBe(1); });
 test('ipotek gibi tek iş sorulmadan yapılmaz', () => { const g = { bolgeler: [{ ogeler: [{ e: 'x', secenek: [{ e: 'İpotek et', h: { k: 'ipotek', i: 3 } }] }] }], eylemler: [] }; expect(sade(g, 2).bolgeler[0].ogeler[0].secenek.length).toBe(1); });
+test('Demir Taht: tek rakibe kart ve ferman sorulmaz, barış bozulacaksa sorulur', () => {
+  const g = (e, h) => ({ bolgeler: [{ ogeler: [{ e: 'Kart', secenek: [{ e, h }], soru: 'Kart' }] }], eylemler: [] }), bak = (x, n) => sade(x, n).bolgeler[0].ogeler[0];
+  expect(bak(g('Ada, 40 can', { k: 'kart', c: 'k12', h: 1 }), 2).h).toBeTruthy(); expect(bak(g('Ada, 40 can', { k: 'ferman', h: 1 }), 2).h).toBeTruthy(); expect(bak(g('Ada, 40 can, barış bozulur', { k: 'kart', c: 'k12', h: 1 }), 2).h).toBeUndefined(); expect(bak(g('Ada, 40 can', { k: 'ferman', h: 1 }), 3).h).toBeUndefined();
+});

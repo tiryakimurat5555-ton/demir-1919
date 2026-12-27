@@ -1,0 +1,192 @@
+# Son Viraj sesleri: vk kart (sonvirajveri.js sırası), vs sınıf, vo ortam olayı (sonviraj.js OLAY, 5 × 5), vr bölge, vh hava, vp parça, vc kombo, vx oyunun olayları: ad|tarif. Tarif kartın oyunda ne yaptığını anlatır.
+# Üretirken eklenen:, car racing sound effect, realistic field recording foley, starts immediately, close microphone, detailed, high quality, no music, no speech
+vk00|Handful of nails scattered on asphalt, then a car tire punctured and car braking to a stop
+vk01|Car tires screeching in a spin and car reversing with gear whine
+vk02|Car wheel splashing thick mud onto another car
+vk03|Police radar beep replaced by short siren whoop and car pulling over on gravel
+vk04|Powerful blast shockwave pushing cars back with glass and metal rattling
+vk05|Overheated car engine hissing steam with engine sputtering
+vk06|Fuel siphoned through a hose, gurgling gasoline into a canister
+vk07|Car sliding on cracking ice, ice breaking under tires
+vk08|Heavy cargo load dropped into a truck bed, suspension creaking
+vk09|Car tire bursting loudly and rim grinding on asphalt
+vk10|Car headlight glass shattering
+vk11|Multiple cars crashing one after another in a pile-up
+vk12|Clockwork timer ticking, magnetic device clamped under a car
+vk13|Strong crosswind gust hitting a moving car
+vk14|Many cardboard boxes falling from a truck and tumbling on the road
+vk15|Gasoline leaking and dripping fast from a car tank onto asphalt
+vk16|Heavy steel plate locked onto a car door
+vk17|Two heavy steel armor plates bolted onto a car one after another
+vk18|Pen signing a paper and rubber stamp hit on a desk
+vk19|Metal object bouncing off a large mirror panel and flying back
+vk20|Tow truck winch chain pulling a stuck car free, engine starting
+vk21|Thick rubber car bumper installed with a solid thump
+vk22|Spare tire mounted, lug nuts tightened with an impact wrench, car driving off
+vk23|Two cars driving side by side and a metal shield door closing
+vk24|Garage roller shutter closing fully with car engine idling inside
+vk25|Hard panic braking with tires squealing, then car accelerating
+vk26|Jerry can of fuel poured into a car tank, cap closed, engine starting
+vk27|Hidden metal panel sliding out of a car body with a mechanical lock
+vk28|Crane hook grabbing a car and lifting it with steel cable tension
+vk29|Car mechanical switches flipped and suspension adjusting with hydraulic sound
+vk30|Nitrous oxide burst in a race car with explosive acceleration
+vk31|Car accelerating gently with a smooth gear shift
+vk32|Supercharger whine rising in a powerful car engine
+vk33|Two race cars, second one following and overtaking the first with a whoosh
+vk34|Single die shaken in a metal cup and slammed on a car hood
+vk35|Fast car squeezing past another car with close whoosh and mirror clip
+vk36|Two cars crossing and swapping lanes with fast tire squeals
+vk37|Strong wind changing to rain then sand, stage scenery shifting
+vk38|Car horn beep and truck pushing a car forward, engines revving
+vk39|Two quick gear shifts and double engine rev
+vk40|Deck of cards shuffled fast on a car seat
+vk41|Paper card pulled from a deck and flicked into the wind
+vk42|Car engine drawing in air deeply then surging forward with wind
+vk43|Exhausted car engine coughing then roaring in a final full throttle sprint
+vk44|Mechanic ratchet wrench and hydraulic jack in a quick repair, engine running well
+vk45|Wrench loosening a bolt and car part falling off with clatter
+vk46|Car jack lifting a car and a metal part swapped into place
+vk47|Clamp locking on a brake disc with grinding metal
+vk48|License plate screwed onto a car with a small screwdriver
+vk49|Car speeding on a bumpy dirt shortcut through bushes
+vk50|Smoke grenade hissing out thick smoke while a car drives away
+vk51|Border barrier gate raised and passport stamped, car passing through
+vk52|Sharp corner drift with long tire screech
+vk53|Car reversing fast then handbrake turning around with tires squealing
+vk54|Handbrake pulled hard, car sliding 180 degrees
+vk55|Burnout with tires spinning and smoking on asphalt
+vk56|Pile of scrap metal dumped on the road as a barricade
+vk57|Car parts ripped off with crowbar and metal tearing
+vk58|Large electromagnet humming and grabbing metal with a clang
+vk59|Scrap metal crushed in a compactor
+vk60|Two trucks closing up in convoy, air brakes and short horn
+vk61|Two metal shields clanging together
+vk62|Lead truck air horn and strong diesel engine pulling ahead
+vk63|CB radio squelch click with static
+vk64|Coin flipped, spinning and landing on a metal table
+vk65|Large wheel of fortune spinning with clicking pins
+vk66|Two dice thrown on a casino table with chips stacked
+vk67|Weighted die tapped and rolled slowly on wood
+vk68|Police helicopter flying overhead with rotor blades
+vk69|Tow truck hooking a car with chain and barrier dropped
+vk70|Ticket printed and torn off a machine, police pen writing
+vk71|Metal police spike strip and road barriers placed on asphalt
+vk72|Heavy truck trailer passing with metal walls rattling
+vk73|Truck swerving and air brakes blocking the road, tires skidding behind
+vk74|Several heavy trucks driving together with deep diesel engines
+vk75|Very loud truck air horn blast at close range
+vs00|Mechanic garage, impact wrench and tool dropped on a tray
+vs01|Smuggler car trunk closed quietly and engine started softly
+vs02|Drift car engine revving with turbo flutter and tire chirp
+vs03|Junkyard scrap metal handled and dropped
+vs04|Convoy truck starting with air brake release and radio click
+vs05|Casino chips and dice handled in a car
+vs06|Police car door shut and single siren whoop
+vs07|Big truck diesel engine starting
+vo00|Several cars driving off together at a green traffic light
+vo01|Car braking at a crosswalk, brakes squealing softly to a stop
+vo02|Traffic police whistle blown twice
+vo03|Road repair jackhammer on asphalt
+vo04|Car driving through a narrow echoing alley
+vo05|Car speeding freely on an open highway lane
+vo06|Speed camera shutter click and flash with passing car
+vo07|Long truck convoy passing on a highway
+vo08|Gas station door bell and coffee cup, car engine turned off
+vo09|Car hitting a deep pothole with suspension bang
+vo10|Car slipping on black ice with a sliding hiss
+vo11|Snow avalanche rumbling down a mountain
+vo12|Car engine struggling up a steep icy slope, tires slipping
+vo13|Mountain cabin wooden door opening with fireplace and toolbox
+vo14|Snow chains fitted on a car tire and rattling
+vo15|Car wheels spinning stuck in a deep swamp
+vo16|Car driving through branches on a hidden forest path
+vo17|Tree cracking and falling across a road
+vo18|Forest scrapyard, rummaging through rusty metal
+vo19|Thick fog, distant muffled car horn
+vo20|Shimmering hot desert wind with a faint car passing far away
+vo21|Sand tornado swirling around a car
+vo22|Desert oasis water pouring and splashing
+vo23|Engine boiling over in extreme heat with radiator steam
+vo24|Nitro boost on the final straight, car at top speed
+vr00|Car entering a busy city street with traffic
+vr01|Car merging onto a fast highway
+vr02|Car tires on snow with mountain wind
+vr03|Car driving into wet mud in a forest
+vr04|Car driving onto desert sand with hot wind
+vh00|Birds and light breeze by a road, car passing
+vh01|Heavy rain on a car roof with thunder
+vh02|Foghorn-like wind at night and crickets by a road
+vp00|Twin turbo spooling up with a strong engine
+vp01|Quiet muffled car exhaust purring
+vp02|Car cooling fan running and water flowing in radiator
+vp03|Car ignition sparking fast and engine catching instantly
+vp04|Freezing gas released into a metal engine
+vp05|Studded winter tire rolling on ice, crunching
+vp06|Rubber tank tracks rolling through mud
+vp07|Solid rubber tire bounced heavily on concrete
+vp08|Wide tire dropped and rolling on asphalt
+vp09|Soft racing tire heated and squeaking on asphalt
+vxsira|Car turn signal clicking twice and key turned
+vxkazan|Race crowd cheering in the stands as cars pass the finish
+vxkaybet|Car engine dying and rolling to a stop
+vxzar|Two dice thrown on a car dashboard
+vxzar_2|Dice rolled on a metal toolbox
+vxzar_3|Dice thrown on a wooden table
+vxkisa|Car accelerating briefly in first gear
+vxkisa_2|Car pulling away quickly with short engine rev
+vxuzun|Race car accelerating through gears at full throttle
+vxuzun_2|Sports car flying past at high speed
+vxbekle|Car engine idling and stopped with parking brake
+vxdur|Hard braking with tires screeching to a full stop
+vxyavas|Car engine slowing down with downshift
+vxters|Car spinning around with tires screeching
+vxtersgit|Car reversing fast with gear whine
+vxgeri|Car pushed backwards, tires dragging on asphalt
+vxkalkan|Steel plate clicked into place on a car
+vxkalkantut|Heavy impact blocked by a thick metal plate
+vxkalkangit|Metal armor plate breaking off and falling on the road
+vxayna|Impact bouncing back off a mirror with glass ring
+vxruzgar|Car slipstreaming close behind another, wind whoosh
+vxomuz|Two cars bumping door to door
+vxtampon|Bumper to bumper car collision
+vxsurtun|Car bodies scraping with metal sparks
+vxgolge|Large truck passing very close with air rush
+vxkonvoy|Two cars honking friendly and driving off together
+vxit|Heavy truck ramming a car backwards
+vxcek|Paper card drawn from a deck
+vxcek_2|Playing card slid off a stack
+vxat|Playing card tossed onto a table
+vxat_2|Card dropped on a pile
+vxdagit|Playing cards dealt quickly
+vxdus|Papers blown out of a car window
+vxtakas|Two people exchanging paper cards by hand
+vxkarma|Many cards passed around and shuffled
+vxseviye|Gear shift up and engine tone rising with pit crew clap
+vxgorev|Pit crew cheering and clapping briefly
+vxsandik|Metal toolbox opened with parts inside
+vxhurdaver|Metal part thrown onto a scrap heap
+vxfinis|Race car crossing the finish line with crowd roar
+vxetap|Stadium crowd applause and air horn
+vxtuzakkur|Magnetic device snapping onto metal under a car
+vxtuzakpat|Explosion under a car lifting it
+vxradar|Police siren whoop and tires braking
+vxtoparla|Quick wrench turns and hood closed
+vxyon|Steering wheel corrected, tires chirp and car driving straight
+vxsiyril|Car dodging quickly around an obstacle
+vxbatak|Car powering out of deep mud
+vxagac|Tree falling with a crash onto asphalt
+vxkum|Sandstorm hitting a car windshield
+vxsavrul|Car blown sideways by strong wind
+vxsans|Coin dropped and rolling away
+vxgazyok|Car engine coughing, throttle not responding
+vctakip|two cars chasing at full speed and overtaking
+vcbuz|Car sliding on ice and pushing another car
+vcnitro|Double nitro explosion with huge engine roar
+vcyansima|Two metal and glass ricochets in a row
+vchurda|Scrap metal explosion scattering on the road
+vckaptan|Convoy of trucks sounding air horns together and accelerating
+vckumar|Casino slot win, coins pouring out and engine rev
+vckiskac|Two police cars closing in with sirens and tires braking
+vctemiz|Car freed from a tow chain and accelerating cleanly away
+vczirh|Armored car ramming through a metal barrier

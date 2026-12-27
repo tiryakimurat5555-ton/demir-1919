@@ -5605,3 +5605,895 @@ toplam {0}	insgesamt {0}
 Gizli görev	Geheimauftrag
 Tapuların	Besitzkarten
 Duraklar	Stationen
+Krallığın	Dein Reich
+altın	Gold
+okçu	Bogenschützen
+süvari	Reiter
+kuşatma makinesi	Belagerungsmaschinen
+{0} yitirdi	hat {0} verloren
+{0}, {1} yitirdi	{0}, hat {1} verloren
+borcuna karşılık {0} yitirdi	hat für die Schulden {0} verloren
+{0} asker	{0} Soldaten
+kalesiz, arazisiz ve altınsız kaldı	hat keine Burg, kein Land und kein Gold mehr
+krallığını yitirdi, elendi	hat das Reich verloren und ist ausgeschieden
+Krallığın yıkıldı, elendin	Dein Reich ist gefallen, du bist ausgeschieden
+{0} hasar aldı, {1} canı kaldı	hat {0} Schaden genommen, noch {1} Leben
+{0} hasar aldın, {1} canın kaldı	Du hast {0} Schaden genommen, noch {1} Leben
+yanan {0}	brennend, {0}
+{0}. kareye {1} dikti	hat auf Feld {0} gebaut: {1}
+{0}. karedeki {1} {2} hasar aldı, {3} canı kaldı.	Feld {0}, {1}: {2} Schaden, noch {3} Leben.
+{0}. karedeki {1} yıkıldı.	Feld {0}, {1}: zerstört.
+barışı bozdu, 30 altın verdi	hat den Frieden gebrochen und 30 Gold gezahlt
+barışı bozdu, antlaşma bozucu oldu, {0} moral ve 60 altın yitirdi	hat den Frieden gebrochen, gilt als Eidbrecher, hat {0} Moral und 60 Gold verloren
+kervanını korudu, yağmalanmadı	hat die Karawane geschützt und wurde nicht geplündert ¦ hast die Karawane geschützt und wurdest nicht geplündert
+{0} oyuncusunda alacak bir şey bulamadı	hat bei {0:d} nichts gefunden
+{0} altın	{0} Gold
+Zindan'a düştü	ist in den Kerker gekommen
+sabotajı önceden öğrendi ve engelledi	hat von der Sabotage erfahren und sie verhindert
+{0}. kareye gizli hendek kurdun	Du hast auf Feld {0} eine verborgene Grube gelegt
+{0} oyuncusunun {1} kartını kopyaladı	hat {1} Karten von {0:d} kopiert
+{0}: kartı yok.	{0}: keine Karten.
+{0} ile {1} {2} karesinde karşılaştı, güçler eşit.	{0} und {1} haben sich getroffen: {2}. Gleich stark.
+Meydan savaşı: {0} {1}, {2} {3} güçle. {4} kazandı.	Feldschlacht: {0} mit {1}, {2} mit {3} Stärke. {4} hat gewonnen.
+Meydan savaşı: sen {0}, {1} {2} güçle. Kazandın.	Feldschlacht: du mit {0}, {1} mit {2} Stärke. Du hast gewonnen.
+Meydan savaşı: {0} {1}, sen {2} güçle. Yenildin.	Feldschlacht: {0} mit {1}, du mit {2} Stärke. Du hast verloren.
+{0} altın ganimet aldı	hat {0} Gold erbeutet
+{0} karesini {1} güçle kuşatıp aldı	hat {0} mit {1} Stärke belagert und erobert
+{0} karesini {1} güçle kuşattı, alamadı, garnizonda {2} can kaldı	hat {0} mit {1} Stärke belagert, ohne Erfolg, Garnison noch {2} Leben
+Başkent'ten geçti	ist durch die Hauptstadt gezogen
+{0} oyuncusunun gizli hendeğine düştü	ist in [0:die verborgene Grube von {0:d}|deine verborgene Grube] gefallen
+{0} karesinde {1} oyuncusunun okçularına yakalandı	ist ins Schussfeld [1:der Bogenschützen von {1:d}|deiner Bogenschützen] geraten: {0}
+{0}. karede {1} oyuncusunun suruna çarptı: {2}. {3}. karede kaldı	ist auf Feld {0} gegen die Mauer von {1:d} geprallt: {2}. Steht auf Feld {3}
+{0}. karede {1} oyuncusunun suruna çarptın: {2}. {3}. karedesin	Du bist auf Feld {0} gegen die Mauer von {1} geprallt: {2}. Du stehst auf Feld {3}
+yıkılan surdan {0}. kareye girdi	ist durch die Bresche auf Feld {0} gezogen
+{0}. karedeki surun {1} geçti	ist an der Mauer auf Feld {0} vorbeigekommen: {1}
+altından	unten hindurch
+üstünden	oben drüber
+{0}. kareye geldi: {1}	ist auf Feld {0} angekommen: {1}
+{0}. kare, {1}	Feld {0}, {1}
+{0}. kareye gitti: {1}	ist auf Feld {0} gezogen: {1}
+bataklığa saplandı, sonraki zarı 2 eksik	ist im Sumpf stecken geblieben, nächster Wurf 2 weniger
+Bataklığa saplandın, sonraki zarın 2 eksik	Du steckst im Sumpf, dein nächster Wurf zählt 2 weniger
+Gizli görevin: {0}. {1}.	Dein geheimer Auftrag: {0}. {1}.
+gizli görevini tamamladı: {0}	hat den geheimen Auftrag erfüllt: {0}
+Şu anda sur dikecek yerin yok.	Im Moment gibt es keinen Platz für eine Mauer.
+{0} ile {1} arasında {2} turluk barış.	Frieden zwischen {0} und {1} für {2} Runden.
+{0} konseyi topladı: {1}.	{0} hat den Rat einberufen: {1}.
+Konsey: {0}.	Rat: {0}.
+seçti: {0}	hat gewählt: {0}
+Seçtin: {0}	Du hast gewählt: {0}
+asker firar etti	Soldaten sind geflohen
+söylenti doğruymuş	das Gerücht stimmte
+turnuvada {0} attı	hat beim Turnier {0} gewürfelt
+{0} için {1}: {2}.	{1} für {0}: {2}.
+{0} hikâyesini bitirdi: {1}	hat die Geschichte {0} beendet: {1}
+{0} tamam: {1}, {2}	{0} abgeschlossen: {1}, {2}
+şansı yaver gitti	hat Glück gehabt
+şansı tutmadı	hat kein Glück gehabt
+{0} Mühürlü Kader açtı: {1}, {2}.	{0} hat ein Versiegeltes Schicksal geöffnet: {1}, {2}.
+Mühürlü Kader: {0}, {1}.	Versiegeltes Schicksal: {0}, {1}.
+{0} kalesinin {1} altın gelirini aldı	hat die Einnahmen dieser Burg bekommen: {0}, {1} Gold
+gelir topladı: {0}	hat Einnahmen bekommen: {0}
+Gelirin {0}. {1} altının var	Deine Einnahmen: {0}. Du hast {1} Gold
+moral düşük, 1 piyadesi firar etti	hat niedrige Moral, 1 Infanterie ist geflohen
+Moralin düşük, 1 piyaden firar etti	Deine Moral ist niedrig, 1 Infanterie ist geflohen
+Zindan'da	ist im Kerker
+Zindan'dasın. Çıkmak {0} altın	Du bist im Kerker. Der Ausgang kostet {0} Gold
+karantinada, bu tur gitmiyor	ist in Quarantäne und bleibt diese Runde stehen ¦ bist in Quarantäne und bleibst diese Runde stehen
+Karantinadasın, bu tur yerinde kalıyorsun	Du bist in Quarantäne und bleibst diese Runde stehen
+{0} kaleyi bir tur korudu	hat {0} Burgen eine ganze Runde gehalten
+{0} kaleyi elinde tutuyor, bir tur korursa kazanır	hat {0} Burgen und gewinnt nach einer weiteren Runde ¦ hast {0} Burgen und gewinnst nach einer weiteren Runde
+{0} kale elinde, bir tur korursan kazanırsın	Du hast {0} Burgen, halte sie eine Runde und du gewinnst
+Takımlar arasındaki barış bitti.	Der Frieden zwischen den Teams ist vorbei.
+{0} ile {1} arasındaki barış bitti.	Der Frieden zwischen {0} und {1} ist vorbei.
+{0} geldi: {1}.	{0} ist da: {1}.
+Ejderha uçup gitti.	Der Drache ist weggeflogen.
+Kızgın ejderha indi: {0}.	Ein wütender Drache ist gelandet: {0}.
+{0}. karede Mühürlü Kader belirdi.	Auf Feld {0} ist ein Versiegeltes Schicksal erschienen.
+{0}. karedeki surunu Dikenli Sur yaptı	hat die Mauer auf Feld {0} zur Stachelmauer ausgebaut
+{0}. karedeki surun Dikenli Sur oldu	Deine Mauer auf Feld {0} ist jetzt eine Stachelmauer
+{0}. karedeki surunu yanan sura çevirdi	hat die Mauer auf Feld {0} zur Feuermauer gemacht
+{0}. karedeki surun yanan sur oldu	Deine Mauer auf Feld {0} ist jetzt eine Feuermauer
+{0} karesindeki binasını yükseltti: {1}	hat das Gebäude ausgebaut: {0}, {1}
+{0}: {1} oldu	{0}: jetzt {1}
+Gizli hendek {0}. karede.	Deine verborgene Grube ist auf Feld {0}.
+{0}. karedeki surunu onardı, {1} can	hat die Mauer auf Feld {0} repariert, {1} Leben
+{0}. karedeki surun {1} can oldu	Deine Mauer auf Feld {0} hat jetzt {1} Leben
+{0} kartın yandı	Deine Karte ist verbrannt: {0}
+elini rakibine gösterdi	musste einem Gegner die Hand zeigen ¦ musstest einem Gegner die Hand zeigen
+Rakibin elini gördü, {0} iki kat pahalandı	Ein Gegner hat deine Hand gesehen, {0} kostet jetzt das Doppelte
+{0} bir tur kalkan vermeyecek.	{0} gibt eine Runde lang kein Schild.
+daha çok fidye ödeyecek	muss mehr Lösegeld zahlen ¦ musst mehr Lösegeld zahlen
+Fidyen {0} altın oldu	Dein Lösegeld beträgt jetzt {0} Gold
+Zindan'dan çıktı	ist aus dem Kerker gekommen
+önündeki {0} tuzağı temizledi	hat {0} Fallen voraus entfernt
+önünde tuzak bulmadı	hat voraus keine Fallen gefunden
+{0} karesindeki bina bir seviye düştü.	Das Gebäude ist eine Stufe gesunken: {0}.
+{0} garnizonu {1} hasar aldı, {2} canı kaldı.	Garnison, {0}: {1} Schaden, noch {2} Leben.
+{0} garnizonu dağıldı, kale sahipsiz kaldı.	Die Garnison ist zerfallen: {0}. Die Burg gehört niemandem.
+ferman yayımladı: {0}	hat einen Erlass verkündet: {0}
+Fermanın: {0}	Dein Erlass: {0}
+deney geri tepti	der Versuch ging schief
+{0} karesini {1} altına aldı	hat {0} für {1} Gold gekauft
+{0} senin oldu. {1} altının kaldı	{0} gehört dir. Du hast noch {1} Gold
+{0} oyuncusuna {1} altın geçiş vergisi ödedi	hat {1} Gold Zoll an {0:a} gezahlt
+{0} karesini {1} oyuncusundan {2} altına devraldı	hat {0} von {1:d} für {2} Gold übernommen
+{0} oyuncusuna 50 altın bıraktı	hat 50 Gold für {0:a} dagelassen
+20 taşı 35 altına çevirdi	hat 20 Stein in 35 Gold getauscht
+40 altına 20 taş aldı	hat 20 Stein für 40 Gold gekauft
+bir kartını yeniledi	hat eine Karte getauscht
+gizli görevini değiştirdi	hat den geheimen Auftrag gewechselt
+ejderhayı saldı	hat den Drachen losgelassen
+simyacıya iş verdi	hat den Alchemisten beauftragt
+{0} oyuncusunun barış teklifini geri çevirdi	hat [0:das Friedensangebot von {0:d}|dein Friedensangebot] abgelehnt
+{0} kalesini {1}. seviyeye yükseltti	hat {0} auf Stufe {1} ausgebaut
+{0} karesine sıçradı	ist gesprungen: {0}
+hükümdarını seçti: {0}	hat gewählt: {0}
+Demir Taht	Eiserner Thron
+Krallık yolunda ilerle, kaleleri al, rakiplerinin önüne sur dik. Rakip kaleyi yıkan ya da dört kaleyi tutan kazanır.	Zieh über die Königsstraße, nimm Burgen ein und baue Mauern vor deine Gegner. Wer die gegnerische Burg zerstört oder alle vier Burgen hält, gewinnt.
+Krallık yolu 40 karedir. Herkes Başkent'ten başlar ve bir hükümdar seçer. Ana kalenin canı biterse elenirsin. Dört sahipsiz kaleyi bir tur boyunca elinde tutan da kazanır.	Die Königsstraße hat 40 Felder. Alle starten in der Hauptstadt und wählen einen Herrscher. Hat deine Hauptburg kein Leben mehr, scheidest du aus. Wer alle vier freien Burgen eine Runde lang hält, gewinnt auch.
+Sıran gelince kalelerin ve arazilerin gelir verir. Zardan önce ve sonra kart oynar, barış önerirsin. Turda bir sur diker, bir bina kurar ya da yükseltirsin. 60 altına bir kart alabilirsin, aynı turda ikincisi 120, üçüncüsü 180 altındır. Zar atınca bastığın kare işler. İşin bitince turu bitirirsin.	Zu Beginn deines Zugs bringen Burgen und Ländereien Einnahmen. Vor und nach dem Wurf kannst du Karten spielen und Frieden anbieten. Pro Zug baust du höchstens eine Mauer und baust oder verbesserst ein Gebäude. Eine Karte kostet 60 Gold, die zweite im selben Zug 120, die dritte 180. Nach dem Wurf wirkt das Feld, auf dem du landest. Bist du fertig, beendest du den Zug.
+Suru bir rakibinin 2 ile 6 kare önüne dikersin. Çarpan rakip bir önceki karede durur, kalan adımları yanar. En çok üç surun olur, yan yana iki kareye sur dikilmez. Kendi surundan ve arkadaşının surundan geçersin.	Du baust eine Mauer 2 bis 6 Felder vor einen Gegner. Wer dagegenprallt, bleibt auf dem Feld davor stehen, die übrigen Schritte verfallen. Du hast höchstens drei Mauern, nie auf zwei Feldern nebeneinander. Durch eigene Mauern und die deines Teams kommst du hindurch.
+{0}: {1} altın, {2} taş, {3} can. Çarpan {4} piyade yitirir, kalesi {5} hasar alır.	{0}: {1} Gold, {2} Stein, {3} Leben. Wer dagegenprallt, verliert {4} Infanterie, die Burg nimmt {5} Schaden.
+{0}: {1} altın, {2} taş, {3} can. Çarpan {4} piyade yitirir.	{0}: {1} Gold, {2} Stein, {3} Leben. Wer dagegenprallt, verliert {4} Infanterie.
+{0}: {1} altın, {2} taş, {3} can.	{0}: {1} Gold, {2} Stein, {3} Leben.
+Her çarpma sura 5 hasar verir. İki kuşatma makinen varsa önündeki sura turda bir kez saldırabilirsin. İki kuşatma makinesi ve dört piyadesi olan çarparken 4 hasar daha verir.	Jeder Aufprall macht der Mauer 5 Schaden. Mit zwei Belagerungsmaschinen kannst du die Mauer vor dir einmal pro Zug angreifen. Mit zwei Belagerungsmaschinen und vier Infanterie macht der Aufprall 4 Schaden mehr.
+Sahipsiz kaleyi altınla ya da orduyla alırsın. Rakibin karesine basınca geçiş vergisi öder, kuşatır ya da değerinin iki katına devralırsın. 3. seviye yapı satın alınamaz.	Eine freie Burg nimmst du mit Gold oder mit deinem Heer. Auf dem Feld eines Gegners zahlst du Zoll, belagerst es oder übernimmst es zum doppelten Wert. Ein Bau der Stufe 3 ist nicht käuflich.
+Kuşatma gücün: her piyade 1, her kuşatma makinesi 3. Garnizonun canını bitirirsen yapı senin olur. Kuşatma iki askerine mal olur.	Deine Belagerungsstärke: 1 pro Infanterie, 3 pro Belagerungsmaschine. Ist die Garnison besiegt, gehört der Bau dir. Eine Belagerung kostet zwei Soldaten.
+Kale 2. seviyeye 90 altın, 20 taşa, 3. seviyeye 130 altın, 30 taşa çıkar. Garnizonu 10, 16 ve 24 candır.	Eine Burg kommt für 90 Gold und 20 Stein auf Stufe 2, für 130 Gold und 30 Stein auf Stufe 3. Ihre Garnison hat 10, 16 und 24 Leben.
+Rakiple aynı karede durursan meydan savaşı olur: piyade ve okçu 1, süvari 2 güç. Kaybeden iki asker ve 30 altın yitirir.	Hältst du auf dem Feld eines Gegners, gibt es eine Feldschlacht: Infanterie und Bogenschützen zählen 1, Reiter 2. Wer verliert, büßt zwei Soldaten und 30 Gold ein.
+Asker önce piyadeden, sonra süvari, okçu ve kuşatma makinesinden eksilir. İki süvarin varsa zarına 1 ekleyebilirsin. Beş piyade ve üç okçu kalene gelen hasarı 1 azaltır.	Verluste treffen zuerst Infanterie, dann Reiter, Bogenschützen und Belagerungsmaschinen. Mit zwei Reitern darfst du zum Wurf 1 addieren. Fünf Infanterie und drei Bogenschützen senken den Schaden an deiner Burg um 1.
+Moralin 80 ve üstündeyse saldırıların 2 fazla vurur. 30'un altındaysa her tur bir piyade firar eder.	Ab 80 Moral machen deine Angriffe 2 Schaden mehr. Unter 30 flieht jede Runde eine Infanterie.
+Barış iki ya da üç tur sürer: saldırı ve meydan savaşı olmaz, iki taraf tur başı 30 altın alır. Bozan 25 moral ve 60 altın yitirir, üç tur antlaşma bozucu sayılır.	Frieden dauert zwei oder drei Runden: keine Angriffe, keine Feldschlacht, beide Seiten bekommen 30 Gold pro Zug. Wer ihn bricht, verliert 25 Moral und 60 Gold und gilt drei Runden als Eidbrecher.
+30 tur dolarsa krallık puanı en yüksek olan kazanır: can, asker, her 20 altın 1, her yapı 5, her kale 15 fazla.	Nach 30 Runden gewinnt die höchste Reichswertung: Leben, Soldaten, 1 je 20 Gold, 5 je Bau, 15 mehr je Burg.
+Altının yetmezse borcun her 15 altını için bir asker, askerin de yoksa 1 can gider.	Reicht dein Gold nicht, kosten je 15 Gold Schulden einen Soldaten, ohne Soldaten 1 Leben.
+Zindan'a düşen bir tur bekler ya da fidye öder. Mühürlü Kader üç turda bir haritaya düşer, açılana dek içini kimse bilmez. Altı turda bir kızgın ejderha bir bölgeye iner; dört okçuyla ya da 60 altınla kovan 100 altın ve 15 moral alır.	Im Kerker wartest du einen Zug oder zahlst Lösegeld. Alle drei Runden erscheint ein Versiegeltes Schicksal, den Inhalt kennt vorher niemand. Alle sechs Runden landet ein wütender Drache in einer Gegend; wer ihn mit vier Bogenschützen oder 60 Gold vertreibt, bekommt 100 Gold und 15 Moral.
+Herkesin bir gizli görevi vardır. Konsey, kart ve efsane karelerinde hükümdarının üç aşamalı hikâyesi çıkabilir.	Alle haben einen geheimen Auftrag. Auf Rats-, Karten- und Legendenfeldern kann die dreiteilige Geschichte deines Herrschers erscheinen.
+Hükümdar: {0}	Herrscher: {0}
+{0} can, {1} altın, {2} taş. {3}. {4}. {5}, üç turda bir: {6}.	{0} Leben, {1} Gold, {2} Stein. {3}. {4}. {5}, alle drei Züge: {6}.
+Bina: {0}	Gebäude: {0}
+{0}, {1} altın: {2}	{0}, {1} Gold: {2}
+Mevsimler	Jahreszeiten
+Dört turda bir değişir. {0}.	Sie wechseln alle vier Runden. {0}.
+Dört kişiyle. Birer atlayarak oturanlar takımdır. Arkadaşının surundan ve karesinden bedava geçersin, ona altın ya da asker bırakabilirsin. Burçlar iki kaleye de kalkan verir.	Zu viert. Wer sich gegenübersitzt, bildet ein Team. Du kommst kostenlos durch Mauern und Felder deines Teams und kannst Gold oder Soldaten dalassen. Wachtürme geben beiden Burgen Schild.
+Kazanma	Sieg
+Kale yıkımı	Burg zerstören
+Üç kale tutmak da kazandırır	Drei Burgen gewinnen auch
+Kale canı	Leben der Burg
+30, hızlı	30, schnell
+Tek zar	Ein Würfel
+Çift zar	Zwei Würfel
+Barış	Frieden
+{0} altına bir kart aldı	hat für {0} Gold eine Karte gekauft
+önündeki sura saldırdı	hat die Mauer voraus angegriffen
+ejderhayı kovdu	hat den Drachen vertrieben
+{0} oyuncusuna {1} turluk barış önerdi	hat {0:d} Frieden für {1} Runden angeboten
+{0} altın fidye ödedi, Zindan'dan çıktı	hat {0} Gold Lösegeld gezahlt und ist aus dem Kerker gekommen
+Yükselt	Ausbauen
+Yükseltme	Nicht ausbauen
+30 altına iki karttan seç	Für 30 Gold aus zwei Karten wählen
+Bedava bir kart çek	Eine Karte gratis ziehen
+Geri çevir	Ablehnen
+ordusu yok	kein Heer
+antlaşma bozucu, {0} tur	Eidbrecher, {0} Runden
+sonraki zarı 2 eksik	nächster Wurf 2 weniger
+sonraki zarı yarım	nächster Wurf halbiert
+kelepçeli, zarı en çok 2	gefesselt, nächster Wurf höchstens 2
+sonraki tur altın geliri yok	nächster Zug ohne Goldeinnahmen
+yağmaya karşı korunuyor	vor Plünderung geschützt
+yarı hasar alıyor	nimmt halben Schaden
+barış, {0} tur	Frieden, {0} Runden
+{0}, {1}, {2} can	{0}, {1}, {2} Leben
+sahipsiz, {0} altın	frei, {0} Gold
+vergisi {0}	Zoll {0}
+Mühürlü Kader	Versiegeltes Schicksal
+ejderha bölgesi	Drachengebiet
+gizli hendeğin	deine verborgene Grube
+{0} oyuncusunun {1} kare önü	{1} Felder vor {0:d}
+barış bozulur	bricht den Frieden
+25 taşı 60 altına çevir	25 Stein in 60 Gold verwandeln
+40 altını 5 kalkana çevir	40 Gold in 5 Schild verwandeln
+{0}. karedeki {1}, barış bozulur	Feld {0}, {1}, bricht den Frieden
+{0}. karedeki {1}	Feld {0}, {1}
+ordu {0}	Heer {0}
+moral {0}	Moral {0}
+{0}, sende {1}	{0}, du hast {1}
+Hükümdarını seç	Wähle deinen Herrscher
+{0} hükümdarını seçiyor	{0} wählt einen Herrscher
+{0} attın. Nereye gideceğini seç	Du hast {0} gewürfelt. Wähle dein Ziel
+{0} sahipsiz. {1}. Garnizonu {2}, kuşatma gücün {3}	{0} ist frei. {1}. Garnison {2}, deine Belagerungsstärke {3}
+{0} sahipsiz. {1}	{0} ist frei. {1}
+{0}, {1}. Geçiş vergisi {2}. Garnizonu {3}, kuşatma gücün {4}	{0}, {1}. Zoll {2}. Garnison {3}, deine Belagerungsstärke {4}
+{0}, {1}. Garnizonu {2}, kuşatma gücün {3}	{0}, {1}. Garnison {2}, deine Belagerungsstärke {3}
+{0} senin. {1} altın, {2} taşa {3}. seviyeye yükseltilsin mi, sende {4} altın, {5} taş	{0} gehört dir. Für {1} Gold und {2} Stein auf Stufe {3} ausbauen? Du hast {4} Gold, {5} Stein
+{0} senin. Bina kurulsun mu, sende {1} altın	{0} gehört dir. Etwas bauen? Du hast {1} Gold
+{0}, {1}. Destek bırakabilirsin	{0}, {1}. Du kannst Hilfe dalassen
+Konsey: {0}	Rat: {0}
+Kime karşı olduğunu seç	Wähle das Ziel
+Bedava {0}. Dikeceğin kareyi seç	{0} gratis. Wähle das Feld
+{0}. {1} altının, {2} askerin var	{0}. Du hast {1} Gold und {2} Soldaten
+Kervansaray. {0} altının, {1} taşın var	Karawanserei. Du hast {0} Gold und {1} Stein
+Ejderha Geçidi. Bir suru ya da kaleyi yaktırabilirsin, {0} altının var	Drachenpass. Du kannst eine Mauer oder Burg verbrennen lassen, du hast {0} Gold
+Simyacı Kulesi. Sana bedava	Alchemistenturm. Für dich gratis
+Simyacı Kulesi. Her iş {0}	Alchemistenturm. Jeder Auftrag {0}
+40 altın	40 Gold
+Şifahane. {0}	Hospital. {0}
+25 altın	25 Gold
+Tüccar Loncası. {0} altının var	Händlergilde. Du hast {0} Gold
+İki karttan birini seç	Wähle eine der zwei Karten
+Kuşatma Kapısı. Sana bedava. Sıçrayacağın kaleyi seç	Belagerungstor. Für dich gratis. Wähle die Burg für den Sprung
+Kuşatma Kapısı. {0}. Sıçrayacağın kaleyi seç	Belagerungstor. {0}. Wähle die Burg für den Sprung
+50 altın	50 Gold
+{0} {1} turluk barış öneriyor. {2}	{0} bietet Frieden für {1} Runden an. {2}
+Önündeki sura saldır	Mauer voraus angreifen
+Ejderhayı okçularla kov	Drachen mit Bogenschützen vertreiben
+Ejderhayı 60 altınla kov	Drachen für 60 Gold vertreiben
+{0} altın fidye öde	{0} Gold Lösegeld zahlen
+Bu kaleyi yükselt	Diese Burg ausbauen
+Bu tur bekle	Diese Runde warten
+{0}. Ödülü: {1}	{0}. Belohnung: {1}
+Gideceğin kareler	Mögliche Felder
+yolda sur var: {0}. kare, {1}	Mauer im Weg: Feld {0}, {1}
+Kuşat	Belagern
+Vergiyi öde	Zoll zahlen
+Kuşat, barış bozulur	Belagern, bricht den Frieden
+{0} altına devral	Für {0} Gold übernehmen
+Binalar	Gebäude
+{0}, {1} altın	{0}, {1} Gold
+50 altın bırak	50 Gold dalassen
+2 piyade bırak	2 Infanterie dalassen
+Kareler	Felder
+{0} {1}, {2} altın, {3} taş	{0} {1}, {2} Gold, {3} Stein
+{0} {1}, {2} altın	{0} {1}, {2} Gold
+sonraki zarın 1 fazla	dein nächster Wurf zählt 1 mehr
+20 taş ver, 35 altın al	20 Stein geben, 35 Gold bekommen
+40 altın ver, 20 taş al	40 Gold geben, 20 Stein bekommen
+Kart yenile, 20 altın	Karte tauschen, 20 Gold
+Değiştireceğin kart	Karte zum Tauschen
+Gizli görevini değiştir, 30 altın	Geheimen Auftrag wechseln, 30 Gold
+Satılanlar	Im Angebot
+Hedefler	Ziele
+{0} altın, 4 hasar	{0} Gold, 4 Schaden
+{0} piyade, 4 hasar	{0} Infanterie, 4 Schaden
+İşler	Aufträge
+Özel bir kart	Eine besondere Karte
+{0}. karedeki surunu yanan sur yap	Deine Mauer auf Feld {0} zur Feuermauer machen
+4 can tamir, {0} altın	4 Leben reparieren, {0} Gold
+Kaleler	Burgen
+Bitir	Fertig
+Dikme	Nicht bauen
+Hükümdarlar	Herrscher
+{0} can, {1} altın, {2} taş. {3}. {4}. {5}: {6}	{0} Leben, {1} Gold, {2} Stein. {3}. {4}. {5}: {6}
+Krallık	Reich
+{0}, {1} altın, {2} tane	{0}, {1} Gold, {2} Stück
+Ferman	Erlass
+{0} dik	Bauen: {0}
+{0} altın, {1} taş, {2} can	{0} Gold, {1} Stein, {2} Leben
+Bir surunu yanan sur yap	Eine Mauer zur Feuermauer machen
+Yanan sur	Feuermauer
+Bir kaleye sıçra	Zu einer Burg springen
+Kuşatma Kapısı	Belagerungstor
+Kart al	Karte kaufen
+Barış öner	Frieden anbieten
+iki taraf tur başı 30 altın alır	beide Seiten bekommen 30 Gold pro Zug
+{0}, {1} tur	{0}, {1} Runden
+Gizli görevin, {0}	Dein geheimer Auftrag, {0}
+{0}. Şu an {1}, gereken {2}. Ödülü: {3}	{0}. Jetzt {1}, nötig {2}. Belohnung: {3}
+Ordun, {0} asker	Dein Heer, {0} Soldaten
+garnizonu {0}	Garnison {0}
+{0}, {1} altın, {2}	{0}, {1} Gold, {2}
+{0}. karedeki surun	Deine Mauer auf Feld {0}
+{0}, {1} can, okçulu	{0}, {1} Leben, mit Bogenschützen
+{0}, {1} can	{0}, {1} Leben
+{0}. karede gizli hendeğin	Deine verborgene Grube auf Feld {0}
+Krallıklar	Reiche
+{0} kale	{0} Burgen
+{0} sur	{0} Mauern
+Bütün harita	Ganze Karte
+Kendi krallığım	Mein Reich
+{0}. {1}. {2}. Moral {3}. Yapıların: {4}. Surların: {5}.	{0}. {1}. {2}. Moral {3}. Deine Bauten: {4}. Deine Mauern: {5}.
+{0}. {1}. {2}. Moral {3}. Yapıların: {4}. Surun yok.	{0}. {1}. {2}. Moral {3}. Deine Bauten: {4}. Du hast keine Mauer.
+{0}. {1}. {2}. Moral {3}. Yapın yok. Surların: {4}.	{0}. {1}. {2}. Moral {3}. Du hast keine Bauten. Deine Mauern: {4}.
+{0}. {1}. {2}. Moral {3}. Yapın yok. Surun yok.	{0}. {1}. {2}. Moral {3}. Du hast keine Bauten. Du hast keine Mauer.
+{0}. kare	Feld {0}
+Rakipler	Gegner
+{0}: {1}, {2}, {3}, ordu {4}, kaleleri {5}	{0}: {1}, {2}, {3}, Heer {4}, Burgen {5}
+{0}: {1}, {2}, {3}, ordu {4}, kaleleri yok	{0}: {1}, {2}, {3}, Heer {4}, keine Burgen
+{0} can, {1}. kare, {2} altın	{0} Leben, Feld {1}, {2} Gold
+Başkent Meydanı	Hauptstadtplatz
+geçene 100 altın, 20 taş, 2 piyade	wer vorbeikommt, bekommt 100 Gold, 20 Stein, 2 Infanterie
+Taş Ocağı	Steinbruch
+tur başı 15 taş	15 Stein pro Zug
+Kuzey Konseyi	Nordrat
+Demir Madeni	Eisenmine
+tur başı 25 altın, 10 taş	25 Gold, 10 Stein pro Zug
+Dağ Geçidi	Gebirgspass
+burada sur yüzde 20 ucuz	Mauern kosten hier 20 Prozent weniger
+Kuzey Hisarı	Nordfeste
+tur başı 35 altın, 1 piyade	35 Gold, 1 Infanterie pro Zug
+Eski Cephanelik	Altes Zeughaus
+kuşatma makinesi satar	verkauft Belagerungsmaschinen
+Hazine Sandığı	Schatztruhe
+bir kart ya da Mühürlü Kader	eine Karte oder ein Versiegeltes Schicksal
+Kuzey Burcu	Nordturm
+tur başı 3 kalkan	3 Schild pro Zug
+Ejderha Geçidi	Drachenpass
+ejderha bir suru ya da kaleyi yakar	der Drache verbrennt eine Mauer oder Burg
+Zindan	Kerker
+duran bir tur bekler ya da fidye öder	wer hier hält, wartet einen Zug oder zahlt Lösegeld
+Balıkçı Köyü	Fischerdorf
+tur başı 20 altın	20 Gold pro Zug
+Doğu Kışlası	Ostkaserne
+piyade ve okçu satar	verkauft Infanterie und Bogenschützen
+Tersane	Werft
+tur başı 30 altın	30 Gold pro Zug
+Gümrük İskelesi	Zollpier
+Liman Kalesi	Hafenburg
+tur başı 40 altın, 1 piyade	40 Gold, 1 Infanterie pro Zug
+Tüccar Loncası	Händlergilde
+bir kart, 30 altına iki karttan biri	eine Karte, für 30 Gold eine von zwei Karten
+Fener Kulesi	Leuchtturm
+okçu kulesi burada 1 fazla vurur	ein Bogenturm macht hier 1 Schaden mehr
+Liman Burcu	Hafenturm
+Simyacı Kulesi	Alchemistenturm
+tamir, yanan sur ya da özel kart	Reparatur, Feuermauer oder besondere Karte
+Kervansaray	Karawanserei
+asker, takas, kart ve görev pazarı	Markt für Soldaten, Tausch, Karten und Aufträge
+Buğday Tarlası	Weizenfeld
+tur başı 15 altın, 3 moral	15 Gold, 3 Moral pro Zug
+Güney Konseyi	Südrat
+Şifahane	Hospital
+25 altına 15 moral ya da 4 can	15 Moral oder 4 Leben für 25 Gold
+At Çiftliği	Pferdehof
+süvari satar	verkauft Reiter
+Demir Burç Kalesi	Eisenturmburg
+tur başı 40 altın, 1 okçu	40 Gold, 1 Bogenschütze pro Zug
+Gezgin Kervan	Wanderkarawane
+Çiftlik Pazarı	Bauernmarkt
+tur başı 25 altın	25 Gold pro Zug
+Ova Burcu	Ebenenturm
+Ova Konseyi	Ebenenrat
+50 altına boş ya da kendi kalene sıçratır	für 50 Gold Sprung zu einer freien oder eigenen Burg
+Kereste Kampı	Holzfällerlager
+tur başı 20 taş	20 Stein pro Zug
+Okçu Kampı	Bogenschützenlager
+okçu satar	verkauft Bogenschützen
+Batı Konseyi	Westrat
+Lanetli Bataklık	Verfluchter Sumpf
+sonraki zar 2 eksik; buradaki sur 3 can fazla	nächster Wurf 2 weniger; eine Mauer hier hat 3 Leben mehr
+Altın Şato	Goldschloss
+tur başı 45 altın, 1 piyade	45 Gold, 1 Infanterie pro Zug
+Kaçakçı İni	Schmugglerhöhle
+bir kuşatma kartı	eine Belagerungskarte
+Orman Konseyi	Waldrat
+Orman Burcu	Waldturm
+Kraliyet Gümrüğü	Königlicher Zoll
+basan rakip 35 altın öder	ein Gegner zahlt hier 35 Gold
+Kuzey Dağları	Nordgebirge
+Doğu Limanı	Osthafen
+Güney Ovası	Südebene
+Batı Ormanı	Westwald
+Bahar	Frühling
+piyade ve okçu yüzde 20 ucuz, binalar 10 altın fazla verir	Infanterie und Bogenschützen 20 Prozent billiger, Gebäude bringen 10 Gold mehr
+Yaz	Sommer
+kaleler ve ticaret binaları 15 altın fazla verir	Burgen und Handelsgebäude bringen 15 Gold mehr
+Sonbahar	Herbst
+okçu kuleleri 1 az vurur, kuşatma gücü 2 artar	Bogentürme machen 1 weniger, Belagerungsstärke 2 mehr
+Kış	Winter
+zarlar 1 eksik, tamir pahalı, surlar 2 can sert	Würfe 1 weniger, Reparaturen teurer, Mauern 2 Leben mehr
+Ahşap Çit	Holzzaun
+Taş Sur	Steinmauer
+Dikenli Sur	Stachelmauer
+Ticaret	Handel
+Atölye	Werkstatt
+tur başı 15 altın, basan rakip 25 altın öder	15 Gold pro Zug, ein Gegner zahlt hier 25 Gold
+Lonca Evi	Gildenhaus
+tur başı 30 altın, basan rakip 45 altın öder	30 Gold pro Zug, ein Gegner zahlt hier 45 Gold
+Darphane	Münzstätte
+tur başı 55 altın, basan rakip 70 altın öder	55 Gold pro Zug, ein Gegner zahlt hier 70 Gold
+Kışla	Kaserne
+Nöbetçi Kulübesi	Wachhütte
+Garnizon	Garnison
+tur başı 1 piyade	1 Infanterie pro Zug
+Şövalye Akademisi	Ritterakademie
+tur başı 1 piyade, iki turda bir 1 okçu	1 Infanterie pro Zug, alle zwei Züge 1 Bogenschütze
+Okçu Kulesi	Bogenturm
+Gözcü Kulesi	Ausguck
+Taş Kule	Steinturm
+basan ya da geçen rakibe 3 hasar, 2 asker	3 Schaden und 2 Soldaten für Gegner, die halten oder vorbeiziehen
+Ateşli Burç	Flammenturm
+basan ya da geçen rakibe 4 hasar, 2 asker	4 Schaden und 2 Soldaten für Gegner, die halten oder vorbeiziehen
+Kuşatma Atölyesi	Belagerungswerkstatt
+Mancınık Mevzisi	Katapultstellung
+buraya sen basınca rakibe 3 hasar	wenn du hier landest, 3 Schaden für einen Gegner
+Çifte Mancınık	Doppelkatapult
+buraya sen basınca rakibe 5 hasar	wenn du hier landest, 5 Schaden für einen Gegner
+Büyük Trebuchet	Große Blide
+buraya sen basınca rakibe 8 hasar, bir suru yıkılır	wenn du hier landest, 8 Schaden für einen Gegner und eine Mauer fällt
+Demirhisar Lordu	Herr von Eisenfeste
+Surları ve kaleleri yüzde 25 ucuz, surları 2 can fazla	Mauern und Burgen 25 Prozent billiger, Mauern haben 2 Leben mehr
+Kuşatma makinesi yüzde 25 pahalı	Belagerungsmaschinen 25 Prozent teurer
+Tahkimat Fermanı	Befestigungserlass
+5 kalkan ve bedava bir Ahşap Çit	5 Schild und ein Holzzaun gratis
+Siyah Gül	Schwarze Rose
+Dört turda bir rakip surun altından geçer	Kommt alle vier Züge unter einer Gegnermauer hindurch
+Kalkanı en çok 10	Höchstens 10 Schild
+Sabotaj Fermanı	Sabotageerlass
+bir rakip sura 4 hasar ya da rakipten 40 altın	4 Schaden an einer Gegnermauer oder 40 Gold von einem Gegner
+Kızıl Koçbaşı	Roter Rammbock
+Kuşatma makineleri 1 fazla vurur	Belagerungsmaschinen machen 1 mehr
+Sur dikmesi yüzde 30 pahalı	Mauern 30 Prozent teurer
+Döküm Fermanı	Gießereierlass
+1 kuşatma makinesi ve önündeki 6 karedeki bir sura 5 hasar	1 Belagerungsmaschine und 5 Schaden an einer Mauer bis 6 Felder voraus
+Hazine Düşesi	Schatzherzogin
+Başkent ve kaleler yüzde 30 fazla altın verir, barış geliri iki kat	Hauptstadt und Burgen bringen 30 Prozent mehr Gold, doppelte Friedenseinnahmen
+Ordusu en çok 20 asker	Heer mit höchstens 20 Soldaten
+Hazine Fermanı	Schatzerlass
+90 altın, 20 taş, 10 moral	90 Gold, 20 Stein, 10 Moral
+Işık Azizesi	Heilige des Lichts
+Her tur 1 can yenilenir, konseyde moral kaybı yarıya iner	Heilt jeden Zug 1 Leben, verliert im Rat nur halb so viel Moral
+En çok 2 kuşatma makinesi, ihanet cezası iki kat	Höchstens 2 Belagerungsmaschinen, doppelte Strafe für Verrat
+Şifa Fermanı	Heilungserlass
+Bora Şövalyesi	Ritter des Sturms
+Zardan sonra 1 kare ileri ya da geri kayabilir	Darf nach dem Wurf 1 Feld vor oder zurück
+Kalkanı en çok 8, sur onaramaz	Höchstens 8 Schild, kann keine Mauern reparieren
+Akın Fermanı	Überfallerlass
+bu tur iki zar atar, birini seçersin	würfle diesen Zug zweimal und wähle einen Wurf
+Kızıl Simyacı	Roter Alchemist
+Simyacı Kulesi bedava, yanan sur yarı fiyat	Alchemistenturm gratis, Feuermauern zum halben Preis
+Fermanı yüzde 15 olasılıkla kendi kalesine 1 hasar verir	Der Erlass macht mit 15 Prozent Chance 1 Schaden an der eigenen Burg
+Dönüşüm Fermanı	Wandlungserlass
+25 taşı 60 altına ya da 40 altını 5 kalkana çevirir	macht aus 25 Stein 60 Gold oder aus 40 Gold 5 Schild
+Ejderha Beyi	Drachenherr
+Dört turda bir surların üstünden uçar, Ejderha Geçidi yarı fiyat	Fliegt alle vier Züge über Mauern, Drachenpass zum halben Preis
+Kalkanı en çok 10, kuşatma makinesi satın alamaz	Höchstens 10 Schild, kann keine Belagerungsmaschinen kaufen
+Ateş Fermanı	Feuererlass
+bir rakip kaleye kalkanı delen 4 hasar	4 Schaden durch das Schild an einer Gegnerburg
+Demir Gardiyan	Eiserner Wärter
+Rakiplerin fidyesi 90 altın, kendi haraçları 15 altın fazla	Gegner zahlen 90 Gold Lösegeld, eigene Zölle 15 Gold höher
+Zarda 6 gelirse 5 gider	Eine 6 zählt als 5
+Tutuklama Fermanı	Haftbefehl
+önündeki 6 karedeki bir rakibi Zindan'a atar	schickt einen Gegner bis 6 Felder voraus in den Kerker
+Kara Yelken Amirali	Admiral der Schwarzen Segel
+Kuşatma Kapısı bedava, Doğu Limanı'nda ordu gücü 2 fazla	Belagerungstor gratis, im Osthafen 2 Heeresstärke mehr
+Kuzey Dağları'nda asker ve sur yüzde 25 pahalı	Soldaten und Mauern im Nordgebirge 25 Prozent teurer
+Yağma Fermanı	Plündererlass
+en yakın rakipten 35 altın ve 10 taş	35 Gold und 10 Stein vom nächsten Gegner
+Kuzgun Vezir	Rabenwesir
+Barışı bozunca damga yemez, yalnız 30 altın verir	Kein Eidbrecher beim Friedensbruch, zahlt nur 30 Gold
+Morali 55 ile başlar, binaları yüzde 20 pahalı	Beginnt mit 55 Moral, Gebäude 20 Prozent teurer
+Kuzgun Fermanı	Rabenerlass
+rakibin rastgele bir kartının kopyası	Kopie einer zufälligen Karte eines Gegners
+Ulu Mimar	Großer Baumeister
+Binaları yüzde 30 ucuz ve 3 can sağlam	Gebäude 30 Prozent billiger und 3 Leben stärker
+Meydan savaşında gücü 2 eksik	2 Stärke weniger in Feldschlachten
+Mimar Fermanı	Baumeistererlass
+bir binan bedava 1 seviye yükselir	eines deiner Gebäude steigt gratis 1 Stufe
+Kuşatma	Belagerung
+Efsane	Legende
+İmza	Eigene Karte
+Hızlı Ahşap Çit	Schneller Holzzaun
+2 kare önüne ya da arkana dek Ahşap Çit dik	Baue einen Holzzaun bis 2 Felder vor oder hinter dir
+Sağlam Taş Sur	Feste Steinmauer
+Önündeki 4 kareden birine Taş Sur dik	Baue eine Steinmauer auf eines der 4 Felder vor dir
+Kızgın Yağ Kazanı	Kessel mit heißem Öl
+Bir surun Dikenli Sur olur	Eine deiner Mauern wird zur Stachelmauer
+Kale Burcu Takviyesi	Turmverstärkung
+Taş Ustaları	Steinmetze
+5 can tamir, 15 taş	5 Leben reparieren, 15 Stein
+Gizli Hendek	Verborgene Grube
+Bir kareye gizli tuzak: geçen rakip 30 altın, 1 piyade yitirir	Verborgene Falle auf einem Feld: Ein Gegner verliert dort 30 Gold und 1 Infanterie
+Okçu Mazgalı	Schießscharte
+Bir suruna okçu: çarpan rakip 2 piyade daha yitirir	Bogenschützen auf einer Mauer: Wer dagegenprallt, verliert 2 Infanterie mehr
+Demir Kapı	Eisentor
+Bir surunun canı dolar, 4 can daha alır	Eine deiner Mauern wird voll repariert und bekommt 4 Leben dazu
+Kraliyet Muhafızları	Königliche Garde
+4 piyade, 2 okçu	4 Infanterie, 2 Bogenschützen
+Acil Tahkimat	Notbefestigung
+Ağır Koçbaşı	Schwerer Rammbock
+Önündeki 6 karedeki bir suru yık	Zerstöre eine Mauer bis 6 Felder voraus
+Mancınık Atışı	Katapultschuss
+Rakip kaleye 6 hasar	6 Schaden an einer Gegnerburg
+Alevli Ok Yağmuru	Brandpfeilregen
+Rakibin 3 askeri düşer, kalesi 3 hasar alır	Ein Gegner verliert 3 Soldaten, die Burg nimmt 3 Schaden
+Tünel Kazma	Tunnelgraben
+Bu tur bir surun altından geçersin	Diesen Zug kommst du unter einer Mauer hindurch
+Kuşatma Merdiveni	Sturmleiter
+Bu tur bir suru aşarsın, kuşatma gücün 2 artar	Diesen Zug überwindest du eine Mauer, Belagerungsstärke 2 mehr
+Lağımcı Patlaması	Minensprengung
+Rakibin bir suru yıkılır, 2 askeri düşer	Ein Gegner verliert eine Mauer und 2 Soldaten
+Kraliyet Kuşatması	Königliche Belagerung
+Her kuşatma makinen rakip kaleye 2 hasar vurur	Jede deiner Belagerungsmaschinen macht 2 Schaden an einer Gegnerburg
+İkmal Kervanını Bas	Nachschub überfallen
+Rakipten 45 altın, 15 taş yağmala	Raube einem Gegner 45 Gold und 15 Stein
+Sınır Baskını	Grenzüberfall
+Rakibin bir kartı yanar, kalesi 2 hasar alır	Eine Karte eines Gegners verbrennt, die Burg nimmt 2 Schaden
+Zehirli Kuyu	Vergifteter Brunnen
+Rakibin morali 20 düşer, bir tur altın geliri olmaz	Ein Gegner verliert 20 Moral und einen Zug lang die Goldeinnahmen
+Çift Zar Hücumu	Doppelwurf-Angriff
+Bu tur fazladan bir zar, kuşatma gücün 3 artar	Diesen Zug ein Würfel mehr, Belagerungsstärke 3 mehr
+Şövalye Hücumu	Ritterangriff
+8 askerin varsa rakip kaleye 7 hasar; gücün yeterse sahipsiz bir kale de senin olur	Mit 8 Soldaten 7 Schaden an einer Gegnerburg; reicht deine Stärke, bekommst du auch eine freie Burg
+Vergi Fermanı	Steuererlass
+Her kalen için 35 altın	35 Gold für jede deiner Burgen
+Zorunlu Askerlik	Zwangsrekrutierung
+4 piyade, moralin 10 düşer	4 Infanterie, deine Moral sinkt um 10
+Zafer Şöleni	Siegesfest
+Kervan Koruması	Karawanenschutz
+60 altın, bir tur yağmalanmazsın	60 Gold, einen Zug lang nicht zu plündern
+Sahte Barış Elçisi	Falscher Friedensbote
+Rakip bir tur sana saldıramaz, sen ona cezasız saldırırsın	Ein Gegner kann dich einen Zug nicht angreifen, du ihn straffrei schon
+Müttefik Takviyesi	Verstärkung für Verbündete
+Arkadaşına 50 altın, 2 piyade; takım yoksa sana 3 piyade	50 Gold und 2 Infanterie für dein Team; ohne Teams 3 Infanterie für dich
+Casus Ağı	Spionagenetz
+Rakibin elini gör, en pahalı kartı iki kat pahalanır	Sieh die Hand eines Gegners, seine teuerste Karte kostet doppelt
+Zorla Satış	Zwangsverkauf
+Rakibin bir burcu bir tur kalkan vermez	Ein Turm eines Gegners gibt eine Runde kein Schild
+Taş Ocağı Açılışı	Steinbrucheröffnung
+40 taş, sonraki surun bedava	40 Stein, deine nächste Mauer ist gratis
+Fidye Mektubu	Lösegeldbrief
+Zindan'dan bedava çık ya da Zindan'daki rakibin fidyesi iki kat olsun	Verlasse den Kerker gratis oder verdopple das Lösegeld eines Gegners im Kerker
+İhanet Rüşveti	Bestechung
+Rakibin 2 askeri sana geçer	2 Soldaten eines Gegners wechseln zu dir
+Stratejik Geri Çekilme	Strategischer Rückzug
+Zar atmadan 1 ile 3 kare geri git	Geh 1 bis 3 Felder zurück, statt zu würfeln
+Kraliyet Affı	Königliche Gnade
+Antlaşma bozucu cezan silinir, 15 moral	Deine Eidbrecherstrafe entfällt, 15 Moral
+Yüce Taç Töreni	Große Krönung
+Ejderha Nefesi	Drachenatem
+Rakibin bir suru erir, kalesi kalkanı delen 5 hasar alır	Eine Mauer eines Gegners schmilzt, die Burg nimmt 5 Schaden durch das Schild
+Simyacı Ateşi	Alchemistenfeuer
+Bir surun yanan sur olur: çarpan rakibin kalesi 3 hasar daha alır	Eine deiner Mauern brennt: Wer dagegenprallt, dessen Burg nimmt 3 Schaden mehr
+Lanetli Sis	Verfluchter Nebel
+Rakibin sonraki zarı yarıya iner	Der nächste Wurf eines Gegners wird halbiert
+Kule Gözcüsü	Turmwächter
+Önündeki 8 karedeki tuzaklar temizlenir, bir kart	Fallen auf den 8 Feldern voraus verschwinden, eine Karte
+Demirhisar Kalesi	Festung Eisenfeste
+Bütün surlarına 4 can, kalene 4 kalkan	4 Leben für alle deine Mauern, 4 Schild für deine Burg
+Çelik Kapı Kapanı	Stahltorfalle
+Rakibin önüne Dikenli Sur dik	Baue eine Stachelmauer vor einen Gegner
+Siyah Gül Zehri	Gift der Schwarzen Rose
+Rakibin 3 okçu ya da süvarisi düşer, morali 20 kırılır	Ein Gegner verliert 3 Bogenschützen oder Reiter und 20 Moral
+Karanlık Sabotaj	Dunkle Sabotage
+Rakibin bir binası 1 seviye düşer ya da bir suru yıkılır	Ein Gebäude eines Gegners sinkt 1 Stufe oder eine Mauer fällt
+Kızıl Yıkım	Rote Verwüstung
+Önündeki 6 karedeki rakip surlar yıkılır, rakip kaleye 5 hasar	Gegnermauern bis 6 Felder voraus fallen, 5 Schaden an einer Gegnerburg
+Demir Zincirli Koçbaşı	Kettenrammbock
+1 kuşatma makinesi, bu tur saldırıların kalkanı deler	1 Belagerungsmaschine, deine Angriffe durchdringen diesen Zug Schilde
+Kraliyet Tahvili	Königliche Anleihe
+Altınının dörtte biri kadar altın, en çok 100	Ein Viertel deines Goldes dazu, höchstens 100
+Paralı Tümen	Söldnertruppe
+5 piyade, 2 süvari	5 Infanterie, 2 Reiter
+Kutsal Sığınak	Heilige Zuflucht
+Arındıran Işık	Reinigendes Licht
+Kötü etkilerin ve Zindan cezan silinir, 5 kalkan	Deine schlechten Effekte und die Kerkerstrafe verschwinden, 5 Schild
+Yıldırım Akını	Blitzüberfall
+Bu tur 3 kare fazla gidersin, en yakın rakipten 35 altın yağmalarsın	Diesen Zug 3 Felder mehr, 35 Gold vom nächsten Gegner
+Bora Mızrağı	Lanze des Sturms
+Bu tur meydan savaşında süvarilerin iki kat güçlü	Deine Reiter sind diesen Zug in der Feldschlacht doppelt so stark
+Kızıl İksir	Rotes Elixier
+25 taşın 75 altın ve 4 kalkan olur	Aus 25 Stein werden 75 Gold und 4 Schild
+Patlayıcı Şişe	Sprengflasche
+Seçtiğin rakip sur yok olur, sahibinin 3 askeri düşer	Eine Gegnermauer deiner Wahl verschwindet, ihr Besitzer verliert 3 Soldaten
+Ejderha Pulu	Drachenschuppe
+6 kalkan, sonraki turuna dek yarı hasar alırsın	6 Schild, bis zu deinem nächsten Zug halber Schaden
+Gökyüzü Ateşi	Himmelsfeuer
+Rakip kaleye kalkanı delen 6 hasar	6 Schaden an einer Gegnerburg durch das Schild
+Demir Kelepçe	Eisenfesseln
+Rakibin sonraki zarı en çok 2 olur	Der nächste Wurf eines Gegners ist höchstens 2
+Zindan Haracı	Kerkertribut
+Zindan'daki ya da senin karendeki rakipten 60 altın al	Nimm 60 Gold von einem Gegner im Kerker oder auf einem deiner Felder
+Korsan Bordası	Piratenbreitseite
+Rakibin bir kalesinin garnizonuna 6 hasar	6 Schaden an der Garnison einer Gegnerburg
+Kara Yelken Yağması	Beute der Schwarzen Segel
+Rakipten 50 altın ve bir kart çal	Stiehl einem Gegner 50 Gold und eine Karte
+Sahte Ferman	Gefälschter Erlass
+Rakibin fermanı 2 tur gecikir, bir kart	Der Erlass eines Gegners verzögert sich um 2 Züge, eine Karte
+Kuzgun İhaneti	Verrat des Raben
+Rakibin bir kalesinin sonraki geliri sana gelir	Du bekommst die nächsten Einnahmen einer Gegnerburg
+Şaheser Burç	Meisterturm
+Bir binan 1 seviye yükselir, 5 kalkan	Eines deiner Gebäude steigt 1 Stufe, 5 Schild
+Kraliyet İstihkamı	Königliche Pioniere
+Bütün binalarının garnizonuna 4 can, 30 altın	4 Leben für die Garnisonen aller deiner Gebäude, 30 Gold
+Kıtlık baş gösterdi	Eine Hungersnot ist ausgebrochen
+Vergiyi affet	Steuer erlassen
+40 altın gider, 20 moral	40 Gold weg, 20 Moral
+Zorla topla	Mit Gewalt eintreiben
+70 altın, moral 25 düşer	70 Gold, Moral sinkt um 25
+Gezgin şövalyeler kapıda	Fahrende Ritter am Tor
+Kirala	Anheuern
+50 altın gider, 4 piyade, 1 kuşatma makinesi	50 Gold weg, 4 Infanterie, 1 Belagerungsmaschine
+Sınıra gönder	An die Grenze schicken
+bedava bir Taş Sur	eine Steinmauer gratis
+Rakip elçi ateşkes istiyor	Ein gegnerischer Bote bittet um Waffenruhe
+2 tur barış, 50 altın	2 Runden Frieden, 50 Gold
+15 moral, bir kuşatma kartı	15 Moral, eine Belagerungskarte
+Maden çöktü	Die Mine ist eingestürzt
+Kurtarma ekibi gönder	Rettungstrupp schicken
+35 altın gider, 10 moral, 25 taş	35 Gold weg, 10 Moral, 25 Stein
+Madeni kapat	Mine schließen
+sonraki tur taş gelmez	nächsten Zug kein Stein
+Korsan baskını	Piratenüberfall
+Savaş	Kämpfen
+2 piyade gider, 90 altın ganimet	2 Infanterie weg, 90 Gold Beute
+Haraç öde	Tribut zahlen
+45 altın gider	45 Gold weg
+Kale ihaneti söylentisi	Gerücht über Verrat in der Burg
+Soruştur	Untersuchen
+30 altın gider, sonraki sabotaj engellenir	30 Gold weg, die nächste Sabotage wird verhindert
+Görmezden gel	Ignorieren
+bir kart, yarı olasılıkla 3 hasar	eine Karte, mit halber Chance 3 Schaden
+Kraliyet turnuvası	Königliches Turnier
+Düzenle	Ausrichten
+40 altın gider, 25 moral, 2 okçu	40 Gold weg, 25 Moral, 2 Bogenschützen
+zar 4 ve üstüyse 100 altın, değilse 20 altın gider	ab einer 4 100 Gold, sonst 20 Gold weg
+Salgın hastalık	Seuche
+Şifahane kur	Hospital einrichten
+50 altın gider, ordun korunur	50 Gold weg, dein Heer bleibt gesund
+Karantina	Quarantäne
+sonraki tur yerinde kalırsın	nächsten Zug bleibst du stehen
+Eski savaş haritası bulundu	Eine alte Kriegskarte wurde gefunden
+Kestirmeyi kullan	Abkürzung nehmen
+Haritayı sat	Karte verkaufen
+65 altın	65 Gold
+Demirci ustasının teklifi	Angebot des Schmiedemeisters
+Kuşatma makinesi yaptır	Belagerungsmaschinen bestellen
+45 altın gider, 2 kuşatma makinesi	45 Gold weg, 2 Belagerungsmaschinen
+Zırh dövdür	Rüstung schmieden lassen
+Asi köylü lideri	Anführer der Bauernrebellen
+Toprak ver	Land geben
+Bastır	Niederschlagen
+1 piyade gider, 40 altın, moral 10 düşer	1 Infanterie weg, 40 Gold, Moral sinkt um 10
+Kraliyet evliliği	Königliche Hochzeit
+Ticaret kutlaması	Handelsfest
+80 altın, 10 moral	80 Gold, 10 Moral
+Savaş ittifakı	Kriegsbündnis
+Dağlarda ejderha görüldü	Im Gebirge wurde ein Drache gesehen
+Haraç ver	Tribut geben
+60 altın gider, rakip kaleye kalkanı delen 4 hasar	60 Gold weg, 4 Schaden durch das Schild an einer Gegnerburg
+Avcı gönder	Jäger schicken
+2 piyade gider, 90 altın, 15 moral	2 Infanterie weg, 90 Gold, 15 Moral
+Simyacı Kulesi'nden teklif	Angebot aus dem Alchemistenturm
+Ateş iksiri al	Feuertrank kaufen
+40 altın gider, bedava bir yanan sur hakkı	40 Gold weg, eine Feuermauer gratis
+Taş dönüştür	Stein verwandeln
+25 taş gider, 65 altın	25 Stein weg, 65 Gold
+Demir Kapan	Eisenfalle
+Rakipler senin surlarına 2 kez çarpsın	Gegner prallen 2-mal gegen deine Mauern
+80 altın, bedava bir Taş Sur	80 Gold, eine Steinmauer gratis
+Kale Fatihi	Burgeroberer
+İki kaleyi aynı anda tut	Halte zwei Burgen gleichzeitig
+1 kuşatma makinesi, 15 moral	1 Belagerungsmaschine, 15 Moral
+Kalkan Ustası	Schildmeister
+İki burcu aynı anda tut	Halte zwei Türme gleichzeitig
+8 kalkan, 40 altın	8 Schild, 40 Gold
+Büyük Ordu	Großes Heer
+Ordun 15 asker olsun	Hab 15 Soldaten im Heer
+Tüccar Barışı	Händlerfrieden
+Bir barışı sonuna dek sürdür	Halte einen Frieden bis zum Ende
+110 altın, 20 moral	110 Gold, 20 Moral
+Zindan Avcısı	Kerkerjäger
+Bir rakip senin yüzünden Zindan'a düşsün ya da bir rakip fidye ödesin	Bring einen Gegner in den Kerker oder lass einen Gegner Lösegeld zahlen
+70 altın, 2 piyade	70 Gold, 2 Infanterie
+Kuşatma Ustası	Belagerungsmeister
+İki rakip sur yık	Zerstöre zwei Gegnermauern
+2 kuşatma makinesi	2 Belagerungsmaschinen
+Efsane Gezgini	Legendenreisender
+Üç efsane karesinden ikisine uğra	Besuche zwei der drei Legendenfelder
+iki kuşatma ya da efsane kartı	zwei Belagerungs- oder Legendenkarten
+Moral Lideri	Moralführer
+Moralin 95 olsun	Erreiche 95 Moral
+6 can, 50 altın	6 Leben, 50 Gold
+Şehir Kurucusu	Stadtgründer
+İki binan 2. seviye olsun	Hab zwei Gebäude auf Stufe 2
+90 altın, 30 taş	90 Gold, 30 Stein
+İhanet Bıçağı	Dolch des Verrats
+Bir barışı boz ya da rakibin bir karesini al	Brich einen Frieden oder nimm einem Gegner ein Feld ab
+rakibin bir kartı, 45 altın	eine Karte eines Gegners, 45 Gold
+Tam Tur Hükümdarı	Herrscher der Runde
+Başkentten 3 kez geç	Zieh 3-mal durch die Hauptstadt
+100 altın, 3 okçu	100 Gold, 3 Bogenschützen
+Kayıp Ocak	Die verlorene Mine
+Eski bir demir madeni bulundu	Eine alte Eisenmine wurde gefunden
+Riskli kaz	Riskant graben
+yüzde 65 olasılıkla 40 taş, yoksa 1 piyade gider	65 Prozent Chance auf 40 Stein, sonst 1 Infanterie weg
+Güvenli kaz	Sicher graben
+15 taş	15 Stein
+Madenden dev bir taş çıktı	Ein riesiger Stein kam aus der Mine
+Surlara taşı	Zu den Mauern bringen
+surlarına 4 can	4 Leben für deine Mauern
+Sat	Verkaufen
+60 altın	60 Gold
+Kadim Kapı dövüldü	Das Uralte Tor ist geschmiedet
+surlarına 4 can, 6 kalkan	4 Leben für deine Mauern, 6 Schild
+Saray Casusluğu	Palastspionage
+Rakip ulak yakalandı	Ein gegnerischer Bote wurde gefasst
+Rüşvet ver	Bestechen
+25 altın gider, rakibin elini görürsün	25 Gold weg, du siehst die Hand eines Gegners
+Sorgula	Verhören
+yarı olasılıkla 40 altın	halbe Chance auf 40 Gold
+Gizli geçit haritası bulundu	Die Karte eines Geheimgangs wurde gefunden
+Tünel aç	Tunnel öffnen
+bir surun altından geçme hakkı	einmal unter einer Mauer hindurch
+Tuzak kur	Falle stellen
+rakibin önüne gizli hendek	eine verborgene Grube vor einem Gegner
+Gölge Ağı tamamlandı	Das Schattennetz steht
+rakip kaleye kalkanı delen 5 hasar, iki kart	5 Schaden durch das Schild an einer Gegnerburg, zwei Karten
+Büyük Dökümhane	Die Große Gießerei
+Gezgin bir mühendis geldi	Ein reisender Ingenieur ist da
+Yatırım yap	Investieren
+40 altın gider, 1 kuşatma makinesi	40 Gold weg, 1 Belagerungsmaschine
+Barut karışımı denenecek	Eine Pulvermischung soll getestet werden
+Dene	Testen
+yüzde 70 olasılıkla bedava bir Mancınık Atışı, yoksa 2 hasar	70 Prozent Chance auf einen Katapultschuss gratis, sonst 2 Schaden
+bir şey olmaz	nichts passiert
+Dev Koçbaşı hazır	Der Riesenrammbock ist fertig
+rakibin bir suru yıkılır, kalesi 6 hasar alır	eine Mauer eines Gegners fällt, die Burg nimmt 6 Schaden
+Kraliyet Bankası	Die Königliche Bank
+Deniz ticareti fırsatı	Eine Chance im Seehandel
+Gemi gönder	Schiff schicken
+50 altın gider, yüzde 70 olasılıkla 110 altın gelir	50 Gold weg, 70 Prozent Chance auf 110 Gold
+Küçük kervan	Kleine Karawane
+Vergi reformu	Steuerreform
+Tüccarı destekle	Händler fördern
+35 altın, 10 moral	35 Gold, 10 Moral
+Ek vergi	Sondersteuer
+60 altın, moral 10 düşer	60 Gold, Moral sinkt um 10
+Altın Kasa doldu	Die Goldene Schatzkammer ist voll
+120 altın, iki tur alımlar yüzde 25 ucuz	120 Gold, zwei Züge lang alles 25 Prozent billiger
+Kutsal Emanet	Die heilige Reliquie
+Yaralı hacılar geldi	Verwundete Pilger sind da
+Bakım yap	Pflegen
+30 altın gider, 20 moral	30 Gold weg, 20 Moral
+Erzak paylaş	Vorräte teilen
+Eski tapınakta bir ışık yandı	Im alten Tempel ging ein Licht an
+Dua et	Beten
+yüzde 75 olasılıkla 5 can	75 Prozent Chance auf 5 Leben
+Şifacı eğit	Heiler ausbilden
+Kutsal Kutsama	Heiliger Segen
+Fırtına Atları	Sturmpferde
+Vahşi bir yılkı sürüsü	Eine Herde Wildpferde
+Yakala	Einfangen
+yüzde 65 olasılıkla 2 süvari, yoksa 20 altın gider	65 Prozent Chance auf 2 Reiter, sonst 20 Gold weg
+İzle	Zuschauen
+Rüzgârlı geçitte yarış	Ein Rennen durch den windigen Pass
+Hızlan	Beschleunigen
+Dinlen	Ausruhen
+Bora Süvarisi unvanı	Titel Sturmreiter
+2 süvari, iki tur çift zar atar birini seçersin	2 Reiter, zwei Züge lang würfelst du zweimal und wählst
+Felsefe Taşı	Der Stein der Weisen
+Kararsız bir iksir kaynıyor	Ein instabiler Trank kocht
+yüzde 60 olasılıkla 60 altın, yoksa 20 altın gider	60 Prozent Chance auf 60 Gold, sonst 20 Gold weg
+Söndür	Löschen
+Simya Loncası çağırıyor	Die Alchemistengilde ruft
+Ateş yağı formülü	Formel für Feueröl
+bedava bir yanan sur hakkı	eine Feuermauer gratis
+Zırh formülü	Formel für Rüstung
+Kızıl Taş üretildi	Der Rote Stein ist fertig
+80 altın, 30 taş, 6 can	80 Gold, 30 Stein, 6 Leben
+Yavru Ejderha	Der kleine Drache
+Kayıp bir ejderha yumurtası	Ein verlorenes Drachenei
+Besle	Füttern
+45 altın gider, 15 moral	45 Gold weg, 15 Moral
+75 altın, zincir biter	75 Gold, die Geschichte endet
+Yavru ateş üflüyor	Der kleine Drache speit Feuer
+Eğit	Abrichten
+yüzde 70 olasılıkla rakibin bir suru yanar, yoksa 25 altın gider	70 Prozent Chance, eine Gegnermauer zu verbrennen, sonst 25 Gold weg
+Koru	Beschützen
+Kanatlı Müttefik	Geflügelter Verbündeter
+rakip kaleye kalkanı delen 7 hasar, iki tur surların üstünden uçarsın	7 Schaden durch das Schild an einer Gegnerburg, zwei Züge lang fliegst du über Mauern
+Karanlık Zindan	Der dunkle Kerker
+İsyan hazırlığı duyuldu	Ein Aufstand wird geplant
+Baskın yap	Razzia
+yüzde 70 olasılıkla 50 altın, yoksa 2 piyade gider	70 Prozent Chance auf 50 Gold, sonst 2 Infanterie weg
+Nöbeti artır	Wache verstärken
+20 altın gider	20 Gold weg
+Yeni hücre kanadı	Neuer Zellentrakt
+Genişlet	Ausbauen
+35 altın gider, rakiplerin fidyesi 30 altın artar	35 Gold weg, Gegner zahlen 30 Gold mehr Lösegeld
+20 taş	20 Stein
+bir rakip Zindan'a gider, 50 altını senin olur	ein Gegner kommt in den Kerker, 50 Gold gehören dir
+Kayıp Donanma	Die verlorene Flotte
+Sisli koyda batık bir gemi	Ein versunkenes Schiff in nebliger Bucht
+Dalgıç yolla	Taucher schicken
+yüzde 65 olasılıkla 80 altın, yoksa 1 piyade gider	65 Prozent Chance auf 80 Gold, sonst 1 Infanterie weg
+15 altın	15 Gold
+Korsan kaptan düello istiyor	Ein Piratenkapitän will ein Duell
+yarı olasılıkla 2 okçu ve 40 altın, yoksa 2 piyade gider	halbe Chance auf 2 Bogenschützen und 40 Gold, sonst 2 Infanterie weg
+Anlaş	Einigen
+Büyük Armada	Die Große Armada
+rakipten 65 altın, bedava bir Kuşatma Kapısı sıçraması	65 Gold von einem Gegner, ein Sprung am Belagerungstor gratis
+Gizli Konsey	Der geheime Rat
+Sahte bir mühür bulundu	Ein gefälschtes Siegel wurde gefunden
+Kullan	Benutzen
+yüzde 70 olasılıkla rakipten bir kart, yoksa moral 15 düşer	70 Prozent Chance auf eine Karte eines Gegners, sonst sinkt die Moral um 15
+Sakla	Verstecken
+30 altın	30 Gold
+İki saray arasında dedikodu	Gerede zwischen zwei Höfen
+Kışkırt	Anheizen
+25 altın gider, rakipler 2 tur barış yapamaz	25 Gold weg, Gegner können 2 Runden keinen Frieden schließen
+Bilgi sat	Wissen verkaufen
+Kuzgunun Gölgesi	Schatten des Raben
+rakibin iki kartının kopyası, 50 altını senin olur	Kopien von zwei Karten eines Gegners, 50 Gold gehören dir
+Kadim Harikalar	Uralte Wunder
+Antik mermer ocağı	Ein antiker Marmorbruch
+İşlet	Abbauen
+30 altın gider, 45 taş	30 Gold weg, 45 Stein
+55 altın	55 Gold
+Kraliyet Köprüsü planı	Pläne für die Königsbrücke
+İnşa et	Bauen
+Tasarruf et	Sparen
+Harika tamamlandı	Das Wunder ist vollendet
+7 kalkan, tur başı 25 altın fazla	7 Schild, 25 Gold mehr pro Zug
+Kadim Hazine Sandığı	Uralte Schatztruhe
+120 altın, 25 taş	120 Gold, 25 Stein
+Gizli Efsane Parşömeni	Geheime Legendenrolle
+güçlü bir kart	eine starke Karte
+Kraliyet Muhafız Birliği	Königliche Gardetruppe
+3 piyade, 2 okçu	3 Infanterie, 2 Bogenschützen
+Ücretsiz Kale Tahkimatı	Befestigung gratis
+Gezgin Kuşatma Ustası	Reisender Belagerungsmeister
+İki Kat Hız Fermanı	Erlass der doppelten Eile
+sonraki turda iki zar, istersen toplamı	nächsten Zug zwei Würfel, auf Wunsch die Summe
+Bedelsiz Taş Sur	Steinmauer gratis
+Ganimet Yağması	Beutezug
+en zengin rakipten 55 altın	55 Gold vom reichsten Gegner
+Sahte Sandık Pususu	Falle in der Truhe
+Kraliyet Vergi Müfettişi	Königlicher Steuerprüfer
+50 altın gider	50 Gold weg
+Zindan Muhafızı Baskını	Razzia der Kerkerwache
+Zindan'a gidilir	ab in den Kerker
+Çürük Erzak	Verdorbene Vorräte
+moral 20 düşer, 1 okçu gider	Moral sinkt um 20, 1 Bogenschütze weg
+Hafif Deprem	Leichtes Erdbeben
+bütün surlar 3 can yitirir	alle Mauern verlieren 3 Leben
+Altın Bolluğu	Goldsegen
+herkese 40 altın, iki tur her şey yüzde 25 pahalı	40 Gold für alle, zwei Runden lang alles 25 Prozent teurer
+Zorunlu Ateşkes Borusu	Horn der Waffenruhe
+bir tur kimse saldıramaz, herkese 20 altın	eine Runde lang kein Angriff, 20 Gold für alle
+kalkanıyla {0} hasarı tuttu	hat {0} Schaden mit dem Schild abgefangen
+Kalkanın {0} hasarı tuttu	Dein Schild hat {0} Schaden abgefangen
+kalkanıyla {0} hasarı tuttu, {1} hasar aldı, {2} canı kaldı	hat {0} Schaden mit dem Schild abgefangen, {1} Schaden genommen, noch {2} Leben
+Kalkanın {0} hasarı tuttu, {1} hasar aldın, {2} canın kaldı	Dein Schild hat {0} Schaden abgefangen, du hast {1} Schaden genommen, noch {2} Leben
+Sur, {0}, {1}	Mauer, {0}, {1}
+{0}. tur	Runde {0}
+Ejderha: {0}	Drache: {0}
+piyade	Infanterie
+moral	Moral
+Sur	Mauer
+ahşap çit	Holzzaun
+taş sur	Steinmauer
+dikenli sur	Stachelmauer
+sahipsiz	frei
+atölye	Werkstatt
+lonca evi	Gildenhaus
+darphane	Münzstätte
+nöbetçi kulübesi	Wachhütte
+garnizon	Garnison
+şövalye akademisi	Ritterakademie
+gözcü kulesi	Ausguck
+taş kule	Steinturm
+ateşli burç	Flammenturm
+mancınık mevzisi	Katapultstellung
+çifte mancınık	Doppelkatapult
+büyük trebuchet	große Blide
+yanan ahşap çit	brennender Holzzaun
+yanan taş sur	brennende Steinmauer
+yanan dikenli sur	brennende Stachelmauer
+{0}. karede {1} oyuncusunun suruna çarptı: {2}, {3}. karede kaldı	ist auf Feld {0} gegen [1:die Mauer von {1:d}|deine Mauer] geprallt: {2}, steht auf Feld {3}
+{0}. karede {1} oyuncusunun suruna çarptın: {2}, {3}. karedesin	Du bist auf Feld {0} gegen die Mauer von {1} geprallt: {2}, du stehst auf Feld {3}
+{0} tur antlaşma bozucu	Eidbrecher für {0} Runden
+{0} tur barış	Frieden für {0} Runden
+rakip kaleye 5 hasar, bir kart	5 Schaden an einer Gegnerburg, eine Karte
+iki turda bir 1 piyade	alle zwei Züge 1 Infanterie
+basan rakibe 2 hasar, 1 piyade	2 Schaden und 1 Infanterie für Gegner, die halten
+20 tur sonunda puan	Punkte nach 20 Runden
+8 can, moralin 100 olur	8 Leben, deine Moral steigt auf 100
+bedava	gratis
+sonraki tur arazi geliri yok, 20 moral	nächsten Zug keine Landeinnahmen, 20 Moral
+karantinada	in Quarantäne
+4 kare ileri	4 Felder vor
+3 kare ileri	3 Felder vor
+Barış yapıldı: {0} ile {1}, {2} tur.	Frieden geschlossen: {0} und {1}, {2} Runden.
+Barış bitti: {0} ile {1}.	Der Frieden ist vorbei: {0} und {1}.
+Karşılaşma: {0} ile {1}, güçler eşit.	Begegnung: {0} und {1}, gleich stark.

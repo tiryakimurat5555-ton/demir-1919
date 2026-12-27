@@ -5607,3 +5607,895 @@ toplam {0}	total {0}
 Gizli görev	Secret mission
 Tapuların	Your deeds
 Duraklar	Stops
+Krallığın	Your kingdom
+altın	gold
+okçu	archers
+süvari	cavalry
+kuşatma makinesi	siege engines
+{0} yitirdi	lost {0}
+{0}, {1} yitirdi	{0}, lost {1}
+borcuna karşılık {0} yitirdi	lost {0} to cover the debt
+{0} asker	{0} soldiers
+kalesiz, arazisiz ve altınsız kaldı	has no castle, land or gold left ¦ have no castle, land or gold left
+krallığını yitirdi, elendi	lost the kingdom and is out ¦ lost the kingdom and are out
+Krallığın yıkıldı, elendin	Your kingdom has fallen, you are out
+{0} hasar aldı, {1} canı kaldı	took {0} damage, {1} health left
+{0} hasar aldın, {1} canın kaldı	You took {0} damage, {1} health left
+yanan {0}	burning {0}
+{0}. kareye {1} dikti	built on square {0}: {1}
+{0}. karedeki {1} {2} hasar aldı, {3} canı kaldı.	Square {0}, {1}: {2} damage, {3} health left.
+{0}. karedeki {1} yıkıldı.	Square {0}, {1}: destroyed.
+barışı bozdu, 30 altın verdi	broke the peace and paid 30 gold
+barışı bozdu, antlaşma bozucu oldu, {0} moral ve 60 altın yitirdi	broke the peace, is now an oathbreaker, lost {0} morale and 60 gold ¦ broke the peace, are now an oathbreaker, lost {0} morale and 60 gold
+kervanını korudu, yağmalanmadı	protected the caravan and was not plundered ¦ protected the caravan and were not plundered
+{0} oyuncusunda alacak bir şey bulamadı	found nothing to take from {0:d}
+{0} altın	{0} gold
+Zindan'a düştü	fell into the Dungeon
+sabotajı önceden öğrendi ve engelledi	heard about the sabotage and stopped it
+{0}. kareye gizli hendek kurdun	You dug a hidden pit on square {0}
+{0} oyuncusunun {1} kartını kopyaladı	copied {1} cards from {0:d}
+{0}: kartı yok.	{0}: no cards.
+{0} ile {1} {2} karesinde karşılaştı, güçler eşit.	{0} and {1} met at {2}, equal strength.
+Meydan savaşı: {0} {1}, {2} {3} güçle. {4} kazandı.	Field battle: {0} with {1}, {2} with {3} strength. {4} won.
+Meydan savaşı: sen {0}, {1} {2} güçle. Kazandın.	Field battle: you with {0}, {1} with {2} strength. You won.
+Meydan savaşı: {0} {1}, sen {2} güçle. Yenildin.	Field battle: {0} with {1}, you with {2} strength. You lost.
+{0} altın ganimet aldı	took {0} gold as loot
+{0} karesini {1} güçle kuşatıp aldı	besieged and took {0} with {1} strength
+{0} karesini {1} güçle kuşattı, alamadı, garnizonda {2} can kaldı	besieged {0} with {1} strength but failed, garrison has {2} health left
+Başkent'ten geçti	passed the Capital
+{0} oyuncusunun gizli hendeğine düştü	fell into [0:the hidden pit of {0:d}|your hidden pit]
+{0} karesinde {1} oyuncusunun okçularına yakalandı	was hit by [1:the archers of {1:d}|your archers] at {0} ¦ were hit by [1:the archers of {1:d}|your archers] at {0}
+{0}. karede {1} oyuncusunun suruna çarptı: {2}. {3}. karede kaldı	hit the wall of {1:d} on square {0}: {2}. Stopped on square {3}
+{0}. karede {1} oyuncusunun suruna çarptın: {2}. {3}. karedesin	You hit the wall of {1} on square {0}: {2}. You are on square {3}
+yıkılan surdan {0}. kareye girdi	went through the broken wall to square {0}
+{0}. karedeki surun {1} geçti	got past the wall on square {0}: {1}
+altından	from below
+üstünden	from above
+{0}. kareye geldi: {1}	came to square {0}: {1}
+{0}. kare, {1}	Square {0}, {1}
+{0}. kareye gitti: {1}	went to square {0}: {1}
+bataklığa saplandı, sonraki zarı 2 eksik	got stuck in the swamp, next roll 2 less
+Bataklığa saplandın, sonraki zarın 2 eksik	You got stuck in the swamp, your next roll is 2 less
+Gizli görevin: {0}. {1}.	Your secret quest: {0}. {1}.
+gizli görevini tamamladı: {0}	completed the secret quest: {0}
+Şu anda sur dikecek yerin yok.	There is no place for a wall right now.
+{0} ile {1} arasında {2} turluk barış.	Peace between {0} and {1} for {2} rounds.
+{0} konseyi topladı: {1}.	{0} called the council: {1}.
+Konsey: {0}.	Council: {0}.
+seçti: {0}	chose: {0}
+Seçtin: {0}	You chose: {0}
+asker firar etti	soldiers deserted
+söylenti doğruymuş	the rumour was true
+turnuvada {0} attı	rolled {0} at the tournament
+{0} için {1}: {2}.	{1} for {0}: {2}.
+{0} hikâyesini bitirdi: {1}	finished the story {0}: {1}
+{0} tamam: {1}, {2}	{0} complete: {1}, {2}
+şansı yaver gitti	got lucky
+şansı tutmadı	had no luck
+{0} Mühürlü Kader açtı: {1}, {2}.	{0} opened a Sealed Fate: {1}, {2}.
+Mühürlü Kader: {0}, {1}.	Sealed Fate: {0}, {1}.
+{0} kalesinin {1} altın gelirini aldı	took the income of {0}: {1} gold
+gelir topladı: {0}	collected income: {0}
+Gelirin {0}. {1} altının var	Your income: {0}. You have {1} gold
+moral düşük, 1 piyadesi firar etti	has low morale, 1 infantry deserted ¦ have low morale, 1 infantry deserted
+Moralin düşük, 1 piyaden firar etti	Your morale is low, 1 infantry deserted
+Zindan'da	is in the Dungeon ¦ are in the Dungeon
+Zindan'dasın. Çıkmak {0} altın	You are in the Dungeon. Leaving costs {0} gold
+karantinada, bu tur gitmiyor	is in quarantine and stays this turn ¦ are in quarantine and stay this turn
+Karantinadasın, bu tur yerinde kalıyorsun	You are in quarantine and stay where you are this turn
+{0} kaleyi bir tur korudu	held {0} castles for a full round
+{0} kaleyi elinde tutuyor, bir tur korursa kazanır	holds {0} castles and wins by keeping them one round ¦ hold {0} castles and win by keeping them one round
+{0} kale elinde, bir tur korursan kazanırsın	You hold {0} castles, keep them one round to win
+Takımlar arasındaki barış bitti.	The peace between the teams is over.
+{0} ile {1} arasındaki barış bitti.	The peace between {0} and {1} is over.
+{0} geldi: {1}.	{0} has come: {1}.
+Ejderha uçup gitti.	The dragon flew away.
+Kızgın ejderha indi: {0}.	An angry dragon has landed: {0}.
+{0}. karede Mühürlü Kader belirdi.	A Sealed Fate has appeared on square {0}.
+{0}. karedeki surunu Dikenli Sur yaptı	turned the wall on square {0} into a Spiked Wall
+{0}. karedeki surun Dikenli Sur oldu	Your wall on square {0} is now a Spiked Wall
+{0}. karedeki surunu yanan sura çevirdi	set the wall on square {0} ablaze
+{0}. karedeki surun yanan sur oldu	Your wall on square {0} is now burning
+{0} karesindeki binasını yükseltti: {1}	upgraded the building at {0}: {1}
+{0}: {1} oldu	{0}: now {1}
+Gizli hendek {0}. karede.	Your hidden pit is on square {0}.
+{0}. karedeki surunu onardı, {1} can	repaired the wall on square {0}, {1} health
+{0}. karedeki surun {1} can oldu	Your wall on square {0} now has {1} health
+{0} kartın yandı	Your card burned: {0}
+elini rakibine gösterdi	had to show the hand to a rival
+Rakibin elini gördü, {0} iki kat pahalandı	A rival saw your hand, {0} now costs double
+{0} bir tur kalkan vermeyecek.	{0} gives no shield for one round.
+daha çok fidye ödeyecek	will pay a higher ransom
+Fidyen {0} altın oldu	Your ransom is now {0} gold
+Zindan'dan çıktı	left the Dungeon
+önündeki {0} tuzağı temizledi	cleared {0} traps ahead
+önünde tuzak bulmadı	found no traps ahead
+{0} karesindeki bina bir seviye düştü.	The building at {0} dropped one level.
+{0} garnizonu {1} hasar aldı, {2} canı kaldı.	Garrison of {0}: {1} damage, {2} health left.
+{0} garnizonu dağıldı, kale sahipsiz kaldı.	The garrison of {0} broke up, the castle has no owner.
+ferman yayımladı: {0}	issued a decree: {0}
+Fermanın: {0}	Your decree: {0}
+deney geri tepti	the experiment backfired
+{0} karesini {1} altına aldı	bought {0} for {1} gold
+{0} senin oldu. {1} altının kaldı	{0} is yours. You have {1} gold left
+{0} oyuncusuna {1} altın geçiş vergisi ödedi	paid {1} gold toll to {0:d}
+{0} karesini {1} oyuncusundan {2} altına devraldı	took over {0} from {1:d} for {2} gold
+{0} oyuncusuna 50 altın bıraktı	left 50 gold for {0:d}
+20 taşı 35 altına çevirdi	turned 20 stone into 35 gold
+40 altına 20 taş aldı	bought 20 stone for 40 gold
+bir kartını yeniledi	replaced a card
+gizli görevini değiştirdi	changed the secret quest
+ejderhayı saldı	set the dragon loose
+simyacıya iş verdi	hired the alchemist
+{0} oyuncusunun barış teklifini geri çevirdi	turned down [0:the peace offer of {0:d}|your peace offer]
+{0} kalesini {1}. seviyeye yükseltti	raised {0} to level {1}
+{0} karesine sıçradı	jumped to {0}
+hükümdarını seçti: {0}	chose a ruler: {0}
+Demir Taht	Iron Throne
+Krallık yolunda ilerle, kaleleri al, rakiplerinin önüne sur dik. Rakip kaleyi yıkan ya da dört kaleyi tutan kazanır.	Travel the royal road, take castles and wall off your rivals. Destroy the rival castle or hold all four castles to win.
+Krallık yolu 40 karedir. Herkes Başkent'ten başlar ve bir hükümdar seçer. Ana kalenin canı biterse elenirsin. Dört sahipsiz kaleyi bir tur boyunca elinde tutan da kazanır.	The royal road has 40 squares. Everyone starts at the Capital and chooses a ruler. If your main castle runs out of health you are out. Holding all four neutral castles for a full round also wins.
+Sıran gelince kalelerin ve arazilerin gelir verir. Zardan önce ve sonra kart oynar, barış önerirsin. Turda bir sur diker, bir bina kurar ya da yükseltirsin. 60 altına bir kart alabilirsin, aynı turda ikincisi 120, üçüncüsü 180 altındır. Zar atınca bastığın kare işler. İşin bitince turu bitirirsin.	On your turn your castles and lands give income. Before and after rolling you can play cards and offer peace. Each turn you may build one wall and build or upgrade one building. A card costs 60 gold, the second in the same turn 120, the third 180. After you roll, the square you land on takes effect. End your turn when you are done.
+Suru bir rakibinin 2 ile 6 kare önüne dikersin. Çarpan rakip bir önceki karede durur, kalan adımları yanar. En çok üç surun olur, yan yana iki kareye sur dikilmez. Kendi surundan ve arkadaşının surundan geçersin.	You build a wall 2 to 6 squares ahead of a rival. A rival who hits it stops on the square before and loses the remaining steps. You can have three walls at most, never on two squares in a row. You pass your own and your teammate's walls.
+{0}: {1} altın, {2} taş, {3} can. Çarpan {4} piyade yitirir, kalesi {5} hasar alır.	{0}: {1} gold, {2} stone, {3} health. A rival who hits it loses {4} infantry and the castle takes {5} damage.
+{0}: {1} altın, {2} taş, {3} can. Çarpan {4} piyade yitirir.	{0}: {1} gold, {2} stone, {3} health. A rival who hits it loses {4} infantry.
+{0}: {1} altın, {2} taş, {3} can.	{0}: {1} gold, {2} stone, {3} health.
+Her çarpma sura 5 hasar verir. İki kuşatma makinen varsa önündeki sura turda bir kez saldırabilirsin. İki kuşatma makinesi ve dört piyadesi olan çarparken 4 hasar daha verir.	Every collision deals 5 damage to the wall. With two siege engines you can attack the wall ahead once per turn. With two siege engines and four infantry your collision deals 4 more.
+Sahipsiz kaleyi altınla ya da orduyla alırsın. Rakibin karesine basınca geçiş vergisi öder, kuşatır ya da değerinin iki katına devralırsın. 3. seviye yapı satın alınamaz.	You take a neutral castle with gold or with your army. On a rival's square you pay the toll, lay siege, or take it over for twice its value. A level 3 building cannot be bought.
+Kuşatma gücün: her piyade 1, her kuşatma makinesi 3. Garnizonun canını bitirirsen yapı senin olur. Kuşatma iki askerine mal olur.	Your siege strength: 1 per infantry, 3 per siege engine. If you finish off the garrison, the place is yours. A siege costs two soldiers.
+Kale 2. seviyeye 90 altın, 20 taşa, 3. seviyeye 130 altın, 30 taşa çıkar. Garnizonu 10, 16 ve 24 candır.	A castle goes to level 2 for 90 gold and 20 stone, to level 3 for 130 gold and 30 stone. Its garrison has 10, 16 and 24 health.
+Rakiple aynı karede durursan meydan savaşı olur: piyade ve okçu 1, süvari 2 güç. Kaybeden iki asker ve 30 altın yitirir.	Stopping on the same square as a rival starts a field battle: infantry and archers count 1, cavalry 2. The loser loses two soldiers and 30 gold.
+Asker önce piyadeden, sonra süvari, okçu ve kuşatma makinesinden eksilir. İki süvarin varsa zarına 1 ekleyebilirsin. Beş piyade ve üç okçu kalene gelen hasarı 1 azaltır.	Losses hit infantry first, then cavalry, archers and siege engines. With two cavalry you may add 1 to your roll. Five infantry and three archers cut damage to your castle by 1.
+Moralin 80 ve üstündeyse saldırıların 2 fazla vurur. 30'un altındaysa her tur bir piyade firar eder.	With 80 morale or more your attacks deal 2 more. Below 30, one infantry deserts each turn.
+Barış iki ya da üç tur sürer: saldırı ve meydan savaşı olmaz, iki taraf tur başı 30 altın alır. Bozan 25 moral ve 60 altın yitirir, üç tur antlaşma bozucu sayılır.	Peace lasts two or three rounds: no attacks or field battles, and both sides get 30 gold per turn. Whoever breaks it loses 25 morale and 60 gold and is an oathbreaker for three rounds.
+30 tur dolarsa krallık puanı en yüksek olan kazanır: can, asker, her 20 altın 1, her yapı 5, her kale 15 fazla.	After 30 rounds the highest kingdom score wins: health, soldiers, 1 per 20 gold, 5 per building, 15 more per castle.
+Altının yetmezse borcun her 15 altını için bir asker, askerin de yoksa 1 can gider.	If you run out of gold, every 15 gold of debt costs one soldier, or 1 health if you have none.
+Zindan'a düşen bir tur bekler ya da fidye öder. Mühürlü Kader üç turda bir haritaya düşer, açılana dek içini kimse bilmez. Altı turda bir kızgın ejderha bir bölgeye iner; dört okçuyla ya da 60 altınla kovan 100 altın ve 15 moral alır.	In the Dungeon you wait a turn or pay a ransom. A Sealed Fate falls on the map every three rounds and nobody knows what is inside until it is opened. Every six rounds an angry dragon lands in a region; whoever drives it off with four archers or 60 gold gets 100 gold and 15 morale.
+Herkesin bir gizli görevi vardır. Konsey, kart ve efsane karelerinde hükümdarının üç aşamalı hikâyesi çıkabilir.	Everyone has a secret quest. On council, card and legend squares your ruler's three-part story may come up.
+Hükümdar: {0}	Ruler: {0}
+{0} can, {1} altın, {2} taş. {3}. {4}. {5}, üç turda bir: {6}.	{0} health, {1} gold, {2} stone. {3}. {4}. {5}, every three turns: {6}.
+Bina: {0}	Building: {0}
+{0}, {1} altın: {2}	{0}, {1} gold: {2}
+Mevsimler	Seasons
+Dört turda bir değişir. {0}.	They change every four rounds. {0}.
+Dört kişiyle. Birer atlayarak oturanlar takımdır. Arkadaşının surundan ve karesinden bedava geçersin, ona altın ya da asker bırakabilirsin. Burçlar iki kaleye de kalkan verir.	For four players. Players sitting opposite are a team. You pass your teammate's walls and squares for free and can leave them gold or soldiers. Shield towers protect both castles.
+Kazanma	Winning
+Kale yıkımı	Destroy the castle
+Üç kale tutmak da kazandırır	Holding three castles also wins
+Kale canı	Castle health
+30, hızlı	30, fast
+Tek zar	One die
+Çift zar	Two dice
+Barış	Peace
+{0} altına bir kart aldı	bought a card for {0} gold
+önündeki sura saldırdı	attacked the wall ahead
+ejderhayı kovdu	drove off the dragon
+{0} oyuncusuna {1} turluk barış önerdi	offered {0:d} peace for {1} rounds
+{0} altın fidye ödedi, Zindan'dan çıktı	paid {0} gold ransom and left the Dungeon
+Yükselt	Upgrade
+Yükseltme	Don't upgrade
+30 altına iki karttan seç	Choose from two cards for 30 gold
+Bedava bir kart çek	Draw one card for free
+Geri çevir	Refuse
+ordusu yok	no army
+antlaşma bozucu, {0} tur	oathbreaker, {0} rounds
+sonraki zarı 2 eksik	next roll 2 less
+sonraki zarı yarım	next roll halved
+kelepçeli, zarı en çok 2	shackled, next roll 2 at most
+sonraki tur altın geliri yok	no gold income next turn
+yağmaya karşı korunuyor	protected from plunder
+yarı hasar alıyor	takes half damage
+barış, {0} tur	peace, {0} rounds
+{0}, {1}, {2} can	{0}, {1}, {2} health
+sahipsiz, {0} altın	neutral, {0} gold
+vergisi {0}	toll {0}
+Mühürlü Kader	Sealed Fate
+ejderha bölgesi	dragon region
+gizli hendeğin	your hidden pit
+{0} oyuncusunun {1} kare önü	{1} squares ahead of {0:d}
+barış bozulur	breaks the peace
+25 taşı 60 altına çevir	Turn 25 stone into 60 gold
+40 altını 5 kalkana çevir	Turn 40 gold into 5 shield
+{0}. karedeki {1}, barış bozulur	Square {0}, {1}, breaks the peace
+{0}. karedeki {1}	Square {0}, {1}
+ordu {0}	army {0}
+moral {0}	morale {0}
+{0}, sende {1}	{0}, you have {1}
+Hükümdarını seç	Choose your ruler
+{0} hükümdarını seçiyor	{0} is choosing a ruler
+{0} attın. Nereye gideceğini seç	You rolled {0}. Choose where to go
+{0} sahipsiz. {1}. Garnizonu {2}, kuşatma gücün {3}	{0} is neutral. {1}. Garrison {2}, your siege strength {3}
+{0} sahipsiz. {1}	{0} is neutral. {1}
+{0}, {1}. Geçiş vergisi {2}. Garnizonu {3}, kuşatma gücün {4}	{0}, {1}. Toll {2}. Garrison {3}, your siege strength {4}
+{0}, {1}. Garnizonu {2}, kuşatma gücün {3}	{0}, {1}. Garrison {2}, your siege strength {3}
+{0} senin. {1} altın, {2} taşa {3}. seviyeye yükseltilsin mi, sende {4} altın, {5} taş	{0} is yours. Upgrade to level {3} for {1} gold and {2} stone? You have {4} gold, {5} stone
+{0} senin. Bina kurulsun mu, sende {1} altın	{0} is yours. Build something? You have {1} gold
+{0}, {1}. Destek bırakabilirsin	{0}, {1}. You can leave support
+Konsey: {0}	Council: {0}
+Kime karşı olduğunu seç	Choose the target
+Bedava {0}. Dikeceğin kareyi seç	Free {0}. Choose the square
+{0}. {1} altının, {2} askerin var	{0}. You have {1} gold and {2} soldiers
+Kervansaray. {0} altının, {1} taşın var	Caravanserai. You have {0} gold and {1} stone
+Ejderha Geçidi. Bir suru ya da kaleyi yaktırabilirsin, {0} altının var	Dragon Pass. You can have a wall or a castle burned, you have {0} gold
+Simyacı Kulesi. Sana bedava	Alchemist's Tower. Free for you
+Simyacı Kulesi. Her iş {0}	Alchemist's Tower. Each job {0}
+40 altın	40 gold
+Şifahane. {0}	Infirmary. {0}
+25 altın	25 gold
+Tüccar Loncası. {0} altının var	Merchants' Guild. You have {0} gold
+İki karttan birini seç	Choose one of the two cards
+Kuşatma Kapısı. Sana bedava. Sıçrayacağın kaleyi seç	Siege Gate. Free for you. Choose the castle to jump to
+Kuşatma Kapısı. {0}. Sıçrayacağın kaleyi seç	Siege Gate. {0}. Choose the castle to jump to
+50 altın	50 gold
+{0} {1} turluk barış öneriyor. {2}	{0} offers peace for {1} rounds. {2}
+Önündeki sura saldır	Attack the wall ahead
+Ejderhayı okçularla kov	Drive off the dragon with archers
+Ejderhayı 60 altınla kov	Drive off the dragon for 60 gold
+{0} altın fidye öde	Pay {0} gold ransom
+Bu kaleyi yükselt	Upgrade this castle
+Bu tur bekle	Wait this turn
+{0}. Ödülü: {1}	{0}. Reward: {1}
+Gideceğin kareler	Squares you can reach
+yolda sur var: {0}. kare, {1}	wall in the way: square {0}, {1}
+Kuşat	Besiege
+Vergiyi öde	Pay the toll
+Kuşat, barış bozulur	Besiege, breaks the peace
+{0} altına devral	Take over for {0} gold
+Binalar	Buildings
+{0}, {1} altın	{0}, {1} gold
+50 altın bırak	Leave 50 gold
+2 piyade bırak	Leave 2 infantry
+Kareler	Squares
+{0} {1}, {2} altın, {3} taş	{0} {1}, {2} gold, {3} stone
+{0} {1}, {2} altın	{0} {1}, {2} gold
+sonraki zarın 1 fazla	your next roll is 1 more
+20 taş ver, 35 altın al	Give 20 stone, get 35 gold
+40 altın ver, 20 taş al	Give 40 gold, get 20 stone
+Kart yenile, 20 altın	Replace a card, 20 gold
+Değiştireceğin kart	Card to replace
+Gizli görevini değiştir, 30 altın	Change your secret quest, 30 gold
+Satılanlar	For sale
+Hedefler	Targets
+{0} altın, 4 hasar	{0} gold, 4 damage
+{0} piyade, 4 hasar	{0} infantry, 4 damage
+İşler	Jobs
+Özel bir kart	A special card
+{0}. karedeki surunu yanan sur yap	Set your wall on square {0} ablaze
+4 can tamir, {0} altın	Repair 4 health, {0} gold
+Kaleler	Castles
+Bitir	Done
+Dikme	Don't build
+Hükümdarlar	Rulers
+{0} can, {1} altın, {2} taş. {3}. {4}. {5}: {6}	{0} health, {1} gold, {2} stone. {3}. {4}. {5}: {6}
+Krallık	Kingdom
+{0}, {1} altın, {2} tane	{0}, {1} gold, {2} copies
+Ferman	Decree
+{0} dik	Build: {0}
+{0} altın, {1} taş, {2} can	{0} gold, {1} stone, {2} health
+Bir surunu yanan sur yap	Set one of your walls ablaze
+Yanan sur	Burning wall
+Bir kaleye sıçra	Jump to a castle
+Kuşatma Kapısı	Siege Gate
+Kart al	Buy a card
+Barış öner	Offer peace
+iki taraf tur başı 30 altın alır	both sides get 30 gold per turn
+{0}, {1} tur	{0}, {1} rounds
+Gizli görevin, {0}	Your secret quest, {0}
+{0}. Şu an {1}, gereken {2}. Ödülü: {3}	{0}. Now {1}, needed {2}. Reward: {3}
+Ordun, {0} asker	Your army, {0} soldiers
+garnizonu {0}	garrison {0}
+{0}, {1} altın, {2}	{0}, {1} gold, {2}
+{0}. karedeki surun	Your wall on square {0}
+{0}, {1} can, okçulu	{0}, {1} health, with archers
+{0}, {1} can	{0}, {1} health
+{0}. karede gizli hendeğin	Your hidden pit on square {0}
+Krallıklar	Kingdoms
+{0} kale	{0} castles
+{0} sur	{0} walls
+Bütün harita	Whole map
+Kendi krallığım	My kingdom
+{0}. {1}. {2}. Moral {3}. Yapıların: {4}. Surların: {5}.	{0}. {1}. {2}. Morale {3}. Your places: {4}. Your walls: {5}.
+{0}. {1}. {2}. Moral {3}. Yapıların: {4}. Surun yok.	{0}. {1}. {2}. Morale {3}. Your places: {4}. You have no walls.
+{0}. {1}. {2}. Moral {3}. Yapın yok. Surların: {4}.	{0}. {1}. {2}. Morale {3}. You own no places. Your walls: {4}.
+{0}. {1}. {2}. Moral {3}. Yapın yok. Surun yok.	{0}. {1}. {2}. Morale {3}. You own no places. You have no walls.
+{0}. kare	square {0}
+Rakipler	Rivals
+{0}: {1}, {2}, {3}, ordu {4}, kaleleri {5}	{0}: {1}, {2}, {3}, army {4}, castles {5}
+{0}: {1}, {2}, {3}, ordu {4}, kaleleri yok	{0}: {1}, {2}, {3}, army {4}, no castles
+{0} can, {1}. kare, {2} altın	{0} health, square {1}, {2} gold
+Başkent Meydanı	Capital Square
+geçene 100 altın, 20 taş, 2 piyade	passing gives 100 gold, 20 stone, 2 infantry
+Taş Ocağı	Stone Quarry
+tur başı 15 taş	15 stone per turn
+Kuzey Konseyi	North Council
+Demir Madeni	Iron Mine
+tur başı 25 altın, 10 taş	25 gold, 10 stone per turn
+Dağ Geçidi	Mountain Pass
+burada sur yüzde 20 ucuz	walls cost 20 percent less here
+Kuzey Hisarı	North Keep
+tur başı 35 altın, 1 piyade	35 gold, 1 infantry per turn
+Eski Cephanelik	Old Armoury
+kuşatma makinesi satar	sells siege engines
+Hazine Sandığı	Treasure Chest
+bir kart ya da Mühürlü Kader	a card or a Sealed Fate
+Kuzey Burcu	North Tower
+tur başı 3 kalkan	3 shield per turn
+Ejderha Geçidi	Dragon Pass
+ejderha bir suru ya da kaleyi yakar	the dragon burns a wall or a castle
+Zindan	Dungeon
+duran bir tur bekler ya da fidye öder	whoever stops here waits a turn or pays a ransom
+Balıkçı Köyü	Fishing Village
+tur başı 20 altın	20 gold per turn
+Doğu Kışlası	East Barracks
+piyade ve okçu satar	sells infantry and archers
+Tersane	Shipyard
+tur başı 30 altın	30 gold per turn
+Gümrük İskelesi	Customs Pier
+Liman Kalesi	Harbour Castle
+tur başı 40 altın, 1 piyade	40 gold, 1 infantry per turn
+Tüccar Loncası	Merchants' Guild
+bir kart, 30 altına iki karttan biri	one card, or for 30 gold one of two cards
+Fener Kulesi	Lighthouse
+okçu kulesi burada 1 fazla vurur	an archer tower deals 1 more here
+Liman Burcu	Harbour Tower
+Simyacı Kulesi	Alchemist's Tower
+tamir, yanan sur ya da özel kart	repair, burning wall or a special card
+Kervansaray	Caravanserai
+asker, takas, kart ve görev pazarı	market for soldiers, trade, cards and quests
+Buğday Tarlası	Wheat Field
+tur başı 15 altın, 3 moral	15 gold, 3 morale per turn
+Güney Konseyi	South Council
+Şifahane	Infirmary
+25 altına 15 moral ya da 4 can	15 morale or 4 health for 25 gold
+At Çiftliği	Horse Farm
+süvari satar	sells cavalry
+Demir Burç Kalesi	Iron Tower Castle
+tur başı 40 altın, 1 okçu	40 gold, 1 archer per turn
+Gezgin Kervan	Wandering Caravan
+Çiftlik Pazarı	Farm Market
+tur başı 25 altın	25 gold per turn
+Ova Burcu	Plains Tower
+Ova Konseyi	Plains Council
+50 altına boş ya da kendi kalene sıçratır	for 50 gold, jump to a neutral castle or your own
+Kereste Kampı	Lumber Camp
+tur başı 20 taş	20 stone per turn
+Okçu Kampı	Archer Camp
+okçu satar	sells archers
+Batı Konseyi	West Council
+Lanetli Bataklık	Cursed Swamp
+sonraki zar 2 eksik; buradaki sur 3 can fazla	next roll 2 less; a wall here has 3 more health
+Altın Şato	Golden Castle
+tur başı 45 altın, 1 piyade	45 gold, 1 infantry per turn
+Kaçakçı İni	Smugglers' Den
+bir kuşatma kartı	a siege card
+Orman Konseyi	Forest Council
+Orman Burcu	Forest Tower
+Kraliyet Gümrüğü	Royal Customs
+basan rakip 35 altın öder	a rival landing here pays 35 gold
+Kuzey Dağları	Northern Mountains
+Doğu Limanı	Eastern Harbour
+Güney Ovası	Southern Plains
+Batı Ormanı	Western Forest
+Bahar	Spring
+piyade ve okçu yüzde 20 ucuz, binalar 10 altın fazla verir	infantry and archers cost 20 percent less, buildings give 10 more gold
+Yaz	Summer
+kaleler ve ticaret binaları 15 altın fazla verir	castles and trade buildings give 15 more gold
+Sonbahar	Autumn
+okçu kuleleri 1 az vurur, kuşatma gücü 2 artar	archer towers deal 1 less, siege strength is 2 more
+Kış	Winter
+zarlar 1 eksik, tamir pahalı, surlar 2 can sert	rolls are 1 less, repairs cost more, walls gain 2 health
+Ahşap Çit	Wooden Fence
+Taş Sur	Stone Wall
+Dikenli Sur	Spiked Wall
+Ticaret	Trade
+Atölye	Workshop
+tur başı 15 altın, basan rakip 25 altın öder	15 gold per turn, a rival landing here pays 25 gold
+Lonca Evi	Guild House
+tur başı 30 altın, basan rakip 45 altın öder	30 gold per turn, a rival landing here pays 45 gold
+Darphane	Mint
+tur başı 55 altın, basan rakip 70 altın öder	55 gold per turn, a rival landing here pays 70 gold
+Kışla	Barracks
+Nöbetçi Kulübesi	Guard Hut
+Garnizon	Garrison
+tur başı 1 piyade	1 infantry per turn
+Şövalye Akademisi	Knights' Academy
+tur başı 1 piyade, iki turda bir 1 okçu	1 infantry per turn, 1 archer every two turns
+Okçu Kulesi	Archer Tower
+Gözcü Kulesi	Lookout Tower
+Taş Kule	Stone Tower
+basan ya da geçen rakibe 3 hasar, 2 asker	3 damage and 2 soldiers for a rival who lands or passes
+Ateşli Burç	Flaming Tower
+basan ya da geçen rakibe 4 hasar, 2 asker	4 damage and 2 soldiers for a rival who lands or passes
+Kuşatma Atölyesi	Siege Workshop
+Mancınık Mevzisi	Catapult Post
+buraya sen basınca rakibe 3 hasar	when you land here, 3 damage to a rival
+Çifte Mancınık	Twin Catapult
+buraya sen basınca rakibe 5 hasar	when you land here, 5 damage to a rival
+Büyük Trebuchet	Great Trebuchet
+buraya sen basınca rakibe 8 hasar, bir suru yıkılır	when you land here, 8 damage to a rival and one of their walls falls
+Demirhisar Lordu	Lord of Ironhold
+Surları ve kaleleri yüzde 25 ucuz, surları 2 can fazla	Walls and castles cost 25 percent less, walls have 2 more health
+Kuşatma makinesi yüzde 25 pahalı	Siege engines cost 25 percent more
+Tahkimat Fermanı	Decree of Fortification
+5 kalkan ve bedava bir Ahşap Çit	5 shield and a free Wooden Fence
+Siyah Gül	Black Rose
+Dört turda bir rakip surun altından geçer	Passes under a rival wall once every four turns
+Kalkanı en çok 10	Shield 10 at most
+Sabotaj Fermanı	Decree of Sabotage
+bir rakip sura 4 hasar ya da rakipten 40 altın	4 damage to a rival wall or 40 gold from a rival
+Kızıl Koçbaşı	Crimson Ram
+Kuşatma makineleri 1 fazla vurur	Siege engines deal 1 more
+Sur dikmesi yüzde 30 pahalı	Walls cost 30 percent more
+Döküm Fermanı	Decree of the Foundry
+1 kuşatma makinesi ve önündeki 6 karedeki bir sura 5 hasar	1 siege engine and 5 damage to a wall within 6 squares ahead
+Hazine Düşesi	Duchess of the Treasury
+Başkent ve kaleler yüzde 30 fazla altın verir, barış geliri iki kat	Capital and castles give 30 percent more gold, double income from peace
+Ordusu en çok 20 asker	Army of 20 soldiers at most
+Hazine Fermanı	Decree of the Treasury
+90 altın, 20 taş, 10 moral	90 gold, 20 stone, 10 morale
+Işık Azizesi	Saint of Light
+Her tur 1 can yenilenir, konseyde moral kaybı yarıya iner	Heals 1 health each turn, loses half as much morale in council
+En çok 2 kuşatma makinesi, ihanet cezası iki kat	2 siege engines at most, double penalty for betrayal
+Şifa Fermanı	Decree of Healing
+Bora Şövalyesi	Knight of the Gale
+Zardan sonra 1 kare ileri ya da geri kayabilir	Can shift 1 square forward or back after rolling
+Kalkanı en çok 8, sur onaramaz	Shield 8 at most, cannot repair walls
+Akın Fermanı	Decree of the Raid
+bu tur iki zar atar, birini seçersin	roll twice this turn and choose one
+Kızıl Simyacı	Crimson Alchemist
+Simyacı Kulesi bedava, yanan sur yarı fiyat	Alchemist's Tower is free, burning walls cost half
+Fermanı yüzde 15 olasılıkla kendi kalesine 1 hasar verir	The decree has a 15 percent chance to deal 1 damage to their own castle
+Dönüşüm Fermanı	Decree of Transmutation
+25 taşı 60 altına ya da 40 altını 5 kalkana çevirir	turns 25 stone into 60 gold or 40 gold into 5 shield
+Ejderha Beyi	Dragon Lord
+Dört turda bir surların üstünden uçar, Ejderha Geçidi yarı fiyat	Flies over walls once every four turns, Dragon Pass at half price
+Kalkanı en çok 10, kuşatma makinesi satın alamaz	Shield 10 at most, cannot buy siege engines
+Ateş Fermanı	Decree of Fire
+bir rakip kaleye kalkanı delen 4 hasar	4 damage through the shield to a rival castle
+Demir Gardiyan	Iron Warden
+Rakiplerin fidyesi 90 altın, kendi haraçları 15 altın fazla	Rivals pay 90 gold ransom, own tolls are 15 gold higher
+Zarda 6 gelirse 5 gider	A roll of 6 counts as 5
+Tutuklama Fermanı	Decree of Arrest
+önündeki 6 karedeki bir rakibi Zindan'a atar	sends a rival within 6 squares ahead to the Dungeon
+Kara Yelken Amirali	Black Sail Admiral
+Kuşatma Kapısı bedava, Doğu Limanı'nda ordu gücü 2 fazla	Siege Gate is free, 2 more army strength in the Eastern Harbour
+Kuzey Dağları'nda asker ve sur yüzde 25 pahalı	Soldiers and walls cost 25 percent more in the Northern Mountains
+Yağma Fermanı	Decree of Plunder
+en yakın rakipten 35 altın ve 10 taş	35 gold and 10 stone from the nearest rival
+Kuzgun Vezir	Raven Vizier
+Barışı bozunca damga yemez, yalnız 30 altın verir	No oathbreaker mark for breaking peace, only pays 30 gold
+Morali 55 ile başlar, binaları yüzde 20 pahalı	Starts with 55 morale, buildings cost 20 percent more
+Kuzgun Fermanı	Decree of the Raven
+rakibin rastgele bir kartının kopyası	a copy of a random card of a rival
+Ulu Mimar	Grand Architect
+Binaları yüzde 30 ucuz ve 3 can sağlam	Buildings cost 30 percent less and are 3 health stronger
+Meydan savaşında gücü 2 eksik	2 less strength in field battles
+Mimar Fermanı	Architect's Decree
+bir binan bedava 1 seviye yükselir	one of your buildings goes up 1 level for free
+Kuşatma	Siege
+Efsane	Legend
+İmza	Signature
+Hızlı Ahşap Çit	Quick Wooden Fence
+2 kare önüne ya da arkana dek Ahşap Çit dik	Build a Wooden Fence up to 2 squares ahead or behind
+Sağlam Taş Sur	Solid Stone Wall
+Önündeki 4 kareden birine Taş Sur dik	Build a Stone Wall on one of the 4 squares ahead
+Kızgın Yağ Kazanı	Boiling Oil Cauldron
+Bir surun Dikenli Sur olur	One of your walls becomes a Spiked Wall
+Kale Burcu Takviyesi	Tower Reinforcement
+Taş Ustaları	Stonemasons
+5 can tamir, 15 taş	repair 5 health, 15 stone
+Gizli Hendek	Hidden Pit
+Bir kareye gizli tuzak: geçen rakip 30 altın, 1 piyade yitirir	A hidden trap on a square: a rival passing it loses 30 gold and 1 infantry
+Okçu Mazgalı	Archer Loophole
+Bir suruna okçu: çarpan rakip 2 piyade daha yitirir	Archers on one of your walls: a rival who hits it loses 2 more infantry
+Demir Kapı	Iron Gate
+Bir surunun canı dolar, 4 can daha alır	One of your walls is fully repaired and gains 4 health
+Kraliyet Muhafızları	Royal Guards
+4 piyade, 2 okçu	4 infantry, 2 archers
+Acil Tahkimat	Emergency Fortification
+Ağır Koçbaşı	Heavy Ram
+Önündeki 6 karedeki bir suru yık	Destroy a wall within 6 squares ahead
+Mancınık Atışı	Catapult Shot
+Rakip kaleye 6 hasar	6 damage to a rival castle
+Alevli Ok Yağmuru	Rain of Fire Arrows
+Rakibin 3 askeri düşer, kalesi 3 hasar alır	A rival loses 3 soldiers and the castle takes 3 damage
+Tünel Kazma	Dig a Tunnel
+Bu tur bir surun altından geçersin	This turn you pass under one wall
+Kuşatma Merdiveni	Siege Ladder
+Bu tur bir suru aşarsın, kuşatma gücün 2 artar	This turn you climb over one wall and your siege strength is 2 more
+Lağımcı Patlaması	Sappers' Blast
+Rakibin bir suru yıkılır, 2 askeri düşer	A rival loses a wall and 2 soldiers
+Kraliyet Kuşatması	Royal Siege
+Her kuşatma makinen rakip kaleye 2 hasar vurur	Each of your siege engines deals 2 damage to a rival castle
+İkmal Kervanını Bas	Raid the Supply Caravan
+Rakipten 45 altın, 15 taş yağmala	Plunder 45 gold and 15 stone from a rival
+Sınır Baskını	Border Raid
+Rakibin bir kartı yanar, kalesi 2 hasar alır	A rival's card burns and the castle takes 2 damage
+Zehirli Kuyu	Poisoned Well
+Rakibin morali 20 düşer, bir tur altın geliri olmaz	A rival loses 20 morale and gets no gold income for one turn
+Çift Zar Hücumu	Double Dice Charge
+Bu tur fazladan bir zar, kuşatma gücün 3 artar	One extra die this turn, siege strength 3 more
+Şövalye Hücumu	Knights' Charge
+8 askerin varsa rakip kaleye 7 hasar; gücün yeterse sahipsiz bir kale de senin olur	With 8 soldiers, 7 damage to a rival castle; if you are strong enough a neutral castle becomes yours too
+Vergi Fermanı	Tax Decree
+Her kalen için 35 altın	35 gold for each of your castles
+Zorunlu Askerlik	Conscription
+4 piyade, moralin 10 düşer	4 infantry, your morale drops 10
+Zafer Şöleni	Victory Feast
+Kervan Koruması	Caravan Escort
+60 altın, bir tur yağmalanmazsın	60 gold, you cannot be plundered for one turn
+Sahte Barış Elçisi	False Peace Envoy
+Rakip bir tur sana saldıramaz, sen ona cezasız saldırırsın	A rival cannot attack you for one turn, you can attack them without penalty
+Müttefik Takviyesi	Allied Reinforcement
+Arkadaşına 50 altın, 2 piyade; takım yoksa sana 3 piyade	50 gold and 2 infantry for your teammate; without teams 3 infantry for you
+Casus Ağı	Spy Network
+Rakibin elini gör, en pahalı kartı iki kat pahalanır	See a rival's hand, their dearest card costs double
+Zorla Satış	Forced Sale
+Rakibin bir burcu bir tur kalkan vermez	One of a rival's towers gives no shield for one round
+Taş Ocağı Açılışı	Quarry Opening
+40 taş, sonraki surun bedava	40 stone, your next wall is free
+Fidye Mektubu	Ransom Letter
+Zindan'dan bedava çık ya da Zindan'daki rakibin fidyesi iki kat olsun	Leave the Dungeon for free or double the ransom of a rival in the Dungeon
+İhanet Rüşveti	Traitor's Bribe
+Rakibin 2 askeri sana geçer	2 of a rival's soldiers join you
+Stratejik Geri Çekilme	Strategic Retreat
+Zar atmadan 1 ile 3 kare geri git	Go back 1 to 3 squares instead of rolling
+Kraliyet Affı	Royal Pardon
+Antlaşma bozucu cezan silinir, 15 moral	Your oathbreaker penalty is lifted, 15 morale
+Yüce Taç Töreni	Grand Coronation
+Ejderha Nefesi	Dragon's Breath
+Rakibin bir suru erir, kalesi kalkanı delen 5 hasar alır	A rival's wall melts and the castle takes 5 damage through the shield
+Simyacı Ateşi	Alchemist's Fire
+Bir surun yanan sur olur: çarpan rakibin kalesi 3 hasar daha alır	One of your walls burns: the castle of a rival who hits it takes 3 more damage
+Lanetli Sis	Cursed Fog
+Rakibin sonraki zarı yarıya iner	A rival's next roll is halved
+Kule Gözcüsü	Tower Watchman
+Önündeki 8 karedeki tuzaklar temizlenir, bir kart	Traps on the 8 squares ahead are cleared, one card
+Demirhisar Kalesi	Ironhold Fortress
+Bütün surlarına 4 can, kalene 4 kalkan	4 health for all your walls, 4 shield for your castle
+Çelik Kapı Kapanı	Steel Gate Trap
+Rakibin önüne Dikenli Sur dik	Build a Spiked Wall in front of a rival
+Siyah Gül Zehri	Black Rose Poison
+Rakibin 3 okçu ya da süvarisi düşer, morali 20 kırılır	A rival loses 3 archers or cavalry and 20 morale
+Karanlık Sabotaj	Dark Sabotage
+Rakibin bir binası 1 seviye düşer ya da bir suru yıkılır	A rival's building drops 1 level or a wall is destroyed
+Kızıl Yıkım	Crimson Ruin
+Önündeki 6 karedeki rakip surlar yıkılır, rakip kaleye 5 hasar	Rival walls within 6 squares ahead fall, 5 damage to a rival castle
+Demir Zincirli Koçbaşı	Iron-Chained Ram
+1 kuşatma makinesi, bu tur saldırıların kalkanı deler	1 siege engine, your attacks go through shields this turn
+Kraliyet Tahvili	Royal Bond
+Altınının dörtte biri kadar altın, en çok 100	A quarter of your gold on top, 100 at most
+Paralı Tümen	Mercenary Company
+5 piyade, 2 süvari	5 infantry, 2 cavalry
+Kutsal Sığınak	Holy Refuge
+Arındıran Işık	Cleansing Light
+Kötü etkilerin ve Zindan cezan silinir, 5 kalkan	Your bad effects and Dungeon sentence are removed, 5 shield
+Yıldırım Akını	Lightning Raid
+Bu tur 3 kare fazla gidersin, en yakın rakipten 35 altın yağmalarsın	3 more squares this turn, plunder 35 gold from the nearest rival
+Bora Mızrağı	Lance of the Gale
+Bu tur meydan savaşında süvarilerin iki kat güçlü	Your cavalry is twice as strong in field battles this turn
+Kızıl İksir	Crimson Elixir
+25 taşın 75 altın ve 4 kalkan olur	25 stone become 75 gold and 4 shield
+Patlayıcı Şişe	Explosive Flask
+Seçtiğin rakip sur yok olur, sahibinin 3 askeri düşer	A rival wall you choose vanishes, its owner loses 3 soldiers
+Ejderha Pulu	Dragon Scale
+6 kalkan, sonraki turuna dek yarı hasar alırsın	6 shield, you take half damage until your next turn
+Gökyüzü Ateşi	Skyfire
+Rakip kaleye kalkanı delen 6 hasar	6 damage to a rival castle through the shield
+Demir Kelepçe	Iron Shackles
+Rakibin sonraki zarı en çok 2 olur	A rival's next roll is 2 at most
+Zindan Haracı	Dungeon Tribute
+Zindan'daki ya da senin karendeki rakipten 60 altın al	Take 60 gold from a rival in the Dungeon or on one of your squares
+Korsan Bordası	Pirate Broadside
+Rakibin bir kalesinin garnizonuna 6 hasar	6 damage to the garrison of a rival's castle
+Kara Yelken Yağması	Black Sail Plunder
+Rakipten 50 altın ve bir kart çal	Steal 50 gold and a card from a rival
+Sahte Ferman	Forged Decree
+Rakibin fermanı 2 tur gecikir, bir kart	A rival's decree is delayed 2 turns, one card
+Kuzgun İhaneti	Raven's Betrayal
+Rakibin bir kalesinin sonraki geliri sana gelir	You get the next income of one of a rival's castles
+Şaheser Burç	Masterpiece Tower
+Bir binan 1 seviye yükselir, 5 kalkan	One of your buildings goes up 1 level, 5 shield
+Kraliyet İstihkamı	Royal Engineers
+Bütün binalarının garnizonuna 4 can, 30 altın	4 health for the garrisons of all your buildings, 30 gold
+Kıtlık baş gösterdi	Famine has broken out
+Vergiyi affet	Waive the tax
+40 altın gider, 20 moral	40 gold spent, 20 morale
+Zorla topla	Collect by force
+70 altın, moral 25 düşer	70 gold, morale drops 25
+Gezgin şövalyeler kapıda	Wandering knights at the gate
+Kirala	Hire them
+50 altın gider, 4 piyade, 1 kuşatma makinesi	50 gold spent, 4 infantry, 1 siege engine
+Sınıra gönder	Send them to the border
+bedava bir Taş Sur	a free Stone Wall
+Rakip elçi ateşkes istiyor	A rival envoy asks for a truce
+2 tur barış, 50 altın	peace for 2 rounds, 50 gold
+15 moral, bir kuşatma kartı	15 morale, a siege card
+Maden çöktü	The mine has collapsed
+Kurtarma ekibi gönder	Send a rescue team
+35 altın gider, 10 moral, 25 taş	35 gold spent, 10 morale, 25 stone
+Madeni kapat	Close the mine
+sonraki tur taş gelmez	no stone next turn
+Korsan baskını	Pirate raid
+Savaş	Fight
+2 piyade gider, 90 altın ganimet	2 infantry lost, 90 gold loot
+Haraç öde	Pay tribute
+45 altın gider	45 gold spent
+Kale ihaneti söylentisi	Rumour of treason in the castle
+Soruştur	Investigate
+30 altın gider, sonraki sabotaj engellenir	30 gold spent, the next sabotage is stopped
+Görmezden gel	Ignore it
+bir kart, yarı olasılıkla 3 hasar	one card, even chance of 3 damage
+Kraliyet turnuvası	Royal tournament
+Düzenle	Host it
+40 altın gider, 25 moral, 2 okçu	40 gold spent, 25 morale, 2 archers
+zar 4 ve üstüyse 100 altın, değilse 20 altın gider	100 gold on a roll of 4 or more, otherwise 20 gold lost
+Salgın hastalık	Epidemic
+Şifahane kur	Set up an infirmary
+50 altın gider, ordun korunur	50 gold spent, your army is safe
+Karantina	Quarantine
+sonraki tur yerinde kalırsın	you stay where you are next turn
+Eski savaş haritası bulundu	An old war map was found
+Kestirmeyi kullan	Take the shortcut
+Haritayı sat	Sell the map
+65 altın	65 gold
+Demirci ustasının teklifi	Offer from the master smith
+Kuşatma makinesi yaptır	Order siege engines
+45 altın gider, 2 kuşatma makinesi	45 gold spent, 2 siege engines
+Zırh dövdür	Have armour forged
+Asi köylü lideri	Rebel peasant leader
+Toprak ver	Give land
+Bastır	Suppress
+1 piyade gider, 40 altın, moral 10 düşer	1 infantry lost, 40 gold, morale drops 10
+Kraliyet evliliği	Royal wedding
+Ticaret kutlaması	Trade celebration
+80 altın, 10 moral	80 gold, 10 morale
+Savaş ittifakı	War alliance
+Dağlarda ejderha görüldü	A dragon was seen in the mountains
+Haraç ver	Give tribute
+60 altın gider, rakip kaleye kalkanı delen 4 hasar	60 gold spent, 4 damage through the shield to a rival castle
+Avcı gönder	Send hunters
+2 piyade gider, 90 altın, 15 moral	2 infantry lost, 90 gold, 15 morale
+Simyacı Kulesi'nden teklif	Offer from the Alchemist's Tower
+Ateş iksiri al	Buy a fire potion
+40 altın gider, bedava bir yanan sur hakkı	40 gold spent, one free burning wall
+Taş dönüştür	Transmute stone
+25 taş gider, 65 altın	25 stone spent, 65 gold
+Demir Kapan	Iron Trap
+Rakipler senin surlarına 2 kez çarpsın	Have rivals hit your walls 2 times
+80 altın, bedava bir Taş Sur	80 gold, a free Stone Wall
+Kale Fatihi	Castle Conqueror
+İki kaleyi aynı anda tut	Hold two castles at the same time
+1 kuşatma makinesi, 15 moral	1 siege engine, 15 morale
+Kalkan Ustası	Shield Master
+İki burcu aynı anda tut	Hold two towers at the same time
+8 kalkan, 40 altın	8 shield, 40 gold
+Büyük Ordu	Great Army
+Ordun 15 asker olsun	Have 15 soldiers in your army
+Tüccar Barışı	Merchant's Peace
+Bir barışı sonuna dek sürdür	Keep a peace to its end
+110 altın, 20 moral	110 gold, 20 morale
+Zindan Avcısı	Dungeon Hunter
+Bir rakip senin yüzünden Zindan'a düşsün ya da bir rakip fidye ödesin	Send a rival to the Dungeon or have a rival pay a ransom
+70 altın, 2 piyade	70 gold, 2 infantry
+Kuşatma Ustası	Siege Master
+İki rakip sur yık	Destroy two rival walls
+2 kuşatma makinesi	2 siege engines
+Efsane Gezgini	Legend Traveller
+Üç efsane karesinden ikisine uğra	Visit two of the three legend squares
+iki kuşatma ya da efsane kartı	two siege or legend cards
+Moral Lideri	Morale Leader
+Moralin 95 olsun	Reach 95 morale
+6 can, 50 altın	6 health, 50 gold
+Şehir Kurucusu	City Founder
+İki binan 2. seviye olsun	Have two buildings at level 2
+90 altın, 30 taş	90 gold, 30 stone
+İhanet Bıçağı	Dagger of Betrayal
+Bir barışı boz ya da rakibin bir karesini al	Break a peace or take a rival's square
+rakibin bir kartı, 45 altın	a rival's card, 45 gold
+Tam Tur Hükümdarı	Ruler of the Round
+Başkentten 3 kez geç	Pass the Capital 3 times
+100 altın, 3 okçu	100 gold, 3 archers
+Kayıp Ocak	The Lost Mine
+Eski bir demir madeni bulundu	An old iron mine was found
+Riskli kaz	Dig riskily
+yüzde 65 olasılıkla 40 taş, yoksa 1 piyade gider	65 percent chance of 40 stone, otherwise 1 infantry lost
+Güvenli kaz	Dig safely
+15 taş	15 stone
+Madenden dev bir taş çıktı	A huge stone came out of the mine
+Surlara taşı	Take it to the walls
+surlarına 4 can	4 health for your walls
+Sat	Sell
+60 altın	60 gold
+Kadim Kapı dövüldü	The Ancient Gate is forged
+surlarına 4 can, 6 kalkan	4 health for your walls, 6 shield
+Saray Casusluğu	Palace Espionage
+Rakip ulak yakalandı	A rival messenger was caught
+Rüşvet ver	Bribe
+25 altın gider, rakibin elini görürsün	25 gold spent, you see a rival's hand
+Sorgula	Interrogate
+yarı olasılıkla 40 altın	even chance of 40 gold
+Gizli geçit haritası bulundu	A map of a secret passage was found
+Tünel aç	Open a tunnel
+bir surun altından geçme hakkı	pass under one wall
+Tuzak kur	Set a trap
+rakibin önüne gizli hendek	a hidden pit in front of a rival
+Gölge Ağı tamamlandı	The Shadow Network is complete
+rakip kaleye kalkanı delen 5 hasar, iki kart	5 damage through the shield to a rival castle, two cards
+Büyük Dökümhane	The Great Foundry
+Gezgin bir mühendis geldi	A travelling engineer has arrived
+Yatırım yap	Invest
+40 altın gider, 1 kuşatma makinesi	40 gold spent, 1 siege engine
+Barut karışımı denenecek	A powder mixture is to be tested
+Dene	Test it
+yüzde 70 olasılıkla bedava bir Mancınık Atışı, yoksa 2 hasar	70 percent chance of a free Catapult Shot, otherwise 2 damage
+bir şey olmaz	nothing happens
+Dev Koçbaşı hazır	The Giant Ram is ready
+rakibin bir suru yıkılır, kalesi 6 hasar alır	a rival's wall falls and the castle takes 6 damage
+Kraliyet Bankası	The Royal Bank
+Deniz ticareti fırsatı	A chance for sea trade
+Gemi gönder	Send a ship
+50 altın gider, yüzde 70 olasılıkla 110 altın gelir	50 gold spent, 70 percent chance of 110 gold
+Küçük kervan	Small caravan
+Vergi reformu	Tax reform
+Tüccarı destekle	Support the merchants
+35 altın, 10 moral	35 gold, 10 morale
+Ek vergi	Extra tax
+60 altın, moral 10 düşer	60 gold, morale drops 10
+Altın Kasa doldu	The Golden Vault is full
+120 altın, iki tur alımlar yüzde 25 ucuz	120 gold, everything 25 percent cheaper for two turns
+Kutsal Emanet	The Holy Relic
+Yaralı hacılar geldi	Wounded pilgrims have arrived
+Bakım yap	Care for them
+30 altın gider, 20 moral	30 gold spent, 20 morale
+Erzak paylaş	Share food
+Eski tapınakta bir ışık yandı	A light shone in the old temple
+Dua et	Pray
+yüzde 75 olasılıkla 5 can	75 percent chance of 5 health
+Şifacı eğit	Train healers
+Kutsal Kutsama	Holy Blessing
+Fırtına Atları	Horses of the Storm
+Vahşi bir yılkı sürüsü	A herd of wild horses
+Yakala	Catch them
+yüzde 65 olasılıkla 2 süvari, yoksa 20 altın gider	65 percent chance of 2 cavalry, otherwise 20 gold lost
+İzle	Watch
+Rüzgârlı geçitte yarış	A race through the windy pass
+Hızlan	Speed up
+Dinlen	Rest
+Bora Süvarisi unvanı	Title of Gale Rider
+2 süvari, iki tur çift zar atar birini seçersin	2 cavalry, for two turns you roll twice and choose
+Felsefe Taşı	The Philosopher's Stone
+Kararsız bir iksir kaynıyor	An unstable potion is boiling
+yüzde 60 olasılıkla 60 altın, yoksa 20 altın gider	60 percent chance of 60 gold, otherwise 20 gold lost
+Söndür	Put it out
+Simya Loncası çağırıyor	The Alchemy Guild is calling
+Ateş yağı formülü	Fire oil formula
+bedava bir yanan sur hakkı	one free burning wall
+Zırh formülü	Armour formula
+Kızıl Taş üretildi	The Red Stone is made
+80 altın, 30 taş, 6 can	80 gold, 30 stone, 6 health
+Yavru Ejderha	The Baby Dragon
+Kayıp bir ejderha yumurtası	A lost dragon egg
+Besle	Feed it
+45 altın gider, 15 moral	45 gold spent, 15 morale
+75 altın, zincir biter	75 gold, the story ends
+Yavru ateş üflüyor	The little dragon breathes fire
+Eğit	Train it
+yüzde 70 olasılıkla rakibin bir suru yanar, yoksa 25 altın gider	70 percent chance to burn a rival's wall, otherwise 25 gold lost
+Koru	Protect it
+Kanatlı Müttefik	Winged Ally
+rakip kaleye kalkanı delen 7 hasar, iki tur surların üstünden uçarsın	7 damage through the shield to a rival castle, you fly over walls for two turns
+Karanlık Zindan	The Dark Dungeon
+İsyan hazırlığı duyuldu	A revolt is being planned
+Baskın yap	Raid them
+yüzde 70 olasılıkla 50 altın, yoksa 2 piyade gider	70 percent chance of 50 gold, otherwise 2 infantry lost
+Nöbeti artır	Double the watch
+20 altın gider	20 gold spent
+Yeni hücre kanadı	New cell wing
+Genişlet	Extend it
+35 altın gider, rakiplerin fidyesi 30 altın artar	35 gold spent, rivals pay 30 gold more ransom
+20 taş	20 stone
+bir rakip Zindan'a gider, 50 altını senin olur	a rival goes to the Dungeon and 50 of their gold is yours
+Kayıp Donanma	The Lost Fleet
+Sisli koyda batık bir gemi	A sunken ship in a foggy bay
+Dalgıç yolla	Send divers
+yüzde 65 olasılıkla 80 altın, yoksa 1 piyade gider	65 percent chance of 80 gold, otherwise 1 infantry lost
+15 altın	15 gold
+Korsan kaptan düello istiyor	A pirate captain wants a duel
+yarı olasılıkla 2 okçu ve 40 altın, yoksa 2 piyade gider	even chance of 2 archers and 40 gold, otherwise 2 infantry lost
+Anlaş	Make a deal
+Büyük Armada	The Great Armada
+rakipten 65 altın, bedava bir Kuşatma Kapısı sıçraması	65 gold from a rival, a free Siege Gate jump
+Gizli Konsey	The Secret Council
+Sahte bir mühür bulundu	A forged seal was found
+Kullan	Use it
+yüzde 70 olasılıkla rakipten bir kart, yoksa moral 15 düşer	70 percent chance of a card from a rival, otherwise morale drops 15
+Sakla	Hide it
+30 altın	30 gold
+İki saray arasında dedikodu	Gossip between two courts
+Kışkırt	Stir it up
+25 altın gider, rakipler 2 tur barış yapamaz	25 gold spent, rivals cannot make peace for 2 rounds
+Bilgi sat	Sell the news
+Kuzgunun Gölgesi	Shadow of the Raven
+rakibin iki kartının kopyası, 50 altını senin olur	copies of two of a rival's cards, 50 of their gold is yours
+Kadim Harikalar	Ancient Wonders
+Antik mermer ocağı	An ancient marble quarry
+İşlet	Work it
+30 altın gider, 45 taş	30 gold spent, 45 stone
+55 altın	55 gold
+Kraliyet Köprüsü planı	Plans for the Royal Bridge
+İnşa et	Build it
+Tasarruf et	Save money
+Harika tamamlandı	The Wonder is complete
+7 kalkan, tur başı 25 altın fazla	7 shield, 25 more gold per turn
+Kadim Hazine Sandığı	Ancient Treasure Chest
+120 altın, 25 taş	120 gold, 25 stone
+Gizli Efsane Parşömeni	Secret Legend Scroll
+güçlü bir kart	a powerful card
+Kraliyet Muhafız Birliği	Royal Guard Unit
+3 piyade, 2 okçu	3 infantry, 2 archers
+Ücretsiz Kale Tahkimatı	Free Fortification
+Gezgin Kuşatma Ustası	Travelling Siege Master
+İki Kat Hız Fermanı	Decree of Double Speed
+sonraki turda iki zar, istersen toplamı	two dice next turn, or their total if you like
+Bedelsiz Taş Sur	Free Stone Wall
+Ganimet Yağması	Loot
+en zengin rakipten 55 altın	55 gold from the richest rival
+Sahte Sandık Pususu	False Chest Ambush
+Kraliyet Vergi Müfettişi	Royal Tax Inspector
+50 altın gider	50 gold lost
+Zindan Muhafızı Baskını	Dungeon Guard Raid
+Zindan'a gidilir	off to the Dungeon
+Çürük Erzak	Rotten Supplies
+moral 20 düşer, 1 okçu gider	morale drops 20, 1 archer lost
+Hafif Deprem	Light Earthquake
+bütün surlar 3 can yitirir	all walls lose 3 health
+Altın Bolluğu	Gold Rush
+herkese 40 altın, iki tur her şey yüzde 25 pahalı	40 gold for everyone, everything 25 percent dearer for two rounds
+Zorunlu Ateşkes Borusu	Horn of Forced Truce
+bir tur kimse saldıramaz, herkese 20 altın	nobody can attack for one round, 20 gold for everyone
+kalkanıyla {0} hasarı tuttu	blocked {0} damage with the shield
+Kalkanın {0} hasarı tuttu	Your shield blocked {0} damage
+kalkanıyla {0} hasarı tuttu, {1} hasar aldı, {2} canı kaldı	blocked {0} damage with the shield, took {1} damage, {2} health left
+Kalkanın {0} hasarı tuttu, {1} hasar aldın, {2} canın kaldı	Your shield blocked {0} damage, you took {1} damage, {2} health left
+Sur, {0}, {1}	Wall, {0}, {1}
+{0}. tur	Round {0}
+Ejderha: {0}	Dragon: {0}
+piyade	infantry
+moral	morale
+Sur	Wall
+ahşap çit	wooden fence
+taş sur	stone wall
+dikenli sur	spiked wall
+sahipsiz	neutral
+atölye	workshop
+lonca evi	guild house
+darphane	mint
+nöbetçi kulübesi	guard hut
+garnizon	garrison
+şövalye akademisi	knights' academy
+gözcü kulesi	lookout tower
+taş kule	stone tower
+ateşli burç	flaming tower
+mancınık mevzisi	catapult post
+çifte mancınık	twin catapult
+büyük trebuchet	great trebuchet
+yanan ahşap çit	burning wooden fence
+yanan taş sur	burning stone wall
+yanan dikenli sur	burning spiked wall
+{0}. karede {1} oyuncusunun suruna çarptı: {2}, {3}. karede kaldı	hit [1:the wall of {1:d}|your wall] on square {0}: {2}, stopped on square {3}
+{0}. karede {1} oyuncusunun suruna çarptın: {2}, {3}. karedesin	You hit the wall of {1} on square {0}: {2}, you are on square {3}
+{0} tur antlaşma bozucu	oathbreaker for {0} rounds
+{0} tur barış	peace for {0} rounds
+rakip kaleye 5 hasar, bir kart	5 damage to a rival castle, one card
+iki turda bir 1 piyade	1 infantry every two turns
+basan rakibe 2 hasar, 1 piyade	2 damage and 1 infantry for a rival who lands
+20 tur sonunda puan	Score after 20 rounds
+8 can, moralin 100 olur	8 health, your morale becomes 100
+bedava	free
+sonraki tur arazi geliri yok, 20 moral	no land income next turn, 20 morale
+karantinada	in quarantine
+4 kare ileri	4 squares forward
+3 kare ileri	3 squares forward
+Barış yapıldı: {0} ile {1}, {2} tur.	Peace made: {0} and {1}, {2} rounds.
+Barış bitti: {0} ile {1}.	The peace is over: {0} and {1}.
+Karşılaşma: {0} ile {1}, güçler eşit.	Encounter: {0} and {1}, equal strength.

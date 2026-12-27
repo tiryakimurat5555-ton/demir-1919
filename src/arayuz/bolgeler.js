@@ -530,6 +530,30 @@ function Uzay({ b, alan, elSay }) {
   );
 }
 
+// Demir Taht haritası: dört bölgeden (dağ, deniz, ova, orman) geçen kapalı yol, 40 kare. Bilgi listede ve rotorda okunur, çizim yalnız görenler içindir
+const KR_YER = (() => { const f = (t) => { const a = t * Math.PI * 2 - Math.PI / 2, c = Math.cos(a), s = Math.sin(a), u = (v) => Math.sign(v) * Math.abs(v) ** 0.55, q = 1 - 0.05 * Math.cos(8 * a); return [70 + 62 * u(c) * q, 52 + 44 * u(s) * q]; }, n = 1600, L = [0]; let o = f(0); for (let i = 1; i <= n; i++) { const p = f(i / n); L.push(L[i - 1] + Math.hypot(p[0] - o[0], p[1] - o[1])); o = p; } let j = 0; return { d: Array.from({ length: 40 }, (_, i) => { while (L[j] < (L[n] * i) / 40) j++; return f(j / n); }), yol: `M${Array.from({ length: 200 }, (_, i) => f(i / 200).map((x) => x.toFixed(1)).join(' ')).join('L')}Z` }; })();
+const KR_SIMGE = { konsey: 'M0-1.800 0 1.800M-1.800-1.800 1.800-1.800 1.800 1.800-1.800 1.800Z', cephane: 'M-2.200 1.800 1.800-2.200M-.6-2.200h2.400v2.400', kart: 'M-1.500-2.100h3v4.200h-3Z', kisla: 'M0-2.600V2.600M-1.700.9h3.400', sifa: 'M0-2.200V2.200M-2.200 0H2.200', efsane: 'M0-2.500.8-.8 2.500 0 .8.8 0 2.500-.8.8-2.500 0-.8-.8Z', gecit: 'M-2.300 1.800 0-2 2.300 1.800' };
+function Krallik({ b, alan, elSay }) {
+  const { r, olcek } = useTema(), { width } = useEkran(), bos = b.ust ? (alan || 500) - 78 - b.ust.reduce((a, n) => a + (n < 14 ? 58 : 40 + 21 * Math.ceil((n * olcek) / (width * 0.13))) * (olcek > 1.2 ? 1.15 : 1), 0) : cizimBoy(alan, elSay, olcek), en = Math.min(width - ARA.l * 2, 420, Math.max(118, bos / 0.745)), SAHIP = [null, r.safran, '#5FE0CF', '#FF9285'], { d, yol } = KR_YER, say = {}, kis = b.mevsim === 3, guz = b.mevsim === 2, ZEMIN = kis ? ['#93A5B8', '#4C7FA6', '#B9C6CC', '#7E9A94'] : guz ? ['#6F6A72', '#2F6690', '#A8803A', '#8A5426'] : ['#6B7486', '#2F79A8', '#93A544', '#3F7A46'];
+  if (b.ust && bos < 105) return null; // seçenekler ekranı doldurduysa çizim çekilir
+  const ic = ([x, y], m) => { const u = Math.hypot(70 - x, 52 - y); return [x + ((70 - x) / u) * m, y + ((52 - y) / u) * m]; };
+  return (
+    <View {...GIZLI} style={{ alignItems: 'center', paddingVertical: 6 }}>
+      <Svg width={en} height={en * 0.745} viewBox="0 0 140 104">
+        <Rect width="140" height="104" rx="4" fill="#2A2231" /><Path d="M70 0H140V52H70Z" fill={ZEMIN[0]} opacity=".8" /><Path d="M140 52V104H70V52Z" fill={ZEMIN[1]} opacity=".8" /><Path d="M70 104H0V52H70Z" fill={ZEMIN[2]} opacity=".8" /><Path d="M0 52V0H70V52Z" fill={ZEMIN[3]} opacity=".8" />
+        <Path d="M84 40l9-15 6 9 5-7 10 13Z" fill="#4A5265" /><Path d="M90.500 29.200 93 25l2.600 4-1.600 1.400-1.500-1Z" fill="#fff" /><Path d="M82 66q4-3 8 0t8 0 8 0 8 0M82 74q4-3 8 0t8 0 8 0 8 0" fill="none" stroke="#BFE1F5" strokeWidth="1.200" /><Path d="M28 76q8-5 16 0t16 0M28 82q8-5 16 0t16 0" fill="none" stroke={kis ? '#fff' : '#5F6E24'} strokeWidth="1.200" /><Path d="M28 40l5-11 5 11ZM39 40l5-13 5 13ZM50 40l4-9 4 9Z" fill={guz ? '#B5651D' : '#22512A'} />
+        {b.ejder >= 0 ? <Path d={['M70 0H140V52H70Z', 'M140 52V104H70V52Z', 'M70 104H0V52H70Z', 'M0 52V0H70V52Z'][b.ejder]} fill="#E0304A" opacity=".45" /> : null}
+        <Path d="M58 62V46h4v3h4v-3h8v3h4v-3h4v16Z" fill={r.fildisi} stroke="#1E0A1D" strokeWidth="1" /><Path d="M67 62v-6a3 3 0 0 1 6 0v6Z" fill="#1E0A1D" /><Path d="M70 46V36l7 3-7 3" fill="#C2263C" stroke="#1E0A1D" strokeWidth=".8" />
+        <Path d={yol} fill="none" stroke="#1E0A1D" strokeWidth="8.400" strokeLinejoin="round" /><Path d={yol} fill="none" stroke="#D9C096" strokeWidth="7" strokeLinejoin="round" />
+        {b.kareler.map(([t, s, sv], i) => { const [x, y] = d[i]; return <G key={i} transform={`translate(${x} ${y})`}>{t === 'kale' ? <Path d="M-3.600 3.400V-3.400h1.700v1.500h1.100v-1.500h1.600v1.500h1.100v-1.500h1.700v6.800Z" fill={SAHIP[s] || '#8D8595'} stroke="#1E0A1D" strokeWidth=".8" /> : t === 'burc' ? <Path d="M0-3.800 3.200-2.600V.6C3.200 2.400 1.500 3.500 0 4 -1.500 3.500-3.200 2.400-3.200.6V-2.600Z" fill={SAHIP[s] || '#8D8595'} stroke="#1E0A1D" strokeWidth=".8" /> : t === 'kose' ? <Rect x="-3.400" y="-3.400" width="6.800" height="6.800" rx="1" fill="#6B2E66" stroke={r.fildisi} strokeWidth=".9" /> : <Circle r="3.100" fill={t === 'arazi' ? SAHIP[s] || '#FFF3DA' : '#3F1B3C'} stroke="#1E0A1D" strokeWidth=".7" />}{KR_SIMGE[t] ? <Path d={KR_SIMGE[t]} transform="scale(.8)" fill="none" stroke="#fff" strokeWidth="1.100" strokeLinecap="round" /> : null}{t === 'arazi' && sv ? Array.from({ length: sv }, (_, e) => <Rect key={e} x={-2.3 + e * 1.65} y="-.9" width="1.300" height="1.900" fill="#1E0A1D" />) : null}</G>; })}
+        {b.kader >= 0 ? <G transform={`translate(${d[b.kader][0]} ${d[b.kader][1]})`}><Circle r="4.400" fill="#8B3FD6" stroke="#fff" strokeWidth="1" /><Path d="M0-2.600.8-.8 2.600 0 .8.8 0 2.600-.8.8-2.600 0-.8-.8Z" fill="#fff" /></G> : null}
+        {b.surlar.map(([y, s, t]) => { const a = d[y], o = d[(y + 39) % 40], x = (a[0] + o[0]) / 2, v = (a[1] + o[1]) / 2, aci = (Math.atan2(a[1] - o[1], a[0] - o[0]) * 180) / Math.PI; return <G key={`s${y}`} transform={`translate(${x} ${v}) rotate(${aci})`}><Rect x="-1.500" y="-6" width="3" height="12" fill={['#8A5A2B', '#B9BCC6', '#5A5F6E'][t]} stroke={SAHIP[s]} strokeWidth="1.300" />{t === 2 ? <Path d="M-1.500-4-3.600-3-1.500-2M-1.500-1-3.600 0-1.500 1M-1.500 2-3.600 3-1.500 4" fill="#FF5A4D" /> : null}</G>; })}
+        {b.piyonlar.map((p, i) => { const n = (say[p.y] = (say[p.y] || 0) + 1) - 1, [x, y] = ic(d[p.y], 8 + n * 5); return <G key={`p${i}`} transform={`translate(${x} ${y})`}><Path d="M-2.700 3.400C-2.700.6-1.300.2-1.100-.8A2.100 2.100 0 1 1 1.100-.8C1.300.2 2.700.6 2.700 3.400Z" fill={SAHIP[p.r]} stroke="#1E0A1D" strokeWidth=".9" /></G>; })}
+      </Svg>
+    </View>
+  );
+}
+
 // Kaos Düellosu: karşı karşıya iki kalkan, ailenin simgesi, can çubuğu, zırh, birim ve tuzak sayısı
 const AILE_RENK = ['#FF7A3D', '#7FA6C9', '#8CCB3F', '#FFD869', '#B78CFF'], AILE_SIMGE = ['M4-16-10 2H-1L-5 16 10-3H1Z', 'M0-16 13-11V1C13 9 6 14 0 17-6 14-13 9-13 1V-11Z', 'M0-16C8-5 12 0 12 6A12 11 0 0 1-12 6C-12 0-8-5 0-16Z', 'M-5-15H5V-5H15V5H5V15H-5V5H-15V-5H-5Z', 'M0-17 4.500-5 17-4 7 4 11 16 0 9-11 16-7 4-17-4-4.500-5Z'];
 function Duello({ b, alan, elSay }) {
@@ -566,11 +590,11 @@ export default function Bolge({ b, elSay, yap, sor, secim, setSecim, hamleNo, ek
   const [acik, setAcik] = useState(!b.kapali);
   const okuyucu = useOkuyucu();
   const sessiz = !izleyici && sessizMi(b);
-  const adsiz = tekBolge || sessiz || b.adsiz || ['yol', 'kizma', 'emlak', 'pist', 'uzay', 'duello'].includes(b.tur);
+  const adsiz = tekBolge || sessiz || b.adsiz || ['yol', 'kizma', 'emlak', 'pist', 'uzay', 'duello', 'krallik'].includes(b.tur);
   if (b.gizleBos && !(b.ogeler || b.taslar).length) return null;
   const { olcek } = useTema();
-  if (['uzay', 'duello', 'pist'].includes(b.tur) && alan && cizimBoy(alan, elSay || 0, olcek) < 30) return null; // küçük telefon, büyük yazı: yer kartlara kalır
-  const T = { liste: Liste, tahta: Tahta, tavla: Tavla, dort: Dort, zincir: Zincir, perler: Perler, siralar: Siralar, mangala: Mangala, tombala: TombalaKart, yol: Yol, kizma: Kizma, emlak: Emlak, pist: Pist, uzay: Uzay, duello: Duello, kelime: Kelime, harfler: Harfler, soru: Soru }[b.tur];
+  if (['uzay', 'duello', 'pist', 'krallik'].includes(b.tur) && alan && cizimBoy(alan, elSay || 0, olcek) < 30) return null; // küçük telefon, büyük yazı: yer kartlara kalır
+  const T = { liste: Liste, tahta: Tahta, tavla: Tavla, dort: Dort, zincir: Zincir, perler: Perler, siralar: Siralar, mangala: Mangala, tombala: TombalaKart, yol: Yol, kizma: Kizma, emlak: Emlak, pist: Pist, uzay: Uzay, krallik: Krallik, duello: Duello, kelime: Kelime, harfler: Harfler, soru: Soru }[b.tur];
   const { r } = useTema(), ortu = !izleyici && ((b.masa && !TAHTA.includes(b.tur)) || ORTU.includes(b.tur)), buyur = ortu || (!izleyici && !b.kapali && (TAHTA.includes(b.tur) || b.kolon));
   return (
     <View {...(sessiz ? GIZLI : null)} style={{ marginTop: ARA.m, ...(buyur ? { flexGrow: 1, justifyContent: 'center' } : {}), ...(ortu ? { backgroundColor: r.ortu, borderRadius: 4 } : {}) }}>
