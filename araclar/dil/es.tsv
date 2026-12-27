@@ -618,3 +618,1163 @@ Sıra süresi	Tiempo por turno
 Genel sohbet	Chat general
 Uygulama internet sunucusuna bağlanınca bütün oyuncularla burada yazışabileceksin.	Cuando la aplicación se conecte al servidor, podrás escribirte aquí con todos los jugadores.
 Yazılanlar, yeniden eskiye	Mensajes, del más nuevo al más antiguo
+Henüz kimse bir şey yazmadı.	Todavía nadie ha escrito nada.
+Yazışma silindi	Conversación borrada
+{0} yeni, {1}	{0} nuevos, {1}
+Yazışmayı sil	Borrar la conversación
+Mesajın yok. Bir oyuncuya profilinden ya da adının üstündeki rotor eylemlerinden yazabilirsin.	No tienes mensajes. Puedes escribir a un jugador desde su perfil o con las acciones del rotor sobre su nombre.
+Yazışma, yeniden eskiye	Conversación, de lo más nuevo a lo más antiguo
+Henüz yazışmadınız.	Todavía no os habéis escrito.
+Hepsi, puana göre	Todos, por puntos
+{0} galibiyet	{0} victorias
+{0} puan, {1}. seviye	{0} puntos, nivel {1}
+Bu oyunu henüz kazanan yok.	Todavía nadie ha ganado este juego.
+Henüz puan alan yok.	Todavía nadie tiene puntos.
+Şimdilik yalnız bu telefondaki hesaplar.	Por ahora solo las cuentas de este teléfono.
+Maça dön	Volver al partido
+Maça çık	Jugar el partido
+{0} turnuvası, {1}. Rakibin {2}.	Torneo de {0}, {1}. Tu rival: {2}.
+Maça çıkmak için önce açık masandan ayrılman ya da onu kaydetmen gerekir.	Para jugar el partido, primero deja o guarda tu mesa abierta.
+Turlar	Rondas
+{0} yenildi	Victoria contra {0}
+Sırada {0}	Ahora viene {0}
+Bekliyor	Espera
+{0} turnuvasında şampiyon oldun. Toplam {1} kupan var.	Has ganado el torneo de {0}. Tienes {1} copas en total.
+{0} turnuvasında şampiyon oldun.	Has ganado el torneo de {0}.
+{0} turnuvasında {1} turunda elendin.	Has quedado fuera del torneo de {0} en la ronda {1}.
+Üç turda üç rakip, her turda daha güçlü. Kaybeden elenir, üçünü de yenen şampiyon olur ve 100 puan alır.	Tres rondas, tres rivales, cada vez más fuertes. Quien pierde queda fuera; quien vence a los tres gana el torneo y recibe 100 puntos.
+Yeni turnuva, oyununu seç	Torneo nuevo, elige tu juego
+Oyunlar	Juegos
+Profil	Perfil
+Mikrofon izni kapalı. Telefonunun ayarlarından Masabaşı için açabilirsin.	No hay permiso para usar el micrófono. Puedes activarlo para Masabaşı en los ajustes del teléfono.
+Kayıt başlatılamadı	No se ha podido empezar la grabación
+gidiyor	enviando
+Kayıt çok kısa	La grabación es muy corta
+Kayıt okunamadı, yeniden dene	No se ha podido leer la grabación, inténtalo de nuevo
+Sesli mesaj gönderildi	Mensaje de voz enviado
+Kaydı bitir ve gönder	Terminar la grabación y enviar
+Gönderiliyor	Enviando
+Sesli mesaj kaydet	Grabar un mensaje de voz
+Sesli mesaj çalınamadı	No se ha podido reproducir el mensaje de voz
+Tek	Un solo
+İki tane	Dos
+Üç tane	Tres
+Dört tane	Cuatro
+Beş tane	Cinco
+Altı tane	Seis
+Birden altıya sıralı	Escalera del uno al seis
+Üç çift	Tres parejas
+İki üçlü	Dos tríos
+Dörtlü ve çift	Cuatro iguales y una pareja
+Tek {0}	Un solo {0}
+Farkle	Farkle
+Altı zar at, puanı cebine koy ya da riske gir.	Tira seis dados, guarda los puntos o arriésgate.
+Altı zar atarsın. Puan verenler listelenir, dokunduğunu ayırırsın. En az birini ayırınca kalan zarları yeniden atabilir ya da biriken puanı alabilirsin.	Tiras seis dados. Se listan los que dan puntos y apartas los que toques. Cuando apartas al menos uno, puedes volver a tirar los demás o quedarte con los puntos acumulados.
+Attığın zarların hiçbiri puan vermezse farkle olursun, yani o turda birikenlerin hepsi yanar.	Si ninguno de los dados que tiras da puntos, haces farkle: pierdes todo lo acumulado en ese turno.
+Tek 1 yüz, tek 5 elli puandır. Üç tane 1 bin, üç tane başka sayı sayının yüz katıdır. Dördüncü, beşinci ve altıncı aynı zar puanı her seferinde ikiye katlar. Birden altıya sıralı ya da üç çift 1500 puandır.	Un 1 suelto vale cien puntos y un 5 suelto cincuenta. Tres unos valen mil; tres iguales de otro número, cien veces ese número. El cuarto, quinto y sexto dado igual doblan los puntos cada vez. La escalera del uno al seis o tres parejas valen 1500 puntos.
+Altı zarın hepsini ayırırsan altısını birden yeniden atabilirsin.	Si apartas los seis dados, puedes volver a tirar los seis.
+Seçeneklerden giriş barajı konursa ilk puanını almak için o kadar biriktirmen gerekir. En az alınacak puan konursa her turda ona ulaşmadan duramazsın.	Si en Opciones se pone un mínimo de entrada, tienes que acumular esa cantidad para llevarte tus primeros puntos. Si se pone un mínimo por turno, no puedes parar antes de llegar a él.
+Hedefe ulaşan olunca diğerlerine birer tur daha verilir, en yüksek puan kazanır.	Cuando alguien llega a la meta, los demás tienen un turno más; gana quien tenga más puntos.
+Sabit puan tablosu	Tabla de puntos fija
+Kutulu Farkle oyununun tablosudur. Üç tane 1 üç yüz puandır, üç tane başka sayı sayının yüz katıdır. Hangi sayı olursa olsun dört aynı 1000, beş aynı 2000, altı aynı 3000 puandır. İki üçlü 2500, dörtlü ve çift 1500 puandır.	Es la tabla del Farkle de caja. Tres unos valen 300 puntos; tres iguales de otro número, cien veces ese número. Cuatro iguales valen 1000, cinco iguales 2000 y seis iguales 3000, sea cual sea el número. Dos tríos valen 2500; cuatro iguales y una pareja, 1500.
+Üç farkle cezası	Castigo por tres farkles
+Üst üste üç turda farkle olan 1000 puan kaybeder; puanı sıfırın altına inmez.	Quien hace farkle tres turnos seguidos pierde 1000 puntos; nunca se baja de cero.
+Puan tablosu	Tabla de puntos
+Her fazla zar ikiye katlar	Cada dado de más dobla
+Sabit tablo	Tabla fija
+Üst üste üç farkle	Tres farkles seguidos
+Cezasız	Sin castigo
+1000 puan götürür	Cuestan 1000 puntos
+hedef	meta
+Hedef	Meta
+Oyuna giriş barajı	Mínimo de entrada
+Yok	Ninguno
+En az alınacak puan	Mínimo por turno
+{0} başlıyor.	Empieza {0}.
+{0} zar attı	ha tirado {0} dados
+Zarlar {0}	Dados {0}
+Zarlar {0}.	Dados {0}.
+farkle oldu, {0} puanı yandı	ha hecho farkle y ha perdido {0} puntos
+farkle oldu	ha hecho farkle
+Farkle oldun, {0} puanın yandı	Has hecho farkle, pierdes tus {0} puntos
+Farkle oldun, sıran geçti	Has hecho farkle, pasa tu turno
+üst üste üç farkle oldu, {0} puan kaybetti	ha hecho tres farkles seguidos y ha perdido {0} puntos
+Üst üste üç farkle, {0} puan kaybettin	Tres farkles seguidos, has perdido {0} puntos
+{0} ayırdı, birikimi {1}	ha apartado {0}, acumula {1}
+Biriken {0}. Altı zar yeniden senin	Acumulado {0}. Vuelves a tener los seis dados
+Biriken {0}	Acumulado {0}
+{0} puan aldı, toplam {1} yaptı	ha ganado {0} puntos, total {1}
+{0} puan aldın, toplam {1}	Has ganado {0} puntos, total {1}
+Hedefe ulaşıldı, diğerlerinin son turu.	Se ha llegado a la meta, último turno para los demás.
+ihale	puja
+{0} zar at	Tirar {0} dados
+{0} puanı al	Quedarse {0} puntos
+{0}, {1} puan	{0}, {1} puntos
+, almak için {0} gerek	, hacen falta {0} para guardarlos
+Zarlar {0}. Biriken {1}	Dados {0}. Acumulado {1}
+Biriken {0} puan{1}	Acumulado {0} puntos{1}
+{0} puanın var, hedef {1}	Tienes {0} puntos, meta {1}
+{0} puan	{0} puntos
+Zarlar	Dados
+Uçak gemisi	Portaaviones
+Kruvazör	Crucero
+Muhrip	Destructor
+Denizaltı	Submarino
+Hücumbot	Lancha rápida
+Amiral gemisi	Acorazado
+Amiral Battı	Hundir la flota
+Filonu gizle, rakibin gemilerini bul ve batır.	Esconde tu flota, encuentra los barcos del rival y húndelos.
+On satır, on sütunluk denize beş gemi dizersin: uçak gemisi 5, kruvazör 4, muhrip 3, denizaltı 3, hücumbot 2 kare. Gemileri kendin yerleştirebilir ya da rastgele dizdirebilirsin.	Colocas cinco barcos en un mar de diez filas y diez columnas: portaaviones 5, acorazado 4, destructor 3, submarino 3 y lancha rápida 2 casillas. Puedes colocarlos tú o dejar que se coloquen al azar.
+Sırayla rakibin denizine atış yaparsın. Satırlar harf, sütunlar sayıdır: örneğin C 7.	Disparáis por turnos al mar del otro. Las filas son letras y las columnas números: por ejemplo, C 7.
+İsabet, ıskalama ve batan gemi sana söylenir. İsabet eden bir atış daha yapar; atış kuralı seçeneklerden değişir.	Se te dice si es tocado, agua o hundido. Quien acierta dispara otra vez; la regla de disparo se cambia en Opciones.
+Rakibin bütün gemilerini ilk batıran kazanır.	Gana quien hunda primero todos los barcos del rival.
+Her elde bir atış	Un disparo por turno
+Kutulu oyunun kuralıdır: isabet etse de etmese de sıra geçer.	Es la regla del juego de caja: aciertes o no, el turno pasa.
+Salvo	Salva
+Her elde, batmamış gemi sayın kadar atış yaparsın. Gemin battıkça atışın azalır.	En cada turno haces tantos disparos como barcos te queden a flote. Cuantos menos barcos, menos disparos.
+Kâğıt filosu	Flota de papel
+Kareli kâğıtta oynanan on gemilik filo: bir tane dörtlük, iki üçlük, üç ikilik ve dört teklik. Gemiler birbirine köşeden bile değemez.	La flota de diez barcos que se juega en papel cuadriculado: uno de cuatro, dos de tres, tres de dos y cuatro de uno. Los barcos no pueden tocarse ni por las esquinas.
+Atış	Disparo
+İsabet eden yeniden atar	Quien acierta repite
+Salvo, gemi sayısı kadar	Salva, un disparo por barco
+Filo	Flota
+Beş gemi	Cinco barcos
+Kâğıt filosu, on gemi	Flota de papel, diez barcos
+Filolar rastgele dizildi.	Las flotas se han colocado al azar.
+Filo rastgele dizildi.	La flota se ha colocado al azar.
+Gemi aşağı doğru uzanacak.	El barco irá hacia abajo.
+Gemi sağa doğru uzanacak.	El barco irá hacia la derecha.
+{0} {1} ile {2} arasına yerleşti.	{0}: colocado de {1} a {2}.
+filosunu dizdi	ha colocado su flota
+Savaş başladı, ilk atış {0} oyuncusunda.	Empieza la batalla, primer disparo para {0}.
+{0} karesine attı, ıska	ha disparado a {0}, agua
+{0}, ıska	{0}, agua
+{0} karesinde {1} batırdı	ha hundido un barco en {0}: {1}
+{0} karesini vurdu	ha tocado en {0}
+isabet	tocado
+{0}, isabet. {1} battı	{0}, tocado. Hundido: {1}
+{0}, isabet	{0}, tocado
+{0}, {1} battı	{0}, {1}, hundido
+{0}, {1} vuruldu	{0}, {1}, tocado
+{0}, deniz	{0}, mar
+Filom hazır	Mi flota está lista
+Rastgele diz	Colocar al azar
+Başka diz	Colocar de otra forma
+Yön: aşağı	Dirección: hacia abajo
+Yön: sağa	Dirección: hacia la derecha
+Kendim dizeceğim	La coloco yo
+{0}, {1} kare, yerini seç	{0}, {1} casillas, elige el sitio
+Filon hazır	Tu flota está lista
+Rakip filosunu diziyor	El rival está colocando su flota
+yerleşen {0} gemi	{0} barcos colocados
+gemilerini diziyor	está colocando sus barcos
+Senin denizin	Tu mar
+Battı, {0}	Hundido, {0}
+İsabet, {0}	Tocado, {0}
+Iska, {0}	Agua, {0}
+Rakibin {0} gemisi kaldı, {1} atışın var	Al rival le quedan {0} barcos, tienes {1} disparos
+Rakibin {0} gemisi kaldı	Al rival le quedan {0} barcos
+{0} atışın var	Tienes {0} disparos
+{0} gemi, {1} atış	{0} barcos, {1} disparos
+Rakibin denizi	Mar del rival
+Rakibin kalan gemileri: {0}.	Barcos que le quedan al rival: {0}.
+Patlayan kedi	Gatito explosivo
+Kurtar kartın yoksa elenirsin	Si no tienes un Desactivar, quedas fuera
+Kurtar	Desactivar
+Patlayan kediden kurtarır	Te salva del gatito explosivo
+Dur	No
+Son oynanan kartı boşa çıkarır	Anula la última carta jugada
+Saldırı	Ataque
+Çekmeden sıranı bitirir, sonraki iki tur oynar	Termina tu turno sin robar, el siguiente juega dos turnos
+Hedefli saldırı	Ataque dirigido
+Saldırıyı istediğine yollarsın	Mandas el ataque a quien quieras
+Atla	Saltar
+Çekmeden bir turunu bitirir	Termina uno de tus turnos sin robar
+Ters	Cambio de sentido
+Çekmeden bir turunu bitirir, yönü çevirir	Termina uno de tus turnos sin robar y cambia el sentido
+Rica	Favor
+Seçtiğin oyuncu sana bir kartını verir	El jugador que elijas te da una de sus cartas
+Karıştır	Barajar
+Desteyi karıştırır	Baraja el mazo
+Kehanet	Ver el futuro
+Destenin üstündeki üç kartı görürsün	Ves las tres cartas de arriba del mazo
+Alttan çek	Robar de abajo
+Sıranı destenin altından çekerek bitirir	Terminas tu turno robando de la parte de abajo del mazo
+Boncuk	Cuenta
+Tek başına etkisi yok, aynılarıyla oynanır	Sola no hace nada, se juega con otras iguales
+Tekir	Atigrado
+Sarman	Canelo
+Pamuk	Algodón
+Duman	Humo
+ters	cambio de sentido
+alttan	de abajo
+{0} turun daha var.	Te quedan {0} turnos más.
+kart çekti, destede {0} kart kaldı	ha robado una carta, quedan {0} cartas en el mazo
+{0} çektin, destede {1} kart kaldı	Has robado {0}, quedan {1} cartas en el mazo
+patlayan kediyi çekti	ha robado el gatito explosivo
+Kurtar kartını oynadı	ha jugado un Desactivar
+havaya uçtu ve elendi	ha volado por los aires y queda fuera
+son kalan	última persona en pie
+Kartın etkisi olmadı.	La carta no ha tenido efecto.
+{0} oyuncusundan bir kart aldı	ha quitado una carta a {0:d}
+{0} aldın	Has recibido {0}
+Senden {0} alındı.	Te han quitado {0}.
+{0} tur oynayacak	jugará {0} turnos
+Sana saldırıldı, {0} tur oynayacaksın	Te han atacado, jugarás {0} turnos
+Deste karıştırıldı.	El mazo se ha barajado.
+Destenin üstünden sırayla: {0}.	Las cartas de arriba del mazo, en orden: {0}.
+ver	dar
+{0} senden bir kart rica ediyor.	{0} te pide una carta.
+{0} oyuncusunda {1} yok.	{0} no tiene {1}.
+{0} oyuncusundan {1} aldı	ha quitado {1} a {0:d}
+atılanlardan {0} aldı	ha tomado {0} de los descartes
+Exploding Kittens	Exploding Kittens
+Patlayan kediyi çekme, çekersen Kurtar kartını oyna. Son kalan kazanır.	No robes el gatito explosivo; si lo robas, juega un Desactivar. Gana quien quede en pie.
+Herkese bir Kurtar kartı ve yedi kart verilir. Desteye en çok iki Kurtar daha ve oyuncu sayısından bir eksik patlayan kedi konup karıştırılır.	Cada jugador recibe un Desactivar y siete cartas. Se añaden al mazo hasta dos Desactivar más y un gatito explosivo menos que jugadores, y se baraja.
+Sıran gelince istediğin kadar kart oynar, sonra desteden bir kart çekerek turunu bitirirsin.	En tu turno juegas las cartas que quieras y terminas robando una carta del mazo.
+Patlayan kedi çeken, Kurtar kartı varsa kurtulur ve kediyi destenin istediği yerine gizlice koyar. Kartı yoksa elenir.	Quien roba un gatito explosivo se salva si tiene un Desactivar, y devuelve el gatito en secreto al lugar del mazo que quiera. Si no lo tiene, queda fuera.
+Saldırı: çekmeden sıranı bitirir, sonraki oyuncu iki tur oynar; saldırıya saldırıyla karşılık verirsen kalan turların da eklenerek sonrakine geçer. Atla: bir turunu çekmeden bitirir.	Ataque: termina tu turno sin robar y el siguiente juega dos turnos; si respondes a un ataque con otro, tus turnos pendientes pasan también al siguiente. Saltar: termina uno de tus turnos sin robar.
+Rica: seçtiğin oyuncu sana istediği bir kartını verir. Karıştır: desteyi karıştırır. Kehanet: üstteki üç kartı görürsün.	Favor: el jugador que elijas te da la carta que él quiera. Barajar: baraja el mazo. Ver el futuro: ves las tres cartas de arriba.
+Dur: başka birinin oynadığı kartı boşa çıkarır. Bir Dur, başka bir Dur ile bozulabilir. Patlayan kediye karşı işe yaramaz.	No: anula la carta que ha jugado otra persona. Un No se puede anular con otro No. No sirve contra el gatito explosivo.
+Aynı karttan iki tane oynayan bir rakipten rastgele kart çalar. Üç tane oynayan istediği kartın adını söyler, rakipte varsa alır. Beş ayrı kart oynayan atılanlardan istediği kartı alır.	Con dos cartas iguales robas una carta al azar a un rival. Con tres iguales dices el nombre de una carta y la recibes si el rival la tiene. Con cinco cartas distintas tomas la que quieras de los descartes.
+Son kalan kazanır.	Gana quien quede en pie.
+Genişletilmiş deste	Mazo ampliado
+Üç kart daha eklenir. Hedefli saldırı: kimin iki tur oynayacağını sen seçersin. Ters: bir turunu çekmeden bitirir ve yönü çevirir. Alttan çek: turunu destenin altından çekerek bitirirsin.	Se añaden tres cartas. Ataque dirigido: eliges quién juega dos turnos. Cambio de sentido: termina un turno sin robar y cambia el sentido. Robar de abajo: terminas tu turno robando la carta de abajo.
+Kısa oyun	Partida corta
+Destenin üçte biri rastgele çıkarılır, hangi kartların çıktığını kimse bilmez. İki ve üç kişi için önerilir.	Se quita al azar un tercio del mazo y nadie sabe qué cartas faltan. Recomendado para dos y tres personas.
+Deste	Mazo
+Özgün deste	Mazo original
+tam	completo
+Tam deste	Mazo completo
+Destede {0} kart, içinde {1} patlayan kedi var.	En el mazo hay {0} cartas, con {1} gatitos explosivos.
+patlayan kediyi desteye geri koydu	ha devuelto el gatito explosivo al mazo
+{0} oyuncusuna bir kart verdi	ha dado una carta a {0:d}
+{0} verdin	Has dado {0}
+{0} aldın.	Has recibido {0}.
+Dur dedi	ha dicho No
+Dur kartını Dur ile bozdu	ha anulado un No con otro No
+{0} oyuncusuna	a {0:d}
+{0} oynadı	ha jugado {0}
+beş ayrı kart attı, atılanlardan {0} istedi	ha descartado cinco cartas distintas y pide de los descartes {0}
+{0}iki {1} oynadı	ha jugado {0}dos {1}
+üç {0} ile {1} oyuncusundan {2} istedi	ha pedido {2} a {1:d} con tres {0}
+Kart çek	Robar una carta
+Beş ayrı kart at	Descartar cinco cartas distintas
+Atılanlardan hangisini alacaksın?	¿Cuál tomas de los descartes?
+Dur de	Decir No
+Geçsin	Dejar pasar
+En alta	Abajo del todo
+Rastgele bir yere	En un lugar al azar
+En üste	Arriba del todo
+Üstten {0}. sıraya	En el puesto {0} desde arriba
+{0}, Dur dendi	{0}, anulado con un No
+çift {0}	dos {0}
+üçlü {0}	tres {0}
+beşli {0}	cinco {0}
+{0} çift {1}	{0} dos {1}
+{0} üçlü {1}	{0} tres {1}
+{0} beşli {1}	{0} cinco {1}
+oynadın	jugado por ti
+oynadı	jugado
+, hedef sensin	, contra ti
+, hedef {0}	, contra {0}
+Patlayan kediyi desteye nereye koyacaksın?	¿En qué parte del mazo pones el gatito explosivo?
+Patlayan kedi desteye konuyor	Se está devolviendo el gatito explosivo al mazo
+{0} için bir kart seç	Elige una carta para {0:d}
+Rica edilen kart bekleniyor	Esperando la carta pedida
+Destede {0} kart, {1} patlayan kedi, {2} tur oynanacak	{0} cartas en el mazo, {1} gatitos explosivos, quedan {2} turnos
+Destede {0} kart, {1} patlayan kedi	{0} cartas en el mazo, {1} gatitos explosivos
+{0} tur oynayacaksın	Jugarás {0} turnos
+{0} kart	{0} cartas
+Son oynanan	Última jugada
+Henüz kart oynanmadı	Todavía no se ha jugado ninguna carta
+Elendin	Has quedado fuera
+Elin boş	Tu mano está vacía
+{0} tane	{0} iguales
+{0}, {1} tane	{0}, {1} iguales
+Oyna	Jugar
+{0} oyuncusuna oyna	Jugar contra {0}
+İki tane at, {0} oyuncusundan rastgele kart al	Descartar dos y quitar a {0} una carta al azar
+Üç tane at, {0} oyuncusundan kart iste	Descartar tres y pedir una carta a {0}
+Hangi kart?	¿Qué carta?
+Yön ileri.	Sentido hacia delante.
+Yön geri.	Sentido hacia atrás.
+{0}. el dağıtıldı. Koz maça. İlk sözü {1} söylüyor.	Mano {0} repartida. Triunfo picas. La primera apuesta es de {1}.
+{0}. el dağıtıldı. İhaleyi {1} açıyor.	Mano {0} repartida. Abre la subasta {1}.
+Puanlar: {0}.	Puntos: {0}.
+{0} demişti, {1} aldı, tuttu	había dicho {0}, ha hecho {1} y ha cumplido
+{0} demişti, {1} aldı, battı	había dicho {0}, ha hecho {1} y ha fallado
+{0} demiştin, {1} aldın, tuttun	Habías dicho {0}, has hecho {1} y has cumplido
+{0} demiştin, {1} aldın, battın	Habías dicho {0}, has hecho {1} y has fallado
+El bitti. {0}	La mano ha terminado. {0}
+El bitti. {0} {1} demişti, {2} aldı; ihaleyi tuttu. {3}	La mano ha terminado. {0} había dicho {1} y ha hecho {2}; ha cumplido la apuesta. {3}
+El bitti. {0} {1} demişti, {2} aldı; battı. {3}	La mano ha terminado. {0} había dicho {1} y ha hecho {2}; ha fallado la apuesta. {3}
+El bitti. {0} demiştin, {1} aldın; ihaleyi tuttun. {2}	La mano ha terminado. Habías dicho {0} y has hecho {1}; has cumplido la apuesta. {2}
+El bitti. {0} demiştin, {1} aldın; battın. {2}	La mano ha terminado. Habías dicho {0} y has hecho {1}; has fallado la apuesta. {2}
+Batak	Batak
+İhaleyi al, kozu seç, söylediğin kadar el topla.	Gana la subasta, elige triunfo y haz tantas bazas como dijiste.
+Dört kişiye on üçer kart dağıtılır. Sırayla kaç el alabileceğini söylersin. Daha yüksek söyleyemeyen pas der. Kimse söylemezse ihale, en az sayının bir eksiğiyle dağıtana kalır.	Se reparten trece cartas a cada uno de los cuatro jugadores. Por turnos decís cuántas bazas podéis hacer. Quien no puede subir, pasa. Si nadie dice nada, la subasta queda para quien reparte, con una menos que el mínimo.
+İhaleyi alan kozu seçer ve ilk kartı atar.	Quien gana la subasta elige el triunfo y juega la primera carta.
+Yere atılan türden kartın varsa onu atmak ve elinden geliyorsa büyütmek zorundasın. O türden yoksa koz atarsın. Yerde koz varsa daha büyüğünü atmaya çalışırsın. Koz da yoksa istediğini atarsın.	Si tienes cartas del palo jugado debes echarlas y, si puedes, superar. Si no tienes ese palo, echas triunfo. Si ya hay triunfo en la mesa, intentas superarlo. Si tampoco tienes triunfo, echas lo que quieras.
+Koz bir kez oynanana kadar elde başka tür varken koz çıkılamaz.	Hasta que se haya jugado triunfo una vez, no puedes salir con triunfo si tienes otro palo.
+İhaleyi alan sözünü tutarsa aldığı el kadar puan yazar, tutamazsa söylediği kadar eksi yazar. Diğerleri aldıkları el kadar puan alır. Yan batma açıksa hiç el alamayan da ihale kadar eksi yazar.	Si quien ganó la subasta cumple, suma tantos puntos como bazas; si no, resta lo que dijo. Los demás suman tantos puntos como bazas. Si está activada la regla extra, quien no hace ninguna baza también resta el valor de la subasta.
+Eşli	Por parejas
+Dört kişiyle oynanır. Karşılıklı oturanlar ortaktır, aldıkları eller toplanır.	Para cuatro personas. Quienes se sientan enfrente son pareja y suman sus bazas.
+Koz maça	Triunfo picas
+İhale yoktur, koz hep maçadır. Herkes kaç el alacağını söyler. Tutan, söylediğinin on katını ve her fazla el için 1 puan alır. Tutamayan söylediğinin on katını kaybeder.	No hay subasta, el triunfo siempre es picas. Cada uno dice cuántas bazas hará. Quien cumple gana diez veces lo dicho y 1 punto por cada baza de más. Quien no cumple pierde diez veces lo dicho.
+Gömmeli	Con descarte
+Üç kişiyle oynanır. Herkese on altı kart dağıtılır, dört kart gömü kalır. İhaleyi alan gömüyü alır, elinden dört kart gömer, sonra kozu seçer.	Para tres personas. Se reparten dieciséis cartas a cada uno y quedan cuatro aparte. Quien gana la subasta las toma, descarta cuatro y luego elige el triunfo.
+tur	ronda
+Oyun türü	Tipo de juego
+İhaleli, herkes tek	Con subasta, cada uno por su cuenta
+İhaleli, eşli	Con subasta, por parejas
+El sayısı	Número de manos
+İhale en az	Apuesta mínima
+yan	extra
+Hiç el alamayan	Quien no hace ninguna baza
+Batar	Pierde puntos
+Batmaz	No pierde nada
+Gömmek için dört kart seç.	Elige cuatro cartas para descartar.
+Bu kartlar elinde yok.	No tienes esas cartas en la mano.
+{0} dedi	ha dicho {0}
+teklif	oferta
+İlk kartı {0} atıyor.	La primera carta es de {0}.
+pas dedi	ha pasado
+ihaleyi {0} ile aldı	ha ganado la subasta con {0}
+Gömüden {0} geldi.	De las cartas apartadas ha llegado {0}.
+dört kart gömdü	ha descartado cuatro cartas
+kozu {0} seçti	ha elegido como triunfo {0}
+{0} attı	ha <tirado|jugado> {0}
+eli aldı	ha ganado la baza
+Kaç el alacaksın?	¿Cuántas bazas harás?
+Sözler söyleniyor, koz maça	Se dicen las apuestas, triunfo picas
+İhale sende, {0}	La subasta es tuya, {0}
+İhale {0} oyuncusunda, {1}	La subasta es de {0}, {1}
+İhale başlıyor, en az {0}	Empieza la subasta, mínimo {0}
+Gömmek için dört kart seç	Elige cuatro cartas para descartar
+{0} kart gömüyor	{0} está descartando
+Kozu seç, ihale {0}	Elige el triunfo, apuesta {0}
+{0} koz seçiyor, ihale {1}	{0} está eligiendo el triunfo, apuesta {1}
+Yerde {0}	En la mesa {0}
+İlk kartı sen at	Juega la primera carta
+Yer boş	La mesa está vacía
+Seçilenleri göm	Descartar lo elegido
+{0} kartı göm	Descartar {0} cartas
+Pas	Paso
+{0} de	Decir {0}
+Koz {0}	Triunfo {0}
+Daha çok	Más
+Kaç el?	¿Cuántas bazas?
+, sözü {0}	, dijo {0}
+, ihale {0}	, apuesta {0}
+{0} el, söz {1}	{0} bazas, dijo {1}
+{0} el, ihale {1}	{0} bazas, apuesta {1}
+{0} el	{0} bazas
+{0} puan, {1} el{2}, pas	{0} puntos, {1} bazas{2}, ha pasado
+{0} puan, {1} el{2}	{0} puntos, {1} bazas{2}
+Yer	Mesa
+Koz maça. {0}. el, toplam {1}. Önceki el: {2}.	Triunfo picas. Mano {0} de {1}. Última baza: {2}.
+Koz maça. {0}. el, toplam {1}.	Triunfo picas. Mano {0} de {1}.
+Koz {0}. İhale {1}, {2}. {3}. el, toplam {4}. Önceki el: {5}.	Triunfo {0}. Subasta {1}, {2}. Mano {3} de {4}. Última baza: {5}.
+Koz {0}. İhale {1}, {2}. {3}. el, toplam {4}.	Triunfo {0}. Subasta {1}, {2}. Mano {3} de {4}.
+{0}. el, toplam {1}. Önceki el: {2}.	Mano {0} de {1}. Última baza: {2}.
+{0}. el, toplam {1}.	Mano {0} de {1}.
+{0}. soru, {1}. {2}	Pregunta {0}, {1}. {2}
+Bilgi Yarışması	Concurso de preguntas
+Soruyu dinle, doğru şıkkı seç.	Escucha la pregunta y elige la respuesta correcta.
+Herkes aynı soruyu sırayla yanıtlar. Verilen yanıtlar herkes bitirene kadar gizli kalır.	Todos responden por turnos a la misma pregunta. Las respuestas quedan ocultas hasta que todos terminan.
+Doğru yanıt 10 puandır. Art arda bildiğin her soru için 2 puan daha eklenir; bu ek en çok 10 olur.	Cada acierto vale 10 puntos. Por cada acierto seguido se suman 2 puntos más, hasta un máximo de 10.
+Sorular bitince en yüksek puan kazanır.	Cuando se acaban las preguntas, gana quien tenga más puntos.
+Yanlışta puan düşer	Fallar resta puntos
+Yanlış yanıt 5 puan götürür, puan sıfırın altına inmez. Bilmiyorsan Pas diyebilirsin; pas puan götürmez ama art arda bilme ekini sıfırlar.	Cada fallo resta 5 puntos, sin bajar de cero. Si no lo sabes, puedes pasar; no resta puntos, pero corta tu racha.
+Yanlış yanıt	Respuesta incorrecta
+Puan götürmez	No resta nada
+eksi	menos
+5 puan götürür	Resta 5 puntos
+Soru sayısı	Número de preguntas
+Konu	Tema
+Karışık	Mezclado
+Coğrafya	Geografía
+Tarih	Historia
+Bilim	Ciencia
+Sanat	Arte
+Spor	Deporte
+Genel kültür	Cultura general
+Erişilebilirlik	Accesibilidad
+yanıtını verdi	ha respondido
+Pas dedin	Has pasado
+{0}, {1} dedin	{0}, has dicho {1}
+Doğru yanıt {0}, {1}.	La respuesta correcta es {0}, {1}.
+bildi, {0} puan aldı	ha acertado y ha ganado {0} puntos
+pas demişti	ha pasado
+bilemedi, {0} puan kaybetti	ha fallado y ha perdido {0} puntos
+Pas demiştin	Has pasado
+{0}, {1}. soru, toplam {2}	{0}, pregunta {1} de {2}
+{0} puan, {1} doğru, yanıtladı	{0} puntos, {1} aciertos, ya ha respondido
+{0} puan, {1} doğru	{0} puntos, {1} aciertos
+Şıklar	Opciones
+yanıtın	tu respuesta
+Lastik patladı	Pinchazo
+Benzin bitti	Sin gasolina
+Kaza	Accidente
+Hız sınırı	Límite de velocidad
+Kırmızı ışık	Semáforo rojo
+Yedek lastik	Rueda de repuesto
+Benzin	Gasolina
+Tamir	Reparación
+Sınır sonu	Fin del límite
+Yeşil ışık	Semáforo verde
+Patlamaz lastik	Rueda antipinchazos
+Yedek depo	Depósito de reserva
+Usta sürücü	As del volante
+Geçiş üstünlüğü	Prioridad de paso
+{0} takımına	al equipo de {0:d}
+Atılan kartlar karıştırılıp desteye kondu.	Las cartas descartadas se han barajado y vuelven al mazo.
+{0} çektin.	Has robado {0}.
+{0} koruma	{0} protecciones
+dört koruma birden	las cuatro protecciones
+anında koruma	protección inmediata
+yolu bitirme	llegar a la meta
+deste bittikten sonra varma	llegar con el mazo agotado
+rakip hiç yol alamadı	rival que no avanzó
+{0}. el. Yarış başlıyor, yol {1} mil. Altışar kart dağıtıldı.	Mano {0}. Empieza la carrera, el recorrido es de {1} millas. Seis cartas para cada uno.
+Yarış başlıyor, yol {0} mil. Altışar kart dağıtıldı.	Empieza la carrera, el recorrido es de {0} millas. Seis cartas para cada uno.
+Kartlar bitti, kimse bitişe varamadı.	Se han acabado las cartas y nadie ha llegado a la meta.
+{0} {1} puan: {2}. Toplam {3}.	{0} {1} puntos: {2}. Total {3}.
+{0} {1} puan: hiç yol alamadı. Toplam {2}.	{0} {1} puntos: no ha avanzado. Total {2}.
+Bin Mil	Mil Millas
+Yola çık, engelleri aş, bitişe ilk sen var.	Sal a la carretera, supera los obstáculos y llega primero a la meta.
+Elinde altı kart olur. Sıran gelince bir kart çeker, bir kart oynar ya da atarsın.	Tienes seis cartas. En tu turno robas una carta y juegas o descartas otra.
+Yola çıkmak için önce yeşil ışık gerekir. Sonra mil kartlarıyla ilerlersin. Bitişe tam sayıyla varmalısın; fazlası oynanamaz. 200 mil kartını en çok iki kez kullanabilirsin.	Para salir necesitas un semáforo verde. Luego avanzas con cartas de millas. Tienes que llegar a la meta con el número exacto, no se puede jugar de más. La carta de 200 millas se puede usar dos veces como máximo.
+Rakiplerine engel atabilirsin: lastik patladı, benzin bitti, kaza, kırmızı ışık durdurur; hız sınırı 50 milden büyük kartları engeller.	Puedes poner obstáculos a tus rivales: pinchazo, sin gasolina, accidente y semáforo rojo los detienen; el límite de velocidad impide las cartas de más de 50 millas.
+Her engelin çaresi vardır: yedek lastik, benzin, tamir, yeşil ışık, sınır sonu. Lastik, benzin ve kazadan sonra yola devam için yeniden yeşil ışık gerekir.	Cada obstáculo tiene remedio: rueda de repuesto, gasolina, reparación, semáforo verde, fin del límite. Después de un pinchazo, falta de gasolina o accidente, necesitas otra vez un semáforo verde.
+Koruma kartları o engele karşı kalıcı koruma sağlar. Geçiş üstünlüğü hem kırmızı ışıktan hem hız sınırından korur ve yeşil ışık gerektirmez. Engelin sürerken oynadığın koruma onu da kaldırır ve hemen yola devam edersin. Sana engel atıldığında koruman elindeyse kendiliğinden oynanır ve sıra sana geçer.	Las cartas de protección te protegen para siempre de su obstáculo. La prioridad de paso protege del semáforo rojo y del límite de velocidad, y ya no necesitas semáforos verdes. Si la juegas con el obstáculo puesto, también lo quita y sigues enseguida. Si te ponen un obstáculo y tienes la protección en la mano, se juega sola y el turno pasa a ti.
+Özgün puanlama. Her elde gidilen her mil 1 puan, her koruma 100, dört koruma birden 300, engel atıldığında elden anında açılan koruma 300 puandır. Yolu bitiren 400 alır. Hiç 200 mil kullanmadan bitiren 300, deste bittikten sonra bitiren 300, hiç yol alamamış her rakip için 500 puan ekler. Biten deste yeniden karılmaz.	Puntuación original. En cada mano, cada milla vale 1 punto, cada protección 100, las cuatro juntas 300 más y una protección inmediata 300. Quien llega a la meta gana 400. Llegar sin usar 200 millas suma 300, con el mazo agotado 300 y por cada rival que no avanzó 500. El mazo agotado no se vuelve a barajar.
+Özgün kuralda iki ve üç kişi 700 mil gider. Puanlı oyunda 700 mile ilk varan isterse yolu 1000 mile uzatır; uzatılan yolu bitiren 200 puan daha alır.	En la regla original, dos y tres personas recorren 700 millas. En la partida por puntos, quien llega primero a 700 puede alargar el recorrido a 1000; quien termina el recorrido alargado gana 200 puntos más.
+Dört kişiyle karşılıklı oturanların yolu, engelleri ve korumaları ortaktır.	Con cuatro personas, quienes se sientan enfrente comparten recorrido, obstáculos y protecciones.
+Tek yarış	Una carrera
+Yol	Recorrido
+Dört kişiyle oynarken	Con cuatro personas
+Herkes tek	Cada uno por su cuenta
+bitişe vardı	ha llegado a la meta
+yolu 1000 mile uzattı	ha alargado el recorrido a 1000 millas
+Yarış çok uzadı, en çok yol alan kazanıyor.	La carrera se ha alargado demasiado, gana quien más ha avanzado.
+{0} kartını attı	ha descartado la carta {0}
+{0} mil gitti, toplam {1} yaptı	ha avanzado {0} millas, total {1}
+{0} mil gittin, toplam {1}	Has avanzado {0} millas, total {1}
+{0} korumasını açtı	ha jugado la protección {0}
+{0} kartını oynadı	ha jugado la carta {0}
+{0} {1} attı	-
+{0} ile engeli boşa çıkardı	ha anulado el obstáculo con {0}
+Artık en çok 50 mil gidebilirsin.	Ahora puedes avanzar 50 millas como máximo.
+Durdun, çaresi {0}.	Te has parado, el remedio es {0}.
+{0} puan,	{0} puntos,
+{0}, hız sınırı var, korumalar: {1}	{0}, con límite de velocidad, protecciones: {1}
+{0}, hız sınırı var	{0}, con límite de velocidad
+{0}, korumalar: {1}	{0}, protecciones: {1}
+yolda, hız sınırı var, korumalar: {0}	en marcha, con límite de velocidad, protecciones: {0}
+yolda, hız sınırı var	en marcha, con límite de velocidad
+yolda, korumalar: {0}	en marcha, protecciones: {0}
+yolda	en marcha
+yeşil ışık bekliyor, hız sınırı var, korumalar: {0}	esperando el semáforo verde, con límite de velocidad, protecciones: {0}
+yeşil ışık bekliyor, hız sınırı var	esperando el semáforo verde, con límite de velocidad
+yeşil ışık bekliyor, korumalar: {0}	esperando el semáforo verde, protecciones: {0}
+yeşil ışık bekliyor	esperando el semáforo verde
+700 mile vardın, yolu uzatacak mısın?	Has llegado a 700 millas, ¿quieres alargar el recorrido?
+{0} mildesin, {1}	Estás en la milla {0}, {1}
+{0} mil, durdu	{0} millas, en parada
+{0} mil, {1}	{0} millas, {1}
+{0} at, {1} milde	Poner {0}, está en la milla {1}
+Kartı at, oynama	Descartar la carta sin jugarla
+Yolu bitir	Terminar el recorrido
+Kart at	Descartar una carta
+Hangi kartı atacaksın?	¿Qué carta descartas?
+Destede {0} kart var. {1}. el, hedef {2} puan.	En el mazo hay {0} cartas. Mano {1}, meta {2} puntos.
+Destede {0} kart var.	En el mazo hay {0} cartas.
+Blöf	Mentiroso
+Kapalı kart at, istersen yalan söyle, yakalanma.	Juega cartas boca abajo, miente si quieres y que no te pillen.
+Bütün kartlar dağıtılır. İlk oyuncu as, sonraki iki, sonraki üç atar; papazdan sonra yeniden asa dönülür.	Se reparten todas las cartas. El primer jugador echa ases, el siguiente doses, el siguiente treses; después de los reyes se vuelve a los ases.
+Sıran gelince kapalı olarak bir ile dört arası kart atarsın ve hepsinin sıradaki değer olduğunu söylemiş olursun. Elinde yoksa başka kart atıp blöf yaparsın.	En tu turno echas de una a cuatro cartas boca abajo y das a entender que todas son del valor que toca. Si no tienes, echas otras y mientes.
+Senden önceki oyuncuya inanmıyorsan “Blöf” dersin ve kartlar açılır. Blöfse yerdeki bütün kartları o alır, doğruysa sen alırsın.	Si no crees al jugador anterior, dices «Mentira» y se descubren las cartas. Si mentía, se lleva todas las cartas de la mesa; si no, te las llevas tú.
+Elini ilk bitiren kazanır; ama son attığı kartlara da blöf denebilir.	Gana quien se quede antes sin cartas, pero también se puede dudar de sus últimas cartas.
+Değeri açan seçer	Quien abre elige el valor
+Yer boşken sırası gelen bir değer seçer ve kart atar. Sonrakiler ya aynı değerden kart ekler, ya blöf der ya da pas geçer. Herkes pas derse yerdeki kartlar oyundan çıkar ve son kart atan yeni değer seçer. Blöfü bilen, bilemezse blöf denen oyuncu yeniden açar.	Con la mesa vacía, quien tiene el turno elige un valor y echa cartas. Los siguientes añaden cartas de ese valor, dicen Mentira o pasan. Si todos pasan, las cartas de la mesa salen del juego y quien echó las últimas elige otro valor. Quien descubre una mentira abre de nuevo; si se equivoca, abre el jugador acusado.
+Tür	Tipo
+Değer sırayla ilerler	El valor avanza por orden
+Kartlar dağıtıldı. {0} açıyor.	Cartas repartidas. Abre {0}.
+Kartlar dağıtıldı. Aslarla başlanıyor.	Cartas repartidas. Se empieza con ases.
+Önce değeri seç.	Primero elige el valor.
+Önce son atılan kartlara karar ver.	Primero decide sobre las últimas cartas echadas.
+Önce atacağın kartları seç.	Primero elige las cartas que vas a echar.
+En çok dört kart atabilirsin.	Puedes echar cuatro cartas como máximo.
+{0} ile açtı	ha abierto con {0}
+pas geçti	ha pasado
+Herkes pas dedi, yerdeki {0} kart oyundan çıktı.	Todos han pasado, las {0} cartas de la mesa salen del juego.
+blöf dedi	ha dicho Mentira
+Açılan kartlar: {0}.	Cartas descubiertas: {0}.
+yerdeki {0} kartı aldı	se ha llevado las {0} cartas de la mesa
+{0} tane {1} dedi	ha anunciado {0} de valor {1}
+son kartını attı	ha echado su última carta
+Blöf de, {0}	Decir Mentira, {0}
+İnanıyorum	Me lo creo
+Seçilenleri {0} diye at	Echar lo elegido como {0}
+{0} kartı {1} diye at	Echar {0} cartas como {1}
+Pas geç	Pasar
+Hangi değerle açacaksın?	¿Con qué valor abres?
+{0} değer seçiyor	{0} está eligiendo valor
+Oynanan değer {0}, yerde {1} kart	Valor en juego {0}, {1} cartas en la mesa
+Oynanan değer {0}, yer boş	Valor en juego {0}, la mesa está vacía
+Sıradaki değer {0}, yerde {1} kart	Valor siguiente {0}, {1} cartas en la mesa
+Sıradaki değer {0}, yer boş	Valor siguiente {0}, la mesa está vacía
+. {0} tane {1} dedin	. Has anunciado {0} de valor {1}
+. {0} tane {1} dedi	. ha anunciado {0} de valor {1}
+. {0} {1} tane {2} dedin	. {0}, has anunciado {1} de valor {2}
+. {0} {1} tane {2} dedi	. {0} ha anunciado {1} de valor {2}
+Oynanan değer {0}	Valor en juego {0}
+Sıradaki değer {0}	Valor siguiente {0}
+{0} kapalı kart	{0} cartas boca abajo
+Dama	Damas
+Türk daması: düz ilerle, almak zorundasın.	Damas turcas: avanza en línea recta, capturar es obligatorio.
+Türk daması 64 karenin hepsinde, on altışar taşla oynanır. Sütunlar a’dan h’ye, satırlar 1’den 8’e adlandırılır.	Las damas turcas se juegan en las 64 casillas, con dieciséis fichas por jugador. Las columnas van de la a a la h y las filas del 1 al 8.
+Taşlar bir kare ileri ya da yana gider; geri ve çapraz gitmez. Yanındaki rakip taşın arkası boşsa üstünden atlayıp onu alır.	Las fichas avanzan una casilla hacia delante o hacia los lados; no van hacia atrás ni en diagonal. Si detrás de una ficha rival vecina hay sitio, saltas por encima y la capturas.
+Alma zorunludur ve en çok taş alınan yol seçilmelidir. Art arda almalar tek hamlede yapılır.	Capturar es obligatorio y hay que elegir el camino que más fichas capture. Las capturas seguidas se hacen en una sola jugada.
+Son satıra ulaşan taş dama olur; düz yönlerde istediği kadar gider ve uzaktan alabilir.	La ficha que llega a la última fila se convierte en dama; avanza en línea recta cuanto quiera y captura a distancia.
+Rakibin taşlarını bitiren ya da hamlesiz bırakan kazanır. Kırk hamle boyunca taş alınmaz ve taş ilerlemezse oyun berabere biter. İki tarafta da tek dama kalırsa yine beraberedir.	Gana quien captura todas las fichas del rival o lo deja sin jugadas. Si en cuarenta jugadas no se captura ni avanza ninguna ficha, hay empate. También hay empate si a cada uno le queda solo una dama.
+İngiliz daması	Damas inglesas
+Taşlar koyu karelerde çapraz gider, on ikişer taş vardır. Taş yalnız ileri gider ve ileri alır. Almak zorunludur ama en çok alanı seçmek gerekmez. Dama her yöne birer kare gider.	Doce fichas por jugador que van en diagonal por las casillas oscuras. La ficha solo avanza y captura hacia delante. Capturar es obligatorio, pero no hace falta elegir la captura mayor. La dama se mueve una casilla en cualquier diagonal.
+Rus daması	Damas rusas
+Çapraz oynanır, on ikişer taş vardır. Taş ileri gider ama geriye de alır. Dama çaprazda istediği kadar gider ve uzaktan alır. Alırken son satıra uğrayan taş hemen dama olur ve dama gibi almayı sürdürür.	En diagonal, con doce fichas por jugador. La ficha avanza hacia delante, pero también captura hacia atrás. La dama va cuanto quiera en diagonal y captura a distancia. La ficha que pisa la última fila al capturar se convierte en dama al momento y sigue capturando como dama.
+Türk daması	Damas turcas
+İngiliz daması, çapraz	Damas inglesas, en diagonal
+Rus daması, çapraz	Damas rusas, en diagonal
+oyunu bıraktı	ha abandonado la partida
+{0} ile {1} taş aldı	ha capturado {1} fichas con {0}
+dama yaptı	ha conseguido una dama
+{0} taş almak zorundasın. Son hamle {1} {2}	Tienes que capturar {0} fichas. Última jugada {1} {2}
+{0} taş almak zorundasın. Oyun başlıyor	Tienes que capturar {0} fichas. Empieza la partida
+Taş almak zorundasın. Son hamle {0} {1}	Tienes que capturar. Última jugada {0} {1}
+Taş almak zorundasın. Oyun başlıyor	Tienes que capturar. Empieza la partida
+Son hamle {0} {1}	Última jugada {0} {1}
+Oyun başlıyor	Empieza la partida
+{0} taş almak zorundasın	Tienes que capturar {0} fichas
+Taş almak zorundasın	Tienes que capturar
+{0} taş, {1} dama	{0} fichas, {1} damas
+{0} taş	{0} fichas
+Tahta	Tablero
+{0}, {1} taş al	{0}, captura {1} fichas
+Taş	Fichas
+{0}, daman	{0}, tu dama
+{0}, taşın	{0}, tu ficha
+{0}, rakip dama	{0}, dama rival
+{0}, rakip taş	{0}, ficha rival
+{0}, boş	{0}, vacía
+{0}. tur. Üçer kart dağıtıldı, toplam sıfır.	Ronda {0}. Tres cartas para cada uno, el total es cero.
+jetonsuz kaldı ve elendi	se ha quedado sin fichas y queda fuera
+{0} jeton kaybettin, {1} jetonun kaldı.	Has perdido {0} fichas, te quedan {1} fichas.
+Doksan Dokuz	Noventa y Nueve
+Toplamı büyüt ama 99’u geçme.	Sube el total, pero no pases de 99.
+Herkeste 9 jeton ve 3 kart vardır. Yığın sıfırdan başlar. Sıran gelince bir kart atarsın, değeri toplama eklenir ve yeni kart çekersin.	Cada uno tiene 9 fichas y 3 cartas. El montón empieza en cero. En tu turno echas una carta, su valor se suma al total y robas otra.
+3’ten 8’e kartlar kendi değeridir. 9 toplamı değiştirmez. Vale, kız, papaz 10 ekler. 10, istersen 10 ekler istersen 10 çıkarır. As 1 ya da 11 ekler.	Las cartas del 3 al 8 valen su número. El 9 no cambia el total. Jota, reina y rey suman 10. El 10 suma o resta 10, como quieras. El as suma 1 u 11.
+2, toplam çiftse ve 49’dan büyükse yarıya indirir; değilse ikiye katlar.	El 2 divide el total a la mitad si es par y mayor que 49; si no, lo dobla.
+Vale sonraki oyuncunun sırasını atlatır, iki kişide yeniden sen oynarsın. 4 oyunun yönünü çevirir, iki kişide etkisi yoktur.	La jota salta el turno del siguiente; con dos personas vuelves a jugar tú. El 4 cambia el sentido, sin efecto con dos personas.
+Toplamı tam 33 ya da 66 yaparsan diğer herkes 1 jeton kaybeder. 33’ü ya da 66’yı yukarı doğru aşarsan sen 1 jeton kaybedersin.	Si dejas el total justo en 33 o 66, todos los demás pierden 1 ficha. Si pasas de 33 o de 66, la pierdes tú.
+Tam 99 yapan turu kazanır, diğerleri 2 jeton kaybeder. 99’u geçen turu bitirir ve 2 jeton kaybeder.	Quien llega justo a 99 gana la ronda y los demás pierden 2 fichas. Quien pasa de 99 termina la ronda y pierde 2 fichas.
+Jetonu olmadığı halde jeton kaybetmesi gereken elenir. Son kalan kazanır.	Quien tiene que perder una ficha y no le quedan, queda fuera. Gana quien quede en pie.
+Klasik	Clásico
+As 1 ya da 11, 4 sıfırdır ve yönü çevirir, 9 sıfırdır, 10 toplamı 10 azaltır, papaz toplamı 99 yapar, vale ve kız 10 ekler, diğerleri kendi değeridir. 33 ve 66 kuralı yoktur; 99 yapmak serbesttir. 99’u geçen 1 jeton kaybeder ve yeniden dağıtılır.	El as vale 1 u 11, el 4 vale cero y cambia el sentido, el 9 vale cero, el 10 resta 10, el rey pone el total en 99, jota y reina suman 10 y las demás valen su número. No hay regla de 33 y 66; llegar a 99 está permitido. Quien pasa de 99 pierde 1 ficha y se reparte de nuevo.
+33, 66 ve 99 eşikli	Con los límites 33, 66 y 99
+jeton	ficha
+Jeton	Fichas
+{0} attı, toplam {1} oldu	ha jugado {0}, el total es {1}
+{0} attın, toplam {1}	Has <tirado|jugado> {0}, total {1}
+tam {0} yaptı, diğerleri 1 jeton kaybetti	ha llegado justo a {0}, los demás han perdido 1 ficha
+Tam {0} yaptın, diğerleri 1 jeton kaybetti	Has llegado justo a {0}, los demás han perdido 1 ficha
+{0} sınırını aştı	ha pasado el límite de {0}
+tam 99 yaptı ve turu kazandı	ha llegado justo a 99 y ha ganado la ronda
+99’u geçti ve turu bitirdi	ha pasado de 99 y ha terminado la ronda
+{0} jeton	{0} fichas
+Toplam {0}	Total {0}
+Yığın, toplam {0}	Montón, total {0}
+Yığın boş	Montón vacío
+Toplam 0	Total 0
+{0} ekle, toplam {1}	Sumar {0}, total {1}
+{0} çıkar, toplam {1}	Restar {0}, total {1}
+{0}, toplam {1} olur	{0}, el total será {1}
+{0}. tur. Yön ileri.	Ronda {0}. Sentido hacia delante.
+{0}. tur. Yön geri.	Ronda {0}. Sentido hacia atrás.
+{0}. el. Beşer taş dağıtıldı, depoda {1} taş var. {2} başlıyor, {3} ile açacak.	Mano {0}. Cinco fichas para cada uno, {1} fichas en el pozo. Empieza {2} y abre con {3}.
+{0}. el. Beşer taş dağıtıldı, depoda {1} taş var. {2} başlıyor.	Mano {0}. Cinco fichas para cada uno, {1} fichas en el pozo. Empieza {2}.
+{0}. el. Beşer taş dağıtıldı. {1} başlıyor, {2} ile açacak.	Mano {0}. Cinco fichas para cada uno. Empieza {1} y abre con {2}.
+{0}. el. Beşer taş dağıtıldı. {1} başlıyor.	Mano {0}. Cinco fichas para cada uno. Empieza {1}.
+{0}. el. Yedişer taş dağıtıldı, depoda {1} taş var. {2} başlıyor, {3} ile açacak.	Mano {0}. Siete fichas para cada uno, {1} fichas en el pozo. Empieza {2} y abre con {3}.
+{0}. el. Yedişer taş dağıtıldı, depoda {1} taş var. {2} başlıyor.	Mano {0}. Siete fichas para cada uno, {1} fichas en el pozo. Empieza {2}.
+{0}. el. Yedişer taş dağıtıldı. {1} başlıyor, {2} ile açacak.	Mano {0}. Siete fichas para cada uno. Empieza {1} y abre con {2}.
+{0}. el. Yedişer taş dağıtıldı. {1} başlıyor.	Mano {0}. Siete fichas para cada uno. Empieza {1}.
+Domino	Dominó
+Uçları eşleştir, taşlarını ilk sen bitir.	Une los extremos y quédate sin fichas antes que nadie.
+Herkese yedi taş dağıtılır. Sıran gelince yerdeki dizinin iki ucundan birine, sayısı uyan bir taş koyarsın.	Cada uno recibe siete fichas. En tu turno pones, en uno de los dos extremos de la fila, una ficha con el mismo número.
+İlk eli, elinde en büyük çift olan o çiftle açar. Sonraki elleri önceki eli alan açar.	La primera mano la abre quien tiene el doble más alto. Las siguientes, quien ganó la anterior.
+Uyan taşın yoksa depodan çekersin. Depodaki son iki taş çekilmez. Çekecek taş kalmadıysa sıran geçer.	Si no tienes ficha que encaje, robas del pozo. Las dos últimas fichas del pozo no se roban. Si no quedan fichas para robar, pasas.
+Taşlarını ilk bitiren, rakiplerin elinde kalan noktaların toplamını puan olarak alır. Kimse oynayamazsa elinde en az nokta olan alır; eşitse el yinelenir.	Quien se queda antes sin fichas suma los puntos que les quedan a los rivales. Si nadie puede jugar, gana quien tenga menos puntos; si hay empate, se repite la mano.
+Hedef puana ilk ulaşan kazanır.	Gana quien llegue primero a la meta de puntos.
+Depodan hiç taş çekilmez. Uyan taşı olmayan sırasını kaybeder.	No se roba nunca del pozo. Quien no tiene ficha que encaje, pasa.
+Beşli	Cincos
+Taş koyunca iki açık ucun toplamı 5, 10, 15 ya da 20 ederse o kadar puan alırsın. Uçtaki çift taşın iki yanı da sayılır. Elin sonunda rakiplerde kalan noktalar en yakın beşe yuvarlanıp yazılır. Dört kişiye beşer taş dağıtılır, depo sonuna kadar çekilir.	Si al poner una ficha los dos extremos suman 5, 10, 15 o 20, ganas esos puntos. Un doble en el extremo cuenta por los dos lados. Al final de la mano, los puntos que les quedan a los rivales se redondean al múltiplo de cinco más cercano y se anotan. Con cuatro personas se reparten cinco fichas y el pozo se roba entero.
+Dört kişiyle karşılıklı oturanlar ortaktır; yalnız karşı takımın elinde kalan noktalar yazılır.	Con cuatro personas, quienes se sientan enfrente son pareja; solo se anotan los puntos que le quedan al otro equipo.
+Çekmeli	Con robo
+Kapalı, çekmek yok	Cerrado, sin robar
+Beşli, uçları say	Cincos, cuenta los extremos
+Tek el	Una mano
+depodan taş çekti	ha robado una ficha del pozo
+{0} çektin	Has robado {0}
+oynayacak taş bulamadı	no tiene ficha para jugar
+Oyun kilitlendi, elinde en az nokta olan kazanıyor.	El juego se ha cerrado, gana quien tenga menos puntos.
+En az nokta eşit çıktı, bu eli kimse almadı.	Hay empate a menos puntos, nadie gana esta mano.
+{0} koydu; uçlar {1} ve {2} oldu	ha puesto {0}; los extremos son {1} y {2}
+{0} koydun; uçlar {1} ve {2}	Has puesto {0}; los extremos son {1} y {2}
+uçlardan {0} puan aldı, toplam {1} yaptı	ha ganado {0} puntos con los extremos, total {1}
+Uçlardan {0} puan aldın, toplam {1}	Has ganado {0} puntos con los extremos, total {1}
+taşlarını bitirdi	ha puesto todas sus fichas
+tek taşa kaldı	se ha quedado con una sola ficha
+Uçlar {0} ve {1}	Extremos {0} y {1}
+Yer boş, {0} ile açılacak	La mesa está vacía, se abre con {0}
+Yer boş, istediğin taşla başla	La mesa está vacía, empieza con la ficha que quieras
+Oynayacak taşın yok	No tienes ficha para jugar
+{0} taş, {1} puan	{0} fichas, {1} puntos
+Yerdeki dizi	Fila de la mesa
+Baştaki {0} yanına	Al principio, junto a {0}
+Sondaki {0} yanına	Al final, junto a {0}
+Hangi uca?	¿En qué extremo?
+Depodan çek, {0} taş var	Robar del pozo, {0} fichas
+Depoda {0} taş var.	En el pozo hay {0} fichas.
+{0}. sütun {1}. sıra	Columna {0}, fila {1}
+Connect 4	Connect 4
+Taşlarını düşür, dördünü yan yana getir.	Deja caer tus fichas y pon cuatro en línea.
+Yedi sütunlu, altı sıralı dik bir tahtada oynanır. Bir sütun seçersin, taşın en alttaki boş yere düşer.	Se juega en un tablero vertical de siete columnas y seis filas. Eliges una columna y tu ficha cae al hueco más bajo.
+Yatay, dikey ya da çapraz dört taşını yan yana getiren kazanır.	Gana quien ponga cuatro fichas seguidas en horizontal, vertical o diagonal.
+Tahta dolarsa oyun berabere biter.	Si el tablero se llena, hay empate.
+Alttan çıkarmalı	Con extracción
+Sıran gelince taş atmak yerine en alt sırada duran kendi taşını çıkarabilirsin; üstündekiler bir sıra iner. Dört taş kurulunca kazanılır; tek çıkarmayla iki tarafın da dörtlüsü kurulursa çıkaran kazanır.	En tu turno, en lugar de echar una ficha, puedes sacar una tuya de la fila de abajo; las de encima bajan una fila. Gana quien forme cuatro en línea; si al sacar se forman las cuatro de ambos, gana quien ha sacado.
+Kaç oyun kazanan alır	Partidas para ganar
+{0}. sütunun altından taşını çıkardı	ha sacado su ficha de abajo de la columna {0}
+{0}. sütunun altından taşını çıkardın	Has sacado tu ficha de abajo de la columna {0}
+{0}. sütuna oynadı	ha jugado en la columna {0}
+dört taşı yan yana getirdi	ha puesto cuatro en línea
+Oyun çok uzadı, bu oyun berabere.	La partida se ha alargado demasiado, queda en empate.
+Tahta doldu, bu oyun berabere.	El tablero está lleno, esta partida queda en empate.
+sen	tú
+rakip	rival
+Son taş {0}	Última ficha {0}
+Tahta boş	Tablero vacío
+aldığı {0} oyun, {1} taş	{0} partidas ganadas, {1} fichas
+Sütunlar	Columnas
+{0}. sütun	Columna {0}
+{0}. sütun, dolu, alttan üste {1}	Columna {0}, llena, de abajo arriba {1}
+{0}. sütun, dolu, boş	Columna {0}, llena, vacía
+{0}. sütun, alttan üste {1}	Columna {0}, de abajo arriba {1}
+{0}. sütun, boş	Columna {0}, vacía
+Alttan taşını çıkar	Sacar tu ficha de abajo
+Alttan taş çıkar	Sacar una ficha de abajo
+Hangi sütundan?	¿De qué columna?
+{0} {1} {2} yol parası aldı	ha cobrado {1} {2} de dinero de viaje {0}
+geri	atrás
+git	ir
+tuzak	trampa
+tapu	escritura
+{0} durağına geldi, ilk turda satış yok	ha llegado a {0}, en la primera vuelta no se vende
+{0} durağına geldin, ilk turda satış yok	Has llegado a {0}, en la primera vuelta no se vende
+{0} durağına geldi, satılık	ha llegado a {0}, en venta
+{0} durağına geldin. Satılık, {1} {2}	Has llegado a {0}. En venta, {1} {2}
+kendi yeri olan {0} durağına geldi	ha llegado a {0}, un lugar suyo
+Kendi yerin olan {0} durağına geldin	Has llegado a {0}, un lugar tuyo
+{0} durağına geldi, ipotekli olduğu için kira ödemedi	ha llegado a {0} y no paga alquiler porque está hipotecado
+{0} durağına geldi, sahibi mahsur olduğu için kira ödemedi	ha llegado a {0} y no paga alquiler porque su dueño está atrapado
+{0} durağında {1} oyuncusuna {2} {3} kira ödedi	ha pagado en {0} {2} {3} de alquiler a {1:d}
+{0} {1} {2} ödedi	ha pagado {1} {2} {0}
+{0} kumbaradaki {1} {2} aldı	ha recibido {1} {2} de la hucha {0}
+{0} {1} {2} daha aldı	ha recibido {1} {2} más {0}
+{0} {1} {2} attı, {3} {4} kazandı	ha sacado {1} {2} {0} y ha ganado {3} {4}
+{0} {1} {2} attı, 120 {3} kazandı	ha sacado {1} {2} {0} y ha ganado 120 {3}
+{0} {1} {2} attı, 40 {3} ödedi	ha sacado {1} {2} {0} y ha pagado 40 {3}
+{0} 25 {1} aldı	ha recibido 25 {1} {0}
+{0} {1} borcun var.	Debes {0} {1}.
+Son tur da bitti, servetler sayılıyor.	También ha terminado la última vuelta, se cuentan las fortunas.
+{0} açık artırmada.	{0} sale a subasta.
+{0} rotasını tamamladı	ha completado la ruta {0}
+kur	construir
+boz	derribar
+ipotek	hipoteca
+{0} (ipotekli)	{0} (hipotecado)
+{0} karşılığında {1}	{1} a cambio de {0}
+Emlak Turu	Gira Inmobiliaria
+Tapu al, rotanı tamamla, konaklama yeri kur, kira topla.	Compra escrituras, completa tu ruta, construye alojamientos y cobra alquileres.
+Herkes aynı parayla başlar. İki zar atıp otuz altı duraklı yolda ilerlersin. Başlangıç durağına her gelişinde ya da oradan geçişinde 200 yol parası alırsın. Durakların, paranın, yapıların ve kartların adı seçilen tahtaya göre değişir; aşağıda Türkiye tahtasındaki adlar yazılıdır.	Todos empiezan con el mismo dinero. Tiras dos dados y avanzas por un recorrido de treinta y seis paradas. Cada vez que llegas a la salida o pasas por ella cobras 200 de dinero de viaje. Los nombres de las paradas, la moneda, los edificios y las cartas cambian según el tablero; aquí se usan los del tablero de Turquía.
+Çift atan durağının işini bitirince bir daha atar. Üst üste üçüncü çifti atan ilerlemez, karda mahsur kalır.	Quien saca dobles vuelve a tirar después de resolver su parada. Quien saca su tercer doble seguido no avanza y queda atrapado en la nieve.
+Sahipsiz bir şehre, ulaşım hattına ya da işletmeye gelince fiyatını ödeyip tapusunu alabilirsin. Almazsan açık artırmaya çıkar; sen de katılabilirsin. En çok veren alır, kimse vermezse sahipsiz kalır.	Si llegas a una ciudad, línea de transporte o empresa sin dueño, puedes comprar la escritura por su precio. Si no la compras, sale a subasta; tú también puedes pujar. Se la lleva quien más ofrece; si nadie puja, queda libre.
+Başkasının yerine gelince kira ödersin. Yedi rota ve her rotada iki ya da üç şehir vardır. Rotanın bütün şehirleri aynı kişideyse boş arsaların kirası iki katına çıkar.	En los lugares de otros pagas alquiler. Hay siete rutas con dos o tres ciudades cada una. Si todas las ciudades de una ruta son de la misma persona, el alquiler de los solares vacíos se dobla.
+Ulaşım hatlarının kirası sahibindeki hat sayısına göre 30, 60, 120, 240 olur. İşletmede attığın zarın toplamının 5 katını, iki işletme de aynı kişideyse 12 katını ödersin.	El alquiler de las líneas de transporte es 30, 60, 120 o 240 según cuántas tenga su dueño. En una empresa pagas 5 veces lo que sacas con los dados, o 12 veces si las dos son de la misma persona.
+Rotası tamam olan sırası gelince, zar atmadan önce şehirlerini geliştirebilir: kamp, pansiyon, konak, saray. Her basamak kirayı artırır. Rota eşit gelişir: bir şehir ötekilerden en çok bir basamak önde olabilir. Bozulan basamak yarı fiyatına geri satılır.	Quien tiene una ruta completa puede mejorar sus ciudades en su turno, antes de tirar: campamento, pensión, mansión, palacio. Cada nivel sube el alquiler. La ruta crece por igual: una ciudad solo puede ir un nivel por delante. Al derribar un nivel recuperas la mitad de su precio.
+Yapısı olmayan rotadaki tapuyu ipotek edip fiyatının yarısını alabilirsin. İpotekli yerden kira alınmaz ve o rotaya yapı kurulmaz. Kaldırırken ipotek parasını yüzde onuyla geri ödersin.	Puedes hipotecar una escritura de una ruta sin edificios y recibir la mitad de su precio. Un lugar hipotecado no cobra alquiler y en esa ruta no se construye. Para levantar la hipoteca devuelves ese dinero más un diez por ciento.
+Zar atmadan önce başka bir oyuncuyla takas yapabilirsin: istediğin kadar tapu, para ve kar zinciri verip alabilirsin. Üstünde yapı olan rotanın tapuları takas edilmez. İpotekli tapuyu alan kasaya ipotek parasının yüzde onunu öder. Bir turda en çok üç teklif yapılır.	Antes de tirar puedes hacer un cambio con otro jugador: todas las escrituras, dinero y cadenas para la nieve que quieras. No se cambian escrituras de una ruta con edificios. Quien recibe una escritura hipotecada paga a la caja el diez por ciento de la hipoteca. Como máximo, tres ofertas por turno.
+Kar fırtınası durağına gelen ya da öyle bir haber alan Dağ geçidinde mahsur kalır. Çift atarak, 75 lira ödeyerek ya da kar zinciriyle kurtulur. Üçüncü denemede de çift atamazsa 75 lirayı öder ve ilerler. Mahsur kalan kira almayı, artırmaya katılmayı sürdürür.	Quien cae en la tormenta de nieve o saca esa noticia queda atrapado en el puerto de montaña. Se sale sacando dobles, pagando 75 liras o con cadenas. Si tampoco sacas dobles al tercer intento, pagas 75 liras y avanzas. Quien está atrapado sigue cobrando alquiler y puede pujar.
+Yol haberi durağında bir kart okunur ve hemen uygulanır. Kar zinciri kartı sende kalır, kullanılınca desteye döner.	En las noticias del camino se lee una carta y se cumple al momento. La carta de cadenas te la quedas; al usarla vuelve al mazo.
+Borcunu ödeyemeyen önce yapı bozar ya da ipotek eder. Yine yetmezse iflas eder: borcu bir oyuncuyaysa her şeyi ona geçer, kasayaysa tapuları açık artırmaya çıkar.	Quien no puede pagar una deuda primero derriba edificios o hipoteca. Si no basta, quiebra: si debe a un jugador, todo pasa a él; si debe a la caja, sus escrituras salen a subasta.
+Son kalan kazanır. Tur sınırı dolunca serveti en yüksek olan kazanır; sınırsız oyunda bu 200. turdan sonra olur. Servet; para, tapuların fiyatı (ipotekliyse yarısı) ve yapıların kuruluş bedelidir.	Gana quien quede en pie. Al llegar al límite de vueltas gana la mayor fortuna; sin límite, eso ocurre tras la vuelta 200. La fortuna es el dinero, el precio de las escrituras, la mitad si están hipotecadas, y lo que costaron los edificios.
+Tahta: {0}	Tablero: {0}
+Para {0}. Yapılar {1}. {2} durağında mahsur kalınır, {3} kurtarır. Özel durak {4}: {5}. Kiralar biraz yüksektir.	Moneda: {0}. Edificios: {1}. Se queda atrapado en {2}, y te libra {3}. Parada especial {4}: {5}. Los alquileres son algo más altos.
+Para {0}. Yapılar {1}. {2} durağında mahsur kalınır, {3} kurtarır. Özel durak {4}: {5}.	Moneda: {0}. Edificios: {1}. Se queda atrapado en {2}, y te libra {3}. Parada especial {4}: {5}.
+Para {0}. Yapılar {1}. {2} durağında mahsur kalınır, {3} kurtarır. Kiralar biraz yüksektir.	Moneda: {0}. Edificios: {1}. Se queda atrapado en {2}, y te libra {3}. Los alquileres son algo más altos.
+Para {0}. Yapılar {1}. {2} durağında mahsur kalınır, {3} kurtarır.	Moneda: {0}. Edificios: {1}. Se queda atrapado en {2}, y te libra {3}.
+Hazır tapular	Escrituras iniciales
+Oyun başında herkese karışık iki ya da üç tapu bedava dağıtılır. Rotalar daha çabuk tamamlanır.	Al empezar, cada uno recibe gratis dos o tres escrituras al azar. Así las rutas se completan antes.
+Kumbara	Hucha
+Gişede, haberlerde ve kurtarmada kasaya ödenen paralar kumbarada birikir. Dinlenme durağında (Türkiye’de Çay bahçesi) duran hepsini alır.	Lo que se paga a la caja en peajes, noticias y rescates se junta en la hucha. Se lo lleva quien se pare en la parada de descanso, que en Turquía es el jardín de té.
+İlk tur gezinti	Primera vuelta de paseo
+Başlangıçtan bir kez geçmeyen oyuncu tapu alamaz.	Quien no ha pasado una vez por la salida no puede comprar.
+Artırmasız	Sin subasta
+Alınmayan yer satılmadan kalır.	Lo que no se compra queda sin vender.
+Tur sınırı	Límite de vueltas
+Başlangıç parası	Dinero inicial
+Hazır tapu	Escrituras iniciales
+Kişi başı 2	2 por persona
+Kişi başı 3	3 por persona
+Açık artırma	Subasta
+Var	Sí
+Dinlenme durağı	Parada de descanso
+mola	descanso
+Yalnız mola	Solo descanso
+Başlangıçta durana	Al parar en la salida
+Mahsur kalanın kirası	Alquiler de quien está atrapado
+Alır	Lo cobra
+Alamaz	No lo cobra
+ilk	primera
+İlk tur	Primera vuelta
+Satış serbest	Venta libre
+Gezinti, satış yok	Paseo, sin ventas
+Herkeste {0} {1} var. {2} başlıyor.	Cada uno tiene {0} {1}. Empieza {2}.
+Hazır tapuların: {0}.	Tus escrituras iniciales: {0}.
+{0}dir	-
+Bu takas yapılamaz.	Ese cambio no se puede hacer.
+{0} oyuncusuna takas önerdi: {1}	ha propuesto un cambio a {0:d}: {1}
+{0} oyuncusuna takas önerdin: {1}	Has propuesto un cambio a {0}: {1}
+{0} {1}, çift attı	ha sacado {0} {1}, dobles
+{0} tapusunu {1} {2} aldı	ha comprado la escritura de {0} por {1} {2}
+satın almadı	no ha comprado
+{0} {1} verdi	ha ofrecido {0} {1}
+artırmadan çekildi	se ha retirado de la subasta
+{0} satılmadı.	{0} no se ha vendido.
+takastan vazgeçti	ha dejado el cambio
+karşı teklif hazırlamaya başladı	está preparando una contraoferta
+takası kabul etmedi	ha rechazado el cambio
+takası kabul etti	ha aceptado el cambio
+iflas etti, tapuları {0} oyuncusuna geçti	ha quebrado, sus escrituras pasan a {0:d}
+iflas etti, kalan parası {0} oyuncusuna geçti	ha quebrado, el dinero que le queda pasa a {0:d}
+İflas ettin, tapuların {0} oyuncusuna geçti	Has quebrado, tus escrituras pasan a {0}
+İflas ettin, kalan paran {0} oyuncusuna geçti	Has quebrado, el dinero que te queda pasa a {0}
+iflas etti	ha quebrado
+{0} durağına {1} kurdu	ha construido en {0}: {1}
+{0} durağındaki {1} yapısını bozup {2} {3} aldı	ha derribado en {0}: {1}, y ha recibido {2} {3}
+{0} tapusunu ipotek edip {1} {2} aldı	ha hipotecado {0} y ha recibido {1} {2}
+{0} ipoteğini kaldırdı	ha levantado la hipoteca de {0}
+ulaşım	transporte
+işletme	empresa
+rota tamam	ruta completa
+satılık {0}	en venta, {0}
+ipotekli	hipotecado
+kira zarın {0} katı	alquiler: {0} veces los dados
+kira {0}	alquiler {0}
+{0}, {1} {2} var. Mahsursun, {3} deneme hakkın kaldı	{0}, tienes {1} {2}. Estás en apuros, te quedan {3} intentos
+{0}, {1} {2} var	{0}, tienes {1} {2}
+{0}, {1} {2}, mahsursun	{0}, {1} {2}, sin poder salir
+İflas ettin, oyunu izliyorsun	Has quebrado, estás mirando la partida
+{0} satılık, {1} {2}. {3}. {4} {5} var	{0} en venta, {1} {2}. {3}. Tienes {4} {5}
+{0} artırmada, fiyatı {1}. Sen {2} {3} verdin. {4}. {5} {6} var	{0} en subasta, precio {1}. Has ofrecido {2} {3}. {4}. Tienes {5} {6}
+{0} artırmada, fiyatı {1}. Sen {2} {3} verdi. {4}. {5} {6} var	{0} en subasta, precio {1}. Has ofrecido {2} {3}. {4}. Tienes {5} {6}
+{0} artırmada, fiyatı {1}. {2} {3} {4} verdin. {5}. {6} {7} var	{0} en subasta, precio {1}. {2}, has ofrecido {3} {4}. {5}. Tienes {6} {7}
+{0} artırmada, fiyatı {1}. {2} {3} {4} verdi. {5}. {6} {7} var	{0} en subasta, precio {1}. {2} ha ofrecido {3} {4}. {5}. Tienes {6} {7}
+{0} artırmada, fiyatı {1}. Henüz veren yok. {2}. {3} {4} var	{0} en subasta, precio {1}. Nadie ha pujado todavía. {2}. Tienes {3} {4}
+{0} takas öneriyor. Alırsın: {1}. Verirsin: {2}	{0} propone un cambio. Recibes: {1}. Das: {2}
+{0} takas teklifini düşünüyor	{0} está pensando el cambio
+Verirsin: {0}. Alırsın: {1}	Das: {0}. Recibes: {1}
+Verirsin: {0}. Alırsın: yok	Das: {0}. Recibes: nada
+Verirsin: yok. Alırsın: {0}	Das: nada. Recibes: {0}
+Verirsin: yok. Alırsın: yok	Das: nada. Recibes: nada
+{0} takas hazırlıyor	{0} está preparando un cambio
+{0} {1} borcun var. Satacak bir şeyin kalmadı	Debes {0} {1}. No te queda nada que vender
+{0} {1} borcun var. Yapı boz ya da ipotek et	Debes {0} {1}. Derriba edificios o hipoteca
+{0} borcunu ödemeye çalışıyor	{0} intenta pagar su deuda
+Alma	No comprar
+Artırmaya çıkar	Sacar a subasta
+Al, {0} {1}	Comprar, {0} {1}
+Çekil	Retirarse
+{0} {1} ver	Ofrecer {0} {1}
+Karşı teklif	Contraoferta
+Reddet	Rechazar
+Kabul et	Aceptar
+İflas et	Declararse en quiebra
+Takastan vazgeç	Dejar el cambio
+Para ekle	Añadir dinero
+Teklife ne kadar ekleyeceksin?	¿Cuánto añades a la oferta?
+{0} {1} daha az iste	Pedir {0} {1} menos
+Para iste	Pedir dinero
+Ne kadar isteyeceksin?	¿Cuánto pides?
+{0} {1} daha az ver	Dar {0} {1} menos
+{0} {1} iste	Pedir {0} {1}
+Teklifi sun	Presentar la oferta
+{0} kullan	Usar {0}
+Takas	Cambio
+Kiminle takas?	¿Con quién haces el cambio?
+{0}, {1} tapu	{0}, {1} escrituras
+Zar at	Tirar los dados
+{0} kur, {1} {2}	{0}: construir, {1} {2}
+{0} yapısını boz, {1} {2} al	Derribar {0}, recibes {1} {2}
+İpotek et, {0} {1} al	Hipotecar, recibes {0} {1}
+İpoteği kaldır, {0} {1}	Levantar la hipoteca, {0} {1}
+Senden	De ti
+Verebileceğin tapu yok	No tienes escrituras que dar
+Ondan: {0}	De {0}
+Alabileceğin tapu yok	No hay escrituras que puedas recibir
+Tapuların, {0}	Tus escrituras, {0}
+Henüz tapun yok	Todavía no tienes escrituras
+Bütün duraklar	Todas las paradas
+satılık {0} {1}. {2}	en venta, {0} {1}. {2}
+200 {0} yol parası	200 {0} de dinero de viaje
+mola, mahsur kalanların yeri	descanso, lugar de los atrapados
+kumbarada {0} {1}	{0} {1} en la hucha
+mahsur bırakır	te deja en apuros
+{0} {1} ödenir	se pagan {0} {1}
+kart okunur	se lee una carta
+senin	tuyo
+sahibi {0}	dueño: {0}
+sen buradasın	estás aquí
+{0} burada	{0} está aquí
+{0} {1}, {2}, {3} tapu, mahsur, {4} var	{0} {1}, {2}, {3} escrituras, sin poder salir, tiene {4}
+{0} {1}, {2}, {3} tapu, mahsur	{0} {1}, {2}, {3} escrituras, sin poder salir
+{0} {1}, {2}, {3} tapu, {4} var	{0} {1}, {2}, {3} escrituras, tiene {4}
+{0} {1}, {2}, {3} tapu	{0} {1}, {2}, {3} escrituras
+{0}. tur, sınır {1}.	Vuelta {0}, límite {1}.
+{0}. tur.	Vuelta {0}.
+{0}, kira {1}, öteki {2} yerden {3} tanesi sende	{0}, alquiler {1}, tienes {3} de los otros {2}
+{0}, kira {1}	{0}, alquiler {1}
+Ulaşım hattı, öteki {0} yerden {1} tanesi sende	Línea de transporte, tienes {1} de las otras {0}
+Ulaşım hattı	Línea de transporte
+İşletme, öteki {0} yerden {1} tanesi sende	Empresa, tienes {1} de las otras {0}
+İşletme	Empresa
+Kira 30 {0}, her yeni hat ikiye katlar	Alquiler 30 {0}, cada línea más lo dobla
+Kira zarın 5 katı, iki işletmeyle 12 katı	Alquiler: 5 veces los dados, 12 con las dos empresas
+{0}, kira {1}. {2}. Basamağı {3} {4}	{0}, alquiler {1}. {2}. Cada nivel {3} {4}
+Hafıza	Memoria
+Kapalı kartları aç, eşlerini aklında tut.	Descubre cartas y recuerda dónde están sus parejas.
+Masada numaralı kapalı kartlar vardır. Her resimden iki tane bulunur.	En la mesa hay cartas numeradas boca abajo. De cada dibujo hay dos.
+Sıran gelince iki kart açarsın. Eşse kartlar senin olur ve yeniden oynarsın; değilse kapanır, sıra geçer.	En tu turno descubres dos cartas. Si son pareja, te las quedas y vuelves a jugar; si no, se tapan y pasa el turno.
+Rakiplerin açtığı kartları da dinle, yerlerini aklında tut.	Escucha también las cartas que descubren los rivales y recuerda su sitio.
+Kartlar bitince en çok eş bulan kazanır.	Cuando se acaban las cartas, gana quien tenga más parejas.
+Eş bulunca sıra geçer	Tras una pareja pasa el turno
+Küçüklerle oynarken kullanılır: eş bulan kartları alır ama yeniden oynamaz, herkes sırayla dener.	Para jugar con niños: quien encuentra una pareja se la queda, pero no repite, y todos prueban por turnos.
+Eş bulan	Quien encuentra pareja
+Yeniden oynar	Vuelve a jugar
+Sırayı verir	Pasa el turno
+Kart sayısı	Número de cartas
+{0} kart kapalı dizildi. {1} başlıyor.	{0} cartas colocadas boca abajo. Empieza {1}.
+{0}. kartı açtı, {1}	ha descubierto la carta {0}, {1}
+{0}. kart {1}	Carta {0}: {1}
+eşini buldu, {0} eşi oldu	ha encontrado una pareja, ya tiene {0} parejas
+Eşini buldun, {0} eşin oldu	Has encontrado una pareja, tienes {0} parejas
+eş	pareja
+Eş değil.	No son pareja.
+{0}. kart {1}, eşini bul	Carta {0}: {1}, busca su pareja
+Kapalı {0} kart var	Hay {0} cartas boca abajo
+{0} eş	{0} parejas
+Kartlar	Cartas
+{0}. kart, {1}, senin	Carta {0}, {1}, tuya
+{0}. kart, {1}, {2} buldu	Carta {0}, {1}, de {2}
+{0}. kart, {1}	Carta {0}, {1}
+{0}. kart, kapalı	Carta {0}, boca abajo
+İskambil	Baraja de naipes
+Özel kartlar	Cartas especiales
+Zar	Dados
+Tahta ve zekâ	Tablero e ingenio
+{0} can gitti, {1} kaldı	pierde {0} de vida, quedan {1}
+{0} can geldi, {1} oldu	gana {0} de vida, ahora {1}
+zırh {0}	armadura {0}
+zırh bitti	sin armadura
+zehir	veneno
+yanma	quemadura
+kanama	sangrado
+kaçınma	esquiva
+diken	espinas
+{0} bitti	{0}: terminado
+sonraki tur manası {0} eksik	próximo turno {0} de maná menos
+sersemledi	en aturdimiento
+susturuldu	en silencio
+{0} gitti	{0} se ha ido
+{0} {1} can	{0} {1} de vida
+{0} vuruşu {1} fazla	{0} golpea {1} más fuerte
+{0} geldi, {1} can	{0} ha llegado, {1} de vida
+{0}Sen: {1}.	{0}Tú: {1}.
+destesi bittiği için {0} can yitirdi	se ha quedado sin mazo y ha perdido {0} de vida
+Desten bitti, {0} can yitirdin	Te has quedado sin mazo y has perdido {0} de vida
+Elin dolu, {0} yandı.	Tu mano está llena, {0} se ha quemado.
+{0} geldi.	Ha llegado {0}.
+saldırıdan sıyrıldı	ha esquivado el ataque
+Saldırıdan sıyrıldın	Has esquivado el ataque
+iyileşemedi, etki boşa gitti	no ha podido curarse, el efecto se ha perdido
+İyileşmen boşa gitti	Tu curación se ha perdido
+tuzağını patlattı: {0}	ha hecho saltar una trampa: {0}
+Tuzağın patladı: {0}	Tu trampa ha saltado: {0}
+sersem	en aturdimiento
+birim	unidad
+sersemlemedi, az önce toparlandı	se acababa de recuperar, el aturdimiento no hace efecto
+Sersemlemedin, az önce toparlandın	Te acababas de recuperar, el aturdimiento no hace efecto
+Destende birim kalmadı.	No quedan unidades en tu mazo.
+{0} elinden düştü.	{0} ha caído de tu mano.
+{0} destene karıştı.	{0} se ha mezclado en tu mazo.
+{0} oyuncusunun tuzağını bozdu: {1}	ha destruido la trampa de {0:d}: {1}
+ezici	aplastador
+buzul	glaciar
+İskelet	Esqueleto
+Zombi	Zombi
+kurt	lobo
+Kurt Yavrusu	Cachorro de lobo
+Küçük Robot	Robot pequeño
+Dirilmiş Zombi	Zombi resucitado
+asit	ácido
+Şifa Fidanı	Brote curativo
+{0} 1 mana ucuzladı.	{0} cuesta 1 de maná menos.
+boyut	dimensión
+gizli bir tuzak kurdu	ha puesto una trampa secreta
+{0} tuzağını kurdun	Has puesto la trampa {0}
+{0} birimine {1} oynadı	ha jugado sobre {0}: {1}
+kahraman gücünü kullandı	ha usado su poder de héroe
+{0} canla ayakta kaldı	ha resistido con {0} de vida
+yenildi	ha caído
+İkisi birden düştü, bu el berabere. El yeniden oynanacak.	Han caído los dos, esta mano es empate. Se repetirá.
+{0} bu eli kazandı. Eller: {1} {2}, {3} {4}.	{0} ha ganado esta mano. Manos: {1} {2}, {3} {4}.
+Bu eli kazandın. Eller: sen {0}, rakip {1}.	Has ganado esta mano. Manos: tú {0}, rival {1}.
+Tur başı.	Comienza el turno.
+turunu bitirdi	ha terminado su turno
+{0} {1}, {2} {3}. Düello başlıyor.	{0} {1}, {2} {3}. Empieza el duelo.
+Elin: {0}. İkinci başladığın için bir Denge Taşın var, bir kez 1 mana verir.	Tu mano: {0}. Como empiezas en segundo lugar, tienes una Piedra de equilibrio que da 1 de maná una vez.
+Elin: {0}.	Tu mano: {0}.
+{0} can, {1}, vuruşu {2} fazla, susturuldu	{0} de vida, {1}, golpea {2} más fuerte, en silencio
+{0} can, {1}, vuruşu {2} fazla	{0} de vida, {1}, golpea {2} más fuerte
+{0} can, {1}, susturuldu	{0} de vida, {1}, en silencio
+{0} can, {1}	{0} de vida, {1}
+{0}, {1} aile	{0}, familia {1}
+Ailen rakibine karşı güçlü	Tu familia tiene ventaja sobre la del rival
+Ailen rakibine karşı zayıf	Tu familia está en desventaja frente a la del rival
+Aileler birbirine denk	Las familias están igualadas
+Kaos Düellosu	Duelo del Caos
+Yirmi karakterden birini seç, yirmi kartlık destesiyle düelloya çık. Rakibinin canını bitiren kazanır.	Elige uno de veinte personajes y bátete en duelo con su mazo de veinte cartas. Gana quien deje al rival sin vida.
+İki oyuncu birer karakter seçer. Her karakterin kendine özgü 20 kartı ve bir kahraman gücü vardır. İki seçim bitene dek rakibin karakterini bilmezsin.	Cada jugador elige un personaje. Cada uno tiene 20 cartas propias y un poder de héroe. Hasta que los dos eligen, no conoces al personaje rival.
+Herkes 30 canla başlar. İlk başlayan 3, ikinci 4 kart alır; ikincinin bir kez 1 mana veren Denge Taşı vardır.	Todos empiezan con 30 de vida. Quien empieza recibe 3 cartas y el segundo 4, además de una Piedra de equilibrio que da 1 de maná una vez.
+Her tur manan bir artar, en çok 8 olur. Tur başında birimlerin çalışır, üstündeki zehir ve yanma işler, bir kart çekersin. Sonra manan yettikçe kart oynar, 2 manaya bir kez kahraman gücünü kullanırsın.	Tu maná sube uno cada turno, hasta 8. Al comenzar el turno actúan tus unidades, hacen efecto el veneno y la quemadura y robas una carta. Después juegas cartas mientras te llegue el maná y usas una vez el poder de héroe por 2 de maná.
+Hasar önce zırhtan düşer. Gerçek hasar ve zehir zırha bakmaz. Zırh en çok 25 olur.	El daño va primero a la armadura. El daño verdadero y el veneno la ignoran. La armadura llega a 25 como máximo.
+Zehir ve yanma her tur başı yükü kadar can götürür, sonra bir azalır. Yanma önce zırhtan yer. Kanaması olan, o tur oynadığı her kartta o kadar can yitirir.	El veneno y la quemadura quitan cada comienzo de turno tanta vida como su nivel y luego bajan uno. La quemadura gasta primero la armadura. Quien sangra pierde esa vida por cada carta que juega ese turno.
+Sersemleyen o tur kahraman gücünü kullanamaz, ilk kartı 2 mana pahalıdır; ardından bir tur sersemletilemez. Susturulanın birimleri ve komboları bir tur çalışmaz.	Quien está aturdido no puede usar su poder ese turno y su primera carta cuesta 2 de maná más; luego no se le puede aturdir durante un turno. A quien está en silencio no le funcionan unidades ni combos durante un turno.
+Kaçınma gelen bir vuruşu boşa çıkarır, en çok iki tane birikir. Diken sana vurana o kadar hasar verir, en çok 6 olur.	La esquiva anula un golpe, se juntan dos como máximo. Las espinas hacen ese daño a quien te golpea, hasta 6.
+Masada en çok iki birimin, en çok iki gizli tuzağın olur. Rakibin birimi varsa saldırının kime gideceğini seçersin. Tuzak yalnız rakibin turunda patlar.	Puedes tener dos unidades y dos trampas secretas como máximo. Si el rival tiene unidades, eliges a quién atacas. Las trampas solo saltan en el turno del rival.
+Elde en çok 7 kart durur, fazlası yanar. Desten bitince her çekişte artan can yitirirsin: 1, 2, 3.	Puedes tener 7 cartas en la mano, las demás se queman. Sin mazo, cada robo te quita cada vez más vida: 1, 2, 3.
+Aileler çember gibidir: Hızlı Kombo'yu, Kombo Şifacı'yı, Şifacı Zehirli'yi, Zehirli Zırhlı'yı, Zırhlı Hızlı'yı zorlar.	Las familias forman un círculo: Rápido vence a Combo, Combo a Sanador, Sanador a Venenoso, Venenoso a Acorazado y Acorazado a Rápido.
+İkinizin canı aynı anda biterse el berabere sayılır.	Si los dos se quedan sin vida a la vez, la mano es empate.
+{0} aile	familia {0}
+{0}, {1}. Gücü: {2}	{0}, {1}. Poder: {2}
+Seç ve yasakla	Elegir y vetar
+İki oyuncu sırayla üçer karakter seçer, sonra rakibinin bir karakterini yasaklar. Kalanlarla iki el kazanan maçı alır.	Los dos eligen por turnos tres personajes y luego cada uno veta uno del rival. Con los que quedan, gana quien gane dos manos.
+Maç	Partido
+Tek düello	Un solo duelo
+iki	dos
+İki el kazanan	Gana quien gane dos manos
+Seç ve yasakla, iki el kazanan	Elegir y vetar, a dos manos ganadas
+can	vida
+Başlangıç canı	Vida inicial
+25, kısa	25, corta
+mana	maná
+Mana tavanı	Límite de maná
+Karakter seçimi. {0} başlıyor.	Elección de personaje. Empieza {0}.
+{0} aldı	ha elegido {0}
+{0} karakterini yasakladı	ha vetado a {0}
+karakterini seçti	ha elegido su personaje
+{0} oldun	Eres {0}
+bir kartını destesinin altına koydu	ha puesto una carta debajo de su mazo
+bir kart attı	ha descartado una carta
+{0} destenin altında	{0} está debajo del mazo
+{0} attın	Has <tirado|jugado> {0}
+Denge Taşı'nı kullandı, bir mana aldı	ha usado la Piedra de equilibrio y ha ganado uno de maná
+Denge Taşı'nı kullandın, bir mana aldın	Has usado la Piedra de equilibrio y has ganado uno de maná
+, {0} el	, {0} manos
+Karakter al	Elegir personaje
+Rakibinin bir karakterini yasakla	Veta a un personaje del rival
+Karakterini seç	Elige tu personaje
+{0} seçiyor	{0} está eligiendo
+{0}. Gücü: {1}	{0}. Poder: {1}
+Karakterler	Personajes
+Senin karakterlerin	Tus personajes
+Rakibinin karakterleri	Personajes del rival
+seçti{0}	ha elegido{0}
+seçiyor{0}	está eligiendo{0}
+{0}. el	Mano {0}
+Karakter seçimi	Elección de personaje
+{0} zırh	{0} de armadura
+{0} kaçınma	{0} de esquiva
+{0} diken	{0} de espinas
+{0} zehir	{0} de veneno
+{0} yanma	{0} de quemadura
+{0} kanama	{0} de sangrado
+susturulmuş	en silencio
+sonraki tur {0} mana eksik	próximo turno {0} de maná menos
+işaretli	marca puesta
+iyileşemez	no puede curarse
+sonraki iyileşmesi boşa	su próxima curación se pierde
+{0} can	{0} de vida
+{0} mana	{0} de maná
+{0}. Rakip {1}	{0}. Rival {1}
+Destenin altına koyacağın kartı seç	Elige la carta que pones debajo del mazo
+Atacağın kartı seç	Elige la carta que descartas
+{0}, {1}, {2} zırh	{0}, {1}, {2} de armadura
+Denge Taşı, 1 mana	Piedra de equilibrio, 1 de maná
+Turu bitir	Terminar el turno
+Düello	Duelo
+Elin, {0} kart	Tu mano, {0} cartas
+Elinde kart yok	No tienes cartas en la mano
+Oynanmaz, {0}, {1} mana, {2} tane	No se puede jugar, {0}, {1} de maná, {2} iguales
+Oynanmaz, {0}, {1} mana	No se puede jugar, {0}, {1} de maná
+{0}, {1} mana, {2} tane	{0}, {1} de maná, {2} iguales
+{0}, {1} mana	{0}, {1} de maná
+Kahraman gücü	Poder de héroe
+Oynanmaz, Kahraman gücü, 2 mana	No se puede jugar, Poder de héroe, 2 de maná
+Kahraman gücü, 2 mana	Poder de héroe, 2 de maná
+Rakibin birimleri	Unidades del rival
+Birimlerin	Tus unidades
+Tuzakların	Tus trampas
+Sen, {0}	Tú, {0}
+{0} aile. Gücü: {1}	Familia {0}. Poder: {1}
+{0} kart, destede {1}	{0} cartas, {1} en el mazo
+Birimler: {0}	Unidades: {0}
+Birim yok	Sin unidades
+Tuzaklar: {0}	Trampas: {0}
+Tuzak yok	Sin trampas
+{0} gizli tuzak	{0} trampas secretas
+Rakibin durumu	Estado del rival
+Kendi durumum	Mi estado
+Son üç olay	Los tres últimos sucesos
+Aileler ve güçler	Familias y poderes
+Sen {0}, gücün: {1}. Rakibin {2}, gücü: {3}. {4}.	Eres {0}, tu poder: {1}. Tu rival es {2}, su poder: {3}. {4}.
+{0}, {1}, {2} zırh, {3} kart{4}	{0}, {1}, {2} de armadura, {3} cartas{4}
+{0}, {1}, {2} kart{3}	{0}, {1}, {2} cartas{3}
+{0}. el, {1}. tur. Destende {2} kart var.	Mano {0}, turno {1}. Quedan {2} cartas en tu mazo.
+{0}. tur. Destende {1} kart var.	Turno {0}. Quedan {1} cartas en tu mazo.
+Savunma	Defensa
+Taktik	Táctica
+Birim	Unidad
+Tuzak	Trampa
+Kontrol	Control
+Zırha karşı	Contra armadura
+Hıza karşı	Contra velocidad
+Zehre karşı	Contra veneno
+Şifaya karşı	Contra curación
+Komboya karşı	Contra combos
+Ucuz saldırılarla erken bastırır	Presiona pronto con ataques baratos
+Zırhlı	Acorazado
+Zırh ve dikenle dayanır, rakibi tüketir	Aguanta con armadura y espinas y desgasta al rival
+Zehirli	Venenoso
+Zehir ve gerçek hasarla zırhı yok sayar	Ignora la armadura con veneno y daño verdadero
+Şifacı	Sanador
+Kötü durumları temizler, can yeniler	Limpia los males y recupera vida
+Kombo	Combo
+Oyunu yavaşlatır, tek turda ağır vurur	Frena el juego y golpea fuerte en un solo turno
+Gölge Suikastçısı	Asesino de las Sombras
+Savaşçı	Guerrero
+Alev Elementali	Elemental de Fuego
+Element	Elemental
+Kurt Savaşçısı	Guerrero Lobo
+Fırtına Elementali	Elemental de Tormenta
+Demir Şövalye	Caballero de Hierro
+Dikenli Savaşçı	Guerrero Espinoso
+Buz Elementali	Elemental de Hielo
+Titan	Titán
+Robot	Robot
+Venom Biyonik	Venom Biónico
+Biyonik	Biónico
+Nekromanser	Nigromante
+Nekrotik	Necrótico
+Asit Robotu	Robot de Ácido
+Siber Parazit	Ciberparásito
+Işık Rahibi	Sacerdote de la Luz
+Büyücü	Mago
+Toprak Elementali	Elemental de Tierra
+Biyo-Simyacı	Bioalquimista
+Krono-Mek	Crono-Mec
+Rün Büyücüsü	Mago de las Runas
+İllüzyonist	Ilusionista
+Yıldız Kâhini	Oráculo de las Estrellas
+Boyut Yapay Zekâsı	IA de las Dimensiones
+bu tur daha önce kart oynadıysan	si ya has jugado una carta este turno
+bu tur ikinci kartın ya da sonrasıysa	si es al menos tu segunda carta de este turno
+bu tur üçüncü kartın ya da sonrasıysa	si es al menos tu tercera carta de este turno
+rakibin canı 15 ya da altındaysa	si el rival tiene 15 de vida o menos
+rakibin canı 20 ya da üstündeyse	si el rival tiene 20 de vida o más
+rakibin zırhı varsa	si el rival tiene armadura
+rakibin zırhı yoksa	si el rival no tiene armadura
+rakip yanıyorsa	si el rival está ardiendo
+rakip kanıyorsa	si el rival está sangrando
+rakip sersemse	si el rival está aturdido
+masada birimin varsa	si tienes una unidad en la mesa
+masada iki birimin varsa	si tienes dos unidades en la mesa
+dikenin varsa	si tienes espinas
+birim yok edersen	si destruyes una unidad
+bu tur ya da geçen tur kötü durum temizlediysen	si has limpiado un mal este turno o el anterior
+elinde en çok 5 kart varsa	si tienes 5 cartas o menos en la mano
+{0} kez {1} hasar	{0} veces {1} de daño
+{0} hasar	{0} de daño
+{0} gerçek hasar	{0} de daño verdadero
+rakip birimlere {0} hasar	{0} de daño a las unidades rivales
+rakip birimlere {0} gerçek hasar	{0} de daño verdadero a las unidades rivales
+{0} can yenile	recuperar {0} de vida
+{0} kart çek	robar {0} cartas
+bu tur {0} mana	{0} de maná este turno
+rakibe {0} zehir	{0} de veneno al rival
+rakibe {0} yanma	{0} de quemadura al rival
+rakibe {0} kanama	{0} de sangrado al rival
+rakibi sersemlet	aturdir al rival
+rakibi sustur	silenciar al rival
+rakibin sonraki tur manası {0} eksik	el rival tendrá {0} de maná menos el próximo turno
+sonraki turuna dek {0} diken	{0} de espinas hasta tu próximo turno
+iki tur {0} diken	{0} de espinas durante dos turnos
+rakibin zırhını {0} azalt	reducir {0} la armadura del rival
+rakibin bütün zırhını sil	quitar toda la armadura del rival
+rakibin zırhını yarıya indir	reducir a la mitad la armadura del rival
+kendi canından {0} ver	gastar {0} de tu vida
+kombona bir kart ekle	sumar una carta a tu combo
+bu tur saldırıların {0} fazla vurur	tus ataques golpean {0} más este turno
+bu tur Saldırı kartların {0} fazla vurur	tus cartas de Ataque golpean {0} más este turno
+rakibin alacağı ilk hasar {0} fazla	el próximo daño que reciba el rival será {0} mayor
+zırhın kırılırsa rakibe {0} yanma	si se rompe tu armadura, {0} de quemadura al rival
+rakip sonraki tur iyileşirse yarısı kadar yanma alır	si el rival se cura el próximo turno, recibe la mitad como quemadura
+rakip sonraki tur iyileşirse o kadar gerçek hasar alır	si el rival se cura el próximo turno, recibe lo mismo como daño verdadero
+rakip sonraki tur iyileşemez	el rival no puede curarse el próximo turno
+rakibin sonraki iyileşmesi boşa gider	la próxima curación del rival se pierde
+rakibin iyileşmesi {0} tur yarıya iner	la curación del rival se reduce a la mitad durante {0} turnos
+rakibin sonraki iyileşmesinin yarısı senin olur	la mitad de la próxima curación del rival es para ti
+rakibin süren iyileşmesi silinir, sonraki iyileşmesi boşa gider	la curación en curso del rival se borra y su próxima curación se pierde
+birimlerin sonraki vuruşu {0} fazla	el próximo golpe de tus unidades es {0} mayor
+birimlerine {0} can	{0} de vida a tus unidades
+birimlerin hep {0} fazla vurur	tus unidades golpean siempre {0} más
+desteden bir birim çek	robar una unidad del mazo
+desteden bir birim çek, 1 mana ucuzlasın	robar una unidad del mazo, cuesta 1 de maná menos
+rakibin sonraki tur ilk büyüsü {0} mana pahalı	el primer hechizo del rival el próximo turno cuesta {0} de maná más
+rakibin sonraki tur ilk kartı {0} mana pahalı	la primera carta del rival el próximo turno cuesta {0} de maná más
+elinden bir kart at	descartar una carta de tu mano
+bir kartını destenin altına koy	poner una carta tuya debajo del mazo
+rakibin bir birimini eline geri gönder	devolver una unidad del rival a su mano
+rakibin bir birimini sustur	silenciar una unidad del rival
+rakibin canı {0} ya da az olan bir birimini yok et	destruir una unidad del rival con {0} de vida o menos
+rakibin bir birimini yok et	destruir una unidad del rival
+rakibin kaçınmasını sil	quitar la esquiva del rival
+zehrin {0} azalır	tu veneno baja {0}
+yanman {0} azalır	tu quemadura baja {0}
+kanaman {0} azalır	tu sangrado baja {0}
+zehrin ve yanman yarıya iner	tu veneno y tu quemadura se reducen a la mitad
+zehrini sil	quitar tu veneno
+yanmanı sil	quitar tu quemadura
+kanamanı sil	quitar tu sangrado

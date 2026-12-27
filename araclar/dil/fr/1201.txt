@@ -1,0 +1,638 @@
+Retirer {0}, total {1}
+{0}, le total passe à {1}
+Tour {0}. Sens avant.
+Tour {0}. Sens arrière.
+Manche {0}. Cinq dominos chacun, {1} dominos dans la pioche. {2} commence et ouvre avec {3}.
+Manche {0}. Cinq dominos chacun, {1} dominos dans la pioche. {2} commence.
+Manche {0}. Cinq dominos chacun. {1} commence et ouvre avec {2}.
+Manche {0}. Cinq dominos chacun. {1} commence.
+Manche {0}. Sept dominos chacun, {1} dominos dans la pioche. {2} commence et ouvre avec {3}.
+|1210
+Manche {0}. Sept dominos chacun, {1} dominos dans la pioche. {2} commence.
+Manche {0}. Sept dominos chacun. {1} commence et ouvre avec {2}.
+Manche {0}. Sept dominos chacun. {1} commence.
+Domino
+Fais correspondre les bouts et pose tous tes dominos en premier.
+Chacun reçoit sept dominos. À ton tour, tu poses à l'un des deux bouts de la ligne un domino qui porte le même nombre.
+La première manche est ouverte par le plus grand double. Ensuite, c'est le gagnant de la manche précédente qui ouvre.
+Si rien ne convient, tu pioches. Les deux derniers dominos de la pioche restent en place. S'il n'y a plus rien à piocher, tu passes.
+Le premier qui a posé tous ses dominos marque les points restés chez les adversaires. Si personne ne peut jouer, celui qui a le moins de points gagne ; en cas d'égalité, la manche est rejouée.
+Le premier à atteindre l'objectif gagne.
+|1220
+On ne pioche jamais. Qui n'a pas de domino qui convient passe son tour.
+Les cinq
+Si, après ta pose, les deux bouts font 5, 10, 15 ou 20, tu marques ces points. Un double au bout compte des deux côtés. En fin de manche, les points restés chez les adversaires sont arrondis au multiple de cinq le plus proche. À quatre, on distribue cinq dominos et la pioche se vide entièrement.
+À quatre, les joueurs assis face à face sont partenaires ; seuls les points restés dans l'autre équipe comptent.
+Avec pioche
+Bloqué, sans pioche
+Les cinq, compte les bouts
+Une seule manche
+a pioché un domino
+Tu as pioché {0}
+|1230
+n'a pas de domino à jouer
+Le jeu est bloqué, celui qui a le moins de points gagne.
+Égalité au plus petit score, personne ne gagne cette manche.
+a posé {0} ; les bouts sont {1} et {2}
+Tu as posé {0} ; les bouts sont {1} et {2}
+a marqué {0} points avec les bouts, total {1}
+Tu as marqué {0} points avec les bouts, total {1}
+a posé tous ses dominos
+n'a plus qu'un domino
+Bouts {0} et {1}
+|1240
+La table est vide, on ouvre avec {0}
+La table est vide, commence avec le domino de ton choix
+Tu n'as pas de domino à jouer
+{0} dominos, {1} points
+Ligne sur la table
+Au début, à côté de {0}
+À la fin, à côté de {0}
+À quel bout ?
+Piocher, {0} dominos restants
+Il y a {0} dominos dans la pioche.
+|1250
+Colonne {0}, rangée {1}
+Connect 4
+Fais tomber tes jetons et alignes-en quatre.
+On joue sur un plateau vertical de sept colonnes et six rangées. Tu choisis une colonne, ton jeton tombe dans la case libre la plus basse.
+Quatre jetons alignés à l'horizontale, à la verticale ou en diagonale font gagner.
+Si le plateau est plein, c'est une égalité.
+Avec retrait
+À ton tour, au lieu de jouer un jeton, tu peux retirer un des tiens de la rangée du bas ; ceux du dessus descendent. Quatre jetons alignés gagnent ; si un retrait aligne quatre jetons des deux côtés, celui qui a retiré gagne.
+Parties à gagner
+a retiré son jeton en bas de la colonne {0}
+|1260
+Tu as retiré ton jeton en bas de la colonne {0}
+a joué dans la colonne {0}
+a aligné quatre jetons
+La partie a trop duré, c'est une égalité.
+Le plateau est plein, cette partie est une égalité.
+toi
+adversaire
+Dernier jeton {0}
+Plateau vide
+{0} parties gagnées, {1} jetons
+|1270
+Colonnes
+Colonne {0}
+Colonne {0}, pleine, de bas en haut {1}
+Colonne {0}, pleine, vide
+Colonne {0}, de bas en haut {1}
+Colonne {0}, vide
+Retirer ton jeton du bas
+Retirer un jeton du bas
+De quelle colonne ?
+a touché {1} {2} d'argent de voyage {0}
+|1280
+retour
+aller
+piège
+titre
+est arrivé à {0}, pas de vente au premier tour
+Tu es arrivé à {0}, pas de vente au premier tour
+est arrivé à {0}, à vendre
+Tu es arrivé à {0}. À vendre, {1} {2}
+est arrivé chez lui, à {0}
+Tu es arrivé chez toi, à {0}
+|1290
+est arrivé à {0} et ne paie pas de loyer, le lieu est hypothéqué
+est arrivé à {0} et ne paie pas de loyer, son propriétaire est bloqué
+a payé à {0} {2} {3} de loyer à {1:d}
+a payé {1} {2} {0}
+a reçu {1} {2} de la tirelire {0}
+a reçu {1} {2} de plus {0}
+a fait {1} {2} {0} et a gagné {3} {4}
+a fait {1} {2} {0} et a gagné 120 {3}
+a fait {1} {2} {0} et a payé 40 {3}
+a reçu 25 {1} {0}
+|1300
+Tu dois {0} {1}.
+Le dernier tour est fini, on compte les fortunes.
+{0} est mis aux enchères.
+a complété la route {0}
+construire
+démolir
+hypothèque
+{0} (hypothéqué)
+{1} contre {0}
+Tournée Immobilière
+|1310
+Achète des titres, complète ta route, construis des hébergements, touche des loyers.
+Tout le monde commence avec la même somme. Tu lances deux dés et avances sur un parcours de trente-six étapes. À chaque passage ou arrêt au départ, tu touches 200 d'argent de voyage. Les noms des étapes, de la monnaie, des constructions et des cartes dépendent du plateau choisi ; ici, ce sont ceux du plateau Turquie.
+Qui fait un double rejoue après son étape. Au troisième double de suite, on n'avance pas : on reste bloqué dans la neige.
+Sur une ville, une ligne de transport ou une entreprise libre, tu peux acheter le titre à son prix. Sinon il est mis aux enchères ; tu peux aussi y participer. La plus haute offre l'emporte ; sans offre, le lieu reste libre.
+Chez les autres, tu paies un loyer. Il y a sept routes de deux ou trois villes. Si toutes les villes d'une route sont à la même personne, le loyer des terrains nus double.
+Le loyer des lignes de transport est de 30, 60, 120 ou 240 selon le nombre de lignes du propriétaire. Dans une entreprise, tu paies 5 fois le total de tes dés, ou 12 fois si les deux sont à la même personne.
+Qui a une route complète peut développer ses villes à son tour, avant de lancer les dés : camping, pension, manoir, palais. Chaque niveau augmente le loyer. La route grandit également : une ville ne peut avoir qu'un niveau d'avance. Un niveau démoli rend la moitié de son prix.
+Tu peux hypothéquer un titre d'une route sans construction et recevoir la moitié de son prix. Un lieu hypothéqué ne rapporte pas de loyer et on ne construit pas sur sa route. Pour lever l'hypothèque, tu rends la somme plus dix pour cent.
+Avant de lancer les dés, tu peux échanger avec un autre joueur autant de titres, d'argent et de chaînes à neige que tu veux. Les titres d'une route construite ne s'échangent pas. Qui reçoit un titre hypothéqué paie à la caisse dix pour cent de l'hypothèque. Trois offres au plus par tour.
+Qui arrive sur la tempête de neige ou tire cette nouvelle reste bloqué au col de montagne. On en sort avec un double, 75 livres ou des chaînes. Sans double au troisième essai, on paie 75 livres et on avance. Pendant ce temps, on touche toujours ses loyers et on peut enchérir.
+|1320
+Aux nouvelles de la route, une carte est lue et s'applique aussitôt. Tu gardes la carte des chaînes à neige ; une fois utilisée, elle retourne dans la pioche.
+Qui ne peut pas payer une dette démolit ou hypothèque d'abord. Si ça ne suffit pas, c'est la faillite : si la dette est envers un joueur, tout lui revient ; si elle est envers la caisse, les titres sont mis aux enchères.
+Le dernier en jeu gagne. À la limite de tours, la plus grande fortune gagne ; sans limite, c'est après le tour 200. La fortune compte l'argent, le prix des titres, la moitié s'ils sont hypothéqués, et le coût des constructions.
+Plateau : {0}
+Monnaie : {0}. Constructions : {1}. On reste bloqué à {2}, ce qui te libère : {3}. Étape spéciale {4} : {5}. Les loyers sont un peu plus élevés.
+Monnaie : {0}. Constructions : {1}. On reste bloqué à {2}, ce qui te libère : {3}. Étape spéciale {4} : {5}.
+Monnaie : {0}. Constructions : {1}. On reste bloqué à {2}, ce qui te libère : {3}. Les loyers sont un peu plus élevés.
+Monnaie : {0}. Constructions : {1}. On reste bloqué à {2}, ce qui te libère : {3}.
+Titres de départ
+Au début, chacun reçoit gratuitement deux ou trois titres au hasard. Les routes se complètent plus vite.
+|1330
+Tirelire
+L'argent payé à la caisse aux péages, aux nouvelles et pour se libérer s'accumule dans la tirelire. Qui s'arrête à l'étape de repos, le jardin de thé en Turquie, prend tout.
+Premier tour en visite
+Qui n'est pas encore passé une fois par le départ ne peut pas acheter.
+Sans enchères
+Ce qui n'est pas acheté reste libre.
+Limite de tours
+Argent de départ
+Titres de départ
+2 par personne
+|1340
+3 par personne
+Enchères
+Oui
+Étape de repos
+repos
+Repos seulement
+En s'arrêtant au départ
+Loyer de qui est bloqué
+Le touche
+Ne le touche pas
+|1350
+premier
+Premier tour
+Vente ouverte
+Visite, pas de vente
+Chacun a {0} {1}. {2} commence.
+Tes titres de départ : {0}.
+-
+Cet échange n'est pas possible.
+a proposé un échange à {0:d} : {1}
+Tu as proposé un échange à {0} : {1}
+|1360
+a fait {0} {1}, un double
+a acheté le titre de {0} pour {1} {2}
+n'a pas acheté
+a offert {0} {1}
+s'est retiré des enchères
+{0} n'a pas été vendu.
+a renoncé à l'échange
+prépare une contre-offre
+a refusé l'échange
+a accepté l'échange
+|1370
+a fait faillite, ses titres passent à {0:d}
+a fait faillite, son argent restant passe à {0:d}
+Tu as fait faillite, tes titres passent à {0}
+Tu as fait faillite, ton argent restant passe à {0}
+a fait faillite
+a construit à {0} : {1}
+a démoli à {0} : {1}, et a reçu {2} {3}
+a hypothéqué {0} et a reçu {1} {2}
+a levé l'hypothèque de {0}
+transport
+|1380
+entreprise
+route complète
+à vendre, {0}
+hypothéqué
+loyer : {0} fois les dés
+loyer {0}
+{0}, tu as {1} {2}. Tu es bloqué, encore {3} essais
+{0}, tu as {1} {2}
+{0}, {1} {2}, tu es bloqué
+Tu as fait faillite, tu regardes la partie
+|1390
+{0} à vendre, {1} {2}. {3}. Tu as {4} {5}
+{0} aux enchères, prix {1}. Tu as offert {2} {3}. {4}. Tu as {5} {6}
+{0} aux enchères, prix {1}. Tu as offert {2} {3}. {4}. Tu as {5} {6}
+{0} aux enchères, prix {1}. {2}, tu as offert {3} {4}. {5}. Tu as {6} {7}
+{0} aux enchères, prix {1}. {2} a offert {3} {4}. {5}. Tu as {6} {7}
+{0} aux enchères, prix {1}. Aucune offre pour l'instant. {2}. Tu as {3} {4}
+{0} propose un échange. Tu reçois : {1}. Tu donnes : {2}
+{0} réfléchit à l'échange
+Tu donnes : {0}. Tu reçois : {1}
+Tu donnes : {0}. Tu reçois : rien
+|1400
+Tu donnes : rien. Tu reçois : {0}
+Tu donnes : rien. Tu reçois : rien
+{0} prépare un échange
+Tu dois {0} {1}. Tu n'as plus rien à vendre
+Tu dois {0} {1}. Démolis ou hypothèque
+{0} essaie de payer sa dette
+Ne pas acheter
+Mettre aux enchères
+Acheter, {0} {1}
+Se retirer
+|1410
+Offrir {0} {1}
+Contre-offre
+Refuser
+Accepter
+Se déclarer en faillite
+Renoncer à l'échange
+Ajouter de l'argent
+Combien ajoutes-tu à l'offre ?
+Demander {0} {1} de moins
+Demander de l'argent
+|1420
+Combien demandes-tu ?
+Donner {0} {1} de moins
+Demander {0} {1}
+Présenter l'offre
+Utiliser {0}
+Échange
+Avec qui échanger ?
+{0}, {1} titres
+Lancer les dés
+{0} : construire, {1} {2}
+|1430
+Démolir {0}, tu reçois {1} {2}
+Hypothéquer, tu reçois {0} {1}
+Lever l'hypothèque, {0} {1}
+De toi
+Tu n'as pas de titre à donner
+De {0}
+Il n'y a pas de titre à prendre
+Tes titres, {0}
+Tu n'as pas encore de titre
+Toutes les étapes
+|1440
+à vendre, {0} {1}. {2}
+200 {0} d'argent de voyage
+repos, place des joueurs bloqués
+{0} {1} dans la tirelire
+on y reste bloqué
+{0} {1} à payer
+une carte est lue
+à toi
+à {0}
+tu es ici
+|1450
+{0} est ici
+{0} {1}, {2}, {3} titres, bloqué, a {4}
+{0} {1}, {2}, {3} titres, bloqué
+{0} {1}, {2}, {3} titres, a {4}
+{0} {1}, {2}, {3} titres
+Tour {0}, limite {1}.
+Tour {0}.
+{0}, loyer {1}, tu as {3} des {2} autres
+{0}, loyer {1}
+Ligne de transport, tu as {1} des {0} autres
+|1460
+Ligne de transport
+Entreprise, tu as {1} des {0} autres
+Entreprise
+Loyer 30 {0}, chaque ligne de plus le double
+Loyer : 5 fois les dés, 12 fois avec les deux entreprises
+{0}, loyer {1}. {2}. Chaque niveau {3} {4}
+Mémoire
+Retourne les cartes et retiens où sont les paires.
+Des cartes numérotées sont posées face cachée. Chaque image existe en deux exemplaires.
+À ton tour, tu retournes deux cartes. Si c'est une paire, elle est à toi et tu rejoues ; sinon elles sont retournées et le tour passe.
+|1470
+Écoute aussi les cartes que retournent les autres et retiens leur place.
+Quand il n'y a plus de cartes, celui qui a le plus de paires gagne.
+Le tour passe après une paire
+Pour jouer avec des enfants : qui trouve une paire la garde mais ne rejoue pas, chacun essaie à son tour.
+Qui trouve une paire
+Rejoue
+Passe le tour
+Nombre de cartes
+{0} cartes sont posées face cachée. {1} commence.
+a retourné la carte {0}, {1}
+|1480
+Carte {0} : {1}
+a trouvé une paire et en a maintenant {0}
+Tu as trouvé une paire, tu as {0} paires
+paire
+Pas une paire.
+Carte {0} : {1}, trouve sa paire
+Il y a {0} cartes face cachée
+{0} paires
+Cartes
+Carte {0}, {1}, à toi
+|1490
+Carte {0}, {1}, trouvée par {2}
+Carte {0}, {1}
+Carte {0}, face cachée
+Jeux de cartes
+Cartes spéciales
+Dés
+Plateau et réflexion
+{0} vies perdues, il en reste {1}
+{0} vies gagnées, maintenant {1}
+armure {0}
+|1500
+plus d'armure
+poison
+brûlure
+saignement
+esquive
+épines
+{0} : terminé
+prochain tour {0} mana de moins
+étourdi
+réduit au silence
+|1510
+{0} est parti
+{0} {1} vies
+{0} frappe {1} plus fort
+{0} est arrivé, {1} vies
+{0}Toi : {1}.
+n'a plus de pioche et a perdu {0} vies
+Ta pioche est vide, tu as perdu {0} vies
+Ta main est pleine, {0} a brûlé.
+{0} est arrivé.
+a esquivé l'attaque
+|1520
+Tu as esquivé l'attaque
+n'a pas pu se soigner, l'effet est perdu
+Ton soin est perdu
+a déclenché un piège : {0}
+Ton piège s'est déclenché : {0}
+étourdi
+unité
+venait de se remettre et n'est pas étourdi
+Tu venais de te remettre, tu n'es pas étourdi
+Il n'y a plus d'unité dans ta pioche.
+|1530
+{0} est tombé de ta main.
+{0} a été mélangé à ta pioche.
+a détruit le piège de {0:d} : {1}
+broyeur
+glacier
+Squelette
+Zombie
+loup
+Louveteau
+Petit robot
+|1540
+Zombie ressuscité
+acide
+Pousse guérisseuse
+{0} coûte 1 mana de moins.
+dimension
+a posé un piège secret
+Tu as posé le piège {0}
+a joué sur {0} : {1}
+a utilisé son pouvoir de héros
+a survécu avec {0} vies
+|1550
+a été vaincu
+Les deux sont tombés, cette manche est nulle. Elle sera rejouée.
+{0} a gagné cette manche. Manches : {1} {2}, {3} {4}.
+Tu as gagné cette manche. Manches : toi {0}, adversaire {1}.
+Début du tour.
+a terminé son tour
+{0} {1}, {2} {3}. Le duel commence.
+Ta main : {0}. Comme tu commences en second, tu as une Pierre d'équilibre qui donne 1 mana une fois.
+Ta main : {0}.
+{0} vies, {1}, frappe {2} plus fort, réduit au silence
+|1560
+{0} vies, {1}, frappe {2} plus fort
+{0} vies, {1}, réduit au silence
+{0} vies, {1}
+{0}, famille {1}
+Ta famille a l'avantage sur celle de l'adversaire
+Ta famille est désavantagée face à celle de l'adversaire
+Les familles sont à égalité
+Duel du Chaos
+Choisis un personnage parmi vingt et bats-toi avec ses vingt cartes. Qui réduit à zéro les vies adverses gagne.
+Chaque joueur choisit un personnage. Chacun a 20 cartes à lui et un pouvoir de héros. Tant que les deux n'ont pas choisi, tu ne connais pas le personnage adverse.
+|1570
+Chacun commence avec 30 vies. Le premier reçoit 3 cartes, le second 4 et une Pierre d'équilibre qui donne 1 mana une fois.
+Ton mana augmente de un à chaque tour, jusqu'à 8. Au début du tour, tes unités agissent, le poison et la brûlure font effet, et tu pioches une carte. Puis tu joues des cartes tant que ton mana suffit et tu utilises une fois ton pouvoir de héros pour 2 mana.
+Les dégâts touchent d'abord l'armure. Les dégâts purs et le poison l'ignorent. L'armure va jusqu'à 25 au plus.
+Au début de chaque tour, le poison et la brûlure prennent autant de vies que leur niveau, puis baissent de un. La brûlure use d'abord l'armure. Qui saigne perd autant de vies à chaque carte jouée ce tour-là.
+Un joueur étourdi ne peut pas utiliser son pouvoir ce tour-là et sa première carte coûte 2 mana de plus ; il ne peut pas être étourdi au tour suivant. Réduit au silence, ses unités et ses combos ne marchent pas pendant un tour.
+L'esquive annule un coup, on en cumule deux au plus. Les épines infligent autant de dégâts à qui te frappe, jusqu'à 6.
+Tu peux avoir deux unités et deux pièges secrets au plus. Si l'adversaire a des unités, tu choisis ta cible. Un piège ne se déclenche que pendant le tour adverse.
+Tu gardes 7 cartes en main au plus, les autres brûlent. Quand ta pioche est vide, chaque pioche coûte de plus en plus de vies : 1, 2, 3.
+Les familles forment un cercle : Rapide bat Combo, Combo bat Guérisseur, Guérisseur bat Toxique, Toxique bat Cuirassé, Cuirassé bat Rapide.
+Si les deux tombent à zéro en même temps, la manche est nulle.
+|1580
+famille {0}
+{0}, {1}. Pouvoir : {2}
+Choisir et bannir
+Les deux joueurs choisissent à tour de rôle trois personnages, puis chacun en bannit un à l'adversaire. Avec les autres, le premier à deux manches gagne le match.
+Match
+Un seul duel
+deux
+Deux manches gagnantes
+Choisir et bannir, deux manches gagnantes
+vies
+|1590
+Vies au départ
+25, court
+mana
+Mana maximum
+Choix du personnage. {0} commence.
+a pris {0}
+a banni {0}
+a choisi son personnage
+Tu es {0}
+a mis une carte sous sa pioche
+|1600
+a défaussé une carte
+{0} est sous la pioche
+Tu as <lancé|joué> {0}
+a utilisé la Pierre d'équilibre et a gagné un mana
+Tu as utilisé la Pierre d'équilibre et gagné un mana
+, {0} manches
+Prendre un personnage
+Bannis un personnage adverse
+Choisis ton personnage
+{0} choisit
+|1610
+{0}. Pouvoir : {1}
+Personnages
+Tes personnages
+Personnages de l'adversaire
+a choisi{0}
+choisit{0}
+Manche {0}
+Choix du personnage
+{0} armure
+{0} esquive
+|1620
+{0} épines
+{0} poison
+{0} brûlure
+{0} saignement
+réduit au silence
+prochain tour {0} mana de moins
+marqué
+ne peut pas se soigner
+son prochain soin est perdu
+{0} vies
+|1630
+{0} mana
+{0}. Adversaire {1}
+Choisis la carte à mettre sous la pioche
+Choisis la carte à défausser
+{0}, {1}, {2} armure
+Pierre d'équilibre, 1 mana
+Finir le tour
+Duel
+Ta main, {0} cartes
+Tu n'as pas de carte en main
+|1640
+Injouable, {0}, {1} mana, {2} fois
+Injouable, {0}, {1} mana
+{0}, {1} mana, {2} fois
+{0}, {1} mana
+Pouvoir de héros
+Injouable, Pouvoir de héros, 2 mana
+Pouvoir de héros, 2 mana
+Unités de l'adversaire
+Tes unités
+Tes pièges
+|1650
+Toi, {0}
+Famille {0}. Pouvoir : {1}
+{0} cartes, {1} dans la pioche
+Unités : {0}
+Aucune unité
+Pièges : {0}
+Aucun piège
+{0} pièges secrets
+État de l'adversaire
+Mon état
+|1660
+Les trois derniers événements
+Familles et pouvoirs
+Tu es {0}, ton pouvoir : {1}. Ton adversaire est {2}, son pouvoir : {3}. {4}.
+{0}, {1}, {2} armure, {3} cartes{4}
+{0}, {1}, {2} cartes{3}
+Manche {0}, tour {1}. Il reste {2} cartes dans ta pioche.
+Tour {0}. Il reste {1} cartes dans ta pioche.
+Défense
+Tactique
+Unité
+|1670
+Piège
+Contrôle
+Contre l'armure
+Contre la vitesse
+Contre le poison
+Contre les soins
+Contre les combos
+Met la pression tôt avec des attaques peu chères
+Cuirassé
+Tient avec armure et épines et use l'adversaire
+|1680
+Toxique
+Ignore l'armure avec poison et dégâts purs
+Guérisseur
+Efface les mauvais états et rend des vies
+Combo
+Ralentit le jeu et frappe fort en un seul tour
+Assassin de l'Ombre
+Guerrier
+Élémentaire de Flamme
+Élémentaire
+|1690
+Guerrier Loup
+Élémentaire de Tempête
+Chevalier de Fer
+Guerrier Épineux
+Élémentaire de Glace
+Titan
+Robot
+Venom Bionique
+Bionique
+Nécromancien
+|1700
+Nécrotique
+Robot Acide
+Cyberparasite
+Prêtre de la Lumière
+Mage
+Élémentaire de Terre
+Bio-Alchimiste
+Chrono-Mech
+Mage des Runes
+Illusionniste
+|1710
+Oracle des Étoiles
+IA des Dimensions
+si tu as déjà joué une carte ce tour-ci
+si c'est au moins ta deuxième carte du tour
+si c'est au moins ta troisième carte du tour
+si l'adversaire a 15 vies ou moins
+si l'adversaire a 20 vies ou plus
+si l'adversaire a de l'armure
+si l'adversaire n'a pas d'armure
+si l'adversaire brûle
+|1720
+si l'adversaire saigne
+si l'adversaire est étourdi
+si tu as une unité sur la table
+si tu as deux unités sur la table
+si tu as des épines
+si tu détruis une unité
+si tu as effacé un mauvais état ce tour-ci ou le précédent
+si tu as 5 cartes ou moins en main
+{0} fois {1} dégâts
+{0} dégâts
+|1730
+{0} dégâts purs
+{0} dégâts aux unités adverses
+{0} dégâts purs aux unités adverses
+rendre {0} vies
+piocher {0} cartes
+{0} mana ce tour-ci
+{0} poison à l'adversaire
+{0} brûlure à l'adversaire
+{0} saignement à l'adversaire
+étourdir l'adversaire
+|1740
+réduire l'adversaire au silence
+l'adversaire a {0} mana de moins au prochain tour
+{0} épines jusqu'à ton prochain tour
+{0} épines pendant deux tours
+retirer {0} d'armure à l'adversaire
+retirer toute l'armure de l'adversaire
+diviser par deux l'armure de l'adversaire
+donner {0} de tes vies
+ajouter une carte à ton combo
+tes attaques frappent {0} de plus ce tour-ci
+|1750
+tes cartes Attaque frappent {0} de plus ce tour-ci
+les prochains dégâts de l'adversaire augmentent de {0}
+si ton armure se brise, {0} brûlure à l'adversaire
+si l'adversaire se soigne au prochain tour, il reçoit la moitié en brûlure
+si l'adversaire se soigne au prochain tour, il reçoit autant de dégâts purs
+l'adversaire ne peut pas se soigner au prochain tour
+le prochain soin de l'adversaire est perdu
+les soins de l'adversaire sont divisés par deux pendant {0} tours
+la moitié du prochain soin de l'adversaire est pour toi
+le soin en cours de l'adversaire est effacé, son prochain soin est perdu
+|1760
+le prochain coup de tes unités frappe {0} de plus
+{0} vies à tes unités
+tes unités frappent toujours {0} de plus
+piocher une unité
+piocher une unité, elle coûte 1 mana de moins
+le premier sort de l'adversaire au prochain tour coûte {0} mana de plus
+la première carte de l'adversaire au prochain tour coûte {0} mana de plus
+défausser une carte de ta main
+mettre une de tes cartes sous la pioche
+renvoyer une unité adverse dans la main
+|1770
+réduire une unité adverse au silence
+détruire une unité adverse qui a {0} vies ou moins
+détruire une unité adverse
+retirer l'esquive de l'adversaire
+ton poison baisse de {0}
+ta brûlure baisse de {0}
+ton saignement baisse de {0}
+ton poison et ta brûlure sont divisés par deux
+effacer ton poison
+effacer ta brûlure
+|1780
+effacer ton saignement

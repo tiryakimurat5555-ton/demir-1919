@@ -1,0 +1,638 @@
+Noch hat niemand etwas geschrieben.
+Unterhaltung gelöscht
+{0} neu, {1}
+Unterhaltung löschen
+Du hast keine Nachrichten. Schreiben kannst du einem Spieler über sein Profil oder die Rotoraktionen auf seinem Namen.
+Unterhaltung, neueste zuerst
+Ihr habt euch noch nicht geschrieben.
+Alle, nach Punkten
+{0} Siege
+|630
+{0} Punkte, Stufe {1}
+Dieses Spiel hat noch niemand gewonnen.
+Noch hat niemand Punkte.
+Vorerst nur die Konten auf diesem Telefon.
+Zurück zum Spiel
+Zum Spiel antreten
+Turnier in {0}, {1}. Dein Gegner: {2}.
+Um anzutreten, musst du zuerst deinen offenen Tisch verlassen oder ihn speichern.
+Runden
+{0} ist besiegt
+|640
+Als Nächstes: {0}
+Wartet
+Du hast das Turnier in {0} gewonnen. Du hast insgesamt {1} Pokale.
+Du hast das Turnier in {0} gewonnen.
+Im Turnier in {0} bist du in der Runde {1} ausgeschieden.
+Drei Runden, drei Gegner, jede Runde stärker. Wer verliert, scheidet aus; wer alle drei schlägt, gewinnt das Turnier und bekommt 100 Punkte.
+Neues Turnier, wähle dein Spiel
+Spiele
+Profil
+Der Zugriff auf das Mikrofon ist nicht erlaubt. Du kannst ihn für Masabaşı in den Telefoneinstellungen erlauben.
+|650
+Aufnahme konnte nicht gestartet werden
+wird gesendet
+Aufnahme zu kurz
+Aufnahme konnte nicht gelesen werden, versuche es noch einmal
+Sprachnachricht gesendet
+Aufnahme beenden und senden
+Wird gesendet
+Sprachnachricht aufnehmen
+Sprachnachricht konnte nicht abgespielt werden
+Einzelne
+|660
+Zweimal
+Dreimal
+Viermal
+Fünfmal
+Sechsmal
+Straße von eins bis sechs
+Drei Paare
+Zwei Drillinge
+Vierling und Paar
+Einzelne {0}
+|670
+Farkle
+Wirf sechs Würfel, sichere die Punkte oder riskiere mehr.
+Du wirfst sechs Würfel. Die zählenden Kombinationen werden aufgelistet; was du antippst, legst du beiseite. Hast du mindestens eine beiseitegelegt, kannst du die übrigen Würfel neu werfen oder die gesammelten Punkte nehmen.
+Bringt keiner deiner geworfenen Würfel Punkte, ist das ein Farkle: Alles, was du in dieser Runde gesammelt hast, verfällt.
+Eine einzelne 1 zählt hundert, eine einzelne 5 fünfzig Punkte. Drei Einsen zählen tausend, drei andere gleiche Zahlen das Hundertfache der Zahl. Jeder weitere gleiche Würfel verdoppelt die Punkte. Eine Straße von eins bis sechs oder drei Paare zählen 1500 Punkte.
+Wenn du alle sechs Würfel beiseitegelegt hast, kannst du wieder alle sechs werfen.
+Ist in den Optionen eine Einstiegshürde gesetzt, musst du für deine ersten Punkte so viel sammeln. Ist ein Mindestbetrag gesetzt, kannst du in keiner Runde vorher aufhören.
+Sobald jemand das Ziel erreicht, haben alle anderen noch eine Runde; die höchste Punktzahl gewinnt.
+Feste Punktetabelle
+Das ist die Tabelle des Farkle-Spiels aus der Schachtel. Drei Einsen zählen 300 Punkte, drei andere gleiche Zahlen das Hundertfache der Zahl. Vier gleiche zählen immer 1000, fünf gleiche 2000, sechs gleiche 3000 Punkte. Zwei Drillinge zählen 2500, Vierling und Paar 1500 Punkte.
+|680
+Strafe für drei Farkles
+Wer in drei Runden hintereinander ein Farkle hat, verliert 1000 Punkte; unter null geht es nicht.
+Punktetabelle
+Jeder weitere Würfel verdoppelt
+Feste Tabelle
+Drei Farkles in Folge
+Ohne Strafe
+Kosten 1000 Punkte
+Ziel
+Ziel
+|690
+Einstiegshürde
+Keine
+Mindestbetrag
+{0} beginnt.
+hat {0} Würfel geworfen
+Würfel {0}
+Würfel {0}.
+hat ein Farkle, {0} Punkte sind verfallen
+hat ein Farkle
+Farkle, deine {0} Punkte sind verfallen
+|700
+Farkle, dein Zug ist vorbei
+hat drei Farkles in Folge und {0} Punkte verloren
+Drei Farkles in Folge, du hast {0} Punkte verloren
+hat {0} beiseitegelegt, gesammelt: {1}
+Gesammelt: {0}. Du hast wieder alle sechs Würfel
+Gesammelt: {0}
+hat {0} Punkte genommen, insgesamt {1}
+Du hast {0} Punkte genommen, insgesamt {1}
+Das Ziel ist erreicht, letzte Runde für die anderen.
+Gebot
+|710
+{0} Würfel werfen
+{0} Punkte nehmen
+{0}, {1} Punkte
+, zum Nehmen nötig: {0}
+Würfel {0}. Gesammelt: {1}
+Gesammelt: {0} Punkte{1}
+Du hast {0} Punkte, Ziel {1}
+{0} Punkte
+Würfel
+Flugzeugträger
+|720
+Kreuzer
+Zerstörer
+U-Boot
+Schnellboot
+Schlachtschiff
+Schiffe versenken
+Versteck deine Flotte, finde die Schiffe des Gegners und versenke sie.
+Auf ein Meer mit zehn Reihen und zehn Spalten stellst du fünf Schiffe: Flugzeugträger 5, Schlachtschiff 4, Zerstörer 3, U-Boot 3, Schnellboot 2 Felder. Du kannst sie selbst aufstellen oder zufällig verteilen lassen.
+Ihr schießt abwechselnd auf das Meer des anderen. Reihen sind Buchstaben, Spalten Zahlen: zum Beispiel C 7.
+Treffer, Fehlschuss und versenkte Schiffe werden angesagt. Wer trifft, schießt noch einmal; die Schussregel lässt sich in den Optionen ändern.
+|730
+Wer zuerst alle Schiffe des Gegners versenkt, gewinnt.
+Ein Schuss pro Zug
+Das ist die Regel des Spiels aus der Schachtel: Ob Treffer oder nicht, danach ist der andere dran.
+Salve
+In jedem Zug hast du so viele Schüsse, wie du noch Schiffe hast. Mit jedem versenkten Schiff werden es weniger.
+Papierflotte
+Die Flotte von zehn Schiffen, wie man sie auf Karopapier spielt: ein Vierer, zwei Dreier, drei Zweier und vier Einer. Die Schiffe dürfen sich nicht einmal an den Ecken berühren.
+Schießen
+Nach einem Treffer noch einmal
+Salve, so viele Schüsse wie Schiffe
+|740
+Flotte
+Fünf Schiffe
+Papierflotte, zehn Schiffe
+Die Flotten wurden zufällig aufgestellt.
+Die Flotte wurde zufällig aufgestellt.
+Das Schiff liegt nach unten.
+Das Schiff liegt nach rechts.
+{0} steht von {1} bis {2}.
+hat die Flotte aufgestellt
+Die Schlacht beginnt, den ersten Schuss hat {0}.
+|750
+hat auf {0} geschossen, daneben
+{0}, daneben
+hat auf {0} ein Schiff versenkt: {1}
+hat {0} getroffen
+Treffer
+{0}, Treffer. Versenkt: {1}
+{0}, Treffer
+{0}, {1} versenkt
+{0}, {1} getroffen
+{0}, Wasser
+|760
+Meine Flotte ist bereit
+Zufällig aufstellen
+Anders aufstellen
+Richtung: nach unten
+Richtung: nach rechts
+Ich stelle selbst auf
+{0}, {1} Felder, wähle den Platz
+Deine Flotte ist bereit
+Der Gegner stellt seine Flotte auf
+{0} Schiffe aufgestellt
+|770
+stellt die Schiffe auf
+Dein Meer
+Versenkt, {0}
+Treffer, {0}
+Daneben, {0}
+Der Gegner hat noch {0} Schiffe, du hast {1} Schüsse
+Der Gegner hat noch {0} Schiffe
+Du hast {0} Schüsse
+{0} Schiffe, {1} Schüsse
+Meer des Gegners
+|780
+Übrige Schiffe des Gegners: {0}.
+Explodierendes Kätzchen
+Ohne Entschärfung scheidest du aus
+Entschärfung
+Rettet dich vor dem explodierenden Kätzchen
+Nö
+Hebt die zuletzt gespielte Karte auf
+Angriff
+Beendet deinen Zug ohne Ziehen, der Nächste ist zweimal dran
+Gezielter Angriff
+|790
+Du schickst den Angriff, an wen du willst
+Hops
+Beendet einen deiner Züge ohne Ziehen
+Umkehr
+Beendet einen deiner Züge ohne Ziehen und wechselt die Richtung
+Wunsch
+Ein Spieler deiner Wahl gibt dir eine Karte
+Mischen
+Mischt den Stapel
+Blick in die Zukunft
+|800
+Du siehst die obersten drei Karten des Stapels
+Von unten ziehen
+Beendet deinen Zug mit einer Karte von unten
+Perle
+Allein ohne Wirkung, wird mit gleichen Karten gespielt
+Tigerkatze
+Goldie
+Flocke
+Rauchy
+Umkehr
+|810
+von unten
+Du bist noch {0} Mal dran.
+hat eine Karte gezogen, noch {0} Karten im Stapel
+Du hast {0} gezogen, noch {1} Karten im Stapel
+hat das explodierende Kätzchen gezogen
+hat eine Entschärfung gespielt
+ist in die Luft geflogen und ausgeschieden
+als Letzter übrig
+Die Karte hatte keine Wirkung.
+hat von {0:d} eine Karte genommen
+|820
+Du hast {0} bekommen
+Dir wurde {0} abgenommen.
+ist {0} Mal dran
+Du wurdest angegriffen und bist {0} Mal dran
+Der Stapel wurde gemischt.
+Oben im Stapel liegen der Reihe nach: {0}.
+geben
+{0} wünscht sich eine Karte von dir.
+{0} hat diese Karte nicht: {1}.
+hat von {0:d} {1} genommen
+|830
+hat {0} vom Ablagestapel genommen
+Exploding Kittens
+Zieh nicht das explodierende Kätzchen, sonst brauchst du eine Entschärfung. Wer übrig bleibt, gewinnt.
+Jeder bekommt eine Entschärfung und sieben Karten. In den Stapel kommen höchstens zwei weitere Entschärfungen und ein explodierendes Kätzchen weniger als Spieler, dann wird gemischt.
+Wenn du dran bist, spielst du beliebig viele Karten und beendest deinen Zug, indem du eine Karte ziehst.
+Wer ein explodierendes Kätzchen zieht, rettet sich mit einer Entschärfung und steckt das Kätzchen heimlich an eine beliebige Stelle im Stapel. Ohne Entschärfung scheidet man aus.
+Angriff: beendet deinen Zug ohne Ziehen, der Nächste ist zweimal dran; konterst du einen Angriff mit einem Angriff, gehen auch deine übrigen Züge an den Nächsten. Hops: beendet einen Zug ohne Ziehen.
+Wunsch: Ein Spieler deiner Wahl gibt dir eine Karte, die er selbst aussucht. Mischen: mischt den Stapel. Blick in die Zukunft: Du siehst die obersten drei Karten.
+Nö: hebt eine Karte auf, die jemand anders gespielt hat. Ein Nö lässt sich mit einem weiteren Nö aufheben. Gegen das explodierende Kätzchen hilft es nicht.
+Zwei gleiche Karten: Du stiehlst einem Gegner eine zufällige Karte. Drei gleiche: Du nennst eine Karte und bekommst sie, falls der Gegner sie hat. Fünf verschiedene: Du nimmst eine beliebige Karte vom Ablagestapel.
+|840
+Wer übrig bleibt, gewinnt.
+Erweiterter Stapel
+Drei Karten kommen dazu. Gezielter Angriff: Du bestimmst, wer zweimal dran ist. Umkehr: beendet einen Zug ohne Ziehen und wechselt die Richtung. Von unten ziehen: Du beendest deinen Zug mit der untersten Karte.
+Kurzes Spiel
+Ein Drittel des Stapels wird zufällig entfernt, niemand weiß, welche Karten fehlen. Empfohlen für zwei und drei Personen.
+Stapel
+Originalstapel
+voll
+Voller Stapel
+Im Stapel sind {0} Karten, darunter {1} explodierende Kätzchen.
+|850
+hat das explodierende Kätzchen in den Stapel zurückgelegt
+hat {0:d} eine Karte gegeben
+Du hast {0} gegeben
+Du hast {0} bekommen.
+hat Nö gesagt
+hat das Nö mit einem Nö aufgehoben
+an {0:a}
+hat {0} gespielt
+hat fünf verschiedene Karten abgelegt und will vom Ablagestapel: {0}
+hat {0}zweimal {1} gespielt
+|860
+hat dreimal {0} gespielt und will von {1:d}: {2}
+Karte ziehen
+Fünf verschiedene Karten ablegen
+Welche Karte nimmst du vom Ablagestapel?
+Nö sagen
+Durchlassen
+Ganz nach unten
+An eine zufällige Stelle
+Ganz nach oben
+An Stelle {0} von oben
+|870
+{0}, mit Nö beantwortet
+zweimal {0}
+dreimal {0}
+fünfmal {0}
+{0} zweimal {1}
+{0} dreimal {1}
+{0} fünfmal {1}
+von dir gespielt
+gespielt
+, Ziel bist du
+|880
+, Ziel: {0}
+Wohin legst du das explodierende Kätzchen im Stapel?
+Das explodierende Kätzchen kommt in den Stapel
+Wähle eine Karte für {0:a}
+Warten auf die gewünschte Karte
+{0} Karten im Stapel, {1} explodierende Kätzchen, noch {2} Züge
+{0} Karten im Stapel, {1} explodierende Kätzchen
+Du bist {0} Mal dran
+{0} Karten
+Zuletzt gespielt
+|890
+Noch keine Karte gespielt
+Du bist ausgeschieden
+Deine Hand ist leer
+{0} Stück
+{0}, {1} Stück
+Spielen
+Gegen {0} spielen
+Zwei ablegen und {0} eine zufällige Karte stehlen
+Drei ablegen und von {0} eine Karte verlangen
+Welche Karte?
+|900
+Richtung vorwärts.
+Richtung rückwärts.
+Runde {0} ist ausgeteilt. Trumpf ist Pik. Das erste Gebot hat {1}.
+Runde {0} ist ausgeteilt. Das Reizen beginnt {1}.
+Punkte: {0}.
+hat {0} angesagt, {1} bekommen und es geschafft
+hat {0} angesagt, {1} bekommen und verloren
+Du hast {0} angesagt, {1} bekommen und es geschafft
+Du hast {0} angesagt, {1} bekommen und verloren
+Die Runde ist vorbei. {0}
+|910
+Die Runde ist vorbei. {0} hat {1} angesagt und {2} bekommen; das Gebot ist erfüllt. {3}
+Die Runde ist vorbei. {0} hat {1} angesagt und {2} bekommen; das Gebot ist verfehlt. {3}
+Die Runde ist vorbei. Du hast {0} angesagt und {1} bekommen; dein Gebot ist erfüllt. {2}
+Die Runde ist vorbei. Du hast {0} angesagt und {1} bekommen; dein Gebot ist verfehlt. {2}
+Batak
+Ersteigere das Spiel, wähle Trumpf und hol so viele Stiche, wie du angesagt hast.
+Vier Spieler bekommen je dreizehn Karten. Reihum sagt ihr an, wie viele Stiche ihr schafft. Wer nicht höher bieten kann, passt. Bietet niemand, fällt das Gebot mit einem weniger als dem Mindestgebot an den Geber.
+Wer das Gebot bekommt, wählt Trumpf und spielt die erste Karte aus.
+Du musst Farbe bedienen und, wenn du kannst, überbieten. Hast du die Farbe nicht, spielst du Trumpf. Liegt schon Trumpf, musst du ihn nach Möglichkeit überbieten. Hast du auch keinen Trumpf, spielst du, was du willst.
+Bevor Trumpf einmal gefallen ist, darfst du nicht mit Trumpf ausspielen, solange du eine andere Farbe hast.
+|920
+Erfüllt der Bieter sein Gebot, bekommt er so viele Punkte wie Stiche, sonst verliert er die Höhe des Gebots. Die anderen bekommen so viele Punkte wie Stiche. Ist die Zusatzregel aktiv, verliert auch die Höhe des Gebots, wer keinen Stich macht.
+Zu zweit im Team
+Für vier Personen. Gegenübersitzende spielen zusammen, ihre Stiche werden addiert.
+Trumpf Pik
+Kein Reizen, Trumpf ist immer Pik. Jeder sagt an, wie viele Stiche er bekommt. Wer es schafft, erhält das Zehnfache der Ansage und 1 Punkt für jeden weiteren Stich. Wer es nicht schafft, verliert das Zehnfache der Ansage.
+Mit Skat
+Für drei Personen. Jeder bekommt sechzehn Karten, vier bleiben verdeckt. Wer das Gebot bekommt, nimmt sie auf, legt vier Karten ab und wählt dann Trumpf.
+Runde
+Spielart
+Mit Reizen, jeder für sich
+|930
+Mit Reizen, im Team
+Anzahl der Runden
+Mindestgebot
+Zusatz
+Ohne Stich
+Verliert Punkte
+Verliert nichts
+Wähle vier Karten zum Ablegen.
+Diese Karten hast du nicht auf der Hand.
+hat {0} gesagt
+|940
+Angebot
+Die erste Karte spielt {0}.
+hat gepasst
+hat das Gebot mit {0} bekommen
+Aus dem Stock kam {0}.
+hat vier Karten abgelegt
+hat {0} als Trumpf gewählt
+hat {0} <geworfen|gespielt>
+hat den Stich bekommen
+Wie viele Stiche schaffst du?
+|950
+Die Ansagen laufen, Trumpf ist Pik
+Du hast das Gebot, {0}
+Das Gebot hat {0}, {1}
+Das Reizen beginnt, mindestens {0}
+Wähle vier Karten zum Ablegen
+{0} legt Karten ab
+Wähle Trumpf, Gebot {0}
+{0} wählt Trumpf, Gebot {1}
+Auf dem Tisch {0}
+Spiel die erste Karte
+|960
+Der Tisch ist leer
+Auswahl ablegen
+{0} Karten ablegen
+Passen
+{0} sagen
+Trumpf {0}
+Mehr
+Wie viele Stiche?
+, Ansage {0}
+, Gebot {0}
+|970
+{0} Stiche, Ansage {1}
+{0} Stiche, Gebot {1}
+{0} Stiche
+{0} Punkte, {1} Stiche{2}, gepasst
+{0} Punkte, {1} Stiche{2}
+Tisch
+Trumpf Pik. Runde {0} von {1}. Letzter Stich: {2}.
+Trumpf Pik. Runde {0} von {1}.
+Trumpf {0}. Gebot {1}, {2}. Runde {3} von {4}. Letzter Stich: {5}.
+Trumpf {0}. Gebot {1}, {2}. Runde {3} von {4}.
+|980
+Runde {0} von {1}. Letzter Stich: {2}.
+Runde {0} von {1}.
+Frage {0}, {1}. {2}
+Quiz
+Hör die Frage und wähle die richtige Antwort.
+Alle beantworten nacheinander dieselbe Frage. Die Antworten bleiben geheim, bis alle fertig sind.
+Eine richtige Antwort bringt 10 Punkte. Für jede weitere richtige in Folge kommen 2 Punkte dazu, höchstens 10.
+Wenn die Fragen aufgebraucht sind, gewinnt die höchste Punktzahl.
+Abzug bei falscher Antwort
+Eine falsche Antwort kostet 5 Punkte, unter null geht es nicht. Wenn du es nicht weißt, kannst du passen; das kostet nichts, beendet aber deine Serie.
+|990
+Falsche Antwort
+Kostet nichts
+minus
+Kostet 5 Punkte
+Anzahl der Fragen
+Thema
+Gemischt
+Erdkunde
+Geschichte
+Wissenschaft
+|1000
+Kunst
+Sport
+Allgemeinwissen
+Barrierefreiheit
+hat geantwortet
+Du hast gepasst
+{0}, du hast {1} gesagt
+Richtig ist {0}, {1}.
+hat es gewusst und {0} Punkte bekommen
+hat gepasst
+|1010
+hat es nicht gewusst und {0} Punkte verloren
+Du hast gepasst
+{0}, Frage {1} von {2}
+{0} Punkte, {1} richtig, hat geantwortet
+{0} Punkte, {1} richtig
+Antworten
+deine Antwort
+Reifenpanne
+Tank leer
+Unfall
+|1020
+Tempolimit
+Rote Ampel
+Ersatzreifen
+Benzin
+Reparatur
+Ende des Tempolimits
+Grüne Ampel
+Pannensicherer Reifen
+Zusatztank
+Fahrass
+|1030
+Vorfahrt
+gegen das Team von {0:d}
+Die abgelegten Karten wurden gemischt und zurück in den Stapel gelegt.
+Du hast {0} gezogen.
+{0} Schutzkarten
+alle vier Schutzkarten
+sofortiger Schutz
+Strecke geschafft
+Ankunft mit leerem Stapel
+Gegner kam nicht vom Fleck
+|1040
+Runde {0}. Das Rennen beginnt, die Strecke hat {1} Meilen. Jeder hat sechs Karten.
+Das Rennen beginnt, die Strecke hat {0} Meilen. Jeder hat sechs Karten.
+Die Karten sind aufgebraucht, niemand ist im Ziel.
+{0} {1} Punkte: {2}. Insgesamt {3}.
+{0} {1} Punkte: nicht vom Fleck gekommen. Insgesamt {2}.
+Tausend Meilen
+Fahr los, überwinde Hindernisse und sei zuerst im Ziel.
+Du hast sechs Karten. Wenn du dran bist, ziehst du eine Karte und spielst eine oder legst eine ab.
+Zum Losfahren brauchst du zuerst eine grüne Ampel. Dann kommst du mit Meilenkarten voran. Das Ziel musst du genau erreichen, mehr darfst du nicht spielen. Die 200-Meilen-Karte darfst du höchstens zweimal verwenden.
+Du kannst Gegnern Hindernisse legen: Reifenpanne, leerer Tank, Unfall und rote Ampel halten sie an; das Tempolimit sperrt Karten über 50 Meilen.
+|1050
+Gegen jedes Hindernis gibt es ein Mittel: Ersatzreifen, Benzin, Reparatur, grüne Ampel, Ende des Tempolimits. Nach Reifenpanne, leerem Tank und Unfall brauchst du wieder eine grüne Ampel.
+Schutzkarten schützen dauerhaft vor ihrem Hindernis. Vorfahrt schützt vor roter Ampel und Tempolimit und macht grüne Ampeln überflüssig. Eine Schutzkarte entfernt auch ein bestehendes Hindernis, und du fährst sofort weiter. Hast du beim Legen des Hindernisses die passende Schutzkarte auf der Hand, wird sie von selbst gespielt und du bist dran.
+Originalwertung. In jeder Runde zählt jede Meile 1 Punkt, jede Schutzkarte 100, alle vier zusammen 300 zusätzlich, eine sofort gespielte Schutzkarte 300 Punkte. Wer die Strecke schafft, bekommt 400. Ohne 200-Meilen-Karte 300 extra, mit leerem Stapel 300 extra, für jeden Gegner ohne Meilen 500 extra. Ein leerer Stapel wird nicht neu gemischt.
+Nach der Originalregel fahren zwei und drei Personen 700 Meilen. Im Punktespiel kann, wer zuerst 700 Meilen erreicht, auf 1000 verlängern; wer die verlängerte Strecke schafft, bekommt 200 Punkte mehr.
+Zu viert teilen sich Gegenübersitzende Strecke, Hindernisse und Schutzkarten.
+Ein Rennen
+Strecke
+Zu viert
+Jeder für sich
+ist im Ziel
+|1060
+hat die Strecke auf 1000 Meilen verlängert
+Das Rennen dauert zu lange, die weiteste Strecke gewinnt.
+hat die Karte {0} abgelegt
+ist {0} Meilen gefahren, insgesamt {1}
+Du bist {0} Meilen gefahren, insgesamt {1}
+hat die Schutzkarte {0} gespielt
+hat die Karte {0} gespielt
+-
+hat das Hindernis mit {0} abgewehrt
+Du kannst jetzt höchstens 50 Meilen fahren.
+|1070
+Du stehst, dagegen hilft: {0}.
+{0} Punkte,
+{0}, Tempolimit, Schutzkarten: {1}
+{0}, Tempolimit
+{0}, Schutzkarten: {1}
+unterwegs, Tempolimit, Schutzkarten: {0}
+unterwegs, Tempolimit
+unterwegs, Schutzkarten: {0}
+unterwegs
+wartet auf Grün, Tempolimit, Schutzkarten: {0}
+|1080
+wartet auf Grün, Tempolimit
+wartet auf Grün, Schutzkarten: {0}
+wartet auf Grün
+Du hast 700 Meilen erreicht. Willst du verlängern?
+Du bist bei Meile {0}, {1}
+{0} Meilen, steht
+{0} Meilen, {1}
+{0} legen, bei Meile {1}
+Karte ablegen, nicht spielen
+Strecke beenden
+|1090
+Karte ablegen
+Welche Karte legst du ab?
+{0} Karten im Stapel. Runde {1}, Ziel {2} Punkte.
+{0} Karten im Stapel.
+Bluff
+Spiel verdeckt, lüge, wenn du willst, und lass dich nicht erwischen.
+Alle Karten werden ausgeteilt. Der erste Spieler legt Asse, der nächste Zweien, dann Dreien; nach den Königen geht es wieder mit Assen los.
+Wenn du dran bist, legst du eine bis vier Karten verdeckt ab und behauptest damit, dass alle den verlangten Wert haben. Hast du keine, legst du andere und bluffst.
+Glaubst du dem Spieler vor dir nicht, sagst du „Bluff“ und die Karten werden aufgedeckt. War es ein Bluff, nimmt er alle Karten vom Tisch, sonst nimmst du sie.
+Wer zuerst keine Karten mehr hat, gewinnt; aber auch die letzten Karten können angezweifelt werden.
+|1100
+Wer eröffnet, wählt den Wert
+Bei leerem Tisch wählt, wer dran ist, einen Wert und legt Karten. Die Nächsten legen Karten desselben Werts dazu, sagen Bluff oder passen. Passen alle, scheiden die Karten auf dem Tisch aus, und wer zuletzt gelegt hat, wählt einen neuen Wert. Wer einen Bluff richtig erkennt, eröffnet neu, sonst der angezweifelte Spieler.
+Art
+Der Wert steigt der Reihe nach
+Die Karten sind ausgeteilt. {0} eröffnet.
+Die Karten sind ausgeteilt. Es beginnt mit Assen.
+Wähle zuerst den Wert.
+Entscheide zuerst über die zuletzt gelegten Karten.
+Wähle zuerst die Karten, die du legen willst.
+Du kannst höchstens vier Karten legen.
+|1110
+hat mit {0} eröffnet
+hat gepasst
+Alle haben gepasst, {0} Karten vom Tisch sind aus dem Spiel.
+hat Bluff gesagt
+Aufgedeckte Karten: {0}.
+hat die {0} Karten vom Tisch genommen
+hat {0} mal {1} angesagt
+hat die letzte Karte gelegt
+Bluff sagen, {0}
+Ich glaube es
+|1120
+Auswahl als {0} legen
+{0} Karten als {1} legen
+Passen
+Mit welchem Wert eröffnest du?
+{0} wählt einen Wert
+Gespielter Wert {0}, {1} Karten auf dem Tisch
+Gespielter Wert {0}, der Tisch ist leer
+Nächster Wert {0}, {1} Karten auf dem Tisch
+Nächster Wert {0}, der Tisch ist leer
+. Du hast {0} mal {1} angesagt
+|1130
+. hat {0} mal {1} angesagt
+. {0}, du hast {1} mal {2} angesagt
+. {0} hat {1} mal {2} angesagt
+Gespielter Wert {0}
+Nächster Wert {0}
+{0} verdeckte Karten
+Dame
+Türkische Dame: zieh geradeaus, Schlagen ist Pflicht.
+Türkische Dame wird auf allen 64 Feldern mit je sechzehn Steinen gespielt. Die Spalten heißen a bis h, die Reihen 1 bis 8.
+Steine ziehen ein Feld vorwärts oder seitwärts, nie rückwärts oder schräg. Ist das Feld hinter einem gegnerischen Nachbarstein leer, springst du darüber und schlägst ihn.
+|1140
+Schlagen ist Pflicht, und zwar auf dem Weg mit den meisten Steinen. Mehrfaches Schlagen gehört zu einem Zug.
+Ein Stein auf der letzten Reihe wird zur Dame; sie zieht gerade beliebig weit und schlägt aus der Entfernung.
+Es gewinnt, wer alle Steine des Gegners schlägt oder ihm keinen Zug lässt. Wird vierzig Züge lang weder geschlagen noch ein Stein gezogen, endet das Spiel unentschieden. Bleibt beiden nur eine Dame, ist es ebenfalls unentschieden.
+Englische Dame
+Je zwölf Steine ziehen schräg auf den dunklen Feldern. Ein Stein zieht und schlägt nur vorwärts. Schlagen ist Pflicht, aber nicht der längste Weg. Die Dame zieht ein Feld in jede schräge Richtung.
+Russische Dame
+Schräg, mit je zwölf Steinen. Steine ziehen vorwärts, schlagen aber auch rückwärts. Die Dame zieht schräg beliebig weit und schlägt aus der Entfernung. Erreicht ein Stein beim Schlagen die letzte Reihe, wird er sofort zur Dame und schlägt als Dame weiter.
+Türkische Dame
+Englische Dame, schräg
+Russische Dame, schräg
+|1150
+hat das Spiel aufgegeben
+hat mit {0} {1} Steine geschlagen
+hat eine Dame bekommen
+Du musst {0} Steine schlagen. Letzter Zug {1} {2}
+Du musst {0} Steine schlagen. Das Spiel beginnt
+Du musst schlagen. Letzter Zug {0} {1}
+Du musst schlagen. Das Spiel beginnt
+Letzter Zug {0} {1}
+Das Spiel beginnt
+Du musst {0} Steine schlagen
+|1160
+Du musst schlagen
+{0} Steine, {1} Damen
+{0} Steine
+Brett
+{0}, schlägt {1} Steine
+Steine
+{0}, deine Dame
+{0}, dein Stein
+{0}, gegnerische Dame
+{0}, gegnerischer Stein
+|1170
+{0}, leer
+Runde {0}. Jeder hat drei Karten, die Summe ist null.
+hat keine Chips mehr und ist ausgeschieden
+Du hast {0} Chips verloren, dir bleiben {1} Chips.
+Neunundneunzig
+Erhöhe die Summe, aber geh nicht über 99.
+Jeder hat 9 Chips und 3 Karten. Der Stapel beginnt bei null. Wenn du dran bist, legst du eine Karte, ihr Wert kommt zur Summe, und du ziehst eine neue.
+Karten von 3 bis 8 zählen ihren Wert. 9 ändert die Summe nicht. Bube, Dame und König zählen 10. Die 10 zählt nach Wahl plus 10 oder minus 10. Das Ass zählt 1 oder 11.
+Eine 2 halbiert die Summe, wenn sie gerade und größer als 49 ist, sonst verdoppelt sie sie.
+Der Bube lässt den Nächsten aussetzen; zu zweit bist du noch einmal dran. Die 4 wechselt die Richtung, zu zweit ohne Wirkung.
+|1180
+Triffst du genau 33 oder 66, verlieren alle anderen 1 Chip. Überschreitest du 33 oder 66, verlierst du 1 Chip.
+Wer genau 99 erreicht, gewinnt die Runde, die anderen verlieren 2 Chips. Wer 99 überschreitet, beendet die Runde und verliert 2 Chips.
+Wer einen Chip abgeben muss und keinen hat, scheidet aus. Wer übrig bleibt, gewinnt.
+Klassisch
+Das Ass zählt 1 oder 11, die 4 zählt null und wechselt die Richtung, die 9 zählt null, die 10 zieht 10 ab, der König setzt die Summe auf 99, Bube und Dame zählen 10, alle anderen ihren Wert. Die Regel für 33 und 66 entfällt; 99 ist erlaubt. Wer 99 überschreitet, verliert 1 Chip, und es wird neu ausgeteilt.
+Mit den Schwellen 33, 66 und 99
+Chip
+Chips
+hat {0} gespielt, die Summe ist {1}
+Du hast {0} <geworfen|gespielt>, Summe {1}
+|1190
+hat genau {0} erreicht, die anderen haben 1 Chip verloren
+Du hast genau {0} erreicht, die anderen haben 1 Chip verloren
+hat die Grenze {0} überschritten
+hat genau 99 erreicht und die Runde gewonnen
+hat 99 überschritten und die Runde beendet
+{0} Chips
+Summe {0}
+Stapel, Summe {0}
+Der Stapel ist leer
+Summe 0
+|1200
+Plus {0}, Summe {1}

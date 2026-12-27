@@ -1,0 +1,638 @@
+Personne n'a encore écrit.
+Discussion supprimée
+{0} nouveaux, {1}
+Supprimer la discussion
+Tu n'as pas de message. Tu peux écrire à un joueur depuis son profil ou avec les actions du rotor sur son nom.
+Discussion, du plus récent au plus ancien
+Vous ne vous êtes pas encore écrit.
+Tous, par points
+{0} victoires
+|630
+{0} points, niveau {1}
+Personne n'a encore gagné à ce jeu.
+Personne n'a encore de points.
+Pour l'instant, seulement les comptes de ce téléphone.
+Retour au match
+Jouer le match
+Tournoi de {0}, {1}. Ton adversaire : {2}.
+Pour jouer le match, quitte d'abord ta table ouverte ou enregistre-la.
+Tours
+Victoire contre {0}
+|640
+Prochain adversaire : {0}
+En attente
+Tu as remporté le tournoi de {0}. Tu as {1} coupes au total.
+Tu as remporté le tournoi de {0}.
+Au tournoi de {0}, tu as été éliminé au tour {1}.
+Trois tours, trois adversaires de plus en plus forts. Une défaite élimine ; battre les trois remporte le tournoi et 100 points.
+Nouveau tournoi, choisis ton jeu
+Jeux
+Profil
+L'accès au micro n'est pas autorisé. Tu peux l'activer pour Masabaşı dans les réglages du téléphone.
+|650
+L'enregistrement n'a pas pu démarrer
+envoi en cours
+Enregistrement trop court
+L'enregistrement n'a pas pu être lu, réessaie
+Message vocal envoyé
+Terminer l'enregistrement et envoyer
+Envoi en cours
+Enregistrer un message vocal
+Le message vocal n'a pas pu être lu
+Un seul
+|660
+Deux
+Trois
+Quatre
+Cinq
+Six
+Suite de un à six
+Trois paires
+Deux brelans
+Un carré et une paire
+Un seul {0}
+|670
+Farkle
+Lance six dés, garde tes points ou prends des risques.
+Tu lances six dés. Ceux qui rapportent sont listés ; ce que tu touches est mis de côté. Après en avoir mis au moins un de côté, tu peux relancer les autres ou prendre les points accumulés.
+Si aucun des dés lancés ne rapporte, c'est un farkle : tu perds tout ce que tu as accumulé pendant ce tour.
+Un 1 seul vaut cent points, un 5 seul cinquante. Trois 1 valent mille ; trois autres dés identiques valent cent fois leur chiffre. Le quatrième, le cinquième et le sixième dé identiques doublent chaque fois les points. Une suite de un à six ou trois paires valent 1500 points.
+Si tu mets les six dés de côté, tu peux relancer les six.
+Si une barre d'entrée est fixée dans Options, tu dois accumuler ce montant pour prendre tes premiers points. Si un minimum par tour est fixé, tu ne peux pas t'arrêter avant.
+Quand quelqu'un atteint l'objectif, les autres ont encore un tour ; le plus haut score gagne.
+Barème fixe
+C'est le barème du Farkle en boîte. Trois 1 valent 300 points ; trois autres dés identiques valent cent fois leur chiffre. Quel que soit le chiffre, quatre identiques valent 1000, cinq 2000 et six 3000 points. Deux brelans valent 2500, un carré et une paire 1500 points.
+|680
+Pénalité de trois farkles
+Trois farkles de suite font perdre 1000 points ; le score ne descend pas sous zéro.
+Barème
+Chaque dé de plus double
+Barème fixe
+Trois farkles de suite
+Sans pénalité
+Coûtent 1000 points
+objectif
+Objectif
+|690
+Barre d'entrée
+Aucune
+Minimum par tour
+{0} commence.
+a lancé {0} dés
+Dés {0}
+Dés {0}.
+a fait un farkle, {0} points sont perdus
+a fait un farkle
+Farkle, tes {0} points sont perdus
+|700
+Farkle, ton tour est passé
+a fait trois farkles de suite et a perdu {0} points
+Trois farkles de suite, tu as perdu {0} points
+a mis {0} de côté, cumul {1}
+Cumul {0}. Tu as de nouveau les six dés
+Cumul {0}
+a pris {0} points, total {1}
+Tu as pris {0} points, total {1}
+L'objectif est atteint, dernier tour pour les autres.
+enchère
+|710
+Lancer {0} dés
+Prendre {0} points
+{0}, {1} points
+, il faut {0} pour les prendre
+Dés {0}. Cumul {1}
+Cumul {0} points{1}
+Tu as {0} points, objectif {1}
+{0} points
+Dés
+Porte-avions
+|720
+Croiseur
+Destroyer
+Sous-marin
+Vedette
+Cuirassé
+Bataille navale
+Cache ta flotte, trouve les navires adverses et coule-les.
+Tu places cinq navires sur une mer de dix lignes et dix colonnes : porte-avions 5, cuirassé 4, destroyer 3, sous-marin 3 et vedette 2 cases. Tu peux les placer toi-même ou au hasard.
+Vous tirez à tour de rôle sur la mer de l'autre. Les lignes sont des lettres, les colonnes des chiffres : par exemple C 7.
+Touché, raté et coulé te sont annoncés. Qui touche tire encore une fois ; la règle de tir se change dans Options.
+|730
+Le premier qui coule tous les navires adverses gagne.
+Un tir par tour
+C'est la règle du jeu en boîte : touché ou non, le tour passe.
+Salve
+À chaque tour, tu as autant de tirs que de navires encore à flot. Moins tu as de navires, moins tu tires.
+Flotte sur papier
+La flotte de dix navires qui se joue sur papier quadrillé : un de quatre, deux de trois, trois de deux et quatre d'une case. Les navires ne peuvent pas se toucher, même par les coins.
+Tir
+Qui touche rejoue
+Salve, un tir par navire
+|740
+Flotte
+Cinq navires
+Flotte sur papier, dix navires
+Les flottes ont été placées au hasard.
+La flotte a été placée au hasard.
+Le navire ira vers le bas.
+Le navire ira vers la droite.
+{0} : placé de {1} à {2}.
+a placé sa flotte
+La bataille commence, premier tir : {0}.
+|750
+a tiré en {0}, raté
+{0}, raté
+a coulé un navire en {0} : {1}
+a touché en {0}
+touché
+{0}, touché. Coulé : {1}
+{0}, touché
+{0}, {1}, coulé
+{0}, {1}, touché
+{0}, mer
+|760
+Ma flotte est prête
+Placer au hasard
+Placer autrement
+Direction : vers le bas
+Direction : vers la droite
+Je la place moi-même
+{0}, {1} cases, choisis l'endroit
+Ta flotte est prête
+L'adversaire place sa flotte
+{0} navires placés
+|770
+place ses navires
+Ta mer
+Coulé, {0}
+Touché, {0}
+Raté, {0}
+Il reste {0} navires à l'adversaire, tu as {1} tirs
+Il reste {0} navires à l'adversaire
+Tu as {0} tirs
+{0} navires, {1} tirs
+Mer de l'adversaire
+|780
+Navires restants de l'adversaire : {0}.
+Chaton explosif
+Sans carte Désamorçage, tu es éliminé
+Désamorçage
+Te sauve du chaton explosif
+Non
+Annule la dernière carte jouée
+Attaque
+Termine ton tour sans piocher, le suivant joue deux tours
+Attaque ciblée
+|790
+Tu envoies l'attaque à qui tu veux
+Passe
+Termine un de tes tours sans piocher
+Demi-tour
+Termine un de tes tours sans piocher et change le sens
+Faveur
+Le joueur de ton choix te donne une de ses cartes
+Mélange
+Mélange la pioche
+Divination
+|800
+Tu vois les trois cartes du dessus de la pioche
+Pioche par le bas
+Tu termines ton tour en piochant la carte du dessous
+Perle
+Sans effet seule, se joue avec d'autres identiques
+Tigré
+Roux
+Coton
+Fumée
+demi-tour
+|810
+par le bas
+Il te reste {0} tours à jouer.
+a pioché une carte, il reste {0} cartes dans la pioche
+Tu as pioché {0}, il reste {1} cartes dans la pioche
+a pioché le chaton explosif
+a joué une carte Désamorçage
+a explosé et est éliminé
+dernier en jeu
+La carte n'a pas eu d'effet.
+a pris une carte à {0:d}
+|820
+Tu as reçu {0}
+On t'a pris {0}.
+va jouer {0} tours
+On t'a attaqué, tu vas jouer {0} tours
+La pioche a été mélangée.
+Sur le dessus de la pioche, dans l'ordre : {0}.
+donner
+{0} te demande une carte.
+{0} n'a pas {1}.
+a pris {1} à {0:d}
+|830
+a pris {0} dans la défausse
+Exploding Kittens
+Ne pioche pas le chaton explosif, ou joue une carte Désamorçage. Le dernier en jeu gagne.
+Chacun reçoit une carte Désamorçage et sept cartes. On ajoute à la pioche deux Désamorçage au plus et un chaton explosif de moins que de joueurs, puis on mélange.
+À ton tour, tu joues autant de cartes que tu veux, puis tu termines en piochant une carte.
+Qui pioche un chaton explosif se sauve avec une carte Désamorçage et remet le chaton en secret où il veut dans la pioche. Sans cette carte, il est éliminé.
+Attaque : termine ton tour sans piocher et le suivant joue deux tours ; si tu réponds à une attaque par une attaque, tes tours restants passent aussi au suivant. Passe : termine un de tes tours sans piocher.
+Faveur : le joueur de ton choix te donne la carte qu'il veut. Mélange : mélange la pioche. Divination : tu vois les trois cartes du dessus.
+Non : annule la carte jouée par quelqu'un d'autre. Un Non peut être annulé par un autre Non. Il ne sert à rien contre le chaton explosif.
+Avec deux cartes identiques, tu voles une carte au hasard à un adversaire. Avec trois, tu nommes une carte et tu la reçois s'il l'a. Avec cinq cartes différentes, tu prends la carte de ton choix dans la défausse.
+|840
+Le dernier en jeu gagne.
+Pioche étendue
+Trois cartes s'ajoutent. Attaque ciblée : tu choisis qui joue deux tours. Demi-tour : termine un tour sans piocher et change le sens. Pioche par le bas : tu termines ton tour en piochant la carte du dessous.
+Partie courte
+Un tiers de la pioche est retiré au hasard, personne ne sait quelles cartes manquent. Conseillé à deux et trois personnes.
+Pioche
+Pioche d'origine
+complet
+Pioche complète
+La pioche contient {0} cartes, dont {1} chatons explosifs.
+|850
+a remis le chaton explosif dans la pioche
+a donné une carte à {0:d}
+Tu as donné {0}
+Tu as reçu {0}.
+a dit Non
+a annulé un Non avec un Non
+à {0:d}
+a joué {0}
+a défaussé cinq cartes différentes et demande dans la défausse {0}
+a joué {0}deux {1}
+|860
+a demandé {2} à {1:d} avec trois {0}
+Piocher une carte
+Défausser cinq cartes différentes
+Laquelle prends-tu dans la défausse ?
+Dire Non
+Laisser passer
+Tout en bas
+À un endroit au hasard
+Tout en haut
+En position {0} depuis le haut
+|870
+{0}, annulé par un Non
+deux {0}
+trois {0}
+cinq {0}
+{0} deux {1}
+{0} trois {1}
+{0} cinq {1}
+joué par toi
+joué
+, contre toi
+|880
+, contre {0}
+Où remets-tu le chaton explosif dans la pioche ?
+Le chaton explosif est remis dans la pioche
+Choisis une carte pour {0:a}
+En attente de la carte demandée
+{0} cartes dans la pioche, {1} chatons explosifs, encore {2} tours
+{0} cartes dans la pioche, {1} chatons explosifs
+Tu vas jouer {0} tours
+{0} cartes
+Dernière carte jouée
+|890
+Aucune carte jouée pour l'instant
+Tu es éliminé
+Ta main est vide
+{0} fois
+{0}, {1} fois
+Jouer
+Jouer contre {0}
+En défausser deux et prendre une carte au hasard à {0}
+En défausser trois et demander une carte à {0}
+Quelle carte ?
+|900
+Sens avant.
+Sens arrière.
+Manche {0} distribuée. Atout pique. Première annonce : {1}.
+Manche {0} distribuée. Les enchères commencent avec {1}.
+Points : {0}.
+avait dit {0}, a fait {1} et a réussi
+avait dit {0}, a fait {1} et a chuté
+Tu avais dit {0}, tu as fait {1} et tu as réussi
+Tu avais dit {0}, tu as fait {1} et tu as chuté
+La manche est finie. {0}
+|910
+La manche est finie. {0} avait dit {1} et a fait {2} ; contrat rempli. {3}
+La manche est finie. {0} avait dit {1} et a fait {2} ; contrat chuté. {3}
+La manche est finie. Tu avais dit {0} et tu as fait {1} ; contrat rempli. {2}
+La manche est finie. Tu avais dit {0} et tu as fait {1} ; contrat chuté. {2}
+Batak
+Remporte l'enchère, choisis l'atout et fais autant de plis qu'annoncé.
+Quatre joueurs reçoivent treize cartes chacun. À tour de rôle, vous dites combien de plis vous pouvez faire. Qui ne peut pas monter passe. Si personne n'annonce, l'enchère revient au donneur avec un de moins que le minimum.
+Le gagnant de l'enchère choisit l'atout et joue la première carte.
+Tu dois fournir la couleur demandée et monter si tu peux. Sans cette couleur, tu joues atout. S'il y a déjà de l'atout, tu essaies de monter dessus. Sans atout non plus, tu joues ce que tu veux.
+Tant que l'atout n'a pas été joué, tu ne peux pas entamer à l'atout si tu as une autre couleur.
+|920
+Si le gagnant de l'enchère tient parole, il marque autant de points que de plis ; sinon il perd le montant annoncé. Les autres marquent autant de points que de plis. Si la règle annexe est activée, qui ne fait aucun pli perd aussi le montant de l'enchère.
+En équipe
+À quatre. Les joueurs assis face à face sont partenaires, leurs plis s'additionnent.
+Atout pique
+Pas d'enchères, l'atout est toujours pique. Chacun dit combien de plis il fera. Qui réussit gagne dix fois son annonce et 1 point par pli de plus. Qui échoue perd dix fois son annonce.
+Avec écart
+À trois. Chacun reçoit seize cartes, quatre restent au chien. Le gagnant de l'enchère prend le chien, écarte quatre cartes, puis choisit l'atout.
+tour
+Type de jeu
+Aux enchères, chacun pour soi
+|930
+Aux enchères, en équipe
+Nombre de manches
+Enchère minimale
+annexe
+Sans aucun pli
+Perd des points
+Ne perd rien
+Choisis quatre cartes à écarter.
+Tu n'as pas ces cartes en main.
+a dit {0}
+|940
+offre
+La première carte est à {0}.
+a passé
+a remporté l'enchère avec {0}
+Reçu du chien : {0}.
+a écarté quatre cartes
+a choisi l'atout {0}
+a <lancé|joué> {0}
+a remporté le pli
+Combien de plis feras-tu ?
+|950
+Les annonces sont en cours, atout pique
+L'enchère est à toi, {0}
+L'enchère est à {0}, {1}
+Les enchères commencent, minimum {0}
+Choisis quatre cartes à écarter
+{0} écarte des cartes
+Choisis l'atout, enchère {0}
+{0} choisit l'atout, enchère {1}
+Sur la table {0}
+Joue la première carte
+|960
+La table est vide
+Écarter la sélection
+Écarter {0} cartes
+Je passe
+Dire {0}
+Atout {0}
+Plus
+Combien de plis ?
+, annonce {0}
+, enchère {0}
+|970
+{0} plis, annonce {1}
+{0} plis, enchère {1}
+{0} plis
+{0} points, {1} plis{2}, passe
+{0} points, {1} plis{2}
+Table
+Atout pique. Manche {0} sur {1}. Dernier pli : {2}.
+Atout pique. Manche {0} sur {1}.
+Atout {0}. Enchère {1}, {2}. Manche {3} sur {4}. Dernier pli : {5}.
+Atout {0}. Enchère {1}, {2}. Manche {3} sur {4}.
+|980
+Manche {0} sur {1}. Dernier pli : {2}.
+Manche {0} sur {1}.
+Question {0}, {1}. {2}
+Quiz
+Écoute la question et choisis la bonne réponse.
+Chacun répond à son tour à la même question. Les réponses restent cachées jusqu'à ce que tout le monde ait fini.
+Une bonne réponse vaut 10 points. Chaque bonne réponse de suite ajoute 2 points, jusqu'à 10 au plus.
+Quand les questions sont finies, le plus haut score gagne.
+Malus en cas d'erreur
+Une mauvaise réponse coûte 5 points, sans descendre sous zéro. Si tu ne sais pas, tu peux passer ; ça ne coûte rien mais coupe ta série.
+|990
+Mauvaise réponse
+Ne coûte rien
+moins
+Coûte 5 points
+Nombre de questions
+Thème
+Mélangé
+Géographie
+Histoire
+Sciences
+|1000
+Art
+Sport
+Culture générale
+Accessibilité
+a répondu
+Tu as passé
+{0}, tu as dit {1}
+La bonne réponse est {0}, {1}.
+a trouvé et a gagné {0} points
+a passé
+|1010
+s'est trompé et a perdu {0} points
+Tu as passé
+{0}, question {1} sur {2}
+{0} points, {1} bonnes réponses, a répondu
+{0} points, {1} bonnes réponses
+Réponses
+ta réponse
+Crevaison
+Panne d'essence
+Accident
+|1020
+Limitation de vitesse
+Feu rouge
+Roue de secours
+Essence
+Réparation
+Fin de limitation
+Feu vert
+Pneu increvable
+Réservoir de secours
+As du volant
+|1030
+Véhicule prioritaire
+à l'équipe de {0:d}
+La défausse a été mélangée et remise dans la pioche.
+Tu as pioché {0}.
+{0} protections
+les quatre protections
+protection immédiate
+parcours terminé
+arrivée avec la pioche vide
+adversaire resté sur place
+|1040
+Manche {0}. La course commence, le parcours fait {1} miles. Six cartes chacun.
+La course commence, le parcours fait {0} miles. Six cartes chacun.
+Il n'y a plus de cartes, personne n'est arrivé.
+{0} {1} points : {2}. Total {3}.
+{0} {1} points : resté sur place. Total {2}.
+Mille Miles
+Prends la route, franchis les obstacles et arrive en premier.
+Tu as six cartes. À ton tour, tu pioches une carte, puis tu en joues ou en défausses une.
+Pour partir, il te faut d'abord un feu vert. Ensuite tu avances avec des cartes de miles. Tu dois arriver avec le nombre exact, on ne peut pas dépasser. La carte 200 miles s'utilise deux fois au plus.
+Tu peux gêner tes adversaires : crevaison, panne d'essence, accident et feu rouge les arrêtent ; la limitation de vitesse interdit les cartes de plus de 50 miles.
+|1050
+Chaque obstacle a sa parade : roue de secours, essence, réparation, feu vert, fin de limitation. Après une crevaison, une panne ou un accident, il faut de nouveau un feu vert.
+Les cartes de protection protègent pour toujours de leur obstacle. Le véhicule prioritaire protège du feu rouge et de la limitation de vitesse et dispense de feu vert. Jouée pendant l'obstacle, la protection l'enlève aussi et tu repars aussitôt. Si on te pose un obstacle et que tu as la protection en main, elle se joue toute seule et le tour te revient.
+Score d'origine. À chaque manche, chaque mile vaut 1 point, chaque protection 100, les quatre ensemble 300 de plus, une protection immédiate 300. Finir le parcours rapporte 400. Finir sans carte 200 miles ajoute 300, finir avec la pioche vide 300, et chaque adversaire resté sur place 500. La pioche vide n'est pas remélangée.
+Dans la règle d'origine, on fait 700 miles à deux et trois. Dans la partie aux points, le premier à 700 peut allonger le parcours à 1000 ; finir le parcours allongé rapporte 200 points de plus.
+À quatre, les joueurs assis face à face partagent parcours, obstacles et protections.
+Une seule course
+Parcours
+À quatre
+Chacun pour soi
+est arrivé
+|1060
+a allongé le parcours à 1000 miles
+La course a trop duré, la plus longue distance gagne.
+a défaussé la carte {0}
+a parcouru {0} miles, total {1}
+Tu as parcouru {0} miles, total {1}
+a joué la protection {0}
+a joué la carte {0}
+-
+a annulé l'obstacle avec {0}
+Tu ne peux plus dépasser 50 miles par carte.
+|1070
+Tu es à l'arrêt, la parade : {0}.
+{0} points,
+{0}, vitesse limitée, protections : {1}
+{0}, vitesse limitée
+{0}, protections : {1}
+en route, vitesse limitée, protections : {0}
+en route, vitesse limitée
+en route, protections : {0}
+en route
+attend le feu vert, vitesse limitée, protections : {0}
+|1080
+attend le feu vert, vitesse limitée
+attend le feu vert, protections : {0}
+attend le feu vert
+Tu es à 700 miles, veux-tu allonger le parcours ?
+Tu es au mile {0}, {1}
+{0} miles, à l'arrêt
+{0} miles, {1}
+Poser {0}, au mile {1}
+Défausser la carte sans la jouer
+Finir le parcours
+|1090
+Défausser une carte
+Quelle carte défausses-tu ?
+Il y a {0} cartes dans la pioche. Manche {1}, objectif {2} points.
+Il y a {0} cartes dans la pioche.
+Bluff
+Joue face cachée, mens si tu veux, ne te fais pas prendre.
+Toutes les cartes sont distribuées. Le premier joueur pose des as, le suivant des deux, puis des trois ; après les rois, on revient aux as.
+À ton tour, tu poses de une à quatre cartes face cachée en affirmant qu'elles ont toutes la valeur attendue. Si tu n'en as pas, tu poses autre chose et tu bluffes.
+Si tu ne crois pas le joueur précédent, tu dis « Bluff » et les cartes sont révélées. Si c'était un bluff, il prend toutes les cartes de la table ; sinon c'est toi.
+Le premier qui n'a plus de cartes gagne, mais on peut aussi dire Bluff sur ses dernières cartes.
+|1100
+Qui ouvre choisit la valeur
+Quand la table est vide, le joueur dont c'est le tour choisit une valeur et pose des cartes. Les suivants ajoutent des cartes de cette valeur, disent Bluff ou passent. Si tout le monde passe, les cartes de la table sortent du jeu et le dernier à avoir posé choisit une nouvelle valeur. Qui découvre un bluff ouvre à nouveau ; sinon c'est le joueur accusé.
+Type
+La valeur avance dans l'ordre
+Les cartes sont distribuées. {0} ouvre.
+Les cartes sont distribuées. On commence par les as.
+Choisis d'abord la valeur.
+Décide d'abord pour les dernières cartes posées.
+Choisis d'abord les cartes à poser.
+Tu peux poser quatre cartes au plus.
+|1110
+a ouvert avec {0}
+a passé
+Tout le monde a passé, les {0} cartes de la table sortent du jeu.
+a dit Bluff
+Cartes révélées : {0}.
+a pris les {0} cartes de la table
+a annoncé {0} fois {1}
+a posé sa dernière carte
+Dire Bluff, {0}
+J'y crois
+|1120
+Poser la sélection comme {0}
+Poser {0} cartes comme {1}
+Passer
+Avec quelle valeur ouvres-tu ?
+{0} choisit une valeur
+Valeur en jeu {0}, {1} cartes sur la table
+Valeur en jeu {0}, la table est vide
+Prochaine valeur {0}, {1} cartes sur la table
+Prochaine valeur {0}, la table est vide
+. Tu as annoncé {0} fois {1}
+|1130
+. a annoncé {0} fois {1}
+. {0}, tu as annoncé {1} fois {2}
+. {0} a annoncé {1} fois {2}
+Valeur en jeu {0}
+Prochaine valeur {0}
+{0} cartes face cachée
+Dames
+Dames turques : avance tout droit, la prise est obligatoire.
+Les dames turques se jouent sur les 64 cases, avec seize pions chacun. Les colonnes vont de a à h, les lignes de 1 à 8.
+Les pions avancent d'une case en avant ou sur le côté ; jamais en arrière ni en diagonale. Si la case derrière un pion adverse voisin est vide, tu sautes par-dessus et tu le prends.
+|1140
+La prise est obligatoire et il faut choisir le chemin qui prend le plus de pions. Les prises à la suite se font en un seul coup.
+Un pion qui atteint la dernière ligne devient dame ; elle va tout droit aussi loin qu'elle veut et prend à distance.
+Gagne qui prend tous les pions adverses ou ne laisse aucun coup à l'adversaire. Quarante coups sans prise ni avancée de pion : égalité. Égalité aussi s'il ne reste qu'une dame à chacun.
+Dames anglaises
+Douze pions chacun, en diagonale sur les cases foncées. Le pion n'avance et ne prend que vers l'avant. La prise est obligatoire, mais pas la plus grande. La dame va d'une case dans toutes les diagonales.
+Dames russes
+En diagonale, douze pions chacun. Le pion avance vers l'avant mais prend aussi vers l'arrière. La dame va aussi loin qu'elle veut en diagonale et prend à distance. Un pion qui touche la dernière ligne pendant une prise devient dame aussitôt et continue à prendre comme une dame.
+Dames turques
+Dames anglaises, en diagonale
+Dames russes, en diagonale
+|1150
+a abandonné la partie
+a pris {1} pions avec {0}
+a obtenu une dame
+Tu dois prendre {0} pions. Dernier coup {1} {2}
+Tu dois prendre {0} pions. La partie commence
+Tu dois prendre. Dernier coup {0} {1}
+Tu dois prendre. La partie commence
+Dernier coup {0} {1}
+La partie commence
+Tu dois prendre {0} pions
+|1160
+Tu dois prendre
+{0} pions, {1} dames
+{0} pions
+Plateau
+{0}, prend {1} pions
+Tuiles
+{0}, ta dame
+{0}, ton pion
+{0}, dame adverse
+{0}, pion adverse
+|1170
+{0}, vide
+Tour {0}. Trois cartes chacun, le total est zéro.
+n'a plus de jetons et est éliminé
+Tu as perdu {0} jetons, il te reste {1} jetons.
+Quatre-vingt-dix-neuf
+Fais monter le total sans dépasser 99.
+Chacun a 9 jetons et 3 cartes. Le tas part de zéro. À ton tour, tu poses une carte, sa valeur s'ajoute au total et tu en pioches une autre.
+Les cartes de 3 à 8 valent leur chiffre. Le 9 ne change pas le total. Valet, dame et roi ajoutent 10. Le 10 ajoute ou retire 10, au choix. L'as ajoute 1 ou 11.
+Le 2 divise le total par deux s'il est pair et supérieur à 49 ; sinon il le double.
+Le valet fait sauter le tour du suivant ; à deux, tu rejoues. Le 4 change le sens, sans effet à deux.
+|1180
+Si tu amènes le total exactement à 33 ou 66, tous les autres perdent 1 jeton. Si tu dépasses 33 ou 66, c'est toi qui perds 1 jeton.
+Qui arrive exactement à 99 gagne le tour et les autres perdent 2 jetons. Qui dépasse 99 termine le tour et perd 2 jetons.
+Qui doit perdre un jeton sans en avoir est éliminé. Le dernier en jeu gagne.
+Classique
+L'as vaut 1 ou 11, le 4 vaut zéro et change le sens, le 9 vaut zéro, le 10 retire 10, le roi amène le total à 99, valet et dame ajoutent 10, les autres valent leur chiffre. Pas de règle pour 33 et 66 ; arriver à 99 est permis. Qui dépasse 99 perd 1 jeton et on redistribue.
+Avec les seuils 33, 66 et 99
+jeton
+Jetons
+a joué {0}, le total est {1}
+Tu as <lancé|joué> {0}, total {1}
+|1190
+a atteint exactement {0}, les autres ont perdu 1 jeton
+Tu as atteint exactement {0}, les autres ont perdu 1 jeton
+a dépassé la limite de {0}
+a atteint exactement 99 et a gagné le tour
+a dépassé 99 et a terminé le tour
+{0} jetons
+Total {0}
+Tas, total {0}
+Le tas est vide
+Total 0
+|1200
+Ajouter {0}, total {1}
