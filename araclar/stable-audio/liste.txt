@@ -327,3 +327,7 @@ mumsondur|tek|8|Real recording of a burning torch being put out in a bucket of w
 kitapkapa|tek|8|Real recording of a person slamming a large heavy book shut, with pauses, no music
 yorgunnefes|tek|8|Real recording of an exhausted man breathing out heavily, with pauses, no music
 tahtavur|tek|8|Real recording of an axe chopping into a wooden shield, with pauses, no music
+arkgeldi|tek|8|Real recording of a small sparrow chirping cheerfully, two bright chirps, with long pauses, close microphone, quiet garden, no music
+arkgitti|tek|8|Real recording of a pigeon taking off and flying away, wings flapping, with long pauses, close microphone, quiet, no music
+ozelmesaj|tek|8|Real recording of a bicycle bell being rung once, bright ring, with long pauses, close microphone, quiet room, no music
+davetzil|tek|9|Real recording of an old mechanical house doorbell, ding dong, ringing out, with long pauses, indoors, no music

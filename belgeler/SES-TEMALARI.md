@@ -8,6 +8,7 @@ Murat'ın isteği (26 Aralık): her olay ve her oyun, oynanışına ve havasına
 - Aynı anlam aynı mekânda aynı sestir. Sıra sesi her mekânda kısa, belirgin ve diğer seslerden ayrıdır.
 - Ortam sesi konuşmanın altında kalır, içinde müzik ve anlaşılır söz olmaz. Ayarlar'da Kapalı, Kısık, Normal.
 - Menü, mesaj, masaya giren ve çıkan sesleri bütün uygulamada aynıdır.
+- Arkadaş çevrimiçi olunca serçe, çevrimdışı olunca kanat çırpışı; özel mesajda bisiklet zili; masaya davette kapı zili.
 
 ## Mekânlar
 | Mekân | Oyunlar | Ortam | Sıra sende |

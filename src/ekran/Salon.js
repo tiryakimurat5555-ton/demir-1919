@@ -67,7 +67,7 @@ export function Yazisma({ geri, istek, ad, tik, hataSoyle, bildir }) {
   const { r } = useTema();
   const [l, setL] = useState([]);
   const yukle = () => istek('mesajOku', { ad }).then((y) => y.tamam && setL(y.veri));
-  useEffect(() => { yukle(); const b = sunucu().dinle((tur, v) => { if (tur === 'mesaj' && v.ad === ad) { cal('mesaj'); soyle(v.m); yukle(); } }); return () => { b(); dinlemeyiKes(); }; }, []);
+  useEffect(() => { yukle(); const b = sunucu().dinle((tur, v) => { if (tur === 'mesaj' && v.ad === ad) { cal('ozelmesaj'); soyle(v.m); yukle(); } }); return () => { b(); dinlemeyiKes(); }; }, []);
   const calSes = (s) => dinle(s.ses, async () => { const y = await istek('sesAl', { ad, id: s.ses }); if (!y.tamam) hataSoyle(y.hata); return y.tamam && y.veri; }, hataSoyle);
   return (
     <Sayfa ad={ad} geri={geri} ust={<>

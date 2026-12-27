@@ -144,6 +144,8 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - 18.5 (27 Aralık, Murat: "Oyunun içinde bir turdan diğerine geçerken 10 saniye süre geçmesi daha iyi olur"): tur, el, etap, maç bitince yenisi 10 saniye sonra başlar. Oyun modülü yenisini kurmadan önce `b.ara('el')` der;
   sunucu (turArasi: 10) hamle almaz, yeni turun kartını ve olayını yollamaz, ekranda biten turda olanlar ve toplam puan durur. "Beklemeden başla" düğmesi benim ekim: bütün oyuncular basınca hemen başlar. 18 oyunda var; Bilgi Yarışması'nda sorular arasında yok.
   Oyuncuların sırayla oynadığı turlar (Olay Ufku'nda, Emlak Turu'nda "5. tur") beklemez. Yeni oyuna el eklenirse b.ara çağrısı unutulmasın. testler/ara.test.js.
+- 18.6 (27 Aralık, Murat: arkadaşın çevrimiçi ve çevrimdışı olması, özel mesaj ve masaya davet için Stable Audio sesleri): arkgeldi (serçe), arkgitti (kanat), ozelmesaj (bisiklet zili), davetzil (kapı zili; kayıtlı oyun çağrısında da).
+  Çevrimdışı duyurusu yeni: src/sunucu/arkadas.js, 'arkadas' haberinde listeyi karşılaştırır, 30 saniyeden kısa kopmayı söylemez. Yalnız uygulama değişti. `mesaj` sesi masa ve genel sohbette, arkadaşlık isteğinde ve duyuruda kaldı. testler/arkadas.test.js.
 
 ## Sunucu
 - Galaktik'in Cloudflare hesabında ayrı Worker `masabasi`, ayrı Durable Object. Adresler src/sunucu/ayar.js (önce alan adı, sonra workers.dev yedeği); Murat yeni alan adı alınca başa eklenir.
@@ -156,6 +158,8 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 ## Yayın
 - Murat (26 Aralık): "Dakika yemeyen güncellemeleri bana tekrardan sormadan yayınlayabilirsin… düzelttikten sonra tekrar sormana gerek yok". İstediği düzeltme bitip sınanınca main'e sormadan gönderilir (bu depo herkese açık, dakika gitmez).
   Kapsam yalnız uygulama güncellemesi: sunucu yenilemesi (gizli Deneme deposu, yaklaşık 2 dakika) ve APK derlemesi için yine sorulur.
+- Murat (27 Aralık): "Dakika harcayan güncellemeleri biriktirip toptan göndeririz". Sunucu işi bitince hemen yenileme teklif etme; burada biriktir, o isteyince ya da birkaç iş olunca tek seferde sor.
+  SUNUCUDA BEKLEYEN: 18.5 (turlar arası 10 saniye, Bin Mil el sonu sözü). Yenilenince bu satırı boşalt.
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,
   EXPO_GO_BAGLANTISI satırı. Anahtar yoksa atlar; o zaman Expo iş akışı yayin.yml (mcp workflow_run).
 - runtimeVersion = sürüm 1.0.0. Aethelis APK'sı main kanalı 0.1.0'da; ona güncelleme gitmez.

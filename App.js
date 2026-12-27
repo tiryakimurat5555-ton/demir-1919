@@ -1,5 +1,6 @@
 // Masabaşı — görme engelli ve gören oyuncular için kart, taş, zar, tahta ve zekâ oyunları salonu.
 // Tasarım kuralları: belgeler/TASARIM-DILI.md · Yapı: CLAUDE.md
+import { arkadasIzleyici } from './src/sunucu/arkadas';
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { AppState, BackHandler, View } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
@@ -60,6 +61,7 @@ function Uygulama() {
   const istekli = useCallback(async (ad, veri) => {
     const once = masaNo.current, y = await istek(ad, veri);
     // Girip çıkanı masadakiler sunucunun olayından duyar; giren ve çıkan kendi sesini buradan. İzlerken oturan zaten olaydan duyar
+    if (y.tamam && (ad === 'arkadasEkle' || ad === 'istekCevap')) arkadas.current.degisti(); // yeni arkadaş hemen izlenir; sunucu 'arkadas' haberi yollamaz
     if (y.tamam && (ad === 'katil' || ad === 'izle') && once !== y.veri.id) cal('katildi');
     if (y.tamam && (ad === 'ayril' || ad === 'izleBirak')) cal('ayrildi');
     if (y.tamam && ['masaKur', 'katil', 'kayitAc', 'izle', 'turnuvaMac'].includes(ad) && !y.veri.cagri) setMasa(y.veri);
@@ -68,22 +70,28 @@ function Uygulama() {
     return y;
   }, []);
 
+  // Arkadaş gelince ve gidince ses ve duyuru
+  const arkadas = useRef(null);
+  if (!arkadas.current) arkadas.current = arkadasIzleyici({ istek, geldi: (ad) => { cal('arkgeldi'); bildir(`${ad} çevrimiçi oldu`); }, gitti: (ad) => { cal('arkgitti'); bildir(`${ad} çevrimdışı oldu`); } });
+  const benimAd = profil ? profil.ad : null;
+  useEffect(() => { if (benimAd && cevrimici) arkadas.current.basla(); else arkadas.current.dur(); }, [benimAd]);
+
   useEffect(() => {
     sesHazirla();
     const birak = sunucu().dinle((tur, veri) => {
       if (tur === 'masa') setMasa(veri);
       else if (tur === 'profil') setProfil(veri);
-      else if (tur === 'lobi' || tur === 'arkadas') setTik((x) => x + 1);
-      else if (tur === 'mesaj') { setTik((x) => x + 1); const u = yer.current; if (!(u.e === 'yazisma' && u.p.ad === veri.ad)) { cal('mesaj'); bildir(`${veri.ad} yazdı: ${veri.m}`); } }
+      else if (tur === 'lobi' || tur === 'arkadas') { setTik((x) => x + 1); if (tur === 'arkadas') arkadas.current.degisti(); }
+      else if (tur === 'mesaj') { setTik((x) => x + 1); const u = yer.current; if (!(u.e === 'yazisma' && u.p.ad === veri.ad)) { cal('ozelmesaj'); bildir(`${veri.ad} yazdı: ${veri.m}`); } }
       else if (tur === 'arkadasIstegi') { cal('mesaj'); setTik((x) => x + 1); bildir(`${veri} sana arkadaşlık isteği gönderdi`); }
-      else if (tur === 'arkadasGeldi') { cal('katildi'); bildir(`${veri} çevrimiçi oldu`); }
-      else if (tur === 'duyuru') { cal('mesaj'); bildir(veri); setTik((x) => x + 1); }
-      else if (tur === 'kayitCagri') { cal('mesaj'); setCagri(veri); } else if (tur === 'kayitCagriKapan') setCagri((x) => (x && x.id === veri ? null : x));
+      else if (tur === 'arkadasGeldi') arkadas.current.geldi(veri);
+      else if (tur === 'duyuru') { arkadas.current.degisti(); cal('mesaj'); bildir(veri); setTik((x) => x + 1); }
+      else if (tur === 'kayitCagri') { cal('davetzil'); setCagri(veri); } else if (tur === 'kayitCagriKapan') setCagri((x) => (x && x.id === veri ? null : x));
       else if (tur === 'masayaGit') { cal('katildi'); setCagri(null); setMasa(veri); git('masa'); }
-      else if (tur === 'davet') { cal('mesaj'); setDavet(veri); } else if (tur === 'cikarildin') cikildi(veri);
+      else if (tur === 'davet') { cal('davetzil'); setDavet(veri); } else if (tur === 'cikarildin') cikildi(veri);
       else if (tur === 'cikarildin_masa') { cal('ayrildi'); setMasa(null); ana(); bildir(veri); } else if (tur === 'baglanti') { if (veri) masaCek(); else bildir('Bağlantı koptu, yeniden bağlanılıyor'); }
       // Biz yokken masa kapandıysa masa ekranında kalınmaz
-      else if (tur === 'surdu') istek('masam').then((y) => { if (!y.tamam) return; setMasa(y.veri); if (!y.veri && yer.current.e === 'masa') { ana(); bildir('Uzun süre bağlanamadığın için masan kapandı'); } });
+      else if (tur === 'surdu') { arkadas.current.basla(); istek('masam').then((y) => { if (!y.tamam) return; setMasa(y.veri); if (!y.veri && yer.current.e === 'masa') { ana(); bildir('Uzun süre bağlanamadığın için masan kapandı'); } }); }
     });
     (async () => {
       await ayarYukle();

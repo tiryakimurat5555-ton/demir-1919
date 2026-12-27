@@ -401,3 +401,7 @@ kitapkapa kitapkapa_3-1 .35 -20
 yorgunnefes yorgunnefes_3-0 1 -22
 tahtavur tahtavur_3-0 .25 -20
 tahtavur_2 tahtavur_1-1 .5 -20
+arkgeldi arkgeldi_3-1 .6 -23
+arkgitti arkgitti_3-0 1.3 -23
+ozelmesaj ozelmesaj_1-0 1.5 -21
+davetzil davetzil_3-0 2.4 -20

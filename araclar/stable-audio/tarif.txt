@@ -313,3 +313,7 @@ mumsondur|the sound of fire sizzling out in water
 kitapkapa|the sound of a heavy book slamming shut
 yorgunnefes|the sound of a man breathing out heavily
 tahtavur|the sound of an axe hitting wood
+arkgeldi|the sound of a sparrow chirping
+arkgitti|the sound of a bird flapping its wings and flying away
+ozelmesaj|the sound of a bicycle bell ringing
+davetzil|the sound of a ding dong doorbell
