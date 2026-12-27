@@ -170,6 +170,9 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   Yeni bölge türü `krallik`. sade.js: ferman da tek rakibe sorulmadan oynanır, barışı bozacak kart hep sorar. Dil motoru: "35 altın" artık fiil sanılmaz. "Demir Taht" adı tanınmış bir dizinin tahtına benzer: mağazadan önce Murat'a hatırlat. testler/demirtaht.test.js.
   Denge (botlarla): Hazine Düşesi, Kara Yelken, Ejderha Beyi ve Siyah Gül güçlü; Işık Azizesi, Kızıl Simyacı, Ulu Mimar zayıf. Şartnamenin değerleri böyle.
 
+## Ses kuralı
+- Murat (27 Aralık): "bu kuralı mevcut tüm oyunlara uygulayıp yeniden efektler üretmelisin ve bundan sonra da". Bütün oyunlarda ses tarifi kartın, taşın, hamlenin oyunda yaptığı işe göre yazılır (belgeler/SES-TEMALARI.md "Ses tarifi yazma kuralı"). Yeni oyunda sorulmadan uygulanır.
+
 ## Sunucu
 - Galaktik'in Cloudflare hesabında ayrı Worker `masabasi`, ayrı Durable Object. Adresler src/sunucu/ayar.js (önce alan adı, sonra workers.dev yedeği); Murat yeni alan adı alınca başa eklenir.
 - Yükleme: özel Deneme deposunun `masabasi-sunucu` dalında surum.txt'ye bu deponun commit'i yazılır → iş akışı yükler, iki sınama hesabıyla canlı dener, siler. O depoda BAŞKA DALA DOKUNMA.
@@ -182,7 +185,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - Murat (26 Aralık): "Dakika yemeyen güncellemeleri bana tekrardan sormadan yayınlayabilirsin… düzelttikten sonra tekrar sormana gerek yok". İstediği düzeltme bitip sınanınca main'e sormadan gönderilir (bu depo herkese açık, dakika gitmez).
   Kapsam yalnız uygulama güncellemesi: sunucu yenilemesi (gizli Deneme deposu, yaklaşık 2 dakika) ve APK derlemesi için yine sorulur.
 - Murat (27 Aralık): "Dakika harcayan güncellemeleri biriktirip toptan göndeririz". Sunucu işi bitince hemen yenileme teklif etme; burada biriktir, o isteyince ya da birkaç iş olunca tek seferde sor.
-  SUNUCUDA BEKLEYEN: 18.5 (turlar arası 10 saniye, Bin Mil el sonu sözü), 18.7 (çıkan ile başka uygulamaya geçeni ayırma), 19.0 (masa.js: "toplam 7n" gibi sayı sonuna yapışan n), 20.0 (Demir Taht; SUNUCU YENİLENMEDEN uygulama güncellemesi main'e GÖNDERİLMEZ, yoksa oyun seçilir ama masa kurulamaz). Yenilenince bu satırı boşalt.
+  SUNUCUDA BEKLEYEN: yok (27 Aralık 17.03'te 20.0'a kadar hepsi yüklendi).
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,
   EXPO_GO_BAGLANTISI satırı. Anahtar yoksa atlar; o zaman Expo iş akışı yayin.yml (mcp workflow_run).
 - runtimeVersion = sürüm 1.0.0. Aethelis APK'sı main kanalı 0.1.0'da; ona güncelleme gitmez.
