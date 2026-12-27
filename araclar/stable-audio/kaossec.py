@@ -1,6 +1,6 @@
-# Kaos Düellosu sesleri: her tarifin denemelerinden en uygununu seçer, keser, assets/ses'e koyar, src/ses/liste.js'i yeniler.
-# python kaossec.py liste.txt <üretim klasörü> [ad,ad]  · Tarifler kaos.txt (400 kart) ve kaosolay.txt. Seçim kaossecim.json'da durur; yerlestir.py bu dosyalara dokunmaz.
-import sys, glob, os, wave, json
+# Kaos Düellosu ve Demir Taht sesleri: her tarifin denemelerinden en uygununu seçer, keser, assets/ses'e koyar, src/ses/liste.js'i yeniler.
+# python kaossec.py liste.txt <üretim klasörü> [ad,ad]  · Tarifler kaos.txt (400 kart), kaosolay.txt, demirtaht.txt ve sonviraj.txt (üretimden önce ', cinematic medieval fantasy sound effect, …' eki konur, bkz. demirtaht.txt başı). Seçim kaossecim.json'da durur; yerlestir.py bu dosyalara dokunmaz.
+import sys, glob, os, re, wave, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ortak import *
 import onnxruntime as ort
@@ -17,8 +17,13 @@ def metin(p): e = tk([p], return_tensors='np'); return nz(T.run(None, {i.name: e
 def ses(y): ft = fe(resample_poly(y / (np.abs(y).max() + 1e-9) * .7, 160, 147)); return nz(A.run(None, {i.name: (ft if i.name == 'input_features' else np.zeros((1, 1), bool)) for i in A.get_inputs()})[0])[0]
 YAPAY, KONUS, MUZIK, HISIR = (metin(x) for x in ('artificial electronic synthesizer beep, retro video game sound effect', 'a person speaking words', 'background music melody', 'white noise hiss'))
 MANA = [int(l.split('|')[1]) for l in open(os.path.join(KOK, 'src/oyunlar/kaosveri.js'), encoding='utf-8') if l.count('|') == 3 and '//' not in l]; assert len(MANA) == 400
+KISA = lambda ad: ad[:2] in ('kx', 'dx', 'vx')
+DT = {'dxzar': 1.1, 'dxadim': 1.1, 'dxcek': .7, 'dxdiz': 1.1, 'dxkalkan': .9, 'dxkayip': 1.0, 'dxvergi': 1.0, 'dxgelir': 1.0, 'dxtamir': 1.0, 'dxkonsey': .9, 'dxelendi': 2.8, 'dxejder': 2.6, 'dxkale': 2.4, 'dxbahar': 2.4, 'dxyaz': 2.2, 'dxsonbahar': 2.6, 'dxkis': 2.6, 'dxgorevson': 2.0, 'dxmeydan': 1.9, 'dxkov': 2.0}
+SV = {'vxsira': 1.0, 'vxkazan': 3.2, 'vxkaybet': 2.6, 'vxzar': 1.1, 'vxkisa': 1.6, 'vxuzun': 2.1, 'vxbekle': 1.5, 'vxkalkan': .8, 'vxkalkantut': 1.0, 'vxkalkangit': 1.2, 'vxayna': 1.2, 'vxcek': .6, 'vxat': .6, 'vxdagit': 1.2, 'vxdus': 1.0, 'vxtakas': 1.0, 'vxsans': 1.2, 'vxfinis': 2.8, 'vxetap': 2.6, 'vxtuzakpat': 2.0, 'vxagac': 2.0, 'vxkum': 1.8, 'vxgazyok': 1.6}
 def sure(ad):  # pahalı kart daha uzun, oyunun sık olayları kısa
     if ad[:2] == 'kd': return 2.3 if MANA[int(ad[2:])] >= 5 else 1.9 if MANA[int(ad[2:])] >= 3 else 1.6
+    if ad[0] == 'd': return DT.get(ad, 2.6 if ad[:2] in ('de', 'dg') else 2.2 if ad[:2] in ('da', 'dk', 'dz', 'dm') else 1.5)
+    if ad[0] == 'v': return SV.get(re.sub(r'_\d+$', '', ad), 2.6 if ad[:2] in ('vh', 'vc') else 2.3 if ad[:2] in ('vo', 'vr') else 1.5 if ad[:2] in ('vx', 'vp') else 2.0)
     return 2.0 if ad[:2] == 'kg' else {'kxelbitti': 2.4, 'kxyorgun': 1.4, 'kxdiz': 1.2, 'kxbirimgit': 1.0, 'kxkirik': 1.0}.get(ad, .8)
 def kes(y, L, onde):
     e = zarf(y); h = SR // 50; z = e[::h] / e.max(); n = int(L * 50); ilk = max(0, int(np.argmax(z > .05)) - 1); iyi = (-1, ilk)
@@ -38,26 +43,26 @@ S = {}; yol = os.path.join(B, 'kaossecim.json'); K = json.load(open(yol)) if os.
 L = [l.strip().split('|') for l in open(sys.argv[1]) if l.strip()]; G = {}
 for ad, _, _, pr in L:
     if yalniz and ad not in yalniz: continue
-    te = metin(pr.split(', cinematic')[0]); V = []
+    te = metin(pr.split(', cinematic')[0].split(', car racing')[0].split(', close microphone')[0]); V = []
     for f in sorted(glob.glob(f'{sys.argv[2]}/{ad}_[0-9]*.wav')):
         no = f[len(sys.argv[2]) + len(ad) + 2:-4]
         if not no.isdigit(): continue
         y = oku(f)
         if np.abs(y).max() < .02: continue
-        x = kes(y, sure(ad), .04 if ad[:2] == 'kx' else .2)
+        x = kes(y, sure(ad), .04 if KISA(ad) else .2)
         if len(x) < .12 * SR: continue
-        a = ses(x); V.append((float((-.12 if len(x) < .7 * SR and ad[:2] != 'kx' else 0) + te @ a - .35 * YAPAY @ a - .25 * max(0, KONUS @ a) - .2 * max(0, MUZIK @ a) - .1 * max(0, HISIR @ a)), float(te @ a), int(no), x, a))
+        a = ses(x); V.append((float((-.12 if len(x) < .7 * SR and not KISA(ad) else 0) + te @ a - .35 * YAPAY @ a - .25 * max(0, KONUS @ a) - .2 * max(0, MUZIK @ a) - .1 * max(0, HISIR @ a)), float(te @ a), int(no), x, a))
     if not V: print('YOK', ad); continue
     V.sort(key=lambda v: -v[0]); S[ad] = V
 def yakin(ad, a): return max(((float(a @ G[q]), q) for q in G if q != ad), default=(0, ''))
 for ad, V in S.items():  # birbirine çok benzeyen iki ses kalmasın
     v = max(V, key=lambda v: v[0] - .5 * max(0, yakin(ad, v[4])[0] - .72))
     G[ad] = v[4]; K[ad] = {'no': v[2], 'puan': round(v[0], 3), 'uyum': round(v[1], 3), 'yakin': yakin(ad, v[4])}
-    y = bitir(v[3], -21 if ad[:2] == 'kx' else -19.5); p = os.path.join(C, ad + '.wav')
+    y = bitir(v[3], -21 if KISA(ad) else -19.5); p = os.path.join(C, ad + '.wav')
     for q in glob.glob(p[:-3] + '*'): os.remove(q)
     with wave.open(p, 'wb') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((y * 32767).astype('<i2').tobytes())
     K[ad]['sure'] = round(len(y) / SR, 2); K[ad]['lufs'] = round(float(lufs(y)), 1)
-    if ad[:2] != 'kx' or len(y) > 1.3 * SR: subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', p, '-c:a', 'aac', '-b:a', '96k', p[:-3] + 'm4a'], check=True); os.remove(p)
+    if not KISA(ad) or len(y) > 1.3 * SR: subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', p, '-c:a', 'aac', '-b:a', '96k', p[:-3] + 'm4a'], check=True); os.remove(p)
 json.dump(K, open(yol, 'w'), ensure_ascii=False, indent=0)
 D = {os.path.basename(f)[:-4]: os.path.basename(f) for f in sorted(glob.glob(C + '/*.*'))}
 open(os.path.join(KOK, 'src', 'ses', 'liste.js'), 'w', encoding='utf-8').write('// araclar/stable-audio/yerlestir.py yazar, elle değiştirme\nexport const K = {\n' + ''.join(f"  {a}: require('../../assets/ses/{D[a]}'),\n" for a in D) + '};\n')

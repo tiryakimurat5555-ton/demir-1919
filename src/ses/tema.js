@@ -2,6 +2,7 @@
 // Oyunun gönderdiği ses adı (kart, topla, ceza…) burada oyuna özgü sese çevrilir. `soz`: olayın cümlesine göre daha da özel ses.
 // Ayrıntı ve gerekçe: belgeler/SES-TEMALARI.md. Ses adları src/ses/liste.js'te olmalı (testler/ses.test.js denetler).
 import { KAHRAMAN } from '../oyunlar/kaosveri';
+import { KART as SV_KARTLAR, SINIF, PARCA, HAVA, ORTAM } from '../oyunlar/sonvirajveri';
 import { KART as OU_KARTLAR } from '../oyunlar/olayufkuveri';
 const MEKAN = {
   kahve: { ortam: 'ortkahve', sira: 'caykasik', kazandin: 'kahvealkis', bitis: 'kahvealkis', kaybettin: 'kahveoo', pas: 'pas' },
@@ -28,11 +29,11 @@ const MEKAN = {
   japon: { ortam: 'ortzen', sira: 'bambu', kazandin: 'senlikhey', bitis: 'senlikhey', kaybettin: 'tapinakcan' },
   misir: { ortam: 'ortnil', sira: 'devecani', kazandin: 'zilgit', bitis: 'zilgit', kaybettin: 'deveses' },
   amerikan: { ortam: 'ortcayir', sira: 'yuktreni', kazandin: 'stadyum', bitis: 'stadyum', kaybettin: 'inek' },
-  sehir: { ortam: 'ortsehir', sira: 'sinyal', kazandin: 'yarishey', bitis: 'yarishey', kaybettin: 'motorsus' },
-  otoyol: { ortam: 'ortotoyol', sira: 'sinyal', kazandin: 'yarishey', bitis: 'yarishey', kaybettin: 'motorsus' },
-  buzdag: { ortam: 'ortbuzdag', sira: 'sinyal', kazandin: 'yarishey', bitis: 'yarishey', kaybettin: 'motorsus' },
-  camurorman: { ortam: 'ortcamur', sira: 'sinyal', kazandin: 'yarishey', bitis: 'yarishey', kaybettin: 'motorsus' },
-  colyol: { ortam: 'ortcolyol', sira: 'sinyal', kazandin: 'yarishey', bitis: 'yarishey', kaybettin: 'motorsus' },
+  sehir: { ortam: 'ortsehir', sira: 'vxsira', kazandin: 'vxkazan', bitis: 'vxetap', kaybettin: 'vxkaybet' },
+  otoyol: { ortam: 'ortotoyol', sira: 'vxsira', kazandin: 'vxkazan', bitis: 'vxetap', kaybettin: 'vxkaybet' },
+  buzdag: { ortam: 'ortbuzdag', sira: 'vxsira', kazandin: 'vxkazan', bitis: 'vxetap', kaybettin: 'vxkaybet' },
+  camurorman: { ortam: 'ortcamur', sira: 'vxsira', kazandin: 'vxkazan', bitis: 'vxetap', kaybettin: 'vxkaybet' },
+  colyol: { ortam: 'ortcolyol', sira: 'vxsira', kazandin: 'vxkazan', bitis: 'vxetap', kaybettin: 'vxkaybet' },
   arena: { ortam: 'ortarena', sira: 'gongvur', kazandin: 'arenahey', bitis: 'arenahey', kaybettin: 'govdedus' },
   uzay: { ortam: 'ortgemiic', sira: 'telsizbip', kazandin: 'kontrolhey', bitis: 'kontrolhey', kaybettin: 'gucgit' },
   cekirdek: { ortam: 'ortcekirdek', sira: 'telsizbip', kazandin: 'kontrolhey', bitis: 'kontrolhey', kaybettin: 'gucgit' },
@@ -40,22 +41,44 @@ const MEKAN = {
 };
 // Tahtanın sesleri: takas ve ipotek imzası her tahtada aynıdır, gerisi tahtaya özgüdür
 const emlakSes = (mekan, { para, ...x }) => [mekan, { ...x, teklif: para, tekkart: para, kart: x.tas, secildi: 'imza', elbitti: x.pisti }, [[/yol parası|daha aldı|kumbara/, para], [/takas|karşı teklif/, 'imza']], ['pul', 'teklif', 'pisti']];
-// Son Viraj: olay sesleri aynıdır, ortam sesi aracın bulunduğu bölgeye göre değişir (görünümdeki `sahne`)
-const SV_SOZ = [
-  [/seviyeye yüksel/, 'vitesyuk'], [/izli görev/, 'pitalkis'], [/Kombo/, 'turbo'],
-  [/Otoyol/, 'kamyongec'], [/Buzlu Dağ/, 'svbuz'], [/Çamurlu Orman/, 'camursic'], [/Çöl/, 'kumtipi'],
-  [/Kör Far.* oynad/, 'farkir'], [/Karton Kutu.* oynad/, 'kartonkutu'], [/Ağır Yük.* oynad/, 'agiryuk'], [/Ağır Konvoy.* oynad/, 'kamyongec'], [/(Parça Sök|Geri Dönüşüm).* oynad|hurdaya|Hurdalığı/, 'hurda'], [/Motor Freni.* oynad/, 'motorbogul'], [/Sınır Kapısı.* oynad/, 'gisebar'],
-  [/Kader Çarkı.* oynad/, 'carkdon'], [/(Bahis Masası|Çift ya da Hiç|Şans Zarını|Hileli Zar).* oynad/, 'cipkar'], [/El Yenile.* oynad/, 'karistir'], [/Ortamı Değiştir.* oynad/, 'ruzgartunel'], [/Kör Atış.* oynad/, 'cek'], [/Çift Hamle.* oynad/, 'dagit'],
-  [/Ayna Yansıtma.* oynad|aynayla/, 'aynacam'], [/Sahte Plaka.* oynad/, 'bijon'], [/Sigorta.* oynad/, 'imza'], [/Panik Freni.* oynad/, 'fren'], [/Güvenli Çekim.* oynad/, 'kepenk'], [/Konvoy Öncüsü.* oynad/, 'korna'], [/Sis Bombası.* oynad/, 'dumanbomba'], [/Dağ Kulübesi/, 'sandik'], [/Sağanak/, 'gokgurultu'],
-];
-// Beşinci sıra: sunucunun sessiz yolladığı sözlerin sesi
-const SV_SESSIZ = [[/[Yy]avaşladın?\.|tur yavaşsın/, 'yavasla'], [/arça sandığı/, 'sandik'], [/kartını (düşürdü|kaptırdı)/, 'kart']];
-const svSes = (mekan) => [mekan, { yol: 'motorac', elbitti: 'yarishey', secildi: 'imza', pisti: 'turbo' }, SV_SOZ, ['yol', 'pisti', 'kart', 'zirh', 'zirhkir', 'ruzgartunel', 'svnitro', 'tamir'], SV_SESSIZ];
 // ---- Kaos Düellosu ve Olay Ufku: sesi olayın sözünden seçen kurallar. Kart sözü "… Buz Mızrağı oynadı" ya da "… birimine Çift Ok oynadı" biçimindedir
 // Oyuncunun adı kart adıyla karışmasın diye cümlenin sonundaki bilinen kart aranır
-const KART_ADLARI = new Set([...KAHRAMAN.flatMap((h) => h.kartlar.map((k) => k[0])), ...Object.values(OU_KARTLAR).map((k) => k[0])]);
+const KART_ADLARI = new Set([...Object.values(SV_KARTLAR).map((k) => k[0]), ...KAHRAMAN.flatMap((h) => h.kartlar.map((k) => k[0])), ...Object.values(OU_KARTLAR).map((k) => k[0])]);
 const oynananKart = (soz) => { const m = soz.match(/^(.*) oynad(?:ı|ın)\.$/); if (!m) return null; const l = m[1].split(' '); for (let i = 0; i < l.length; i++) { const a = l.slice(i).join(' '); if (KART_ADLARI.has(a)) return a; } return null; };
 const ilkUyan = (l, x) => { const y = l.find(([r]) => r.test(x)); return y ? y[1] : null; };
+// ---- Son Viraj: ortam sesi aracın bulunduğu bölgeye göre değişir (görünümdeki `sahne`), olayın sesi sözünden bulunur
+// Her kartın (vk00…vk75, sonvirajveri.js sırasıyla), sınıfın, parçanın, ortam olayının, bölgenin, havanın ve kombonun kendi sesi vardır; vx… oyunun olaylarıdır
+const SV_OLAY = ['Yeşil Dalga', 'Kırmızı Işık', 'Trafik Polisi', 'Belediye Tamiri', 'Ara Sokak', 'Açık Şerit', 'Hız Radarı', 'Tır Konvoyu', 'Dinlenme Tesisi', 'Asfalt Çukuru', 'Kara Buz', 'Çığ Uyarısı', 'Buzul Yokuşu', 'Dağ Kulübesi', 'Zincir Takviyesi',
+  'Bataklık', 'Gizli Patika', 'Düşen Ağaç', 'Orman Hurdalığı', 'Sis Çökmesi', 'Serap', 'Kum Hortumu', 'Vaha', 'Aşırı Sıcak', 'Son Düzlük Nitrosu'];
+const SV_KOMBO = { 'Takip Avı': 'vctakip', 'Buzda Kaydır': 'vcbuz', 'Nitro Patlama': 'vcnitro', 'Çift Yansıma': 'vcyansima', 'Hurda Patlaması': 'vchurda', 'Kaptan Emri': 'vckaptan', 'Kumarda Zafer': 'vckumar', 'Polis Kıskacı': 'vckiskac', 'Temiz Çıkış': 'vctemiz', 'Zırhlı Darbe': 'vczirh' };
+const sira2 = (on, l) => new Map(l.map((a, i) => [a, `${on}${String(i).padStart(2, '0')}`]));
+const SV_KART = sira2('vk', Object.values(SV_KARTLAR).map((k) => k[0])), SV_SINIF = sira2('vs', Object.values(SINIF).map((x) => x[0])), SV_PARCA = sira2('vp', Object.values(PARCA).map((x) => x[0])),
+  SV_OLAYLAR = sira2('vo', SV_OLAY), SV_BOLGE = sira2('vr', ORTAM.map((x) => x[0])), SV_HAVA = sira2('vh', Object.values(HAVA).map((x) => x[0]));
+const icinde = (m, soz) => { for (const [a, s] of m) if (soz.includes(a)) return s; return null; };
+const SV_SOZ = [
+  [/^Oyun bitti|etap bitti/, 'vxetap'], [/bitiş çizgisini geç/, 'vxfinis'], [/seviyeye yüksel/, 'vxseviye'], [/izli görev(in|ini) tamamla/, 'vxgorev'], [/hurdaya ver/, 'vxhurdaver'], [/^Elin:/, 'vxdagit'], [/^Herkes iki kart/, 'vxkarma'],
+  [/kart değiştir|takas olmadı/, 'vxtakas'], [/yeniden at|^Bahis zarları|\d attın?\.$/, 'vxzar'], [/fazla kartını at|bir kartını ver|(?<!oyna)(attın|verdin)\.$/, 'vxat'], [/çektin\.$/, 'vxcek'],
+  [/ters yönde/i, 'vxtersgit'], [/ters yöne dön/i, 'vxters'], [/tampon tampona/, 'vxtampon'], [/omuz omuza/, 'vxomuz'], [/sürtün/, 'vxsurtun'], [/gölgele/, 'vxgolge'], [/konvoy kur/, 'vxkonvoy'], [/rüzgârına gir/, 'vxruzgar'],
+  [/altındaki tuzak patla/, 'vxtuzakpat'], [/radarına yakalan|yol çevirmesine|^Hız radarı/, 'vxradar'], [/önüne devir/, 'vxagac'], [/Kum fırtınası|çamura saplan/, 'vxkum'], [/aynayla geri/, 'vxayna'], [/kalkanını yitir|[Kk]alkansız yakalan/, 'vxkalkangit'], [/kalkanıyla durdur|kalkanıyla koru|kalkanıyla .*koru|boşa gitti|[Oo]rtamdan korun/, 'vxkalkantut'],
+  [/kalkan aldı/, 'vxkalkan'], [/[Yy]önünü düzelt/, 'vxyon'], [/tamir et|toparla|vinciyle/, 'vxtoparla'], [/frene bas|kilitlendi/, 'vxyavas'], [/bir tur dur/i, 'vxdur'], [/bekleyerek geç/, 'vxbekle'],
+];
+// Sunucunun sessiz yolladığı sözlerin sesi
+const SV_SESSIZ = [
+  [/[Yy]avaşla(dı|dın)\.|tur yavaşsın|hızın? .*azaldı/, 'vxyavas'], [/arça sandığı/, 'vxsandik'], [/kartını (düşürdü|kaptırdı)|^Kutular yolu/, 'vxdus'], [/geri itti/, 'vxit'], [/geri savrul/, 'vxsavrul'], [/ürktü|geri düştü|[Ss]eraba aldan/, 'vxgeri'], [/altına gecikmeli tuzak|^Altına tuzak/, 'vxtuzakkur'],
+  [/[Bb]ataklıktan geç/, 'vxbatak'], [/sıyrıld|polis olduğu için|etkilenmedi/, 'vxsiyril'], [/^Şans gülmedi|oynanamadı|^Kart çıkmadı/, 'vxsans'], [/Tam Gaz seçemez|hız kartı oynayamaz/, 'vxgazyok'], [/[Tt]ampon güvencesi/, 'vxruzgar'],
+];
+const svSoz = (soz) => {
+  const k = oynananKart(soz); if (k && SV_KART.has(k)) return SV_KART.get(k);
+  let m = soz.match(/^Ortam olayı: (.*)\.$/); if (m) return SV_OLAYLAR.get(m[1]) || null;
+  m = soz.match(/^Kombo: (.*)!$/); if (m) return SV_KOMBO[m[1]] || null;
+  m = soz.match(/^Hava: ([^.]*)\./); if (m) return SV_HAVA.get(m[1]) || null;
+  m = soz.match(/ sınıfını seçti: (.*)\.$|^([^.]*) oldun\./); if (m) return SV_SINIF.get(m[1] || m[2]) || null;
+  if (/ bölgesine gir|^Bütün pist bir tur/.test(soz)) return icinde(SV_BOLGE, soz);
+  if (/ taktın?(\.|$)/.test(soz)) return icinde(SV_PARCA, soz);
+  return ilkUyan(SV_SOZ, soz);
+};
+const svSes = (mekan) => [mekan, { kalkis: 'vxkisa', gazkok: 'vxuzun', motorsus: 'vxbekle', zar: 'vxzar', cek: 'vxcek', kart: 'vxat', dagit: 'vxdagit', karistir: 'vxkarma', fren: 'vxdur', patinaj: 'vxters', zirh: 'vxkalkan', zirhkir: 'vxkalkantut', tamir: 'vxtoparla', siren: 'vxradar', omuzat: 'vxomuz', korna: 'vxkonvoy', bijon: 'vxtoparla', yol: 'vxkisa', elbitti: 'vxetap', yarishey: 'vxfinis', secildi: 'vxtakas', pisti: 'vxgorev' }, null, null, SV_SESSIZ, svSoz];
+// ---- Kaos Düellosu
 // Kaos Düellosu: 400 kartın her birinin kendi sesi vardır (kd000…kd399, kaosveri.js sırasıyla), 20 kahramanın da (kg00…kg19); kx… oyunun olaylarıdır
 const iki = (n, u) => String(n).padStart(u, '0');
 const KD_NO = new Map(KAHRAMAN.flatMap((h, i) => h.kartlar.map((k, j) => [k[0], `kd${iki(i * 20 + j, 3)}`]))), KG_NO = new Map(KAHRAMAN.map((h, i) => [h.ad, `kg${iki(i, 2)}`]));
@@ -128,7 +151,7 @@ export const sessizSes = (oyun, soz) => { const o = OYUN[oyun], x = o && o[4] &&
 // Asıl sesin yanında çalacak ikinci ses (yalnız bunu isteyen oyunda)
 export const ekSes = (oyun, soz) => (OYUN[oyun] && OYUN[oyun][6] ? sessizSes(oyun, soz) : null);
 // Sınama için: söz kurallarının verebileceği bütün sesler
-export const SOZ_SESLERI = [...KD_SOZ, ...KD_EK, ...OU_DUSMAN, ...OU_OLAY, ...OU_SOZ, ...OU_SESSIZ].map((x) => x[1]).concat(Object.values(OU_KART), [...KD_NO.values()], [...KG_NO.values()]);
+export const SOZ_SESLERI = [...SV_SOZ, ...SV_SESSIZ, ...Object.values(SV_KOMBO).map((x) => [0, x]), ...[SV_KART, SV_SINIF, SV_PARCA, SV_OLAYLAR, SV_BOLGE, SV_HAVA].flatMap((m) => [...m.values()].map((x) => [0, x])), ...KD_SOZ, ...KD_EK, ...OU_DUSMAN, ...OU_OLAY, ...OU_SOZ, ...OU_SESSIZ].map((x) => x[1]).concat(Object.values(OU_KART), [...KD_NO.values()], [...KG_NO.values()]);
 export function sesBul(ad, oyun, soz) {
   const o = OYUN[oyun]; if (!o) return ad;
   const oz = soz && o[5] && o[5](soz, ad); if (oz) return oz;

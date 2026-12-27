@@ -38,7 +38,7 @@ Murat'ın isteği (26 Aralık): her olay ve her oyun, oynanışına ve havasına
 | Mısır | Emlak Turu, Mısır tahtası | Nil kıyısı | deve çanı |
 | Amerika | Emlak Turu, Amerika tahtası | gece çayırı, cırcır böceği | uzak yük treni |
 | Bahçe | Hafıza | fıskiye, kuşlar | kadeh |
-| Yarış pisti | Son Viraj | aracın bulunduğu ortama göre değişir: şehir, otoyol, dağ rüzgârı, ıslak orman, çöl rüzgârı | sinyal kolu |
+| Yarış pisti | Son Viraj | aracın bulunduğu ortama göre değişir: şehir, otoyol, dağ rüzgârı, ıslak orman, çöl rüzgârı; 76 kartın, 8 sınıfın, 25 olayın, 10 parçanın her birinin kendi sesi | sinyal kolu |
 | Taş arena | Kaos Düellosu | meşaleler, uzak yankı | gong |
 | Uzay gemisi | Olay Ufku | kabin havalandırması; iç katta çekirdeğin kalın uğultusu | telsiz bibi |
 
@@ -49,3 +49,6 @@ Murat'ın isteği (27 Aralık): "Özellikle Kaos Düellosu oyunu için benzersiz
 - Olaylar kx…: vuruş (3 çeşit), zırh, kırılan zırh, zehir, yanma, kanama, sersemleme, susma, birim gelmesi, vurulması, düşmesi, kart çekme, tur bitirme.
 - Pahalı kart daha uzun sürer: 1,6, 1,9 ya da 2,3 saniye. Kartın sesinden 0,42 saniye sonra vuruş gelir.
 - Tarifler araclar/stable-audio/kaos.txt ve kaosolay.txt, üretim toplu.py, seçme ve yerleştirme kaossec.py. Yeni kart eklenince kaos.txt'ye de satır eklenir.
+
+## Ses tarifi yazma kuralı
+Murat (27 Aralık): tarifler her oyunda oyunun mantığına göre yazılır. Kartın adına değil oyunda ne yaptığına bakılır: hareket veren kart motor ve hızlanma, durduran kart fren, koruyan kart metal kilit duyurur. Her kartın, kahramanın ve olayın kendi sesi olur, ortak ses kullanılmaz. Tarif somut tek bir olayı anlatır; uyumu düşük çıkan yalınlaştırılıp yeniden üretilir.
