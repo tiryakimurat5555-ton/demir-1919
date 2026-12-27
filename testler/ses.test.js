@@ -19,15 +19,17 @@ test('cümleye göre ses', () => {
   expect(sesBul('saldiri', 'binkm', 'Ada Boz oyuncusuna Kaza attı.')).toBe('kaza'); expect(sesBul('topla', 'binkm', 'Ada Benzin kartını oynadı.')).toBe('benzin');
   expect(sesBul('topla', 'tkm', 'Ada turu aldı, makas kâğıdı keser.')).toBe('makas'); expect(sesBul('kart', 'binkm', 'Ada Kaza kartını attı.')).toBe('kart'); expect(sesBul('sira', 'tavla')).toBe('caykasik');
 });
-test('Son Viraj kart ve olay seslerinin dosyası var', () => {
-  const k = readFileSync(new URL('../src/oyunlar/sonviraj.js', import.meta.url), 'utf8'), l = [...(k.match(/OLAY_SES = (\[\[.*?\]\]);/s)[1]).matchAll(/'(\w+)'/g), ...(k.match(/KART_SES = \{(.*?)\};/s)[1]).matchAll(/: '(\w+)'/g), ...k.matchAll(/', '([a-z]+)'(?=\)|, ['`])/g)].map((x) => x[1]);
-  expect(l.length).toBeGreaterThan(80); const izinli = new Set(['kart', 'dagit', 'cek', 'yol', 'diger', 'yavas', 'ters', 'dur', 'kapali', 'serap']); expect([...new Set(l)].filter((x) => !var_.has(sesBul(x, 'sonviraj')) && !izinli.has(x))).toEqual([]);
-});
 test('Son Viraj: hiçbir kart düz kart sesiyle oynanmaz, sessiz sözlerin sesi vardır', () => {
   const ks = Function(`return ({${readFileSync(new URL('../src/oyunlar/sonviraj.js', import.meta.url), 'utf8').match(/KART_SES = \{(.*?)\};/s)[1]}})`)();
   const duz = Object.keys(KART).filter((c) => ['kart', 'kart_2'].includes(sesBul(ks[c] || (KART[c][1] === 'D' ? 'zirh' : 'kart'), 'sonviraj:buz', `Bora ${KART[c][0]} oynadı.`))).map((c) => KART[c][0]); expect(duz).toEqual([]);
-  const b = (a, m) => sesBul(a, 'sonviraj', m); expect(b('kart', 'Kör Far attın.')).toBe('kart'); expect(b('kart', 'Cem oyuncusuna Kör Far oynadın.')).toBe('farkir'); expect(b('pisti', 'Gizli görevin tamamlandı: Risk Sever.')).toBe('pitalkis'); expect(b('pisti', "2. seviyeye yükseldin: Hızın artar")).toBe('vitesyuk');
-  expect(b('yol', 'Otoyol bölgesine girdin.')).toBe('kamyongec'); expect(sessizSes('sonviraj:col', 'Yavaşladın.')).toBe('yavasla'); expect(sessizSes('sonviraj', 'Bora yavaşladı.')).toBe('yavasla'); expect(sessizSes('sonviraj', 'Parça sandığı buldun.')).toBe('sandik'); expect(sessizSes('pisti', 'Bora yavaşladı.')).toBe(null);
+  const b = (a, m) => sesBul(a, 'sonviraj', m), s = (m) => sessizSes('sonviraj:col', m);
+  // 76 kartın, 8 sınıfın, 25 ortam olayının, 5 bölgenin, 3 havanın, 10 parçanın ayrı sesi
+  const l = Object.values(KART).map((k) => b('kart', `Ada desteden Bora oyuncusuna ${k[0]} oynadı.`)); expect(l.length).toBe(76); expect(new Set(l).size).toBe(76); expect(l.every((x) => /^vk\d\d$/.test(x))).toBe(true);
+  const k2 = readFileSync(new URL('../src/oyunlar/sonviraj.js', import.meta.url), 'utf8'), olaylar = [...k2.slice(k2.indexOf('const OLAY = ['), k2.indexOf('const OLAY_SES')).matchAll(/\['([A-ZÇĞİÖŞÜ][^']*)', \(b/g)].map((x) => b('yol', `Ortam olayı: ${x[1]}.`)); expect(olaylar.length).toBe(25); expect(new Set(olaylar).size).toBe(25);
+  for (const x of k2.matchAll(/kombo\(b, '([^']*)'/g)) expect(b('pisti', `Kombo: ${x[1]}!`)).toMatch(/^vc/);
+  expect(b('kart', 'Kör Far attın.')).toBe('vxat'); expect(b('zar', '5 attın.')).toBe('vxzar'); expect(b('cek', 'Kör Far çektin.')).toBe('vxcek'); expect(b('kart', 'Cem oyuncusuna Kör Far oynadın.')).toBe('vk10'); expect(b('pisti', 'Gizli görevin tamamlandı: Risk Sever.')).toBe('vxgorev'); expect(b('pisti', '2. seviyeye yükseldin: Hızın artar')).toBe('vxseviye');
+  expect(b('yol', 'Otoyol bölgesine girdin.')).toBe('vr01'); expect(b('marsbas', 'Kaptan sınıfını seçti: Polis.')).toBe('vs06'); expect(b('zirhkir', 'Kalkansız yakalandın.')).toBe('vxkalkangit'); expect(b('kalkis', 'Bora 6 mil gitti, 8. mile geldi.')).toBe('vxkisa'); expect(b('gazkok', 'Bora 12 mil gitti, 18. mile geldi.')).toBe('vxuzun');
+  expect(s('Yavaşladın.')).toBe('vxyavas'); expect(s('Bora yavaşladı.')).toBe('vxyavas'); expect(s('Parça sandığı buldun.')).toBe('vxsandik'); expect(s('Bora 3 mil aldı, 9. mile geldi.')).toBe(null); expect(sessizSes('pisti', 'Bora yavaşladı.')).toBe(null);
 });
 test('Kaos Düellosu ve Olay Ufku: kodda geçen her sesin dosyası var', () => {
   for (const o of ['kaos', 'olayufku', 'demirtaht']) {

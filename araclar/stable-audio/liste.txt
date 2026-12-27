@@ -256,11 +256,11 @@ omuzat|tek|8|Real recording of two cars bumping side to side, metal scraping, wi
 svheli|uzun|8|Real recording of a police helicopter flying low overhead, no music
 yarishey|uzun|8|Real recording of a race track crowd cheering and air horns as cars cross the finish line, no music
 motorbogul|tek|8|Real recording of an old car engine sputtering and dying, with pauses, no music
-ortsehir|ortam|30|Field recording of a city street heard from inside a parked car, distant traffic, people walking, steady ambience, no music
-ortotoyol|ortam|30|Field recording of a highway heard from inside a moving car, steady tire and wind noise, steady ambience, no music
-ortbuzdag|ortam|30|Field recording of a snowy mountain pass, cold steady wind, light snow, steady ambience, no music
-ortcamur|ortam|30|Field recording of a wet muddy forest, dripping water, birds and light rain, steady ambience, no music
-ortcolyol|ortam|30|Field recording of a desert road, dry steady wind and sand, steady ambience, no music
+ortsehir|ortam|30|Field recording of a city street heard from inside a parked race car, distant traffic, soft horns far away, steady ambience, no music
+ortotoyol|ortam|30|Field recording of inside a car cruising on a highway, steady tire and engine hum, steady ambience, no music
+ortbuzdag|ortam|30|Field recording of a snowy mountain road, cold wind and soft falling snow, steady ambience, no music
+ortcamur|ortam|30|Field recording of a wet muddy forest road, light rain dripping from leaves, distant birds, steady ambience, no music
+ortcolyol|ortam|30|Field recording of a desert road, dry steady wind and drifting sand, steady ambience, no music
 yavasla|uzun|8|Real recording of a car slowing down on asphalt, engine braking and revs dropping, no music
 sandik|tek|8|Real recording of a person opening a metal toolbox lid and rummaging tools, with pauses, no music
 vitesyuk|tek|8|Real recording of a sports car engine revving up twice, short strong revs, with pauses, no music

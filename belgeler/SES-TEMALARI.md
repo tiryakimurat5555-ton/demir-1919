@@ -38,7 +38,7 @@ Murat'ın isteği (26 Aralık): her olay ve her oyun, oynanışına ve havasına
 | Mısır | Emlak Turu, Mısır tahtası | Nil kıyısı | deve çanı |
 | Amerika | Emlak Turu, Amerika tahtası | gece çayırı, cırcır böceği | uzak yük treni |
 | Bahçe | Hafıza | fıskiye, kuşlar | kadeh |
-| Yarış pisti | Son Viraj | aracın bulunduğu ortama göre değişir: şehir, otoyol, dağ rüzgârı, ıslak orman, çöl rüzgârı | sinyal kolu |
+| Yarış pisti | Son Viraj | aracın bulunduğu ortama göre değişir: şehir, otoyol, dağ rüzgârı, ıslak orman, çöl rüzgârı; 76 kartın, 8 sınıfın, 25 olayın, 10 parçanın her birinin kendi sesi | sinyal kolu |
 | Taş arena | Kaos Düellosu | meşaleler, uzak yankı | gong |
 | Kale avlusu | Demir Taht | mevsime göre değişir: bahar avlusu, yaz tarlası, sonbahar yağmuru, kış rüzgârı | kalkana iki vuruş |
 | Uzay gemisi | Olay Ufku | kabin havalandırması; iç katta çekirdeğin kalın uğultusu | telsiz bibi |
@@ -58,3 +58,6 @@ Murat'ın tasarımı (27 Aralık). Hiçbir sesi başka oyunla ortak değildir.
 - dx…: zar, adım, sura çarpma (ahşap, taş, diken ayrı), sur dikme, sur yıkılması, kale alma, vergi, gelir, meydan savaşı, Zindan, fidye, barış, ihanet, ejderha, mevsimler, kalkan, kale hasarı, tamir, moral.
 - Gizli hendeğin yeri ve gizli görev sesten anlaşılmaz: görev sesini yalnız sahibi duyar.
 - Kartın sesinden 0,42 saniye sonra sonucu gelir. Tarifler araclar/stable-audio/demirtaht.txt, seçme ve yerleştirme kaossec.py.
+
+## Ses tarifi yazma kuralı
+Murat (27 Aralık): tarifler her oyunda oyunun mantığına göre yazılır. Kartın adına değil oyunda ne yaptığına bakılır: hareket veren kart motor ve hızlanma, durduran kart fren, koruyan kart metal kilit duyurur. Her kartın, kahramanın ve olayın kendi sesi olur, ortak ses kullanılmaz. Tarif somut tek bir olayı anlatır; uyumu düşük çıkan yalınlaştırılıp yeniden üretilir.

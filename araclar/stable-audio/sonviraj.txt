@@ -190,3 +190,55 @@ vckumar|Casino slot win, coins pouring out and engine rev
 vckiskac|Two police cars closing in with sirens and tires braking
 vctemiz|Car freed from a tow chain and accelerating cleanly away
 vczirh|Armored car ramming through a metal barrier
+# İkinci tur: ilk denemede tarife az uyanların daha yalın hali (ek: , close microphone, clear realistic foley recording, high quality, no music, no speech)
+vxkonvoy|Two short car horn beeps, honk honk
+vxtoparla|Ratchet wrench clicking quickly, mechanic tightening a bolt
+vxsandik|Opening a metal toolbox, tools rattling
+vo00|Car engine revving and driving away from a stop
+vk00|Metal nails spilling and scattering on asphalt
+vp08|Car tire dropped on concrete floor, rubber thud and bounce
+vxgazyok|Car engine sputtering and failing to accelerate
+vk06|Liquid gurgling and pouring into a plastic canister
+vxsurtun|Metal scraping against metal, car bodies grinding
+vk74|Heavy trucks passing by on a road, diesel engines
+vk24|Metal garage roller door rolling down and shutting
+vp04|Loud hiss of cold gas released from a pressure valve
+vxtakas|Hands shuffling and passing paper cards
+vk71|Heavy metal gate dragged and clanging on concrete
+vo19|Distant car horn echoing in quiet fog
+vxtuzakpat|Loud explosion with debris falling
+vk51|Barrier gate motor lifting and a rubber stamp thump
+vxsavrul|Tires skidding sideways on road with strong wind gust
+vk45|Metal wrench loosening a bolt, metal part falling and clattering on floor
+vk57|Crowbar tearing sheet metal, metal ripping
+vs01|Car door closing
+vxomuz|Car door slam impact, metal dent thud
+vk37|Strong wind howling then heavy rain starting
+vr02|Footsteps-like crunch of tires driving slowly on snow
+vo01|Car brakes squeaking to a stop
+vk46|Hydraulic car jack pumping, metal creaking
+vxyavas|Car engine decelerating, RPM dropping
+vp03|Car engine starting instantly, ignition crank
+vk68|Helicopter flying overhead, rotor blades chopping
+vo20|Hot dry desert wind blowing sand
+vk08|Heavy crates dropped onto a truck bed with a loud thud
+vxtampon|Car crash impact, bumper collision
+vxit|Heavy metal impact shove, truck hitting a car
+vxkalkan|Heavy metal latch locking, steel plate clank
+vs00|Pneumatic impact wrench in a car garage
+vk28|Crane winch motor and steel cable tension creak
+vk12|Clock ticking
+vk50|Smoke grenade hissing loudly
+vh02|Crickets at night with soft wind and owl
+vo14|Metal chains rattling on a tire
+vk44|Air ratchet burst and car hood slammed shut
+vxseviye|Small group of people clapping and cheering
+vk15|Liquid dripping into a metal pan
+vk58|Electric hum of a magnet then metal clang
+vo07|Long freight truck driving past, whoosh and air
+vxyon|Short tire chirp and steering
+vk41|Single playing card flicked with fingers then wind whoosh
+vxsira|Car turn signal indicator clicking
+vxdus|Sheets of paper fluttering and falling on the ground
+vk42|Deep air intake suction then powerful engine roar
+vctemiz|Metal chain snapping and falling, car speeding off

@@ -55,7 +55,7 @@ function useOlaylar(masa) {
     siraSon.current = benim;
     durumSon.current = masa.durum;
     if (bitti && masa.sonuc) { const s = masa.sonuc.siralama.find((x) => x.k === masa.ben); sesler.push({ ad: masa.sonuc.berabere || !s ? 'bitis' : s.yer === 1 ? 'kazandin' : 'kaybettin' }); }
-    const aralik = ['kaos', 'demirtaht'].includes(masa.oyun) ? 420 : 230; // kartın kendi sesi vuruştan önce duyulsun
+    const aralik = ['kaos', 'sonviraj', 'demirtaht'].includes(masa.oyun) ? 420 : 230; // kartın kendi sesi vuruştan önce duyulsun
     sesler.forEach((a, i) => setTimeout(() => cal(a.ad, 1, anahtar, a.m), i * aralik));
     if (siraGeldi && masa.koltuklar.length > 1) { setTimeout(() => cal('sira', 1, sesAnahtari(masa.oyun, masa.ayar, masa.g)), sesler.length * aralik); { const k = yeni.length && masa.g.kisa !== undefined ? masa.g.kisa : masa.g.durum; if (!okunan) parca.push(k ? `Sıra sende. ${k}.` : 'Sıra sende.'); } } else if (ilk && masa.g) parca.push(`${masa.g.durum}.`);
     if (parca.length) olaySoyle(parca.join(' ').replace(/\.\./g, '.'), basladi || ilk ? 1000 : okunan ? 700 : 300);
