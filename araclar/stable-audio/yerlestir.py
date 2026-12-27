@@ -36,6 +36,4 @@ for l in open(os.path.join(B, 'ortamlar.txt'), encoding='utf-8'):
     y *= 10 ** ((-32 - lufs(y)) / 20); p = os.path.join(C, ad + '.wav')
     with wave.open(p, 'wb') as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(y, -.9, .9) * 32767).astype('<i2').tobytes())
     m4a(p, '64k', '-ar', '32000'); print(f'{ad:12s} {len(y) / SR:.1f} sn tepe {np.abs(y).max():.2f}')
-A = {os.path.basename(f)[:-4]: os.path.basename(f) for f in sorted(glob.glob(C + '/*.*'))}
-open(os.path.join(KOK, 'src', 'ses', 'liste.js'), 'w', encoding='utf-8').write('// araclar/stable-audio/yerlestir.py yazar, elle değiştirme\nexport const K = {\n' + ''.join(f"  {a}: require('../../assets/ses/{A[a]}'),\n" for a in A) + '};\n')
-print(len(A), 'ses', sum(os.path.getsize(f) for f in glob.glob(C + '/*.*')) // 1024, 'KB')
+from listele import listele; listele()

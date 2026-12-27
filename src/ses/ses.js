@@ -6,13 +6,14 @@ import { K } from './liste';
 import { ortamAdi, sesBul } from './tema';
 import { ayarOku } from '../arayuz/ayarlar';
 import { birak, havuzKur } from './havuz';
+import { ac, adres, hazirla, paketli } from './paket';
 
 const TITRE = { sira: 'orta', pisti: 'basari', kazandin: 'basari', kaybettin: 'uyari', ceza: 'uyari', hata: 'uyari', secildi: 'hafif', birakildi: 'hafif', saldiri: 'orta', isabet: 'orta', batti: 'uyari' };
 const sira = {}; // aynı ses üst üste gelince ikinci oynatıcı
 let hazir = false;
 
 // keepAudioSessionActive: kısa ses bitince iPhone ses kanalını kapatıp konuşmayı kısmasın
-const yeniOynatici = (ad) => createAudioPlayer(K[ad], Platform.OS === 'ios' ? { keepAudioSessionActive: true } : undefined);
+const yeniOynatici = (ad) => createAudioPlayer(K[ad] || { uri: adres(ad) }, Platform.OS === 'ios' ? { keepAudioSessionActive: true } : undefined);
 const havuz = havuzKur({ yarat: (a) => yeniOynatici(a.split('|')[0]), sinir: Platform.OS === 'android' ? 12 : 24 });
 export const SES_KIPI = { playsInSilentMode: true, interruptionMode: 'mixWithOthers', shouldPlayInBackground: false, allowsRecording: false };
 export async function sesHazirla() {
@@ -47,13 +48,24 @@ export function cal(ad, oran = 1, oyun, soz) {
       (t === 'basari' ? Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success) : t === 'uyari' ? Haptics.notificationAsync(Haptics.NotificationFeedbackType.Warning) : t === 'hafif' ? Haptics.selectionAsync() : Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium)).catch(() => {});
     } catch (e) {}
   }
-  ad = sesBul(ad, oyun, soz);
-  if (!K[ad] || !a.ses) return;
+  const asil = ad; ad = sesBul(ad, oyun, soz);
+  if (!a.ses) return;
+  if (paketli(ad) && !adres(ad)) { // paketi daha açılmamış: açılınca çalar, çok gecikirse ya da açılamazsa oyunun genel sesi duyulur
+    const genel = () => calan(sesBul(asil, oyun), a.ses * oran);
+    let oldu = false; const bekle = setTimeout(() => { if (!oldu) { oldu = true; genel(); } }, 1200);
+    ac(ad).then(() => { if (oldu) return; oldu = true; clearTimeout(bekle); calan(ad, a.ses * oran); }, () => { if (oldu) return; oldu = true; clearTimeout(bekle); genel(); });
+    return;
+  }
+  calan(ad, a.ses * oran);
+}
+function calan(ad, ses) {
+  if (!K[ad] && !adres(ad)) return;
+  if (globalThis.__calinan) globalThis.__calinan.push(ad); // sınama için
   ad = secCesit(ad);
   const i = (sira[ad] = ((sira[ad] || 0) + 1) % 2);
   const p = havuz.al(`${ad}|${i}`);
   if (!p) return;
-  try { p.volume = Math.min(1, a.ses * oran); } catch (e) {}
+  try { p.volume = Math.min(1, ses); } catch (e) {}
   basaSar(p);
 }
 
@@ -64,7 +76,9 @@ function yurut(p, hedef, bitince) {
   ortamZaman = setInterval(() => { try { v += adim; p.volume = Math.max(0, Math.min(1, v)); } catch (e) {} if (++n >= 12) { clearInterval(ortamZaman); if (bitince) bitince(); } }, 60);
 }
 const sil = birak;
+const PAKET_ON = { kaos: 'k', sonviraj: 'v', demirtaht: 'd' };
 export function ortam(oyun) {
+  const on = oyun && PAKET_ON[oyun.split(':')[0]]; if (on && ayarOku().ses) hazirla(on);
   const ad = oyun ? ortamAdi(oyun) : null, v = ayarOku().ortam || 0, yeni = ad && K[ad] && v ? ad : null;
   if (yeni === ortamAd) { if (ortamP && v !== ortamSes) { ortamSes = v; yurut(ortamP, v); } return; }
   if (giden) { sil(giden); giden = null; } // sönmekte olan eski ortam yarıda kalıp çalmayı sürdürmesin

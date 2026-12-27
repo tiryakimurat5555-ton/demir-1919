@@ -64,6 +64,5 @@ for ad, V in S.items():  # birbirine çok benzeyen iki ses kalmasın
     K[ad]['sure'] = round(len(y) / SR, 2); K[ad]['lufs'] = round(float(lufs(y)), 1)
     if not KISA(ad) or len(y) > 1.3 * SR: subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', p, '-c:a', 'aac', '-b:a', '96k', p[:-3] + 'm4a'], check=True); os.remove(p)
 json.dump(K, open(yol, 'w'), ensure_ascii=False, indent=0)
-D = {os.path.basename(f)[:-4]: os.path.basename(f) for f in sorted(glob.glob(C + '/*.*'))}
-open(os.path.join(KOK, 'src', 'ses', 'liste.js'), 'w', encoding='utf-8').write('// araclar/stable-audio/yerlestir.py yazar, elle değiştirme\nexport const K = {\n' + ''.join(f"  {a}: require('../../assets/ses/{D[a]}'),\n" for a in D) + '};\n')
-print('ZAYIF', sorted((k['uyum'], a) for a, k in K.items())[:40]); print('YAKIN', sorted(((k['yakin'][0], a, k['yakin'][1]) for a, k in K.items()), reverse=True)[:25]); print(len(D), sum(os.path.getsize(f) for f in glob.glob(C + '/*')) // 1024, 'KB')
+from listele import listele; listele()
+print('ZAYIF', sorted((k['uyum'], a) for a, k in K.items())[:40]); print('YAKIN', sorted(((k['yakin'][0], a, k['yakin'][1]) for a, k in K.items()), reverse=True)[:25])
