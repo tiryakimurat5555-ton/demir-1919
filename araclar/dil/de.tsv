@@ -1778,3 +1778,673 @@ zehrin ve yanman yarıya iner	dein Gift und dein Brand halbieren sich
 zehrini sil	dein Gift entfernen
 yanmanı sil	deinen Brand entfernen
 kanamanı sil	deine Blutung entfernen
+zehir, yanma ve kanamanı sil	dein Gift, deinen Brand und deine Blutung entfernen
+mana eksiltmesini sil	deinen Manaverlust aufheben
+bir kötü durumunu azalt	einen schlechten Zustand abschwächen
+rakibin sonraki tur saldırıları {0} eksik vurur	die Angriffe des Gegners treffen im nächsten Zug um {0} schwächer
+rakibin elinden bir kart düşür	eine Karte aus der Hand des Gegners abwerfen
+rakibin elinden bir kart destesine döner	eine Karte aus der Hand des Gegners geht in seinen Stapel zurück
+sonraki turuna dek sana vuran {0} zehir alır	bis zu deinem nächsten Zug bekommt, wer dich trifft, {0} Gift
+rakibin bir tuzağını boz	eine Falle des Gegners zerstören
+ölen son iki birimini dirilt	deine letzten zwei gefallenen Einheiten wiederbeleben
+ölen son birimini dirilt	deine letzte gefallene Einheit wiederbeleben
+bir birimini feda et	eine deiner Einheiten opfern
+sonraki tur başı {0} can yenile	{0} Leben zu Beginn deines nächsten Zuges heilen
+destene {0} kartının kopyası karışır	Kopien der Karte {0} kommen in deinen Stapel
+bu tur sonraki Saldırı kartın iki kez işler	deine nächste Angriffskarte in diesem Zug wirkt doppelt
+bu tur sonraki kartın iki kez işler	deine nächste Karte in diesem Zug wirkt doppelt
+o birime {0} hasar	{0} Schaden an dieser Einheit
+etkisini yarıya indir	ihre Wirkung halbieren
+kartı boşa çıkar	die Karte aufheben
+bu tur oynadığın her kart için 2 hasar, en az 4, en çok 10	2 Schaden je Karte, die du in diesem Zug gespielt hast, mindestens 4, höchstens 10
+rakibin yanması artı 3 hasar	Schaden: Brand des Gegners plus 3
+2 hasar, her birimin için 3 fazla	2 Schaden, 3 mehr je Einheit von dir
+zırhının yarısı artı 2 hasar	Schaden: halbe Rüstung plus 2
+zırhın kadar hasar, en çok 10	Schaden so hoch wie deine Rüstung, höchstens 10
+zırhın yarısı kadar artar, en çok 8	deine Rüstung wächst um die Hälfte, höchstens um 8
+dikenin kadar zırh, en az 2	Rüstung so hoch wie deine Dornen, mindestens 2
+son aldığın hasarın yarısı kadar hasar, en çok 6	halb so viel Schaden, wie du zuletzt erlitten hast, höchstens 6
+zırhın kadar hasar, en çok 9	Schaden so hoch wie deine Rüstung, höchstens 9
+her birimin için 4 zırh	4 Rüstung je Einheit von dir
+rakibin zehri artı 2 gerçek hasar	echter Schaden: Gift des Gegners plus 2
+rakibin bütün zırhını sil, silinen her 3 zırh için 1 gerçek hasar	die ganze Rüstung des Gegners entfernen, 1 echter Schaden je 3 entfernte Rüstung
+boş birim yerlerini 2 canlı İskeletle doldur, her biri tur başı 2 hasar	freie Einheitenplätze mit Skeletten mit 2 Leben füllen, jedes macht zu Zugbeginn 2 Schaden
+ölen her birimin için 1 gerçek hasar, en az 2, en çok 6	1 echter Schaden je gefallene Einheit von dir, mindestens 2, höchstens 6
+2 canlı İskelet çağır	ein Skelett mit 2 Leben rufen
+yer varsa 3 canlı Zombi çağır	wenn Platz ist, einen Zombie mit 3 Leben rufen
+kazandığı zırhın yarısı kadar can yitirir	verliert er halb so viel Leben, wie er Rüstung bekommt
+rakibin zehir ve yanma toplamı kadar gerçek hasar, en çok 10	echter Schaden so hoch wie Gift und Brand des Gegners zusammen, höchstens 10
+son iyileştiğin can kadar hasar, en az 5, en çok 10	Schaden so hoch wie deine letzte Heilung, mindestens 5, höchstens 10
+zehrini sil, zehrin artı 3 can yenile	dein Gift entfernen und so viel Leben plus 3 heilen
+zehrini sil, silinen artı 2 hasar	dein Gift entfernen, so viel Schaden plus 2
+elindeki her kart için 2 hasar, en az 6, en çok 14	2 Schaden je Karte auf deiner Hand, mindestens 6, höchstens 14
+saldırı kendi birimine döner, birimi yoksa 3 hasar alır	trifft der Angriff seine eigene Einheit; hat er keine, erleidet er 3 Schaden
+rakibin elinden bir kartı kopyala	eine Karte aus der Hand des Gegners kopieren
+2 canlı Kurt Yavrusu çağır, tur başı 2 hasar. Yer yoksa birimlerin hep 1 fazla vurur	ein Wolfsjunges mit 2 Leben rufen, zu Zugbeginn 2 Schaden. Ohne Platz treffen deine Einheiten dauerhaft um 1 stärker
+4 canlı Küçük Robot çağır, tur başı 1 hasar, 1 zırh. Yer yoksa 3 zırh	einen Kleinen Roboter mit 4 Leben rufen, zu Zugbeginn 1 Schaden und 1 Rüstung. Ohne Platz 3 Rüstung
+2 canlı İskelet çağır, tur başı 1 gerçek hasar. Ölen birimin varsa 3 canlı Zombi, 2 gerçek hasar. Yer yoksa 2 gerçek hasar, 1 can yenile	ein Skelett mit 2 Leben rufen, zu Zugbeginn 1 echter Schaden. Ist eine deiner Einheiten gefallen, ein Zombie mit 3 Leben, 2 echter Schaden. Ohne Platz 2 echter Schaden und 1 Leben heilen
+rakibin zırhını 3 azalt, zırhı yoksa 2 gerçek hasar	die Rüstung des Gegners um 3 senken, ohne Rüstung 2 echter Schaden
+2 can yenile, 3 canlı Şifa Fidanı çağır, tur başı 1 can. Yer yoksa 3 can yenile	2 Leben heilen, einen Heilsetzling mit 3 Leben rufen, zu Zugbeginn 1 Leben. Ohne Platz 3 Leben heilen
+son aldığın hasarın yarısı kadar can yenile, en az 2, en çok 4	halb so viel Leben heilen, wie du zuletzt Schaden erlitten hast, mindestens 2, höchstens 4
+1 kart çek, elindeki bir büyü 1 mana ucuzlasın	1 Karte ziehen, ein Zauber auf deiner Hand kostet 1 Mana weniger
+1 kart çek, 4 mana ve üstüyse 2 hasar	1 Karte ziehen, kostet sie 4 Mana oder mehr, 2 Schaden
+bütün karakterlerin kartlarından biri gelir, 3 mana ve altıysa bedava olur	du bekommst eine zufällige Karte irgendeiner Figur, bis 3 Mana ist sie gratis
+Rakip Saldırı kartı oynayınca	Wenn der Gegner eine Angriffskarte spielt
+Rakip birim indirince	Wenn der Gegner eine Einheit spielt
+Rakip birim ya da tuzak oynayınca	Wenn der Gegner eine Einheit oder Falle spielt
+Rakip kahraman gücünü kullanınca	Wenn der Gegner die Heldenkraft benutzt
+Rakip can yenileyen kart oynayınca iyileşmesi yerine	Wenn der Gegner eine Heilkarte spielt, statt der Heilung
+Rakip zırh kazanınca	Wenn der Gegner Rüstung bekommt
+Bir birim ölünce	Wenn eine Einheit fällt
+Rakip bir turda ikinci kartını oynayınca	Wenn der Gegner in einem Zug seine zweite Karte spielt
+Canın 15 altına inince	Wenn dein Leben unter 15 fällt
+Rakip sana vurunca	Wenn der Gegner dich trifft
+Rakip 4 ve üstü vurunca	Wenn der Gegner mit 4 oder mehr trifft
+Rakip tek vuruşta 5 ve üstü vurunca	Wenn der Gegner mit einem Schlag 5 oder mehr trifft
+Rakip 3 mana ve üstü kart oynayınca	Wenn der Gegner eine Karte ab 3 Mana spielt
+Rakip 4 mana ve üstü kart oynayınca	Wenn der Gegner eine Karte ab 4 Mana spielt
+tur başı	Zugbeginn
+sen kart oynadıkça	sooft du eine Karte spielst
+rakip kart oynadıkça	sooft der Gegner eine Karte spielt
+sen büyü oynadıkça	sooft du einen Zauber spielst
+ikinci kartını oynadığın turda	wenn du in einem Zug deine zweite Karte spielst
+ölünce	beim Fallen
+{0} canlı birim, {1}	Einheit mit {0} Leben, {1}
+ABCÇDEFGĞHIİJKLMNOÖPRSŞTUÜVYZ	ABCÇDEFGĞHIİJKLMNOÖPRSŞTUÜVYZ
+AEİNRLIKDMYUTSBOÜŞZGÇHVĞCÖPFJ	AEİNRLIKDMYUTSBOÜŞZGÇHVĞCÖPFJ
+{0}. kelime. Konu {1}, {2} harf, {3} ile başlıyor.	Wort {0}. Thema {1}, {2} Buchstaben, beginnt mit {3}.
+{0}. kelime. Konu {1}, {2} harf.	Wort {0}. Thema {1}, {2} Buchstaben.
+Kelime {0}. {1} puan.	Das Wort war {0:h}. {1} Punkte.
+Kelime Avı	Wortjagd, auf Türkisch
+Harfleri bul, kelimeyi herkesten önce söyle.	Finde die Buchstaben und sag das Wort vor allen anderen.
+Gizli bir kelimenin konusu ve harf sayısı verilir. Sıran gelince bir harf söylersin.	Von einem geheimen Wort kennst du das Thema und die Zahl der Buchstaben. Wenn du dran bist, sagst du einen Buchstaben.
+Harf kelimede varsa bulunduğu her yer için 10 puan alır ve devam edersin. Yoksa sıra geçer.	Kommt er vor, bekommst du 10 Punkte für jede Stelle und machst weiter. Sonst ist der Nächste dran.
+Kelimeyi bildiğini düşünüyorsan yazarsın. Doğruysa 30 puan ve açılmamış her harf için 10 puan alırsın. Yanlışsa 20 puan kaybeder, sıranı verirsin.	Glaubst du, das Wort zu kennen, schreibst du es auf. Ist es richtig, bekommst du 30 Punkte und 10 für jeden noch verdeckten Buchstaben. Ist es falsch, verlierst du 20 Punkte und deinen Zug.
+Bütün kelimeler bitince en yüksek puan kazanır.	Nach allen Wörtern gewinnt die höchste Punktzahl.
+İlk harf açık	Erster Buchstabe offen
+Kelimenin ilk harfi, geçtiği her yerde baştan açık gelir. Kısa oyun için iyidir.	Der erste Buchstabe des Wortes ist überall, wo er vorkommt, von Anfang an offen. Gut für ein kurzes Spiel.
+İlk harf	Erster Buchstabe
+Açık başlar	Von Anfang an offen
+Kelime sayısı	Anzahl der Wörter
+harf	Buchstabe
+Önce kelimeyi yaz.	Schreib zuerst das Wort.
+Kelime {0} harfli, yazdığın {1} harfli.	Das Wort hat {0} Buchstaben, du hast {1} geschrieben.
+kelimeyi bildi, {0} puan aldı	hat das Wort erraten und {0} Punkte bekommen
+{0} dedi, yanlış	hat {0:h} gesagt, falsch
+{0} yanlış, 20 puan kaybettin	{0:h} ist falsch, du hast 20 Punkte verloren
+{0} harfini buldu, {1}. harf	hat den Buchstaben {0} gefunden, Stelle {1}
+{0} var, {1}. harf	{0} kommt vor, Stelle {1}
+{0} dedi, yok	hat {0} gesagt, kommt nicht vor
+{0} yok	{0} kommt nicht vor
+{0}, {1} harf	{0}, {1} Buchstaben
+Kelime, {0} harf	Wort, {0} Buchstaben
+{0} boş	{0} leer
+boş	leer
+Harfler	Buchstaben
+Var, {0}	Kommt vor, {0}
+Yok, {0}	Kommt nicht vor, {0}
+Kelimeyi söyle	Wort sagen
+Kelime	Wort
+{0}. kelime, toplam {1}. Olmayan harfler {2}.	Wort {0} von {1}. Nicht enthalten: {2}.
+{0}. kelime, toplam {1}.	Wort {0} von {1}.
+Yeşil	Grün
+hedefte {0}. sırada	im Ziel auf Platz {0}
+yolda {0}. karede	unterwegs auf Feld {0}
+Kızma Birader	Mensch ärgere dich nicht
+Altı at, evden çık, turu tamamla.	Würfle eine Sechs, verlass das Haus, schaff die Runde.
+Piyonunu evden çıkarmak için altı atman gerekir. Bütün piyonların evde ya da hedefteyken üç kez deneyebilirsin. Altı atınca evde piyonun varsa çıkarmak zorundasın. Çıkış karesinde duran piyonun, evde başka piyon varken ilk fırsatta ilerlemek zorundadır.	Um eine Figur aus dem Haus zu bringen, brauchst du eine Sechs. Sind alle deine Figuren im Haus oder im Ziel, hast du drei Versuche. Bei einer Sechs musst du eine Figur herausbringen, wenn noch eine im Haus ist. Steht deine Figur auf dem Startfeld und sind noch andere im Haus, musst du sie bei der ersten Gelegenheit weiterziehen.
+Yol kırk karedir. Turu tamamlayan piyon hedefe girer; hedefe tam sayıyla yerleşir ve oradaki piyonların üstünden atlayamaz.	Der Weg hat vierzig Felder. Nach einer Runde geht die Figur ins Ziel; dort muss die Zahl genau passen, und eigene Figuren werden nicht übersprungen.
+Rakip piyonun bulunduğu kareye gelirsen o piyon evine döner. Kendi piyonunun üstüne gelemezsin.	Kommst du auf ein Feld mit einer gegnerischen Figur, muss sie zurück ins Haus. Auf eine eigene Figur kannst du nicht ziehen.
+Altı atan bir kez daha atar. Bütün piyonlarını hedefe ilk sokan kazanır.	Wer eine Sechs würfelt, würfelt noch einmal. Wer zuerst alle Figuren im Ziel hat, gewinnt.
+Bir ile de çıkma	Auch mit einer Eins heraus
+Piyon evden altı ya da birle çıkar. Yeniden atma hakkını yalnız altı verir.	Figuren kommen mit einer Sechs oder einer Eins aus dem Haus. Noch einmal würfeln darf man nur bei einer Sechs.
+Zorunlu kırma	Schlagzwang
+Rakip piyonu evine gönderebiliyorsan başka piyon oynayamazsın.	Kannst du eine gegnerische Figur nach Hause schicken, darfst du keine andere Figur ziehen.
+Evden çıkaran zar	Zahl zum Herauskommen
+Yalnız altı	Nur die Sechs
+Altı ve bir	Sechs und Eins
+Rakip piyonu kırmak	Gegnerische Figur schlagen
+İsteğe bağlı	Freiwillig
+Zorunlu	Pflicht
+Piyon sayısı	Anzahl der Figuren
+oynayacak piyon bulamadı	kann keine Figur ziehen
+{0}. piyonunu evden çıkardı	hat Figur {0} aus dem Haus gebracht
+{0}. piyonunu hedefe soktu	hat Figur {0} ins Ziel gebracht
+{0}. piyonunu {1}. kareye götürdü	hat Figur {0} auf Feld {1} gezogen
+{0}. piyonun evden çıktı	Deine Figur {0} ist aus dem Haus
+{0}. piyonun hedefe girdi	Deine Figur {0} ist im Ziel
+{0}. piyonun {1}. karede	Deine Figur {0} steht auf Feld {1}
+{0} oyuncusunun piyonunu evine gönderdi	hat eine Figur von {0:d} nach Hause geschickt
+hedefte {0} piyon	{0} Figuren im Ziel
+Altı attın, yeniden at	Du hast eine Sechs gewürfelt, noch einmal würfeln
+Zar at, {0} deneme hakkın var	Würfle, du hast {0} Versuche
+Zar {0}	Würfel {0}
+Rakip zar atacak	Dein Gegner würfelt
+Yeniden at	Noch einmal würfeln
+{0} deneme hakkın var	Du hast {0} Versuche
+hedefte {0}	im Ziel {0}
+{0}, evde {1}, yolda {2}, hedefte {3}	{0}, im Haus {1}, unterwegs {2}, im Ziel {3}
+Piyonların	Deine Figuren
+{0}. piyon	Figur {0}
+{0}, hedefe girer, {1} evine döner	{0}, kommt ins Ziel, {1} muss nach Hause
+{0}, hedefe girer	{0}, kommt ins Ziel
+{0}, {1}. kareye gider, {2} evine döner	{0}, zieht auf Feld {1}, {2} muss nach Hause
+{0}, {1}. kareye gider	{0}, zieht auf Feld {1}
+Mangala	Mangala
+Taşlarını dağıt, hazinende en çok taşı sen topla.	Verteile deine Steine und sammle die meisten in deinem Speicher.
+Her oyuncunun altı kuyusu ve bir hazinesi vardır. Her kuyuda dört taşla başlanır.	Jeder hat sechs Mulden und einen Speicher. In jeder Mulde liegen zu Beginn vier Steine.
+Bir kuyunu seçersin. İlk taş aynı kuyuda kalır, diğerleri birer birer sıradaki kuyulara ve hazinene bırakılır; rakibin hazinesi atlanır. Kuyuda tek taş varsa yandaki kuyuya geçer.	Du wählst eine deiner Mulden. Der erste Stein bleibt dort, die übrigen legst du einzeln in die folgenden Mulden und in deinen Speicher; der Speicher des Gegners wird übersprungen. Liegt nur ein Stein in der Mulde, kommt er in die nächste.
+Son taş hazinene gelirse bir kez daha oynarsın.	Kommt der letzte Stein in deinen Speicher, bist du noch einmal dran.
+Son taş rakibin bir kuyusunda taş sayısını çift yaparsa o kuyudaki bütün taşları alırsın.	Macht der letzte Stein die Zahl in einer Mulde des Gegners gerade, bekommst du alle Steine dieser Mulde.
+Son taş kendi boş kuyuna gelirse ve karşısındaki kuyuda taş varsa ikisini de alırsın.	Kommt der letzte Stein in deine eigene leere Mulde und liegen gegenüber Steine, bekommst du beides.
+Kuyuları ilk boşalan oyuncu, rakibinin kuyularında kalan taşları da alır. Hazinesinde çok taş olan eli kazanır.	Wer zuerst leere Mulden hat, bekommt auch die Steine in den Mulden des Gegners. Wer mehr Steine im Speicher hat, gewinnt die Runde.
+Kalah	Kalaha
+Dünyada en yaygın türdür. İlk taş kuyuda kalmaz, hepsi sonraki kuyulardan başlayarak dağıtılır. Çift yapma kuralı yoktur. El bitince kuyularda kalan taşlar sahibinin hazinesine gider.	Die weltweit häufigste Art. Der erste Stein bleibt nicht liegen, alle werden ab der nächsten Mulde verteilt. Die Regel mit der geraden Zahl gibt es nicht. Am Ende gehen übrige Steine in den Speicher ihres Besitzers.
+Türkiye turnuvalarında iki eli alan kazanır ve eller sırayla başlanır. Bunun için kaç el kazanan alır seçeneğini iki yap.	Bei Turnieren in der Türkei gewinnt, wer zwei Runden holt, und der Beginn wechselt. Stell dafür die nötigen Siege auf zwei.
+Türk mangalası	Türkische Mangala
+Kaç el kazanan alır	Nötige Rundensiege
+{0}. kuyudan {1} taş dağıttı	hat {1} Steine aus Mulde {0} verteilt
+rakibin kuyusunu çift yapıp {0} taş aldı	hat eine Mulde des Gegners gerade gemacht und {0} Steine bekommen
+boş kuyuya gelip karşısıyla birlikte {0} taş aldı	ist in einer leeren Mulde gelandet und hat mit der gegenüber {0} Steine bekommen
+{0} kuyularını boşalttı. Hazineler: {1} {2}, {3} {4}.	Die Mulden von {0} sind leer. Speicher: {1} {2}, {3} {4}.
+Kuyuların boşaldı. Hazineler: {0} {1}, {2} {3}.	Deine Mulden sind leer. Speicher: {0} {1}, {2} {3}.
+El berabere, yeniden dağıtılıyor.	Die Runde ist unentschieden, es wird neu verteilt.
+taş	Stein
+son taşı hazinesine bıraktı, yeniden oynuyor	hat den letzten Stein in den Speicher gelegt und ist noch einmal dran
+Son taş hazinende, yeniden oynuyorsun	Der letzte Stein ist in deinem Speicher, du bist noch einmal dran
+, yeniden oynarsın	, du bist noch einmal dran
+, {0} taş alırsın	, du bekommst {0} Steine
+{0}. kuyun, {1} taş{2}	Deine Mulde {0}, {1} Steine{2}
+{0}. kuyun, {1} taş	Deine Mulde {0}, {1} Steine
+{0}. kuyun, boş{1}	Deine Mulde {0}, leer{1}
+{0}. kuyun, boş	Deine Mulde {0}, leer
+{0}. kuyu, {1} taş{2}	Mulde {0}, {1} Steine{2}
+{0}. kuyu, {1} taş	Mulde {0}, {1} Steine
+{0}. kuyu, boş{1}	Mulde {0}, leer{1}
+{0}. kuyu, boş	Mulde {0}, leer
+Hazinende {0} taş, rakipte {1}	{0} Steine in deinem Speicher, {1} beim Gegner
+hazinede {0} taş, aldığı {1} el	{0} Steine im Speicher, {1} Runden gewonnen
+hazinede {0} taş	{0} Steine im Speicher
+Kuyular	Mulden
+{0}, {1} yerine	{0}, anstelle von {1}
+Perlere göre	Nach Sätzen
+Renge göre	Nach Farbe
+Sayıya göre	Nach Zahl
+{0}. el. Gösterge {1}, okey {2}. {3} başlıyor.	Runde {0}. Anzeigestein {1}, Okey {2}. {3} beginnt.
+Perlerini tamamla, son taşı ortaya at.	Vervollständige deine Sätze und wirf den letzten Stein in die Mitte.
+Dört renkte 1’den 13’e ikişer taş ve iki sahte okey vardır. Göstergenin bir büyüğü okeydir; okey her taşın yerine geçer. Sahte okey, okey olan taşın kendi değerini taşır.	Es gibt Steine von 1 bis 13 in vier Farben, jeden zweimal, und zwei falsche Joker. Der Stein eins über dem Anzeigestein ist der Okey; er ersetzt jeden Stein. Der falsche Joker steht für den Wert, den der Okey-Stein eigentlich hat.
+Başlayan 15, diğerleri 14 taş alır. Sıran gelince ortadan ya da solundaki oyuncunun attığı taştan birini alır, sonra bir taş atarsın.	Wer beginnt, bekommt 15, die anderen 14 Steine. Wenn du dran bist, nimmst du einen Stein aus der Mitte oder den, den der Spieler links von dir abgeworfen hat, und wirfst dann einen ab.
+Eldeki 14 taşın hepsini perlere ayırınca bitersin. Per, aynı renkten en az üç ardışık sayı ya da aynı sayının üç dört ayrı rengidir. 12, 13, 1 olur; 13, 1, 2 olmaz. Yedi çiftle de bitilir.	Du bist fertig, wenn alle 14 Steine in Sätzen liegen. Ein Satz sind mindestens drei aufeinanderfolgende Zahlen einer Farbe oder dieselbe Zahl in drei oder vier Farben. 12, 13, 1 geht; 13, 1, 2 nicht. Auch sieben Paare reichen.
+Bitebilecek durumdayken Bitir düğmesi çıkar. Taşlarını perlere, renge ya da sayıya göre dizdirebilirsin.	Kannst du beenden, erscheint die Taste Beenden. Deine Steine lassen sich nach Sätzen, Farbe oder Zahl ordnen.
+Herkes aynı puanla başlar. Normal bitişte rakipler 2, okey atarak ya da çiftle bitişte 4 puan kaybeder. Bir oyuncunun puanı bitince en yüksek puan kazanır. Ortadaki taşlar biterse el puansız kapanır.	Alle beginnen mit gleich vielen Punkten. Bei normalem Ende verlieren die Gegner 2, beim Ende mit abgeworfenem Okey oder mit Paaren 4 Punkte. Hat jemand keine Punkte mehr, gewinnt die höchste Punktzahl. Sind die Steine in der Mitte aufgebraucht, endet die Runde ohne Wertung.
+Göstergenin eşi sendeyse ilk taşını almadan önce gösterebilirsin; rakipler 1 puan kaybeder.	Hast du den gleichen Stein wie der Anzeigestein, kannst du ihn vor deinem ersten Nehmen zeigen; die Gegner verlieren 1 Punkt.
+Renkli okey	Farbiges Okey
+Bütün taşları aynı renkten olan bitişte rakiplerin kaybettiği puan iki katına çıkar: 4, okey atarak ya da çiftle biterse 8.	Haben beim Beenden alle Steine dieselbe Farbe, verlieren die Gegner doppelt so viel: 4, mit abgeworfenem Okey oder Paaren 8.
+Karşılıklı oturanlar ortaktır. Biri bitince ya da gösterge gösterince yalnız karşı takım puan kaybeder.	Gegenübersitzende spielen zusammen. Beendet einer oder zeigt den Anzeigestein, verliert nur das andere Team Punkte.
+Başlangıç puanı	Startpunkte
+Gösterge gösterme	Anzeigestein zeigen
+yerden	vom Tisch
+göstergeyi gösterdi, {0}	hat den Anzeigestein gezeigt, {0}
+Rakiplerden 1 puan düştü. {0}.	Die Gegner verlieren 1 Punkt. {0}.
+ortadan taş çekti	hat aus der Mitte gezogen
+yerden {0} aldı	hat {0} vom Tisch genommen
+okey atarak bitti	hat mit abgeworfenem Okey beendet
+çiftle bitti	hat mit Paaren beendet
+{0} atarak bitti	hat mit {0} beendet
+Okey atarak bitirdin	Du hast mit abgeworfenem Okey beendet
+Çiftle bitirdin	Du hast mit Paaren beendet
+{0} atarak bitirdin	Du hast mit {0} beendet
+Bütün taşlar aynı renk, puan iki katı.	Alle Steine haben dieselbe Farbe, die Punkte zählen doppelt.
+Rakiplerden {0} puan düştü. {1}.	Die Gegner verlieren {0} Punkte. {1}.
+Ortada taş kalmadı, el berabere bitti.	In der Mitte sind keine Steine mehr, die Runde endet unentschieden.
+Çiftlerin, {0} çift	Deine Paare, {0} Paare
+Perlerin, {0} per	Deine Sätze, {0} Sätze
+Kalan taşların	Deine übrigen Steine
+Boşta taşın yok	Du hast keine übrigen Steine
+Istakan	Dein Brett
+Göstergeyi göster	Anzeigestein zeigen
+Ortadan çek	Aus der Mitte ziehen
+Yerden {0} al	{0} vom Tisch nehmen
+Bitir, {0} at	Beenden, {0} abwerfen
+Bir taş at	Wirf einen Stein ab
+Taş al	Nimm einen Stein
+Ortada {0} taş	{0} Steine in der Mitte
+Gösterge {0}	Anzeigestein {0}
+Gösterge	Anzeigestein
+{0} attı: {1}	{0} hat abgeworfen: {1}
+Okey {0}. Ortada {1} taş var. {2}. el. Son atılanlar: {3}.	Okey {0}. {1} Steine in der Mitte. Runde {2}. Zuletzt abgeworfen: {3}.
+Okey {0}. Ortada {1} taş var. {2}. el.	Okey {0}. {1} Steine in der Mitte. Runde {2}.
+Dış kat	Außenring
+İç kat	Innenring
+tamir	Reparatur
+maden	Bergwerk
+kalkanını açtı	hat den Schild aktiviert
+{0}, {1} hasar aldı, gövdesi {2}	hat {1} Schaden genommen, {0}, Rumpf {2}
+{0} hasar aldı, gövdesi {1}	hat {0} Schaden genommen, Rumpf {1}
+{0}, {1} hasar aldın, gövden {2}	{0}, du hast {1} Schaden genommen, dein Rumpf: {2}
+{0} hasar aldın, gövden {1}	Du hast {0} Schaden genommen, dein Rumpf: {1}
+dağıldı, bir tur tamirde bekleyecek	ist zerstört und wartet eine Runde in der Reparatur
+Gemin dağıldı, bir tur tamirde bekleyeceksin	Dein Schiff ist zerstört, du wartest eine Runde in der Reparatur
+gemisini yitirdi, elendi	hat das Schiff verloren und ist ausgeschieden
+Gemini yitirdin, elendin	Du hast dein Schiff verloren und bist ausgeschieden
+saldırıdan gizlendi	hat sich vor dem Angriff versteckt
+Saldırıdan gizlendin	Du hast dich vor dem Angriff versteckt
+saldırıyı kalkanıyla tuttu	hat den Angriff mit dem Schild abgewehrt
+{0} oyuncusundan 1 kredi çaldı	hat {0:d} 1 Credit gestohlen
+bir kartını yitirdi	hat eine Karte verloren
+{0} kartını yitirdin	Du hast die Karte {0} verloren
+lazer	Laser
+{0} modülünü {1}. seviyeye yükseltti	hat {0} auf Stufe {1} verbessert
+{0} {1}. seviyeye çıktı	{0} ist jetzt auf Stufe {1}
+{0} zaten var diye 2 kredi aldı	hat {0} schon und bekommt 2 Credits
+{0} sende var, 2 kredi aldın	{0} hast du schon, du bekommst 2 Credits
+{0} yerine {1} aldı	hat statt {0} jetzt {1}
+{0} bölgesini bıraktı	hat das Gebiet {0} aufgegeben
+{0} bölgesini aldı, 2 puan	hat das Gebiet {0} genommen, 2 Punkte
+{0} senin oldu, 2 puan	{0} gehört jetzt dir, 2 Punkte
+Kara Delik'e girdi, kalkanı kurtardı, dış kata savruldu	ist ins Schwarze Loch geraten, der Schild hat gerettet, jetzt im Außenring
+Kara Delik'e girdin, kalkanın kurtardı. Dış kat 0. karedesin	Du bist ins Schwarze Loch geraten, dein Schild hat dich gerettet. Du bist im Außenring auf Feld 0
+Kara Delik'ten zararsız çıktı, dış kata savruldu	ist dem Schwarzen Loch ohne Schaden entkommen, jetzt im Außenring
+Kara Delik zarar vermedi. Dış kat {0}. karedesin	Das Schwarze Loch hat keinen Schaden gemacht. Du bist im Außenring auf Feld {0}
+Kara Delik'e düştü, 1 puan yitirdi	ist ins Schwarze Loch gestürzt und hat 1 Punkt verloren
+Kara Delik'e düştün, 1 puan gitti. Dış kat {0}. karedesin	Du bist ins Schwarze Loch gestürzt, 1 Punkt ist weg. Du bist im Außenring auf Feld {0}
+motor	Antrieb
+Mıknatıs Kuşağı'ndan geçerken 1 kredisini {0} oyuncusuna kaptırdı	hat im Magnetgürtel 1 Credit an {0:a} verloren
+Mıknatıs Kuşağı 1 kredini çekti	Der Magnetgürtel hat dir 1 Credit abgezogen
+mayının yanından hayalet gibi geçti	ist wie ein Geist an der Mine vorbeigeflogen
+hafif gemisiyle mayından sıyrıldı	ist mit dem leichten Schiff der Mine ausgewichen
+mayına çarptı, kalkanı tuttu	ist auf eine Mine geflogen, der Schild hat gehalten
+mayına çarptı	ist auf eine Mine geflogen
+çapadan sıyrıldı	ist dem Anker entkommen
+çekim çapasına takıldı, sonraki tur yavaş	hängt am Gravitationsanker, nächster Zug langsam
+Çekim çapasına takıldın, sonraki tur yavaşsın	Du hängst am Gravitationsanker, dein nächster Zug ist langsam
+gümrük kilidine 2 kredi ödedi	hat 2 Credits an der Zollsperre gezahlt
+gümrük kilidini kartıyla geçti	ist mit einer Karte durch die Zollsperre gekommen
+gümrük kilidinde durdu	ist an der Zollsperre stehen geblieben
+meteor	Meteor
+meteoru kalkanıyla tuttu	hat den Meteor mit dem Schild abgewehrt
+meteora çarptı	wurde vom Meteor getroffen
+kare	Felder
+{0} {1}. kareye geldi: {2}	ist angekommen: {0}, Feld {1}, {2}
+{0} {1}. kare, {2}	{0}, Feld {1}, {2}
+2 kredi aldı	hat 2 Credits bekommen
+kozmik	kosmisch
+radyasyonu kalkanıyla tuttu	hat die Strahlung mit dem Schild abgewehrt
+radyasyona girdi	ist in die Strahlung geraten
+solucan deliğinden geçti, iç kat {0}. karede, {1} puan	ist durch das Wurmloch geflogen, Innenring Feld {0}, {1} Punkte
+Solucan deliğinden geçtin, iç kat {0}. karedesin, {1} puan	Du bist durch das Wurmloch geflogen, jetzt Innenring Feld {0}, {1} Punkte
+çekirdek madeninden 4 puan aldı	hat 4 Punkte aus der Kernmine bekommen
+kristal	Kristall
+{0} karşısında {1}, gücü {2}.	{0} trifft auf {1}, Stärke {2}.
+Karşında {0}. Gücü {1}. Yenilirsen {2}, yenersen {3}.	Vor dir: {0}. Stärke {1}. Bei Niederlage {2}, bei Sieg {3}.
+tamir oldu, gövdesi {0}	wurde repariert, Rumpf {0}
+Tamir oldun, gövden {0}	Du wurdest repariert, dein Rumpf: {0}
+sahte sinyale aldandı, 2 kredi yitirdi	ist auf das falsche Signal hereingefallen und hat 2 Credits verloren
+zırhlı gövdesiyle vergi ödemedi	zahlt dank gepanzertem Rumpf keine Steuer
+{0} oyuncusuna {1} kredi vergi ödedi	hat {1} Credits Steuer an {0:a} gezahlt
+buzda yavaşladı	ist auf dem Eis langsamer geworden
+Buzda yavaşladın, sonraki turun yarım hız	Du bist auf dem Eis langsamer geworden, dein nächster Zug hat halbes Tempo
+topçu kulesinden {0} oyuncusuna ateş etti	hat vom Geschützturm auf {0:a} geschossen
+{0} kozmik olay açtı: {1}, {2}.	{0} hat ein kosmisches Ereignis ausgelöst: {1}, {2}.
+Kozmik olay: {0}, {1}.	Kosmisches Ereignis: {0}, {1}.
+güneş patlamasında	bei der Sonneneruption
+kalkanını yitirdi	hat den Schild verloren
+iç kat {0}. kareye çekildi	wurde auf Innenring Feld {0} gezogen
+4 kredi aldı	hat 4 Credits bekommen
+radyasyon sızıntısında	beim Strahlungsleck
+enkaza çarptı	ist gegen Trümmer geflogen
+Kara Delik'e doğru çekildi	wurde zum Schwarzen Loch gezogen
+bir tur {0} modülünü kullanamaz	kann {0} eine Runde lang nicht benutzen
+{0} modülün bir tur çalışmaz	{0}: eine Runde lang außer Betrieb
+{0} {1}, {2} {3} attı.	{0} hat {1} geworfen, {2} hat {3} geworfen.
+{0} kredi aldı	hat {0} Credits bekommen
+3 gövde, 2 kredi aldı	hat 3 Rumpf und 2 Credits bekommen
+aşırı ısındı	ist überhitzt
+{0} modülü {1}. seviyeye düştü	hat eine Stufe verloren: {0} ist jetzt auf Stufe {1}
+{0} {1}. seviyeye düştü	{0} ist auf Stufe {1} gefallen
+Keşif yapılıyor. {0} buldu: {1}, {2}.	Erkundung läuft. {0} hat gefunden: {1}, {2}.
+Keşif yapılıyor. {0}: {1}.	Erkundung läuft. {0}: {1}.
+drone	Drohne
+{0} kartını yaktı	hat die Karte {0} verbrannt
+{0} attı, toplam {1}	hat {0} geworfen, Summe {1}
+hasarı kalkanıyla tuttu	hat den Schaden mit dem Schild abgewehrt
+{0} karşısında kazandı: {1}	hat gegen {0} gewonnen: {1}
+{0} karşısında yenildi	hat gegen {0} verloren
+{0} oyuncusuyla buluştu, ikisi de 1 gövde onarıldı	hat {0:a} getroffen, beide wurden um 1 Rumpf repariert
+{0} oyuncusuyla buluştun, ikiniz de 1 gövde onarıldınız	Du hast {0} getroffen, ihr wurdet beide um 1 Rumpf repariert
+İt dalaşı: {0} {1}, {2} {3}.	Luftkampf: {0} {1}, {2} {3}.
+Kimse üstün gelemedi.	Niemand war überlegen.
+it dalaşını kazandı	hat den Luftkampf gewonnen
+dalaşı yitirdi	hat den Luftkampf verloren
+Saldırı Dronu'yla {0} oyuncusuna ateş etti	hat mit der Angriffsdrohne auf {0:a} geschossen
+Casus Dronu'yla {0} oyuncusundan 1 kredi çaldı	hat mit der Spionagedrohne {0:d} 1 Credit gestohlen
+önündeki mayını temizledi	hat die Mine voraus geräumt
+Çekim Dronu'yla Kara Delik'i itti	hat mit der Gravitationsdrohne das Schwarze Loch weggeschoben
+tamirden çıktı, dış kat 0. karede	ist fertig repariert, Außenring Feld 0
+Gemin onarıldı, dış kat 0. karedesin. Bu tur bekliyorsun	Dein Schiff ist repariert, du bist im Außenring auf Feld 0. Diese Runde wartest du
+son	letzter
+gelir topladı, {0} kredisi, {1} puanı var	hat Einnahmen bekommen und hat jetzt {0} Credits und {1} Punkte
+{0} kredi, {1} puan gelir. {2} kredin, {3} puanın var	Einnahmen: {0} Credits, {1} Punkte. Du hast {2} Credits und {3} Punkte
+{0} kredi,  gelir. {1} kredin, {2} puanın var	Einnahmen: {0} Credits. Du hast {1} Credits und {2} Punkte
+{0} kredi{1} puan gelir. {2} kredin, {3} puanın var	Einnahmen: {0} Credits{1} Punkte. Du hast {2} Credits und {3} Punkte
+{0} kredi gelir. {1} kredin, {2} puanın var	Einnahmen: {0} Credits. Du hast {1} Credits und {2} Punkte
+, {0} puan gelir. {1} kredin, {2} puanın var	, Einnahmen: {0} Punkte. Du hast {1} Credits und {2} Punkte
+,  gelir. {0} kredin, {1} puanın var	, Einnahmen. Du hast {0} Credits und {1} Punkte
+{0} puan gelir. {1} kredin, {2} puanın var	Einnahmen: {0} Punkte. Du hast {1} Credits und {2} Punkte
+gelir. {0} kredin, {1} puanın var	Einnahmen. Du hast {0} Credits und {1} Punkte
+Kara Delik'in çekiminde	im Sog des Schwarzen Lochs
+kilitli, bu tur gidemez	ist gesperrt und kann diese Runde nicht ziehen
+Gemin kilitli, bu tur gidemezsin	Dein Schiff ist gesperrt, du kannst diese Runde nicht ziehen
+{0}. tur. Kara Delik iç kat {1}. karede.	Runde {0}. Das Schwarze Loch ist auf Innenring Feld {1}.
+Yörünge kayması! İç kat iki kare döndü.	Umlaufverschiebung! Der Innenring hat sich um zwei Felder gedreht.
+{0} üstüne meteor düştü.	Ein Meteor ist eingeschlagen: {0}.
+Galaktik döngü: {0}, {1}.	Galaktischer Zyklus: {0}, {1}.
+Galaktik ihale: {0}. Gizli teklifler alınıyor.	Galaktische Auktion: {0}. Geheime Gebote werden abgegeben.
+Kimse teklif vermedi, ihale kapandı.	Niemand hat geboten, die Auktion ist beendet.
+ihaleyi {0} krediyle kazandı: {1}	hat die Auktion mit {0} Credits gewonnen: {1}
+{0}. maç bitti. {1} kazandı.	Spiel {0} ist vorbei. {1} hat gewonnen.
+{0}. maç bitti. Maçı kazandın.	Spiel {0} ist vorbei. Du hast es gewonnen.
+maç	Spiel
+kredi	Credit
+{0} oyuncusuna {1} oynadı	hat gegen {0:a} gespielt: {1}
+Mayın {0}. karede.	Die Mine liegt auf Feld {0}.
+{0} karesinde çekim çapası var.	Auf Feld {0} liegt ein Gravitationsanker.
+{0} karesinde sinyal bozucu var.	Auf Feld {0} steht ein Störsender.
+Gemin kilitlendi, sonraki tur gidemezsin	Dein Schiff ist gesperrt, im nächsten Zug kannst du nicht ziehen
+Kara Delik iç kat {0}. karede.	Das Schwarze Loch ist auf Innenring Feld {0}.
+{0} kredi çaldı	hat {0} Credits gestohlen
+{0} iki tur gelir vermeyecek.	{0} bringt zwei Runden lang keine Einnahmen.
+dış kat {0}. kareye fırladı	wurde auf Außenring Feld {0} geschleudert
+{0}. kareye itildi	wurde auf Feld {0} geschoben
+{0} modülünden bir seviye çaldı	hat eine Stufe gestohlen: {0}
+{0} {1}. kareye geçti	ist jetzt auf {0}, Feld {1}
+{0} puan topladı	hat {0} Punkte gesammelt
+{0} ve {1} attı	hat {0} und {1} geworfen
+{0} ile {1} el değiştirdi.	{0} und {1} haben die Hände getauscht.
+süper yeteneğini kullandı: {0}	hat die Superfähigkeit benutzt: {0}
+Süper yeteneğin: {0}	Deine Superfähigkeit: {0}
+{0} kredi, {1} puan topladı	hat {0} Credits und {1} Punkte gesammelt
+{0} kredi topladı	hat {0} Credits gesammelt
+iç kata geçti	ist in den Innenring gewechselt
+dış kata geçti	ist in den Außenring gewechselt
+{0} {1}. karedesin	Du bist auf {0}, Feld {1}
+{0} oyuncusunun bölgesini ele geçirdi	hat ein Gebiet von {0:d} erobert
+fazla kartını attı	hat eine überzählige Karte abgelegt
+bir kartını değiştirdi	hat eine Karte getauscht
+sensörüyle olayı değiştirdi	hat das Ereignis mit dem Sensor geändert
+korsanlara 3 kredi ödedi	hat den Piraten 3 Credits gezahlt
+3 krediye 4 gövde aldı	hat für 3 Credits 4 Rumpf bekommen
+2 gövdeye 4 kredi aldı	hat für 2 Rumpf 4 Credits bekommen
+3 kredi ödeyip kurtuldu	hat sich mit 3 Credits freigekauft
+{0} modülü bir seviye düştü	hat eine Stufe verloren: {0}
+{0} bir seviye düştü	{0} ist um eine Stufe gefallen
+5 puan aldı, sonraki tur bekleyecek	hat 5 Punkte bekommen und setzt nächste Runde aus
+5 puan aldın, sonraki tur bekleyeceksin	Du hast 5 Punkte bekommen und setzt nächste Runde aus
+{0} {1}. kareye ışınlandı	hat sich teleportiert: {0}, Feld {1}
+teklifini verdi	hat ein Gebot abgegeben
+{0} kredi teklif verdin	Du hast {0} Credits geboten
+{0} bölgesine uzay üssü kurdu	hat im Gebiet {0} eine Raumbasis gebaut
+{0} attı, {1} kare gidiyor	hat {0} geworfen und zieht {1} Felder
+{0} attın, {1} kare gidiyorsun	Du hast {0} geworfen und ziehst {1} Felder
+hologram tuzağına düştü, sonraki tur kilitli	ist in die Hologrammfalle geraten und im nächsten Zug gesperrt
+Hologram tuzağına düştün, sonraki tur kilitlisin	Du bist in die Hologrammfalle geraten und im nächsten Zug gesperrt
+gemisini seçti: {0}	hat ein Schiff gewählt: {0}
+{0} senin	{0} gehört dir
+Olay Ufku	Ereignishorizont
+Uzay gemini geliştir, bölgeleri ele geçir, Kara Delik'ten kaç. 30 puana ilk varan ya da son kalan kazanır.	Bau dein Raumschiff aus, erobere Gebiete, entkomme dem Schwarzen Loch. Wer zuerst 30 Punkte hat oder übrig bleibt, gewinnt.
+Harita iç içe iki kattır: 24 karelik dış kat ve daha tehlikeli, daha kazançlı 16 karelik iç kat. Dört kapı iki katı birbirine bağlar.	Die Karte besteht aus zwei Ringen: dem Außenring mit 24 Feldern und dem gefährlicheren, lohnenderen Innenring mit 16 Feldern. Vier Tore verbinden sie.
+Her oyuncu bir gemi seçer. Gövden biterse elenirsin. Kredinle bölge alır, modül geliştirir, engel kurarsın. 30 puana varılan tur tamamlanınca en yüksek puan kazanır.	Jeder wählt ein Schiff. Ohne Rumpf scheidest du aus. Mit Credits nimmst du Gebiete, verbesserst Module und legst Hindernisse. Sobald jemand 30 Punkte hat, wird die Runde beendet; die höchste Punktzahl gewinnt.
+Sıran gelince bölgelerin gelir verir, dronelar çalışır. Sonra en çok iki kart oynar, modül yükseltir, lazer atarsın. Zar atınca gemin ilerler ve bastığın kare işler.	Wenn du dran bist, bringen deine Gebiete Einnahmen, und deine Drohnen arbeiten. Dann kannst du bis zu zwei Karten spielen, Module verbessern und mit dem Laser schießen. Nach dem Würfeln fliegt dein Schiff, und das Feld wirkt.
+Boş sektör dış katta 3, iç katta 4 krediye senin olur ve 2 puan verir. Rakibin sektörüne basan vergi öder; 5 krediye ele geçirebilir. En çok 6 bölgen olur, yedinciyi alınca en eskisini bırakırsın.	Ein freier Sektor kostet im Außenring 3, im Innenring 4 Credits und bringt 2 Punkte. Wer auf fremde Sektoren kommt, zahlt Steuer und kann sie für 5 Credits erobern. Du kannst höchstens 6 Gebiete haben; beim siebten gibst du das älteste auf.
+Kendi sektörünü 4 krediye uzay üssüne çevirebilirsin: gelir ve vergi 1 artar, ele geçirmesi 3 kredi pahalanır.	Einen eigenen Sektor kannst du für 4 Credits zur Raumbasis machen: Einnahmen und Steuer steigen um 1, eine Eroberung kostet 3 Credits mehr.
+Kapıda duran 2 kredi alır ve kat değiştirebilir. Kapının üstünden geçerken kat değiştirmek 1 kredidir.	Wer auf einem Tor hält, bekommt 2 Credits und kann den Ring wechseln. Wechseln beim Überfliegen kostet 1 Credit.
+Kara Delik her tur iç katta bir kare ilerler. Yakaladığı gemi 3 gövde, 1 puan yitirir ve dış kata savrulur. Bir kare yakınında tur başlatan 1 gövde yitirir; 2. seviye kalkan bundan korur.	Das Schwarze Loch rückt jede Runde ein Feld im Innenring vor. Erwischt es ein Schiff, kostet das 3 Rumpf und 1 Punkt, und das Schiff landet im Außenring. Wer seinen Zug ein Feld daneben beginnt, verliert 1 Rumpf; ein Schild der Stufe 2 schützt davor.
+Her üç turda bir iç kat iki kare döner, kapılar yerinde kalır. Her dört turda bir uzayın koşulu değişir ve gizli teklifli bir ihale açılır.	Alle drei Runden dreht sich der Innenring um zwei Felder, die Tore bleiben. Alle vier Runden ändert sich die Lage im All, und es gibt eine Auktion mit geheimen Geboten.
+{0} modülü: {1}.	{0}: {1}.
+{0}. seviye, {1}	Stufe {0}, {1}
+Modülün ikinci seviyesi 4, üçüncüsü 6, dördüncüsü 8 kredidir, sonra ikişer artar. Lazer üçüncü seviyede durur. İki modülü dördüncü seviyeye varan gemi ağırlaşır: kapı 1 kredi pahalanır, Kara Delik iki kareden çeker.	Stufe zwei eines Moduls kostet 4, Stufe drei 6, Stufe vier 8 Credits, danach je 2 mehr. Der Laser endet bei Stufe drei. Mit zwei Modulen auf Stufe vier wird das Schiff schwer: Tore kosten 1 Credit mehr, und das Schwarze Loch zieht aus zwei Feldern Entfernung.
+Engeller: {0}. Mayının yerini yalnız kuran bilir.	Hindernisse: {0}. Wo eine Mine liegt, weiß nur, wer sie gelegt hat.
+Rakiple aynı karede durursan it dalaşı olur: büyük atan 1 kredi alır, küçük atan 2 hasarla bir kare geri düşer.	Hältst du auf dem Feld eines Gegners, gibt es einen Luftkampf: Der höhere Wurf bekommt 1 Credit, der niedrigere nimmt 2 Schaden und fällt ein Feld zurück.
+Düşman karesinde zar atarsın. Zarın ve lazer seviyen düşmanın gücüne yeterse ödülü alırsın. Bir saldırı kartı yakmak zara 2 ekler.	Auf Feindfeldern würfelst du. Reichen Wurf und Laserstufe gegen die Stärke des Feindes, bekommst du die Belohnung. Eine verbrannte Angriffskarte gibt 2 zum Wurf dazu.
+Kalkan gelen bir saldırıyı tutar ve söner. Bir turda aynı rakibe lazer, torpido ve salvodan yalnız biri işler.	Der Schild wehrt einen Angriff ab und erlischt. Pro Zug wirkt gegen denselben Gegner nur eines von Laser, Torpedo und Salve.
+Gemi: {0}	Schiff: {0}
+{0} gövde, {1} kredi. {2}. Süper yeteneği {3}: {4}. Dört turda bir kullanılır.	{0} Rumpf, {1} Credits. {2}. Superfähigkeit {3}: {4}. Alle vier Runden einsetzbar.
+Dronelar	Drohnen
+Galaktik döngü	Galaktischer Zyklus
+Takımlı	Im Team
+Dört ya da altı kişiyle. Birer atlayarak oturanlar takımdır, puanlar toplanır, hedef 50 olur. Arkadaşınla aynı karede buluşunca ikiniz de 1 gövde onarılırsınız.	Für vier oder sechs Personen. Jeder Zweite gehört zum selben Team, die Punkte werden addiert, das Ziel ist 50. Trefft ihr euch auf einem Feld, werdet ihr beide um 1 Rumpf repariert.
+Mod	Modus
+Herkes tek başına	Jeder für sich
+Hedef puan	Zielpunktzahl
+20, hızlı	20, schnell
+Maç sayısı	Anzahl der Spiele
+Tek maç	Ein Spiel
+3 maç	3 Spiele
+5 maç	5 Spiele
+Kara Delik	Schwarzes Loch
+Turda 1 kare	1 Feld pro Runde
+Turda 2 kare	2 Felder pro Runde
+Elenme	Ausscheiden
+Sınırsız modül	Module ohne Grenze
+İç kat dönüşü	Drehung des Innenrings
+Galaktik ihale	Galaktische Auktion
+İt dalaşı	Luftkampf
+Keşif ve düşman kareleri	Erkundungs- und Feindfelder
+Zengin başlangıç	Reicher Start
+{0} kartları	Karten: {0}
+Kart kuralları	Kartenregeln
+{0} oyuncusuna lazer attı	hat mit dem Laser auf {0:a} geschossen
+bir bölgesine mayın kurdu	hat in einem eigenen Gebiet eine Mine gelegt
+{0} karesine mayın kurdun	Du hast eine Mine gelegt: {0}
+{0} karesine {1} kurdu	hat auf {0} gebaut: {1}
+hurda pazarından bir kart aldı	hat eine Karte vom Schrottmarkt genommen
+kuleyle Kara Delik'i itti	hat mit dem Turm das Schwarze Loch weggeschoben
+kalkan açık	Schild aktiv
+{0} tur kilitli	{0} Runden gesperrt
+yavaş	langsam
+görünmez	unsichtbar
+zırhlı	gepanzert
+{0} tur Kara Delik koruması	{0} Runden Schutz vor dem Schwarzen Loch
+kapı kilitli	Tor gesperrt
+droneları uykuda	Drohnen im Schlaf
+tamirde	in Reparatur
+modülü kapalı	Modul aus
+{0}, arkadaşın	{0}, in deinem Team
+Kara Delik burada	Das Schwarze Loch ist hier
+burada {0}	hier: {0}
+boş, {0} kredi	frei, {0} Credits
+{0}, uzay üssü	{0}, Raumbasis
+{0} gövde, {1} kredi, {2} puan	{0} Rumpf, {1} Credits, {2} Punkte
+{0} gövde, {1} kredi, {2} / {3} puan	{0} Rumpf, {1} Credits, {2} / {3} Punkte
+Elendin, oyunu izliyorsun	Du bist ausgeschieden und siehst zu
+Gemini seç	Wähle dein Schiff
+{0} gemisini seçiyor	{0} wählt ein Schiff
+. {0} kart hakkın var. Kara Delik iç kat {1}	. Du kannst noch {0} Karten spielen. Schwarzes Loch: Innenring {1}
+. {0} kart hakkın var	. Du kannst noch {0} Karten spielen
+. Kart hakkın bitti. Kara Delik iç kat {0}	. Du kannst keine Karte mehr spielen. Schwarzes Loch: Innenring {0}
+. Kart hakkın bitti	. Du kannst keine Karte mehr spielen
+{0} kare. Nereye duracağını seç	{0} Felder. Wähle, wo du hältst
+{0}. Dış kata geçilsin mi, {1} kredi	{0}. In den Außenring wechseln, {1} Credits?
+{0}. Dış kata geçilsin mi	{0}. In den Außenring wechseln?
+{0}. İç kata geçilsin mi, {1} kredi	{0}. In den Innenring wechseln, {1} Credits?
+{0}. İç kata geçilsin mi	{0}. In den Innenring wechseln?
+{0} boş, {1} kredi, sende {2}. Alınsın mı	{0} ist frei, {1} Credits, du hast {2}. Nehmen?
+{0}, sahibi {1}. {2} krediye ele geçirilsin mi, sende {3}	{0} gehört {1}. Für {2} Credits erobern, du hast {3}?
+{0} senin. 4 krediye uzay üssü kurulsun mu, sende {1}	{0} gehört dir. Für 4 Credits eine Raumbasis bauen, du hast {1}?
+{0}, gücü {1}. Zarına {2} eklenir. Yenilirsen {3}, yenersen {4}	{0}, Stärke {1}. Zum Wurf kommen {2} dazu. Bei Niederlage {3}, bei Sieg {4}
+Elinde {0} kart var, {1} tanesini at	Du hast {0} Karten auf der Hand, lege {1} ab
+Kargo Üssü. Bir kartını yenisiyle değiştirebilirsin	Frachtbasis. Du kannst eine Karte gegen eine neue tauschen
+{0}: {1}. Sensörle 2 krediye değiştirilsin mi	{0}: {1}. Mit dem Sensor für 2 Credits ändern?
+Bedava yükselteceğin modülü seç	Wähle ein Modul für die kostenlose Verbesserung
+Alacağın dronu seç	Wähle eine Drohne
+Uzay korsanları. 3 kredi ver ya da bir kart yitir	Weltraumpiraten. Zahl 3 Credits oder verliere eine Karte
+Solucan çatlağı. 4 kare ileri ya da geri	Wurmspalte. 4 Felder vor oder zurück
+Yakıt tüccarı. {0}	Treibstoffhändler. {0}
+Girdap. 3 kredi ver ya da {0} modülün bir seviye düşsün	Strudel. Zahl 3 Credits, oder eine Stufe sinkt: {0}
+Siyah Göz. Bir tur bekle 5 puan al ya da geç 1 kredi al	Schwarzes Auge. Warte eine Runde für 5 Punkte oder flieg weiter für 1 Credit
+Işınlanacağın kapıyı seç	Wähle das Tor zum Teleportieren
+İhale: {0}. {1} kredin var	Auktion: {0}. Du hast {1} Credits
+Geç	Weiter
+Bu katta kal	In diesem Ring bleiben
+Al	Nehmen
+Ele geçir	Erobern
+Geçirme	Nicht erobern
+Üs kur	Basis bauen
+Kurma	Nicht bauen
+Değiştir	Tauschen
+Kart yitir	Karte verlieren
+Modül düşsün	Modul sinken lassen
+Bekle, 5 puan	Warten, 5 Punkte
+Geç, 1 kredi	Weiter, 1 Credit
+{0} kare geri, {1}	{0} Felder zurück, {1}
+{0} kare ileri, {1}	{0} Felder vor, {1}
+4 kare geri, {0}	4 Felder zurück, {0}
+4 kare ileri, {0}	4 Felder vor, {0}
+Savaş zarı at	Kampfwürfel werfen
+Kart yakıp zara 2 ekle	Karte verbrennen, 2 mehr zum Wurf
+3 kredi ver, 4 gövde al	3 Credits geben, 4 Rumpf bekommen
+2 gövde ver, 4 kredi al	2 Rumpf geben, 4 Credits bekommen
+Değiştirme	Nicht tauschen
+{0} {1}. kare	{0}, Feld {1}
+Modüller	Module
+{0}, {1}. seviye	{0}, Stufe {1}
+Sonraki: {0}	Danach: {0}
+Teklifin	Dein Gebot
+{0} kredi	{0} Credits
+Gemiler	Schiffe
+{0} gövde, {1} kredi. {2}. Süper yeteneği: {3}	{0} Rumpf, {1} Credits. {2}. Superfähigkeit: {3}
+Uzay	Weltraum
+{0} gövde	{0} Rumpf
+{0} ver, {1} al	{0} geben, {1} bekommen
+Oynanmaz, {0}, {1} tane	Nicht spielbar, {0}, {1} Stück
+Oynanmaz, {0}	Nicht spielbar, {0}
+{0}. En üst seviyede	{0}. Höchste Stufe
+{0}. Yükseltmesi {1} kredi: {2}	{0}. Verbesserung {1} Credits: {2}
+Lazer atışı	Laserschuss
+{0} kredi, {1} hasar	{0} Credits, {1} Schaden
+{0}. {1} tur sonra	{0}. In {1} Runden bereit
+{0}. Hazır	{0}. Bereit
+{0} kare, {1}	{0} Felder, {1}
+Hurda pazarından kart çek	Karte vom Schrottmarkt ziehen
+Kara Delik'i it	Schwarzes Loch wegschieben
+Kara Çekim Kulesi	Dunkler Gravitationsturm
+Bir kare ileri	Ein Feld vor
+Bir kare geri	Ein Feld zurück
+Gemin, {0}	Dein Schiff, {0}
+Bölgelerin, {0}	Deine Gebiete, {0}
+Uzay üssü kur, 4 kredi	Raumbasis bauen, 4 Credits
+uzay üssü	Raumbasis
+sabotajlı	sabotiert
+gelir {0}	Einnahmen {0}
+Önündeki kareler	Felder vor dir
+{0} bölge	{0} Gebiete
+takım arkadaşın	in deinem Team
+{0} haritası	Karte: {0}
+kat{0}	ring{0}
+Bütün gemiler	Alle Schiffe
+{0}. Kara Delik iç kat {1}. karede.	{0}. Das Schwarze Loch ist auf Innenring Feld {1}.
+Sen: elendi	Du: ausgeschieden
+Sen: {0}, {1}	Du: {0}, {1}
+{0}: elendi	{0}: ausgeschieden
+Kendi gemim	Mein Schiff
+{0}. {1}. {2}. {3}. Bölgelerin: {4}.	{0}. {1}. {2}. {3}. Deine Gebiete: {4}.
+{0}. {1}. {2}. {3}. Bölgen yok.	{0}. {1}. {2}. {3}. Du hast kein Gebiet.
+{0}. {1}. {2}. Drone yok. Bölgelerin: {3}.	{0}. {1}. {2}. Keine Drohne. Deine Gebiete: {3}.
+{0}. {1}. {2}. Drone yok. Bölgen yok.	{0}. {1}. {2}. Keine Drohne. Du hast kein Gebiet.
+Bulunduğum kare ve önüm	Mein Feld und die Felder davor
+seçiyor, {0} maç	wählt, {0} Spiele
+seçiyor	wählt
+{0}, {1} maç	{0}, {1} Spiele
+elendi, {0} maç	ausgeschieden, {0} Spiele
+{0} {1}, {2}, {3} maç	{0} {1}, {2}, {3} Spiele
+{0}. maç, {1}. tur. {2} Takımın {3} / {4} puan.	Spiel {0}, Runde {1}. {2} Dein Team hat {3} / {4} Punkte.
+{0}. maç, {1}. tur. {2}	Spiel {0}, Runde {1}. {2}
+{0}. maç, {1}. tur.  Takımın {2} / {3} puan.	Spiel {0}, Runde {1}. Dein Team hat {2} / {3} Punkte.
+{0}. maç, {1}. tur.	Spiel {0}, Runde {1}.
+{0}. tur. {1} Takımın {2} / {3} puan.	Runde {0}. {1} Dein Team hat {2} / {3} Punkte.
+{0}. tur. {1}	Runde {0}. {1}
+{0}. tur.  Takımın {1} / {2} puan.	Runde {0}. Dein Team hat {1} / {2} Punkte.
+Kuzey İyon Kapısı	Nördliches Ionentor
+Güneş Paneli Çiftliği	Solarfarm
+sahibine tur başı 1 kredi fazla	bringt 1 Credit mehr zu Zugbeginn
+Rastgele Sinyal Noktası	Zufälliger Signalpunkt
+Buzul Asteroiti	Gletscherasteroid
+basan rakip bir tur yavaşlar	Gegner, die hier landen, werden eine Runde langsamer
+Yörünge Tamir İskelesi	Orbitales Reparaturdock
+Hurda Pazarı	Schrottmarkt
+sahibi buradayken 1 krediye kart çeker	wem er gehört, zieht hier für 1 Credit eine Karte
+Doğu İyon Kapısı	Östliches Ionentor
+Kaçakçı Limanı	Schmugglerhafen
+burada ve yanında engel kurmak 1 kredi ucuz	Hindernisse hier und daneben kosten 1 Credit weniger
+Korsan Pususu	Piratenhinterhalt
+Mıknatıs Kuşağı	Magnetgürtel
+geçen rakibin 1 kredisi sahibine gider	vorbeifliegende Gegner verlieren 1 Credit an den Besitzer
+Kargo Aktarma Üssü	Frachtumschlagbasis
+duran, bir kartını yenisiyle değiştirebilir	wer hier hält, kann eine Karte gegen eine neue tauschen
+Kızıl Nebula	Roter Nebel
+kalkansıza 2 gövde radyasyon	2 Rumpfschaden durch Strahlung ohne Schild
+Güney İyon Kapısı	Südliches Ionentor
+Zırh Atölyesi	Panzerwerkstatt
+sahibi durursa kalkan kazanır	Besitzer bekommen beim Halten einen Schild
+Reaktör İstasyonu	Reaktorstation
+Terkedilmiş Uydu	Verlassener Satellit
+ilk sahiplenen bir kart çeker	wer ihn zuerst nimmt, zieht eine Karte
+Derin Uzay	Tiefer Weltraum
+Gümrük Noktası	Zollpunkt
+duran kalkansız rakip bir kart düşürür	Gegner ohne Schild verlieren beim Halten eine Karte
+Batı İyon Kapısı	Westliches Ionentor
+Otomatik Topçu Kulesi	Automatischer Geschützturm
+duran, aynı kattaki en yakın rakibe 2 hasar vurur	wer hier hält, macht dem nächsten Gegner im selben Ring 2 Schaden
+Uzay Canavarı Yuvası	Nest des Weltraummonsters
+Gözlem İstasyonu	Beobachtungsstation
+sensör bir tur bir seviye yüksek sayılır	der Sensor zählt eine Runde lang eine Stufe höher
+Kristal Madeni	Kristallmine
+sahibine kredi yerine tur başı 1 puan	zu Zugbeginn 1 Punkt statt Credits
+Hız Tüneli	Tempotunnel
+geçen sahibinin sonraki zarı 2 fazla	eigener Durchflug: der nächste Wurf zählt 2 mehr
+İç Kuzey Kapısı	Inneres Nordtor
+Radyasyon Bölgesi	Strahlungszone
+kalkansız rakibe 1 hasar	1 Schaden für Gegner ohne Schild
+Alfa Solucan Deliği	Alpha-Wurmloch
+Antik Teknoloji Üssü	Basis der alten Technologie
+ilk sahiplenenin en düşük modülü yükselir	wer sie zuerst nimmt, verbessert das niedrigste Modul
+İç Doğu Kapısı	Inneres Osttor
+Derin Uzay, iç kat	Tiefer Weltraum, Innenring
+sahibi buradayken Kara Delik'i bir kare iter	Besitzer schieben hier das Schwarze Loch ein Feld weg
+Nanobot Tamir Havuzu	Nanobot-Reparaturbecken
+İç Güney Kapısı	Inneres Südtor
+Yüksek Çekirdek Üssü	Hohe Kernbasis
+sahibine tur başı 3 kredi, 1 puan	bringt 3 Credits und 1 Punkt zu Zugbeginn
+Beta Solucan Deliği	Beta-Wurmloch
+Antik Muhafız Bölgesi	Zone des alten Wächters
+İç Batı Kapısı	Inneres Westtor
+Kuantum Sığınağı	Quantenzuflucht
+sahibi buradayken Kara Delik işlemez	hier wirkt das Schwarze Loch nicht auf den Besitzer
+Büyük Çekirdek Madeni	Große Kernmine
+Son Sınır Kalesi	Letzte Grenzfestung
+sahibine tur başı 2 puan, ele geçirmesi 7 kredi	bringt 2 Punkte zu Zugbeginn, Eroberung kostet 7 Credits
+2 kredi verir, kat değiştirir	gibt 2 Credits, Ringwechsel möglich
+Sahiplenilir	Kann genommen werden
+Kozmik olay ve bir kart	Kosmisches Ereignis und eine Karte
+3 gövde tamir	3 Rumpf reparieren
+Öbür solucan deliğine götürür, 2 puan	Führt zum anderen Wurmloch, 2 Punkte
+Düşman çıkar, zar savaşı	Ein Feind erscheint, Würfelkampf
+Keşif kartı açılır	Eine Erkundungskarte wird aufgedeckt
+Engel	Hindernis
+Destek	Unterstützung
+Drone	Drohne
+Hareket	Bewegung
+İyon Mayını Kur	Ionenmine legen
+En çok 3 kare ötedeki boş ya da kendi karene mayın	Mine auf ein freies oder eigenes Feld, höchstens 3 Felder entfernt
+EMP Darbesi	EMP-Impuls
+Hedefin gemisi bir tur kilitlenir	Das Schiff des Ziels ist eine Runde gesperrt
+Çekim Çapası Kur	Gravitationsanker legen
+Bir kareye 2 turluk çapa, giren yavaşlar	Anker für 2 Runden auf ein Feld, wer es betritt, wird langsamer
+Kara Delik Çekimi	Sog des Schwarzen Lochs
+Kara Delik 2 ileri ya da 1 geri gider	Das Schwarze Loch rückt 2 vor oder 1 zurück
+Enerji Sifonu	Energiesauger
+Aynı katta 4 kare içindeki rakipten 3 kredi çal	Stiehlt 3 Credits von einem Gegner im selben Ring, höchstens 4 Felder entfernt
+Bölge Sabotajı	Gebietssabotage
+Rakibin bir bölgesi 2 tur gelir vermez	Ein Gebiet des Gegners bringt 2 Runden keine Einnahmen
+Katman Fırlatması	Ringschleuder
+İç kattaki rakibi dış kattaki en yakın kapıya at	Wirft einen Gegner im Innenring zum nächsten Tor im Außenring

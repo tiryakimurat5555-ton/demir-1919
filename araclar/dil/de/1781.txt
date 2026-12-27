@@ -1,0 +1,737 @@
+dein Gift, deinen Brand und deine Blutung entfernen
+deinen Manaverlust aufheben
+einen schlechten Zustand abschwächen
+die Angriffe des Gegners treffen im nächsten Zug um {0} schwächer
+eine Karte aus der Hand des Gegners abwerfen
+eine Karte aus der Hand des Gegners geht in seinen Stapel zurück
+bis zu deinem nächsten Zug bekommt, wer dich trifft, {0} Gift
+eine Falle des Gegners zerstören
+deine letzten zwei gefallenen Einheiten wiederbeleben
+|1790
+deine letzte gefallene Einheit wiederbeleben
+eine deiner Einheiten opfern
+{0} Leben zu Beginn deines nächsten Zuges heilen
+Kopien der Karte {0} kommen in deinen Stapel
+deine nächste Angriffskarte in diesem Zug wirkt doppelt
+deine nächste Karte in diesem Zug wirkt doppelt
+{0} Schaden an dieser Einheit
+ihre Wirkung halbieren
+die Karte aufheben
+2 Schaden je Karte, die du in diesem Zug gespielt hast, mindestens 4, höchstens 10
+|1800
+Schaden: Brand des Gegners plus 3
+2 Schaden, 3 mehr je Einheit von dir
+Schaden: halbe Rüstung plus 2
+Schaden so hoch wie deine Rüstung, höchstens 10
+deine Rüstung wächst um die Hälfte, höchstens um 8
+Rüstung so hoch wie deine Dornen, mindestens 2
+halb so viel Schaden, wie du zuletzt erlitten hast, höchstens 6
+Schaden so hoch wie deine Rüstung, höchstens 9
+4 Rüstung je Einheit von dir
+echter Schaden: Gift des Gegners plus 2
+|1810
+die ganze Rüstung des Gegners entfernen, 1 echter Schaden je 3 entfernte Rüstung
+freie Einheitenplätze mit Skeletten mit 2 Leben füllen, jedes macht zu Zugbeginn 2 Schaden
+1 echter Schaden je gefallene Einheit von dir, mindestens 2, höchstens 6
+ein Skelett mit 2 Leben rufen
+wenn Platz ist, einen Zombie mit 3 Leben rufen
+verliert er halb so viel Leben, wie er Rüstung bekommt
+echter Schaden so hoch wie Gift und Brand des Gegners zusammen, höchstens 10
+Schaden so hoch wie deine letzte Heilung, mindestens 5, höchstens 10
+dein Gift entfernen und so viel Leben plus 3 heilen
+dein Gift entfernen, so viel Schaden plus 2
+|1820
+2 Schaden je Karte auf deiner Hand, mindestens 6, höchstens 14
+trifft der Angriff seine eigene Einheit; hat er keine, erleidet er 3 Schaden
+eine Karte aus der Hand des Gegners kopieren
+ein Wolfsjunges mit 2 Leben rufen, zu Zugbeginn 2 Schaden. Ohne Platz treffen deine Einheiten dauerhaft um 1 stärker
+einen Kleinen Roboter mit 4 Leben rufen, zu Zugbeginn 1 Schaden und 1 Rüstung. Ohne Platz 3 Rüstung
+ein Skelett mit 2 Leben rufen, zu Zugbeginn 1 echter Schaden. Ist eine deiner Einheiten gefallen, ein Zombie mit 3 Leben, 2 echter Schaden. Ohne Platz 2 echter Schaden und 1 Leben heilen
+die Rüstung des Gegners um 3 senken, ohne Rüstung 2 echter Schaden
+2 Leben heilen, einen Heilsetzling mit 3 Leben rufen, zu Zugbeginn 1 Leben. Ohne Platz 3 Leben heilen
+halb so viel Leben heilen, wie du zuletzt Schaden erlitten hast, mindestens 2, höchstens 4
+1 Karte ziehen, ein Zauber auf deiner Hand kostet 1 Mana weniger
+|1830
+1 Karte ziehen, kostet sie 4 Mana oder mehr, 2 Schaden
+du bekommst eine zufällige Karte irgendeiner Figur, bis 3 Mana ist sie gratis
+Wenn der Gegner eine Angriffskarte spielt
+Wenn der Gegner eine Einheit spielt
+Wenn der Gegner eine Einheit oder Falle spielt
+Wenn der Gegner die Heldenkraft benutzt
+Wenn der Gegner eine Heilkarte spielt, statt der Heilung
+Wenn der Gegner Rüstung bekommt
+Wenn eine Einheit fällt
+Wenn der Gegner in einem Zug seine zweite Karte spielt
+|1840
+Wenn dein Leben unter 15 fällt
+Wenn der Gegner dich trifft
+Wenn der Gegner mit 4 oder mehr trifft
+Wenn der Gegner mit einem Schlag 5 oder mehr trifft
+Wenn der Gegner eine Karte ab 3 Mana spielt
+Wenn der Gegner eine Karte ab 4 Mana spielt
+Zugbeginn
+sooft du eine Karte spielst
+sooft der Gegner eine Karte spielt
+sooft du einen Zauber spielst
+|1850
+wenn du in einem Zug deine zweite Karte spielst
+beim Fallen
+Einheit mit {0} Leben, {1}
+ABCÇDEFGĞHIİJKLMNOÖPRSŞTUÜVYZ
+AEİNRLIKDMYUTSBOÜŞZGÇHVĞCÖPFJ
+Wort {0}. Thema {1}, {2} Buchstaben, beginnt mit {3}.
+Wort {0}. Thema {1}, {2} Buchstaben.
+Das Wort war {0:h}. {1} Punkte.
+Wortjagd, auf Türkisch
+Finde die Buchstaben und sag das Wort vor allen anderen.
+|1860
+Von einem geheimen Wort kennst du das Thema und die Zahl der Buchstaben. Wenn du dran bist, sagst du einen Buchstaben.
+Kommt er vor, bekommst du 10 Punkte für jede Stelle und machst weiter. Sonst ist der Nächste dran.
+Glaubst du, das Wort zu kennen, schreibst du es auf. Ist es richtig, bekommst du 30 Punkte und 10 für jeden noch verdeckten Buchstaben. Ist es falsch, verlierst du 20 Punkte und deinen Zug.
+Nach allen Wörtern gewinnt die höchste Punktzahl.
+Erster Buchstabe offen
+Der erste Buchstabe des Wortes ist überall, wo er vorkommt, von Anfang an offen. Gut für ein kurzes Spiel.
+Erster Buchstabe
+Von Anfang an offen
+Anzahl der Wörter
+Buchstabe
+|1870
+Schreib zuerst das Wort.
+Das Wort hat {0} Buchstaben, du hast {1} geschrieben.
+hat das Wort erraten und {0} Punkte bekommen
+hat {0:h} gesagt, falsch
+{0:h} ist falsch, du hast 20 Punkte verloren
+hat den Buchstaben {0} gefunden, Stelle {1}
+{0} kommt vor, Stelle {1}
+hat {0} gesagt, kommt nicht vor
+{0} kommt nicht vor
+{0}, {1} Buchstaben
+|1880
+Wort, {0} Buchstaben
+{0} leer
+leer
+Buchstaben
+Kommt vor, {0}
+Kommt nicht vor, {0}
+Wort sagen
+Wort
+Wort {0} von {1}. Nicht enthalten: {2}.
+Wort {0} von {1}.
+|1890
+Grün
+im Ziel auf Platz {0}
+unterwegs auf Feld {0}
+Mensch ärgere dich nicht
+Würfle eine Sechs, verlass das Haus, schaff die Runde.
+Um eine Figur aus dem Haus zu bringen, brauchst du eine Sechs. Sind alle deine Figuren im Haus oder im Ziel, hast du drei Versuche. Bei einer Sechs musst du eine Figur herausbringen, wenn noch eine im Haus ist. Steht deine Figur auf dem Startfeld und sind noch andere im Haus, musst du sie bei der ersten Gelegenheit weiterziehen.
+Der Weg hat vierzig Felder. Nach einer Runde geht die Figur ins Ziel; dort muss die Zahl genau passen, und eigene Figuren werden nicht übersprungen.
+Kommst du auf ein Feld mit einer gegnerischen Figur, muss sie zurück ins Haus. Auf eine eigene Figur kannst du nicht ziehen.
+Wer eine Sechs würfelt, würfelt noch einmal. Wer zuerst alle Figuren im Ziel hat, gewinnt.
+Auch mit einer Eins heraus
+|1900
+Figuren kommen mit einer Sechs oder einer Eins aus dem Haus. Noch einmal würfeln darf man nur bei einer Sechs.
+Schlagzwang
+Kannst du eine gegnerische Figur nach Hause schicken, darfst du keine andere Figur ziehen.
+Zahl zum Herauskommen
+Nur die Sechs
+Sechs und Eins
+Gegnerische Figur schlagen
+Freiwillig
+Pflicht
+Anzahl der Figuren
+|1910
+kann keine Figur ziehen
+hat Figur {0} aus dem Haus gebracht
+hat Figur {0} ins Ziel gebracht
+hat Figur {0} auf Feld {1} gezogen
+Deine Figur {0} ist aus dem Haus
+Deine Figur {0} ist im Ziel
+Deine Figur {0} steht auf Feld {1}
+hat eine Figur von {0:d} nach Hause geschickt
+{0} Figuren im Ziel
+Du hast eine Sechs gewürfelt, noch einmal würfeln
+|1920
+Würfle, du hast {0} Versuche
+Würfel {0}
+Dein Gegner würfelt
+Noch einmal würfeln
+Du hast {0} Versuche
+im Ziel {0}
+{0}, im Haus {1}, unterwegs {2}, im Ziel {3}
+Deine Figuren
+Figur {0}
+{0}, kommt ins Ziel, {1} muss nach Hause
+|1930
+{0}, kommt ins Ziel
+{0}, zieht auf Feld {1}, {2} muss nach Hause
+{0}, zieht auf Feld {1}
+Mangala
+Verteile deine Steine und sammle die meisten in deinem Speicher.
+Jeder hat sechs Mulden und einen Speicher. In jeder Mulde liegen zu Beginn vier Steine.
+Du wählst eine deiner Mulden. Der erste Stein bleibt dort, die übrigen legst du einzeln in die folgenden Mulden und in deinen Speicher; der Speicher des Gegners wird übersprungen. Liegt nur ein Stein in der Mulde, kommt er in die nächste.
+Kommt der letzte Stein in deinen Speicher, bist du noch einmal dran.
+Macht der letzte Stein die Zahl in einer Mulde des Gegners gerade, bekommst du alle Steine dieser Mulde.
+Kommt der letzte Stein in deine eigene leere Mulde und liegen gegenüber Steine, bekommst du beides.
+|1940
+Wer zuerst leere Mulden hat, bekommt auch die Steine in den Mulden des Gegners. Wer mehr Steine im Speicher hat, gewinnt die Runde.
+Kalaha
+Die weltweit häufigste Art. Der erste Stein bleibt nicht liegen, alle werden ab der nächsten Mulde verteilt. Die Regel mit der geraden Zahl gibt es nicht. Am Ende gehen übrige Steine in den Speicher ihres Besitzers.
+Bei Turnieren in der Türkei gewinnt, wer zwei Runden holt, und der Beginn wechselt. Stell dafür die nötigen Siege auf zwei.
+Türkische Mangala
+Nötige Rundensiege
+hat {1} Steine aus Mulde {0} verteilt
+hat eine Mulde des Gegners gerade gemacht und {0} Steine bekommen
+ist in einer leeren Mulde gelandet und hat mit der gegenüber {0} Steine bekommen
+Die Mulden von {0} sind leer. Speicher: {1} {2}, {3} {4}.
+|1950
+Deine Mulden sind leer. Speicher: {0} {1}, {2} {3}.
+Die Runde ist unentschieden, es wird neu verteilt.
+Stein
+hat den letzten Stein in den Speicher gelegt und ist noch einmal dran
+Der letzte Stein ist in deinem Speicher, du bist noch einmal dran
+, du bist noch einmal dran
+, du bekommst {0} Steine
+Deine Mulde {0}, {1} Steine{2}
+Deine Mulde {0}, {1} Steine
+Deine Mulde {0}, leer{1}
+|1960
+Deine Mulde {0}, leer
+Mulde {0}, {1} Steine{2}
+Mulde {0}, {1} Steine
+Mulde {0}, leer{1}
+Mulde {0}, leer
+{0} Steine in deinem Speicher, {1} beim Gegner
+{0} Steine im Speicher, {1} Runden gewonnen
+{0} Steine im Speicher
+Mulden
+{0}, anstelle von {1}
+|1970
+Nach Sätzen
+Nach Farbe
+Nach Zahl
+Runde {0}. Anzeigestein {1}, Okey {2}. {3} beginnt.
+Vervollständige deine Sätze und wirf den letzten Stein in die Mitte.
+Es gibt Steine von 1 bis 13 in vier Farben, jeden zweimal, und zwei falsche Joker. Der Stein eins über dem Anzeigestein ist der Okey; er ersetzt jeden Stein. Der falsche Joker steht für den Wert, den der Okey-Stein eigentlich hat.
+Wer beginnt, bekommt 15, die anderen 14 Steine. Wenn du dran bist, nimmst du einen Stein aus der Mitte oder den, den der Spieler links von dir abgeworfen hat, und wirfst dann einen ab.
+Du bist fertig, wenn alle 14 Steine in Sätzen liegen. Ein Satz sind mindestens drei aufeinanderfolgende Zahlen einer Farbe oder dieselbe Zahl in drei oder vier Farben. 12, 13, 1 geht; 13, 1, 2 nicht. Auch sieben Paare reichen.
+Kannst du beenden, erscheint die Taste Beenden. Deine Steine lassen sich nach Sätzen, Farbe oder Zahl ordnen.
+Alle beginnen mit gleich vielen Punkten. Bei normalem Ende verlieren die Gegner 2, beim Ende mit abgeworfenem Okey oder mit Paaren 4 Punkte. Hat jemand keine Punkte mehr, gewinnt die höchste Punktzahl. Sind die Steine in der Mitte aufgebraucht, endet die Runde ohne Wertung.
+|1980
+Hast du den gleichen Stein wie der Anzeigestein, kannst du ihn vor deinem ersten Nehmen zeigen; die Gegner verlieren 1 Punkt.
+Farbiges Okey
+Haben beim Beenden alle Steine dieselbe Farbe, verlieren die Gegner doppelt so viel: 4, mit abgeworfenem Okey oder Paaren 8.
+Gegenübersitzende spielen zusammen. Beendet einer oder zeigt den Anzeigestein, verliert nur das andere Team Punkte.
+Startpunkte
+Anzeigestein zeigen
+vom Tisch
+hat den Anzeigestein gezeigt, {0}
+Die Gegner verlieren 1 Punkt. {0}.
+hat aus der Mitte gezogen
+|1990
+hat {0} vom Tisch genommen
+hat mit abgeworfenem Okey beendet
+hat mit Paaren beendet
+hat mit {0} beendet
+Du hast mit abgeworfenem Okey beendet
+Du hast mit Paaren beendet
+Du hast mit {0} beendet
+Alle Steine haben dieselbe Farbe, die Punkte zählen doppelt.
+Die Gegner verlieren {0} Punkte. {1}.
+In der Mitte sind keine Steine mehr, die Runde endet unentschieden.
+|2000
+Deine Paare, {0} Paare
+Deine Sätze, {0} Sätze
+Deine übrigen Steine
+Du hast keine übrigen Steine
+Dein Brett
+Anzeigestein zeigen
+Aus der Mitte ziehen
+{0} vom Tisch nehmen
+Beenden, {0} abwerfen
+Wirf einen Stein ab
+|2010
+Nimm einen Stein
+{0} Steine in der Mitte
+Anzeigestein {0}
+Anzeigestein
+{0} hat abgeworfen: {1}
+Okey {0}. {1} Steine in der Mitte. Runde {2}. Zuletzt abgeworfen: {3}.
+Okey {0}. {1} Steine in der Mitte. Runde {2}.
+Außenring
+Innenring
+Reparatur
+|2020
+Bergwerk
+hat den Schild aktiviert
+hat {1} Schaden genommen, {0}, Rumpf {2}
+hat {0} Schaden genommen, Rumpf {1}
+{0}, du hast {1} Schaden genommen, dein Rumpf: {2}
+Du hast {0} Schaden genommen, dein Rumpf: {1}
+ist zerstört und wartet eine Runde in der Reparatur
+Dein Schiff ist zerstört, du wartest eine Runde in der Reparatur
+hat das Schiff verloren und ist ausgeschieden
+Du hast dein Schiff verloren und bist ausgeschieden
+|2030
+hat sich vor dem Angriff versteckt
+Du hast dich vor dem Angriff versteckt
+hat den Angriff mit dem Schild abgewehrt
+hat {0:d} 1 Credit gestohlen
+hat eine Karte verloren
+Du hast die Karte {0} verloren
+Laser
+hat {0} auf Stufe {1} verbessert
+{0} ist jetzt auf Stufe {1}
+hat {0} schon und bekommt 2 Credits
+|2040
+{0} hast du schon, du bekommst 2 Credits
+hat statt {0} jetzt {1}
+hat das Gebiet {0} aufgegeben
+hat das Gebiet {0} genommen, 2 Punkte
+{0} gehört jetzt dir, 2 Punkte
+ist ins Schwarze Loch geraten, der Schild hat gerettet, jetzt im Außenring
+Du bist ins Schwarze Loch geraten, dein Schild hat dich gerettet. Du bist im Außenring auf Feld 0
+ist dem Schwarzen Loch ohne Schaden entkommen, jetzt im Außenring
+Das Schwarze Loch hat keinen Schaden gemacht. Du bist im Außenring auf Feld {0}
+ist ins Schwarze Loch gestürzt und hat 1 Punkt verloren
+|2050
+Du bist ins Schwarze Loch gestürzt, 1 Punkt ist weg. Du bist im Außenring auf Feld {0}
+Antrieb
+hat im Magnetgürtel 1 Credit an {0:a} verloren
+Der Magnetgürtel hat dir 1 Credit abgezogen
+ist wie ein Geist an der Mine vorbeigeflogen
+ist mit dem leichten Schiff der Mine ausgewichen
+ist auf eine Mine geflogen, der Schild hat gehalten
+ist auf eine Mine geflogen
+ist dem Anker entkommen
+hängt am Gravitationsanker, nächster Zug langsam
+|2060
+Du hängst am Gravitationsanker, dein nächster Zug ist langsam
+hat 2 Credits an der Zollsperre gezahlt
+ist mit einer Karte durch die Zollsperre gekommen
+ist an der Zollsperre stehen geblieben
+Meteor
+hat den Meteor mit dem Schild abgewehrt
+wurde vom Meteor getroffen
+Felder
+ist angekommen: {0}, Feld {1}, {2}
+{0}, Feld {1}, {2}
+|2070
+hat 2 Credits bekommen
+kosmisch
+hat die Strahlung mit dem Schild abgewehrt
+ist in die Strahlung geraten
+ist durch das Wurmloch geflogen, Innenring Feld {0}, {1} Punkte
+Du bist durch das Wurmloch geflogen, jetzt Innenring Feld {0}, {1} Punkte
+hat 4 Punkte aus der Kernmine bekommen
+Kristall
+{0} trifft auf {1}, Stärke {2}.
+Vor dir: {0}. Stärke {1}. Bei Niederlage {2}, bei Sieg {3}.
+|2080
+wurde repariert, Rumpf {0}
+Du wurdest repariert, dein Rumpf: {0}
+ist auf das falsche Signal hereingefallen und hat 2 Credits verloren
+zahlt dank gepanzertem Rumpf keine Steuer
+hat {1} Credits Steuer an {0:a} gezahlt
+ist auf dem Eis langsamer geworden
+Du bist auf dem Eis langsamer geworden, dein nächster Zug hat halbes Tempo
+hat vom Geschützturm auf {0:a} geschossen
+{0} hat ein kosmisches Ereignis ausgelöst: {1}, {2}.
+Kosmisches Ereignis: {0}, {1}.
+|2090
+bei der Sonneneruption
+hat den Schild verloren
+wurde auf Innenring Feld {0} gezogen
+hat 4 Credits bekommen
+beim Strahlungsleck
+ist gegen Trümmer geflogen
+wurde zum Schwarzen Loch gezogen
+kann {0} eine Runde lang nicht benutzen
+{0}: eine Runde lang außer Betrieb
+{0} hat {1} geworfen, {2} hat {3} geworfen.
+|2100
+hat {0} Credits bekommen
+hat 3 Rumpf und 2 Credits bekommen
+ist überhitzt
+hat eine Stufe verloren: {0} ist jetzt auf Stufe {1}
+{0} ist auf Stufe {1} gefallen
+Erkundung läuft. {0} hat gefunden: {1}, {2}.
+Erkundung läuft. {0}: {1}.
+Drohne
+hat die Karte {0} verbrannt
+hat {0} geworfen, Summe {1}
+|2110
+hat den Schaden mit dem Schild abgewehrt
+hat gegen {0} gewonnen: {1}
+hat gegen {0} verloren
+hat {0:a} getroffen, beide wurden um 1 Rumpf repariert
+Du hast {0} getroffen, ihr wurdet beide um 1 Rumpf repariert
+Luftkampf: {0} {1}, {2} {3}.
+Niemand war überlegen.
+hat den Luftkampf gewonnen
+hat den Luftkampf verloren
+hat mit der Angriffsdrohne auf {0:a} geschossen
+|2120
+hat mit der Spionagedrohne {0:d} 1 Credit gestohlen
+hat die Mine voraus geräumt
+hat mit der Gravitationsdrohne das Schwarze Loch weggeschoben
+ist fertig repariert, Außenring Feld 0
+Dein Schiff ist repariert, du bist im Außenring auf Feld 0. Diese Runde wartest du
+letzter
+hat Einnahmen bekommen und hat jetzt {0} Credits und {1} Punkte
+Einnahmen: {0} Credits, {1} Punkte. Du hast {2} Credits und {3} Punkte
+Einnahmen: {0} Credits. Du hast {1} Credits und {2} Punkte
+Einnahmen: {0} Credits{1} Punkte. Du hast {2} Credits und {3} Punkte
+|2130
+Einnahmen: {0} Credits. Du hast {1} Credits und {2} Punkte
+, Einnahmen: {0} Punkte. Du hast {1} Credits und {2} Punkte
+, Einnahmen. Du hast {0} Credits und {1} Punkte
+Einnahmen: {0} Punkte. Du hast {1} Credits und {2} Punkte
+Einnahmen. Du hast {0} Credits und {1} Punkte
+im Sog des Schwarzen Lochs
+ist gesperrt und kann diese Runde nicht ziehen
+Dein Schiff ist gesperrt, du kannst diese Runde nicht ziehen
+Runde {0}. Das Schwarze Loch ist auf Innenring Feld {1}.
+Umlaufverschiebung! Der Innenring hat sich um zwei Felder gedreht.
+|2140
+Ein Meteor ist eingeschlagen: {0}.
+Galaktischer Zyklus: {0}, {1}.
+Galaktische Auktion: {0}. Geheime Gebote werden abgegeben.
+Niemand hat geboten, die Auktion ist beendet.
+hat die Auktion mit {0} Credits gewonnen: {1}
+Spiel {0} ist vorbei. {1} hat gewonnen.
+Spiel {0} ist vorbei. Du hast es gewonnen.
+Spiel
+Credit
+hat gegen {0:a} gespielt: {1}
+|2150
+Die Mine liegt auf Feld {0}.
+Auf Feld {0} liegt ein Gravitationsanker.
+Auf Feld {0} steht ein Störsender.
+Dein Schiff ist gesperrt, im nächsten Zug kannst du nicht ziehen
+Das Schwarze Loch ist auf Innenring Feld {0}.
+hat {0} Credits gestohlen
+{0} bringt zwei Runden lang keine Einnahmen.
+wurde auf Außenring Feld {0} geschleudert
+wurde auf Feld {0} geschoben
+hat eine Stufe gestohlen: {0}
+|2160
+ist jetzt auf {0}, Feld {1}
+hat {0} Punkte gesammelt
+hat {0} und {1} geworfen
+{0} und {1} haben die Hände getauscht.
+hat die Superfähigkeit benutzt: {0}
+Deine Superfähigkeit: {0}
+hat {0} Credits und {1} Punkte gesammelt
+hat {0} Credits gesammelt
+ist in den Innenring gewechselt
+ist in den Außenring gewechselt
+|2170
+Du bist auf {0}, Feld {1}
+hat ein Gebiet von {0:d} erobert
+hat eine überzählige Karte abgelegt
+hat eine Karte getauscht
+hat das Ereignis mit dem Sensor geändert
+hat den Piraten 3 Credits gezahlt
+hat für 3 Credits 4 Rumpf bekommen
+hat für 2 Rumpf 4 Credits bekommen
+hat sich mit 3 Credits freigekauft
+hat eine Stufe verloren: {0}
+|2180
+{0} ist um eine Stufe gefallen
+hat 5 Punkte bekommen und setzt nächste Runde aus
+Du hast 5 Punkte bekommen und setzt nächste Runde aus
+hat sich teleportiert: {0}, Feld {1}
+hat ein Gebot abgegeben
+Du hast {0} Credits geboten
+hat im Gebiet {0} eine Raumbasis gebaut
+hat {0} geworfen und zieht {1} Felder
+Du hast {0} geworfen und ziehst {1} Felder
+ist in die Hologrammfalle geraten und im nächsten Zug gesperrt
+|2190
+Du bist in die Hologrammfalle geraten und im nächsten Zug gesperrt
+hat ein Schiff gewählt: {0}
+{0} gehört dir
+Ereignishorizont
+Bau dein Raumschiff aus, erobere Gebiete, entkomme dem Schwarzen Loch. Wer zuerst 30 Punkte hat oder übrig bleibt, gewinnt.
+Die Karte besteht aus zwei Ringen: dem Außenring mit 24 Feldern und dem gefährlicheren, lohnenderen Innenring mit 16 Feldern. Vier Tore verbinden sie.
+Jeder wählt ein Schiff. Ohne Rumpf scheidest du aus. Mit Credits nimmst du Gebiete, verbesserst Module und legst Hindernisse. Sobald jemand 30 Punkte hat, wird die Runde beendet; die höchste Punktzahl gewinnt.
+Wenn du dran bist, bringen deine Gebiete Einnahmen, und deine Drohnen arbeiten. Dann kannst du bis zu zwei Karten spielen, Module verbessern und mit dem Laser schießen. Nach dem Würfeln fliegt dein Schiff, und das Feld wirkt.
+Ein freier Sektor kostet im Außenring 3, im Innenring 4 Credits und bringt 2 Punkte. Wer auf fremde Sektoren kommt, zahlt Steuer und kann sie für 5 Credits erobern. Du kannst höchstens 6 Gebiete haben; beim siebten gibst du das älteste auf.
+Einen eigenen Sektor kannst du für 4 Credits zur Raumbasis machen: Einnahmen und Steuer steigen um 1, eine Eroberung kostet 3 Credits mehr.
+|2200
+Wer auf einem Tor hält, bekommt 2 Credits und kann den Ring wechseln. Wechseln beim Überfliegen kostet 1 Credit.
+Das Schwarze Loch rückt jede Runde ein Feld im Innenring vor. Erwischt es ein Schiff, kostet das 3 Rumpf und 1 Punkt, und das Schiff landet im Außenring. Wer seinen Zug ein Feld daneben beginnt, verliert 1 Rumpf; ein Schild der Stufe 2 schützt davor.
+Alle drei Runden dreht sich der Innenring um zwei Felder, die Tore bleiben. Alle vier Runden ändert sich die Lage im All, und es gibt eine Auktion mit geheimen Geboten.
+{0}: {1}.
+Stufe {0}, {1}
+Stufe zwei eines Moduls kostet 4, Stufe drei 6, Stufe vier 8 Credits, danach je 2 mehr. Der Laser endet bei Stufe drei. Mit zwei Modulen auf Stufe vier wird das Schiff schwer: Tore kosten 1 Credit mehr, und das Schwarze Loch zieht aus zwei Feldern Entfernung.
+Hindernisse: {0}. Wo eine Mine liegt, weiß nur, wer sie gelegt hat.
+Hältst du auf dem Feld eines Gegners, gibt es einen Luftkampf: Der höhere Wurf bekommt 1 Credit, der niedrigere nimmt 2 Schaden und fällt ein Feld zurück.
+Auf Feindfeldern würfelst du. Reichen Wurf und Laserstufe gegen die Stärke des Feindes, bekommst du die Belohnung. Eine verbrannte Angriffskarte gibt 2 zum Wurf dazu.
+Der Schild wehrt einen Angriff ab und erlischt. Pro Zug wirkt gegen denselben Gegner nur eines von Laser, Torpedo und Salve.
+|2210
+Schiff: {0}
+{0} Rumpf, {1} Credits. {2}. Superfähigkeit {3}: {4}. Alle vier Runden einsetzbar.
+Drohnen
+Galaktischer Zyklus
+Im Team
+Für vier oder sechs Personen. Jeder Zweite gehört zum selben Team, die Punkte werden addiert, das Ziel ist 50. Trefft ihr euch auf einem Feld, werdet ihr beide um 1 Rumpf repariert.
+Modus
+Jeder für sich
+Zielpunktzahl
+20, schnell
+|2220
+Anzahl der Spiele
+Ein Spiel
+3 Spiele
+5 Spiele
+Schwarzes Loch
+1 Feld pro Runde
+2 Felder pro Runde
+Ausscheiden
+Module ohne Grenze
+Drehung des Innenrings
+|2230
+Galaktische Auktion
+Luftkampf
+Erkundungs- und Feindfelder
+Reicher Start
+Karten: {0}
+Kartenregeln
+hat mit dem Laser auf {0:a} geschossen
+hat in einem eigenen Gebiet eine Mine gelegt
+Du hast eine Mine gelegt: {0}
+hat auf {0} gebaut: {1}
+|2240
+hat eine Karte vom Schrottmarkt genommen
+hat mit dem Turm das Schwarze Loch weggeschoben
+Schild aktiv
+{0} Runden gesperrt
+langsam
+unsichtbar
+gepanzert
+{0} Runden Schutz vor dem Schwarzen Loch
+Tor gesperrt
+Drohnen im Schlaf
+|2250
+in Reparatur
+Modul aus
+{0}, in deinem Team
+Das Schwarze Loch ist hier
+hier: {0}
+frei, {0} Credits
+{0}, Raumbasis
+{0} Rumpf, {1} Credits, {2} Punkte
+{0} Rumpf, {1} Credits, {2} / {3} Punkte
+Du bist ausgeschieden und siehst zu
+|2260
+Wähle dein Schiff
+{0} wählt ein Schiff
+. Du kannst noch {0} Karten spielen. Schwarzes Loch: Innenring {1}
+. Du kannst noch {0} Karten spielen
+. Du kannst keine Karte mehr spielen. Schwarzes Loch: Innenring {0}
+. Du kannst keine Karte mehr spielen
+{0} Felder. Wähle, wo du hältst
+{0}. In den Außenring wechseln, {1} Credits?
+{0}. In den Außenring wechseln?
+{0}. In den Innenring wechseln, {1} Credits?
+|2270
+{0}. In den Innenring wechseln?
+{0} ist frei, {1} Credits, du hast {2}. Nehmen?
+{0} gehört {1}. Für {2} Credits erobern, du hast {3}?
+{0} gehört dir. Für 4 Credits eine Raumbasis bauen, du hast {1}?
+{0}, Stärke {1}. Zum Wurf kommen {2} dazu. Bei Niederlage {3}, bei Sieg {4}
+Du hast {0} Karten auf der Hand, lege {1} ab
+Frachtbasis. Du kannst eine Karte gegen eine neue tauschen
+{0}: {1}. Mit dem Sensor für 2 Credits ändern?
+Wähle ein Modul für die kostenlose Verbesserung
+Wähle eine Drohne
+|2280
+Weltraumpiraten. Zahl 3 Credits oder verliere eine Karte
+Wurmspalte. 4 Felder vor oder zurück
+Treibstoffhändler. {0}
+Strudel. Zahl 3 Credits, oder eine Stufe sinkt: {0}
+Schwarzes Auge. Warte eine Runde für 5 Punkte oder flieg weiter für 1 Credit
+Wähle das Tor zum Teleportieren
+Auktion: {0}. Du hast {1} Credits
+Weiter
+In diesem Ring bleiben
+Nehmen
+|2290
+Erobern
+Nicht erobern
+Basis bauen
+Nicht bauen
+Tauschen
+Karte verlieren
+Modul sinken lassen
+Warten, 5 Punkte
+Weiter, 1 Credit
+{0} Felder zurück, {1}
+|2300
+{0} Felder vor, {1}
+4 Felder zurück, {0}
+4 Felder vor, {0}
+Kampfwürfel werfen
+Karte verbrennen, 2 mehr zum Wurf
+3 Credits geben, 4 Rumpf bekommen
+2 Rumpf geben, 4 Credits bekommen
+Nicht tauschen
+{0}, Feld {1}
+Module
+|2310
+{0}, Stufe {1}
+Danach: {0}
+Dein Gebot
+{0} Credits
+Schiffe
+{0} Rumpf, {1} Credits. {2}. Superfähigkeit: {3}
+Weltraum
+{0} Rumpf
+{0} geben, {1} bekommen
+Nicht spielbar, {0}, {1} Stück
+|2320
+Nicht spielbar, {0}
+{0}. Höchste Stufe
+{0}. Verbesserung {1} Credits: {2}
+Laserschuss
+{0} Credits, {1} Schaden
+{0}. In {1} Runden bereit
+{0}. Bereit
+{0} Felder, {1}
+Karte vom Schrottmarkt ziehen
+Schwarzes Loch wegschieben
+|2330
+Dunkler Gravitationsturm
+Ein Feld vor
+Ein Feld zurück
+Dein Schiff, {0}
+Deine Gebiete, {0}
+Raumbasis bauen, 4 Credits
+Raumbasis
+sabotiert
+Einnahmen {0}
+Felder vor dir
+|2340
+{0} Gebiete
+in deinem Team
+Karte: {0}
+ring{0}
+Alle Schiffe
+{0}. Das Schwarze Loch ist auf Innenring Feld {1}.
+Du: ausgeschieden
+Du: {0}, {1}
+{0}: ausgeschieden
+Mein Schiff
+|2350
+{0}. {1}. {2}. {3}. Deine Gebiete: {4}.
+{0}. {1}. {2}. {3}. Du hast kein Gebiet.
+{0}. {1}. {2}. Keine Drohne. Deine Gebiete: {3}.
+{0}. {1}. {2}. Keine Drohne. Du hast kein Gebiet.
+Mein Feld und die Felder davor
+wählt, {0} Spiele
+wählt
+{0}, {1} Spiele
+ausgeschieden, {0} Spiele
+{0} {1}, {2}, {3} Spiele
+|2360
+Spiel {0}, Runde {1}. {2} Dein Team hat {3} / {4} Punkte.
+Spiel {0}, Runde {1}. {2}
+Spiel {0}, Runde {1}. Dein Team hat {2} / {3} Punkte.
+Spiel {0}, Runde {1}.
+Runde {0}. {1} Dein Team hat {2} / {3} Punkte.
+Runde {0}. {1}
+Runde {0}. Dein Team hat {1} / {2} Punkte.
+Nördliches Ionentor
+Solarfarm
+bringt 1 Credit mehr zu Zugbeginn
+|2370
+Zufälliger Signalpunkt
+Gletscherasteroid
+Gegner, die hier landen, werden eine Runde langsamer
+Orbitales Reparaturdock
+Schrottmarkt
+wem er gehört, zieht hier für 1 Credit eine Karte
+Östliches Ionentor
+Schmugglerhafen
+Hindernisse hier und daneben kosten 1 Credit weniger
+Piratenhinterhalt
+|2380
+Magnetgürtel
+vorbeifliegende Gegner verlieren 1 Credit an den Besitzer
+Frachtumschlagbasis
+wer hier hält, kann eine Karte gegen eine neue tauschen
+Roter Nebel
+2 Rumpfschaden durch Strahlung ohne Schild
+Südliches Ionentor
+Panzerwerkstatt
+Besitzer bekommen beim Halten einen Schild
+Reaktorstation
+|2390
+Verlassener Satellit
+wer ihn zuerst nimmt, zieht eine Karte
+Tiefer Weltraum
+Zollpunkt
+Gegner ohne Schild verlieren beim Halten eine Karte
+Westliches Ionentor
+Automatischer Geschützturm
+wer hier hält, macht dem nächsten Gegner im selben Ring 2 Schaden
+Nest des Weltraummonsters
+Beobachtungsstation
+|2400
+der Sensor zählt eine Runde lang eine Stufe höher
+Kristallmine
+zu Zugbeginn 1 Punkt statt Credits
+Tempotunnel
+eigener Durchflug: der nächste Wurf zählt 2 mehr
+Inneres Nordtor
+Strahlungszone
+1 Schaden für Gegner ohne Schild
+Alpha-Wurmloch
+Basis der alten Technologie
+|2410
+wer sie zuerst nimmt, verbessert das niedrigste Modul
+Inneres Osttor
+Tiefer Weltraum, Innenring
+Besitzer schieben hier das Schwarze Loch ein Feld weg
+Nanobot-Reparaturbecken
+Inneres Südtor
+Hohe Kernbasis
+bringt 3 Credits und 1 Punkt zu Zugbeginn
+Beta-Wurmloch
+Zone des alten Wächters
+|2420
+Inneres Westtor
+Quantenzuflucht
+hier wirkt das Schwarze Loch nicht auf den Besitzer
+Große Kernmine
+Letzte Grenzfestung
+bringt 2 Punkte zu Zugbeginn, Eroberung kostet 7 Credits
+gibt 2 Credits, Ringwechsel möglich
+Kann genommen werden
+Kosmisches Ereignis und eine Karte
+3 Rumpf reparieren
+|2430
+Führt zum anderen Wurmloch, 2 Punkte
+Ein Feind erscheint, Würfelkampf
+Eine Erkundungskarte wird aufgedeckt
+Hindernis
+Unterstützung
+Drohne
+Bewegung
+Ionenmine legen
+Mine auf ein freies oder eigenes Feld, höchstens 3 Felder entfernt
+EMP-Impuls
+|2440
+Das Schiff des Ziels ist eine Runde gesperrt
+Gravitationsanker legen
+Anker für 2 Runden auf ein Feld, wer es betritt, wird langsamer
+Sog des Schwarzen Lochs
+Das Schwarze Loch rückt 2 vor oder 1 zurück
+Energiesauger
+Stiehlt 3 Credits von einem Gegner im selben Ring, höchstens 4 Felder entfernt
+Gebietssabotage
+Ein Gebiet des Gegners bringt 2 Runden keine Einnahmen
+Ringschleuder
+|2450
+Wirft einen Gegner im Innenring zum nächsten Tor im Außenring
