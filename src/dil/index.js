@@ -4,7 +4,7 @@ import { useAyar, ayarOku } from '../arayuz/ayarlar';
 import { DILLER } from './diller';
 import { motorKur } from './motor';
 
-const VERI = { en: () => require('./veri/en') };
+const VERI = { en: () => require('./veri/en'), de: () => require('./veri/de'), es: () => require('./veri/es'), fr: () => require('./veri/fr') };
 export const DIL_LISTESI = [['tr', 'Türkçe'], ...Object.keys(VERI).map((d) => [d, DILLER[d].ad])];
 // Telefonun dili listede varsa o, yoksa İngilizce
 const telefon = (() => { try { return Intl.DateTimeFormat().resolvedOptions().locale.slice(0, 2); } catch (e) { return 'tr'; } })();

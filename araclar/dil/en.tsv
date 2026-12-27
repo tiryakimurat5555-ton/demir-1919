@@ -947,7 +947,7 @@ eli aldı	took the trick
 Kaç el alacaksın?	How many tricks will you take?
 Sözler söyleniyor, koz maça	Calls are being made, spades are trumps
 İhale sende, {0}	You have the bid, {0}
-İhale {0} oyuncusunda, {1}	{0} has the bid, {1}
+İhale {0} oyuncusunda, {1}	{0} [has|have] the bid, {1}
 İhale başlıyor, en az {0}	Bidding begins, at least {0}
 Gömmek için dört kart seç	Choose four cards to bury
 {0} kart gömüyor	{0} is burying cards
@@ -4031,7 +4031,7 @@ Yasak	Forbidden
 Serbest	Free
 Açık, üç sayı	On, three points
 Kaç sayıda biter	Points to win
-{0} {1}, {2} {3} attı. {4} başlıyor.	{0} rolled {1}, {2} rolled {3}. {4} [starts|start].
+{0} {1}, {2} {3} attı. {4} başlıyor.	{0} rolled {1}, {2} rolled {3}. {4} [4:starts|start].
 {0} {1}, {2} attı	rolled {0} {1}, {2}
 oynayacak yer bulamadı	had no move
 {0}. haneden pul topladı	bore off a checker from point {0}
@@ -4168,7 +4168,7 @@ Zarlar açıldı. {0}. Masada {1} tane {2} var.	The dice were revealed. {0}. The
 tam bildi, {0} zarı oldu	was exactly right and has {0} dice ¦ were exactly right and have {0} dice
 Tam bildin, {0} zarın var	You were exactly right, you have {0} dice
 bir zar kaybetti	lost a die
-{0} tek zara düştü. Bu tur joker yok, sayı değişmez.	{0} is down to one die. Nothing is wild this round and the number can't change.
+{0} tek zara düştü. Bu tur joker yok, sayı değişmez.	{0} [is|are] down to one die. Nothing is wild this round and the number can't change.
 Yalan!	Lie!
 Tam	Exact
 Birler	Ones
@@ -5601,3 +5601,9 @@ Rakibin {0}. kuyusu, boş	Opponent's pit {0}, empty
 {0} beyazsın	{0} are white
 {0} siyahsın	{0} are black
 seçti	chose
+birim yok edersen bu tur {0} mana	{0} mana this turn if you destroy a unit
+toplam {0}	total {0}
+{0} maç	{0} matches
+Gizli görev	Secret mission
+Tapuların	Your deeds
+Duraklar	Stops

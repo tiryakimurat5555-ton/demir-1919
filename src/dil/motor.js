@@ -1,7 +1,7 @@
 // Çeviri motoru. Oyun ve sunucu Türkçe cümle kurar; burada ekrana ya da ekran okuyucuya gitmeden hemen önce kalıplarla çevrilir.
 // Kalıp: "{0} ile {1} kartı aldı" → "took {1} cards with {0}". Oyuncunun kendisi SEN işaretidir, dile göre "you/dich/ti" olur.
 //   {0}      ad ya da parça; {0:d} {0:a} {0:s} oyuncunun kendisi için eklerin (datif, akuzatif, iyelik) hâli
-//   [a|b]    ilk ad başkasıysa a, oyuncunun kendisiyse b      <a|b>  {0} yalnız sayıysa a (zar), değilse b (kart)
+//   [a|b]    ilk ad başkasıysa a, oyuncunun kendisiyse b; [2:a|b] {2} için      <a|b>  {0} yalnız sayıysa a (zar), değilse b (kart)
 // Yüklem: b.yap metni. Sözlükte üçüncü kişi yazılır; ikinci kişi "3.kişi ¦ 2.kişi" ile ya da dilin `sen` kuralıyla kurulur.
 // ozel: aynı sözün o oyundaki anlamı (satrançta Kale), {oyun: [[kalıp, çeviri, yüklem]]}
 const SEN = '\u0002';
@@ -15,7 +15,7 @@ const Buyuk = (s) => s.replace(R(`^([^${L}\\d\u0002]*)([${K}])`), (_, a, h) => a
 const Kucuk = (s) => (R(`^[${B}]([${K}]| )`).test(s) ? s[0].toLowerCase() + s.slice(1) : s);
 const HARF = /[A-Za-zÇĞİÖŞÜçğıöşüâîû]/, KOORD = R(`^[${L}]?\\d*(-\\d+)?$`); // "c3", "A 10", tek harf: çevrilmez
 const SOZCUK = R(`[${L}\\d’']+`, 'g');
-const CUMLE = R(`(?<=[.!?…]) (?=[${B}\\d\u0002\uE002“-])`); // "3. el" bölünmez, "Toplam 5. Defne" bölünür
+const CUMLE = R(`(?<=[.!?…])(?<!\\b[IVX]+\\.) (?=[${B}\\d\u0002\uE002“-]|iPhone)|(?<=^[A-D]\\.) `); // "3. el" bölünmez, "Toplam 5. Defne" bölünür
 const KOSUL = /([ıiuü]nc[ae]|s[ae]|yerine|turda|oynadıkça)$/u;
 const FIIL2 = /[dt][ıiuü]n$/, FIIL = /([dt][ıiuü]n?|[ıiuü]r(sın|sin|sun|sün)?|yor|yorsun)$/, HAZIR = /(hazır|sıfır|[ıiuü]ncü|ayrı|Bakır|Sır)$/;
 
@@ -29,7 +29,7 @@ export function motorKur({ anahtar, ceviri, yuklem = [], dil, ozel = {}, eksik }
   };
   anahtar.forEach((k, i) => ekle(k, ceviri[i], !!yuklem[i]));
   // Çok cümleli metnin cümleleri tek başına da gelebilir: iki dilde cümle sayısı ve delikler denkse her cümle ayrı kalıp olur
-  const BOL = R(`(?<=[.!?…]) (?=[${B}\\d{“¿¡-])`), yeni = [];
+  const BOL = R(`(?<=[.!?…]) (?=[${B}\\d{“¿¡[-])`), yeni = [];
   anahtar.forEach((k, i) => {
     const c = ceviri[i]; if (!c || c === '-' || yuklem[i] || !/[.!?…] /.test(k)) return;
     const a = k.split(BOL), b = c.split(BOL); if (a.length < 2 || a.length !== b.length) return;
@@ -45,7 +45,8 @@ export function motorKur({ anahtar, ceviri, yuklem = [], dil, ozel = {}, eksik }
   for (const x of kalip) {
     const p = x.k.split(/\{\d\}/); x.uz = p.join('').length + (x.o ? 0.5 : 0); x.ilk = p[0]; x.delik = p.length - 1;
     const b = p.map(kacis); if (HARF.test(p[0][0] || '')) b[0] = `[${kucuk1(p[0])[0]}${buyuk1(p[0])[0]}]` + kacis(p[0].slice(1));
-x.b = b;
+    x.sira = p.slice(1).map((q) => /^\. [a-zçğıöşü]/.test(q)); // "{0}. mil": deliğe yalnız sayı girer
+    x.b = b;
     x.cumle = CUMLE.test(x.k.replace(/\{\d\}/g, 'A')); // kalıbın kendisi birden çok cümle
     const soz = x.k.replace(/\{\d\}/g, ' ').match(SOZCUK) || []; x.dar = soz.length === 1 && x.delik === 1 && !/[:.]/.test(x.k) && !FIIL.test(x.k) && !/ (al|at|oyna|çek|seç|koy|aç|ver)$/.test(x.k); // "Kupa {0}", "{0} kart": deliğe tek söz girer
     x.soz = [...new Set((x.k.replace(R(`[${L}\\d’']*\\{\\d\\}[${L}\\d’']*`, 'g'), ' ').match(SOZCUK) || []).map(kucuk1))]; x.soz.forEach((w) => sik.set(w, (sik.get(w) || 0) + 1));
@@ -58,7 +59,7 @@ x.b = b;
   const zamir = dil.zamir;
   function yerlestir(c, l) {
     const ilkAd = l.find((x) => x.ad !== undefined), sen = ilkAd && ilkAd.ad === SEN, sayi = l[0] && /^[\d ]+$/.test(l[0].t);
-    return c.replace(/<([^<>|]*)\|([^<>|]*)>/g, (_, a, b) => (sayi ? a : b)).replace(/\[([^\][|]*)\|([^\][|]*)\]/g, (_, a, b) => (sen ? b : a))
+    return c.replace(/<([^<>|]*)\|([^<>|]*)>/g, (_, a, b) => (sayi ? a : b)).replace(/\[(?:(\d):)?([^\][|]*)\|([^\][|]*)\]/g, (_, n, a, b) => ((n ? l[+n] && l[+n].ad === SEN : sen) ? b : a))
       .replace(/\{(\d)(?::(\w))?\}/g, (_, i, h) => { const x = l[+i]; if (!x) return ''; if (x.ad === SEN) return zamir[h || 0]; return h === 's' ? dil.iyelik(x.t) : x.t; });
   }
   const sozluk = (s, y) => {
@@ -83,6 +84,7 @@ x.b = b;
   }
   function hesapla(s, y) {
     if (adlar.has(s)) return { t: s, ok: true, ad: s, uz: 0 };
+    if (/^[^()]*\)$/.test(s)) { const q = cevir(s.slice(0, -1), y); return { ...q, t: q.t + ')' }; } // "(a, b)" virgülden bölününce kalan uç
     const bas = /^\s*/.exec(s)[0], kuy = /\s*$/.exec(s)[0]; if (bas || kuy) { const c = cevir(s.trim(), y); return { ...c, t: bas + c.t + kuy }; }
     const u = /[.!?…]$/.exec(s), govde = u ? s.slice(0, -1) : s, son = u ? u[0] : '';
     let c = sozluk(s, y); if (c !== undefined) return { t: c, y, ok: true, uz: s.length };
@@ -106,12 +108,12 @@ x.b = b;
       const denenen = son && !/[.!?]$/.test(x.k) ? govde : s, kapat = denenen === s ? '' : son;
       for (const r of x.delik > 1 ? [ifade(x, 'r'), ifade(x, 'r2')] : [ifade(x, 'r')]) {
         const m = r.exec(denenen); if (!m) continue;
-        const p = m.slice(1), lit = x.k.split(/\{\d\}/); if (!/;/.test(x.k) && p.some((q) => /; /.test(q))) continue; if (x.dar && (FIIL2.test(p[0]) || p[0].split(' ').length > 3 || (/[,;:.] /.test(p[0]) && HARF.test(p[0])))) break;
+        const p = m.slice(1), lit = x.k.split(/\{\d\}/); if (!/;/.test(x.k) && p.some((q) => /; /.test(q))) continue; if (x.cumle && !x.ilk && p.length > 1 && CUMLE.test(p[0])) continue; if (p.some((q, i) => x.sira[i] && !/^(\d+(, \d+)*( ve \d+)?|\{\w+\})$/.test(q))) continue; if (x.dar && (FIIL2.test(p[0]) || p[0].split(' ').length > 3 || (/[,;:.] /.test(p[0]) && HARF.test(p[0])))) break;
         const l = p.map((q, i) => (x.c.includes(`{${i}:h}`) ? { t: q, ok: true } : cevir(q))); // {0:h}: olduğu gibi (Kelime Avı'nın sözcüğü)
         let t = y ? x.c.split(' ¦ ').map((q) => yerlestir(q, l)).join(' ¦ ') : yerlestir(x.c.split(' ¦ ')[0], l);
         if (!y && x.ilk && HARF.test(x.ilk[0])) { if (denenen[0] !== x.ilk[0]) t = denenen[0] === x.ilk[0].toLowerCase() || denenen[0] === kucuk1(x.ilk)[0] ? (dil.buyukAd ? t : Kucuk(t)) : Buyuk(t); } else if (!y && R(`^[${B}]`).test(denenen) && x.y === false && R(`^[${K}]`).test(t)) t = Buyuk(t);
         const z = { t: t + kapat, y, ok: l.every((q) => q.ok), uz: x.uz, puan: x.uz - l.reduce((a, q) => a + (q.ok ? 0 : q.t.length), 0) };
-        if (z.ok && !y && !x.cumle && p.some((q, i) => HARF.test(q) && ((/: /.test(q) && !/:/.test(x.k)) || (/, /.test(q) && !(FIIL.test(govde) && !HAZIR.test(govde)) && !/: $/.test(lit[i]))))) { virgul = virgul || z; continue; } // delikte liste var: virgülden bölmek de denensin
+        if (z.ok && !y && !x.cumle && p.some((q, i) => (HARF.test(q) || q.includes(SEN)) && ((/: /.test(q) && !/:/.test(x.k)) || (/, /.test(q) && !(FIIL.test(govde) && !HAZIR.test(govde)) && !/: $/.test(lit[i]))))) { virgul = virgul || z; continue; } // delikte liste var: virgülden bölmek de denensin
         dene(z); if (z.ok) break;
       }
     }
@@ -142,9 +144,10 @@ x.b = b;
     .replace(/\u0002 ([^.\u0002]*)başlıyorsun/g, '\u0002 $1başlıyor').replace(/\u0002 açıyorsun/g, '\u0002 açıyor');
   function tam(s) {
     s = s.replace(/ {2,}/g, ' ').replace(/(\d)n(?=[.!]?$)/, '$1');
-    let c = cevir(s); if (/[Ss](en|ana)/.test(s)) { const d = cevir(ac(s)); if (d.ok ? !c.ok || d.uz > c.uz : !c.ok && (d.puan ?? -1e9) > (c.puan ?? -1e9)) c = d; }
+    let c = cevir(s); if (/[Ss](en|ana)/.test(s)) { const d = cevir(ac(s)); if (d.ok ? !c.ok || d.uz > c.uz || (d.uz === c.uz && R(`(^|[^${L}])[Ss]en(?![${L}])`).test(s)) : !c.ok && (d.puan ?? -1e9) > (c.puan ?? -1e9)) c = d; }
     let t = dil.son(c.t.replace(/\u0002/g, zamir[0]).split(' ¦ ')[0]);
     t = t.replace(R(`${dil.sirano ? `(?<=[${L})”"'][.!?…] )` : '(?<=[.!?…] )'}([${K}])(?!Phone|Pad|OS)`, 'g'), (h) => h.toUpperCase()); if (R(`^\\d+\\. [${K}]`).test(s) || R(`^[${B}]`).test(s)) t = Buyuk(t);
+    t = t.replace(/(?<=\S )[A-H](?=\d [a-h]\d)/g, (h) => h.toLowerCase()); // "E2 e3 oynadın"
     return { ...c, t };
   }
   return {

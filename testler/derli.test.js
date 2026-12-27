@@ -4,7 +4,7 @@ import { OYUNLAR, oyunBul } from '../src/oyunlar';
 import { yeniMasa, baslat, botHamlesi, masaGorunumu } from '../src/cekirdek/masa';
 import { derli, egiksiz, kartParca } from '../src/arayuz/derli';
 const hamle = (l) => l.flatMap((b) => (b.ogeler || []).flatMap((o) => [o.h, ...(o.secenek || []).map((s) => s.h)])).filter(Boolean).map((h) => JSON.stringify(h)).sort();
-for (const id of ['olayufku', 'kaos', 'sonviraj']) test(id, () => {
+for (const id of ['olayufku', 'kaos', 'sonviraj', 'emlak']) test(id, () => {
   for (let t = 1; t < 12; t++) {
     const m = yeniMasa({ id: 'x', oyun: id, kuran: 'a', ayar: {}, tohum: t * 77 }); m.koltuklar = ['Ada', 'Bora'].map((ad) => ({ ad, bot: true, zorluk: 1 })); baslat(m); let c = 0;
     while (m.durum === 'oynaniyor' && c++ < 150) {
@@ -16,5 +16,5 @@ for (const id of ['olayufku', 'kaos', 'sonviraj']) test(id, () => {
     }
   }
 });
-test('öbür oyunlara dokunmaz', () => { const g = { bolgeler: [{ no: 'el' }] }; OYUNLAR.filter((o) => !['olayufku', 'kaos', 'sonviraj'].includes(o.id)).forEach((o) => expect(derli(g, o.id)).toBe(g)); });
+test('öbür oyunlara dokunmaz', () => { const g = { bolgeler: [{ no: 'el' }] }; OYUNLAR.filter((o) => !['olayufku', 'kaos', 'sonviraj', 'emlak'].includes(o.id)).forEach((o) => expect(derli(g, o.id)).toBe(g)); });
 test('eğik çizgi okunmaz', () => { expect(egiksiz('10 gövde, 4 / 30 puan')).toBe('10 gövde, 4 puan'); expect(egiksiz('3 / 5')).toBe('3, hedef 5'); });

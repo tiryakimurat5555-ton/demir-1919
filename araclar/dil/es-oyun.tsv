@@ -1,0 +1,46 @@
+satranc	Kale	Torre
+satranc	Fil	Alfil
+satranc	Vezir	Dama
+satranc	Şah	Rey
+satranc	At	Caballo
+satranc	P aldı	ha capturado
+satranc	{0} aldı	ha capturado {0}
+tkm	taş	piedra
+tkm	Taş	Piedra
+yalanci	bir	unos
+yalanci	iki	doses
+yalanci	üç	treses
+yalanci	dört	cuatros
+yalanci	beş	cincos
+yalanci	altı	seises
+yalanci	{0} tane {1}	{0} {1}
+yalanci	P {0} tane {1} dedi	ha dicho {0} {1}
+yalanci	Zarlar açıldı. {0}. Birlerle birlikte {1} tane {2} var.	Dados descubiertos. {0}. Contando los unos hay {1} {2}.
+yalanci	Zarlar açıldı. {0}. Masada {1} tane {2} var.	Dados descubiertos. {0}. En la mesa hay {1} {2}.
+binkm	yol {0}	ruta {0}
+batak	kupa	corazones
+batak	Kupa	Corazones
+kelime	Kelime {0}. {1} puan.	La palabra era {0:h}. {1} puntos.
+kelime	Kelime {0}.	La palabra era {0:h}.
+kelime	{0} yanlış, 20 puan kaybettin	{0:h} no es, has perdido 20 puntos
+kelime	P {0} dedi, yanlış	ha dicho {0:h}, no es
+bilgi	{0}, {1} dedin	{0}, has dicho {1}
+yalanci	{0}: {1} tane {2}	{0}: {1} {2}
+yalanci	Sen: {0} tane {1}	Tú: {0} {1}
+yalanci	{0} tane	{0}
+dama	{0} taş	{0} fichas
+kaos	{0} attın	Has descartado {0}
+kaos	P {0} attı	ha descartado {0}
+binkm	{0} koruma {1}	{0} protecciones {1}
+dama	Taş	Ficha
+dama	taş	ficha
+satranc	mat	jaque mate
+kaos	{0} el	{0} victorias
+mangala	{0} el	{0} victorias
+olayufku	{0} el	{0} victorias
+okey	{0} attın	Has descartado {0}
+okey	P {0} attı	ha descartado {0}
+dama	Dama	Dama
+tombala	{0} çektin	Has sacado {0}
+barut	hedef {0}	objetivo {0}
+renk	Pas	Salto

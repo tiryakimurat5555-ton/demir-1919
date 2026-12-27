@@ -1,0 +1,44 @@
+satranc	Kale	Turm
+satranc	Fil	Läufer
+satranc	Vezir	Dame
+satranc	Şah	König
+satranc	At	Springer
+satranc	P aldı	hat geschlagen
+satranc	{0} aldı	hat {0} geschlagen
+tkm	taş	Stein
+tkm	Taş	Stein
+yalanci	bir	Einsen
+yalanci	iki	Zweien
+yalanci	üç	Dreien
+yalanci	dört	Vieren
+yalanci	beş	Fünfen
+yalanci	altı	Sechsen
+yalanci	{0} tane {1}	{0} {1}
+yalanci	P {0} tane {1} dedi	hat {0} {1} gesagt
+yalanci	Zarlar açıldı. {0}. Birlerle birlikte {1} tane {2} var.	Die Würfel sind aufgedeckt. {0}. Mit den Einsen sind es {1} {2}.
+yalanci	Zarlar açıldı. {0}. Masada {1} tane {2} var.	Die Würfel sind aufgedeckt. {0}. Auf dem Tisch sind {1} {2}.
+binkm	yol {0}	Strecke {0}
+batak	kupa	Herz
+batak	Kupa	Herz
+kelime	Kelime {0}. {1} puan.	Das Wort war {0:h}. {1} Punkte.
+kelime	Kelime {0}.	Das Wort war {0:h}.
+kelime	{0} yanlış, 20 puan kaybettin	{0:h} ist falsch, du hast 20 Punkte verloren
+kelime	P {0} dedi, yanlış	hat {0:h} gesagt, falsch
+bilgi	{0}, {1} dedin	{0}, du hast {1} gesagt
+yalanci	{0}: {1} tane {2}	{0}: {1} {2}
+yalanci	Sen: {0} tane {1}	Du: {0} {1}
+yalanci	{0} tane	{0}
+dama	{0} taş	{0} Steine
+kaos	{0} attın	Du hast {0} abgeworfen
+kaos	P {0} attı	hat {0} abgeworfen
+binkm	{0} koruma {1}	{0} Schutzkarten {1}
+dama	Taş	Stein
+dama	taş	Stein
+satranc	mat	Schachmatt
+kaos	{0} el	{0} Siege
+mangala	{0} el	{0} Siege
+olayufku	{0} el	{0} Siege
+okey	{0} attın	Du hast {0} abgelegt
+okey	P {0} attı	hat {0} abgelegt
+doksandokuz	toplam {0}	Summe {0}
+renk	Pas	Aussetzen

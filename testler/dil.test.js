@@ -25,3 +25,10 @@ test('en: örnekler', async () => {
     ['sonviraj', 'Yaman: 18. mil, Şehir İçi, vinç hazır.', 'Yaman: mile 18, City, crane ready.'], ['', 'Seçili, Karo 9', 'Selected, 9 of Diamonds'],
   ]) { m.baglam(o); expect(m.cevir(s)).toBe(c); }
 });
+const ORNEK = {
+  de: [['pisti', 'Defne Maça As ile 12 kartı aldı.', 'Defne hat 12 Karten mit Pik Ass genommen.'], ['tavla', 'Sen 4, Yaman 2 attı. Sen başlıyor.', 'Du hast 4 geworfen, Yaman hat 2 geworfen. Du beginnst.'], ['sonviraj', '14. mil, Otoyol, Kaptan 1. seviye, 0 puan', 'Meile 14, Autobahn, Kapitän Stufe 1, 0 Punkte'], ['', '1 kart', '1 Karte']],
+  es: [['papaz', 'Defne senden kart çekti ve bir çift attı.', 'Defne te ha robado una carta y ha descartado una pareja.'], ['kaos', 'Sen: 3 can gitti, 8 kaldı.', 'Tú: 3 de vida menos, quedan 8.'], ['renk', 'Ceren sen oyuncusuyla elini değiştirdi.', 'Ceren ha cambiado su mano contigo.'], ['', 'Seçili, Karo 9', 'Seleccionado, 9 de diamantes']],
+  fr: [['sonviraj', 'Yaman seni 2 mil geri itti.', "Yaman t'a repoussé de 2 miles."], ['tavla', 'Sen 4, Yaman 2 attı. Sen başlıyor.', 'Tu as fait 4, Yaman a fait 2. Tu commences.'], ['', '0 kart', '0 carte']],
+  en: [['kaos', 'Sen: 3 can gitti, 8 kaldı.', 'You: lost 3 health, 8 left.'], ['sonviraj', '14. mil, Otoyol, Kaptan 1. seviye, 0 puan', 'Mile 14, Highway, Captain level 1, 0 points']],
+};
+for (const d in ORNEK) test(`${d}: kişi, sayı ve sıra`, async () => { const [m] = await kur(d); for (const [o, s, c] of ORNEK[d]) { m.baglam(o); expect(m.cevir(s)).toBe(c); } });

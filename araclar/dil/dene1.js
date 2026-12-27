@@ -1,0 +1,3 @@
+// Tek söz dener: D=de O=kaos bun dene1.js "söz" ...
+import { motorKur } from '../../src/dil/motor'; import { DILLER } from '../../src/dil/diller'; import { ANAHTAR, YUKLEM } from '../../src/dil/veri/anahtar';
+for (const D of (process.env.D || 'en,de,es,fr').split(',')) { const mod = await import(`../../src/dil/veri/${D}.js`); const m = motorKur({ anahtar: ANAHTAR, ceviri: mod.default, yuklem: [...YUKLEM].map(Number), dil: DILLER[D], ozel: mod.OZEL }); m.adEkle(['Defne', 'Yaman', 'Nehir', 'Selim', 'Aras', 'Ceren']); m.baglam(process.env.O || ''); for (const s of process.argv.slice(2)) { const c = m.tam(s); console.log(D, c.ok ? '' : 'YOK', c.t); } }

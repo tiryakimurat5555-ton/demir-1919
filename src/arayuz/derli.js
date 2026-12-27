@@ -1,4 +1,4 @@
-// Çok bilgili oyunlar (Olay Ufku, Kaos Düellosu, Son Viraj) tek ekrana sığsın: ekranda yalnız çizim ve elin kalır, öteki listeler alttaki düğmelerin
+// Çok bilgili oyunlar (Olay Ufku, Kaos Düellosu, Son Viraj, Emlak Turu) tek ekrana sığsın: ekranda yalnız çizim ve elin kalır, öteki listeler alttaki düğmelerin
 // panellerine gider (`kutular`). Yalnız uygulamadadır; sunucunun yolladığı görünüm değişmez. Kartlar ikişerli kutu olarak çizilir (`kartlar`).
 const KUTU = {
   olayufku: [['Gemin', ['gemi', 'bolge']], ['Harita', ['on', 'gemiler', 'kat0', 'kat1']]],
@@ -15,6 +15,10 @@ export function kartParca(o) {
 // VoiceOver "4 / 30" yazısını "4 eğik çizgi 30" diye okuyor
 export const egiksiz = (t) => t.replace(/(\d+) \/ \d+ puan/g, '$1 puan').replace(/(\d+) \/ (\d+)/g, '$1, hedef $2');
 export function derli(g, oyun) {
+  if (oyun === 'emlak') { // tahta ekranda kalır; tapular ve duraklar alttaki iki düğmede. Borç ödenirken tapular ekranda durur, yapı bozmak için oradan seçilir
+    const k = [['Tapuların', 'benim'], ['Duraklar', 'yol']].map(([e, no]) => ({ e, bolgeler: g.bolgeler.filter((b) => b.no === no).map((b) => ({ ...b, kapali: false })) })).filter((x) => x.bolgeler.length);
+    return k.length ? { ...g, kutular: k, bolgeler: g.bolgeler.filter((b) => b.no !== 'benim' && b.no !== 'yol') } : g;
+  }
   const K = KUTU[oyun]; if (K && g) g = JSON.parse(egiksiz(JSON.stringify(g)));
   const elin = K && g && g.bolgeler.find((b) => b.no === 'el'); if (!elin) return g;
   const al = (no) => g.bolgeler.find((b) => b.no === no), guc = al('guc');

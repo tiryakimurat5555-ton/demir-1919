@@ -493,7 +493,7 @@ Sıra sende. {0}.	Es tu turno. {0}.
 Sıra sende.	Es tu turno.
 Masa	Mesa
 Oyunlara dön	Volver a los juegos
-Sıra {0} oyuncusunda	Turno de {0}
+Sıra {0} oyuncusunda	[Turno de {0}|Tu turno]
 Oyun bitti	Partida terminada
 Yeni oyun bekleniyor	Esperando una nueva partida
 {0}, izliyorsun	{0}, estás mirando
@@ -571,7 +571,7 @@ Seçildi, {0} seçili	Elegido, {0} seleccionados
 Seçildi, seçili yok	Elegido, nada seleccionado
 Yeni {0} {1} saniye sonra başlıyor	Dentro de {1} segundos empieza: {0}
 Sıra sende	Es tu turno
-{0} oynuyor	Juega {0}
+{0} oynuyor	[Juega {0}|Juegas tú]
 {0}. {1} saniye	{0}. {1} segundos
 Diğer oyuncular bekleniyor	Esperando a los demás jugadores
 Sen: {0}.	Tú: {0}.
@@ -690,7 +690,7 @@ Hedef	Meta
 Oyuna giriş barajı	Mínimo de entrada
 Yok	Ninguno
 En az alınacak puan	Mínimo por turno
-{0} başlıyor.	Empieza {0}.
+{0} başlıyor.	[Empieza|Empiezas] {0}.
 {0} zar attı	ha tirado {0} dados
 Zarlar {0}	Dados {0}
 Zarlar {0}.	Dados {0}.
@@ -825,7 +825,7 @@ Deste karıştırıldı.	El mazo se ha barajado.
 Destenin üstünden sırayla: {0}.	Las cartas de arriba del mazo, en orden: {0}.
 ver	dar
 {0} senden bir kart rica ediyor.	{0} te pide una carta.
-{0} oyuncusunda {1} yok.	{0} no tiene {1}.
+{0} oyuncusunda {1} yok.	{0} no [tiene|tienes] {1}.
 {0} oyuncusundan {1} aldı	ha quitado {1} a {0:d}
 atılanlardan {0} aldı	ha tomado {0} de los descartes
 Exploding Kittens	Exploding Kittens
@@ -855,7 +855,7 @@ Dur dedi	ha dicho No
 Dur kartını Dur ile bozdu	ha anulado un No con otro No
 {0} oyuncusuna	a {0:d}
 {0} oynadı	ha jugado {0}
-beş ayrı kart attı, atılanlardan {0} istedi	ha descartado cinco cartas distintas y pide de los descartes {0}
+beş ayrı kart attı, atılanlardan {0} istedi	ha descartado cinco cartas distintas y ha pedido de los descartes {0}
 {0}iki {1} oynadı	ha jugado {0}dos {1}
 üç {0} ile {1} oyuncusundan {2} istedi	ha pedido {2} a {1:d} con tres {0}
 Kart çek	Robar una carta
@@ -900,7 +900,7 @@ Hangi kart?	¿Qué carta?
 Yön ileri.	Sentido hacia delante.
 Yön geri.	Sentido hacia atrás.
 {0}. el dağıtıldı. Koz maça. İlk sözü {1} söylüyor.	Mano {0} repartida. Triunfo picas. La primera apuesta es de {1}.
-{0}. el dağıtıldı. İhaleyi {1} açıyor.	Mano {0} repartida. Abre la subasta {1}.
+{0}. el dağıtıldı. İhaleyi {1} açıyor.	Mano {0} repartida. [Abre|Abres] la subasta {1}.
 Puanlar: {0}.	Puntos: {0}.
 {0} demişti, {1} aldı, tuttu	había dicho {0}, ha hecho {1} y ha cumplido
 {0} demişti, {1} aldı, battı	había dicho {0}, ha hecho {1} y ha fallado
@@ -949,7 +949,7 @@ eli aldı	ha ganado la baza
 Kaç el alacaksın?	¿Cuántas bazas harás?
 Sözler söyleniyor, koz maça	Se dicen las apuestas, triunfo picas
 İhale sende, {0}	La subasta es tuya, {0}
-İhale {0} oyuncusunda, {1}	La subasta es de {0}, {1}
+İhale {0} oyuncusunda, {1}	La subasta es [de {0}|tuya], {1}
 İhale başlıyor, en az {0}	Empieza la subasta, mínimo {0}
 Gömmek için dört kart seç	Elige cuatro cartas para descartar
 {0} kart gömüyor	{0} está descartando
@@ -1101,7 +1101,7 @@ Değeri açan seçer	Quien abre elige el valor
 Yer boşken sırası gelen bir değer seçer ve kart atar. Sonrakiler ya aynı değerden kart ekler, ya blöf der ya da pas geçer. Herkes pas derse yerdeki kartlar oyundan çıkar ve son kart atan yeni değer seçer. Blöfü bilen, bilemezse blöf denen oyuncu yeniden açar.	Con la mesa vacía, quien tiene el turno elige un valor y echa cartas. Los siguientes añaden cartas de ese valor, dicen Mentira o pasan. Si todos pasan, las cartas de la mesa salen del juego y quien echó las últimas elige otro valor. Quien descubre una mentira abre de nuevo; si se equivoca, abre el jugador acusado.
 Tür	Tipo
 Değer sırayla ilerler	El valor avanza por orden
-Kartlar dağıtıldı. {0} açıyor.	Cartas repartidas. Abre {0}.
+Kartlar dağıtıldı. {0} açıyor.	Cartas repartidas. [Abre|Abres] {0}.
 Kartlar dağıtıldı. Aslarla başlanıyor.	Cartas repartidas. Se empieza con ases.
 Önce değeri seç.	Primero elige el valor.
 Önce son atılan kartlara karar ver.	Primero decide sobre las últimas cartas echadas.
@@ -1202,14 +1202,14 @@ Toplam 0	Total 0
 {0}, toplam {1} olur	{0}, el total será {1}
 {0}. tur. Yön ileri.	Ronda {0}. Sentido hacia delante.
 {0}. tur. Yön geri.	Ronda {0}. Sentido hacia atrás.
-{0}. el. Beşer taş dağıtıldı, depoda {1} taş var. {2} başlıyor, {3} ile açacak.	Mano {0}. Cinco fichas para cada uno, {1} fichas en el pozo. Empieza {2} y abre con {3}.
-{0}. el. Beşer taş dağıtıldı, depoda {1} taş var. {2} başlıyor.	Mano {0}. Cinco fichas para cada uno, {1} fichas en el pozo. Empieza {2}.
-{0}. el. Beşer taş dağıtıldı. {1} başlıyor, {2} ile açacak.	Mano {0}. Cinco fichas para cada uno. Empieza {1} y abre con {2}.
-{0}. el. Beşer taş dağıtıldı. {1} başlıyor.	Mano {0}. Cinco fichas para cada uno. Empieza {1}.
-{0}. el. Yedişer taş dağıtıldı, depoda {1} taş var. {2} başlıyor, {3} ile açacak.	Mano {0}. Siete fichas para cada uno, {1} fichas en el pozo. Empieza {2} y abre con {3}.
-{0}. el. Yedişer taş dağıtıldı, depoda {1} taş var. {2} başlıyor.	Mano {0}. Siete fichas para cada uno, {1} fichas en el pozo. Empieza {2}.
-{0}. el. Yedişer taş dağıtıldı. {1} başlıyor, {2} ile açacak.	Mano {0}. Siete fichas para cada uno. Empieza {1} y abre con {2}.
-{0}. el. Yedişer taş dağıtıldı. {1} başlıyor.	Mano {0}. Siete fichas para cada uno. Empieza {1}.
+{0}. el. Beşer taş dağıtıldı, depoda {1} taş var. {2} başlıyor, {3} ile açacak.	Mano {0}. Cinco fichas para cada uno, {1} fichas en el pozo. [Empieza|Empiezas] {2} y [abre|abres] con {3}.
+{0}. el. Beşer taş dağıtıldı, depoda {1} taş var. {2} başlıyor.	Mano {0}. Cinco fichas para cada uno, {1} fichas en el pozo. [Empieza|Empiezas] {2}.
+{0}. el. Beşer taş dağıtıldı. {1} başlıyor, {2} ile açacak.	Mano {0}. Cinco fichas para cada uno. [Empieza|Empiezas] {1} y [abre|abres] con {2}.
+{0}. el. Beşer taş dağıtıldı. {1} başlıyor.	Mano {0}. Cinco fichas para cada uno. [Empieza|Empiezas] {1}.
+{0}. el. Yedişer taş dağıtıldı, depoda {1} taş var. {2} başlıyor, {3} ile açacak.	Mano {0}. Siete fichas para cada uno, {1} fichas en el pozo. [Empieza|Empiezas] {2} y [abre|abres] con {3}.
+{0}. el. Yedişer taş dağıtıldı, depoda {1} taş var. {2} başlıyor.	Mano {0}. Siete fichas para cada uno, {1} fichas en el pozo. [Empieza|Empiezas] {2}.
+{0}. el. Yedişer taş dağıtıldı. {1} başlıyor, {2} ile açacak.	Mano {0}. Siete fichas para cada uno. [Empieza|Empiezas] {1} y [abre|abres] con {2}.
+{0}. el. Yedişer taş dağıtıldı. {1} başlıyor.	Mano {0}. Siete fichas para cada uno. [Empieza|Empiezas] {1}.
 Domino	Dominó
 Uçları eşleştir, taşlarını ilk sen bitir.	Une los extremos y quédate sin fichas antes que nadie.
 Herkese yedi taş dağıtılır. Sıran gelince yerdeki dizinin iki ucundan birine, sayısı uyan bir taş koyarsın.	Cada uno recibe siete fichas. En tu turno pones, en uno de los dos extremos de la fila, una ficha con el mismo número.
@@ -1351,7 +1351,7 @@ ilk	primera
 İlk tur	Primera vuelta
 Satış serbest	Venta libre
 Gezinti, satış yok	Paseo, sin ventas
-Herkeste {0} {1} var. {2} başlıyor.	Cada uno tiene {0} {1}. Empieza {2}.
+Herkeste {0} {1} var. {2} başlıyor.	Cada uno tiene {0} {1}. [Empieza|Empiezas] {2}.
 Hazır tapuların: {0}.	Tus escrituras iniciales: {0}.
 {0}dir	-
 Bu takas yapılamaz.	Ese cambio no se puede hacer.
@@ -1445,9 +1445,9 @@ mahsur bırakır	te deja en apuros
 {0} {1} ödenir	se pagan {0} {1}
 kart okunur	se lee una carta
 senin	tuyo
-sahibi {0}	dueño: {0}
+sahibi {0}	[dueño: {0}|tuyo]
 sen buradasın	estás aquí
-{0} burada	{0} está aquí
+{0} burada	[{0} está aquí|estás aquí]
 {0} {1}, {2}, {3} tapu, mahsur, {4} var	{0} {1}, {2}, {3} escrituras, sin poder salir, tiene {4}
 {0} {1}, {2}, {3} tapu, mahsur	{0} {1}, {2}, {3} escrituras, sin poder salir
 {0} {1}, {2}, {3} tapu, {4} var	{0} {1}, {2}, {3} escrituras, tiene {4}
@@ -1475,7 +1475,7 @@ Eş bulan	Quien encuentra pareja
 Yeniden oynar	Vuelve a jugar
 Sırayı verir	Pasa el turno
 Kart sayısı	Número de cartas
-{0} kart kapalı dizildi. {1} başlıyor.	{0} cartas colocadas boca abajo. Empieza {1}.
+{0} kart kapalı dizildi. {1} başlıyor.	{0} cartas colocadas boca abajo. [Empieza|Empiezas] {1}.
 {0}. kartı açtı, {1}	ha descubierto la carta {0}, {1}
 {0}. kart {1}	Carta {0}: {1}
 eşini buldu, {0} eşi oldu	ha encontrado una pareja, ya tiene {0} parejas
@@ -1494,7 +1494,7 @@ Kartlar	Cartas
 Özel kartlar	Cartas especiales
 Zar	Dados
 Tahta ve zekâ	Tablero e ingenio
-{0} can gitti, {1} kaldı	pierde {0} de vida, quedan {1}
+{0} can gitti, {1} kaldı	{0} de vida menos, quedan {1}
 {0} can geldi, {1} oldu	gana {0} de vida, ahora {1}
 zırh {0}	armadura {0}
 zırh bitti	sin armadura
@@ -1518,7 +1518,7 @@ Elin dolu, {0} yandı.	Tu mano está llena, {0} se ha quemado.
 {0} geldi.	Ha llegado {0}.
 saldırıdan sıyrıldı	ha esquivado el ataque
 Saldırıdan sıyrıldın	Has esquivado el ataque
-iyileşemedi, etki boşa gitti	no ha podido curarse, el efecto se ha perdido
+iyileşemedi, etki boşa gitti	no ha podido curarse, el efecto se ha perdido ¦ no has podido curarte, el efecto se ha perdido
 İyileşmen boşa gitti	Tu curación se ha perdido
 tuzağını patlattı: {0}	ha hecho saltar una trampa: {0}
 Tuzağın patladı: {0}	Tu trampa ha saltado: {0}
@@ -1591,7 +1591,7 @@ Başlangıç canı	Vida inicial
 25, kısa	25, corta
 mana	maná
 Mana tavanı	Límite de maná
-Karakter seçimi. {0} başlıyor.	Elección de personaje. Empieza {0}.
+Karakter seçimi. {0} başlıyor.	Elección de personaje. [Empieza|Empiezas] {0}.
 {0} aldı	ha elegido {0}
 {0} karakterini yasakladı	ha vetado a {0}
 karakterini seçti	ha elegido su personaje
@@ -1870,11 +1870,11 @@ harf	letra
 Önce kelimeyi yaz.	Escribe primero la palabra.
 Kelime {0} harfli, yazdığın {1} harfli.	La palabra tiene {0} letras, has escrito {1}.
 kelimeyi bildi, {0} puan aldı	ha acertado la palabra y ha ganado {0} puntos
-{0} dedi, yanlış	ha dicho {0:h}, no es
+{0} dedi, yanlış	ha dicho {0:h}, no es ¦ has dicho {0:h}, no es
 {0} yanlış, 20 puan kaybettin	{0:h} no es, has perdido 20 puntos
 {0} harfini buldu, {1}. harf	ha encontrado la letra {0}, posición {1}
 {0} var, {1}. harf	{0} está, posición {1}
-{0} dedi, yok	ha dicho {0}, no está
+{0} dedi, yok	ha dicho {0}, no está ¦ has dicho {0}, no está
 {0} yok	{0} no está
 {0}, {1} harf	{0}, {1} letras
 Kelime, {0} harf	Palabra, {0} letras
@@ -1970,7 +1970,7 @@ Kuyular	Hoyos
 Perlere göre	Por series
 Renge göre	Por color
 Sayıya göre	Por número
-{0}. el. Gösterge {1}, okey {2}. {3} başlıyor.	Mano {0}. Indicador {1}, okey {2}. Empieza {3}.
+{0}. el. Gösterge {1}, okey {2}. {3} başlıyor.	Mano {0}. Indicador {1}, okey {2}. [Empieza|Empiezas] {3}.
 Perlerini tamamla, son taşı ortaya at.	Completa tus series y tira la última ficha al centro.
 Dört renkte 1’den 13’e ikişer taş ve iki sahte okey vardır. Göstergenin bir büyüğü okeydir; okey her taşın yerine geçer. Sahte okey, okey olan taşın kendi değerini taşır.	Hay dos fichas de cada número del 1 al 13 en cuatro colores y dos falsos comodines. La ficha que sigue al indicador es el okey y sustituye a cualquier ficha. El falso comodín vale lo que la ficha que es el okey.
 Başlayan 15, diğerleri 14 taş alır. Sıran gelince ortadan ya da solundaki oyuncunun attığı taştan birini alır, sonra bir taş atarsın.	Quien empieza recibe 15 fichas y los demás 14. En tu turno tomas una ficha del centro o la que tiró el jugador de tu izquierda, y luego tiras una.
@@ -2075,7 +2075,7 @@ solucan deliğinden geçti, iç kat {0}. karede, {1} puan	ha pasado por el aguje
 Solucan deliğinden geçtin, iç kat {0}. karedesin, {1} puan	Has pasado por el agujero de gusano, estás en el anillo interior, casilla {0}, {1} puntos
 çekirdek madeninden 4 puan aldı	ha sacado 4 puntos de la mina del núcleo
 kristal	cristal
-{0} karşısında {1}, gücü {2}.	{0} se enfrenta a {1}, fuerza {2}.
+{0} karşısında {1}, gücü {2}.	{0} [se enfrenta|te enfrentas] a {1}, fuerza {2}.
 Karşında {0}. Gücü {1}. Yenilirsen {2}, yenersen {3}.	Te enfrentas a {0}. Fuerza {1}. Si pierdes, {2}; si ganas, {3}.
 tamir oldu, gövdesi {0}	ha reparado su nave, casco {0}
 Tamir oldun, gövden {0}	Tu nave está reparada, casco {0}
@@ -2133,7 +2133,7 @@ gelir topladı, {0} kredisi, {1} puanı var	ha cobrado sus ingresos, tiene {0} c
 {0} puan gelir. {1} kredin, {2} puanın var	Ingresos: {0} puntos. Tienes {1} créditos y {2} puntos
 gelir. {0} kredin, {1} puanın var	Ingresos. Tienes {0} créditos y {1} puntos
 Kara Delik'in çekiminde	por la atracción del Agujero Negro
-kilitli, bu tur gidemez	tiene la nave bloqueada, este turno no puede moverse
+kilitli, bu tur gidemez	tiene la nave bloqueada y no se mueve en este turno ¦ tienes la nave bloqueada y no te mueves en este turno
 Gemin kilitli, bu tur gidemezsin	Tu nave está bloqueada, este turno no puedes moverte
 {0}. tur. Kara Delik iç kat {1}. karede.	Vuelta {0}. El Agujero Negro está en el anillo interior, casilla {1}.
 Yörünge kayması! İç kat iki kare döndü.	¡Cambio de órbita! El anillo interior ha girado dos casillas.
@@ -2154,7 +2154,7 @@ Gemin kilitlendi, sonraki tur gidemezsin	Tu nave está bloqueada, el próximo tu
 Kara Delik iç kat {0}. karede.	El Agujero Negro está en el anillo interior, casilla {0}.
 {0} kredi çaldı	ha robado {0} créditos
 {0} iki tur gelir vermeyecek.	{0} no dará ingresos durante dos vueltas.
-dış kat {0}. kareye fırladı	ha salido disparada su nave al anillo exterior, casilla {0}
+dış kat {0}. kareye fırladı	ha visto su nave salir disparada al anillo exterior, casilla {0}
 {0}. kareye itildi	ha acabado por un empujón en la casilla {0}
 {0} modülünden bir seviye çaldı	ha robado un nivel de {0}
 {0} {1}. kareye geçti	ha pasado a {0}, casilla {1}
@@ -2186,7 +2186,7 @@ teklifini verdi	ha hecho su oferta
 {0} bölgesine uzay üssü kurdu	ha construido una base espacial en {0}
 {0} attı, {1} kare gidiyor	ha sacado {0} y avanza {1} casillas
 {0} attın, {1} kare gidiyorsun	Has sacado {0} y avanzas {1} casillas
-hologram tuzağına düştü, sonraki tur kilitli	ha caído en la trampa de holograma, el próximo turno no se mueve
+hologram tuzağına düştü, sonraki tur kilitli	ha caído en la trampa de holograma, el próximo turno no se mueve ¦ has caído en la trampa de holograma, el próximo turno no te mueves
 Hologram tuzağına düştün, sonraki tur kilitlisin	Has caído en la trampa de holograma, el próximo turno no te mueves
 gemisini seçti: {0}	ha elegido su nave: {0}
 {0} senin	{0} es tuyo
@@ -2790,7 +2790,7 @@ bir	una
 Bir kart	Una carta
 Oynayana kadar	Hasta poder jugar
 {0} oyuncusunun artı 4 jokerine itiraz etti	ha protestado el comodín más 4 de {0:d}
-{0} oyuncusunun elinde {1} var.	{0} tiene en la mano {1}.
+{0} oyuncusunun elinde {1} var.	{0} [tiene|tienes] en la mano {1}.
 kurala uymamıştı, {0} kart çekti	no había cumplido la regla y ha robado {0} cartas
 haksız çıktı, {0} kart çekti	no tenía razón y ha robado {0} cartas
 İtiraz haklıydı, {0} kart çektin: {1}	La protesta era justa, has robado {0} cartas: {1}
@@ -2852,7 +2852,7 @@ Tepenin kralı	Rey de la colina
 Masayı kuranın rengi	Color de quien crea la mesa
 Şansa	Al azar
 Beyaz	Blancas
-{0} beyaz taşlarla başlıyor.	{0} empieza con blancas.
+{0} beyaz taşlarla başlıyor.	{0} [empieza|empiezas] con blancas.
 Arka sıra a sütunundan başlayarak: {0}.	Última fila desde la columna a: {0}.
 kısa rok	enroque corto
 uzun rok	enroque largo
@@ -4033,7 +4033,7 @@ Yasak	Prohibido
 Serbest	Permitido
 Açık, üç sayı	Sí, tres puntos
 Kaç sayıda biter	Puntos para ganar
-{0} {1}, {2} {3} attı. {4} başlıyor.	{0} ha sacado {1}, {2} ha sacado {3}. Empieza {4}.
+{0} {1}, {2} {3} attı. {4} başlıyor.	{0} [0:ha|has] sacado {1}, {2} [2:ha|has] sacado {3}. [4:Empieza|Empiezas] {4}.
 {0} {1}, {2} attı	ha sacado {0} {1}, {2}
 oynayacak yer bulamadı	no tiene dónde jugar
 {0}. haneden pul topladı	ha sacado una ficha de la casilla {0}
@@ -4170,7 +4170,7 @@ Zarlar açıldı. {0}. Masada {1} tane {2} var.	Dados descubiertos. {0}. En la m
 tam bildi, {0} zarı oldu	ha acertado, era exacto, y tiene {0} dados
 Tam bildin, {0} zarın var	Era exacto, tienes {0} dados
 bir zar kaybetti	ha perdido un dado
-{0} tek zara düştü. Bu tur joker yok, sayı değişmez.	A {0} le queda un solo dado. En esta ronda no hay comodines y el número no cambia.
+{0} tek zara düştü. Bu tur joker yok, sayı değişmez.	[A {0} le|Te] queda un solo dado. En esta ronda no hay comodines y el número no cambia.
 Yalan!	¡Mentira!
 Tam	Exacto
 Birler	Unos
@@ -5465,14 +5465,14 @@ eksi {0}	menos {0}
 {0} kart var	hay {0} cartas
 Tepe şehirleri	Ciudades de las colinas
 Kuzey ovası	Llanura del norte
-Sicilya	Sicilya
+Sicilya	Sicilia
 Sardinya	Cerdeña
 Napoli körfezi	Golfo de Nápoles
 Çizmenin topuğu	Tacón de la bota
 toplam {0} ya da {1} olur	el total será {0} o {1}
 almak için {0} gerek	hacen falta {0} para guardar
-{0} can gitti	{0} de vida perdidos
-{0} can geldi	{0} de vida ganados
+{0} can gitti	{0} de vida menos
+{0} can geldi	{0} de vida más
 {0} kaldı	quedan {0}
 {0} oldu	ahora {0}
 yanma {0}	quemadura {0}
@@ -5564,7 +5564,7 @@ Piştiyi aldın, {0} puan	Has ganado el Pişti, {0} puntos
 kısa	corto
 uzun	largo
 hızlı	rápido
-{0}, hepyek attı	{0}, ha sacado doble uno
+{0}, hepyek attı	ha sacado {0}, doble uno
 {0}, hepyek attın	{0}, has sacado doble uno
 hepyek	doble uno
 evde	en casa
@@ -5599,3 +5599,9 @@ Rakibin {0}. kuyusu, boş	Hoyo {0} del rival, vacío
 {0} beyazsın	{0} juegas con blancas
 {0} siyahsın	{0} juegas con negras
 seçti	ha elegido
+birim yok edersen bu tur {0} mana	{0} de maná este turno si destruyes una unidad
+toplam {0}	total {0}
+{0} maç	{0} partidas
+Gizli görev	Misión secreta
+Tapuların	Tus escrituras
+Duraklar	Paradas

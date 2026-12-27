@@ -105,3 +105,9 @@ Rakibin {0}. kuyusu, boş
 {0} siyahsın
 P seçti
 P seçiyor
+birim yok edersen bu tur {0} mana
+toplam {0}
+{0} maç
+Gizli görev
+Tapuların
+Duraklar

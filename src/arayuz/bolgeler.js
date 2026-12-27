@@ -467,10 +467,10 @@ const EMLAK = {
   amerika: { ...hat(0.62, 0.06, 3, 0.05, 5), rota: ['#D9812E', '#C9B24A', '#4F9465', '#4A8AD0', '#5FA8A0', '#E0604C', '#8B62D6'], ray: '4 2', tuzak: '#7C7F8A', sus: [['M42 82V60M42 74h-6v-7M42 71h6v-7', '#5E9E5A', 3], ['M66 82V66h5v16M71 82V58h6v24M77 82V69h6v13', '#6E7FA8', 1.4]] },
 };
 const ROTA_RENK = EMLAK.anadolu.rota;
-function Emlak({ b, don }) {
+function Emlak({ b, don, alan }) {
   const { r } = useTema();
   const { width } = useWindowDimensions();
-  const en = Math.min(width - ARA.l * 2, 380), OY = [r.safran, '#5FE0CF', '#FF9285', '#CBB0FF', '#B4E27C', '#FFFFFF'], E = EMLAK[b.tema] || EMLAK.anadolu;
+  const en = Math.min(width - ARA.l * 2, 380, alan ? Math.max(200, (alan - 24) * 1.2) : 380), OY = [r.safran, '#5FE0CF', '#FF9285', '#CBB0FF', '#B4E27C', '#FFFFFF'], E = EMLAK[b.tema] || EMLAK.anadolu;
   const ZEM = { ulasim: '#54606E', isletme: '#54606E', kart: '#7A3A74', gise: '#7A2E2E', bas: r.ciniKoyu, firtina: E.tuzak, gecit: E.tuzak, cay: '#7A3F1D', bos: r.kenar, ozel: r.safran };
   return (
     <View {...GIZLI} style={{ alignItems: 'center' }}>

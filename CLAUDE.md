@@ -152,6 +152,9 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - 19.0 (27 Aralık, Murat: "Oyuna şimdiden en yaygın dilleri ekle ve en doğru şekilde çevirelerini yap"): uygulama dilleri. Çeviri yalnız uygulamada, `src/dil` (yol: araclar/dil/OKU.md). Yeni Türkçe metin eklenince cikar.js ve derle.js çalıştırılır,
   eksik çeviri dil.test.js'i düşürür. Etiket `{...etk('…')}` ile, oyuncunun yazdığı söz `ham()` ile verilir. İlk açılışta telefonun dili, listede yoksa İngilizce; Ayarlar'da ve giriş ekranında "Dil" satırı.
   Türkçe kalanlar: Kelime Avı'nın sözcükleri ve telefon bildirimleri (sunucudan gelir).
+- 19.1 (27 Aralık): Almanca, İspanyolca, Fransızca eklendi (aynı istek, 19.0'ın devamı). Yeni dil: sira.txt sırasıyla parca.js, sonra diller.js'e kurallar (kişi, tekil, çoğul), index.js VERI, <dil>-oyun.tsv; denetim dene.js, dene1.js (tek söz), say.js (sayı uyumu), gez.py.
+  Kalıpta `[2:a|b]` = {2} başkasıysa a, kendisiyse b. "{0}. mil" gibi deliğe yalnız sayı girer (İngilizcede "Level mile 14" hatası buydu). Arapça eklenirse sağdan sola düzen gerekir.
+  Emlak Turu (Murat, Olay Ufku'nun görüntüsüyle: "Monopoli ekranı da bu düzende olsun"): "Tapuların" ve "Duraklar" altta yan yana düğme, tahta kalan alana göre küçülür (src/arayuz/derli.js). Yalnız uygulama değişti; borç ödenirken tapular ekranda kalır.
 
 ## Sunucu
 - Galaktik'in Cloudflare hesabında ayrı Worker `masabasi`, ayrı Durable Object. Adresler src/sunucu/ayar.js (önce alan adı, sonra workers.dev yedeği); Murat yeni alan adı alınca başa eklenir.

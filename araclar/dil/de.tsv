@@ -493,7 +493,7 @@ Sıra sende. {0}.	Du bist dran. {0}.
 Sıra sende.	Du bist dran.
 Masa	Tisch
 Oyunlara dön	Zurück zu den Spielen
-Sıra {0} oyuncusunda	{0} ist dran
+Sıra {0} oyuncusunda	{0} [ist dran|bist dran]
 Oyun bitti	Spiel beendet
 Yeni oyun bekleniyor	Warten auf ein neues Spiel
 {0}, izliyorsun	{0}, du siehst zu
@@ -571,7 +571,7 @@ Seçildi, {0} seçili	Ausgewählt, {0} insgesamt
 Seçildi, seçili yok	Ausgewählt, nichts sonst
 Yeni {0} {1} saniye sonra başlıyor	In {1} Sekunden beginnt: {0}
 Sıra sende	Du bist dran
-{0} oynuyor	{0} ist am Zug
+{0} oynuyor	{0} [ist am Zug|bist am Zug]
 {0}. {1} saniye	{0}. {1} Sekunden
 Diğer oyuncular bekleniyor	Warten auf die anderen Spieler
 Sen: {0}.	Du: {0}.
@@ -690,7 +690,7 @@ Hedef	Ziel
 Oyuna giriş barajı	Einstiegshürde
 Yok	Keine
 En az alınacak puan	Mindestbetrag
-{0} başlıyor.	{0} beginnt.
+{0} başlıyor.	{0} [beginnt|beginnst].
 {0} zar attı	hat {0} Würfel geworfen
 Zarlar {0}	Würfel {0}
 Zarlar {0}.	Würfel {0}.
@@ -746,7 +746,7 @@ Gemi aşağı doğru uzanacak.	Das Schiff liegt nach unten.
 Gemi sağa doğru uzanacak.	Das Schiff liegt nach rechts.
 {0} {1} ile {2} arasına yerleşti.	{0} steht von {1} bis {2}.
 filosunu dizdi	hat die Flotte aufgestellt
-Savaş başladı, ilk atış {0} oyuncusunda.	Die Schlacht beginnt, den ersten Schuss hat {0}.
+Savaş başladı, ilk atış {0} oyuncusunda.	Die Schlacht beginnt, {0} [hat|hast] den ersten Schuss.
 {0} karesine attı, ıska	hat auf {0} geschossen, daneben
 {0}, ıska	{0}, daneben
 {0} karesinde {1} batırdı	hat auf {0} ein Schiff versenkt: {1}
@@ -825,7 +825,7 @@ Deste karıştırıldı.	Der Stapel wurde gemischt.
 Destenin üstünden sırayla: {0}.	Oben im Stapel liegen der Reihe nach: {0}.
 ver	geben
 {0} senden bir kart rica ediyor.	{0} wünscht sich eine Karte von dir.
-{0} oyuncusunda {1} yok.	{0} hat diese Karte nicht: {1}.
+{0} oyuncusunda {1} yok.	{0} [hat|hast] diese Karte nicht: {1}.
 {0} oyuncusundan {1} aldı	hat von {0:d} {1} genommen
 atılanlardan {0} aldı	hat {0} vom Ablagestapel genommen
 Exploding Kittens	Exploding Kittens
@@ -899,8 +899,8 @@ Oyna	Spielen
 Hangi kart?	Welche Karte?
 Yön ileri.	Richtung vorwärts.
 Yön geri.	Richtung rückwärts.
-{0}. el dağıtıldı. Koz maça. İlk sözü {1} söylüyor.	Runde {0} ist ausgeteilt. Trumpf ist Pik. Das erste Gebot hat {1}.
-{0}. el dağıtıldı. İhaleyi {1} açıyor.	Runde {0} ist ausgeteilt. Das Reizen beginnt {1}.
+{0}. el dağıtıldı. Koz maça. İlk sözü {1} söylüyor.	Runde {0} ist ausgeteilt. Trumpf ist Pik. {1} [bietet|bietest] zuerst.
+{0}. el dağıtıldı. İhaleyi {1} açıyor.	Runde {0} ist ausgeteilt. {1} [beginnt|beginnst] das Reizen.
 Puanlar: {0}.	Punkte: {0}.
 {0} demişti, {1} aldı, tuttu	hat {0} angesagt, {1} bekommen und es geschafft
 {0} demişti, {1} aldı, battı	hat {0} angesagt, {1} bekommen und verloren
@@ -938,7 +938,7 @@ Gömmek için dört kart seç.	Wähle vier Karten zum Ablegen.
 Bu kartlar elinde yok.	Diese Karten hast du nicht auf der Hand.
 {0} dedi	hat {0} gesagt
 teklif	Angebot
-İlk kartı {0} atıyor.	Die erste Karte spielt {0}.
+İlk kartı {0} atıyor.	{0} [spielt|spielst] die erste Karte.
 pas dedi	hat gepasst
 ihaleyi {0} ile aldı	hat das Gebot mit {0} bekommen
 Gömüden {0} geldi.	Aus dem Stock kam {0}.
@@ -949,7 +949,7 @@ eli aldı	hat den Stich bekommen
 Kaç el alacaksın?	Wie viele Stiche schaffst du?
 Sözler söyleniyor, koz maça	Die Ansagen laufen, Trumpf ist Pik
 İhale sende, {0}	Du hast das Gebot, {0}
-İhale {0} oyuncusunda, {1}	Das Gebot hat {0}, {1}
+İhale {0} oyuncusunda, {1}	{0} [hat|hast] das Gebot, {1}
 İhale başlıyor, en az {0}	Das Reizen beginnt, mindestens {0}
 Gömmek için dört kart seç	Wähle vier Karten zum Ablegen
 {0} kart gömüyor	{0} legt Karten ab
@@ -1101,7 +1101,7 @@ Değeri açan seçer	Wer eröffnet, wählt den Wert
 Yer boşken sırası gelen bir değer seçer ve kart atar. Sonrakiler ya aynı değerden kart ekler, ya blöf der ya da pas geçer. Herkes pas derse yerdeki kartlar oyundan çıkar ve son kart atan yeni değer seçer. Blöfü bilen, bilemezse blöf denen oyuncu yeniden açar.	Bei leerem Tisch wählt, wer dran ist, einen Wert und legt Karten. Die Nächsten legen Karten desselben Werts dazu, sagen Bluff oder passen. Passen alle, scheiden die Karten auf dem Tisch aus, und wer zuletzt gelegt hat, wählt einen neuen Wert. Wer einen Bluff richtig erkennt, eröffnet neu, sonst der angezweifelte Spieler.
 Tür	Art
 Değer sırayla ilerler	Der Wert steigt der Reihe nach
-Kartlar dağıtıldı. {0} açıyor.	Die Karten sind ausgeteilt. {0} eröffnet.
+Kartlar dağıtıldı. {0} açıyor.	Die Karten sind ausgeteilt. {0} [eröffnet|eröffnest].
 Kartlar dağıtıldı. Aslarla başlanıyor.	Die Karten sind ausgeteilt. Es beginnt mit Assen.
 Önce değeri seç.	Wähle zuerst den Wert.
 Önce son atılan kartlara karar ver.	Entscheide zuerst über die zuletzt gelegten Karten.
@@ -1113,7 +1113,7 @@ Herkes pas dedi, yerdeki {0} kart oyundan çıktı.	Alle haben gepasst, {0} Kart
 blöf dedi	hat Bluff gesagt
 Açılan kartlar: {0}.	Aufgedeckte Karten: {0}.
 yerdeki {0} kartı aldı	hat die {0} Karten vom Tisch genommen
-{0} tane {1} dedi	hat {0} mal {1} angesagt
+{0} tane {1} dedi	hat {0} Mal {1} angesagt
 son kartını attı	hat die letzte Karte gelegt
 Blöf de, {0}	Bluff sagen, {0}
 İnanıyorum	Ich glaube es
@@ -1126,8 +1126,8 @@ Oynanan değer {0}, yerde {1} kart	Gespielter Wert {0}, {1} Karten auf dem Tisch
 Oynanan değer {0}, yer boş	Gespielter Wert {0}, der Tisch ist leer
 Sıradaki değer {0}, yerde {1} kart	Nächster Wert {0}, {1} Karten auf dem Tisch
 Sıradaki değer {0}, yer boş	Nächster Wert {0}, der Tisch ist leer
-. {0} tane {1} dedin	. Du hast {0} mal {1} angesagt
-. {0} tane {1} dedi	. hat {0} mal {1} angesagt
+. {0} tane {1} dedin	. Du hast {0} Mal {1} angesagt
+. {0} tane {1} dedi	. hat {0} Mal {1} angesagt
 . {0} {1} tane {2} dedin	. {0}, du hast {1} mal {2} angesagt
 . {0} {1} tane {2} dedi	. {0} hat {1} mal {2} angesagt
 Oynanan değer {0}	Gespielter Wert {0}
@@ -1148,7 +1148,7 @@ Türk daması	Türkische Dame
 İngiliz daması, çapraz	Englische Dame, schräg
 Rus daması, çapraz	Russische Dame, schräg
 oyunu bıraktı	hat das Spiel aufgegeben
-{0} ile {1} taş aldı	hat mit {0} {1} Steine geschlagen
+{0} ile {1} taş aldı	hat {1} Steine mit {0} geschlagen
 dama yaptı	hat eine Dame bekommen
 {0} taş almak zorundasın. Son hamle {1} {2}	Du musst {0} Steine schlagen. Letzter Zug {1} {2}
 {0} taş almak zorundasın. Oyun başlıyor	Du musst {0} Steine schlagen. Das Spiel beginnt
@@ -1193,7 +1193,7 @@ Tam {0} yaptın, diğerleri 1 jeton kaybetti	Du hast genau {0} erreicht, die and
 tam 99 yaptı ve turu kazandı	hat genau 99 erreicht und die Runde gewonnen
 99’u geçti ve turu bitirdi	hat 99 überschritten und die Runde beendet
 {0} jeton	{0} Chips
-Toplam {0}	Summe {0}
+Toplam {0}	Insgesamt {0}
 Yığın, toplam {0}	Stapel, Summe {0}
 Yığın boş	Der Stapel ist leer
 Toplam 0	Summe 0
@@ -1202,14 +1202,14 @@ Toplam 0	Summe 0
 {0}, toplam {1} olur	{0}, Summe wird {1}
 {0}. tur. Yön ileri.	Runde {0}. Richtung vorwärts.
 {0}. tur. Yön geri.	Runde {0}. Richtung rückwärts.
-{0}. el. Beşer taş dağıtıldı, depoda {1} taş var. {2} başlıyor, {3} ile açacak.	Runde {0}. Jeder hat fünf Steine, im Vorrat sind {1} Steine. {2} beginnt und eröffnet mit {3}.
-{0}. el. Beşer taş dağıtıldı, depoda {1} taş var. {2} başlıyor.	Runde {0}. Jeder hat fünf Steine, im Vorrat sind {1} Steine. {2} beginnt.
-{0}. el. Beşer taş dağıtıldı. {1} başlıyor, {2} ile açacak.	Runde {0}. Jeder hat fünf Steine. {1} beginnt und eröffnet mit {2}.
-{0}. el. Beşer taş dağıtıldı. {1} başlıyor.	Runde {0}. Jeder hat fünf Steine. {1} beginnt.
-{0}. el. Yedişer taş dağıtıldı, depoda {1} taş var. {2} başlıyor, {3} ile açacak.	Runde {0}. Jeder hat sieben Steine, im Vorrat sind {1} Steine. {2} beginnt und eröffnet mit {3}.
-{0}. el. Yedişer taş dağıtıldı, depoda {1} taş var. {2} başlıyor.	Runde {0}. Jeder hat sieben Steine, im Vorrat sind {1} Steine. {2} beginnt.
-{0}. el. Yedişer taş dağıtıldı. {1} başlıyor, {2} ile açacak.	Runde {0}. Jeder hat sieben Steine. {1} beginnt und eröffnet mit {2}.
-{0}. el. Yedişer taş dağıtıldı. {1} başlıyor.	Runde {0}. Jeder hat sieben Steine. {1} beginnt.
+{0}. el. Beşer taş dağıtıldı, depoda {1} taş var. {2} başlıyor, {3} ile açacak.	Runde {0}. Jeder hat fünf Steine, im Vorrat sind {1} Steine. {2} [beginnt|beginnst] und [eröffnet|eröffnest] mit {3}.
+{0}. el. Beşer taş dağıtıldı, depoda {1} taş var. {2} başlıyor.	Runde {0}. Jeder hat fünf Steine, im Vorrat sind {1} Steine. {2} [beginnt|beginnst].
+{0}. el. Beşer taş dağıtıldı. {1} başlıyor, {2} ile açacak.	Runde {0}. Jeder hat fünf Steine. {1} [beginnt|beginnst] und [eröffnet|eröffnest] mit {2}.
+{0}. el. Beşer taş dağıtıldı. {1} başlıyor.	Runde {0}. Jeder hat fünf Steine. {1} [beginnt|beginnst].
+{0}. el. Yedişer taş dağıtıldı, depoda {1} taş var. {2} başlıyor, {3} ile açacak.	Runde {0}. Jeder hat sieben Steine, im Vorrat sind {1} Steine. {2} [beginnt|beginnst] und [eröffnet|eröffnest] mit {3}.
+{0}. el. Yedişer taş dağıtıldı, depoda {1} taş var. {2} başlıyor.	Runde {0}. Jeder hat sieben Steine, im Vorrat sind {1} Steine. {2} [beginnt|beginnst].
+{0}. el. Yedişer taş dağıtıldı. {1} başlıyor, {2} ile açacak.	Runde {0}. Jeder hat sieben Steine. {1} [beginnt|beginnst] und [eröffnet|eröffnest] mit {2}.
+{0}. el. Yedişer taş dağıtıldı. {1} başlıyor.	Runde {0}. Jeder hat sieben Steine. {1} [beginnt|beginnst].
 Domino	Domino
 Uçları eşleştir, taşlarını ilk sen bitir.	Lege passende Enden an und werde deine Steine zuerst los.
 Herkese yedi taş dağıtılır. Sıran gelince yerdeki dizinin iki ucundan birine, sayısı uyan bir taş koyarsın.	Jeder bekommt sieben Steine. Wenn du dran bist, legst du an eines der beiden Enden der Reihe einen Stein mit passender Zahl.
@@ -1351,7 +1351,7 @@ ilk	erste
 İlk tur	Erste Runde
 Satış serbest	Verkauf frei
 Gezinti, satış yok	Umsehen, kein Verkauf
-Herkeste {0} {1} var. {2} başlıyor.	Jeder hat {0} {1}. {2} beginnt.
+Herkeste {0} {1} var. {2} başlıyor.	Jeder hat {0} {1}. {2} [beginnt|beginnst].
 Hazır tapuların: {0}.	Deine Startkarten: {0}.
 {0}dir	-
 Bu takas yapılamaz.	Dieser Tausch geht nicht.
@@ -1445,9 +1445,9 @@ mahsur bırakır	hier sitzt man fest
 {0} {1} ödenir	{0} {1} zu zahlen
 kart okunur	eine Karte wird vorgelesen
 senin	deins
-sahibi {0}	gehört {0}
+sahibi {0}	gehört {0:d}
 sen buradasın	du bist hier
-{0} burada	{0} ist hier
+{0} burada	{0} [ist hier|bist hier]
 {0} {1}, {2}, {3} tapu, mahsur, {4} var	{0} {1}, {2}, {3} Besitzkarten, sitzt fest, hat {4}
 {0} {1}, {2}, {3} tapu, mahsur	{0} {1}, {2}, {3} Besitzkarten, sitzt fest
 {0} {1}, {2}, {3} tapu, {4} var	{0} {1}, {2}, {3} Besitzkarten, hat {4}
@@ -1475,7 +1475,7 @@ Eş bulan	Wer ein Paar findet
 Yeniden oynar	Spielt weiter
 Sırayı verir	Gibt ab
 Kart sayısı	Anzahl der Karten
-{0} kart kapalı dizildi. {1} başlıyor.	{0} Karten liegen verdeckt. {1} beginnt.
+{0} kart kapalı dizildi. {1} başlıyor.	{0} Karten liegen verdeckt. {1} [beginnt|beginnst].
 {0}. kartı açtı, {1}	hat Karte {0} aufgedeckt, {1}
 {0}. kart {1}	Karte {0}: {1}
 eşini buldu, {0} eşi oldu	hat ein Paar gefunden und jetzt {0} Paare
@@ -1591,7 +1591,7 @@ Başlangıç canı	Startleben
 25, kısa	25, kurz
 mana	Mana
 Mana tavanı	Mana-Obergrenze
-Karakter seçimi. {0} başlıyor.	Figurenwahl. {0} beginnt.
+Karakter seçimi. {0} başlıyor.	Figurenwahl. {0} [beginnt|beginnst].
 {0} aldı	hat {0} gewählt
 {0} karakterini yasakladı	hat {0} gesperrt
 karakterini seçti	hat die Figur gewählt
@@ -1874,7 +1874,7 @@ kelimeyi bildi, {0} puan aldı	hat das Wort erraten und {0} Punkte bekommen
 {0} yanlış, 20 puan kaybettin	{0:h} ist falsch, du hast 20 Punkte verloren
 {0} harfini buldu, {1}. harf	hat den Buchstaben {0} gefunden, Stelle {1}
 {0} var, {1}. harf	{0} kommt vor, Stelle {1}
-{0} dedi, yok	hat {0} gesagt, kommt nicht vor
+{0} dedi, yok	hat {0} gesagt, kommt nicht vor ¦ hast {0} gesagt, kommt nicht vor
 {0} yok	{0} kommt nicht vor
 {0}, {1} harf	{0}, {1} Buchstaben
 Kelime, {0} harf	Wort, {0} Buchstaben
@@ -1970,7 +1970,7 @@ Kuyular	Mulden
 Perlere göre	Nach Sätzen
 Renge göre	Nach Farbe
 Sayıya göre	Nach Zahl
-{0}. el. Gösterge {1}, okey {2}. {3} başlıyor.	Runde {0}. Anzeigestein {1}, Okey {2}. {3} beginnt.
+{0}. el. Gösterge {1}, okey {2}. {3} başlıyor.	Runde {0}. Anzeigestein {1}, Okey {2}. {3} [beginnt|beginnst].
 Perlerini tamamla, son taşı ortaya at.	Vervollständige deine Sätze und wirf den letzten Stein in die Mitte.
 Dört renkte 1’den 13’e ikişer taş ve iki sahte okey vardır. Göstergenin bir büyüğü okeydir; okey her taşın yerine geçer. Sahte okey, okey olan taşın kendi değerini taşır.	Es gibt Steine von 1 bis 13 in vier Farben, jeden zweimal, und zwei falsche Joker. Der Stein eins über dem Anzeigestein ist der Okey; er ersetzt jeden Stein. Der falsche Joker steht für den Wert, den der Okey-Stein eigentlich hat.
 Başlayan 15, diğerleri 14 taş alır. Sıran gelince ortadan ya da solundaki oyuncunun attığı taştan birini alır, sonra bir taş atarsın.	Wer beginnt, bekommt 15, die anderen 14 Steine. Wenn du dran bist, nimmst du einen Stein aus der Mitte oder den, den der Spieler links von dir abgeworfen hat, und wirfst dann einen ab.
@@ -2075,7 +2075,7 @@ solucan deliğinden geçti, iç kat {0}. karede, {1} puan	ist durch das Wurmloch
 Solucan deliğinden geçtin, iç kat {0}. karedesin, {1} puan	Du bist durch das Wurmloch geflogen, jetzt Innenring Feld {0}, {1} Punkte
 çekirdek madeninden 4 puan aldı	hat 4 Punkte aus der Kernmine bekommen
 kristal	Kristall
-{0} karşısında {1}, gücü {2}.	{0} trifft auf {1}, Stärke {2}.
+{0} karşısında {1}, gücü {2}.	{0} [trifft auf|triffst auf] {1}, Stärke {2}.
 Karşında {0}. Gücü {1}. Yenilirsen {2}, yenersen {3}.	Vor dir: {0}. Stärke {1}. Bei Niederlage {2}, bei Sieg {3}.
 tamir oldu, gövdesi {0}	wurde repariert, Rumpf {0}
 Tamir oldun, gövden {0}	Du wurdest repariert, dein Rumpf: {0}
@@ -2747,7 +2747,7 @@ Kapalı kart {0}.	Die verdeckte Karte war {0}.
 gerçekten pişti yaptı, {0} puan aldı	hatte wirklich ein Pişti und hat {0} Punkte bekommen
 blöfü yakaladı, {0} puan aldı	hat den Bluff erkannt und {0} Punkte bekommen
 {0} ile pişti yaptı	hat mit {0} ein Pişti gemacht
-{0} ile {1} kartı aldı	hat mit {0} {1} Karten genommen
+{0} ile {1} kartı aldı	hat {1} Karten mit {0} genommen
 Kapalı kartlar: {0}.	Verdeckte Karten: {0}.
 Yerde {0} kart, üstte {1}	{0} Karten auf dem Tisch, oben {1}
 {0} pişti dedi, inanıyor musun?	{0} hat Pişti gesagt, glaubst du es?
@@ -2762,15 +2762,15 @@ Kapalı at, pişti de	Verdeckt spielen und Pişti sagen
 Yön değiştir	Richtungswechsel
 Artı 2	Zieh 2
 Renk jokeri	Farbwahl
-Artı 4 jokeri	Farbwahl zieh 4
+Artı 4 jokeri	Farbwahl Zieh 4
 {0}. el. Yedişer kart dağıtıldı. Yerde {1}.	Runde {0}. Jeder hat sieben Karten. Auf dem Tisch {1}.
 Uno	Uno
 Rengi ya da sayıyı tuttur, elindeki kartları ilk sen bitir.	Triff Farbe oder Zahl und werde deine Karten zuerst los.
 Herkese yedi kart dağıtılır. Sıran gelince yerdeki kartla aynı renkte ya da aynı sayıda bir kart atarsın.	Jeder bekommt sieben Karten. Wenn du dran bist, spielst du eine Karte mit derselben Farbe oder Zahl wie die auf dem Tisch.
 Atacak kartın yoksa bir kart çekersin. Çektiğin kart uyuyorsa hemen atabilir ya da pas geçebilirsin.	Kannst du nicht spielen, ziehst du eine Karte. Passt sie, darfst du sie sofort spielen oder passen.
 Pas kartı sonraki oyuncuyu atlar. Yön kartı oyunun yönünü çevirir; iki kişilik oyunda sıra yine sana gelir. Artı 2, sonraki oyuncuya iki kart çektirir ve sırasını atlatır.	Aussetzen überspringt den Nächsten. Richtungswechsel dreht die Spielrichtung; zu zweit bist du dann noch einmal dran. Zieh 2: Der Nächste zieht zwei Karten und setzt aus.
-Renk jokeri her karta atılır ve yeni rengi seçersin. Artı 4 jokeri ayrıca sonraki oyuncuya dört kart çektirir.	Die Farbwahl passt immer, und du bestimmst die neue Farbe. Bei Farbwahl zieh 4 zieht der Nächste außerdem vier Karten.
-Artı 4 ancak elinde yerdeki renkten kart yoksa atılır. Kurala uymadığını düşünen sıradaki oyuncu itiraz edebilir. Haklıysa dört kartı atan çeker, haksızsa itiraz eden altı kart çeker ve sırasını kaybeder.	Farbwahl zieh 4 darf man nur ohne Karte der liegenden Farbe spielen. Der Nächste kann anzweifeln. Hat er recht, zieht, wer sie gespielt hat, die vier Karten; sonst zieht er selbst sechs und setzt aus.
+Renk jokeri her karta atılır ve yeni rengi seçersin. Artı 4 jokeri ayrıca sonraki oyuncuya dört kart çektirir.	Die Farbwahl passt immer, und du bestimmst die neue Farbe. Bei Farbwahl Zieh 4 zieht der Nächste außerdem vier Karten.
+Artı 4 ancak elinde yerdeki renkten kart yoksa atılır. Kurala uymadığını düşünen sıradaki oyuncu itiraz edebilir. Haklıysa dört kartı atan çeker, haksızsa itiraz eden altı kart çeker ve sırasını kaybeder.	Farbwahl Zieh 4 darf man nur ohne Karte der liegenden Farbe spielen. Der Nächste kann anzweifeln. Hat er recht, zieht, wer sie gespielt hat, die vier Karten; sonst zieht er selbst sechs und setzt aus.
 Elini ilk bitiren, rakiplerin elinde kalan kartların puanını alır: sayılar kendi değeri, özel kartlar 20, jokerler 50.	Wer zuerst keine Karten mehr hat, bekommt die Punkte der gegnerischen Karten: Zahlen ihren Wert, Sonderkarten 20, Farbwahlkarten 50.
 Üst üste ekleme	Weitergeben
 Resmî kuralda yoktur, evlerde çok oynanır. Artı 2 yiyen, elindeki artı kartla cezayı büyütüp sonrakine geçirir.	Steht nicht in den offiziellen Regeln, wird aber oft gespielt. Wer eine Zieh-Karte abbekommt, legt eine weitere darauf und gibt die größere Strafe weiter.
@@ -2782,15 +2782,15 @@ Kapalı, resmî kural	Aus, offizielle Regel
 Yalnız aynı kartla	Nur mit der gleichen Karte
 Artı 2 üstüne artı 4 de olur	Zieh 4 auch auf Zieh 2
 itiraz	Anzweifeln
-Artı 4 jokerine itiraz	Farbwahl zieh 4 anzweifeln
+Artı 4 jokerine itiraz	Farbwahl Zieh 4 anzweifeln
 Var, resmî kural	An, offizielle Regel
 Yedi ve sıfır kuralı	Regel für Sieben und Null
 Kart çekme	Karten ziehen
 bir	eine
 Bir kart	Eine Karte
 Oynayana kadar	Bis man spielen kann
-{0} oyuncusunun artı 4 jokerine itiraz etti	hat die Farbwahl zieh 4 von {0:d} angezweifelt
-{0} oyuncusunun elinde {1} var.	{0} hat auf der Hand: {1}.
+{0} oyuncusunun artı 4 jokerine itiraz etti	hat die Farbwahl Zieh 4 von {0:d} angezweifelt
+{0} oyuncusunun elinde {1} var.	{0} [hat|hast] auf der Hand: {1}.
 kurala uymamıştı, {0} kart çekti	hatte die Regel gebrochen und hat {0} Karten gezogen
 haksız çıktı, {0} kart çekti	lag falsch und hat {0} Karten gezogen
 İtiraz haklıydı, {0} kart çektin: {1}	Der Zweifel war berechtigt, du hast {0} Karten gezogen: {1}
@@ -2852,7 +2852,7 @@ Tepenin kralı	König des Hügels
 Masayı kuranın rengi	Farbe dessen, der den Tisch eröffnet hat
 Şansa	Zufall
 Beyaz	Weiß
-{0} beyaz taşlarla başlıyor.	{0} beginnt mit Weiß.
+{0} beyaz taşlarla başlıyor.	{0} [beginnt|beginnst] mit Weiß.
 Arka sıra a sütunundan başlayarak: {0}.	Grundreihe ab der a-Spalte: {0}.
 kısa rok	kurze Rochade
 uzun rok	lange Rochade
@@ -3875,7 +3875,7 @@ Süveyş	Sues
 İsmailiye	Ismailia
 Port Said	Port Said
 Safaga	Safaga
-Hurgada	Hurgada
+Hurgada	Hurghada
 Dahab	Dahab
 Edfu	Edfu
 Asvan	Assuan
@@ -4033,7 +4033,7 @@ Yasak	Verboten
 Serbest	Erlaubt
 Açık, üç sayı	An, drei Punkte
 Kaç sayıda biter	Punkte zum Sieg
-{0} {1}, {2} {3} attı. {4} başlıyor.	{0} hat {1} geworfen, {2} hat {3} geworfen. {4} beginnt.
+{0} {1}, {2} {3} attı. {4} başlıyor.	{0} [0:hat|hast] {1} geworfen, {2} [2:hat|hast] {3} geworfen. {4} [4:beginnt|beginnst].
 {0} {1}, {2} attı	hat {0} {1} geworfen, {2}
 oynayacak yer bulamadı	kann nirgends ziehen
 {0}. haneden pul topladı	hat einen Stein von Feld {0} herausgenommen
@@ -4170,7 +4170,7 @@ Zarlar açıldı. {0}. Masada {1} tane {2} var.	Die Würfel sind aufgedeckt. {0}
 tam bildi, {0} zarı oldu	hatte genau recht und hat jetzt {0} Würfel
 Tam bildin, {0} zarın var	Genau richtig, du hast {0} Würfel
 bir zar kaybetti	hat einen Würfel verloren
-{0} tek zara düştü. Bu tur joker yok, sayı değişmez.	{0} hat nur noch einen Würfel. In dieser Runde keine Joker, die Zahl bleibt gleich.
+{0} tek zara düştü. Bu tur joker yok, sayı değişmez.	{0} [hat|hast] nur noch einen Würfel. In dieser Runde keine Joker, die Zahl bleibt gleich.
 Yalan!	Lüge!
 Tam	Genau
 Birler	Einsen
@@ -5564,7 +5564,7 @@ Piştiyi aldın, {0} puan	Du hast den Pişti gewonnen, {0} Punkte
 kısa	kurz
 uzun	lang
 hızlı	schnell
-{0}, hepyek attı	{0}, hat einen Einserpasch geworfen
+{0}, hepyek attı	hat {0} geworfen, einen Einserpasch
 {0}, hepyek attın	{0}, du hast einen Einserpasch geworfen
 hepyek	Einserpasch
 evde	zu Hause
@@ -5596,6 +5596,12 @@ Tapuların, {0}, açık	Deine Besitzkarten, {0}, aufgeklappt
 Rakibin {0}. kuyusu, {1} taş	Mulde {0} des Gegners, {1} Steine
 Rakibin {0}. kuyusu, boş	Mulde {0} des Gegners, leer
 {0}. hane nereye?	Wohin von Feld {0}?
-{0} beyazsın	{0} du spielst Weiß
-{0} siyahsın	{0} du spielst Schwarz
+{0} beyazsın	{0} spielst Weiß
+{0} siyahsın	{0} spielst Schwarz
 seçti	hat gewählt
+birim yok edersen bu tur {0} mana	{0} Mana diese Runde, wenn du eine Einheit zerstörst
+toplam {0}	insgesamt {0}
+{0} maç	{0} Spiele
+Gizli görev	Geheimauftrag
+Tapuların	Besitzkarten
+Duraklar	Stationen

@@ -1,0 +1,46 @@
+satranc	Kale	Tour
+satranc	Fil	Fou
+satranc	Vezir	Dame
+satranc	Şah	Roi
+satranc	At	Cavalier
+satranc	P aldı	a pris
+satranc	{0} aldı	a pris {0}
+tkm	taş	pierre
+tkm	Taş	Pierre
+yalanci	bir	un
+yalanci	iki	deux
+yalanci	üç	trois
+yalanci	dört	quatre
+yalanci	beş	cinq
+yalanci	altı	six
+yalanci	{0} tane {1}	{0} fois {1}
+yalanci	P {0} tane {1} dedi	a dit {0} fois {1}
+yalanci	Zarlar açıldı. {0}. Birlerle birlikte {1} tane {2} var.	Les dés sont révélés. {0}. Avec les un, il y a {1} fois {2}.
+yalanci	Zarlar açıldı. {0}. Masada {1} tane {2} var.	Les dés sont révélés. {0}. Sur la table, il y a {1} fois {2}.
+binkm	yol {0}	route {0}
+batak	kupa	cœur
+batak	Kupa	Cœur
+kelime	Kelime {0}. {1} puan.	Le mot était {0:h}. {1} points.
+kelime	Kelime {0}.	Le mot était {0:h}.
+kelime	{0} yanlış, 20 puan kaybettin	{0:h}, c'est faux, tu as perdu 20 points
+kelime	P {0} dedi, yanlış	a dit {0:h}, c'est faux
+bilgi	{0}, {1} dedin	{0}, tu as dit {1}
+yalanci	{0}: {1} tane {2}	{0} : {1} fois {2}
+yalanci	Sen: {0} tane {1}	Toi : {0} fois {1}
+yalanci	{0} tane	{0} fois
+dama	{0} taş	{0} pions
+kaos	{0} attın	Tu as défaussé {0}
+kaos	P {0} attı	a défaussé {0}
+binkm	{0} koruma {1}	{0} protections {1}
+dama	Taş	Pion
+dama	taş	pion
+satranc	mat	échec et mat
+kaos	{0} el	{0} victoires
+mangala	{0} el	{0} victoires
+olayufku	{0} el	{0} victoires
+okey	{0} attın	Tu as jeté {0}
+okey	P {0} attı	a jeté {0}
+dama	Dama	Dame
+tombala	{0} çektin	Tu as tiré {0}
+barut	hedef {0}	cible {0}
+renk	Pas	Passe
