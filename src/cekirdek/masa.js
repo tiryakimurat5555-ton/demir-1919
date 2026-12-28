@@ -181,6 +181,9 @@ export function botHamlesi(m) {
 // sira bilerek başkasını gösterir: eski uygulama sürümü "Sıra sende" demesin.
 // Oyuncunun satırından yalnız toplam kalır; "7 kart", "0 el" yeni turundur
 const arada = (x) => x.split(', ').filter((y) => /^((aldığı )?-?\d+ (puan|jeton|zar|oyun|tur|sayı|ceza|maç)|aldığı \d+ el|elendi|elenen)$/.test(y)).join(', ');
+// Elenen oyuncu yeni eli beklemez: düğmesi çıkmaz, öbürleri hazır olunca ondan cevap beklenmez
+export const elendiMi = (m, k) => { const d = m.d || {}; return !!((d.s && d.s[k] && d.s[k].elendi) || (Array.isArray(d.elendi) && d.elendi[k]) || (m.oyun === 'yalanci' && d.adet && d.adet[k] === 0)); };
+const oynayanInsan = (m) => m.koltuklar.some((q, i) => q.h && !q.ayrildi && !q.vekil && !elendiMi(m, i));
 function araGorunumu(m, g, k) {
   const a = m.ara, n = m.koltuklar.length;
   g.olaylar = g.olaylar.filter((x) => x.no <= a.no); g.no = a.no; g.sira = k < 0 ? -1 : (k + 1) % n;
@@ -188,7 +191,7 @@ function araGorunumu(m, g, k) {
   const olan = g.olaylar.filter((x) => x.no > a.bas && !x.sus);
   g.g = { durum: `Yeni ${a.ad} birazdan başlıyor`, kisa: '', oyuncular: a.oy || g.g.oyuncular.map(arada), bilgi: '',
     bolgeler: [{ ad: `Biten ${a.ad}`, tur: 'liste', adsiz: true, ogeler: olan.map((x) => ({ id: x.no, e: x.m })) }],
-    eylemler: k < 0 || a.hazir.includes(k) ? [] : [{ e: 'Beklemeden başla', h: { k: 'araGec' }, ana: true }] };
+    eylemler: k < 0 || a.hazir.includes(k) || (elendiMi(m, k) && oynayanInsan(m)) ? [] : [{ e: 'Beklemeden başla', h: { k: 'araGec' }, ana: true }] };
   return g;
 }
 

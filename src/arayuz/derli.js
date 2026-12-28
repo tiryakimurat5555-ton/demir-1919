@@ -21,6 +21,10 @@ export function derli(g, oyun) {
     const k = [['Tapuların', 'benim'], ['Duraklar', 'yol']].map(([e, no]) => ({ e, bolgeler: g.bolgeler.filter((b) => b.no === no).map((b) => ({ ...b, kapali: false })) })).filter((x) => x.bolgeler.length);
     return k.length ? { ...g, kutular: k, bolgeler: g.bolgeler.filter((b) => b.no !== 'benim' && b.no !== 'yol') } : g;
   }
+  if (g && g.yuzbir) { // 101: açılan perler çoğalınca ıstakayı aşağı iter, tek düğmenin panelinde durur
+    const p = g.bolgeler.filter((b) => b.no === 'perler');
+    return { ...g, kutular: [{ e: 'Açılan perler', bolgeler: p.length ? p : [{ ad: 'Açılan perler', tur: 'liste', adsiz: true, ogeler: [{ id: 0, e: 'Henüz elini açan yok' }] }] }], bolgeler: g.bolgeler.filter((b) => b.no !== 'perler').map((b) => (b.masa ? { ...b, kucuk: true } : b)) };
+  }
   const K = KUTU[oyun]; if (K && g) g = JSON.parse(egiksiz(JSON.stringify(g)));
   const elin = K && g && g.bolgeler.find((b) => b.no === 'el'); if (!elin && oyun === 'demirtaht') { // soru sorulurken de Harita düğmesi yerinde kalır, seçenekler çizimden önce gelir
     const l = ['on', 'krallar', 'harita'].map((no) => g.bolgeler.find((b) => b.no === no)).filter(Boolean), s = g.bolgeler.filter((b) => b.el); if (!l.length) return g;

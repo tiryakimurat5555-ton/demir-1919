@@ -7134,3 +7134,80 @@ rakibe 4 hasar	4 Schaden für den Gegner
 Yardım çağrısı: {0}	Notruf: {0}
 tahkimli	befestigt
 Hava adası, {0} can, {1} kare	Luftinsel, {0} Leben, {1} Felder
+Açılan perler	Ausgelegte Sätze
+Henüz elini açan yok	Noch niemand hat ausgelegt
+Çiftle aç	Mit Paaren auslegen
+Elini aç	Auslegen
+Zaten masada oturuyorsun.	Du sitzt schon am Tisch.
+Turnuva maçında izleyici olunmaz.	In einem Turnierspiel kannst du nicht Zuschauer werden.
+Oyun sürerken izleyici olunmaz. Oyun bitince olabilirsin.	Während des Spiels kannst du nicht Zuschauer werden. Nach dem Spiel geht es.
+Masada başka oyuncu yok. İzleyici olman için önce birinin oturması gerekir.	Am Tisch ist kein anderer Spieler. Erst muss sich jemand setzen, bevor du Zuschauer werden kannst.
+{0} artık izliyor.	{0} schaut jetzt zu.
+İzleyici olmayı kapat	Zuschauen ausschalten
+İzleyici olmayı aç	Zuschauen einschalten
+İzleyici oldun. Oyuna katılmazsın, masayı izlersin.	Du bist Zuschauer. Du spielst nicht mit, du siehst am Tisch zu.
+Masaya oturdun.	Du hast dich an den Tisch gesetzt.
+Bu oyunu izliyorsun. Yeni oyun başlarken yer varsa oturursun.	Dieses Spiel siehst du dir an. Beginnt ein neues Spiel und ist Platz, setzt du dich dazu.
+İzlemeyi sürdürüyorsun.	Du schaust weiter zu.
+İzleyici ol	Zuschauen
+Kapalı, yeni oyunda oturacaksın	Aus, beim nächsten Spiel sitzt du mit am Tisch
+Karşılıklı oturanlar ortaktır. Biri bitince ya da gösterge gösterince yalnız karşı takım puan kaybeder. 101’de eşi biten ceza yazmaz, sonda eşlerin cezaları toplanır.	Wer sich gegenübersitzt, spielt zusammen. Beendet einer oder zeigt den Anzeigestein, verliert nur das andere Team Punkte. Bei 101 bekommt der Partner dessen, der beendet, keine Strafe, und am Ende werden die Strafen der Partner zusammengezählt.
+Başlayan 22, diğerleri 21 taş alır, her tur bir taş atarak biter. Perlerinin sayı toplamı en az 101 olunca ya da en az beş çiftin olunca elini açarsın; per ve çift aynı elde karışmaz. 1 yalnız başta kullanılır, 12, 13, 1 olmaz. Solundakinin attığı taşı ancak o turda kullanabileceksen alırsın. En düşük ceza toplamı kazanır.	Wer beginnt, nimmt 22 Steine, die anderen 21, und jeder Zug endet mit dem Abwerfen eines Steins. Du legst aus, sobald die Zahlen deiner Sätze zusammen mindestens 101 ergeben oder du mindestens fünf Paare hast; Sätze und Paare mischen sich nicht in einer Hand. Die 1 steht nur am Anfang, 12, 13, 1 gilt nicht. Den Stein deines linken Nachbarn darfst du nur nehmen, wenn du ihn im selben Zug verwenden kannst. Die niedrigste Strafsumme gewinnt.
+101, işlemek	101, Anlegen
+Elini açtıktan sonra yeni per koyar, masadaki bütün perlere taş işlersin. Çiftle açan yeni çift koyar ve başkalarının perlerine işler. Masaya konan okey geri alınmaz. Masadaki bir pere uyan taşı ya da okeyi atmak 101 cezadır; bitirirken atılırsa ceza yazılmaz.	Nach dem Auslegen legst du neue Sätze aus und legst Steine an alle Sätze auf dem Tisch an. Wer mit Paaren ausgelegt hat, legt neue Paare aus und legt an die Sätze der anderen an. Ein ausgelegter Okey wird nicht zurückgenommen. Wer einen Stein abwirft, der an einen Satz auf dem Tisch passt, oder den Okey abwirft, bekommt 101 Strafpunkte; beim letzten Stein gibt es keine Strafe.
+Perle biten eksi 101 yazar. Elini açanlar kalan taşlarının toplamını, çiftle açanlar iki katını, açamayanlar 202 yazar. Elde kalan okey 101 sayılır. Çiftle ya da okey atarak bitilirse her şey ikiye katlanır, ikisi birden olursa açanların cezası dörde katlanır. Kimse açmamışken bütün taşlarını tek seferde açıp biten eksi 202, diğerleri 404 yazar; okey atarak olursa eksi 404 ve 808. Taşlar biterse yalnız elde kalan her okey 101 ceza olur, aynı oyuncu yeniden dağıtır.	Wer mit Sätzen beendet, bekommt minus 101. Wer ausgelegt hat, bekommt die Summe seiner restlichen Steine, wer mit Paaren ausgelegt hat das Doppelte, wer nicht ausgelegt hat 202. Ein Okey auf der Hand zählt 101. Endet die Runde mit Paaren oder mit abgeworfenem Okey, zählt alles doppelt; bei beidem zugleich zählen die Strafen derer, die ausgelegt haben, vierfach. Hat noch niemand ausgelegt und legt jemand alle Steine auf einmal aus, bekommt er minus 202 und die anderen 404; mit abgeworfenem Okey minus 404 und 808. Gehen die Steine aus, kostet nur jeder Okey auf der Hand 101, und derselbe Spieler gibt noch einmal.
+101, katlamalı	101, mit Steigerung
+Her açılış bir öncekinden yüksek olmalıdır.	Jedes Auslegen muss höher sein als das vorherige.
+Düz okey	Klassisches Okey
+Açılış	Auslegen
+Katlamasız	Ohne Steigerung
+Katlamalı	Mit Steigerung
+İşlek taş cezası	Strafe für passende Steine
+Çift {0}	Paar {0}
+{0} {1} ile {2} arası	{0} {1} bis {2}
+Kimse bitiremedi. Yalnız elde kalan okeyler ceza yazılır, aynı oyuncu yeniden dağıtır.	Niemand konnte beenden. Nur Okeys auf der Hand zählen als Strafe, derselbe Spieler gibt noch einmal.
+{0} {1}, {2} taş cezası dahil, toplam {3}	{0} {1}, darin {2} Steinstrafe, insgesamt {3}
+{0} {1}, toplam {2}	{0} {1}, insgesamt {2}
+Eşlerin toplamı: {0} ve {1} {2}, {3} ve {4} {5}.	Summe der Partner: {0} und {1} {2}, {3} und {4} {5}.
+ceza puanı	Strafpunkte
+{0} ceza	{0} Strafe
+elini {0} ile açtı: {1}	hat mit {0} ausgelegt: {1}
+Elini {0} ile açtın: {1}	Du hast mit {0} ausgelegt: {1}
+yeni per koydu: {0}	hat einen neuen Satz ausgelegt: {0}
+Yeni per koydun: {0}	Du hast einen neuen Satz ausgelegt: {0}
+{0} çiftle elini açtı	hat mit {0} Paaren ausgelegt
+{0} çift daha koydu	hat {0} weitere Paare ausgelegt
+{0} taşını işledi: {1}	hat {0} angelegt: {1}
+{0} taşını işledin: {1}	Du hast {0} angelegt: {1}
+okey attığı için 101 ceza yedi	hat 101 Strafe für den abgeworfenen Okey bekommen
+Okey attın, 101 ceza yedin	Du hast den Okey abgeworfen und 101 Strafe bekommen
+işlek taş attığı için 101 ceza yedi	hat 101 Strafe für einen passenden Stein bekommen
+Attığın taş işlekti, 101 ceza yedin	Dein abgeworfener Stein passte, du hast 101 Strafe bekommen
+Ortada taş kalmadı.	In der Mitte sind keine Steine mehr.
+{0} perine işle	Anlegen an {0}
+işlek, atarsan 101 ceza	passt, beim Abwerfen 101 Strafe
+Taşı at	Stein abwerfen
+işlenebilir	kann angelegt werden
+Perlerin, toplam {0}	Deine Sätze, insgesamt {0}
+Yeni per koy	Neuen Satz auslegen
+Elini aç, {0}	Auslegen, {0}
+Yeni çift koy	Neue Paare auslegen
+Çiftle aç, {0} çift	Mit Paaren auslegen, {0} Paare
+Önce yerden aldığın {0} taşını kullan	Verwende zuerst {0}, den Stein vom Tisch
+101, el sonu	101, Rundenende
+Elin açık	Du hast ausgelegt
+Perlerin toplam {0}, {1} çiftin var	Deine Sätze ergeben {0}, du hast {1} Paare
+{0} ceza, {1} taş, çiftle açtı, bu el {2} taş cezası	{0} Strafe, {1} Steine, mit Paaren ausgelegt, {2} Steinstrafe in dieser Runde
+{0} ceza, {1} taş, çiftle açtı	{0} Strafe, {1} Steine, mit Paaren ausgelegt
+{0} ceza, {1} taş, eli açık, bu el {2} taş cezası	{0} Strafe, {1} Steine, ausgelegt, {2} Steinstrafe in dieser Runde
+{0} ceza, {1} taş, eli açık	{0} Strafe, {1} Steine, ausgelegt
+{0} ceza, {1} taş, bu el {2} taş cezası	{0} Strafe, {1} Steine, {2} Steinstrafe in dieser Runde
+{0} ceza, {1} taş	{0} Strafe, {1} Steine
+Açılan perler, {0}	Ausgelegte Sätze, {0}
+Gösterge {0}, okey {1}	Anzeigestein {0}, Okey {1}
+Ortada {0} taş var	{0} Steine in der Mitte
+Açılan perleri oku	Ausgelegte Sätze vorlesen
+Henüz elini açan yok.	Noch niemand hat ausgelegt.
+Okey {0}. Ortada {1} taş var. Açmak için en az {2} ya da {3} çift gerekir. {4}. el, toplam {5}.	Okey {0}. {1} Steine in der Mitte. Zum Auslegen brauchst du mindestens {2} oder {3} Paare. Runde {4} von {5}.
+atarsan 101 ceza	beim Abwerfen 101 Strafe
+{0} attı: {1}	{0} warf: {1}

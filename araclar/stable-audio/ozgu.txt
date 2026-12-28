@@ -24,9 +24,15 @@ ybkaristir|1.6|1|karistir||Shuffling and bridging a deck of cards
 ybkazan|3.0|1|kazandin,bitis||Men in a coffeehouse shouting happily and clapping
 ybkaybet|2.2|1|kaybettin||Chair pushed back on wooden floor and a man sighing
 @okey
-yookey|1.8|1|elbitti|[Oo]key atarak|Group of men cheering and clapping
+yookey|1.8|1|elbitti,tekkart|[Oo]key atarak|Group of men cheering and clapping
 yocift|1.6|1|elbitti|[Çç]iftle|Pairs of plastic tiles clacked down one after another on wood
-yoberabere|1.6|1|elbitti|berabere|Plastic tiles poured back into a wooden box
+yoberabere|1.6|1|elbitti,ceza|(berabere|taş kalmadı)|Plastic tiles poured back into a wooden box
+yociftac|1.6|1|pisti|çift|Pairs of mahjong tiles slapped down one pair after another on wood
+yoelac|1.8|1|pisti|[Ee]lini .*aç|Whole row of mahjong tiles flipped down onto a wooden table in one sweep, clattering
+yoyeniper|1.3|1|topla|[Yy]eni per|Three plastic tiles laid down side by side on a wooden table, three quick clacks
+yoisle|1.0|2|tas|işledi|Single plastic tile slid across wood and clicked against a row of tiles
+yoceza|1.5|1|ceza||Hand slapping a wooden table in annoyance, then pencil scribbling a number on paper
+yobiten|1.6|1|tekkart||Last tile slammed hard on a wooden table, empty wooden rack knocked over
 yobitti|1.6|1|elbitti||Mahjong tiles falling on a table
 yoyer|.9|1|tascek|[Yy]erden|Plastic tile dragged across a wooden table and set into a rack
 yocek|.7|2|tascek||Plastic domino tile picked up from a stack with a light click

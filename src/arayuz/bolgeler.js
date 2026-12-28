@@ -92,7 +92,7 @@ function Sira({ b, secim, setSecim, elSay, ...p }) {
     for (let kol = bas; kol <= 9; kol++) { e = Math.min(b.buyuk ? 116 : 92, sigdir(kol, 4) / enk); if (Math.ceil(n / kol) * (e * oran + 14) <= pay) break; }
     return e;
   };
-  const en = b.kolon ? Math.min(b.kolon > 4 ? 56 : 82, sigdir(b.kolon, 6), (height - 380) / Math.ceil(n / b.kolon) / 1.1 - 12) : b.masa ? Math.min(...(elSay > 8 || height < 700 ? [okey ? 60 : tur === 'zar' ? 56 : 76] : [okey ? 60 : tur === 'zar' ? 68 : elSay > 4 ? 88 : 104]), sigdir(Math.max(elSay > 4 ? 3.5 : 3, n), 8)) : elEni();
+  const en = b.kolon ? Math.min(b.kolon > 4 ? 56 : 82, sigdir(b.kolon, 6), (height - 380) / Math.ceil(n / b.kolon) / 1.1 - 12) : b.masa ? Math.min(...(elSay > 8 || height < 700 ? [okey ? (b.kucuk ? 48 : 60) : tur === 'zar' ? 56 : 76] : [okey ? (b.kucuk ? 48 : 60) : tur === 'zar' ? 68 : elSay > 4 ? 88 : 104]), sigdir(Math.max(elSay > 4 ? 3.5 : 3, n), 8)) : elEni();
   // Elin kartları ortalanır ve sıralara dengeli bölünür (5 kart: 3 + 2)
   const hucre = en * (tur === 'okey' ? 0.76 : tur === 'domino' ? 0.7 : 1) + 11 + (b.ogeler.some((o) => o.yigin) ? 4 : 0), sigan = Math.max(1, Math.floor((alan + 4) / hucre));
   const elde = !b.masa && !b.istaka && !b.kolon && n, enCokEn = elde ? Math.ceil(n / Math.ceil(n / sigan)) * hucre + hucre * 0.4 : undefined;

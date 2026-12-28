@@ -116,3 +116,6 @@ buradan 2 kare yerine 1 kare gidilir
 {0} eksik
 rakibe 4 hasar
 tahkimli
+101, el sonu
+atarsan 101 ceza
+{0} attı: {1}

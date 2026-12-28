@@ -7134,3 +7134,80 @@ rakibe 4 hasar	4 dégâts à l'adversaire
 Yardım çağrısı: {0}	Appel de détresse : {0}
 tahkimli	fortifiée
 Hava adası, {0} can, {1} kare	Île aérienne, {0} vies, {1} cases
+Açılan perler	Combinaisons posées
+Henüz elini açan yok	Personne n'a encore ouvert
+Çiftle aç	Ouvrir avec des paires
+Elini aç	Ouvrir
+Zaten masada oturuyorsun.	Tu es déjà assis à la table.
+Turnuva maçında izleyici olunmaz.	On ne peut pas devenir spectateur dans un match de tournoi.
+Oyun sürerken izleyici olunmaz. Oyun bitince olabilirsin.	On ne peut pas devenir spectateur pendant la partie. Tu pourras quand elle sera finie.
+Masada başka oyuncu yok. İzleyici olman için önce birinin oturması gerekir.	Il n'y a pas d'autre joueur à la table. Quelqu'un doit s'asseoir avant que tu deviennes spectateur.
+{0} artık izliyor.	{0} regarde maintenant.
+İzleyici olmayı kapat	Désactiver le mode spectateur
+İzleyici olmayı aç	Activer le mode spectateur
+İzleyici oldun. Oyuna katılmazsın, masayı izlersin.	Tu es spectateur. Tu ne joues pas, tu regardes la table.
+Masaya oturdun.	Tu t'es assis à la table.
+Bu oyunu izliyorsun. Yeni oyun başlarken yer varsa oturursun.	Tu regardes cette partie. Quand une nouvelle commencera, tu t'assiéras s'il y a de la place.
+İzlemeyi sürdürüyorsun.	Tu continues à regarder.
+İzleyici ol	Mode spectateur
+Kapalı, yeni oyunda oturacaksın	Désactivé, tu joueras la prochaine partie
+Karşılıklı oturanlar ortaktır. Biri bitince ya da gösterge gösterince yalnız karşı takım puan kaybeder. 101’de eşi biten ceza yazmaz, sonda eşlerin cezaları toplanır.	Les joueurs assis face à face sont partenaires. Quand l'un finit ou montre l'indicateur, seule l'autre équipe perd des points. Au 101, le partenaire de celui qui finit n'a pas de pénalité, et à la fin on additionne les pénalités des deux.
+Başlayan 22, diğerleri 21 taş alır, her tur bir taş atarak biter. Perlerinin sayı toplamı en az 101 olunca ya da en az beş çiftin olunca elini açarsın; per ve çift aynı elde karışmaz. 1 yalnız başta kullanılır, 12, 13, 1 olmaz. Solundakinin attığı taşı ancak o turda kullanabileceksen alırsın. En düşük ceza toplamı kazanır.	Celui qui commence prend 22 tuiles, les autres 21, et chaque tour se termine en jetant une tuile. Tu ouvres quand les nombres de tes combinaisons font au moins 101, ou quand tu as au moins cinq paires ; on ne mélange pas combinaisons et paires dans la même manche. Le 1 ne va qu'au début, 12, 13, 1 est interdit. Tu ne peux prendre la tuile jetée par ton voisin de gauche que si tu l'utilises dans ce même tour. Le total de pénalités le plus bas gagne.
+101, işlemek	101, ajouter des tuiles
+Elini açtıktan sonra yeni per koyar, masadaki bütün perlere taş işlersin. Çiftle açan yeni çift koyar ve başkalarının perlerine işler. Masaya konan okey geri alınmaz. Masadaki bir pere uyan taşı ya da okeyi atmak 101 cezadır; bitirirken atılırsa ceza yazılmaz.	Après avoir ouvert, tu poses de nouvelles combinaisons et tu ajoutes des tuiles à toutes celles de la table. Celui qui a ouvert avec des paires pose de nouvelles paires et complète les combinaisons des autres. Un okey posé sur la table ne se reprend pas. Jeter une tuile qui va dans une combinaison de la table, ou jeter l'okey, coûte 101 points ; pas de pénalité si c'est la tuile avec laquelle tu finis.
+Perle biten eksi 101 yazar. Elini açanlar kalan taşlarının toplamını, çiftle açanlar iki katını, açamayanlar 202 yazar. Elde kalan okey 101 sayılır. Çiftle ya da okey atarak bitilirse her şey ikiye katlanır, ikisi birden olursa açanların cezası dörde katlanır. Kimse açmamışken bütün taşlarını tek seferde açıp biten eksi 202, diğerleri 404 yazar; okey atarak olursa eksi 404 ve 808. Taşlar biterse yalnız elde kalan her okey 101 ceza olur, aynı oyuncu yeniden dağıtır.	Celui qui finit avec des combinaisons marque moins 101. Ceux qui ont ouvert marquent la somme de leurs tuiles restantes, ceux qui ont ouvert avec des paires le double, ceux qui n'ont pas ouvert 202. Un okey resté en main compte 101. Si on finit avec des paires ou en jetant l'okey, tout est doublé ; avec les deux, les pénalités de ceux qui ont ouvert sont multipliées par quatre. Si personne n'avait ouvert et que quelqu'un pose toutes ses tuiles d'un coup et finit, il marque moins 202 et les autres 404 ; en jetant l'okey, moins 404 et 808. S'il n'y a plus de tuiles, seul chaque okey resté en main coûte 101 et le même joueur redistribue.
+101, katlamalı	101, avec surenchère
+Her açılış bir öncekinden yüksek olmalıdır.	Chaque ouverture doit être plus haute que la précédente.
+Düz okey	Okey classique
+Açılış	Ouverture
+Katlamasız	Sans surenchère
+Katlamalı	Avec surenchère
+İşlek taş cezası	Pénalité pour une tuile jouable jetée
+Çift {0}	Paire de {0}
+{0} {1} ile {2} arası	{0} {1} à {2}
+Kimse bitiremedi. Yalnız elde kalan okeyler ceza yazılır, aynı oyuncu yeniden dağıtır.	Personne n'a pu finir. Seuls les okeys restés en main sont pénalisés et le même joueur redistribue.
+{0} {1}, {2} taş cezası dahil, toplam {3}	{0} {1}, dont {2} de pénalité de tuile, total {3}
+{0} {1}, toplam {2}	{0} {1}, total {2}
+Eşlerin toplamı: {0} ve {1} {2}, {3} ve {4} {5}.	Total des partenaires : {0} et {1} {2}, {3} et {4} {5}.
+ceza puanı	points de pénalité
+{0} ceza	{0} de pénalité
+elini {0} ile açtı: {1}	a ouvert avec {0} : {1}
+Elini {0} ile açtın: {1}	Tu as ouvert avec {0} : {1}
+yeni per koydu: {0}	a posé une nouvelle combinaison : {0}
+Yeni per koydun: {0}	Tu as posé une nouvelle combinaison : {0}
+{0} çiftle elini açtı	a ouvert avec {0} paires
+{0} çift daha koydu	a posé {0} paires de plus
+{0} taşını işledi: {1}	a ajouté {0} : {1}
+{0} taşını işledin: {1}	Tu as ajouté {0} : {1}
+okey attığı için 101 ceza yedi	a pris 101 de pénalité pour avoir jeté l'okey
+Okey attın, 101 ceza yedin	Tu as jeté l'okey et pris 101 de pénalité
+işlek taş attığı için 101 ceza yedi	a pris 101 de pénalité pour une tuile jouable jetée
+Attığın taş işlekti, 101 ceza yedin	La tuile jetée était jouable, tu as pris 101 de pénalité
+Ortada taş kalmadı.	Il n'y a plus de tuiles au centre.
+{0} perine işle	Ajouter à {0}
+işlek, atarsan 101 ceza	jouable, 101 de pénalité si tu la jettes
+Taşı at	Jeter la tuile
+işlenebilir	peut être ajoutée
+Perlerin, toplam {0}	Tes combinaisons, total {0}
+Yeni per koy	Poser une nouvelle combinaison
+Elini aç, {0}	Ouvrir, {0}
+Yeni çift koy	Poser de nouvelles paires
+Çiftle aç, {0} çift	Ouvrir avec des paires, {0} paires
+Önce yerden aldığın {0} taşını kullan	Utilise d'abord {0}, la tuile prise sur la table
+101, el sonu	101, fin de la manche
+Elin açık	Tu as ouvert
+Perlerin toplam {0}, {1} çiftin var	Tes combinaisons font {0}, tu as {1} paires
+{0} ceza, {1} taş, çiftle açtı, bu el {2} taş cezası	{0} de pénalité, {1} tuiles, ouvert avec des paires, {2} de pénalité de tuile cette manche
+{0} ceza, {1} taş, çiftle açtı	{0} de pénalité, {1} tuiles, ouvert avec des paires
+{0} ceza, {1} taş, eli açık, bu el {2} taş cezası	{0} de pénalité, {1} tuiles, a ouvert, {2} de pénalité de tuile cette manche
+{0} ceza, {1} taş, eli açık	{0} de pénalité, {1} tuiles, a ouvert
+{0} ceza, {1} taş, bu el {2} taş cezası	{0} de pénalité, {1} tuiles, {2} de pénalité de tuile cette manche
+{0} ceza, {1} taş	{0} de pénalité, {1} tuiles
+Açılan perler, {0}	Combinaisons posées, {0}
+Gösterge {0}, okey {1}	Indicateur {0}, okey {1}
+Ortada {0} taş var	Il y a {0} tuiles au centre
+Açılan perleri oku	Lire les combinaisons posées
+Henüz elini açan yok.	Personne n'a encore ouvert.
+Okey {0}. Ortada {1} taş var. Açmak için en az {2} ya da {3} çift gerekir. {4}. el, toplam {5}.	Okey {0}. Il y a {1} tuiles au centre. Pour ouvrir, il faut au moins {2} ou {3} paires. Manche {4} sur {5}.
+atarsan 101 ceza	101 de pénalité si tu le jettes
+{0} attı: {1}	{0} a jeté : {1}

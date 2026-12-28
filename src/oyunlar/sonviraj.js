@@ -6,7 +6,8 @@ import { KART, SINIF_KART, SINIF_KARTI, KOPYA, TUR, SINIF, ORTAM, ORTAM_KISA, HA
 const EL = 6, KURMA = 5, TUR_SINIRI = 60;
 const buyuk = (s) => s[0].toLocaleUpperCase('tr') + s.slice(1);
 const ad = (c) => KART[c][0], tur = (c) => KART[c][1];
-const DESTEK = new Set(['H9', 'M1', 'L1']); // bitiren oyuncu savunma kartları dışında bunları da oynar
+// Bitiren oyuncu yalnız arkadaşına yarayan kartı oynar; elinde öylesi yoksa sırası kendiliğinden geçer
+const YARDIM = new Set(['D8', 'H9', 'M1', 'L1', 'P1', 'P2', 'P3', 'P4']);
 const dilim = (d) => d.hedef / 5;
 const bolge = (d, mil) => Math.max(0, Math.min(4, Math.ceil(mil / dilim(d)) - 1));
 const ortam = (d, k) => (d.zorla ? d.zorla.o : bolge(d, d.s[k].mil));
@@ -213,7 +214,7 @@ function devam(b, k) {
   if (d.zarB) { d.asama = 'zar'; return; }
   if (d.parcalar.length) { d.asama = 'parca'; return; }
   if (d.olay) { d.asama = 'olay'; return; }
-  if (d.tur.adim === 'oyna') { if (s.bitti && !d.takimli) return sonraki(b, k); d.asama = 'oyna'; return; }
+  if (d.tur.adim === 'oyna') { if (s.bitti && !(d.takimli && s.el.some((c) => oynanir(b, k, c).length))) return d.takimli ? turSonu(b, k) : sonraki(b, k); d.asama = 'oyna'; return; }
   if (s.el.length > EL && !s.bitti) { d.asama = 'at'; return; }
   sonraki(b, k);
 }
@@ -320,7 +321,7 @@ const SALDIRGAN = new Set(['R1', 'F1', 'G2']); // saldırı sayılır ama hedefs
 function oynanir(b, k, c) {
   const d = b.d, s = d.s[k], t = tur(c);
   if (d.tur.oynanan >= d.tur.limit) return [];
-  if (s.bitti) return t === 'D' || DESTEK.has(c) ? secenekler(b, k, c) : [];
+  if (s.bitti) return YARDIM.has(c) && arkadas(d, k).some((i) => !d.s[i].bitti && (c !== 'M1' && c !== 'P4' || kotuler(d.s[i]))) ? secenekler(b, k, c) : [];
   if (t === 'S' && (s.kilit || d.tur.saldirmaz || d.sisTur)) return [];
   if (t === 'H' && s.hizKilit && s.motor !== 'm3') return [];
   return secenekler(b, k, c);

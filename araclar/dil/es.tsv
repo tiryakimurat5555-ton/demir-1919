@@ -7134,3 +7134,80 @@ rakibe 4 hasar	4 de daño al rival
 Yardım çağrısı: {0}	Llamada de socorro: {0}
 tahkimli	fortificada
 Hava adası, {0} can, {1} kare	Isla aérea, {0} de vida, {1} casillas
+Açılan perler	Series abiertas
+Henüz elini açan yok	Nadie ha abierto todavía
+Çiftle aç	Abrir con parejas
+Elini aç	Abrir
+Zaten masada oturuyorsun.	Ya estás sentado a la mesa.
+Turnuva maçında izleyici olunmaz.	En una partida de torneo no puedes ser espectador.
+Oyun sürerken izleyici olunmaz. Oyun bitince olabilirsin.	Durante la partida no puedes hacerte espectador. Podrás cuando termine.
+Masada başka oyuncu yok. İzleyici olman için önce birinin oturması gerekir.	No hay otro jugador en la mesa. Alguien tiene que sentarse antes de que puedas ser espectador.
+{0} artık izliyor.	{0} ahora está mirando.
+İzleyici olmayı kapat	Desactivar el modo espectador
+İzleyici olmayı aç	Activar el modo espectador
+İzleyici oldun. Oyuna katılmazsın, masayı izlersin.	Eres espectador. No juegas, miras la mesa.
+Masaya oturdun.	Te has sentado a la mesa.
+Bu oyunu izliyorsun. Yeni oyun başlarken yer varsa oturursun.	Miras esta partida. Cuando empiece otra te sentarás si hay sitio.
+İzlemeyi sürdürüyorsun.	Sigues mirando.
+İzleyici ol	Modo espectador
+Kapalı, yeni oyunda oturacaksın	Desactivado, te sentarás en la próxima partida
+Karşılıklı oturanlar ortaktır. Biri bitince ya da gösterge gösterince yalnız karşı takım puan kaybeder. 101’de eşi biten ceza yazmaz, sonda eşlerin cezaları toplanır.	Los que se sientan enfrente son pareja. Cuando uno termina o muestra el indicador, solo el otro equipo pierde puntos. En el 101, el compañero de quien termina no recibe penalización, y al final se suman las penalizaciones de los dos.
+Başlayan 22, diğerleri 21 taş alır, her tur bir taş atarak biter. Perlerinin sayı toplamı en az 101 olunca ya da en az beş çiftin olunca elini açarsın; per ve çift aynı elde karışmaz. 1 yalnız başta kullanılır, 12, 13, 1 olmaz. Solundakinin attığı taşı ancak o turda kullanabileceksen alırsın. En düşük ceza toplamı kazanır.	Quien empieza toma 22 fichas y los demás 21, y cada turno acaba tirando una ficha. Abres cuando los números de tus series suman al menos 101 o cuando tienes al menos cinco parejas; series y parejas no se mezclan en la misma mano. El 1 solo va al principio, 12, 13, 1 no vale. Solo puedes tomar la ficha que tiró el jugador de tu izquierda si la usas en ese mismo turno. Gana la suma de penalización más baja.
+101, işlemek	101, añadir fichas
+Elini açtıktan sonra yeni per koyar, masadaki bütün perlere taş işlersin. Çiftle açan yeni çift koyar ve başkalarının perlerine işler. Masaya konan okey geri alınmaz. Masadaki bir pere uyan taşı ya da okeyi atmak 101 cezadır; bitirirken atılırsa ceza yazılmaz.	Después de abrir pones series nuevas y añades fichas a cualquier serie de la mesa. Quien abrió con parejas pone parejas nuevas y añade a las series de los demás. Un okey puesto en la mesa no se recupera. Tirar una ficha que encaja en una serie de la mesa, o tirar el okey, cuesta 101 puntos; si es la ficha con la que terminas no hay penalización.
+Perle biten eksi 101 yazar. Elini açanlar kalan taşlarının toplamını, çiftle açanlar iki katını, açamayanlar 202 yazar. Elde kalan okey 101 sayılır. Çiftle ya da okey atarak bitilirse her şey ikiye katlanır, ikisi birden olursa açanların cezası dörde katlanır. Kimse açmamışken bütün taşlarını tek seferde açıp biten eksi 202, diğerleri 404 yazar; okey atarak olursa eksi 404 ve 808. Taşlar biterse yalnız elde kalan her okey 101 ceza olur, aynı oyuncu yeniden dağıtır.	Quien termina con series anota menos 101. Los que abrieron anotan la suma de las fichas que les quedan, los que abrieron con parejas el doble y los que no abrieron 202. Un okey en la mano cuenta 101. Si alguien termina con parejas o tirando el okey, todo se dobla; si son las dos cosas, la penalización de los que abrieron se multiplica por cuatro. Si nadie había abierto y alguien abre y termina con todas sus fichas de una vez, anota menos 202 y los demás 404; tirando el okey, menos 404 y 808. Si se acaban las fichas, solo cuesta 101 cada okey que quede en la mano y reparte el mismo jugador.
+101, katlamalı	101, con subida
+Her açılış bir öncekinden yüksek olmalıdır.	Cada apertura debe ser más alta que la anterior.
+Düz okey	Okey clásico
+Açılış	Apertura
+Katlamasız	Sin subida
+Katlamalı	Con subida
+İşlek taş cezası	Penalización por tirar una ficha útil
+Çift {0}	Pareja de {0}
+{0} {1} ile {2} arası	{0} {1} a {2}
+Kimse bitiremedi. Yalnız elde kalan okeyler ceza yazılır, aynı oyuncu yeniden dağıtır.	Nadie ha podido terminar. Solo se penalizan los okeys que quedan en la mano y reparte el mismo jugador.
+{0} {1}, {2} taş cezası dahil, toplam {3}	{0} {1}, con {2} de penalización por fichas, total {3}
+{0} {1}, toplam {2}	{0} {1}, total {2}
+Eşlerin toplamı: {0} ve {1} {2}, {3} ve {4} {5}.	Total de las parejas: {0} y {1} {2}, {3} y {4} {5}.
+ceza puanı	puntos de penalización
+{0} ceza	{0} de penalización
+elini {0} ile açtı: {1}	ha abierto con {0}: {1}
+Elini {0} ile açtın: {1}	Has abierto con {0}: {1}
+yeni per koydu: {0}	ha puesto una serie nueva: {0}
+Yeni per koydun: {0}	Has puesto una serie nueva: {0}
+{0} çiftle elini açtı	ha abierto con {0} parejas
+{0} çift daha koydu	ha puesto {0} parejas más
+{0} taşını işledi: {1}	ha añadido {0}: {1}
+{0} taşını işledin: {1}	Has añadido {0}: {1}
+okey attığı için 101 ceza yedi	ha recibido 101 de penalización por tirar el okey
+Okey attın, 101 ceza yedin	Has tirado el okey y has recibido 101 de penalización
+işlek taş attığı için 101 ceza yedi	ha recibido 101 de penalización por tirar una ficha útil
+Attığın taş işlekti, 101 ceza yedin	La ficha que has tirado encajaba, has recibido 101 de penalización
+Ortada taş kalmadı.	No quedan fichas en el centro.
+{0} perine işle	Añadir a {0}
+işlek, atarsan 101 ceza	encaja, 101 de penalización si la tiras
+Taşı at	Tirar la ficha
+işlenebilir	se puede añadir
+Perlerin, toplam {0}	Tus series, total {0}
+Yeni per koy	Poner una serie nueva
+Elini aç, {0}	Abrir, {0}
+Yeni çift koy	Poner parejas nuevas
+Çiftle aç, {0} çift	Abrir con parejas, {0} parejas
+Önce yerden aldığın {0} taşını kullan	Usa primero {0}, la ficha que tomaste de la mesa
+101, el sonu	101, final de la mano
+Elin açık	Has abierto
+Perlerin toplam {0}, {1} çiftin var	Tus series suman {0}, tienes {1} parejas
+{0} ceza, {1} taş, çiftle açtı, bu el {2} taş cezası	{0} de penalización, {1} fichas, abierto con parejas, {2} de penalización por fichas en esta mano
+{0} ceza, {1} taş, çiftle açtı	{0} de penalización, {1} fichas, abierto con parejas
+{0} ceza, {1} taş, eli açık, bu el {2} taş cezası	{0} de penalización, {1} fichas, ha abierto, {2} de penalización por fichas en esta mano
+{0} ceza, {1} taş, eli açık	{0} de penalización, {1} fichas, ha abierto
+{0} ceza, {1} taş, bu el {2} taş cezası	{0} de penalización, {1} fichas, {2} de penalización por fichas en esta mano
+{0} ceza, {1} taş	{0} de penalización, {1} fichas
+Açılan perler, {0}	Series abiertas, {0}
+Gösterge {0}, okey {1}	Indicador {0}, okey {1}
+Ortada {0} taş var	Hay {0} fichas en el centro
+Açılan perleri oku	Leer las series abiertas
+Henüz elini açan yok.	Nadie ha abierto todavía.
+Okey {0}. Ortada {1} taş var. Açmak için en az {2} ya da {3} çift gerekir. {4}. el, toplam {5}.	Okey {0}. Hay {1} fichas en el centro. Para abrir necesitas al menos {2} o {3} parejas. Mano {4} de {5}.
+atarsan 101 ceza	101 de penalización si lo tiras
+{0} attı: {1}	{0} tiró: {1}

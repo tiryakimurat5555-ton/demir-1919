@@ -61,3 +61,7 @@ Eksikler: belirteçlere son kullanma tarihi (hesap başına son 5 geçerli), şi
 
 ## Çıktı mı, başka uygulamada mı (18.7)
 `arkadaslar` satırında `uzakta` (başka uygulamada) ve `gitti` (gerçekten çıktı). `gitti` değişince `arkadas` haberi gider. Süreler sunucu.js `ayrilis` içinde.
+
+## İzleyici ol (22.0)
+`izleyici` {v}. v true: oturan koltuğunu bırakır, aynı masayı izler (bekleyen ya da biten masada; turnuvada olmaz). Masayı kuransa masa öteki gerçek oyuncuya geçer, yoksa istek reddedilir.
+v false: bekleyen masada boş yere oturur. Oyun sürüyorsa ya da bittiyse sıraya yazılır (`masa.oturacak`, izleyene `g.oturacak`), yeni oyun kurulurken yer varsa oturur; ikinci istek sıradan çıkarır.

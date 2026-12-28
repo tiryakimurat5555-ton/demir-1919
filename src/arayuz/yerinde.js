@@ -3,7 +3,7 @@
 const y = (k, e, ana) => ({ k: [].concat(k), e, ana: !!ana });
 const YER = {
   acgozlu: () => [[y('al', 'Puanı al'), y('at', 'Zar at', 1)]],
-  okey: () => [[y('bitir', 'Bitir', 1)], [y('yerden', 'Yerden al'), y('cek', 'Ortadan çek', 1)]],
+  okey: (a) => (a.tur === 'yuzbir' ? [[y(['ac', 'cift'], 'Elini aç')], [y('yerden', 'Yerden al'), y('cek', 'Ortadan çek', 1)]] : [[y('bitir', 'Bitir', 1)], [y('yerden', 'Yerden al'), y('cek', 'Ortadan çek', 1)]]),
   tavla: () => [[y('at', 'Zar at', 1)]],
   kizma: () => [[y('at', 'Zar at', 1)]],
   tombala: () => [[y('cek', 'Taş çek', 1)]],

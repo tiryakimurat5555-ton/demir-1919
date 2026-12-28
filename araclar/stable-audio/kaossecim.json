@@ -16322,5 +16322,71 @@
 ],
 "sure": 2.37,
 "lufs": -21.0
+},
+"yoelac": {
+"no": 1,
+"puan": 0.373,
+"uyum": 0.346,
+"yakin": [
+0,
+""
+],
+"sure": 0.8,
+"lufs": -19.6
+},
+"yociftac": {
+"no": 2,
+"puan": 0.503,
+"uyum": 0.464,
+"yakin": [
+0.720781683921814,
+"yoelac"
+],
+"sure": 1.6,
+"lufs": -21.3
+},
+"yoyeniper": {
+"no": 4,
+"puan": 0.422,
+"uyum": 0.389,
+"yakin": [
+0.6768215894699097,
+"yociftac"
+],
+"sure": 1.3,
+"lufs": -23.9
+},
+"yoisle": {
+"no": 2,
+"puan": 0.143,
+"uyum": 0.143,
+"yakin": [
+0.6399379968643188,
+"yoelac"
+],
+"sure": 0.87,
+"lufs": -21.0
+},
+"yoceza": {
+"no": 4,
+"puan": 0.196,
+"uyum": 0.141,
+"yakin": [
+0.4222710132598877,
+"yoyeniper"
+],
+"sure": 1.17,
+"lufs": -21.0
+},
+"yobiten": {
+"no": 1,
+"puan": 0.389,
+"uyum": 0.328,
+"yakin": [
+0.7140748500823975,
+"yociftac"
+],
+"sure": 1.05,
+"lufs": -20.8
 }
 }

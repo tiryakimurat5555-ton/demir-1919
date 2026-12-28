@@ -191,6 +191,12 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   Dosya sayısı 941 oldu (sınır 1000): sıradaki oyunun olay sesleri de pakete konmalı.
   Yeni: `b.ara(ad, oy)` (ara beklemesinde kimin oyu gerektiği), çizim `tur: 'bogaz'`. Sesler bogaz.txt (yb, yu, yg, yq, yo, ys, yk), kart sesleri bogaz paketinde, ortam iklime göre değişir (oyun:sis, firtina, sakin). testler/bogaz.test.js.
 
+- 22.0 (28 Aralık, Murat: "Okey 101 modunu okey oyununun içine oyun ayarlarından seçebildiğimiz oyun türüne ekler misin… sağ üst seçeneklere ve rotora izleyici ol açık kapalı seçeneği… takımlı oyunlarda eşimiz turu bitirdi ya da elendi, fakat halen sıra ona geliyor ve sırayı atla butonuna basmak zorunda kalıyor"):
+  101: okey.js'in `tur` ayarı (`yuzbir`), kuralları okey101.js'te (2.3'te çıkan oyun geri geldi). Açılan perler düğmenin panelinde (derli.js `yuzbir`), 6 yeni ses. Eski "Oyun türü" (tek, eşli) artık "Oyuncular", kimliği `es` aynı.
+  İzleyici: `izleyici` {v} isteği. Oyun başlamadan ya da bitince koltuğunu bırakır; oyun sürerken kapatan `m.oturacak`a yazılır, yeni oyunda yer varsa oturur (bekleyeDon). Kuran izleyici olursa masa öteki oyuncuya geçer, masada başka insan yoksa olmaz (benim kararım).
+  İzleyici ekranında da Menü ve Seçenekler var, "İzlemeyi bırak" düğmesi kalktı. Takımlı oyunda bitirenin sırası yalnız Son Viraj'da geliyordu (şartname: destekçi modu): artık elinde arkadaşına yarayan kart (YARDIM) yoksa kendiliğinden geçer.
+  Elenen oyuncu tur arasında "Beklemeden başla"ya basmak zorunda değil (masa.js `elendiMi`). Dosya sayısı 948: yeni oyundan önce ozgu sesleri de pakete alınmalı. testler/izleyici.test.js.
+
 ## Ses kuralı
 - Murat (27 Aralık): "bu kuralı mevcut tüm oyunlara uygulayıp yeniden efektler üretmelisin ve bundan sonra da". Bütün oyunlarda ses tarifi kartın, taşın, hamlenin oyunda yaptığı işe göre yazılır (belgeler/SES-TEMALARI.md "Ses tarifi yazma kuralı"). Yeni oyunda sorulmadan uygulanır.
 
@@ -206,7 +212,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - Murat (26 Aralık): "Dakika yemeyen güncellemeleri bana tekrardan sormadan yayınlayabilirsin… düzelttikten sonra tekrar sormana gerek yok". İstediği düzeltme bitip sınanınca main'e sormadan gönderilir (bu depo herkese açık, dakika gitmez).
   Kapsam yalnız uygulama güncellemesi: sunucu yenilemesi (gizli Deneme deposu, yaklaşık 2 dakika) ve APK derlemesi için yine sorulur.
 - Murat (27 Aralık): "Dakika harcayan güncellemeleri biriktirip toptan göndeririz". Sunucu işi bitince hemen yenileme teklif etme; burada biriktir, o isteyince ya da birkaç iş olunca tek seferde sor.
-  SUNUCUDA BEKLEYEN: yok. 28 Aralık 08.41'de 21.0'a kadar hepsi yüklendi (20.5 masadan ayrılma ve Yılan Boğazı dahil).
+  SUNUCUDA BEKLEYEN: 22.0 (101, izleyici ol, bitirenin sırası; sunucu uygulamadan ÖNCE yüklenmeli). 28 Aralık 08.41'de 21.0'a kadar hepsi yüklendi (20.5 masadan ayrılma ve Yılan Boğazı dahil).
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,
   EXPO_GO_BAGLANTISI satırı. Anahtar yoksa atlar; o zaman Expo iş akışı yayin.yml (mcp workflow_run).
 - runtimeVersion = sürüm 1.0.0. Aethelis APK'sı main kanalı 0.1.0'da; ona güncelleme gitmez.

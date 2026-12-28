@@ -7136,3 +7136,80 @@ rakibe 4 hasar	4 damage to the opponent
 Yardım çağrısı: {0}	Distress call: {0}
 tahkimli	fortified
 Hava adası, {0} can, {1} kare	Air island, {0} health, {1} squares
+Açılan perler	Opened sets
+Henüz elini açan yok	Nobody has opened yet
+Çiftle aç	Open with pairs
+Elini aç	Open your hand
+Zaten masada oturuyorsun.	You are already sitting at the table.
+Turnuva maçında izleyici olunmaz.	You can't become a spectator in a tournament match.
+Oyun sürerken izleyici olunmaz. Oyun bitince olabilirsin.	You can't become a spectator during a game. You can when the game ends.
+Masada başka oyuncu yok. İzleyici olman için önce birinin oturması gerekir.	There is no other player at the table. Someone has to sit down before you can become a spectator.
+{0} artık izliyor.	{0} is now watching.
+İzleyici olmayı kapat	Turn spectator mode off
+İzleyici olmayı aç	Turn spectator mode on
+İzleyici oldun. Oyuna katılmazsın, masayı izlersin.	You are a spectator. You don't play, you watch the table.
+Masaya oturdun.	You sat down at the table.
+Bu oyunu izliyorsun. Yeni oyun başlarken yer varsa oturursun.	You are watching this game. When a new game starts you will sit down if there is room.
+İzlemeyi sürdürüyorsun.	You keep watching.
+İzleyici ol	Spectator mode
+Kapalı, yeni oyunda oturacaksın	Off, you will sit down in the next game
+Karşılıklı oturanlar ortaktır. Biri bitince ya da gösterge gösterince yalnız karşı takım puan kaybeder. 101’de eşi biten ceza yazmaz, sonda eşlerin cezaları toplanır.	Players sitting opposite each other are partners. When one finishes or shows the indicator, only the other team loses points. In 101, the partner of whoever finishes gets no penalty, and partners' penalties are added together at the end.
+Başlayan 22, diğerleri 21 taş alır, her tur bir taş atarak biter. Perlerinin sayı toplamı en az 101 olunca ya da en az beş çiftin olunca elini açarsın; per ve çift aynı elde karışmaz. 1 yalnız başta kullanılır, 12, 13, 1 olmaz. Solundakinin attığı taşı ancak o turda kullanabileceksen alırsın. En düşük ceza toplamı kazanır.	The starter takes 22 tiles, the others 21, and every turn ends by throwing a tile. You open your hand when the numbers in your sets add up to at least 101, or when you have at least five pairs; sets and pairs don't mix in the same hand. A 1 is only used at the start, 12, 13, 1 is not allowed. You may take the tile thrown by the player on your left only if you can use it that same turn. The lowest penalty total wins.
+101, işlemek	101, adding tiles
+Elini açtıktan sonra yeni per koyar, masadaki bütün perlere taş işlersin. Çiftle açan yeni çift koyar ve başkalarının perlerine işler. Masaya konan okey geri alınmaz. Masadaki bir pere uyan taşı ya da okeyi atmak 101 cezadır; bitirirken atılırsa ceza yazılmaz.	After opening, you lay down new sets and add tiles to any set on the table. Whoever opened with pairs lays down new pairs and adds to other players' sets. An okey laid on the table can't be taken back. Throwing a tile that fits a set on the table, or throwing the okey, costs 101 penalty points; there is no penalty if it is your finishing tile.
+Perle biten eksi 101 yazar. Elini açanlar kalan taşlarının toplamını, çiftle açanlar iki katını, açamayanlar 202 yazar. Elde kalan okey 101 sayılır. Çiftle ya da okey atarak bitilirse her şey ikiye katlanır, ikisi birden olursa açanların cezası dörde katlanır. Kimse açmamışken bütün taşlarını tek seferde açıp biten eksi 202, diğerleri 404 yazar; okey atarak olursa eksi 404 ve 808. Taşlar biterse yalnız elde kalan her okey 101 ceza olur, aynı oyuncu yeniden dağıtır.	Whoever finishes with sets scores minus 101. Those who opened score the sum of their remaining tiles, those who opened with pairs score double, those who didn't open score 202. An okey left in hand counts 101. If someone finishes with pairs or by throwing the okey, everything is doubled; if both, the penalties of those who opened are multiplied by four. If nobody has opened and someone opens and finishes with all their tiles at once, they score minus 202 and the others 404; by throwing the okey, minus 404 and 808. If the tiles run out, only each okey left in hand costs 101 and the same player deals again.
+101, katlamalı	101, raising
+Her açılış bir öncekinden yüksek olmalıdır.	Each opening must be higher than the one before.
+Düz okey	Classic okey
+Açılış	Opening
+Katlamasız	No raising
+Katlamalı	Raising
+İşlek taş cezası	Penalty for throwing a playable tile
+Çift {0}	Pair of {0}
+{0} {1} ile {2} arası	{0} {1} to {2}
+Kimse bitiremedi. Yalnız elde kalan okeyler ceza yazılır, aynı oyuncu yeniden dağıtır.	Nobody could finish. Only okeys left in hand are penalized, and the same player deals again.
+{0} {1}, {2} taş cezası dahil, toplam {3}	{0} {1}, including {2} tile penalty, total {3}
+{0} {1}, toplam {2}	{0} {1}, total {2}
+Eşlerin toplamı: {0} ve {1} {2}, {3} ve {4} {5}.	Partners' totals: {0} and {1} {2}, {3} and {4} {5}.
+ceza puanı	penalty points
+{0} ceza	{0} penalty
+elini {0} ile açtı: {1}	opened with {0}: {1}
+Elini {0} ile açtın: {1}	You opened with {0}: {1}
+yeni per koydu: {0}	laid down a new set: {0}
+Yeni per koydun: {0}	You laid down a new set: {0}
+{0} çiftle elini açtı	opened with {0} pairs
+{0} çift daha koydu	laid down {0} more pairs
+{0} taşını işledi: {1}	added {0} to a set: {1}
+{0} taşını işledin: {1}	You added {0} to a set: {1}
+okey attığı için 101 ceza yedi	got a 101 penalty for throwing the okey
+Okey attın, 101 ceza yedin	You threw the okey and got a 101 penalty
+işlek taş attığı için 101 ceza yedi	got a 101 penalty for throwing a playable tile
+Attığın taş işlekti, 101 ceza yedin	The tile you threw was playable, you got a 101 penalty
+Ortada taş kalmadı.	No tiles left in the middle.
+{0} perine işle	Add to {0}
+işlek, atarsan 101 ceza	playable, 101 penalty if you throw it
+Taşı at	Throw the tile
+işlenebilir	can be added
+Perlerin, toplam {0}	Your sets, total {0}
+Yeni per koy	Lay down a new set
+Elini aç, {0}	Open your hand, {0}
+Yeni çift koy	Lay down new pairs
+Çiftle aç, {0} çift	Open with pairs, {0} pairs
+Önce yerden aldığın {0} taşını kullan	First use the {0} you took from the table
+101, el sonu	101, end of the hand
+Elin açık	Your hand is open
+Perlerin toplam {0}, {1} çiftin var	Your sets total {0}, you have {1} pairs
+{0} ceza, {1} taş, çiftle açtı, bu el {2} taş cezası	{0} penalty, {1} tiles, opened with pairs, {2} tile penalty this hand
+{0} ceza, {1} taş, çiftle açtı	{0} penalty, {1} tiles, opened with pairs
+{0} ceza, {1} taş, eli açık, bu el {2} taş cezası	{0} penalty, {1} tiles, hand open, {2} tile penalty this hand
+{0} ceza, {1} taş, eli açık	{0} penalty, {1} tiles, hand open
+{0} ceza, {1} taş, bu el {2} taş cezası	{0} penalty, {1} tiles, {2} tile penalty this hand
+{0} ceza, {1} taş	{0} penalty, {1} tiles
+Açılan perler, {0}	Opened sets, {0}
+Gösterge {0}, okey {1}	Indicator {0}, okey {1}
+Ortada {0} taş var	{0} tiles in the middle
+Açılan perleri oku	Read the opened sets
+Henüz elini açan yok.	Nobody has opened yet.
+Okey {0}. Ortada {1} taş var. Açmak için en az {2} ya da {3} çift gerekir. {4}. el, toplam {5}.	Okey {0}. There are {1} tiles in the middle. To open you need at least {2} or {3} pairs. Hand {4} of {5}.
+atarsan 101 ceza	101 penalty if you throw it
+{0} attı: {1}	{0} threw: {1}

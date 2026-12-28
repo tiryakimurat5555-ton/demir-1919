@@ -86,16 +86,25 @@ export default function Masa({ masa, istek, git, geri, ana, say, hataSoyle, bild
 }
 
 // İzleyici ekranı: olanlar, oyuncular ve herkese açık bölgeler; hamle ve sohbet yok
-function Izleme({ masa, istek, ana, hataSoyle }) {
+function Izleme({ masa, istek, git, ana, say, hataSoyle, bildir }) {
   const { r } = useTema();
+  const [panel, setPanel] = useState(null), izler = izleyiciEylem({ masa, istek, hataSoyle, bildir });
   const o = oyunBul(masa.oyun), g = masa.g || { oyuncular: [], bolgeler: [] };
   const metin = masa.ara && masa.durum === 'oynaniyor' ? `Yeni ${masa.ara.ad} birazdan başlıyor` : masa.durum === 'oynaniyor' && masa.sira >= 0 ? `Sıra ${masa.koltuklar[masa.sira].ad} oyuncusunda` : masa.durum === 'bitti' ? 'Oyun bitti' : 'Yeni oyun bekleniyor';
   return (
-    <Sayfa ad={`${o.ad}, izliyorsun`} geri={async () => { await istek('izleBirak'); ana(); }} geriAd="İzlemeyi bırak" alt={masa.durum === 'bekliyor' && masa.koltuklar.length < o.enCok ? <Tas tur="ana" e="Masaya otur" bas={async () => { const y = await istek('katil', { id: masa.id }); if (!y.tamam) hataSoyle(y.hata); }} /> : null}
+    <Sayfa ad={`${o.ad}, izliyorsun`} geri={() => setPanel('ayril')} sol={<MenuDugmesi ac={() => setPanel('menu')} />} sag={<Tas dar={10} e="Seçenekler" bas={() => setPanel('masa')} eylemler={[izler, { e: 'Masadan ayrıl', bas: () => setPanel('ayril') }]} />} alt={masa.durum === 'bekliyor' && masa.koltuklar.length < o.enCok ? <Tas tur="ana" e="Masaya otur" bas={async () => { const y = await istek('katil', { id: masa.id }); if (!y.tamam) hataSoyle(y.hata); }} /> : null}
       ust={<View accessible style={{ padding: ARA.m, borderRadius: 4, backgroundColor: r.ortu }}><Yazi agirlik="agir">{metin}</Yazi>{g.durum && !masa.ara ? <Yazi>{g.durum}</Yazi> : null}</View>}>
       <Bolum ad="Oyuncular" stil={{ marginTop: ARA.m }}>{masa.koltuklar.map((k, i) => <Satir key={i} simge={<KisiSimge n={k.simge} boy={36} sirada={masa.sira === i} />} e={k.ad} deger={g.oyuncular[i]} son={i === masa.koltuklar.length - 1} />)}</Bolum>
       {g.bolgeler.map((b, i) => <Bolge key={b.tur + i} izleyici b={b} yap={() => {}} sor={() => {}} secim={[]} setSecim={() => {}} hamleNo={masa.hamleNo} />)}
       <Bolum ad="Olan bitenler">{masa.olaylar.slice(-15).reverse().map((x) => <Satir key={x.no} e={x.m} />)}</Bolum>
+      <Panel acik={panel === 'masa'} ad="Seçenekler" kapat={() => setPanel(null)} kapatAd="Masaya dön"><View>
+        <IzleyiciSatiri {...{ masa, istek, hataSoyle, bildir, setPanel }} />
+        <Satir e="Kurallar" bas={() => setPanel('kural')} />
+        <Satir tehlike son e="Masadan ayrıl" bas={() => setPanel('ayril')} />
+      </View></Panel>
+      <Panel acik={panel === 'kural'} ad={`${o.ad} kuralları`} kapat={() => setPanel(null)} kapatAd="Kapat"><Kurallar o={o} /></Panel>
+      <Panel acik={panel === 'ayril'} ad="Masadan ayrıl" kapat={() => setPanel(null)}><Tas tehlike e="Ayrıl" bas={async () => { setPanel(null); await istek('izleBirak'); ana(); }} /></Panel>
+      <UygulamaMenusu acik={panel === 'menu'} kapat={() => setPanel(null)} git={git} masada say={say} kapatAd="Masaya dön" />
     </Sayfa>
   );
 }
@@ -142,11 +151,23 @@ const Dugmeler = ({ masa, istek, hataSoyle, bildir, setPanel }) => {
     sag: <Tas dar={10} e="Seçenekler" bas={() => setPanel('masa')} eylemler={[
       yonet && masa.durum !== 'oynaniyor' && masa.koltuklar.length < oyunBul(masa.oyun).enCok && { e: 'Bot ekle', bas: async () => { const y = await istek('botEkle'); if (!y.tamam) hataSoyle(y.hata); } },
       yonet && { e: masa.acik ? 'Masayı gizli yap' : 'Masayı açık yap', bas: () => gizle({ masa, istek, hataSoyle, bildir }) },
+      izleyiciOlur(masa) && izleyiciEylem({ masa, istek, hataSoyle, bildir }),
       { e: 'Masadan ayrıl', bas: () => setPanel('ayril') },
     ]} />,
   };
 };
 const gizle = async ({ masa, istek, hataSoyle, bildir }) => { const y = await istek('ayarDegis', { acik: !masa.acik }); if (!y.tamam) return hataSoyle(y.hata); bildir(masa.acik ? 'Masa gizli. Listede görünmez.' : 'Masa açık. Herkes listede görür.'); };
+
+// İzleyici ol, açık ya da kapalı: oyun başlamadan ya da bitince koltuğunu bırakıp masayı izler. Oyun sürerken kapatan, oyun bitince boş yere oturur
+const izleyiciOlur = (m) => !m.turnuva && (m.izleyici || m.durum !== 'oynaniyor');
+const izleyiciEylem = ({ masa, istek, hataSoyle, bildir }) => {
+  const acik = !!masa.izleyici && !masa.oturacak;
+  return { e: acik ? 'İzleyici olmayı kapat' : 'İzleyici olmayı aç', bas: async () => {
+    const y = await istek('izleyici', { v: !masa.izleyici }); if (!y.tamam) return hataSoyle(y.hata);
+    bildir(!masa.izleyici ? 'İzleyici oldun. Oyuna katılmazsın, masayı izlersin.' : masa.durum === 'bekliyor' ? 'Masaya oturdun.' : acik ? 'Bu oyunu izliyorsun. Yeni oyun başlarken yer varsa oturursun.' : 'İzlemeyi sürdürüyorsun.');
+  } };
+};
+const IzleyiciSatiri = (p) => <Satir e="İzleyici ol" yan deger={!p.masa.izleyici ? 'Kapalı' : p.masa.oturacak ? 'Kapalı, yeni oyunda oturacaksın' : 'Açık'} bas={() => { p.setPanel(null); izleyiciEylem(p).bas(); }} />;
 
 // Sağ üstteki Seçenekler: oyunla ve masayla ilgili her iş burada, alt alta. `ust` oyunun kendi satırları
 function MasaSecenekleri({ masa, istek, ana, hataSoyle, bildir, panel, setPanel, ust, oyunEylem, kapatAd }) {
@@ -174,6 +195,7 @@ function MasaSecenekleri({ masa, istek, ana, hataSoyle, bildir, panel, setPanel,
           {yonet && yerli.length ? <Satir e={yalnizBot ? 'Botun yerine oyuncu geçir' : 'Oyuncu yerlerini değiştir'} bas={() => ac('yer')} /> : null}
           {yonet && atilir.length ? <Satir e="Oyuncuyu masadan at" bas={() => ac('at')} /> : null}
           {yonet ? <Satir e={masa.acik ? 'Masayı gizli yap' : 'Masayı açık yap'} yan deger={masa.acik ? 'Şimdi açık' : 'Şimdi gizli'} bas={() => gizle({ masa, istek, hataSoyle, bildir })} /> : null}
+          {izleyiciOlur(masa) ? <IzleyiciSatiri {...{ masa, istek, hataSoyle, bildir, setPanel: ac }} /> : null}
           {cevrimici && !masa.turnuva ? <Satir e="Arkadaş davet et" bas={async () => { const y = await istek('arkadaslar'); setArk(y.tamam ? y.veri.arkadas : []); ac('davet'); }} /> : null}
           {insan ? <Satir e="Sohbet" bas={() => ac('sohbet')} /> : null}
           {(o.ayarlar || []).length || cevrimici ? <Satir e="Oyun ayarları" bas={() => ac('secenek')} /> : null}
@@ -406,12 +428,12 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
       ) : eylemler.length || g.kutular || yerli || tutulan ? (
         <View onLayout={(x) => { if (benim && eylemler.length) altBoy.current = x.nativeEvent.layout.height; }} style={{ minHeight: tutulan, maxHeight: '38%', borderTopWidth: 1, borderTopColor: r.kenar }}>
           <ScrollView contentContainerStyle={{ gap: ARA.s, paddingVertical: ARA.m, paddingHorizontal: ARA.l, paddingBottom: Math.max(kenar.bottom, ARA.m) }}>
-            {g.kutular ? <Izgara>{g.kutular.map((k) => <Tas key={k.e} e={k.e} bas={() => setKutu(k.e)} />)}</Izgara> : null}
+            {g.kutular && !g.yuzbir ? <Izgara>{g.kutular.map((k) => <Tas key={k.e} e={k.e} bas={() => setKutu(k.e)} />)}</Izgara> : null}
             {yerli ? <>
               {yerli.ek.length || yerli.ekSira ? <View onLayout={ekOlc} style={{ minHeight: dar && masa.oyun === 'emlak' ? 0 : Math.max(ekBoy, yerli.ekSira * 54 + Math.max(0, yerli.ekSira - 1) * ARA.s), justifyContent: 'flex-end' }}>
                 {yerli.ek.length ? <Izgara kol={g.eylemKol || (Math.max(...yerli.ek.map((x) => x.e.length)) < 9 ? 4 : 2)}>{yerli.ek.map(dugme)}</Izgara> : null}
               </View> : null}
-              {yerli.siralar.map((s, i) => <SabitSira key={i} en={boyut.width}>{s.map(sabitDugme)}</SabitSira>)}
+              {yerli.siralar.map((s, i) => <SabitSira key={i} en={boyut.width}>{g.yuzbir && !i ? [<Tas key="kutu" e={g.kutular[0].e} bas={() => setKutu(g.kutular[0].e)} />, ...s.map(sabitDugme)] : s.map(sabitDugme)}</SabitSira>)}
             </> : <>
             <Izgara kol={g.eylemKol && (sonda || !eylemler.some((x) => x.ana)) ? g.eylemKol : enUzun < 9 ? 4 : 2}>{alttaki.map(dugme)}</Izgara>
             {sonda ? <Izgara>{eylemler.slice(-sonda).map((x, i) => dugme(x, `son${i}`))}</Izgara> : null}

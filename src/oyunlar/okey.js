@@ -1,5 +1,8 @@
 import { etkin, okeyTipi, jokerMi, tasAdi, tasG, tipAdi, elDiz, ciftDiz, yakinlik } from '../cekirdek/okeytas';
+import { YUZBIR } from './okey101';
 
+// 101 bu oyunun bir türüdür; masanın `tur` ayarına göre bütün işler oraya gider
+const yb = (b) => b.ayar.tur === 'yuzbir', duz = (a) => a.tur !== 'yuzbir', yuz = (a) => a.tur === 'yuzbir';
 export const tasOge = (id, ok, h, ek = {}) => ({ id, e: tasAdi(id, ok) + (id >= 104 ? `, ${tipAdi(ok)} yerine` : ''), g: tasG(id, ok), h, ...ek });
 export const siraliEl = (el, ok, duzen) => [...el].sort((a, b) => {
   const f = (x) => (jokerMi(x, ok) ? 999 : duzen === 'sayi' ? (etkin(x, ok) % 13) * 4 + Math.floor(etkin(x, ok) / 13) : etkin(x, ok));
@@ -54,22 +57,32 @@ export default {
   ],
   cesitler: [
     ['Renkli okey', 'Bütün taşları aynı renkten olan bitişte rakiplerin kaybettiği puan iki katına çıkar: 4, okey atarak ya da çiftle biterse 8.'],
-    ['Eşli', 'Karşılıklı oturanlar ortaktır. Biri bitince ya da gösterge gösterince yalnız karşı takım puan kaybeder.'],
+    ['Eşli', 'Karşılıklı oturanlar ortaktır. Biri bitince ya da gösterge gösterince yalnız karşı takım puan kaybeder. 101’de eşi biten ceza yazmaz, sonda eşlerin cezaları toplanır.'],
+    ['101', 'Başlayan 22, diğerleri 21 taş alır, her tur bir taş atarak biter. Perlerinin sayı toplamı en az 101 olunca ya da en az beş çiftin olunca elini açarsın; per ve çift aynı elde karışmaz. 1 yalnız başta kullanılır, 12, 13, 1 olmaz. Solundakinin attığı taşı ancak o turda kullanabileceksen alırsın. En düşük ceza toplamı kazanır.'],
+    ['101, işlemek', 'Elini açtıktan sonra yeni per koyar, masadaki bütün perlere taş işlersin. Çiftle açan yeni çift koyar ve başkalarının perlerine işler. Masaya konan okey geri alınmaz. Masadaki bir pere uyan taşı ya da okeyi atmak 101 cezadır; bitirirken atılırsa ceza yazılmaz.'],
+    ['101, el sonu', 'Perle biten eksi 101 yazar. Elini açanlar kalan taşlarının toplamını, çiftle açanlar iki katını, açamayanlar 202 yazar. Elde kalan okey 101 sayılır. Çiftle ya da okey atarak bitilirse her şey ikiye katlanır, ikisi birden olursa açanların cezası dörde katlanır. Kimse açmamışken bütün taşlarını tek seferde açıp biten eksi 202, diğerleri 404 yazar; okey atarak olursa eksi 404 ve 808. Taşlar biterse yalnız elde kalan her okey 101 ceza olur, aynı oyuncu yeniden dağıtır.'],
+    ['101, katlamalı', 'Her açılış bir öncekinden yüksek olmalıdır.'],
   ],
   ayarlar: [
-    { id: 'puan', ad: 'Başlangıç puanı', v: '10', secenekler: [['2', 'Tek el'], ['10', '10 puan'], ['20', '20 puan']] },
-    { id: 'es', ad: 'Oyun türü', v: 'hayir', secenekler: [['hayir', 'Herkes tek'], ['evet', 'Eşli']] },
-    { id: 'gosterge', ad: 'Gösterge gösterme', v: 'evet', secenekler: [['evet', 'Var'], ['hayir', 'Yok']] },
-    { id: 'renkli', ad: 'Renkli okey', v: 'hayir', secenekler: [['hayir', 'Kapalı'], ['evet', 'Açık']] },
+    { id: 'tur', ad: 'Oyun türü', v: 'duz', secenekler: [['duz', 'Düz okey'], ['yuzbir', '101']] },
+    { id: 'puan', ad: 'Başlangıç puanı', v: '10', secenekler: [['2', 'Tek el'], ['10', '10 puan'], ['20', '20 puan']], goster: duz },
+    { id: 'eller', ad: 'El sayısı', v: '3', secenekler: [['1', '1 el'], ['3', '3 el'], ['5', '5 el'], ['9', '9 el'], ['11', '11 el']], goster: yuz },
+    { id: 'es', ad: 'Oyuncular', v: 'hayir', secenekler: [['hayir', 'Herkes tek'], ['evet', 'Eşli']] },
+    { id: 'gosterge', ad: 'Gösterge gösterme', v: 'evet', secenekler: [['evet', 'Var'], ['hayir', 'Yok']], goster: duz },
+    { id: 'renkli', ad: 'Renkli okey', v: 'hayir', secenekler: [['hayir', 'Kapalı'], ['evet', 'Açık']], goster: duz },
+    { id: 'kat', ad: 'Açılış', v: 'duz', secenekler: [['duz', 'Katlamasız'], ['kat', 'Katlamalı']], goster: yuz },
+    { id: 'islek', ad: 'İşlek taş cezası', v: 'evet', secenekler: [['evet', 'Var'], ['hayir', 'Yok']], goster: yuz },
   ],
-  kur(b) { Object.assign(b.d, { el: 1, puan: Array(4).fill(+b.ayar.puan), dagitan: b.tam(4), duzen: ['per', 'per', 'per', 'per'] }); elBaslat(b); },
+  kur(b) { if (yb(b)) return YUZBIR.kur(b); Object.assign(b.d, { el: 1, puan: Array(4).fill(+b.ayar.puan), dagitan: b.tam(4), duzen: ['per', 'per', 'per', 'per'] }); elBaslat(b); },
   serbest(b, k, h) { if (h.k === 'duzen' && DUZEN.some((x) => x[0] === h.v)) { b.d.duzen[k] = h.v; return true; } return false; },
   hamleler(d, k, b) {
+    if (yb(b)) return YUZBIR.hamleler(d, k, b);
     const gs = gosterebilir(b, k) ? [{ k: 'goster' }] : [];
     if (d.asama === 'cek') { const sol = d.atilan[b.sonraki(k, -1)]; return [{ k: 'cek' }, ...(sol.length ? [{ k: 'yerden' }] : []), ...gs]; }
     return [...bitisler(d.eller[k], d.ok).map((c) => ({ k: 'bitir', c })), ...d.eller[k].map((c) => ({ k: 'at', c })), ...gs];
   },
   oyna(b, k, h) {
+    if (yb(b)) return YUZBIR.oyna(b, k, h);
     const d = b.d;
     if (d.gost) d.gost[k] = false;
     if (h.k === 'goster') {
@@ -107,6 +120,7 @@ export default {
     d.sira = b.sonraki(k);
   },
   bot(b, k, z) {
+    if (yb(b)) return YUZBIR.bot(b, k, z);
     const d = b.d, el = d.eller[k], ok = d.ok;
     if (gosterebilir(b, k)) return { k: 'goster' };
     if (d.asama === 'cek') {
@@ -132,6 +146,7 @@ export default {
     return { k: 'at', c: ad[y.indexOf(Math.min(...y))] };
   },
   gorunum(b, k) {
+    if (yb(b)) return YUZBIR.gorunum(b, k);
     const d = b.d, ok = d.ok, el = d.eller[k], benim = d.sira === k;
     const at = benim && d.asama === 'at';
     const sol = b.sonraki(k, -1);
