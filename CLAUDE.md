@@ -24,7 +24,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 
 ## Yapı
 - src/cekirdek/masa.js: oyun modülü sözleşmesi (dosya başında), olaylar (b.yap → "Defne attı" / "attın"), hamle denetimi, kişiye özel görünüm.
-- src/oyunlar/*.js: 32 oyun; her biri kur, hamleler, dogrula?, serbest?, oyna, bot(0 kolay 1 orta 2 zor), gorunum. index.js listeler.
+- src/oyunlar/*.js: 33 oyun; her biri kur, hamleler, dogrula?, serbest?, oyna, bot(0 kolay 1 orta 2 zor), gorunum. index.js listeler.
   gorunum → {durum, oyuncular[], bolgeler[], eylemler[], bilgi, duzen}. Bölge türleri src/arayuz/bolgeler.js'te:
   sira (coklu, grup, istaka, masa, el, kolon, buyuk, tekOge), siralar (satirlar), tahta dogrudan (tek adımlık hamle listesi), mangala (benim, rakip, hz), liste, tahta (gidis: kaynak → hedef), tavla, dort, zincir, perler, tombala, yol, kizma, emlak, kelime, harfler, soru.
 - src/cekirdek/sunucu.js: SunucuCekirdegi (hesap, lobi, masa, sohbet, arkadaş, engel, şikâyet, davet, seviye). Telefonda src/sunucu/yerel.js
@@ -204,6 +204,12 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   Sürüş alanı iPhone'da `allowsDirectInteraction` rolüyle doğrudan dokunma alanıdır: kod okunarak bulundu, TELEFONDA DENENMEDİ. Çalışmazsa alttaki düğmeler aynı işi yapar. Sesler ölçümle seçildi. Botlarla: eşit güçte hırsız yüzde 40 ile 65 arası kaçar, maç 2 dakika sürer.
   Ortam sesi artık paketten de çalar (ses.js `ortam`). Dosya sayısı 955, sınır denetimi 975: sıradaki oyundan önce ozgu sesleri de PAKETLI olmalı. testler/hirsiz.test.js. "Kara Şimşek" bilinen bir dizinin Türkçe adıdır: mağazadan önce hatırlat.
 
+- 24.0 (28 Aralık, Murat kendi tasarımını yazısız gönderdi: kiyamet_meydani_tasarim.zip; öncekiler gibi oyuna eklendi): Kıyamet Meydanı, ikinci gerçek zamanlı oyun; kahraman boss'a karşı. src/oyunlar/kiyamet.js (masa akışı), kiyametsim.js (dövüş, saniyede 20 adım, saf),
+  kiyametveri.js (10 kahraman, 10 boss, 7 arena, DUYURU), src/ekran/Arena.js (ekran), Meydan.js (çizim), src/ses/arena.js, arenasoz.js. Şartname belgeler/KIYAMET-MEYDANI*.md. `surum: 24`, `canliAra: 100`.
+  Benim yorumlarım kiyametsim.js başında: "Arka" yönü yok; bossun canı şartnamedekinin 3,2, parçaları 2 katı (şartnamedeki canla maç yarım dakikada bitiyor, kahraman hep kazanıyordu); kahramana ve bossa küçük denge payları (GELEN, BCAN). Botlarla: eşit güçte kahraman yaklaşık yüzde 60 kazanır, maç 1,5 dakika.
+  Yapılmayanlar: ayrı zorluk ayarı (botun gücü 9.0 kuralı), anlatım ayrıntısı ayarı, iki parmak kısayolları (yerine durum kutusunun rotorunda okumalar), seçimde ses önizlemesi. Şartnamenin andığı başka oyunlara ait ses havuzları KULLANILMADI, bütün sesler bizim.
+  Parry telefonun saatine göre ölçülür (PROTOKOL). Sesler ölçümle seçildi. Dokunma alanı TELEFONDA DENENMEDİ. testler/kiyamet.test.js. Sıradaki oyundan önce ozgu sesleri de PAKETLI olmalı.
+
 ## Ses kuralı
 - Murat (27 Aralık): "bu kuralı mevcut tüm oyunlara uygulayıp yeniden efektler üretmelisin ve bundan sonra da". Bütün oyunlarda ses tarifi kartın, taşın, hamlenin oyunda yaptığı işe göre yazılır (belgeler/SES-TEMALARI.md "Ses tarifi yazma kuralı"). Yeni oyunda sorulmadan uygulanır.
 
@@ -219,7 +225,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - Murat (26 Aralık): "Dakika yemeyen güncellemeleri bana tekrardan sormadan yayınlayabilirsin… düzelttikten sonra tekrar sormana gerek yok". İstediği düzeltme bitip sınanınca main'e sormadan gönderilir (bu depo herkese açık, dakika gitmez).
   Kapsam yalnız uygulama güncellemesi: sunucu yenilemesi (gizli Deneme deposu, yaklaşık 2 dakika) ve APK derlemesi için yine sorulur.
 - Murat (27 Aralık): "Dakika harcayan güncellemeleri biriktirip toptan göndeririz". Sunucu işi bitince hemen yenileme teklif etme; burada biriktir, o isteyince ya da birkaç iş olunca tek seferde sor.
-  SUNUCUDA BEKLEYEN: yok. 28 Aralık 13.03'te 23.0'a kadar hepsi yüklendi (101, izleyici ol, bitirenin sırası, Hırsız Polis).
+  SUNUCUDA BEKLEYEN: 24.0 (Kıyamet Meydanı; ayrıca Hırsız Polis'te uydurma istekle enerjinin bozulması düzeltildi). 23.0'a kadar hepsi 28 Aralık 13.03'te yüklendi.
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,
   EXPO_GO_BAGLANTISI satırı. Anahtar yoksa atlar; o zaman Expo iş akışı yayin.yml (mcp workflow_run).
 - runtimeVersion = sürüm 1.0.0. Aethelis APK'sı main kanalı 0.1.0'da; ona güncelleme gitmez.

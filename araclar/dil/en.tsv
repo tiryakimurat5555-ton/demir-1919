@@ -7536,3 +7536,503 @@ Orta hız	Half speed
 Tam gaz	Full throttle
 Gerçek zamanlı	Real time
 Bitişe {0} kilometre	{0} kilometres to the finish
+Bossun parçaları	Boss parts
+Yer ve arena	Position and arena
+Ortaya	Middle
+Alçak süpürme	Low sweep
+Yüksek savurma	High swing
+Fırlatma	Throw
+Öfke	Rage
+Öfke, {0}	Rage, {0}
+Zıpla	Jump
+Eğil	Duck
+Vur	Strike
+Alan	Area
+Alan vuruşu	Area strike
+Mesafe	Distance
+Yaklaş ya da geri çekil	Move in or fall back
+Ulti	Ultimate
+Kıyamet Meydanı	Doomsday Arena
+Dövüş alanı	Fighting area
+Zıpla ya da eğil	Jump or duck
+Boss	Boss
+Kahraman	Hero
+Dövüş başladı	The fight has begun
+Kahraman parry yaptı, boss sersemledi	The hero parried, the boss is stunned
+Kahraman {0} hasar aldı	The hero took {0} damage
+Kahraman blok yaptı, {0} hasar	The hero blocked, {0} damage
+Bossa kritik, {0} hasar	Critical on the boss, {0} damage
+{0}, bossa {1} hasar	{0}, {1} damage to the boss
+Boss öfkesi: {0}	Boss rage: {0}
+Bossun zırhı kırıldı	The boss’s armour is broken
+Bossun uzvu kırıldı	The boss’s limb is broken
+Bossun çekirdeği kırıldı	The boss’s core is broken
+Boss ikinci fazda	The boss is in phase two
+Boss son fazda	The boss is in the last phase
+Kahramanın canı azaldı	The hero is low on health
+{0}. dalga: {1}	Wave {0}: {1}
+Parry {0}, kırılan parça {1}.	Parries {0}, parts broken {1}.
+Süre doldu. {0} canı daha çok kalarak kazandı. {1}	Time is up. {0} won with more health left. {1}
+Süre doldu, canın daha çok kaldı. {0}	Time is up, you have more health left. {0}
+Süre doldu, rakibinin canı daha çok kaldı. {0}	Time is up, your opponent has more health left. {0}
+{0} bossu {1} içinde yendi. {2}	{0} beat the boss in {1}. {2}
+Bossu {0} içinde yendin. {1}	You beat the boss in {0}. {1}
+Kahraman seni {0} içinde yendi. {1}	The hero beat you in {0}. {1}
+{0} kahramanı {1} içinde yendi. {2}	{0} beat the hero in {1}. {2}
+Kahramanı {0} içinde yendin. {1}	You beat the hero in {0}. {1}
+Boss seni {0} içinde yendi, canı {1} kalmıştı. {2}	The boss beat you in {0} with {1} health left. {2}
+ayakta kaldı	still standing
+Gerçek zamanlı arena dövüşü. Biriniz kahraman, öbürü dev boss olur. Saldırının yönü ve yüksekliği sesten duyulur.	A real-time arena fight. One of you is the hero, the other the giant boss. You can hear the direction and height of every attack.
+Sıra yoktur, iki taraf aynı anda dövüşür. Canı biten kaybeder. Süre dolarsa canının daha büyük bölümü kalan kazanır.	There are no turns, both sides fight at once. Whoever runs out of health loses. If time runs out, the side with the larger share of its health left wins.
+Kahraman üç yerden birinde durur: sol, orta, sağ. Boss saldırmadan önce hazırlanır; hazırlık sesi hangi yandan geliyorsa saldırı oraya iner. Ses yükseldikçe darbe yaklaşır.	The hero stands in one of three places: left, middle, right. The boss winds up before attacking; the attack lands on the side the wind-up sound comes from. The higher the sound, the closer the blow.
+Kaçış saldırıya göredir. Soldan, ortadan ya da sağdan denirse o bölgeden çık. Zıpla denirse zıpla. Eğil denirse eğil. Yakından yapılan süpürmeler geri çekilene değmez.	How you dodge depends on the attack. If you hear from the left, middle or right, leave that spot. If you hear jump, jump. If you hear duck, duck. Close sweeps miss you if you have fallen back.
+Parry: darbeden hemen önce ince bir çınlama duyulur. O anda kalkanı kaldırırsan hasar almazsın, boss 2,5 saniye sersemler ve sonraki vuruşun 2,2 kat olur. Kalkanı erkenden kaldırıp tutmak hasarı yarıya indirir ama güç harcar.	Parry: a thin chime sounds just before the blow. Raise the shield at that moment and you take no damage, the boss is stunned for 2.5 seconds and your next strike does 2.2 times the damage. Raising the shield early and holding it halves the damage but uses stamina.
+Ekran okuyucuyla kahraman için dövüş alanı ikiye bölünür: sol yarıya dokunmak kalkan ve parrydir, basılı tutmak kalkanı açık tutar. Sağ yarıya dokunmak vurur, basılı tutmak vurmayı sürdürür. Sola ve sağa çekmek yan adım, yukarı çekmek zıplama, aşağı çekmek eğilmedir. Havadayken yeniden yukarı çekersen asılı kalırsın.	With a screen reader, the hero’s fighting area is split in two: tapping the left half is shield and parry, holding keeps the shield up. Tapping the right half strikes, holding keeps striking. Drag left or right to sidestep, up to jump, down to duck. Drag up again in the air to hang there.
+Ekran okuyucuyla boss için: sola ya da sağa çekmek o yana savurma, dokunmak ortaya savurma, yukarı çekmek yüksek savurma, aşağı çekmek alçak süpürmedir. İki kez dokunmak hazırlanan saldırıdan vazgeçer. Aynı işler alttaki düğmelerde de vardır.	With a screen reader, for the boss: drag left or right to swing at that side, tap to swing at the middle, drag up for a high swing, down for a low sweep. A double tap cancels the attack being wound up. The buttons below do the same things.
+Güç: yan adım 12, geri çekilme ve eğilme 10, zıplama 18, alan vuruşu 30 güç ister. Güç kendiliğinden dolar, kalkan açıkken dolmaz.	Stamina: a sidestep costs 12, falling back and ducking 10, a jump 18, an area strike 30. Stamina refills by itself, but not while the shield is up.
+Bossun üç parçası vardır. Zırhı kırılırsa yüzde 25 fazla hasar alır. Uzvu kırılırsa alçak ve yüksek savuramaz. Çekirdeği kırılırsa öfkesi geç hazırlanır. Parçalara en çok boss sersemken ve alan vuruşuyla işlersin.	The boss has three parts. With its armour broken it takes 25 percent more damage. With its limb broken it cannot sweep low or swing high. With its core broken its rage is ready more slowly. You damage parts most while the boss is stunned and with area strikes.
+Bossun canı yüzde 60 ve yüzde 25 altına inince faz değişir: hazırlıkları kısalır, savurması bazen çift gelir, arenada olaylar başlar.	The phase changes when the boss drops below 60 and 25 percent health: its wind-ups get shorter, its swing sometimes comes twice, and arena events begin.
+Boss kilitlendikten sonra 5 saniye yeniden kilitlenemez. Uzakta 3 saniyeden fazla kalan kahramana boss yaklaşır.	After being locked, the boss cannot be locked again for 5 seconds. If the hero stays far away for more than 3 seconds, the boss closes in.
+Boss, {0}: {1} enerji, {2}.	Boss, {0}: {1} energy, {2}.
+Boss, {0}: {1}.	Boss, {0}: {1}.
+Dalga türünde kahraman üç bossu art arda yenmelidir. Bossların canı yarımdır, kahraman aralarda can toplar. Süre biterse boss kazanır.	In wave mode the hero must beat three bosses in a row. The bosses have half health and the hero recovers some health in between. If time runs out, the boss wins.
+Bağlantısı kopan ya da uygulamadan çıkan oyuncunun yerine dönene kadar bot dövüşür.	If a player loses connection or leaves the app, a bot fights for them until they return.
+Kahraman: {0}	Hero: {0}
+{0} can, {1} vuruş, adımı {2}. {3}. {4}. {5}.	{0} health, {1} strike, {2} step. {3}. {4}. {5}.
+{0}: {1}, {2} saniyede bir	{0}: {1}, every {2} seconds
+Ulti, {0}: {1}	Ultimate, {0}: {1}
+Boss: {0}	Boss: {0}
+{0} can, parçaları {1}. {2}. {3}.	{0} health, parts {1}. {2}. {3}.
+{0}: {1}, {2} enerji	{0}: {1}, {2} energy
+Öfke, {0}: {1}	Rage, {0}: {1}
+Arena: {0}	Arena: {0}
+Dövüş tarzları	Fighting styles
+Eşyalar	Items
+Rünler	Runes
+Dalga, üç boss	Wave, three bosses
+Kim kahraman	Who is the hero
+Arena	Arena
+Süre	Time
+Parry süresi	Parry window
+Boss hazırlığı	Boss wind-up
+Kısa	Short
+Olağan	Normal
+Uzun	Long
+{0} kahraman, {1} boss.	{0} is the hero, {1} is the boss.
+Sen kahramansın.	You are the hero.
+Sen bosssun.	You are the boss.
+bossunu seçti: {0}	chose a boss: {0}
+Bossunu seçtin: {0}	You chose your boss: {0}
+Öfken: {0}.	Your rage: {0}.
+kahramanını seçti: {0}	chose a hero: {0}
+Kahramanını seçtin: {0}	You chose your hero: {0}
+Hazır kurulum seçildi.	Ready-made setup chosen.
+{0} seçildi.	{0} chosen.
+{0}, faz {1}	{0}, phase {1}
+Dövüş	Fight
+Kahramanın canı	Hero’s health
+Bossun canı	Boss’s health
+Hazır kurulum	Ready-made setup
+{0} can, {1}, {2}	{0} health, {1}, {2}
+{0} can, {1} vuruş. {2}	{0} health, {1} strike. {2}
+Bossunu seç	Choose your boss
+Öfkeni seç	Choose your rage
+Kahramanını seç	Choose your hero
+Birinci yeteneğini seç	Choose your first ability
+Ultini seç	Choose your ultimate
+Dövüş tarzını seç	Choose your fighting style
+İkinci eşyanı seç	Choose your second item
+İlk eşyanı seç	Choose your first item
+Rününü seç	Choose your rune
+{0} seçiliyor	{0} is being chosen
+{0} alan hasarı	{0} area damage
+zırha {0} fazla	{0} extra to armour
+parçaya {0} fazla	{0} extra to a part
+hazırlığı {0} saniye uzatır	delays the wind-up by {0} seconds
+{0} saniye kilitler	locks for {0} seconds
+hazırlığı bozar	breaks the wind-up
+{0} saniye kör eder	blinds for {0} seconds
+{0} saniye bossun hasarını yüzde {1} düşürür	lowers the boss’s damage by {1} percent for {0} seconds
+{0} saniyede {1} hasar	{1} damage over {0} seconds
+{0} can verir	gives {0} health
+{0} güç verir	gives {0} stamina
+geri sıçratır	leaps you back
+{0} saniye hazırlıkları yüzde {1} yavaşlatır	slows wind-ups by {1} percent for {0} seconds
+boss enerjisini {0} saniye durdurur	stops the boss’s energy for {0} seconds
+minyonları ve zemini temizler	clears minions and the floor
+zemin tehlikesini söndürür	puts out floor hazards
+{0} saniye boyunca saniyede {1} can	{1} health per second for {0} seconds
+{0} saniye hasar almazsın	you take no damage for {0} seconds
+her darbeye {0} karşılık	{0} back for every blow
+{0} saniye her vuruşu yineleyen klon	a clone that repeats every strike for {0} seconds
+{0} saniye hasarın yüzde {1} kadarını emer	absorbs {1} percent of damage for {0} seconds
+{0} saniye boyunca 2 saniyede bir {1} hasar	{1} damage every 2 seconds for {0} seconds
+yalnız yakındayken	only up close
+{0} saniye boyunca saniyede {1} alan hasarı	{1} area damage per second for {0} seconds
+{0} saniye beklemeler iki kat hızlı dolar	cooldowns run twice as fast for {0} seconds
+{0} saniye uzaktan gelen saldırıyı geri yollar	sends ranged attacks back for {0} seconds
+{0} saniye bedava havada kalırsın, vuruşların hızlanır	you hover for free for {0} seconds and strike faster
+{0} saniye vuruşların zehirli	your strikes are poisoned for {0} seconds
+{0} saniye yüzde {1} az hasar alırsın	you take {1} percent less damage for {0} seconds
+son 2,5 saniyede aldığın hasarı siler	undoes the damage you took in the last 2.5 seconds
+{0} saniye adımlar bedava	steps are free for {0} seconds
+havaya sıçrayıp vurur	leaps up and strikes
+bossun arkasına geçer	slips behind the boss
+{0} darbe	{0} blows
+her yere	everywhere
+iki bölgeye	on two spots
+tek bölgeye	on one spot
+yana kaçılır	dodge sideways
+zıplanır	jump over it
+eğilinir	duck under it
+zıplanır ya da eğilinir	jump or duck
+yana kaçılır, havadakine de vurur	dodge sideways, also hits you in the air
+uzaktakine değmez	does not reach far
+{0} minyon çağırır	summons {0} minions
+yanına çeker	pulls you in
+{0} saniye yetenekleri kilitler	locks abilities for {0} seconds
+yere asit bırakır	leaves acid on the floor
+yere ağ bırakır	leaves a web on the floor
+verdiği hasarın iki katı can alır	heals twice the damage it deals
+{0} saniye adımı pahalılaştırır	makes steps cost more for {0} seconds
+yönü yarıda değişir	changes direction halfway
+{0} saniye yön söylenmez	direction is not announced for {0} seconds
+{0} saniye yarı hasar alır	takes half damage for {0} seconds
+değerse 2,5 saniye adım attırmaz	if it hits, no steps for 2.5 seconds
+{0} saniye geri çekilmeyi önler	prevents falling back for {0} seconds
+{0} saniye adımlar iki kat güç ister	steps cost double for {0} seconds
+hazırlığı kısadır	short wind-up
+Kırağı Nişancısı	Frost Archer
+Havadayken ya da uzaktayken her üçüncü atış parçaya yüzde 50 fazla işler	In the air or at a distance, every third shot does 50 percent more to parts
+Buz oku	Ice arrow
+Çoklu şarapnel	Scatter shot
+Geri sıçrama atışı	Leap-back shot
+Buzul yağmuru	Glacier rain
+Delici tek atış	Piercing shot
+Güneş Muhafızı	Sun Guardian
+Parry süresi 0,12 saniye uzundur, başarılı parry 20 can verir	The parry window is 0.12 seconds longer, a successful parry gives 20 health
+Kalkan çarpması	Shield bash
+Çelik süpürme	Steel sweep
+Güneş parlaması	Sun flare
+Adalet inişi	Descent of justice
+Kutsal hisar	Holy bastion
+Gece Yürüyeni	Night Walker
+çok hızlı	very fast
+Yan adımdan sonraki 2 saniye içinde ilk vuruş iki kat vurur	The first strike within 2 seconds of a sidestep does double damage
+Gölge adımı	Shadow step
+Keskin çapraz	Sharp cross
+Zehirli hançer	Poison dagger
+Karanlık kesik	Dark slash
+Gölge klonu	Shadow clone
+Kök Bilgesi	Root Sage
+Lav, asit ve ağ gibi zemin tehlikelerinden etkilenmez	Unaffected by floor hazards such as lava, acid and webs
+Sarmaşık bağı	Vine bind
+Diken çemberi	Thorn circle
+Yaşam pınarı	Spring of life
+Doğa patlaması	Burst of nature
+Kadim ağaç ruhu	Ancient tree spirit
+Çark Ustası	Gear Master
+Başarılı parry bütün beklemeleri 2 saniye kısaltır	A successful parry shortens every cooldown by 2 seconds
+Otomatik taret	Automatic turret
+Alev tareti	Flame turret
+Şok kapsülü	Shock capsule
+Mega top	Mega cannon
+Hava gemisi	Airship
+Kum Saati Kâhini	Hourglass Oracle
+20 saniyede bir öldürecek darbe yarıya iner	Once every 20 seconds, a killing blow is halved
+Zaman kırılması	Time fracture
+Çarpıtılmış kum	Warped sand
+Geri sarma	Rewind
+Kronos mührü	Seal of time
+Hızlandırılmış zaman	Quickened time
+Ses Keşişi	Monk of Sound
+Parryden kısa süre sonra ikinci parry 35 hasar daha verir	A second parry soon after the first does 35 extra damage
+Yankı avucu	Echo palm
+Şok çanı	Shock bell
+İç sükûnet	Inner calm
+Çan rezonansı	Bell resonance
+Yankı kubbesi	Echo dome
+Kanatlı Mızrakçı	Winged Lancer
+Havadan yapılan vuruş yüzde 30 fazla vurur	Strikes from the air do 30 percent more
+Gök dalışı	Sky dive
+Dönen mızrak	Spinning spear
+Rüzgâr mızrağı	Wind spear
+Fırtına inişi	Storm landing
+Göklerin koruması	Shelter of the skies
+Demir Simyacı	Iron Alchemist
+Alan hasarı 6 saniye boyunca bossun aldığı hasarı yüzde 15 artırır	Area damage makes the boss take 15 percent more damage for 6 seconds
+Asit şişesi	Acid flask
+Donma şişesi	Frost flask
+Sis kapsülü	Mist capsule
+Büyük karışım	Grand mixture
+Simya iksiri	Alchemy potion
+Kaya Yaran	Rock Splitter
+Bütün vuruşlar parçalara yüzde 40 fazla işler	All strikes do 40 percent more to parts
+Çekiç ezmesi	Hammer crush
+Deprem darbesi	Quake blow
+Sarsılmaz duruş	Unshakable stance
+Dağ kıran	Mountain breaker
+Titan kalkanı	Titan shield
+Kül Kanatlı	Ashwing
+Pullu zırh	Scale armour
+Kanatlar	Wings
+Alev kesesi	Flame sac
+Ateş süpürmesi	Fire sweep
+Alev topu	Fireball
+Kıyamet nefesi	Doom breath
+Lav yağmuru	Lava rain
+Bazalt Yıkıcı	Basalt Breaker
+Kaya göğsü	Rock chest
+Dev sağ kol	Giant right arm
+Çekirdek	Core
+Zemin ezmesi	Ground slam
+Kaya fırlatma	Boulder throw
+Arena çöküşü	Arena collapse
+Sarsılmaz zırh	Unshakable armour
+Yankı Hırsızı	Echo Thief
+Maske	Mask
+Karanlık pençe	Dark claw
+Ruh küresi	Soul orb
+Sahte yankı	False echo
+Susturma çığlığı	Silencing scream
+Çift klon saldırısı	Twin clone attack
+Tam ses körlüğü	Total sound blindness
+Ayaz Pençesi	Frostclaw
+Buz zırhı	Ice armour
+Buz baltası	Ice axe
+Kalp kristali	Heart crystal
+Buzul süpürme	Glacier sweep
+Sarkıt yağmuru	Icicle rain
+Mutlak sıfır	Absolute zero
+Buzul kapanı	Glacier trap
+Solgun Efendi	Pale Lord
+Kemik kalkan	Bone shield
+Asa	Staff
+Filakteri	Phylactery
+İskelet çağırma	Summon skeleton
+Yaşam emme	Life drain
+Ruh patlaması	Soul burst
+İskelet ordusu	Skeleton army
+Bulut Yırtan	Cloud Render
+Fırtına zırhı	Storm armour
+Yıldırım mızrağı	Lightning spear
+Gök çekirdeği	Sky core
+Yıldırım sütunu	Lightning pillar
+Şok çekimi	Shock pull
+Süper kasırga	Super cyclone
+Çifte yıldırım	Double lightning
+Asit Akrebi	Acid Scorpion
+Kitin kabuk	Chitin shell
+Kuyruk iğnesi	Tail stinger
+Zehir kesesi	Venom sac
+Kuyruk saplaması	Tail stab
+Asit havuzu	Acid pool
+Zehir yağmuru	Venom rain
+Yeraltı pususu	Underground ambush
+Mekanik Kıyıcı	Mechanical Shredder
+Çelik gövde	Steel body
+Testere kol	Saw arm
+Mıknatıs çekirdek	Magnet core
+Testere süpürmesi	Saw sweep
+Mıknatıs	Magnet
+Dönen kasırga	Spinning cyclone
+Aşırı mıknatıs	Overcharged magnet
+Kanlı Yarasa Lordu	Blood Bat Lord
+Kanat zarı	Wing membrane
+Pençe	Claw
+Ses kesesi	Sound sac
+Ultrasonik çığlık	Ultrasonic scream
+Süzülme dalışı	Gliding dive
+Karanlık sürü	Dark swarm
+Kan çekimi	Blood pull
+Ağ Örümceği	Web Spider
+Karın zırhı	Belly armour
+Ön kıskaç	Front pincer
+Ağ bezi	Web gland
+Ağ fırlatma	Web shot
+Ağ tuzağı	Web trap
+Kafes ağı	Web cage
+Zehirli yavru sürüsü	Venomous brood
+Savurma	Swing
+Parry ustası	Parry master
+Parry süresi 0,08 saniye uzar	The parry window is 0.08 seconds longer
+Hava akrobatı	Aerial acrobat
+Havada 0,6 saniye fazla kalırsın	You stay in the air 0.6 seconds longer
+Alan yıkıcı	Area breaker
+Alan vuruşu 4 saniyede bir	Area strike every 4 seconds
+Dayanıklı zırh	Sturdy armour
+Şifa iksiri	Healing potion
+Bileme taşı	Whetstone
+8 saniye parçalara yüzde 35 fazla hasar	35 percent more damage to parts for 8 seconds
+Sesli pusula	Sound compass
+10 saniye uyarılar 0,5 saniye erken gelir	Warnings come 0.5 seconds earlier for 10 seconds
+Patlayıcı mühür	Explosive seal
+50 alan hasarı, zemini temizler	50 area damage, clears the floor
+Hız çizmesi	Speed boots
+5 saniye adımlar bedava	Steps are free for 5 seconds
+Enerji şişesi	Energy bottle
+50 güç ve 20 ulti	50 stamina and 20 ultimate
+Kanama rünü	Rune of bleeding
+Temel vuruş 3 saniyede 12 hasar daha bırakır	Basic strikes leave 12 more damage over 3 seconds
+Yakıcı kıvılcım	Burning spark
+Alan vuruşları 15 hasar daha verir, 3 saniyede bir	Area strikes do 15 extra damage, once every 3 seconds
+Buz tutuşu	Ice grip
+Temel vuruş sonraki hazırlığı 0,3 saniye uzatır, 4 saniyede bir	Basic strikes delay the next wind-up by 0.3 seconds, once every 4 seconds
+Can çalma rünü	Rune of life steal
+İsabet 4 can verir, 1,5 saniyede bir	A hit gives 4 health, once every 1.5 seconds
+Parry şarjı	Parry charge
+Parry 12 ulti daha verir	A parry gives 12 more ultimate
+Normal arena	Plain arena
+Düz taş meydan, çevre tehlikesi yok	A flat stone ground with no hazards
+Çatlak Sütunlar	Cracked Pillars
+Her bölgede bir sütun vardır, uzaktan gelen saldırıyı iki kez emer, yıkılınca bossa 20 hasar verir	Each spot has a pillar that absorbs two ranged attacks and does 20 damage to the boss when it falls
+Kızgın Ocak	Searing Forge
+Güç yavaş dolar, havada fazla kalınır, ikinci fazdan sonra bir bölgeyi lav kaplar	Stamina refills slowly, you stay in the air longer, and from phase two lava covers one spot
+Camlaşmış Sırt	Glass Ridge
+Yer kaygandır, alan vuruşu tavandaki üç sarkıttan birini bossun üstüne düşürür	The ground is slippery, an area strike drops one of three icicles on the boss
+Yıldırım Düzlüğü	Lightning Plain
+Ulti ve enerji hızlı dolar, sol ya da sağ paratonere yıldırım düşer, o yandaysan boss da çarpılır	Ultimate and energy fill quickly, lightning strikes the left or right rod, and if you are on that side it hits the boss
+Fısıldayan Sıkılık	Whispering Thicket
+Kenarlarda şifa mantarı ve güç çiçeği açar	Healing mushrooms and power flowers grow at the sides
+Yüzen Platformlar	Floating Platforms
+Solda ve sağda zıplayınca platforma çıkarsın, alçak saldırı değmez, uzun durursan çöker	Jumping on the left or right puts you on a platform, low attacks miss you there, stay too long and it collapses
+Tavan çöküyor	The ceiling is falling
+Ses yankısı, parry kolaylaştı	Echo, parrying is easier
+Karanlık sis, bossun yönü duyulmuyor	Dark fog, the boss’s direction cannot be heard
+Yer dalgası, iki kez zıpla	Ground wave, jump twice
+Enerji taşkını, ulti ve enerji iki kat	Energy surge, ultimate and energy doubled
+Yer sarsılıyor	The ground is shaking
+Kutsal ışık	Holy light
+Yakın zemin kırılıyor, geri çekil	The ground nearby is breaking, fall back
+Yavru örümcek	Spiderling
+Her yerden	From everywhere
+soldan	left
+ortadan	middle
+sağdan	right
+Soldan	From the left
+Ortadan	From the middle
+Sağdan	From the right
+Lav	Lava
+Asit	Acid
+Ağ	Web
+Yön duyulmuyor	Direction unknown
+Dövüş!	Fight!
+{0}, Sahte yankı	{0}, false echo
+Vazgeçti	Cancelled
+Vazgeçtin	You cancelled
+Parry! Boss sersemledi	Parry! The boss is stunned
+Saldırın geri püskürdü, sersemledin	Your attack was parried, you are stunned
+Parry!	Parry!
+Saldırın geri püskürdü	Your attack was parried
+Blok, {0} hasar	Block, {0} damage
+Blok yaptı, {0} hasar	Blocked, {0} damage
+İsabet, {0} hasar	Hit, {0} damage
+Iska	Miss
+Sütun emdi	The pillar took it
+Sütuna çarptı	It hit a pillar
+Sütun yıkıldı	The pillar fell
+Darbe geri döndü, {0} hasar	The blow bounced back, {0} damage
+Darben geri döndü, {0} hasar	Your blow bounced back, {0} damage
+Hasar almadın	No damage taken
+Hasar almadı	The hero took no damage
+{0} hasar aldın	You took {0} damage
+Kritik, {0} hasar	Critical, {0} damage
+Kritik darbe aldın, {0} hasar	You took a critical hit, {0} damage
+Alan vuruşu, {0} hasar	Area strike, {0} damage
+Alan vuruşu yedin, {0} hasar	You took an area strike, {0} damage
+{0}, {1} hasar	{0}, {1} damage
+{0}: {1} hasar aldın	{0}: you took {1} damage
+Öfke! {0}	Rage! {0}
+Bossun zırhı kırıldı, yüzde 25 fazla hasar alıyor	The boss’s armour is broken, it takes 25 percent more damage
+Zırhın kırıldı, yüzde 25 fazla hasar alıyorsun	Your armour is broken, you take 25 percent more damage
+Bossun uzvu kırıldı, alçak ve yüksek savuramaz	The boss’s limb is broken, no more low or high swings
+Uzvun kırıldı, alçak ve yüksek savuramazsın	Your limb is broken, no more low or high swings
+Bossun çekirdeği kırıldı, öfkesi geç dolar	The boss’s core is broken, its rage comes slower
+Çekirdeğin kırıldı, öfken geç dolar	Your core is broken, your rage comes slower
+Boss ikinci fazda, hızlandı	The boss is in phase two and faster
+İkinci faz, hızlandın	Phase two, you are faster
+Boss öfkelendi, son faz	The boss is enraged, last phase
+Son faz, öfkelendin	Last phase, you are enraged
+Boss kilitlendi	The boss is locked
+Kilitlendin	You are locked
+Boss toparlandı	The boss has recovered
+Toparlandın	You have recovered
+Boss kilide dirençli	The boss resists locking
+Ulti hazır	Ultimate ready
+Kahramanın ultisi hazır	The hero’s ultimate is ready
+Öfke hazır	Rage ready
+Gücün yetmiyor	Not enough stamina
+Enerji yetmiyor	Not enough energy
+Ulti yüzde {0}	Ultimate {0} percent
+Öfke yüzde {0}	Rage {0} percent
+Yeteneklerin kilitli	Your abilities are locked
+Kahraman yetenek kullanamıyor	The hero cannot use abilities
+Adım atamazsın	You cannot move
+Kilitlisin	You are locked
+Uzvun kırık	Your limb is broken
+Uzaktasın	You are far away
+Kahraman geri çekildi	The hero fell back
+Yakındasın	You are close
+Kahraman yaklaştı	The hero moved in
+Boss yanına geldi	The boss closed in
+Kahramana yaklaştın	You closed in on the hero
+Boss seni yanına çekti	The boss pulled you in
+Kahramanı yanına çektin	You pulled the hero in
+Kahraman {0}	Hero {0}
+solda	on the left
+ortada	in the middle
+sağda	on the right
+{0} minyon geldi	{0} minions arrived
+Minyon vurdu, {0} hasar	Minion hit, {0} damage
+Minyonlar öldü	The minions are dead
+Minyonların öldü	Your minions are dead
+Kahraman {0} can aldı	The hero gained {0} health
+Boss {0} can aldı	The boss gained {0} health
+{0} can aldın	You gained {0} health
+Yeteneklerin kilitlendi	Your abilities have been locked
+Kahramanın yetenekleri kilitlendi	The hero’s abilities are locked
+Ağa takıldın, adımın pahalı	Caught in a web, steps cost more
+Kahraman ağa takıldı	The hero is caught in the web
+Kafese girdin, adım atamazsın	You are caged and cannot move
+Kahraman kafeste	The hero is caged
+Yer buz, adımın pahalı	Icy ground, steps cost more
+Yer buz tuttu	The ground has frozen
+{0} {1} yanda	{0} on the {1}
+Gayzer seni havaya fırlattı	A geyser threw you into the air
+Gayzer kahramanı fırlattı	A geyser threw the hero up
+Sarkıt bossa düştü, 45 hasar	An icicle fell on the boss, 45 damage
+Üstüne sarkıt düştü, 45 hasar	An icicle fell on you, 45 damage
+{0} paratonerde cızırtı	Crackling at the {0} rod
+Yıldırım bossa düştü, 55 hasar	Lightning hit the boss, 55 damage
+Yıldırım çarptı, 55 hasar	Lightning hit you, 55 damage
+Şifa mantarı {0} yanda	Healing mushroom on the {0}
+Güç çiçeği {0} yanda	Power flower on the {0}
+30 ulti aldın	You gained 30 ultimate
+Kahraman güç çiçeğini aldı	The hero took the power flower
+Platformdasın	You are on the platform
+Kahraman platforma çıktı	The hero is on a platform
+Yerdesin	You are on the ground
+Kahraman yere indi	The hero is on the ground
+Platform titriyor	The platform is shaking
+Platform çöktü	The platform collapsed
+{0}. dalga, yeni bossun: {1}	Wave {0}, your new boss: {1}
+Bossun canı yarıda	The boss is at half health
+Canın yarıda	You are at half health
+Son 1 dakika	Last minute
+Son 10 saniye	Last 10 seconds
+Solda	On the left
+Ortada	In the middle
+Sağda	On the right
+Canın {0}, enerji {1}, faz {2}	Your health {0}, energy {1}, phase {2}
+Canın {0}, güç {1}, ulti {2}	Your health {0}, stamina {1}, ultimate {2}
+Kahramanın canı {0}, ulti {1}	Hero’s health {0}, ultimate {1}
+Bossun canı {0}, faz {1}	Boss’s health {0}, phase {1}
+Kahraman {0}, uzakta	Hero {0}, far away
+Kahraman {0}, yakında	Hero {0}, close
+{0}, boss uzakta	{0}, boss far away
+{0}, boss yakında	{0}, boss close
+{0} minyon var	{0} minions
+{0} saniye kaldı	{0} seconds left
+normal	normal
+kahraman	hero
+boss	boss

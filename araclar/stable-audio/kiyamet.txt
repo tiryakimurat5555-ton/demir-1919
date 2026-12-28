@@ -1,0 +1,197 @@
+# Kıyamet Meydanı sesleri: ad|saniye (kesim)|tarif. qh kahraman (sıra, v vuruş, a imza 1A, b imza 1B, c imza 2, d ulti A, e ulti B), qb boss (h hazırlık, v vuruş, a özel 1, b özel 2, c öfke A, d öfke B, y yaralanma)
+# qg genel, qgo olay, qgk ekipman, qgr rün, qgz arena. Üretirken eklenen: , cinematic medieval fantasy sound effect, realistic organic foley, starts immediately, close microphone, detailed, high quality, no music, no speech
+qh0v|0.8|Arrow shot from a bow, whoosh
+qh0a|1.4|Ice shattering
+qh0b|1.4|Volley of several arrows hitting wood
+qh0c|1.3|Quick backwards leap with cloth rustle and an arrow shot
+qh0d|2.6|Hail of ice shards raining down and cracking
+qh0e|1.8|Massive heavy arrow piercing through metal armor
+qh1v|0.9|Heavy sword slash striking metal armor
+qh1a|1.3|Big metal shield bashing into armor
+qh1b|1.5|Wide sweeping steel greatsword whoosh and metal hit
+qh1c|1.5|Bright burst of blinding fire flash, whoosh
+qh1d|2.6|Knight leaping and slamming a warhammer into stone ground
+qh1e|2.2|Heavy castle gate and shields locking together
+qh2v|0.7|Two quick dagger slashes
+qh2a|1.2|Swift cloak whoosh then a knife stab
+qh2b|1.2|Sword clash, metal ring
+qh2c|1.2|Thrown knife hitting flesh with a wet sound
+qh2d|2.2|Three rapid sword slashes and dark whoosh
+qh2e|1.8|Ghostly breathy whisper wind splitting in two
+qh3v|0.8|Wooden staff hitting a body
+qh3a|1.5|Vines and roots creaking and wrapping tightly
+qh3b|1.5|Sharp thorn branches bursting out of the soil
+qh3c|1.7|Fresh spring water bubbling and flowing
+qh3d|2.6|Giant roots breaking through the ground, earth cracking
+qh3e|2.4|Huge old tree groaning and creaking
+qh4v|0.8|Steam powered mechanical punch, metal piston hit
+qh4a|1.5|Small machine turret unfolding with clicking gears
+qh4b|1.6|Flamethrower burst roaring
+qh4c|1.4|Electric capsule exploding with sparks
+qh4d|2.4|Huge cannon firing, deep explosion
+qh4e|2.6|Big explosion of a falling bomb
+qh5v|0.8|Burst of sand hitting a surface
+qh5a|1.7|Old clock mechanism slowing down and stopping
+qh5b|1.5|Swirling sand storm gust
+qh5c|1.5|Tape rewinding quickly backwards whoosh
+qh5d|2.6|Big clock tower gears grinding to a halt with a deep boom
+qh5e|2.0|Clock ticking fast
+qh6v|0.7|Bare palm strike on a body
+qh6a|1.4|Palm strike with a deep resonant thump
+qh6b|1.8|Bronze temple bell struck hard
+qh6c|1.6|Calm deep breath out with soft wind
+qh6d|2.8|Enormous temple gong struck with long resonance
+qh6e|2.2|Singing bowl humming resonance
+qh7v|0.8|Spear stabbing, metal hit
+qh7a|1.4|Diving through the air whoosh and spear impact
+qh7b|1.4|Spear spinning quickly in circles, whooshes
+qh7c|1.3|Thrown spear flying with a wind whistle and hit
+qh7d|2.6|Thunderous dive from the sky smashing the ground
+qh7e|1.8|Large bird wings flapping powerfully
+qh8v|0.8|Glass bottle breaking
+qh8a|1.6|Glass bottle shattering and acid sizzling
+qh8b|1.5|Glass bottle shattering and freezing ice crackle
+qh8c|1.5|Smoke pot bursting with a long hiss
+qh8d|2.6|Big chemical explosion with bubbling and glass
+qh8e|1.8|Drinking a potion, liquid gulping and bubbling
+qh9v|0.9|Heavy sledgehammer hitting stone
+qh9a|1.5|Giant hammer crushing metal plate
+qh9b|2.0|Ground shaking earthquake rumble after a hammer slam
+qh9c|1.3|Heavy boots planting firmly on stone, armor clank
+qh9d|2.6|Mountain rock splitting apart with a gigantic crack
+qh9e|2.0|Rocks tumbling and piling up
+qb0h|1.6|Dragon growling and inhaling
+qb0v|1.2|Dragon claw swipe and wing gust
+qb0a|1.7|Dragon breathing a sweeping stream of fire
+qb0b|1.4|Fireball flying and exploding
+qb0c|2.8|Dragon roaring and a huge wall of fire
+qb0d|2.6|Burning meteors falling and exploding
+qb0y|1.6|Dragon screaming in pain
+qb1h|1.6|Giant stone creature moving, rocks grinding
+qb1v|1.2|Massive stone fist slamming the ground
+qb1a|1.7|Giant stomping and stone floor cracking
+qb1b|1.5|Huge rock crashing on the ground
+qb1c|2.8|Cave ceiling collapsing, many rocks falling
+qb1d|2.0|Heavy stone plates closing around a body
+qb1y|1.6|Deep rocky groan, stones crumbling
+qb2h|1.6|Demon whispering growl, dark breath
+qb2v|1.1|Sharp claws ripping through air
+qb2a|1.5|Echoing demonic laugh bouncing around
+qb2b|1.6|Piercing demon scream
+qb2c|2.4|Several ghostly creatures rushing past from all sides
+qb2d|2.2|Muffled underwater ringing after an explosion
+qb2y|1.5|Demon shrieking in pain
+qb3h|1.6|Frost giant breathing heavily, ice cracking
+qb3v|1.2|Axe chopping hard into ice
+qb3a|1.7|Ice sheet sliding fast and cracking
+qb3b|1.8|Icicles breaking off and shattering on the floor
+qb3c|2.6|Freezing blizzard blast, everything freezing over
+qb3d|2.2|Walls of ice rising from the ground
+qb3y|1.6|Monster groan in pain
+qb4h|1.6|Undead sorcerer raspy breath, bones rattling
+qb4v|1.1|Bone staff striking hard
+qb4a|1.6|Skeleton bones rising and clattering together
+qb4b|1.7|Life being sucked out, dark whooshing inhale
+qb4c|2.6|Many tormented ghosts exploding outwards
+qb4d|2.4|Bones rattling
+qb4y|1.5|Dry undead scream, bones cracking
+qb5h|1.6|Titan grunting with crackling electricity
+qb5v|1.2|Electrified spear strike
+qb5a|1.7|Lightning strike, loud electric crack
+qb5b|1.5|Strong electric pull, buzzing magnetic whoosh
+qb5c|2.8|Violent tornado roaring
+qb5d|2.4|Loud thunder crack
+qb5y|1.6|Giant man roaring in pain with electric sparks
+qb6h|1.5|Giant scorpion chittering, claws clicking
+qb6v|1.0|Scorpion pincer snapping shut
+qb6a|1.1|Sharp knife stabbing into leather
+qb6b|1.6|Acid sprayed on stone and sizzling
+qb6c|2.6|Acid rain falling and sizzling
+qb6d|2.0|Something bursting up from under the sand
+qb6y|1.5|Giant insect screeching in pain
+qb7h|1.5|Heavy machine starting up, gears and steam
+qb7v|1.2|Metal robot arm slam
+qb7a|1.7|Circular saw cutting metal
+qb7b|1.7|Electric transformer hum and metal clank
+qb7c|2.6|Chainsaw revving loudly
+qb7d|2.4|Pile of scrap metal crashing together
+qb7y|1.6|Machine malfunctioning, metal grinding and sparks
+qb8h|1.5|Vampire hissing with leathery wings
+qb8v|1.0|Leathery wing slap and claw scratch
+qb8a|1.6|Giant bat ultrasonic screech
+qb8b|1.4|Large winged creature diving down fast
+qb8c|2.6|Huge swarm of bats flying past
+qb8d|2.2|Three quick dives and biting
+qb8y|1.5|Bat creature shrieking in pain
+qb9h|1.5|Giant spider legs scuttling and hissing
+qb9v|1.0|Crunchy insect bite
+qb9a|1.3|Sticky web shot and splatting
+qb9b|1.5|Sticky web stretching across a wall
+qb9c|2.4|Thick ropes tightening and wrapping all around
+qb9d|2.4|Hundreds of small spiders crawling
+qb9y|1.5|Giant spider screeching in pain
+qgadim|0.6|Quick sidestep in leather boots on stone, cloth whoosh
+qgzipla|0.8|Person jumping up with a cloth whoosh
+qginis|0.7|Boots landing on stone
+qgegil|0.6|Person ducking quickly, armor and cloth rustle
+qggeri|0.9|Footsteps running on stone
+qgyaklas|0.9|Fast footsteps in boots
+qgkalkan|0.7|Sword striking a metal shield, single clang
+qgblok|1.0|Dull blow stopped by a wooden shield
+qgparry|1.6|Loud sword clash, bright ringing metal clang
+qgisabet|1.0|Man hit hard by a heavy blow, body impact and grunt
+qgkacti|0.8|Heavy weapon swinging past very close, whoosh, missing
+qgalan|1.5|Wide shockwave blast spreading out on the ground
+qgkritik|1.2|Devastating sword blow with crunching armor
+qgzirh|2.2|Large metal armor shattering into pieces
+qguzuv|2.2|Giant bone breaking with a loud crack
+qgcekirdek|2.4|Big crystal exploding into shards
+qgfaz|2.8|Huge monster furious roar
+qgazcan|1.3|Heart beating hard and heavy breathing
+qgyok|0.5|Empty gun click
+qgsersem|1.5|Giant heavy body falling on the ground
+qgminyon|1.2|Small creature snarling as it appears
+qgminvur|0.8|Small dog bite and snarl
+qgminol|1.0|Small creature squealing and dying
+qgiyiles|1.4|Magic healing chime sparkle
+qgultihazir|1.4|Energy gathering into a glowing burst, deep whoosh
+qgdalga|2.2|Large arena iron gate opening and a monster growl
+qggeribas|0.6|Single deep war drum hit
+qgbasla|2.4|Big gong hit
+qgsec|0.9|Weapon taken from a wooden rack
+qgkazan|3.2|Huge arena crowd cheering and applauding
+qgkaybet|2.8|Warrior collapsing on the floor in armor, crowd gasping
+qgvazgec|0.8|Short fake lunge, cloth whoosh and stop
+qgotavan|1.9|Big rock falling from the ceiling and crashing
+qgoyanki|2.0|Loud echo reverberating in a huge stone hall
+qgosis|1.8|Thick fog rolling in, low ghostly wind
+qgosok|1.9|Two ground shockwaves one after another
+qgotaskin|1.7|Electric energy power up
+qgosarsinti|2.0|Earthquake rumbling, stones rattling
+qgoisik|1.8|Warm bright light beam descending, soft shimmer
+qgozemin|1.8|Stone floor cracking and breaking apart
+qgksifa|1.3|Drinking gulp from a bottle
+qgkbileme|1.3|Sharpening a blade on a whetstone
+qgkpusula|0.9|Brass compass case opening with a click
+qgkmuhur|1.7|Small explosion with debris
+qgkcizme|1.0|Light very quick running steps
+qgkenerji|1.3|Bottle opened, fizzy sparkling drink
+qgrkanama|1.0|Blade cutting flesh, blood dripping
+qgrkivilcim|1.0|Fire crackling flare up
+qgrbuz|1.0|Frost forming quickly with crackles
+qgrcalma|1.0|Short sucking breath and a heartbeat
+qgrsarj|1.0|Static electric charge snapping
+qgzsutun|1.2|Blow hitting a stone pillar, chips flying
+qgzyikil|2.0|Stone pillar collapsing
+qgzlav|1.6|Lava surging and bubbling up
+qgzgayzer|1.6|Geyser blasting steam upwards
+qgzsarkit|1.6|Large icicle falling and shattering
+qgzcizirti|1.4|Electric crackling and sparking on a metal rod
+qgzyildirim|1.8|Thunderclap, lightning striking metal
+qgzmantar|1.0|Small glass wind chime tinkling
+qgzsarmasik|1.2|Rope creaking under tension
+qgzplatform|0.9|Boots landing on stone
+qgztitreme|1.5|Wooden and stone creaking under heavy weight
+qgzcokme|1.8|Stone platform collapsing
+qgzasit|1.3|Acid pool bubbling and sizzling
+qgzag|1.1|Sticky spider web stretching

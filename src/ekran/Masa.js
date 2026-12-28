@@ -15,6 +15,7 @@ import { yerinde } from '../arayuz/yerinde';
 import { sesAnahtari, sesBul, sessizSes, ekSes, kahramanli } from '../ses/tema';
 import { okuyucuAcik, olaySoyle, soyle } from '../ses/anlatici';
 import Canli from './Canli';
+import Arena from './Arena';
 import { ayarMetni, Kurallar, Secenekler } from './OyunSayfasi';
 import { MenuDugmesi, UygulamaMenusu } from './Menu';
 import { cevrimici } from '../sunucu';
@@ -84,7 +85,7 @@ export default function Masa({ masa, istek, git, geri, ana, say, hataSoyle, bild
   if (!masa) return <Sayfa ad="Masa" geri={ana}><Yazi>Şu anda bir masada değilsin.</Yazi><Tas tur="ana" stil={{ marginTop: ARA.l }} e="Oyunlara dön" bas={ana} /></Sayfa>;
   const p = { masa, istek, git, geri, ana, say, hataSoyle, bildir };
   if (masa.izleyici) return <Izleme {...p} />;
-  if (surus) return <Canli {...p} Dugmeler={Dugmeler} MasaSecenekleri={MasaSecenekleri} />;
+  if (surus) { const Ekran = masa.g.surus === 'arena' ? Arena : Canli; return <Ekran {...p} Dugmeler={Dugmeler} MasaSecenekleri={MasaSecenekleri} />; }
   return masa.durum === 'bekliyor' ? <Bekleme {...p} /> : <Oynanis {...p} />;
 }
 

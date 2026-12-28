@@ -121,7 +121,7 @@ export function girdi(c, w, g) {
     return false;
   }
   if (g.k === 'kes') {
-    const x = MUDAHALE[g.i]; if (!x || o.yok > 0) return false;
+    const x = Object.hasOwn(MUDAHALE, g.i) && MUDAHALE[g.i]; if (!x || o.yok > 0) return false;
     if (g.i !== 'emp' && c.P.telsiz > 0) return ret('kilitli'); if (o.bek[g.i] > 0) return ret('hazirdegil', { v: Math.ceil(o.bek[g.i]) });
     const ucret = bedel(c, g.i); if (o.enerji < ucret) return ret('enerjiyok', { v: ucret });
     const H = c.H, ileri = (m) => Math.max(H.m + m, H.m + ms(H.hiz + 40) * (c.uyari + 0.3));

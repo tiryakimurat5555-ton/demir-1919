@@ -91,6 +91,7 @@ Bir bilgi ekranda bir kez okunur:
 ## Canlı oyun ekranı (Canli.js)
 - Üstte tek durum kutusu: son duyuru, uzaklık, hız ve can. Dokununca hepsi okunur, rotorunda üç kısa okuma vardır. Ortada yolun kendisi, altta yeri ve adı hiç değişmeyen düğmeler.
 - Yolun çizildiği alan iPhone'da doğrudan dokunma alanıdır: tek parmakla çekmek şerit ve hız değiştirir, iki dokunuş asıl işi yapar. Android'de ayarlanabilir öğedir. Aynı işler düğmelerde de vardır.
+- Dövüş alanı (Arena.js) aynı kurala uyar; kahramanda alan ikiye bölünür: sol yarı kalkan, sağ yarı vuruş, basılı tutmak sürdürür. Uyarının dört yüksekliği dört ayrı ses biçimidir, yalnız renkle ya da yalnız sözle ayrım yapılmaz.
 - Hazır olmayan düğme soluktur ama basılır; basınca nedeni söylenir. Bekleme süresi yalnız yazıda durur, etikete girmez.
 - Söz en çok birkaç sözcüktür ve önce ne olduğunu, sonra ne yapılacağını söyler ("Barikat, sol açık"). Önemli söz öncekini keser; önemsizi araya girmez. Uyarının sesi engelin bulunduğu yandan gelir.
 

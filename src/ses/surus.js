@@ -7,7 +7,7 @@ import { birak } from './havuz';
 import { ayarOku } from '../arayuz/ayarlar';
 
 const BOY = 6; // saniye
-function dongu(ad, tek) {
+export function dongu(ad, tek) {
   const l = []; let bitti = false, hiz = 1, ses = 0, zaman = null;
   const ekle = () => { if (bitti) return; try { const p = yeniOynatici(ad); p.loop = true; try { p.shouldCorrectPitch = false; } catch (e) {} p.volume = ses; try { p.setPlaybackRate(hiz); } catch (e) {} p.play(); l.push(p); } catch (e) {} };
   if (paketli(ad)) ac(ad).then(() => { if (bitti || !adres(ad)) return; ekle(); if (!tek) zaman = setTimeout(ekle, (BOY / 2 / hiz) * 1000); }, () => {});

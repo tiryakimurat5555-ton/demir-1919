@@ -3,11 +3,11 @@
 # Ortak ve sık sesler tek dosyadır: paket açılamazsa onlar çalar. Yeni oyunun kart sesleri de PAKETLI'ye eklenmeli.
 import os, glob, re, hashlib
 B = os.path.dirname(os.path.abspath(__file__)); KOK = os.path.dirname(os.path.dirname(B)); C = os.path.join(KOK, 'assets', 'ses'); H = os.path.join(KOK, 'assets', 'paket')
-PAKETLI = re.compile(r'(kd\d|kg\d|v[ksorhp]\d|vc|d[agkzem]\d|u[kdongxl]\d|y[bugqosk]\d|hp)'); BOY = 20
+PAKETLI = re.compile(r'(kd\d|kg\d|v[ksorhp]\d|vc|d[agkzem]\d|u[kdongxl]\d|y[bugqosk]\d|hp|q[a-z])'); BOY = 20
 def listele():
     A = {os.path.basename(f)[:-4]: os.path.basename(f) for f in sorted(glob.glob(C + '/*.*'))}; G = {}
     for a in A:
-        if PAKETLI.match(a): G.setdefault(a[:2], []).append(a)
+        if PAKETLI.match(a): G.setdefault('qg' if a[:2] in ('qa', 'qm', 'qu') else a[:2], []).append(a)
     os.makedirs(H, exist_ok=True)
     for f in glob.glob(H + '/*'): os.remove(f)
     P, K = {}, []

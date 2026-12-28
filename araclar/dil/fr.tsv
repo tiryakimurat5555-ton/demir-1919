@@ -7534,3 +7534,503 @@ Orta hız	Vitesse moyenne
 Tam gaz	Plein gaz
 Gerçek zamanlı	Temps réel
 Bitişe {0} kilometre	{0} kilomètres avant l’arrivée
+Bossun parçaları	Parties du boss
+Yer ve arena	Position et arène
+Ortaya	Centre
+Alçak süpürme	Balayage bas
+Yüksek savurma	Coup haut
+Fırlatma	Lancer
+Öfke	Fureur
+Öfke, {0}	Fureur, {0}
+Zıpla	Saute
+Eğil	Baisse-toi
+Vur	Frappe
+Alan	Zone
+Alan vuruşu	Frappe de zone
+Mesafe	Distance
+Yaklaş ya da geri çekil	Avancer ou reculer
+Ulti	Ultime
+Kıyamet Meydanı	Arène de l’Apocalypse
+Dövüş alanı	Zone de combat
+Zıpla ya da eğil	Saute ou baisse-toi
+Boss	Boss
+Kahraman	Héros
+Dövüş başladı	Le combat a commencé
+Kahraman parry yaptı, boss sersemledi	Le héros a paré, le boss est étourdi
+Kahraman {0} hasar aldı	Le héros subit {0} dégâts
+Kahraman blok yaptı, {0} hasar	Le héros a bloqué, {0} dégâts
+Bossa kritik, {0} hasar	Critique sur le boss, {0} dégâts
+{0}, bossa {1} hasar	{0}, {1} dégâts au boss
+Boss öfkesi: {0}	Fureur du boss : {0}
+Bossun zırhı kırıldı	L’armure du boss est brisée
+Bossun uzvu kırıldı	Le membre du boss est brisé
+Bossun çekirdeği kırıldı	Le noyau du boss est brisé
+Boss ikinci fazda	Le boss est en phase deux
+Boss son fazda	Le boss est en dernière phase
+Kahramanın canı azaldı	Le héros a peu de vie
+{0}. dalga: {1}	Vague {0} : {1}
+Parry {0}, kırılan parça {1}.	Parades {0}, parties brisées {1}.
+Süre doldu. {0} canı daha çok kalarak kazandı. {1}	Temps écoulé. {0} gagne avec plus de vie. {1}
+Süre doldu, canın daha çok kaldı. {0}	Temps écoulé, il te reste plus de vie. {0}
+Süre doldu, rakibinin canı daha çok kaldı. {0}	Temps écoulé, il reste plus de vie à ton adversaire. {0}
+{0} bossu {1} içinde yendi. {2}	{0} a vaincu le boss en {1}. {2}
+Bossu {0} içinde yendin. {1}	Tu as vaincu le boss en {0}. {1}
+Kahraman seni {0} içinde yendi. {1}	Le héros t’a vaincu en {0}. {1}
+{0} kahramanı {1} içinde yendi. {2}	{0} a vaincu le héros en {1}. {2}
+Kahramanı {0} içinde yendin. {1}	Tu as vaincu le héros en {0}. {1}
+Boss seni {0} içinde yendi, canı {1} kalmıştı. {2}	Le boss t’a vaincu en {0}, il lui restait {1} de vie. {2}
+ayakta kaldı	encore debout
+Gerçek zamanlı arena dövüşü. Biriniz kahraman, öbürü dev boss olur. Saldırının yönü ve yüksekliği sesten duyulur.	Combat d’arène en temps réel. L’un est le héros, l’autre le boss géant. La direction et la hauteur de chaque attaque s’entendent.
+Sıra yoktur, iki taraf aynı anda dövüşür. Canı biten kaybeder. Süre dolarsa canının daha büyük bölümü kalan kazanır.	Il n’y a pas de tours, les deux camps se battent en même temps. Celui qui n’a plus de vie perd. Si le temps est écoulé, celui qui garde la plus grande part de sa vie gagne.
+Kahraman üç yerden birinde durur: sol, orta, sağ. Boss saldırmadan önce hazırlanır; hazırlık sesi hangi yandan geliyorsa saldırı oraya iner. Ses yükseldikçe darbe yaklaşır.	Le héros se tient à l’un des trois endroits : gauche, centre, droite. Le boss se prépare avant d’attaquer ; le coup tombe du côté d’où vient le son. Plus le son monte, plus le coup est proche.
+Kaçış saldırıya göredir. Soldan, ortadan ya da sağdan denirse o bölgeden çık. Zıpla denirse zıpla. Eğil denirse eğil. Yakından yapılan süpürmeler geri çekilene değmez.	L’esquive dépend de l’attaque. Si tu entends à gauche, au centre ou à droite, quitte cet endroit. Si tu entends saute, saute. Si tu entends baisse-toi, baisse-toi. Les balayages proches ne touchent pas celui qui a reculé.
+Parry: darbeden hemen önce ince bir çınlama duyulur. O anda kalkanı kaldırırsan hasar almazsın, boss 2,5 saniye sersemler ve sonraki vuruşun 2,2 kat olur. Kalkanı erkenden kaldırıp tutmak hasarı yarıya indirir ama güç harcar.	Parade : un tintement fin s’entend juste avant le coup. Lève le bouclier à ce moment et tu ne prends aucun dégât, le boss est étourdi 2,5 secondes et ton prochain coup fait 2,2 fois les dégâts. Lever le bouclier tôt et le garder réduit les dégâts de moitié mais use de l’endurance.
+Ekran okuyucuyla kahraman için dövüş alanı ikiye bölünür: sol yarıya dokunmak kalkan ve parrydir, basılı tutmak kalkanı açık tutar. Sağ yarıya dokunmak vurur, basılı tutmak vurmayı sürdürür. Sola ve sağa çekmek yan adım, yukarı çekmek zıplama, aşağı çekmek eğilmedir. Havadayken yeniden yukarı çekersen asılı kalırsın.	Avec le lecteur d’écran, la zone de combat du héros est coupée en deux : toucher la moitié gauche, c’est le bouclier et la parade, maintenir garde le bouclier levé. Toucher la moitié droite frappe, maintenir continue de frapper. Glisse à gauche ou à droite pour un pas de côté, vers le haut pour sauter, vers le bas pour te baisser. En l’air, glisse encore vers le haut pour rester suspendu.
+Ekran okuyucuyla boss için: sola ya da sağa çekmek o yana savurma, dokunmak ortaya savurma, yukarı çekmek yüksek savurma, aşağı çekmek alçak süpürmedir. İki kez dokunmak hazırlanan saldırıdan vazgeçer. Aynı işler alttaki düğmelerde de vardır.	Avec le lecteur d’écran, pour le boss : glisse à gauche ou à droite pour frapper ce côté, touche pour frapper au centre, vers le haut pour le coup haut, vers le bas pour le balayage bas. Toucher deux fois annule l’attaque en préparation. Les boutons du bas font la même chose.
+Güç: yan adım 12, geri çekilme ve eğilme 10, zıplama 18, alan vuruşu 30 güç ister. Güç kendiliğinden dolar, kalkan açıkken dolmaz.	Endurance : le pas de côté coûte 12, reculer et se baisser 10, sauter 18, la frappe de zone 30. L’endurance remonte toute seule, mais pas quand le bouclier est levé.
+Bossun üç parçası vardır. Zırhı kırılırsa yüzde 25 fazla hasar alır. Uzvu kırılırsa alçak ve yüksek savuramaz. Çekirdeği kırılırsa öfkesi geç hazırlanır. Parçalara en çok boss sersemken ve alan vuruşuyla işlersin.	Le boss a trois parties. Si son armure est brisée, il subit 25 pour cent de dégâts en plus. Si son membre est brisé, il ne peut plus balayer bas ni frapper haut. Si son noyau est brisé, sa fureur revient plus lentement. Tu abîmes le plus les parties quand le boss est étourdi et avec les frappes de zone.
+Bossun canı yüzde 60 ve yüzde 25 altına inince faz değişir: hazırlıkları kısalır, savurması bazen çift gelir, arenada olaylar başlar.	La phase change quand le boss passe sous 60 et 25 pour cent de vie : il se prépare plus vite, son coup est parfois double et des événements commencent dans l’arène.
+Boss kilitlendikten sonra 5 saniye yeniden kilitlenemez. Uzakta 3 saniyeden fazla kalan kahramana boss yaklaşır.	Après avoir été bloqué, le boss ne peut plus l’être pendant 5 secondes. Si le héros reste loin plus de 3 secondes, le boss s’approche.
+Boss, {0}: {1} enerji, {2}.	Boss, {0} : {1} d’énergie, {2}.
+Boss, {0}: {1}.	Boss, {0} : {1}.
+Dalga türünde kahraman üç bossu art arda yenmelidir. Bossların canı yarımdır, kahraman aralarda can toplar. Süre biterse boss kazanır.	En mode vague, le héros doit vaincre trois boss à la suite. Les boss ont la moitié de leur vie et le héros en récupère entre deux. Si le temps est écoulé, le boss gagne.
+Bağlantısı kopan ya da uygulamadan çıkan oyuncunun yerine dönene kadar bot dövüşür.	Si un joueur perd la connexion ou quitte l’application, un bot se bat à sa place jusqu’à son retour.
+Kahraman: {0}	Héros : {0}
+{0} can, {1} vuruş, adımı {2}. {3}. {4}. {5}.	{0} de vie, {1} de frappe, pas {2}. {3}. {4}. {5}.
+{0}: {1}, {2} saniyede bir	{0} : {1}, toutes les {2} secondes
+Ulti, {0}: {1}	Ultime, {0} : {1}
+Boss: {0}	Boss : {0}
+{0} can, parçaları {1}. {2}. {3}.	{0} de vie, parties {1}. {2}. {3}.
+{0}: {1}, {2} enerji	{0} : {1}, {2} d’énergie
+Öfke, {0}: {1}	Fureur, {0} : {1}
+Arena: {0}	Arène : {0}
+Dövüş tarzları	Styles de combat
+Eşyalar	Objets
+Rünler	Runes
+Dalga, üç boss	Vague, trois boss
+Kim kahraman	Qui est le héros
+Arena	Arène
+Süre	Durée
+Parry süresi	Fenêtre de parade
+Boss hazırlığı	Préparation du boss
+Kısa	Courte
+Olağan	Normale
+Uzun	Longue
+{0} kahraman, {1} boss.	{0} est le héros, {1} le boss.
+Sen kahramansın.	Tu es le héros.
+Sen bosssun.	Tu es le boss.
+bossunu seçti: {0}	a choisi son boss : {0}
+Bossunu seçtin: {0}	Tu as choisi ton boss : {0}
+Öfken: {0}.	Ta fureur : {0}.
+kahramanını seçti: {0}	a choisi son héros : {0}
+Kahramanını seçtin: {0}	Tu as choisi ton héros : {0}
+Hazır kurulum seçildi.	Équipement prêt choisi.
+{0} seçildi.	{0} : choisi.
+{0}, faz {1}	{0}, phase {1}
+Dövüş	Combat
+Kahramanın canı	Vie du héros
+Bossun canı	Vie du boss
+Hazır kurulum	Équipement prêt
+{0} can, {1}, {2}	{0} de vie, {1}, {2}
+{0} can, {1} vuruş. {2}	{0} de vie, {1} de frappe. {2}
+Bossunu seç	Choisis ton boss
+Öfkeni seç	Choisis ta fureur
+Kahramanını seç	Choisis ton héros
+Birinci yeteneğini seç	Choisis ta première capacité
+Ultini seç	Choisis ton ultime
+Dövüş tarzını seç	Choisis ton style de combat
+İkinci eşyanı seç	Choisis ton deuxième objet
+İlk eşyanı seç	Choisis ton premier objet
+Rününü seç	Choisis ta rune
+{0} seçiliyor	{0} : choix en cours
+{0} alan hasarı	{0} dégâts de zone
+zırha {0} fazla	{0} de plus à l’armure
+parçaya {0} fazla	{0} de plus à une partie
+hazırlığı {0} saniye uzatır	allonge la préparation de {0} seconde
+{0} saniye kilitler	bloque {0} secondes
+hazırlığı bozar	casse la préparation
+{0} saniye kör eder	aveugle {0} secondes
+{0} saniye bossun hasarını yüzde {1} düşürür	réduit les dégâts du boss de {1} pour cent pendant {0} secondes
+{0} saniyede {1} hasar	{1} dégâts en {0} secondes
+{0} can verir	donne {0} de vie
+{0} güç verir	donne {0} d’endurance
+geri sıçratır	te fait bondir en arrière
+{0} saniye hazırlıkları yüzde {1} yavaşlatır	ralentit les préparations de {1} pour cent pendant {0} secondes
+boss enerjisini {0} saniye durdurur	arrête l’énergie du boss {0} secondes
+minyonları ve zemini temizler	nettoie les sbires et le sol
+zemin tehlikesini söndürür	éteint les dangers du sol
+{0} saniye boyunca saniyede {1} can	{1} de vie par seconde pendant {0} secondes
+{0} saniye hasar almazsın	tu ne prends aucun dégât pendant {0} secondes
+her darbeye {0} karşılık	{0} rendus à chaque coup
+{0} saniye her vuruşu yineleyen klon	un clone qui répète chaque coup pendant {0} secondes
+{0} saniye hasarın yüzde {1} kadarını emer	absorbe {1} pour cent des dégâts pendant {0} secondes
+{0} saniye boyunca 2 saniyede bir {1} hasar	{1} dégâts toutes les 2 secondes pendant {0} secondes
+yalnız yakındayken	seulement de près
+{0} saniye boyunca saniyede {1} alan hasarı	{1} dégâts de zone par seconde pendant {0} secondes
+{0} saniye beklemeler iki kat hızlı dolar	les attentes passent deux fois plus vite pendant {0} secondes
+{0} saniye uzaktan gelen saldırıyı geri yollar	renvoie les attaques à distance pendant {0} secondes
+{0} saniye bedava havada kalırsın, vuruşların hızlanır	tu planes gratuitement {0} secondes et frappes plus vite
+{0} saniye vuruşların zehirli	tes coups empoisonnent pendant {0} secondes
+{0} saniye yüzde {1} az hasar alırsın	tu subis {1} pour cent de dégâts en moins pendant {0} secondes
+son 2,5 saniyede aldığın hasarı siler	efface les dégâts des 2,5 dernières secondes
+{0} saniye adımlar bedava	pas gratuits pendant {0} secondes
+havaya sıçrayıp vurur	bondit et frappe
+bossun arkasına geçer	passe derrière le boss
+{0} darbe	{0} coups
+her yere	partout
+iki bölgeye	sur deux endroits
+tek bölgeye	sur un endroit
+yana kaçılır	esquive de côté
+zıplanır	il faut sauter
+eğilinir	il faut se baisser
+zıplanır ya da eğilinir	sauter ou se baisser
+yana kaçılır, havadakine de vurur	esquive de côté, touche aussi en l’air
+uzaktakine değmez	ne porte pas loin
+{0} minyon çağırır	invoque {0} sbires
+yanına çeker	t’attire
+{0} saniye yetenekleri kilitler	bloque les capacités {0} secondes
+yere asit bırakır	laisse de l’acide au sol
+yere ağ bırakır	laisse une toile au sol
+verdiği hasarın iki katı can alır	se soigne du double des dégâts
+{0} saniye adımı pahalılaştırır	rend les pas plus coûteux {0} secondes
+yönü yarıda değişir	change de direction à mi-chemin
+{0} saniye yön söylenmez	la direction n’est pas annoncée pendant {0} secondes
+{0} saniye yarı hasar alır	subit moitié moins de dégâts {0} secondes
+değerse 2,5 saniye adım attırmaz	si elle touche, aucun pas pendant 2,5 secondes
+{0} saniye geri çekilmeyi önler	empêche de reculer {0} secondes
+{0} saniye adımlar iki kat güç ister	les pas coûtent double pendant {0} secondes
+hazırlığı kısadır	préparation courte
+Kırağı Nişancısı	Archer du Givre
+Havadayken ya da uzaktayken her üçüncü atış parçaya yüzde 50 fazla işler	En l’air ou de loin, un tir sur trois abîme 50 pour cent de plus les parties
+Buz oku	Flèche de glace
+Çoklu şarapnel	Tir à éclats
+Geri sıçrama atışı	Tir en recul
+Buzul yağmuru	Pluie de glace
+Delici tek atış	Tir perçant
+Güneş Muhafızı	Gardien du Soleil
+Parry süresi 0,12 saniye uzundur, başarılı parry 20 can verir	La fenêtre de parade dure 0,12 seconde de plus, une parade réussie donne 20 de vie
+Kalkan çarpması	Coup de bouclier
+Çelik süpürme	Balayage d’acier
+Güneş parlaması	Éclat solaire
+Adalet inişi	Descente de justice
+Kutsal hisar	Bastion sacré
+Gece Yürüyeni	Marcheur de Nuit
+çok hızlı	très rapide
+Yan adımdan sonraki 2 saniye içinde ilk vuruş iki kat vurur	Le premier coup dans les 2 secondes après un pas de côté fait le double
+Gölge adımı	Pas de l’ombre
+Keskin çapraz	Croix tranchante
+Zehirli hançer	Dague empoisonnée
+Karanlık kesik	Entaille sombre
+Gölge klonu	Clone d’ombre
+Kök Bilgesi	Sage des Racines
+Lav, asit ve ağ gibi zemin tehlikelerinden etkilenmez	Insensible aux dangers du sol comme la lave, l’acide et les toiles
+Sarmaşık bağı	Lien de lierre
+Diken çemberi	Cercle d’épines
+Yaşam pınarı	Source de vie
+Doğa patlaması	Explosion naturelle
+Kadim ağaç ruhu	Esprit de l’arbre ancien
+Çark Ustası	Maître des Rouages
+Başarılı parry bütün beklemeleri 2 saniye kısaltır	Une parade réussie raccourcit toutes les attentes de 2 secondes
+Otomatik taret	Tourelle automatique
+Alev tareti	Tourelle de feu
+Şok kapsülü	Capsule de choc
+Mega top	Méga canon
+Hava gemisi	Dirigeable
+Kum Saati Kâhini	Oracle du Sablier
+20 saniyede bir öldürecek darbe yarıya iner	Toutes les 20 secondes, un coup mortel est réduit de moitié
+Zaman kırılması	Fracture du temps
+Çarpıtılmış kum	Sable déformé
+Geri sarma	Rembobinage
+Kronos mührü	Sceau du temps
+Hızlandırılmış zaman	Temps accéléré
+Ses Keşişi	Moine du Son
+Parryden kısa süre sonra ikinci parry 35 hasar daha verir	Une deuxième parade peu après fait 35 dégâts de plus
+Yankı avucu	Paume d’écho
+Şok çanı	Cloche de choc
+İç sükûnet	Calme intérieur
+Çan rezonansı	Résonance de cloche
+Yankı kubbesi	Dôme d’écho
+Kanatlı Mızrakçı	Lancier Ailé
+Havadan yapılan vuruş yüzde 30 fazla vurur	Les coups depuis les airs font 30 pour cent de plus
+Gök dalışı	Plongeon céleste
+Dönen mızrak	Lance tournoyante
+Rüzgâr mızrağı	Lance du vent
+Fırtına inişi	Atterrissage de tempête
+Göklerin koruması	Protection des cieux
+Demir Simyacı	Alchimiste de Fer
+Alan hasarı 6 saniye boyunca bossun aldığı hasarı yüzde 15 artırır	Les dégâts de zone font subir 15 pour cent de plus au boss pendant 6 secondes
+Asit şişesi	Fiole d’acide
+Donma şişesi	Fiole de gel
+Sis kapsülü	Capsule de brume
+Büyük karışım	Grand mélange
+Simya iksiri	Potion d’alchimie
+Kaya Yaran	Fendeur de Roc
+Bütün vuruşlar parçalara yüzde 40 fazla işler	Tous les coups abîment 40 pour cent de plus les parties
+Çekiç ezmesi	Écrasement de marteau
+Deprem darbesi	Coup sismique
+Sarsılmaz duruş	Posture inébranlable
+Dağ kıran	Brise-montagne
+Titan kalkanı	Bouclier de titan
+Kül Kanatlı	Aile de Cendre
+Pullu zırh	Armure d’écailles
+Kanatlar	Ailes
+Alev kesesi	Poche de flammes
+Ateş süpürmesi	Balayage de feu
+Alev topu	Boule de feu
+Kıyamet nefesi	Souffle de l’apocalypse
+Lav yağmuru	Pluie de lave
+Bazalt Yıkıcı	Broyeur de Basalte
+Kaya göğsü	Torse de roche
+Dev sağ kol	Bras droit géant
+Çekirdek	Noyau
+Zemin ezmesi	Frappe au sol
+Kaya fırlatma	Jet de rocher
+Arena çöküşü	Effondrement de l’arène
+Sarsılmaz zırh	Armure inébranlable
+Yankı Hırsızı	Voleur d’Échos
+Maske	Masque
+Karanlık pençe	Griffe sombre
+Ruh küresi	Orbe d’âmes
+Sahte yankı	Faux écho
+Susturma çığlığı	Cri de silence
+Çift klon saldırısı	Attaque des clones
+Tam ses körlüğü	Cécité sonore totale
+Ayaz Pençesi	Griffe de Givre
+Buz zırhı	Armure de glace
+Buz baltası	Hache de glace
+Kalp kristali	Cristal de cœur
+Buzul süpürme	Balayage glacial
+Sarkıt yağmuru	Pluie de stalactites
+Mutlak sıfır	Zéro absolu
+Buzul kapanı	Piège de glace
+Solgun Efendi	Seigneur Pâle
+Kemik kalkan	Bouclier d’os
+Asa	Bâton
+Filakteri	Phylactère
+İskelet çağırma	Appel du squelette
+Yaşam emme	Drain de vie
+Ruh patlaması	Explosion d’âmes
+İskelet ordusu	Armée de squelettes
+Bulut Yırtan	Déchire-nuages
+Fırtına zırhı	Armure de tempête
+Yıldırım mızrağı	Lance de foudre
+Gök çekirdeği	Noyau céleste
+Yıldırım sütunu	Pilier de foudre
+Şok çekimi	Attraction électrique
+Süper kasırga	Super cyclone
+Çifte yıldırım	Double foudre
+Asit Akrebi	Scorpion Acide
+Kitin kabuk	Carapace de chitine
+Kuyruk iğnesi	Dard
+Zehir kesesi	Poche à venin
+Kuyruk saplaması	Coup de dard
+Asit havuzu	Flaque d’acide
+Zehir yağmuru	Pluie de venin
+Yeraltı pususu	Embuscade souterraine
+Mekanik Kıyıcı	Broyeur Mécanique
+Çelik gövde	Corps d’acier
+Testere kol	Bras-scie
+Mıknatıs çekirdek	Noyau aimanté
+Testere süpürmesi	Balayage de scie
+Mıknatıs	Aimant
+Dönen kasırga	Cyclone tournoyant
+Aşırı mıknatıs	Aimant extrême
+Kanlı Yarasa Lordu	Seigneur Chauve-Souris Sanglant
+Kanat zarı	Membrane d’aile
+Pençe	Griffe
+Ses kesesi	Poche sonore
+Ultrasonik çığlık	Cri ultrasonique
+Süzülme dalışı	Plongeon plané
+Karanlık sürü	Nuée sombre
+Kan çekimi	Attrait du sang
+Ağ Örümceği	Araignée Tisseuse
+Karın zırhı	Armure du ventre
+Ön kıskaç	Pince avant
+Ağ bezi	Glande à soie
+Ağ fırlatma	Jet de toile
+Ağ tuzağı	Piège de toile
+Kafes ağı	Cage de toile
+Zehirli yavru sürüsü	Nuée de petits venimeux
+Savurma	Coup
+Parry ustası	Maître de la parade
+Parry süresi 0,08 saniye uzar	La fenêtre de parade dure 0,08 seconde de plus
+Hava akrobatı	Acrobate aérien
+Havada 0,6 saniye fazla kalırsın	Tu restes 0,6 seconde de plus en l’air
+Alan yıkıcı	Destructeur de zone
+Alan vuruşu 4 saniyede bir	Frappe de zone toutes les 4 secondes
+Dayanıklı zırh	Armure solide
+Şifa iksiri	Potion de soin
+Bileme taşı	Pierre à aiguiser
+8 saniye parçalara yüzde 35 fazla hasar	35 pour cent de dégâts en plus aux parties pendant 8 secondes
+Sesli pusula	Boussole sonore
+10 saniye uyarılar 0,5 saniye erken gelir	Les alertes arrivent 0,5 seconde plus tôt pendant 10 secondes
+Patlayıcı mühür	Sceau explosif
+50 alan hasarı, zemini temizler	50 dégâts de zone, nettoie le sol
+Hız çizmesi	Bottes de vitesse
+5 saniye adımlar bedava	Pas gratuits pendant 5 secondes
+Enerji şişesi	Bouteille d’énergie
+50 güç ve 20 ulti	50 d’endurance et 20 d’ultime
+Kanama rünü	Rune de saignement
+Temel vuruş 3 saniyede 12 hasar daha bırakır	Le coup de base laisse 12 dégâts de plus en 3 secondes
+Yakıcı kıvılcım	Étincelle brûlante
+Alan vuruşları 15 hasar daha verir, 3 saniyede bir	Les frappes de zone font 15 dégâts de plus, toutes les 3 secondes
+Buz tutuşu	Étreinte de glace
+Temel vuruş sonraki hazırlığı 0,3 saniye uzatır, 4 saniyede bir	Le coup de base allonge la préparation suivante de 0,3 seconde, toutes les 4 secondes
+Can çalma rünü	Rune de vol de vie
+İsabet 4 can verir, 1,5 saniyede bir	Un coup réussi donne 4 de vie, toutes les 1,5 seconde
+Parry şarjı	Charge de parade
+Parry 12 ulti daha verir	Une parade donne 12 d’ultime en plus
+Normal arena	Arène normale
+Düz taş meydan, çevre tehlikesi yok	Place de pierre plate, sans danger
+Çatlak Sütunlar	Piliers Fissurés
+Her bölgede bir sütun vardır, uzaktan gelen saldırıyı iki kez emer, yıkılınca bossa 20 hasar verir	Chaque endroit a un pilier qui absorbe deux attaques à distance et fait 20 dégâts au boss en tombant
+Kızgın Ocak	Forge Ardente
+Güç yavaş dolar, havada fazla kalınır, ikinci fazdan sonra bir bölgeyi lav kaplar	L’endurance remonte lentement, on reste plus longtemps en l’air et dès la phase deux la lave couvre un endroit
+Camlaşmış Sırt	Crête de Verre
+Yer kaygandır, alan vuruşu tavandaki üç sarkıttan birini bossun üstüne düşürür	Le sol glisse, une frappe de zone fait tomber une des trois stalactites sur le boss
+Yıldırım Düzlüğü	Plaine de Foudre
+Ulti ve enerji hızlı dolar, sol ya da sağ paratonere yıldırım düşer, o yandaysan boss da çarpılır	L’ultime et l’énergie montent vite, la foudre frappe le paratonnerre gauche ou droit, et si tu es de ce côté elle touche le boss
+Fısıldayan Sıkılık	Fourré Murmurant
+Kenarlarda şifa mantarı ve güç çiçeği açar	Des champignons de soin et des fleurs de pouvoir poussent sur les côtés
+Yüzen Platformlar	Plateformes Flottantes
+Solda ve sağda zıplayınca platforma çıkarsın, alçak saldırı değmez, uzun durursan çöker	Sauter à gauche ou à droite te met sur une plateforme, les attaques basses ne te touchent pas, si tu restes trop elle s’effondre
+Tavan çöküyor	Le plafond s’effondre
+Ses yankısı, parry kolaylaştı	Écho, parer est plus facile
+Karanlık sis, bossun yönü duyulmuyor	Brume sombre, on n’entend plus la direction du boss
+Yer dalgası, iki kez zıpla	Onde au sol, saute deux fois
+Enerji taşkını, ulti ve enerji iki kat	Flot d’énergie, ultime et énergie doublés
+Yer sarsılıyor	Le sol tremble
+Kutsal ışık	Lumière sacrée
+Yakın zemin kırılıyor, geri çekil	Le sol proche se brise, recule
+Yavru örümcek	Petite araignée
+Her yerden	De partout
+soldan	gauche
+ortadan	centre
+sağdan	droite
+Soldan	À gauche
+Ortadan	Au centre
+Sağdan	À droite
+Lav	Lave
+Asit	Acide
+Ağ	Toile
+Yön duyulmuyor	Direction inconnue
+Dövüş!	Combat !
+{0}, Sahte yankı	{0}, faux écho
+Vazgeçti	Annulé
+Vazgeçtin	Tu as annulé
+Parry! Boss sersemledi	Parade ! Le boss est étourdi
+Saldırın geri püskürdü, sersemledin	Ton attaque a été parée, tu es étourdi
+Parry!	Parade !
+Saldırın geri püskürdü	Ton attaque a été parée
+Blok, {0} hasar	Blocage, {0} dégâts
+Blok yaptı, {0} hasar	Bloqué, {0} dégâts
+İsabet, {0} hasar	Touché, {0} dégâts
+Iska	Raté
+Sütun emdi	Le pilier l’a absorbé
+Sütuna çarptı	Un pilier a été touché
+Sütun yıkıldı	Le pilier s’est effondré
+Darbe geri döndü, {0} hasar	Le coup a rebondi, {0} dégâts
+Darben geri döndü, {0} hasar	Ton coup a rebondi, {0} dégâts
+Hasar almadın	Aucun dégât
+Hasar almadı	Le héros n’a pris aucun dégât
+{0} hasar aldın	Tu subis {0} dégâts
+Kritik, {0} hasar	Critique, {0} dégâts
+Kritik darbe aldın, {0} hasar	Tu subis un coup critique, {0} dégâts
+Alan vuruşu, {0} hasar	Frappe de zone, {0} dégâts
+Alan vuruşu yedin, {0} hasar	Tu subis une frappe de zone, {0} dégâts
+{0}, {1} hasar	{0}, {1} dégâts
+{0}: {1} hasar aldın	{0} : tu subis {1} dégâts
+Öfke! {0}	Fureur ! {0}
+Bossun zırhı kırıldı, yüzde 25 fazla hasar alıyor	L’armure du boss est brisée, il subit 25 pour cent de dégâts en plus
+Zırhın kırıldı, yüzde 25 fazla hasar alıyorsun	Ton armure est brisée, tu subis 25 pour cent de dégâts en plus
+Bossun uzvu kırıldı, alçak ve yüksek savuramaz	Le membre du boss est brisé, plus de coups bas ni hauts
+Uzvun kırıldı, alçak ve yüksek savuramazsın	Ton membre est brisé, plus de coups bas ni hauts
+Bossun çekirdeği kırıldı, öfkesi geç dolar	Le noyau du boss est brisé, sa fureur vient plus lentement
+Çekirdeğin kırıldı, öfken geç dolar	Ton noyau est brisé, ta fureur vient plus lentement
+Boss ikinci fazda, hızlandı	Le boss est en phase deux, plus rapide
+İkinci faz, hızlandın	Phase deux, tu es plus rapide
+Boss öfkelendi, son faz	Le boss est enragé, dernière phase
+Son faz, öfkelendin	Dernière phase, tu es enragé
+Boss kilitlendi	Le boss est bloqué
+Kilitlendin	Tu es bloqué
+Boss toparlandı	Le boss a récupéré
+Toparlandın	Tu as récupéré
+Boss kilide dirençli	Le boss résiste au blocage
+Ulti hazır	Ultime prêt
+Kahramanın ultisi hazır	L’ultime du héros est prêt
+Öfke hazır	Fureur prête
+Gücün yetmiyor	Pas assez d’endurance
+Enerji yetmiyor	Pas assez d’énergie
+Ulti yüzde {0}	Ultime à {0} pour cent
+Öfke yüzde {0}	Fureur à {0} pour cent
+Yeteneklerin kilitli	Tes capacités sont bloquées
+Kahraman yetenek kullanamıyor	Le héros ne peut pas utiliser ses capacités
+Adım atamazsın	Tu ne peux pas bouger
+Kilitlisin	Tu es bloqué
+Uzvun kırık	Ton membre est brisé
+Uzaktasın	Tu es loin
+Kahraman geri çekildi	Le héros a reculé
+Yakındasın	Tu es près
+Kahraman yaklaştı	Le héros s’est approché
+Boss yanına geldi	Le boss est venu à toi
+Kahramana yaklaştın	Tu t’es approché du héros
+Boss seni yanına çekti	Le boss t’a attiré
+Kahramanı yanına çektin	Tu as attiré le héros
+Kahraman {0}	Héros {0}
+solda	à gauche
+ortada	au centre
+sağda	à droite
+{0} minyon geldi	{0} sbires arrivent
+Minyon vurdu, {0} hasar	Coup de sbire, {0} dégâts
+Minyonlar öldü	Les sbires sont morts
+Minyonların öldü	Tes sbires sont morts
+Kahraman {0} can aldı	Le héros gagne {0} de vie
+Boss {0} can aldı	Le boss gagne {0} de vie
+{0} can aldın	Tu gagnes {0} de vie
+Yeteneklerin kilitlendi	Tes capacités ont été bloquées
+Kahramanın yetenekleri kilitlendi	Les capacités du héros sont bloquées
+Ağa takıldın, adımın pahalı	Pris dans la toile, tes pas coûtent plus
+Kahraman ağa takıldı	Le héros est pris dans la toile
+Kafese girdin, adım atamazsın	Tu es en cage, tu ne peux pas bouger
+Kahraman kafeste	Le héros est en cage
+Yer buz, adımın pahalı	Sol gelé, tes pas coûtent plus
+Yer buz tuttu	Le sol a gelé
+{0} {1} yanda	{0}, {1}
+Gayzer seni havaya fırlattı	Un geyser t’a projeté en l’air
+Gayzer kahramanı fırlattı	Un geyser a projeté le héros
+Sarkıt bossa düştü, 45 hasar	Une stalactite est tombée sur le boss, 45 dégâts
+Üstüne sarkıt düştü, 45 hasar	Une stalactite t’est tombée dessus, 45 dégâts
+{0} paratonerde cızırtı	Crépitement au paratonnerre, {0}
+Yıldırım bossa düştü, 55 hasar	La foudre a touché le boss, 55 dégâts
+Yıldırım çarptı, 55 hasar	La foudre t’a touché, 55 dégâts
+Şifa mantarı {0} yanda	Champignon de soin, {0}
+Güç çiçeği {0} yanda	Fleur de pouvoir, {0}
+30 ulti aldın	Tu gagnes 30 d’ultime
+Kahraman güç çiçeğini aldı	Le héros a pris la fleur de pouvoir
+Platformdasın	Tu es sur la plateforme
+Kahraman platforma çıktı	Le héros est sur une plateforme
+Yerdesin	Tu es au sol
+Kahraman yere indi	Le héros est au sol
+Platform titriyor	La plateforme tremble
+Platform çöktü	La plateforme s’est effondrée
+{0}. dalga, yeni bossun: {1}	Vague {0}, ton nouveau boss : {1}
+Bossun canı yarıda	Le boss est à la moitié de sa vie
+Canın yarıda	Tu es à la moitié de ta vie
+Son 1 dakika	Dernière minute
+Son 10 saniye	10 dernières secondes
+Solda	À gauche
+Ortada	Au centre
+Sağda	À droite
+Canın {0}, enerji {1}, faz {2}	Ta vie {0}, énergie {1}, phase {2}
+Canın {0}, güç {1}, ulti {2}	Ta vie {0}, endurance {1}, ultime {2}
+Kahramanın canı {0}, ulti {1}	Vie du héros {0}, ultime {1}
+Bossun canı {0}, faz {1}	Vie du boss {0}, phase {1}
+Kahraman {0}, uzakta	Héros {0}, loin
+Kahraman {0}, yakında	Héros {0}, près
+{0}, boss uzakta	{0}, boss loin
+{0}, boss yakında	{0}, boss près
+{0} minyon var	{0} sbires
+{0} saniye kaldı	encore {0} secondes
+normal	normal
+kahraman	héros
+boss	boss

@@ -1,0 +1,13 @@
+# ad|_|üretilecek saniye|tarif (kiyametses.py seçer). qm döngüler, qa arena ortamı, qt hazırlık dokusu (yükselen uyarının altındaki doğal ses)
+qmkalp|_|9|Slow deep war drum heartbeat, steady double beat, close recording, no melody
+qmruzgar|_|9|Continuous strong wind rushing past ears while flying, steady, no music
+qasutun|_|30|Huge empty stone hall ambience, long echo, faint dripping and distant crowd, field recording, no music
+qaocak|_|30|Volcanic cave ambience, lava bubbling slowly, deep rumble, field recording, no music
+qasirt|_|30|Frozen mountain ridge ambience, cold howling wind, faint ice creaking, field recording, no music
+qaduzluk|_|30|Thunderstorm ambience on an open plain, heavy rain and distant thunder, field recording, no music
+qasikilik|_|30|Dense forest ambience, leaves rustling, insects and birds, field recording, no music
+qaplatform|_|30|High altitude open wind ambience between cliffs, faint stone creaks, field recording, no music
+qtorta|_|4|Giant monster growl slowly rising in tension before an attack, no music
+qtalcak|_|4|Deep ground rumble rising, something heavy dragging along a stone floor, no music
+qtyuksek|_|4|Large blade being swung around overhead, rising airy whistling, no music
+qthava|_|4|Electric energy charging up and crackling louder and louder, no music

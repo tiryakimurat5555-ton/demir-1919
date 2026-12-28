@@ -11,7 +11,7 @@ import { OYUNLAR } from '../src/oyunlar';
 const var_ = new Set([...readFileSync(new URL('../src/ses/liste.js', import.meta.url), 'utf8').matchAll(/^  (\w+): (?:require|\[)/gm)].map((x) => x[1]));
 test('her sesin dosyası var', () => {
   const yok = new Set(); const bak = (a) => { if (!var_.has(a)) yok.add(a); };
-  Object.values(MEKANLAR).forEach((m) => Object.values(m).forEach(bak));
+  Object.values(MEKANLAR).forEach((m) => Object.values(m).filter((x) => x !== null).forEach(bak));
   Object.values(OYUN_SESLERI).forEach((o) => { Object.values(o[1]).forEach(bak); (o[2] || []).forEach((x) => bak(x[1])); (o[4] || []).forEach((x) => bak(x[1])); });
   OYUNLAR.forEach((o) => { expect(ortamAdi(o.id)).toBeTruthy(); const s = readFileSync(new URL(`../src/oyunlar/${o.id}.js`, import.meta.url), 'utf8'); });
   readdirSync(new URL('../src/oyunlar', import.meta.url)).forEach((f) => { const id = f.slice(0, -3); if (!OYUN_SESLERI[id]) return; for (const x of readFileSync(new URL('../src/oyunlar/' + f, import.meta.url), 'utf8').matchAll(/'(kart|cek|karistir|dagit|topla|tas|tascek|taskaristir|zar|pul|dus|saldiri|ceza|iska|su|isabet|batti|yol|zil|teklif|ihale|tekkart|pisti|elbitti)'/g)) bak(sesBul(x[1], id)); });

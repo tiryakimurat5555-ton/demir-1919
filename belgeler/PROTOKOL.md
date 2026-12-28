@@ -69,4 +69,6 @@ v false: bekleyen masada boş yere oturur. Oyun sürüyorsa ya da bittiyse sıra
 ## Canlı oyun (23.0, Hırsız Polis)
 Oyun modülünde `canli(d)` doğruysa masa sırayla değil zamanla yürür (sunucu.js `canliSur`): 200 milisaniyede bir geçen süre kadar ilerletilir, her oyuncuya yalnız kendisine ait durum gider.
 `canli` bildirimi {id, s: durum, o: [{no, kod, p}]}; sözleri uygulama yazar (hirsizveri.js DUYURU), böylece çevrilir. `canli` isteği {g: {k: 'sol' | 'sag' | 'gaz' (v 0-2) | 'nitro' | 'ozel' | 'ekip' (i) | 'kes' (i)}} hemen işler.
+Oyun `canliAra` verirse adım aralığı odur (Kıyamet Meydanı: 100 ms). Orada `g`: kahraman 'sol', 'sag', 'zipla', 'egil', 'geri', 'yaklas', 'kalkan' (v 0-1; no: saldırının numarası, d: dokunma anında darbeye kalan saniye, telefonun saatiyle), 'vur', 'alan', 'imza' (i 1-2), 'ulti', 'esya' (i 0-1);
+boss 'saldir' (i, s), 'vazgec'. Sunucu d'ye en çok 0,9 saniye güvenir. Darbeden 0,35 saniye sonra karar verir, ağ gecikmesinde kalan kaçış sayılır.
 İzleyene 2 saniyede bir olağan `masa` görünümü gider; duyacağı olaylar `b.izle` ile yazılır, oyunculara gitmez. Bağlı olmayan oyuncunun arabasını hemen bot sürer (45 saniye beklenmez, koltuk kuralı aynıdır). Kimse bağlı değilse durur, dönünce üçten sayılıp sürer. Durum 15 saniyede bir saklanır.

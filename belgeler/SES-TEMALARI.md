@@ -77,3 +77,8 @@ Her oyunun sesleri araclar/stable-audio/ozgu.txt'te, oyunun başlığı altında
 
 ## Ses tarifi yazma kuralı
 Murat (27 Aralık): tarifler her oyunda oyunun mantığına göre yazılır. Kartın adına değil oyunda ne yaptığına bakılır: hareket veren kart motor ve hızlanma, durduran kart fren, koruyan kart metal kilit duyurur. Her kartın, kahramanın ve olayın kendi sesi olur, ortak ses kullanılmaz. Tarif somut tek bir olayı anlatır; uyumu düşük çıkan yalınlaştırılıp yeniden üretilir.
+
+## Kıyamet Meydanı
+- Her kahramanın vuruşu, üç yeteneği ve iki ultisi, her bossun hazırlığı, vuruşu, iki saldırısı, iki öfkesi ve yaralanması ayrı sestir (kiyamet.txt). Hiçbiri iki karakterde ortak değildir.
+- Hazırlık uyarısı `qu`: ortadan gelen sabit perde, alçak yükselen perde ve gümbürtü, yüksek inen perde ve ıslık, havadakine de vuran hızlı titreyen perde ve cızırtı. Doruğu tam 2 saniyededir; hazırlık süresi neyse o hızda çalınır, doruk darbedir. Yanı s ve g dosyalarındadır.
+- `qgping` parry anıdır, başka hiçbir yerde kullanılmaz. Arena ortamı uyarıların altında kalır (-32 LUFS).

@@ -1335,3 +1335,503 @@ Orta hız
 Tam gaz
 Gerçek zamanlı
 Bitişe {0} kilometre
+Bossun parçaları
+Yer ve arena
+Ortaya
+Alçak süpürme
+Yüksek savurma
+Fırlatma
+Öfke
+Öfke, {0}
+Zıpla
+Eğil
+Vur
+Alan
+Alan vuruşu
+Mesafe
+Yaklaş ya da geri çekil
+Ulti
+Kıyamet Meydanı
+Dövüş alanı
+Zıpla ya da eğil
+Boss
+Kahraman
+Dövüş başladı
+Kahraman parry yaptı, boss sersemledi
+Kahraman {0} hasar aldı
+Kahraman blok yaptı, {0} hasar
+Bossa kritik, {0} hasar
+{0}, bossa {1} hasar
+Boss öfkesi: {0}
+Bossun zırhı kırıldı
+Bossun uzvu kırıldı
+Bossun çekirdeği kırıldı
+Boss ikinci fazda
+Boss son fazda
+Kahramanın canı azaldı
+{0}. dalga: {1}
+Parry {0}, kırılan parça {1}.
+Süre doldu. {0} canı daha çok kalarak kazandı. {1}
+Süre doldu, canın daha çok kaldı. {0}
+Süre doldu, rakibinin canı daha çok kaldı. {0}
+{0} bossu {1} içinde yendi. {2}
+Bossu {0} içinde yendin. {1}
+Kahraman seni {0} içinde yendi. {1}
+{0} kahramanı {1} içinde yendi. {2}
+Kahramanı {0} içinde yendin. {1}
+Boss seni {0} içinde yendi, canı {1} kalmıştı. {2}
+ayakta kaldı
+Gerçek zamanlı arena dövüşü. Biriniz kahraman, öbürü dev boss olur. Saldırının yönü ve yüksekliği sesten duyulur.
+Sıra yoktur, iki taraf aynı anda dövüşür. Canı biten kaybeder. Süre dolarsa canının daha büyük bölümü kalan kazanır.
+Kahraman üç yerden birinde durur: sol, orta, sağ. Boss saldırmadan önce hazırlanır; hazırlık sesi hangi yandan geliyorsa saldırı oraya iner. Ses yükseldikçe darbe yaklaşır.
+Kaçış saldırıya göredir. Soldan, ortadan ya da sağdan denirse o bölgeden çık. Zıpla denirse zıpla. Eğil denirse eğil. Yakından yapılan süpürmeler geri çekilene değmez.
+Parry: darbeden hemen önce ince bir çınlama duyulur. O anda kalkanı kaldırırsan hasar almazsın, boss 2,5 saniye sersemler ve sonraki vuruşun 2,2 kat olur. Kalkanı erkenden kaldırıp tutmak hasarı yarıya indirir ama güç harcar.
+Ekran okuyucuyla kahraman için dövüş alanı ikiye bölünür: sol yarıya dokunmak kalkan ve parrydir, basılı tutmak kalkanı açık tutar. Sağ yarıya dokunmak vurur, basılı tutmak vurmayı sürdürür. Sola ve sağa çekmek yan adım, yukarı çekmek zıplama, aşağı çekmek eğilmedir. Havadayken yeniden yukarı çekersen asılı kalırsın.
+Ekran okuyucuyla boss için: sola ya da sağa çekmek o yana savurma, dokunmak ortaya savurma, yukarı çekmek yüksek savurma, aşağı çekmek alçak süpürmedir. İki kez dokunmak hazırlanan saldırıdan vazgeçer. Aynı işler alttaki düğmelerde de vardır.
+Güç: yan adım 12, geri çekilme ve eğilme 10, zıplama 18, alan vuruşu 30 güç ister. Güç kendiliğinden dolar, kalkan açıkken dolmaz.
+Bossun üç parçası vardır. Zırhı kırılırsa yüzde 25 fazla hasar alır. Uzvu kırılırsa alçak ve yüksek savuramaz. Çekirdeği kırılırsa öfkesi geç hazırlanır. Parçalara en çok boss sersemken ve alan vuruşuyla işlersin.
+Bossun canı yüzde 60 ve yüzde 25 altına inince faz değişir: hazırlıkları kısalır, savurması bazen çift gelir, arenada olaylar başlar.
+Boss kilitlendikten sonra 5 saniye yeniden kilitlenemez. Uzakta 3 saniyeden fazla kalan kahramana boss yaklaşır.
+Boss, {0}: {1} enerji, {2}.
+Boss, {0}: {1}.
+Dalga türünde kahraman üç bossu art arda yenmelidir. Bossların canı yarımdır, kahraman aralarda can toplar. Süre biterse boss kazanır.
+Bağlantısı kopan ya da uygulamadan çıkan oyuncunun yerine dönene kadar bot dövüşür.
+Kahraman: {0}
+{0} can, {1} vuruş, adımı {2}. {3}. {4}. {5}.
+{0}: {1}, {2} saniyede bir
+Ulti, {0}: {1}
+Boss: {0}
+{0} can, parçaları {1}. {2}. {3}.
+{0}: {1}, {2} enerji
+Öfke, {0}: {1}
+Arena: {0}
+Dövüş tarzları
+Eşyalar
+Rünler
+Dalga, üç boss
+Kim kahraman
+Arena
+Süre
+Parry süresi
+Boss hazırlığı
+Kısa
+Olağan
+Uzun
+{0} kahraman, {1} boss.
+Sen kahramansın.
+Sen bosssun.
+P bossunu seçti: {0}
+Bossunu seçtin: {0}
+Öfken: {0}.
+P kahramanını seçti: {0}
+Kahramanını seçtin: {0}
+Hazır kurulum seçildi.
+{0} seçildi.
+{0}, faz {1}
+Dövüş
+Kahramanın canı
+Bossun canı
+Hazır kurulum
+{0} can, {1}, {2}
+{0} can, {1} vuruş. {2}
+Bossunu seç
+Öfkeni seç
+Kahramanını seç
+Birinci yeteneğini seç
+Ultini seç
+Dövüş tarzını seç
+İkinci eşyanı seç
+İlk eşyanı seç
+Rününü seç
+{0} seçiliyor
+{0} alan hasarı
+zırha {0} fazla
+parçaya {0} fazla
+hazırlığı {0} saniye uzatır
+{0} saniye kilitler
+hazırlığı bozar
+{0} saniye kör eder
+{0} saniye bossun hasarını yüzde {1} düşürür
+{0} saniyede {1} hasar
+{0} can verir
+{0} güç verir
+geri sıçratır
+{0} saniye hazırlıkları yüzde {1} yavaşlatır
+boss enerjisini {0} saniye durdurur
+minyonları ve zemini temizler
+zemin tehlikesini söndürür
+{0} saniye boyunca saniyede {1} can
+{0} saniye hasar almazsın
+her darbeye {0} karşılık
+{0} saniye her vuruşu yineleyen klon
+{0} saniye hasarın yüzde {1} kadarını emer
+{0} saniye boyunca 2 saniyede bir {1} hasar
+yalnız yakındayken
+{0} saniye boyunca saniyede {1} alan hasarı
+{0} saniye beklemeler iki kat hızlı dolar
+{0} saniye uzaktan gelen saldırıyı geri yollar
+{0} saniye bedava havada kalırsın, vuruşların hızlanır
+{0} saniye vuruşların zehirli
+{0} saniye yüzde {1} az hasar alırsın
+son 2,5 saniyede aldığın hasarı siler
+{0} saniye adımlar bedava
+havaya sıçrayıp vurur
+bossun arkasına geçer
+{0} darbe
+her yere
+iki bölgeye
+tek bölgeye
+yana kaçılır
+zıplanır
+eğilinir
+zıplanır ya da eğilinir
+yana kaçılır, havadakine de vurur
+uzaktakine değmez
+{0} minyon çağırır
+yanına çeker
+{0} saniye yetenekleri kilitler
+yere asit bırakır
+yere ağ bırakır
+verdiği hasarın iki katı can alır
+{0} saniye adımı pahalılaştırır
+yönü yarıda değişir
+{0} saniye yön söylenmez
+{0} saniye yarı hasar alır
+değerse 2,5 saniye adım attırmaz
+{0} saniye geri çekilmeyi önler
+{0} saniye adımlar iki kat güç ister
+hazırlığı kısadır
+Kırağı Nişancısı
+Havadayken ya da uzaktayken her üçüncü atış parçaya yüzde 50 fazla işler
+Buz oku
+Çoklu şarapnel
+Geri sıçrama atışı
+Buzul yağmuru
+Delici tek atış
+Güneş Muhafızı
+Parry süresi 0,12 saniye uzundur, başarılı parry 20 can verir
+Kalkan çarpması
+Çelik süpürme
+Güneş parlaması
+Adalet inişi
+Kutsal hisar
+Gece Yürüyeni
+çok hızlı
+Yan adımdan sonraki 2 saniye içinde ilk vuruş iki kat vurur
+Gölge adımı
+Keskin çapraz
+Zehirli hançer
+Karanlık kesik
+Gölge klonu
+Kök Bilgesi
+Lav, asit ve ağ gibi zemin tehlikelerinden etkilenmez
+Sarmaşık bağı
+Diken çemberi
+Yaşam pınarı
+Doğa patlaması
+Kadim ağaç ruhu
+Çark Ustası
+Başarılı parry bütün beklemeleri 2 saniye kısaltır
+Otomatik taret
+Alev tareti
+Şok kapsülü
+Mega top
+Hava gemisi
+Kum Saati Kâhini
+20 saniyede bir öldürecek darbe yarıya iner
+Zaman kırılması
+Çarpıtılmış kum
+Geri sarma
+Kronos mührü
+Hızlandırılmış zaman
+Ses Keşişi
+Parryden kısa süre sonra ikinci parry 35 hasar daha verir
+Yankı avucu
+Şok çanı
+İç sükûnet
+Çan rezonansı
+Yankı kubbesi
+Kanatlı Mızrakçı
+Havadan yapılan vuruş yüzde 30 fazla vurur
+Gök dalışı
+Dönen mızrak
+Rüzgâr mızrağı
+Fırtına inişi
+Göklerin koruması
+Demir Simyacı
+Alan hasarı 6 saniye boyunca bossun aldığı hasarı yüzde 15 artırır
+Asit şişesi
+Donma şişesi
+Sis kapsülü
+Büyük karışım
+Simya iksiri
+Kaya Yaran
+Bütün vuruşlar parçalara yüzde 40 fazla işler
+Çekiç ezmesi
+Deprem darbesi
+Sarsılmaz duruş
+Dağ kıran
+Titan kalkanı
+Kül Kanatlı
+Pullu zırh
+Kanatlar
+Alev kesesi
+Ateş süpürmesi
+Alev topu
+Kıyamet nefesi
+Lav yağmuru
+Bazalt Yıkıcı
+Kaya göğsü
+Dev sağ kol
+Çekirdek
+Zemin ezmesi
+Kaya fırlatma
+Arena çöküşü
+Sarsılmaz zırh
+Yankı Hırsızı
+Maske
+Karanlık pençe
+Ruh küresi
+Sahte yankı
+Susturma çığlığı
+Çift klon saldırısı
+Tam ses körlüğü
+Ayaz Pençesi
+Buz zırhı
+Buz baltası
+Kalp kristali
+Buzul süpürme
+Sarkıt yağmuru
+Mutlak sıfır
+Buzul kapanı
+Solgun Efendi
+Kemik kalkan
+Asa
+Filakteri
+İskelet çağırma
+Yaşam emme
+Ruh patlaması
+İskelet ordusu
+Bulut Yırtan
+Fırtına zırhı
+Yıldırım mızrağı
+Gök çekirdeği
+Yıldırım sütunu
+Şok çekimi
+Süper kasırga
+Çifte yıldırım
+Asit Akrebi
+Kitin kabuk
+Kuyruk iğnesi
+Zehir kesesi
+Kuyruk saplaması
+Asit havuzu
+Zehir yağmuru
+Yeraltı pususu
+Mekanik Kıyıcı
+Çelik gövde
+Testere kol
+Mıknatıs çekirdek
+Testere süpürmesi
+Mıknatıs
+Dönen kasırga
+Aşırı mıknatıs
+Kanlı Yarasa Lordu
+Kanat zarı
+Pençe
+Ses kesesi
+Ultrasonik çığlık
+Süzülme dalışı
+Karanlık sürü
+Kan çekimi
+Ağ Örümceği
+Karın zırhı
+Ön kıskaç
+Ağ bezi
+Ağ fırlatma
+Ağ tuzağı
+Kafes ağı
+Zehirli yavru sürüsü
+Savurma
+Parry ustası
+Parry süresi 0,08 saniye uzar
+Hava akrobatı
+Havada 0,6 saniye fazla kalırsın
+Alan yıkıcı
+Alan vuruşu 4 saniyede bir
+Dayanıklı zırh
+Şifa iksiri
+Bileme taşı
+8 saniye parçalara yüzde 35 fazla hasar
+Sesli pusula
+10 saniye uyarılar 0,5 saniye erken gelir
+Patlayıcı mühür
+50 alan hasarı, zemini temizler
+Hız çizmesi
+5 saniye adımlar bedava
+Enerji şişesi
+50 güç ve 20 ulti
+Kanama rünü
+Temel vuruş 3 saniyede 12 hasar daha bırakır
+Yakıcı kıvılcım
+Alan vuruşları 15 hasar daha verir, 3 saniyede bir
+Buz tutuşu
+Temel vuruş sonraki hazırlığı 0,3 saniye uzatır, 4 saniyede bir
+Can çalma rünü
+İsabet 4 can verir, 1,5 saniyede bir
+Parry şarjı
+Parry 12 ulti daha verir
+Normal arena
+Düz taş meydan, çevre tehlikesi yok
+Çatlak Sütunlar
+Her bölgede bir sütun vardır, uzaktan gelen saldırıyı iki kez emer, yıkılınca bossa 20 hasar verir
+Kızgın Ocak
+Güç yavaş dolar, havada fazla kalınır, ikinci fazdan sonra bir bölgeyi lav kaplar
+Camlaşmış Sırt
+Yer kaygandır, alan vuruşu tavandaki üç sarkıttan birini bossun üstüne düşürür
+Yıldırım Düzlüğü
+Ulti ve enerji hızlı dolar, sol ya da sağ paratonere yıldırım düşer, o yandaysan boss da çarpılır
+Fısıldayan Sıkılık
+Kenarlarda şifa mantarı ve güç çiçeği açar
+Yüzen Platformlar
+Solda ve sağda zıplayınca platforma çıkarsın, alçak saldırı değmez, uzun durursan çöker
+Tavan çöküyor
+Ses yankısı, parry kolaylaştı
+Karanlık sis, bossun yönü duyulmuyor
+Yer dalgası, iki kez zıpla
+Enerji taşkını, ulti ve enerji iki kat
+Yer sarsılıyor
+Kutsal ışık
+Yakın zemin kırılıyor, geri çekil
+Yavru örümcek
+Her yerden
+soldan
+ortadan
+sağdan
+Soldan
+Ortadan
+Sağdan
+Lav
+Asit
+Ağ
+Yön duyulmuyor
+Dövüş!
+{0}, Sahte yankı
+Vazgeçti
+Vazgeçtin
+Parry! Boss sersemledi
+Saldırın geri püskürdü, sersemledin
+Parry!
+Saldırın geri püskürdü
+Blok, {0} hasar
+Blok yaptı, {0} hasar
+İsabet, {0} hasar
+Iska
+Sütun emdi
+Sütuna çarptı
+Sütun yıkıldı
+Darbe geri döndü, {0} hasar
+Darben geri döndü, {0} hasar
+Hasar almadın
+Hasar almadı
+{0} hasar aldın
+Kritik, {0} hasar
+Kritik darbe aldın, {0} hasar
+Alan vuruşu, {0} hasar
+Alan vuruşu yedin, {0} hasar
+{0}, {1} hasar
+{0}: {1} hasar aldın
+Öfke! {0}
+Bossun zırhı kırıldı, yüzde 25 fazla hasar alıyor
+Zırhın kırıldı, yüzde 25 fazla hasar alıyorsun
+Bossun uzvu kırıldı, alçak ve yüksek savuramaz
+Uzvun kırıldı, alçak ve yüksek savuramazsın
+Bossun çekirdeği kırıldı, öfkesi geç dolar
+Çekirdeğin kırıldı, öfken geç dolar
+Boss ikinci fazda, hızlandı
+İkinci faz, hızlandın
+Boss öfkelendi, son faz
+Son faz, öfkelendin
+Boss kilitlendi
+Kilitlendin
+Boss toparlandı
+Toparlandın
+Boss kilide dirençli
+Ulti hazır
+Kahramanın ultisi hazır
+Öfke hazır
+Gücün yetmiyor
+Enerji yetmiyor
+Ulti yüzde {0}
+Öfke yüzde {0}
+Yeteneklerin kilitli
+Kahraman yetenek kullanamıyor
+Adım atamazsın
+Kilitlisin
+Uzvun kırık
+Uzaktasın
+Kahraman geri çekildi
+Yakındasın
+Kahraman yaklaştı
+Boss yanına geldi
+Kahramana yaklaştın
+Boss seni yanına çekti
+Kahramanı yanına çektin
+Kahraman {0}
+solda
+ortada
+sağda
+{0} minyon geldi
+Minyon vurdu, {0} hasar
+Minyonlar öldü
+Minyonların öldü
+Kahraman {0} can aldı
+Boss {0} can aldı
+{0} can aldın
+Yeteneklerin kilitlendi
+Kahramanın yetenekleri kilitlendi
+Ağa takıldın, adımın pahalı
+Kahraman ağa takıldı
+Kafese girdin, adım atamazsın
+Kahraman kafeste
+Yer buz, adımın pahalı
+Yer buz tuttu
+{0} {1} yanda
+Gayzer seni havaya fırlattı
+Gayzer kahramanı fırlattı
+Sarkıt bossa düştü, 45 hasar
+Üstüne sarkıt düştü, 45 hasar
+{0} paratonerde cızırtı
+Yıldırım bossa düştü, 55 hasar
+Yıldırım çarptı, 55 hasar
+Şifa mantarı {0} yanda
+Güç çiçeği {0} yanda
+30 ulti aldın
+Kahraman güç çiçeğini aldı
+Platformdasın
+Kahraman platforma çıktı
+Yerdesin
+Kahraman yere indi
+Platform titriyor
+Platform çöktü
+{0}. dalga, yeni bossun: {1}
+Bossun canı yarıda
+Canın yarıda
+Son 1 dakika
+Son 10 saniye
+Solda
+Ortada
+Sağda
+Canın {0}, enerji {1}, faz {2}
+Canın {0}, güç {1}, ulti {2}
+Kahramanın canı {0}, ulti {1}
+Bossun canı {0}, faz {1}
+Kahraman {0}, uzakta
+Kahraman {0}, yakında
+{0}, boss uzakta
+{0}, boss yakında
+{0} minyon var
+{0} saniye kaldı
+normal
+kahraman
+boss

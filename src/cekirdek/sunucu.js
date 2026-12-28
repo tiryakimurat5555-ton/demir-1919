@@ -281,7 +281,7 @@ export class SunucuCekirdegi {
       if (t - c.izle > 2000 && (m.izleyen || []).length) { c.izle = t; for (const h of m.izleyen) this.ilet(h, 'masa', this.masaGoster(m, h)); }
       if (t - c.yaz > 15000) { c.yaz = t; this.yaz(); }
       this.canliSur(m);
-    }, 200);
+    }, o.canliAra || 200);
   }
   canliIlet(m, l = [], yalniz) { const o = oyunBul(m.oyun); m.koltuklar.forEach((q, k) => { if (q.h && !q.ayrildi && (yalniz === undefined || yalniz === k)) this.ilet(q.h, 'canli', { id: m.id, s: o.canliGoster(m.d, k), o: o.canliOlay(m.d, k, l) }); }); }
   araBitir(m) { delete m.ara; this.zamanla(m); this.masaIlet(m); this.yaz(); }
