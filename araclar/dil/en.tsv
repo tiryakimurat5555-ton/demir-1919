@@ -7212,4 +7212,327 @@ Açılan perleri oku	Read the opened sets
 Henüz elini açan yok.	Nobody has opened yet.
 Okey {0}. Ortada {1} taş var. Açmak için en az {2} ya da {3} çift gerekir. {4}. el, toplam {5}.	Okey {0}. There are {1} tiles in the middle. To open you need at least {2} or {3} pairs. Hand {4} of {5}.
 atarsan 101 ceza	101 penalty if you throw it
-{0} attı: {1}	{0} threw: {1}
+{0} kilometre	{0} kilometres
+Bitişe {0}	{0} to the finish
+Hırsız {0} metre önde, {1} şeritte	Thief {0} metres ahead, {1} lane
+Hırsız {0} metre önde	Thief {0} metres ahead
+Hırsız {0} metre geride, {1} şeritte	Thief {0} metres behind, {1} lane
+Hırsız {0} metre geride	Thief {0} metres behind
+Polis {0} metre önde, {1} şeritte	Police {0} metres ahead, {1} lane
+Polis {0} metre önde	Police {0} metres ahead
+Polis {0} metre geride, {1} şeritte	Police {0} metres behind, {1} lane
+Polis {0} metre geride	Police {0} metres behind
+Canın {0}, hırsızın canı {1}	Your health {0}, thief’s health {1}
+Canın {0}	Your health {0}
+Enerji {0}	Energy {0}
+Nitro {0}	Nitro {0}
+{0} şerit, {1}	{0} lane, {1}
+orta hız	half speed
+tam gaz	full throttle
+fren	braking
+{0}, {1}. Yol ayrımına {2} metre: {3}	{0}, {1}. Fork in {2} metres: {3}
+{0}. Yol ayrımına {1} metre: {2}	{0}. Fork in {1} metres: {2}
+Hazırlan	Get ready
+Aradaki uzaklık	Distance between you
+Can ve güç	Health and power
+Bölge ve yol ayrımı	Area and fork
+Sola	Left
+Yavaşla	Slow down
+Sağa	Right
+{0}, {1} enerji	{0}, {1} energy
+{0} sn	{0} s
+Nitro	Nitro
+hazır	ready
+Hırsız Polis	Cops and Robbers
+{0} km, hırsız {1} m	{0} km, thief {1} m
+{0} km, polis {1} m	{0} km, police {1} m
+{0} km/s, can {1}, enerji {2}	{0} km/h, health {1}, energy {2}
+{0} km/s, can {1}, nitro {2}	{0} km/h, health {1}, nitro {2}
+Sürüş alanı	Driving area
+Hırsız	Thief
+hırsız	thief
+polis	police
+{0} saniye	{0} seconds
+çok çabuk hızlanır	accelerates very quickly
+çabuk hızlanır	accelerates quickly
+yavaş hızlanır	accelerates slowly
+Kovalamaca başladı	The chase has begun
+Polis çarptı: {0}	Police crashed: {0}
+Hırsız çarptı: {0}	Thief crashed: {0}
+Hırsız kapana bastı	The thief hit the spikes
+Polis savruldu	The police car spun out
+Hırsız barikatı yardı	The thief broke through the roadblock
+Hırsız nitro bastı	The thief used nitro
+Hırsız duman bıraktı	The thief dropped smoke
+Hırsızın izi kayboldu	The thief’s trail is lost
+Helikopter hırsızı görüyor	The helicopter sees the thief
+Hırsız kilitlendi	The thief is locked
+Polis hırsıza yandan çarptı	The police rammed the thief
+Polis hırsızın yanında	The police are beside the thief
+Hırsız kurtuldu	The thief got away
+Polis arabası devre dışı	Police car out of action
+Yedek ekip yolda	Backup unit on the way
+Hırsızın canı azaldı	The thief is low on health
+Yarı yol	Halfway
+Son 1 kilometre	Last kilometre
+{0} {1} kilometreyi {2} içinde tamamlayıp kaçtı.	{0} covered {1} kilometres in {2} and escaped.
+{0} kilometreyi {1} içinde tamamlayıp kaçtın.	You covered {0} kilometres in {1} and escaped.
+Hırsız kaçtı, süresi {0}.	The thief escaped, time {0}.
+{0} hırsızı yakaladı, bitişe {1} kilometre kalmıştı.	{0} caught the thief with {1} kilometres to go.
+Hırsızı yakaladın, bitişe {0} kilometre kalmıştı.	You caught the thief with {0} kilometres to go.
+Yakalandın, bitişe {0} kilometre kalmıştı.	You were caught with {0} kilometres to go.
+{0} arabasını parçaladı, bitişe {1} kilometre kalmıştı.	{0} wrecked the car with {1} kilometres to go.
+Araban dağıldı, bitişe {0} kilometre kalmıştı.	Your car was wrecked with {0} kilometres to go.
+Hırsızın arabası dağıldı, bitişe {0} kilometre kalmıştı.	The thief’s car was wrecked with {0} kilometres to go.
+Süre doldu, hırsız kaçamadı.	Time is up, the thief did not escape.
+kaçtı	escaped
+arabası dağıldı	car wrecked
+yakalandı	caught
+yakaladı	made the catch
+yakalayamadı	missed the catch
+Gerçek zamanlı kovalamaca. Biriniz üç şeritli yolda kaçar, öbürü kovalar, yolunu keser ve yakalamaya çalışır.	A real-time chase. One of you flees down a three-lane road, the other pursues, blocks the way and tries to make the catch.
+Sıra yoktur, iki araba da aynı anda sürülür. Hırsız yolun sonuna varırsa kazanır. Polis hırsızı yakalarsa ya da arabasını dağıtırsa kazanır.	There are no turns, both cars drive at the same time. The thief wins by reaching the end of the road. The police win by catching the thief or wrecking the car.
+Yolda üç şerit vardır: sol, orta, sağ. İleride bir engel varsa hangi şeritlerin açık olduğu söylenir. Kapalı şeritte kalan çarpar, can ve hız kaybeder.	The road has three lanes: left, middle, right. When there is an obstacle ahead you are told which lanes are open. Whoever stays in a blocked lane crashes and loses health and speed.
+Üç hız vardır: fren, orta hız ve tam gaz. Keskin virajda fren yapan hırsız drift atar ve nitro kazanır, tam gaz giren hasar alır. Tren geçerken fren yapılır, nitroyla da kaçılır.	There are three speeds: brake, half speed and full throttle. A thief who brakes in a sharp bend drifts and gains nitro, going in at full throttle causes damage. Brake for a passing train, or use nitro to beat it.
+Ekran okuyucuyla sürüş alanına parmağını koyup sola ya da sağa çekersen şerit, yukarı ya da aşağı çekersen hız değişir. İki kez dokunmak hırsızda nitro basar, poliste barikat kurar. Aynı işler alttaki düğmelerde de vardır.	With a screen reader, put your finger on the driving area: dragging left or right changes lane, dragging up or down changes speed. A double tap uses nitro for the thief and sets a roadblock for the police. The buttons below do the same things.
+Nitro 40 birimdir ve 3,5 saniye sürer. Tam gazda yavaş yavaş dolar, yoldan ve driftten kazanılır.	Nitro costs 40 units and lasts 3.5 seconds. It slowly refills at full throttle and is gained from the road and from drifting.
+Yakalama: polis 12 metreden yakınken 4 saniye dolarsa hırsız yakalanır. Bip sesi sıklaşır. Uzaklaşan hırsızın sayacı sıfırlanır. Polis yan yanayken hırsızın şeridine girerse çarpar, 8 ile 15 arası hasar verir.	Catching: if the police stay within 12 metres for 4 seconds, the thief is caught. The beeps count it down. Getting away resets the counter. If the police steer into the thief’s lane while alongside, they ram the car for 8 to 15 damage.
+Polis çok hasar alırsa arabası devre dışı kalır, 8 saniye sonra 220 metre geriden yedek ekip gelir.	If the police take too much damage, the car is out of action and a backup unit joins 8 seconds later from 220 metres behind.
+{0}, polis: {1} enerji, {2} saniyede bir. {3}.	{0}, police: {1} energy, every {2} seconds. {3}.
+{0}, hırsız: {1} saniyede bir. {2}.	{0}, thief: every {1} seconds. {2}.
+Her 2 kilometrede yol üçe ayrılır. Bulunduğun şerit gireceğin koldur. Kolların yeri her oyunda karışır. Ayrı kollara giren iki araba birbirine dokunamaz, yollar 600 metre sonra birleşir.	Every 2 kilometres the road splits in three. The lane you are in is the branch you take. The branches are shuffled every game. Two cars on different branches cannot touch each other, and the roads meet again after 600 metres.
+Yolda nitro ve tamir bulunur: söylenen şeritten geçen hırsız alır. Yağmur, kamyon konvoyu, helikopter devriyesi gibi olaylar kendiliğinden çıkar.	There are nitro and repair pickups on the road: the thief gets them by driving through the announced lane. Events such as rain, a truck convoy or a helicopter patrol happen on their own.
+Bağlantısı kopan ya da uygulamadan çıkan oyuncunun arabasını dönene kadar bot sürer.	If a player loses connection or leaves the app, a bot drives the car until they return.
+Hırsız: {0}	Thief: {0}
+{0}, {1} can, {2} nitro, {3}. {4}, {5} saniyede bir: {6}.	{0}, {1} health, {2} nitro, {3}. {4}, every {5} seconds: {6}.
+Polis: {0}	Police: {0}
+{0}, {1} can, saniyede {2} enerji, {3}. {4}.	{0}, {1} health, {2} energy per second, {3}. {4}.
+Yol ayrımları	Forks
+Kim kaçar	Who flees
+Her oyunda değişir	Changes every game
+Masayı kuran	Table host
+Öbür oyuncu	The other player
+Başlangıçta ara	Starting gap
+Engel uyarısı	Obstacle warning
+2,5 saniye önce	2.5 seconds ahead
+3,5 saniye önce	3.5 seconds ahead
+4,5 saniye önce	4.5 seconds ahead
+{0} hırsız, {1} polis.	{0} is the thief, {1} is the police.
+Sen hırsızsın.	You are the thief.
+Sen polissin.	You are the police.
+arabasını seçti: {0}	chose a car: {0}
+Arabanı seçtin: {0}	You chose your car: {0}
+{0} alındı.	{0} taken.
+{0} hazır.	{0} is ready.
+Ekipmanın: {0}.	Your gear: {0}.
+Kovalamaca	Chase
+{0} metre	{0} metres
+Hırsızın canı	Thief’s health
+Bölge	Area
+{0}, {1} saniyede bir	{0}, every {1} seconds
+{0}, {1} can, {2} nitro, {3}. {4}: {5}	{0}, {1} health, {2} nitro, {3}. {4}: {5}
+{0}, {1} can, {2} nitro, {3}. {4}	{0}, {1} health, {2} nitro, {3}. {4}
+{0}, {1} can, {2}. {3}: {4}	{0}, {1} health, {2}. {3}: {4}
+{0}, {1} can, {2}. {3}	{0}, {1} health, {2}. {3}
+{0} arabanı seç	{0}, choose your car
+Ekipman seç, {0} kaldı	Choose gear, {0} left
+{0} ekipman seçiyor	{0} is choosing gear
+{0} araba seçiyor	{0} is choosing a car
+Arabalar	Cars
+Ekipman	Gear
+hızlıdır	fast
+yavaştır	slow
+helikopter göremez	hidden from the helicopter
+polis yanaşamaz	the police cannot come alongside
+virajlıdır	has bends
+önünde engel vardır	has an obstacle
+polis bir süre yol kesemez	the police cannot block the road for a while
+{0} nitro verir	gives {0} nitro
+{0} can onarır	repairs {0} health
+biraz yavaşlatır	slows you a little
+rüzgâr şeritten iter	wind pushes you out of your lane
+araba iki kez havalanır	the car goes airborne twice
+barikat ucuzdur	roadblocks are cheaper
+40 nitrosu olan üstünden atlar, olmayan bir engelle karşılaşır	with 40 nitro you jump it, otherwise you meet an obstacle
+düz ve sakindir	straight and calm
+sol	left
+orta	middle
+sağ	right
+Kara Şimşek	Black Lightning
+Spor araba	Sports car
+Duman perdesi	Smoke screen
+Arkana duman bırakır, yakındaki polis 2,5 saniye savrulur	Drops smoke behind you, nearby police spin for 2.5 seconds
+Sessiz Hayalet	Silent Ghost
+Elektrikli araba	Electric car
+Sessiz kaçış	Silent escape
+4 saniye iz bırakmaz: helikopter kaybeder, yakalama sayacı durur	Leaves no trail for 4 seconds: the helicopter loses you, the catch counter stops
+Demir Boğa	Iron Bull
+Zırhlı araba	Armoured car
+Kıran tampon	Ram bumper
+5 saniye içindeki ilk barikatı hasarsız ve hızını kesmeden yarar	Breaks the first roadblock within 5 seconds with no damage or loss of speed
+Sokak Tilkisi	Street Fox
+Drift arabası	Drift car
+Çift şerit kayışı	Double lane slide
+Bir uçtan öbür uca tek hamlede geçer, 25 nitro kazandırır	Slides from one side to the other in one move, gains 25 nitro
+Devriye	Patrol
+Dengeli polis arabası	Balanced police car
+Barikat 28 enerjiye kurulur	A roadblock costs 28 energy
+Otoban Takip	Highway Pursuit
+Süper spor polis arabası	Supercar police car
+Hırsızı 3 saniyede yakalar	Catches the thief in 3 seconds
+Zırhlı Ekip	Armoured Unit
+Ağır polis arabası	Heavy police car
+Yandan çarpınca iki kat hasar verir	Ramming does double damage
+Siber Kruvazör	Cyber Cruiser
+Elektrikli komuta arabası	Electric command car
+Elektrik kilidi ucuzdur, helikopter 4 saniye uzun kalır	The electric lock is cheaper, the helicopter stays 4 seconds longer
+Barikat	Roadblock
+400 metre ileride hırsızın şeridini ve bir şerit daha kapatır, bir şerit hep açık kalır	Closes the thief’s lane and one more 400 metres ahead, one lane always stays open
+Çivili kapan	Spike strip
+300 metre ileride, senin bulunduğun şeride. Basan 15 hasar alır, 4 saniye yavaşlar	300 metres ahead, in your own lane. Whoever hits it takes 15 damage and is slowed for 4 seconds
+Kamyon	Truck
+Senin bulunduğun şeritten hırsızın üstüne kamyon gelir	A truck comes at the thief in your own lane
+Helikopter	Helicopter
+12 saniye hırsızı gösterir ve biraz yavaşlatır	Shows the thief for 12 seconds and slows the car a little
+Elektrik kilidi	Electric lock
+80 metreden yakınsan hırsızın nitrosunu ve ekipmanını 5 saniye kilitler	Within 80 metres, locks the thief’s nitro and gear for 5 seconds
+Pusu	Ambush
+Sonraki yol ayrımının orta ya da sağ kolunun çıkışına barikat kurar	Sets a roadblock at the exit of the middle or right branch of the next fork
+Yağ	Oil
+Bulunduğun şeridi kaygan yapar, oradan geçen polis savrulur	Makes your lane slippery, police driving through it spin out
+Telsiz karıştırıcı	Radio jammer
+Polis 5 saniye yol kesemez	The police cannot block the road for 5 seconds
+Nitro yükleme	Nitro refill
+Anında 45 nitro	45 nitro at once
+Acil tamir	Quick repair
+20 can onarır, 1,5 saniye biraz yavaşlatır	Repairs 20 health, slows you a little for 1.5 seconds
+Şok tamponu	Shock bumper
+3 saniye bütün çarpma hasarını yarıya indirir	Halves all crash damage for 3 seconds
+Rampa	Ramp
+Önündeki engelin üstünden atlarsın	You jump over the obstacle ahead
+Kapan	Spikes
+Araba	Car
+Kapı kapanıyor	Gate closing
+Vinç	Crane
+Kaya düşüyor	Falling rocks
+Hangar kapısı	Hangar door
+Trafo	Transformer
+Köprü çöküyor	Bridge collapsing
+Gayzer	Geyser
+Tren geçiyor	Train crossing
+Çalılık	Bushes
+Keskin viraj	Sharp bend
+Kapı	Gate
+Kaya	Rock
+Köprü	Bridge
+Tren	Train
+Şehir merkezi	City centre
+Çevre yolu	Ring road
+Tünel	Tunnel
+Fırtınalı dağ geçidi	Stormy mountain pass
+Barikat hattı	Roadblock line
+Son düzlük	Final straight
+fabrika ve liman	factory and harbour
+kanyon	canyon
+askeri üs	military base
+eski köprüler	old bridges
+buz gölü	frozen lake
+sahil ve orman	coast and forest
+kalabalık otoban	busy highway
+ara sokak	side street
+geniş bulvar	wide boulevard
+şantiye	construction site
+ahşap köprü	wooden bridge
+otoyol	motorway
+kıyı yolu	coast road
+havalandırma tüneli	ventilation tunnel
+ana tünel	main tunnel
+servis çıkışı	service exit
+toprak yol	dirt road
+hızlı yol	express road
+benzinlik	petrol station
+konteyner limanı	container port
+otoban çıkışı	highway exit
+kırık köprü	broken bridge
+Yağmur başladı, yol kaygan	Rain has started, the road is slippery
+Trafik yoğunlaştı	Traffic is getting heavy
+Kamyon konvoyu geliyor	A truck convoy is coming
+Polis helikopteri devriyede	Police helicopter on patrol
+Açık düzlük, hız sınırı yükseldi	Open straight, top speed is higher
+Polise takviye geldi, enerjisi hızlı doluyor	Police reinforcements, energy refills faster
+Sert rüzgâr, araba yalpalıyor	Strong wind, the car is swaying
+Sağda yakıt istasyonu	Fuel station on the right
+{0} açık	{0} open
+{0} kapalı	{0} blocked
+Kaç!	Run!
+Kovala!	Chase!
+Gayzer {0} şeritte	Geyser in the {0} lane
+Tren geçiyor, fren yap	Train crossing, brake
+Keskin viraj, yavaşla	Sharp bend, slow down
+Yağ {0} şeritte	Oil in the {0} lane
+Çarptın: {0}, {1} hasar	You crashed: {0}, {1} damage
+Kapana bastın, yavaşladın	You hit the spikes and slowed down
+Savruldun	You spun out
+Elektrik çarptı, nitro kilitli	Electric shock, nitro locked
+Elektrik çarptı	Electric shock
+Drift, nitro kazandın	Drift, nitro gained
+Virajı sert aldın, {0} hasar	Took the bend too fast, {0} damage
+Barikatı yardın	You broke through the roadblock
+Üstünden atladın	You jumped over it
+Hırsız engelin üstünden atladı	The thief jumped the obstacle
+Nitro {0} şeritte	Nitro in the {0} lane
+Tamir {0} şeritte	Repair in the {0} lane
+Rüzgâr {0} şeride itti	Wind pushed you to the {0} lane
+Havadasın	You are airborne
+{0} nitro aldın	You got {0} nitro
+{0} can onarıldı	{0} health repaired
+Yol ayrımı. {0}	Fork. {0}
+Sol	Left
+Orta	Middle
+Sağ	Right
+Yolun: {0}	Your road: {0}
+Hırsız {0} kola girdi, {1}	The thief took the {0} branch, {1}
+Hırsız başka kola girdi	The thief took another branch
+Yollar birleşti	The roads have joined
+Nitro yetmiyor	Not enough nitro
+Kilitli	Locked
+Yol kesilemiyor	Cannot block the road
+{0} saniye sonra hazır	Ready in {0} seconds
+Enerji yetmiyor, {0} gerek	Not enough energy, {0} needed
+Çok uzaksın	You are too far away
+Duman bıraktın	You dropped smoke
+İz bırakmıyorsun	You leave no trail
+Sessiz kaçış bitti	Silent escape is over
+Tampon hazır	Bumper ready
+Yağ bıraktın	You dropped oil
+Telsizi karıştırdın	You jammed the radio
+Telsiz karıştı, 5 saniye yol kesilemez	Radio jammed, no roadblocks for 5 seconds
+45 nitro yüklendi	45 nitro loaded
+20 can onarıldı	20 health repaired
+Şok tamponu açık	Shock bumper on
+Barikat kuruldu, {0} açık	Roadblock set, {0} open
+Kapan {0} şeride atıldı	Spikes thrown in the {0} lane
+Kamyon {0} şeritte	Truck in the {0} lane
+Çıkışta pusu var	Ambush at the exit
+Pusu kuruldu: {0}	Ambush set: {0}
+Tepende helikopter var	Helicopter above you
+Helikopter gitti	The helicopter is gone
+Helikopter ayrıldı	The helicopter has left
+Nitro ve ekipman kilitlendi	Nitro and gear locked
+Kilit açıldı	Lock released
+Polis yandan çarptı, {0} hasar	The police rammed you, {0} damage
+Yandan çarptın, {0} hasar verdin	You rammed the thief, {0} damage dealt
+Polis yanında, kaç!	Police beside you, run!
+Yakaladın, bırakma!	You have him, hold on!
+Kurtuldun	You got away
+Hırsız uzaklaştı	The thief pulled away
+Polis yaklaştı	Police getting close
+Hırsıza yaklaştın	You are close to the thief
+Araban devre dışı, 8 saniye sonra yedek ekip	Your car is out, backup in 8 seconds
+Yedek ekip peşinde	A backup unit is after you
+Canın azaldı	You are low on health
+Fren	Brake
+Orta hız	Half speed
+Tam gaz	Full throttle
+Gerçek zamanlı	Real time
+Bitişe {0} kilometre	{0} kilometres to the finish

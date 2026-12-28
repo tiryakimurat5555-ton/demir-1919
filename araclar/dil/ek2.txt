@@ -1011,3 +1011,327 @@ Depodan çek
 Blöf de
 Seçilenleri at
 {0} masadan ayrıldı, yerine Bot {1} oturdu.
+{0} kilometre
+Bitişe {0}
+Hırsız {0} metre önde, {1} şeritte
+Hırsız {0} metre önde
+Hırsız {0} metre geride, {1} şeritte
+Hırsız {0} metre geride
+Polis {0} metre önde, {1} şeritte
+Polis {0} metre önde
+Polis {0} metre geride, {1} şeritte
+Polis {0} metre geride
+Canın {0}, hırsızın canı {1}
+Canın {0}
+Enerji {0}
+Nitro {0}
+{0} şerit, {1}
+orta hız
+tam gaz
+fren
+{0}, {1}. Yol ayrımına {2} metre: {3}
+{0}. Yol ayrımına {1} metre: {2}
+Hazırlan
+Aradaki uzaklık
+Can ve güç
+Bölge ve yol ayrımı
+Sola
+Yavaşla
+Sağa
+{0}, {1} enerji
+{0} sn
+Nitro
+hazır
+Hırsız Polis
+{0} km, hırsız {1} m
+{0} km, polis {1} m
+{0} km/s, can {1}, enerji {2}
+{0} km/s, can {1}, nitro {2}
+Sürüş alanı
+Hırsız
+hırsız
+polis
+{0} saniye
+çok çabuk hızlanır
+çabuk hızlanır
+yavaş hızlanır
+Kovalamaca başladı
+Polis çarptı: {0}
+Hırsız çarptı: {0}
+Hırsız kapana bastı
+Polis savruldu
+Hırsız barikatı yardı
+Hırsız nitro bastı
+Hırsız duman bıraktı
+Hırsızın izi kayboldu
+Helikopter hırsızı görüyor
+Hırsız kilitlendi
+Polis hırsıza yandan çarptı
+Polis hırsızın yanında
+Hırsız kurtuldu
+Polis arabası devre dışı
+Yedek ekip yolda
+Hırsızın canı azaldı
+Yarı yol
+Son 1 kilometre
+{0} {1} kilometreyi {2} içinde tamamlayıp kaçtı.
+{0} kilometreyi {1} içinde tamamlayıp kaçtın.
+Hırsız kaçtı, süresi {0}.
+{0} hırsızı yakaladı, bitişe {1} kilometre kalmıştı.
+Hırsızı yakaladın, bitişe {0} kilometre kalmıştı.
+Yakalandın, bitişe {0} kilometre kalmıştı.
+{0} arabasını parçaladı, bitişe {1} kilometre kalmıştı.
+Araban dağıldı, bitişe {0} kilometre kalmıştı.
+Hırsızın arabası dağıldı, bitişe {0} kilometre kalmıştı.
+Süre doldu, hırsız kaçamadı.
+kaçtı
+arabası dağıldı
+yakalandı
+yakaladı
+yakalayamadı
+Gerçek zamanlı kovalamaca. Biriniz üç şeritli yolda kaçar, öbürü kovalar, yolunu keser ve yakalamaya çalışır.
+Sıra yoktur, iki araba da aynı anda sürülür. Hırsız yolun sonuna varırsa kazanır. Polis hırsızı yakalarsa ya da arabasını dağıtırsa kazanır.
+Yolda üç şerit vardır: sol, orta, sağ. İleride bir engel varsa hangi şeritlerin açık olduğu söylenir. Kapalı şeritte kalan çarpar, can ve hız kaybeder.
+Üç hız vardır: fren, orta hız ve tam gaz. Keskin virajda fren yapan hırsız drift atar ve nitro kazanır, tam gaz giren hasar alır. Tren geçerken fren yapılır, nitroyla da kaçılır.
+Ekran okuyucuyla sürüş alanına parmağını koyup sola ya da sağa çekersen şerit, yukarı ya da aşağı çekersen hız değişir. İki kez dokunmak hırsızda nitro basar, poliste barikat kurar. Aynı işler alttaki düğmelerde de vardır.
+Nitro 40 birimdir ve 3,5 saniye sürer. Tam gazda yavaş yavaş dolar, yoldan ve driftten kazanılır.
+Yakalama: polis 12 metreden yakınken 4 saniye dolarsa hırsız yakalanır. Bip sesi sıklaşır. Uzaklaşan hırsızın sayacı sıfırlanır. Polis yan yanayken hırsızın şeridine girerse çarpar, 8 ile 15 arası hasar verir.
+Polis çok hasar alırsa arabası devre dışı kalır, 8 saniye sonra 220 metre geriden yedek ekip gelir.
+{0}, polis: {1} enerji, {2} saniyede bir. {3}.
+{0}, hırsız: {1} saniyede bir. {2}.
+Her 2 kilometrede yol üçe ayrılır. Bulunduğun şerit gireceğin koldur. Kolların yeri her oyunda karışır. Ayrı kollara giren iki araba birbirine dokunamaz, yollar 600 metre sonra birleşir.
+Yolda nitro ve tamir bulunur: söylenen şeritten geçen hırsız alır. Yağmur, kamyon konvoyu, helikopter devriyesi gibi olaylar kendiliğinden çıkar.
+Bağlantısı kopan ya da uygulamadan çıkan oyuncunun arabasını dönene kadar bot sürer.
+Hırsız: {0}
+{0}, {1} can, {2} nitro, {3}. {4}, {5} saniyede bir: {6}.
+Polis: {0}
+{0}, {1} can, saniyede {2} enerji, {3}. {4}.
+Yol ayrımları
+Kim kaçar
+Her oyunda değişir
+Masayı kuran
+Öbür oyuncu
+Başlangıçta ara
+Engel uyarısı
+2,5 saniye önce
+3,5 saniye önce
+4,5 saniye önce
+{0} hırsız, {1} polis.
+Sen hırsızsın.
+Sen polissin.
+P arabasını seçti: {0}
+Arabanı seçtin: {0}
+{0} alındı.
+{0} hazır.
+Ekipmanın: {0}.
+Kovalamaca
+{0} metre
+Hırsızın canı
+Bölge
+{0}, {1} saniyede bir
+{0}, {1} can, {2} nitro, {3}. {4}: {5}
+{0}, {1} can, {2} nitro, {3}. {4}
+{0}, {1} can, {2}. {3}: {4}
+{0}, {1} can, {2}. {3}
+{0} arabanı seç
+Ekipman seç, {0} kaldı
+{0} ekipman seçiyor
+{0} araba seçiyor
+Arabalar
+Ekipman
+hızlıdır
+yavaştır
+helikopter göremez
+polis yanaşamaz
+virajlıdır
+önünde engel vardır
+polis bir süre yol kesemez
+{0} nitro verir
+{0} can onarır
+biraz yavaşlatır
+rüzgâr şeritten iter
+araba iki kez havalanır
+barikat ucuzdur
+40 nitrosu olan üstünden atlar, olmayan bir engelle karşılaşır
+düz ve sakindir
+sol
+orta
+sağ
+Kara Şimşek
+Spor araba
+Duman perdesi
+Arkana duman bırakır, yakındaki polis 2,5 saniye savrulur
+Sessiz Hayalet
+Elektrikli araba
+Sessiz kaçış
+4 saniye iz bırakmaz: helikopter kaybeder, yakalama sayacı durur
+Demir Boğa
+Zırhlı araba
+Kıran tampon
+5 saniye içindeki ilk barikatı hasarsız ve hızını kesmeden yarar
+Sokak Tilkisi
+Drift arabası
+Çift şerit kayışı
+Bir uçtan öbür uca tek hamlede geçer, 25 nitro kazandırır
+Devriye
+Dengeli polis arabası
+Barikat 28 enerjiye kurulur
+Otoban Takip
+Süper spor polis arabası
+Hırsızı 3 saniyede yakalar
+Zırhlı Ekip
+Ağır polis arabası
+Yandan çarpınca iki kat hasar verir
+Siber Kruvazör
+Elektrikli komuta arabası
+Elektrik kilidi ucuzdur, helikopter 4 saniye uzun kalır
+Barikat
+400 metre ileride hırsızın şeridini ve bir şerit daha kapatır, bir şerit hep açık kalır
+Çivili kapan
+300 metre ileride, senin bulunduğun şeride. Basan 15 hasar alır, 4 saniye yavaşlar
+Kamyon
+Senin bulunduğun şeritten hırsızın üstüne kamyon gelir
+Helikopter
+12 saniye hırsızı gösterir ve biraz yavaşlatır
+Elektrik kilidi
+80 metreden yakınsan hırsızın nitrosunu ve ekipmanını 5 saniye kilitler
+Pusu
+Sonraki yol ayrımının orta ya da sağ kolunun çıkışına barikat kurar
+Yağ
+Bulunduğun şeridi kaygan yapar, oradan geçen polis savrulur
+Telsiz karıştırıcı
+Polis 5 saniye yol kesemez
+Nitro yükleme
+Anında 45 nitro
+Acil tamir
+20 can onarır, 1,5 saniye biraz yavaşlatır
+Şok tamponu
+3 saniye bütün çarpma hasarını yarıya indirir
+Rampa
+Önündeki engelin üstünden atlarsın
+Kapan
+Araba
+Kapı kapanıyor
+Vinç
+Kaya düşüyor
+Hangar kapısı
+Trafo
+Köprü çöküyor
+Gayzer
+Tren geçiyor
+Çalılık
+Keskin viraj
+Kapı
+Kaya
+Köprü
+Tren
+Şehir merkezi
+Çevre yolu
+Tünel
+Fırtınalı dağ geçidi
+Barikat hattı
+Son düzlük
+fabrika ve liman
+kanyon
+askeri üs
+eski köprüler
+buz gölü
+sahil ve orman
+kalabalık otoban
+ara sokak
+geniş bulvar
+şantiye
+ahşap köprü
+otoyol
+kıyı yolu
+havalandırma tüneli
+ana tünel
+servis çıkışı
+toprak yol
+hızlı yol
+benzinlik
+konteyner limanı
+otoban çıkışı
+kırık köprü
+Yağmur başladı, yol kaygan
+Trafik yoğunlaştı
+Kamyon konvoyu geliyor
+Polis helikopteri devriyede
+Açık düzlük, hız sınırı yükseldi
+Polise takviye geldi, enerjisi hızlı doluyor
+Sert rüzgâr, araba yalpalıyor
+Sağda yakıt istasyonu
+{0} açık
+{0} kapalı
+Kaç!
+Kovala!
+Gayzer {0} şeritte
+Tren geçiyor, fren yap
+Keskin viraj, yavaşla
+Yağ {0} şeritte
+Çarptın: {0}, {1} hasar
+Kapana bastın, yavaşladın
+Savruldun
+Elektrik çarptı, nitro kilitli
+Elektrik çarptı
+Drift, nitro kazandın
+Virajı sert aldın, {0} hasar
+Barikatı yardın
+Üstünden atladın
+Hırsız engelin üstünden atladı
+Nitro {0} şeritte
+Tamir {0} şeritte
+Rüzgâr {0} şeride itti
+Havadasın
+{0} nitro aldın
+{0} can onarıldı
+Yol ayrımı. {0}
+Sol
+Orta
+Sağ
+Yolun: {0}
+Hırsız {0} kola girdi, {1}
+Hırsız başka kola girdi
+Yollar birleşti
+Nitro yetmiyor
+Kilitli
+Yol kesilemiyor
+{0} saniye sonra hazır
+Enerji yetmiyor, {0} gerek
+Çok uzaksın
+Duman bıraktın
+İz bırakmıyorsun
+Sessiz kaçış bitti
+Tampon hazır
+Yağ bıraktın
+Telsizi karıştırdın
+Telsiz karıştı, 5 saniye yol kesilemez
+45 nitro yüklendi
+20 can onarıldı
+Şok tamponu açık
+Barikat kuruldu, {0} açık
+Kapan {0} şeride atıldı
+Kamyon {0} şeritte
+Çıkışta pusu var
+Pusu kuruldu: {0}
+Tepende helikopter var
+Helikopter gitti
+Helikopter ayrıldı
+Nitro ve ekipman kilitlendi
+Kilit açıldı
+Polis yandan çarptı, {0} hasar
+Yandan çarptın, {0} hasar verdin
+Polis yanında, kaç!
+Yakaladın, bırakma!
+Kurtuldun
+Hırsız uzaklaştı
+Polis yaklaştı
+Hırsıza yaklaştın
+Araban devre dışı, 8 saniye sonra yedek ekip
+Yedek ekip peşinde
+Canın azaldı
+Fren
+Orta hız
+Tam gaz
+Gerçek zamanlı
+Bitişe {0} kilometre

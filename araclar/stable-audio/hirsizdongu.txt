@@ -1,0 +1,21 @@
+# ad|_|üretilecek saniye|tarif (hirsizses.py seçer, kesintisiz döngü yapar)
+hpmspor|_|9|Inside a sports car cruising at constant speed, steady six cylinder engine drone, unchanging pitch, uninterrupted hum, high quality, no music
+hpmelektrik|_|9|Steady continuous electric car motor whine at constant speed, inside the car, uninterrupted hum, high quality, no music
+hpmkasli|_|9|Steady continuous deep V8 muscle car engine rumble at constant RPM, onboard recording, no gear change, high quality, no music
+hpmdrift|_|9|Inside a tuned four cylinder car cruising at constant high RPM, steady buzzing engine drone, unchanging pitch, uninterrupted, high quality, no music
+hpmdevriye|_|9|Steady continuous sedan car engine at constant medium RPM, onboard recording, no gear change, high quality, no music
+hpmsuper|_|9|Steady continuous V10 supercar engine at constant high RPM, onboard recording, no gear change, high quality, no music
+hpmagir|_|9|Steady continuous heavy diesel armored truck engine at constant RPM, onboard, no gear change, high quality, no music
+hpmsiren|_|9|Continuous police car siren wailing up and down, single siren, dry close recording, no music
+hpmheli|_|9|Continuous helicopter hovering overhead, steady rotor blade chop, no music
+hpmyol|_|9|Continuous wind and tire noise of a car driving fast on a highway, inside view, steady, no engine, no music
+hpasehir|_|30|City street at night ambience, distant traffic, passing cars, field recording, no music
+hpaliman|_|30|Harbour and factory ambience, distant machinery hum, seagulls, metal clanks, field recording, no music
+hpakanyon|_|30|Wide canyon ambience, wind echoing between rock walls, distant hawk, field recording, no music
+hpaus|_|30|Military air base ambience, distant jet engines and generators, field recording, no music
+hpacol|_|30|Desert ambience, dry wind blowing sand, field recording, no music
+hpabuz|_|30|Frozen lake ambience, icy wind and ice cracking softly, field recording, no music
+hpasahil|_|30|Coastal road ambience, sea waves and forest birds, field recording, no music
+hpatunel|_|30|Long road tunnel ambience, echoing traffic rumble and ventilation fans, field recording, no music
+hpafirtina|_|30|Mountain storm ambience, heavy rain, wind and distant thunder, field recording, no music
+hpaacikyol|_|30|Open highway ambience at dawn, wide wind and distant cars, field recording, no music

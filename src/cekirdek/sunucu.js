@@ -4,7 +4,7 @@
 import { kucukHarf } from './dil';
 import { oyunBul, OYUNLAR } from '../oyunlar';
 import { ulkeAdi } from '../veri/ulkeler';
-import { yeniMasa, baslat, hamleYap, botHamlesi, masaGorunumu, izleyiciGorunumu, ipucu, elendiMi } from './masa';
+import { yeniMasa, baslat, hamleYap, botHamlesi, masaGorunumu, izleyiciGorunumu, ipucu, elendiMi, baglam } from './masa';
 
 export const BOT_ADLARI = ['Defne', 'Kerem', 'Nehir', 'Aras', 'Zeynep', 'Toprak', 'Leyla', 'Ozan', 'İpek', 'Deniz', 'Selim', 'Yaman'];
 export const HIZLAR = { yavas: 3200, normal: 1900, hizli: 900 };
@@ -13,6 +13,7 @@ const KISA_ARKA = 3000; // arka plana geçişten sonra bu kadar çabuk kopan ba�
 const KAPANMA = 600; // saniye: bağlantısı kopup dönmeyen oyuncu masadan kalkar, boş kalan masa kapanır
 const AD_KURALI = /^(?=.*[^_-])[A-Za-z0-9_çğıöşüÇĞİÖŞÜâîûÂÎÛ-]{3,16}$/;
 const kucuk = (s) => kucukHarf(String(s || '').trim());
+const o_canli = (m) => { const o = oyunBul(m.oyun); return !!(o.canli && o.canli(m.d)); };
 export const TURLAR = ['Çeyrek final', 'Yarı final', 'Final'];
 export const turnuvaOyunlari = () => OYUNLAR.filter((o) => o.enAz <= 2 && o.enCok >= 2 && (!o.sayilar || o.sayilar.includes(2)));
 export const seviye = (p) => Math.floor(Math.sqrt((p || 0) / 40)) + 1;
@@ -39,7 +40,7 @@ export class SunucuCekirdegi {
     for (const id in this.masalar) if (!oyunBul(this.masalar[id].oyun)) delete this.masalar[id];
     this.sikayetler = (durum && durum.sikayetler) || [];
     this.oturumlar = {}; // oturum → hesap anahtarı
-    this.saat = {}; this.kopSaat = {};
+    this.saat = {}; this.kopSaat = {}; this.canliAn = {};
     this.cagrilar = {}; // kayıtlı oyuna çağrılar: yalnız bellekte durur, cevap gelince ya da süre dolunca silinir
   }
 
@@ -154,7 +155,7 @@ export class SunucuCekirdegi {
   // Oyun sürerken izlemekten vazgeçen, oyun bitince boş yere oturmak için sıraya yazılır (m.oturacak)
   siraSil(m, h) { if (m.oturacak) m.oturacak = m.oturacak.filter((x) => x !== h); }
   otur(m, h) { const x = this.hesaplar[h]; m.izleyen = m.izleyen.filter((q) => q !== h); this.siraSil(m, h); m.koltuklar.push({ ad: x.ad, h, simge: x.simge }); }
-  masaSil(m, neden) { (m.izleyen || []).forEach((h) => this.ilet(h, 'cikarildin_masa', neden)); this.iptal(this.saat[m.id]); this.iptal(this.kopSaat[m.id]); delete this.masalar[m.id]; }
+  masaSil(m, neden) { (m.izleyen || []).forEach((h) => this.ilet(h, 'cikarildin_masa', neden)); this.iptal(this.saat[m.id]); this.iptal(this.kopSaat[m.id]); delete this.canliAn[m.id]; delete this.masalar[m.id]; }
 
   // ---- yardımcılar
   profil(h) {
@@ -253,6 +254,7 @@ export class SunucuCekirdegi {
       this.saat[m.id] = this.sonra(() => { if (this.masalar[m.id] === m && m.ara) this.araBitir(m); }, Math.max(0, m.ara.son - this.simdi()));
       return;
     }
+    if (o_canli(m)) return this.canliSur(m);
     const s = m.koltuklar[m.d.sira];
     if (!s) return;
     const bot = s.bot || s.ayrildi || s.vekil;
@@ -266,6 +268,22 @@ export class SunucuCekirdegi {
       this.hamleSonrasi(m);
     }, bekle);
   }
+  // Gerçek zamanlı oyun: saniyede beş kez geçen süre kadar ilerletilir, her oyuncuya kendi durumu yollanır. Koltuğunda gerçek oyuncu bağlı değilse arabasını hemen bot sürer
+  canliSur(m) {
+    const o = oyunBul(m.oyun), an = this.simdi(), c = (this.canliAn[m.id] = this.canliAn[m.id] || { son: 0, izle: 0, yaz: an });
+    if (an - c.son > 3000) { if (c.son || m.canliBasladi) o.canliDevam(m.d); c.son = an; } m.canliBasladi = true;
+    this.saat[m.id] = this.sonra(() => {
+      if (this.masalar[m.id] !== m || m.durum !== 'oynaniyor' || !o.canli(m.d)) return;
+      const t = this.simdi(), sn = Math.min(1, Math.max(0, (t - c.son) / 1000)); c.son = t; let l = [];
+      try { l = o.canliAdim(baglam(m), sn, (k) => { const q = m.koltuklar[k]; return !!(q.bot || q.ayrildi || q.vekil || (this.kopmaBekle > 0 && !this.cevrimici(q.h))); }); } catch (e) { console.warn('canli', m.oyun, e); }
+      if (m.durum === 'bitti') { delete this.canliAn[m.id]; delete m.canliBasladi; m.hamleNo++; return this.hamleSonrasi(m); }
+      this.canliIlet(m, l);
+      if (t - c.izle > 2000 && (m.izleyen || []).length) { c.izle = t; for (const h of m.izleyen) this.ilet(h, 'masa', this.masaGoster(m, h)); }
+      if (t - c.yaz > 15000) { c.yaz = t; this.yaz(); }
+      this.canliSur(m);
+    }, 200);
+  }
+  canliIlet(m, l = [], yalniz) { const o = oyunBul(m.oyun); m.koltuklar.forEach((q, k) => { if (q.h && !q.ayrildi && (yalniz === undefined || yalniz === k)) this.ilet(q.h, 'canli', { id: m.id, s: o.canliGoster(m.d, k), o: o.canliOlay(m.d, k, l) }); }); }
   araBitir(m) { delete m.ara; this.zamanla(m); this.masaIlet(m); this.yaz(); }
   hamleSonrasi(m) {
     if (m.durum === 'bitti' && !m.islendi) this.sonucIsle(m);
@@ -680,6 +698,12 @@ const ISTEK = {
     if (e) olmaz(e);
     if (eski && m.durum === 'oynaniyor') m.geri = [...(m.geri || []), eski].slice(-20);
     this.hamleSonrasi(m);
+  },
+  // Canlı oyunda dokunuş: hemen işler, sonucu beklemeden yalnız dokunana yollanır
+  canli({ g } = {}, ben) {
+    const m = this.masaZorunlu(ben), k = this.koltugu(m, ben), o = oyunBul(m.oyun);
+    if (k < 0 || m.durum !== 'oynaniyor' || !o.canli || !o.canli(m.d) || m.koltuklar[k].vekil) return { oldu: false };
+    const oldu = !!o.canliGirdi(m.d, k, g); this.canliIlet(m, [], k); return { oldu };
   },
   ipucu(_, ben) {
     const m = this.masaZorunlu(ben), k = this.koltugu(m, ben), o = oyunBul(m.oyun);

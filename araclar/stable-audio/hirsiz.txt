@@ -1,0 +1,81 @@
+# Hırsız Polis sesleri: ad|saniye (kesim)|tarif. hp+söz: sürüşün olayları (tarif, olayın sürüşte ne yaptığını anlatır), hpc: çarpma, hpo: yol olayı, hpm: hıza göre perdesi değişen döngüler, hpa: bölge ortamı
+# Üretirken eklenen: , car racing game sound effect, realistic organic foley, starts immediately, close microphone, detailed, high quality, no music, no speech
+hpbarikat|1.2|Heavy metal police barricade slammed down onto asphalt, metal clang
+hpkapan|1.1|Metal spike strip thrown and unrolling across asphalt, sharp metallic rattle
+hpkamyon|1.2|Loud deep truck air horn honking
+hparaba|0.8|Car horn honking once, short
+hpkoni|1.1|Road construction jackhammer hitting asphalt
+hpkapi|1.3|Factory roller shutter gate closing fast, rattling metal
+hpvinc|1.3|Harbour crane steel chain swinging and creaking
+hpkaya|1.4|Rocks and stones falling and rolling down
+hphangar|1.4|Huge hangar door sliding shut with rumbling motor
+hptrafo|1.0|Electrical transformer sparking and buzzing
+hpcokme|1.5|Concrete bridge cracking and crumbling
+hpgayzer|1.3|Geyser erupting, water and steam bursting upwards
+hptren|1.6|Train horn blowing near a railroad crossing
+hpcali|0.9|Dry bushes and branches rustling hard
+hpviraj|1.0|Car tires squealing in a tight corner
+hpyag|0.9|Bucket of thick liquid splashed on the ground
+hpiyi|0.8|Small metal gas cylinder ringing as it is tapped
+hpcbarikat|1.6|Car smashing into a metal barricade at high speed, metal and glass
+hpckamyon|1.6|Car colliding with a heavy truck, deep massive metal crunch
+hpcaraba|1.4|Two cars colliding, bumper crunch and glass shattering
+hpckoni|1.0|Car running over hollow plastic cones, plastic thumps
+hpckapi|1.5|Car crashing into a corrugated metal shutter, loud rattling bang
+hpcvinc|1.5|Heavy steel hook hitting a car roof, big metallic thud
+hpckaya|1.5|Big rock smashing onto a car hood, stone and metal impact
+hpchangar|1.6|Car slamming into a thick steel door, booming metal impact
+hpccokme|1.8|Car falling through collapsing concrete debris, crumbling and crashing
+hpctren|1.8|Train hitting a car, huge metal crash
+hpccali|0.9|Car driving through bushes, branches snapping
+hpbastin|1.2|Tire bursting and flapping on asphalt
+hpsavruldu|1.6|Car spinning out, long tire screech
+hpemp|1.3|Electric shock zap shutting down a car, power dying
+hpdrift|1.3|Sports car drifting, tires skidding on asphalt
+hpgecis|0.8|Car passing by very fast, whoosh
+hpyarildi|1.6|Truck crashing through a metal fence
+hpindi|0.9|Car landing hard on its wheels after a jump, suspension thud
+hptik|0.3|Single short warning beep of a parking sensor
+hpucus|1.2|Big whoosh of air passing by
+hpnitroal|0.9|Pressurized gas bottle filling, quick hiss and click
+hptamir|1.1|Impact wrench tightening car wheel bolts
+hpayrim|1.0|Car turn signal indicator clicking three times
+hpkol|1.0|Car tires driving onto a gravel road
+hptelsiz|0.8|Police radio squelch, short static click
+hpnitro|1.7|Nitrous boost igniting in a race car, roaring jet blast
+hpnitroyok|0.6|Short puff of air and a click
+hpduman|1.4|Smoke canister bursting and hissing
+hpsessiz|1.3|Electric car motor winding down to silence, soft whir
+hptampon|0.9|Heavy steel plate locking into place
+hpyagat|1.0|Liquid gushing out of a pipe onto the road
+hpparazit|1.2|Radio signal jammed, crackling static interference
+hpyukle|1.1|Air compressor filling a tank with a loud hiss
+hpkur|0.7|Police walkie talkie button press and click
+hppusu|1.2|Several police car doors slamming one after another
+hphelikur|1.6|Helicopter flying close overhead
+hpyandan|1.2|Metal scraping against metal, car bodies grinding
+hpyakin|1.0|Fast police siren yelp very close
+hpsiren|1.5|Police car siren wailing
+hpyikildi|2.0|Car crash, car flips over, metal crushing and glass breaking
+hpazcan|1.2|Old broken car engine coughing and rattling
+hpserit|0.5|Quick tire swerve on asphalt, short chirp
+hpfren|0.8|Car braking hard, short tire skid
+hpgaz|0.8|Car engine revving up quickly
+hpgeri|0.4|Single starting light relay click with a short beep
+hpbasla|1.6|Race car launching, tires spinning and engine roaring
+hpbolge|0.9|Car driving over a speed bump, double thump
+hpoyagmur|1.8|Loud thunderclap followed by heavy rain
+hpodalga|1.4|Several cars honking in heavy traffic
+hpokonvoy|1.8|Convoy of heavy trucks rumbling past with horns
+hpodevriye|1.6|Helicopter flying by in the distance
+hpoduzluk|1.4|Strong wind noise through an open car window at high speed
+hpotakviye|1.6|Several police sirens joining in
+hporuzgar|1.6|Strong gust of wind hitting a car
+hpoistasyon|1.2|Fuel pump nozzle filling a car at a gas station
+hparac|1.4|Car door slams and the engine starts
+hpekip|0.7|Tool dropped into a metal toolbox
+hpkacti|2.6|Sports car speeding away into the distance, engine fading, crowd cheering
+hpyakalandi|2.4|Police cars braking around a car, siren and handcuffs clicking shut
+hpdagildi|2.4|Car exploding and breaking apart, debris falling
+hpkazan|2.8|Crowd cheering at a street race while car horns celebrate
+hpkaybet|2.2|Car engine sputtering to a stop, handbrake pulled, slow exhale of steam

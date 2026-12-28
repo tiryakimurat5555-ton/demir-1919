@@ -13,7 +13,7 @@ const sira = {}; // aynı ses üst üste gelince ikinci oynatıcı
 let hazir = false;
 
 // keepAudioSessionActive: kısa ses bitince iPhone ses kanalını kapatıp konuşmayı kısmasın
-const yeniOynatici = (ad) => createAudioPlayer(K[ad] || { uri: adres(ad) }, Platform.OS === 'ios' ? { keepAudioSessionActive: true } : undefined);
+export const yeniOynatici = (ad) => createAudioPlayer(K[ad] || { uri: adres(ad) }, Platform.OS === 'ios' ? { keepAudioSessionActive: true } : undefined);
 const havuz = havuzKur({ yarat: (a) => yeniOynatici(a.split('|')[0]), sinir: Platform.OS === 'android' ? 12 : 60, bekleme: Platform.OS === 'ios' ? 1500 : 0 });
 // Sessiz döngünün oynatıcısı burada tutulur: tutulmazsa bellekten silinir, döngü susar ve VoiceOver konuşurken sesler kısılıp kesilir (19.3'te böyle bozuldu)
 let sessizP = null;
@@ -81,15 +81,16 @@ function yurut(p, hedef, bitince) {
   ortamZaman = setInterval(() => { try { v += adim; p.volume = Math.max(0, Math.min(1, v)); } catch (e) {} if (++n >= 12) { clearInterval(ortamZaman); if (bitince) bitince(); } }, 60);
 }
 const sil = birak;
-const PAKET_ON = { kaos: 'k', sonviraj: 'v', demirtaht: 'd', olayufku: 'u', bogaz: 'y' };
+const PAKET_ON = { kaos: 'k', sonviraj: 'v', demirtaht: 'd', olayufku: 'u', bogaz: 'y', hirsiz: 'h' };
 export function ortam(oyun) {
   const on = oyun && PAKET_ON[oyun.split(':')[0]]; if (on && ayarOku().ses) hazirla(on);
-  const ad = oyun ? ortamAdi(oyun) : null, v = ayarOku().ortam || 0, yeni = ad && K[ad] && v ? ad : null;
+  const ad = oyun ? ortamAdi(oyun) : null, v = ayarOku().ortam || 0, yeni = ad && (K[ad] || paketli(ad)) && v ? ad : null;
   if (yeni === ortamAd) { if (ortamP && v !== ortamSes) { ortamSes = v; yurut(ortamP, v); } return; }
   if (giden) { sil(giden); giden = null; } // sönmekte olan eski ortam yarıda kalıp çalmayı sürdürmesin
   const eski = ortamP; ortamP = null; ortamAd = yeni; ortamSes = v; clearInterval(ortamZaman);
   if (eski) { if (yeni) sil(eski); else { giden = eski; yurut(eski, 0, () => { sil(eski); giden = null; }); } }
   if (!yeni) return;
+  if (!K[yeni] && !adres(yeni)) { ac(yeni).then(() => { if (ortamAd === yeni && !ortamP) { ortamAd = null; ortam(oyun); } }, () => {}); return; } // paketteki ortam: açılınca başlar
   try { const p = yeniOynatici(yeni); p.loop = true; p.volume = 0; p.play(); ortamP = p; yurut(p, v); } catch (e) { ortamP = null; }
 }
 AppState.addEventListener('change', (s) => { if (!ortamP) return; try { if (s === 'active') ortamP.play(); else if (s === 'background') ortamP.pause(); } catch (e) {} });

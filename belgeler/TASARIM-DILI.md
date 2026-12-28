@@ -88,6 +88,12 @@ Bir bilgi ekranda bir kez okunur:
 - Kazanınca Kutlama (src/arayuz/kutlama.js) bir kez renkli nokta döker; ekran okuyucu görmez, hareketi azalt açıksa çizilmez.
 - Menü'de Online oyuncular (alfabetik) ve Ayarlar vardır; masada sekmeler olmadığı için Mesajlar ve Arkadaşlar da eklenir. Oyuncu satırına dokunmak profilini açar, rotorda yapılabilecekler vardır. Sohbetlerde yazı kutusu üstte, en yeni yazı ilk sırada. Oyuncuyla yapılabilecek her iş tek listeden gelir (kisiEylemleri).
 
+## Canlı oyun ekranı (Canli.js)
+- Üstte tek durum kutusu: son duyuru, uzaklık, hız ve can. Dokununca hepsi okunur, rotorunda üç kısa okuma vardır. Ortada yolun kendisi, altta yeri ve adı hiç değişmeyen düğmeler.
+- Yolun çizildiği alan iPhone'da doğrudan dokunma alanıdır: tek parmakla çekmek şerit ve hız değiştirir, iki dokunuş asıl işi yapar. Android'de ayarlanabilir öğedir. Aynı işler düğmelerde de vardır.
+- Hazır olmayan düğme soluktur ama basılır; basınca nedeni söylenir. Bekleme süresi yalnız yazıda durur, etikete girmez.
+- Söz en çok birkaç sözcüktür ve önce ne olduğunu, sonra ne yapılacağını söyler ("Barikat, sol açık"). Önemli söz öncekini keser; önemsizi araya girmez. Uyarının sesi engelin bulunduğu yandan gelir.
+
 ## Hareket
 Yalnız bir şeyin değiştiğini göstermek için: taş basılınca iner, yere düşen kart yerine oturur, zar döner. 200 milisaniyeyi geçmez
 (zar 450). Telefonda hareketi azalt açıksa hiçbiri oynatılmaz.

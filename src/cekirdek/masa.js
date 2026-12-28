@@ -73,6 +73,8 @@ export function baglam(m) {
     yap: (k, metin, ses, kendine, sus) => olay(`${m.koltuklar[k].ad} ${metin}.`, ses, k, { [k]: buyuk(kendine || metin.replace('sırasını', 'sıranı').replace('filosunu', 'filonu').replace(/([dt][ıiuü])(?= ve |, |: |$)/g, '$1n')) + '.' }, sus),
     // Yalnız bir koltuğun duyacağı bilgi
     ozel: (k, metin, ses, sus) => olay(null, ses, k, { [k]: metin }, sus),
+    // Canlı oyunda yalnız izleyenlerin duyacağı; oyuncular kendi ekranında başka sözle duyar
+    izle: (metin, ses) => { olay(buyuk(metin), ses); m.olaylar[m.olaylar.length - 1].izle = 1; },
     // Bir tur bitti, yenisi kuruluyor. Yeni turun olayları (no'su bundan büyük olanlar) ve kartları ara bitene dek kimseye gitmez
     ara: (ad, oy) => { m.ara = { ad, bas: m.hamleBas || 0, no: m.no, hazir: [], ...(oy ? { oy } : {}) }; }, // oy: arada oyuncu satırında yazacaklar
     sonraki: (k, adim = 1) => (((k + adim) % b.n) + b.n) % b.n,
@@ -164,6 +166,7 @@ export function ipucu(m, k) {
 }
 
 export function botHamlesi(m) {
+  { const o = oyunBul(m.oyun); if (o.canli && o.canli(m.d)) return void o.canliAdim(baglam(m), 1, () => true); } // sunucusuz oynatılan masa: iki arabayı da bot sürer
   const k = m.d.sira;
   const o = oyunBul(m.oyun);
   const b = baglam(m);
@@ -201,7 +204,7 @@ export function masaGorunumu(m, k) {
     id: m.id, oyun: m.oyun, kuran: m.kuran, acik: m.acik, ayar: m.ayar, durum: m.durum, ben: k, sonuc: m.sonuc,
     hamleNo: m.hamleNo, no: m.no, sohbet: m.sohbet,
     koltuklar: m.koltuklar.map((x) => ({ ad: x.ad, bot: !!x.bot, ayrildi: !!x.ayrildi })),
-    olaylar: m.olaylar.filter((x) => x.m || (x.ozel && x.ozel[k])).map((x) => ({ no: x.no, m: eksi(banaGore((x.ozel && x.ozel[k]) || x.m, m.koltuklar[k].ad)), ses: x.ses, ben: x.kim === k, sus: x.sus === true || (x.sus === 'diger' && x.kim !== k) || undefined })),
+    olaylar: m.olaylar.filter((x) => !x.izle && (x.m || (x.ozel && x.ozel[k]))).map((x) => ({ no: x.no, m: eksi(banaGore((x.ozel && x.ozel[k]) || x.m, m.koltuklar[k].ad)), ses: x.ses, ben: x.kim === k, sus: x.sus === true || (x.sus === 'diger' && x.kim !== k) || undefined })),
     sira: m.d ? m.d.sira : -1,
   };
   if (m.d) { g.g = oyunBul(m.oyun).gorunum(baglam(m), k); g.g.bilgi = eksi(banaGore(g.g.bilgi, m.koltuklar[k].ad)); }

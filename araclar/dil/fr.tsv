@@ -7210,4 +7210,327 @@ Açılan perleri oku	Lire les combinaisons posées
 Henüz elini açan yok.	Personne n'a encore ouvert.
 Okey {0}. Ortada {1} taş var. Açmak için en az {2} ya da {3} çift gerekir. {4}. el, toplam {5}.	Okey {0}. Il y a {1} tuiles au centre. Pour ouvrir, il faut au moins {2} ou {3} paires. Manche {4} sur {5}.
 atarsan 101 ceza	101 de pénalité si tu le jettes
-{0} attı: {1}	{0} a jeté : {1}
+{0} kilometre	{0} kilomètres
+Bitişe {0}	{0} avant l’arrivée
+Hırsız {0} metre önde, {1} şeritte	Voleur {0} mètres devant, voie {1}
+Hırsız {0} metre önde	Voleur {0} mètres devant
+Hırsız {0} metre geride, {1} şeritte	Voleur {0} mètres derrière, voie {1}
+Hırsız {0} metre geride	Voleur {0} mètres derrière
+Polis {0} metre önde, {1} şeritte	Police {0} mètres devant, voie {1}
+Polis {0} metre önde	Police {0} mètres devant
+Polis {0} metre geride, {1} şeritte	Police {0} mètres derrière, voie {1}
+Polis {0} metre geride	Police {0} mètres derrière
+Canın {0}, hırsızın canı {1}	Ta vie {0}, vie du voleur {1}
+Canın {0}	Ta vie {0}
+Enerji {0}	Énergie {0}
+Nitro {0}	Nitro {0}
+{0} şerit, {1}	voie {0}, {1}
+orta hız	vitesse moyenne
+tam gaz	plein gaz
+fren	frein
+{0}, {1}. Yol ayrımına {2} metre: {3}	{0}, {1}. Bifurcation dans {2} mètres : {3}
+{0}. Yol ayrımına {1} metre: {2}	{0}. Bifurcation dans {1} mètres : {2}
+Hazırlan	Prépare-toi
+Aradaki uzaklık	Distance
+Can ve güç	Vie et puissance
+Bölge ve yol ayrımı	Zone et bifurcation
+Sola	Gauche
+Yavaşla	Ralentir
+Sağa	Droite
+{0}, {1} enerji	{0}, {1} d’énergie
+{0} sn	{0} s
+Nitro	Nitro
+hazır	prêt
+Hırsız Polis	Gendarmes et voleurs
+{0} km, hırsız {1} m	{0} km, voleur {1} m
+{0} km, polis {1} m	{0} km, police {1} m
+{0} km/s, can {1}, enerji {2}	{0} km/h, vie {1}, énergie {2}
+{0} km/s, can {1}, nitro {2}	{0} km/h, vie {1}, nitro {2}
+Sürüş alanı	Zone de conduite
+Hırsız	Voleur
+hırsız	voleur
+polis	police
+{0} saniye	{0} secondes
+çok çabuk hızlanır	accélère très vite
+çabuk hızlanır	accélère vite
+yavaş hızlanır	accélère lentement
+Kovalamaca başladı	La poursuite a commencé
+Polis çarptı: {0}	La police a percuté : {0}
+Hırsız çarptı: {0}	Le voleur a percuté : {0}
+Hırsız kapana bastı	Le voleur a roulé sur la herse
+Polis savruldu	La police a dérapé
+Hırsız barikatı yardı	Le voleur a forcé le barrage
+Hırsız nitro bastı	Le voleur utilise le nitro
+Hırsız duman bıraktı	Le voleur lâche de la fumée
+Hırsızın izi kayboldu	La trace du voleur est perdue
+Helikopter hırsızı görüyor	L’hélicoptère voit le voleur
+Hırsız kilitlendi	Le voleur est bloqué
+Polis hırsıza yandan çarptı	La police a percuté le voleur
+Polis hırsızın yanında	La police est à côté du voleur
+Hırsız kurtuldu	Le voleur s’est dégagé
+Polis arabası devre dışı	Voiture de police hors service
+Yedek ekip yolda	Équipe de réserve en route
+Hırsızın canı azaldı	Le voleur a peu de vie
+Yarı yol	Mi-chemin
+Son 1 kilometre	Dernier kilomètre
+{0} {1} kilometreyi {2} içinde tamamlayıp kaçtı.	{0} a parcouru {1} kilomètres en {2} et s’est échappé.
+{0} kilometreyi {1} içinde tamamlayıp kaçtın.	Tu as parcouru {0} kilomètres en {1} et tu t’es échappé.
+Hırsız kaçtı, süresi {0}.	Le voleur s’est échappé, temps {0}.
+{0} hırsızı yakaladı, bitişe {1} kilometre kalmıştı.	{0} a attrapé le voleur à {1} kilomètres de l’arrivée.
+Hırsızı yakaladın, bitişe {0} kilometre kalmıştı.	Tu as attrapé le voleur à {0} kilomètres de l’arrivée.
+Yakalandın, bitişe {0} kilometre kalmıştı.	Tu as été attrapé à {0} kilomètres de l’arrivée.
+{0} arabasını parçaladı, bitişe {1} kilometre kalmıştı.	{0} a détruit sa voiture à {1} kilomètres de l’arrivée.
+Araban dağıldı, bitişe {0} kilometre kalmıştı.	Ta voiture a été détruite à {0} kilomètres de l’arrivée.
+Hırsızın arabası dağıldı, bitişe {0} kilometre kalmıştı.	La voiture du voleur a été détruite à {0} kilomètres de l’arrivée.
+Süre doldu, hırsız kaçamadı.	Temps écoulé, le voleur ne s’est pas échappé.
+kaçtı	échappé
+arabası dağıldı	voiture détruite
+yakalandı	attrapé
+yakaladı	a attrapé
+yakalayamadı	n’a pas attrapé
+Gerçek zamanlı kovalamaca. Biriniz üç şeritli yolda kaçar, öbürü kovalar, yolunu keser ve yakalamaya çalışır.	Poursuite en temps réel. L’un fuit sur une route à trois voies, l’autre le poursuit, lui barre la route et tente de l’attraper.
+Sıra yoktur, iki araba da aynı anda sürülür. Hırsız yolun sonuna varırsa kazanır. Polis hırsızı yakalarsa ya da arabasını dağıtırsa kazanır.	Il n’y a pas de tours, les deux voitures roulent en même temps. Le voleur gagne s’il atteint le bout de la route. La police gagne si elle l’attrape ou détruit sa voiture.
+Yolda üç şerit vardır: sol, orta, sağ. İleride bir engel varsa hangi şeritlerin açık olduğu söylenir. Kapalı şeritte kalan çarpar, can ve hız kaybeder.	La route a trois voies : gauche, centrale, droite. Quand il y a un obstacle devant, on annonce les voies libres. Qui reste sur une voie fermée percute l’obstacle et perd de la vie et de la vitesse.
+Üç hız vardır: fren, orta hız ve tam gaz. Keskin virajda fren yapan hırsız drift atar ve nitro kazanır, tam gaz giren hasar alır. Tren geçerken fren yapılır, nitroyla da kaçılır.	Il y a trois vitesses : frein, vitesse moyenne et plein gaz. Le voleur qui freine dans un virage serré dérape et gagne du nitro, celui qui entre plein gaz prend des dégâts. Au passage du train, on freine, ou on passe au nitro.
+Ekran okuyucuyla sürüş alanına parmağını koyup sola ya da sağa çekersen şerit, yukarı ya da aşağı çekersen hız değişir. İki kez dokunmak hırsızda nitro basar, poliste barikat kurar. Aynı işler alttaki düğmelerde de vardır.	Avec le lecteur d’écran, pose le doigt sur la zone de conduite : glisser à gauche ou à droite change de voie, vers le haut ou le bas change la vitesse. Toucher deux fois lance le nitro pour le voleur et pose un barrage pour la police. Les boutons du bas font la même chose.
+Nitro 40 birimdir ve 3,5 saniye sürer. Tam gazda yavaş yavaş dolar, yoldan ve driftten kazanılır.	Le nitro coûte 40 unités et dure 3,5 secondes. Il se recharge lentement plein gaz et se gagne sur la route et en dérapant.
+Yakalama: polis 12 metreden yakınken 4 saniye dolarsa hırsız yakalanır. Bip sesi sıklaşır. Uzaklaşan hırsızın sayacı sıfırlanır. Polis yan yanayken hırsızın şeridine girerse çarpar, 8 ile 15 arası hasar verir.	Capture : si la police reste à moins de 12 mètres pendant 4 secondes, le voleur est attrapé. Des bips marquent le compte. S’éloigner remet le compteur à zéro. Si la police entre dans la voie du voleur alors qu’elle est à côté, elle le percute pour 8 à 15 dégâts.
+Polis çok hasar alırsa arabası devre dışı kalır, 8 saniye sonra 220 metre geriden yedek ekip gelir.	Si la police subit trop de dégâts, sa voiture est hors service et une équipe de réserve arrive 8 secondes plus tard, 220 mètres derrière.
+{0}, polis: {1} enerji, {2} saniyede bir. {3}.	{0}, police : {1} d’énergie, toutes les {2} secondes. {3}.
+{0}, hırsız: {1} saniyede bir. {2}.	{0}, voleur : toutes les {1} secondes. {2}.
+Her 2 kilometrede yol üçe ayrılır. Bulunduğun şerit gireceğin koldur. Kolların yeri her oyunda karışır. Ayrı kollara giren iki araba birbirine dokunamaz, yollar 600 metre sonra birleşir.	Tous les 2 kilomètres, la route se divise en trois. La voie où tu es donne la branche que tu prends. Les branches sont mélangées à chaque partie. Deux voitures sur des branches différentes ne peuvent pas se toucher, et les routes se rejoignent 600 mètres plus loin.
+Yolda nitro ve tamir bulunur: söylenen şeritten geçen hırsız alır. Yağmur, kamyon konvoyu, helikopter devriyesi gibi olaylar kendiliğinden çıkar.	Il y a du nitro et des réparations sur la route : le voleur les prend en passant sur la voie annoncée. Des événements comme la pluie, un convoi de camions ou une patrouille en hélicoptère surviennent d’eux-mêmes.
+Bağlantısı kopan ya da uygulamadan çıkan oyuncunun arabasını dönene kadar bot sürer.	Si un joueur perd la connexion ou quitte l’application, un bot conduit sa voiture jusqu’à son retour.
+Hırsız: {0}	Voleur : {0}
+{0}, {1} can, {2} nitro, {3}. {4}, {5} saniyede bir: {6}.	{0}, {1} de vie, {2} de nitro, {3}. {4}, toutes les {5} secondes : {6}.
+Polis: {0}	Police : {0}
+{0}, {1} can, saniyede {2} enerji, {3}. {4}.	{0}, {1} de vie, {2} d’énergie par seconde, {3}. {4}.
+Yol ayrımları	Bifurcations
+Kim kaçar	Qui fuit
+Her oyunda değişir	Change à chaque partie
+Masayı kuran	Créateur de la table
+Öbür oyuncu	L’autre joueur
+Başlangıçta ara	Écart de départ
+Engel uyarısı	Alerte d’obstacle
+2,5 saniye önce	2,5 secondes avant
+3,5 saniye önce	3,5 secondes avant
+4,5 saniye önce	4,5 secondes avant
+{0} hırsız, {1} polis.	{0} est le voleur, {1} la police.
+Sen hırsızsın.	Tu es le voleur.
+Sen polissin.	Tu es la police.
+arabasını seçti: {0}	a choisi une voiture : {0}
+Arabanı seçtin: {0}	Tu as choisi ta voiture : {0}
+{0} alındı.	{0} : pris.
+{0} hazır.	{0} : prêt.
+Ekipmanın: {0}.	Ton équipement : {0}.
+Kovalamaca	Poursuite
+{0} metre	{0} mètres
+Hırsızın canı	Vie du voleur
+Bölge	Zone
+{0}, {1} saniyede bir	{0}, toutes les {1} secondes
+{0}, {1} can, {2} nitro, {3}. {4}: {5}	{0}, {1} de vie, {2} de nitro, {3}. {4} : {5}
+{0}, {1} can, {2} nitro, {3}. {4}	{0}, {1} de vie, {2} de nitro, {3}. {4}
+{0}, {1} can, {2}. {3}: {4}	{0}, {1} de vie, {2}. {3} : {4}
+{0}, {1} can, {2}. {3}	{0}, {1} de vie, {2}. {3}
+{0} arabanı seç	{0}, choisis ta voiture
+Ekipman seç, {0} kaldı	Choisis l’équipement, encore {0}
+{0} ekipman seçiyor	{0} choisit l’équipement
+{0} araba seçiyor	{0} choisit une voiture
+Arabalar	Voitures
+Ekipman	Équipement
+hızlıdır	rapide
+yavaştır	lent
+helikopter göremez	invisible pour l’hélicoptère
+polis yanaşamaz	la police ne peut pas s’approcher
+virajlıdır	avec des virages
+önünde engel vardır	avec un obstacle
+polis bir süre yol kesemez	la police ne peut pas barrer la route un moment
+{0} nitro verir	donne {0} de nitro
+{0} can onarır	répare {0} de vie
+biraz yavaşlatır	ralentit un peu
+rüzgâr şeritten iter	le vent te pousse hors de la voie
+araba iki kez havalanır	la voiture décolle deux fois
+barikat ucuzdur	les barrages sont moins chers
+40 nitrosu olan üstünden atlar, olmayan bir engelle karşılaşır	avec 40 de nitro tu sautes par-dessus, sinon il y a un obstacle
+düz ve sakindir	droit et calme
+sol	gauche
+orta	centre
+sağ	droite
+Kara Şimşek	Éclair Noir
+Spor araba	Voiture de sport
+Duman perdesi	Écran de fumée
+Arkana duman bırakır, yakındaki polis 2,5 saniye savrulur	Lâche de la fumée derrière toi, la police proche dérape 2,5 secondes
+Sessiz Hayalet	Fantôme Silencieux
+Elektrikli araba	Voiture électrique
+Sessiz kaçış	Fuite silencieuse
+4 saniye iz bırakmaz: helikopter kaybeder, yakalama sayacı durur	4 secondes sans trace : l’hélicoptère te perd, le compteur s’arrête
+Demir Boğa	Taureau de Fer
+Zırhlı araba	Voiture blindée
+Kıran tampon	Pare-chocs bélier
+5 saniye içindeki ilk barikatı hasarsız ve hızını kesmeden yarar	Force le premier barrage dans les 5 secondes sans dégât ni perte de vitesse
+Sokak Tilkisi	Renard des Rues
+Drift arabası	Voiture de drift
+Çift şerit kayışı	Double glissade
+Bir uçtan öbür uca tek hamlede geçer, 25 nitro kazandırır	Passe d’un bord à l’autre d’un coup, rapporte 25 de nitro
+Devriye	Patrouille
+Dengeli polis arabası	Voiture de police équilibrée
+Barikat 28 enerjiye kurulur	Le barrage coûte 28 d’énergie
+Otoban Takip	Poursuite d’Autoroute
+Süper spor polis arabası	Supercar de police
+Hırsızı 3 saniyede yakalar	Attrape le voleur en 3 secondes
+Zırhlı Ekip	Unité Blindée
+Ağır polis arabası	Voiture de police lourde
+Yandan çarpınca iki kat hasar verir	Percuter fait le double de dégâts
+Siber Kruvazör	Cybercroiseur
+Elektrikli komuta arabası	Voiture de commandement électrique
+Elektrik kilidi ucuzdur, helikopter 4 saniye uzun kalır	Le verrou électrique est moins cher, l’hélicoptère reste 4 secondes de plus
+Barikat	Barrage
+400 metre ileride hırsızın şeridini ve bir şerit daha kapatır, bir şerit hep açık kalır	Ferme la voie du voleur et une autre 400 mètres plus loin, une voie reste toujours libre
+Çivili kapan	Herse
+300 metre ileride, senin bulunduğun şeride. Basan 15 hasar alır, 4 saniye yavaşlar	300 mètres plus loin, sur ta propre voie. Qui roule dessus prend 15 dégâts et ralentit 4 secondes
+Kamyon	Camion
+Senin bulunduğun şeritten hırsızın üstüne kamyon gelir	Un camion arrive sur le voleur par ta voie
+Helikopter	Hélicoptère
+12 saniye hırsızı gösterir ve biraz yavaşlatır	Montre le voleur pendant 12 secondes et le ralentit un peu
+Elektrik kilidi	Verrou électrique
+80 metreden yakınsan hırsızın nitrosunu ve ekipmanını 5 saniye kilitler	À moins de 80 mètres, bloque le nitro et l’équipement du voleur 5 secondes
+Pusu	Embuscade
+Sonraki yol ayrımının orta ya da sağ kolunun çıkışına barikat kurar	Pose un barrage à la sortie de la branche centrale ou droite de la prochaine bifurcation
+Yağ	Huile
+Bulunduğun şeridi kaygan yapar, oradan geçen polis savrulur	Rend ta voie glissante, la police qui y passe dérape
+Telsiz karıştırıcı	Brouilleur radio
+Polis 5 saniye yol kesemez	La police ne peut pas barrer la route pendant 5 secondes
+Nitro yükleme	Recharge de nitro
+Anında 45 nitro	45 de nitro tout de suite
+Acil tamir	Réparation rapide
+20 can onarır, 1,5 saniye biraz yavaşlatır	Répare 20 de vie, te ralentit un peu 1,5 seconde
+Şok tamponu	Pare-chocs renforcé
+3 saniye bütün çarpma hasarını yarıya indirir	Réduit de moitié les dégâts de choc pendant 3 secondes
+Rampa	Rampe
+Önündeki engelin üstünden atlarsın	Tu sautes par-dessus l’obstacle
+Kapan	Herse
+Araba	Voiture
+Kapı kapanıyor	Porte qui se ferme
+Vinç	Grue
+Kaya düşüyor	Chute de pierres
+Hangar kapısı	Porte du hangar
+Trafo	Transformateur
+Köprü çöküyor	Pont qui s’effondre
+Gayzer	Geyser
+Tren geçiyor	Passage du train
+Çalılık	Buissons
+Keskin viraj	Virage serré
+Kapı	Porte
+Kaya	Rocher
+Köprü	Pont
+Tren	Train
+Şehir merkezi	Centre-ville
+Çevre yolu	Route périphérique
+Tünel	Tunnel
+Fırtınalı dağ geçidi	Col de montagne orageux
+Barikat hattı	Ligne de barrages
+Son düzlük	Dernière ligne droite
+fabrika ve liman	usine et port
+kanyon	canyon
+askeri üs	base militaire
+eski köprüler	vieux ponts
+buz gölü	lac gelé
+sahil ve orman	côte et forêt
+kalabalık otoban	autoroute chargée
+ara sokak	ruelle
+geniş bulvar	grand boulevard
+şantiye	chantier
+ahşap köprü	pont en bois
+otoyol	voie rapide
+kıyı yolu	route côtière
+havalandırma tüneli	tunnel de ventilation
+ana tünel	tunnel principal
+servis çıkışı	sortie de service
+toprak yol	chemin de terre
+hızlı yol	route express
+benzinlik	station-service
+konteyner limanı	port à conteneurs
+otoban çıkışı	sortie d’autoroute
+kırık köprü	pont brisé
+Yağmur başladı, yol kaygan	Il pleut, la route est glissante
+Trafik yoğunlaştı	La circulation devient dense
+Kamyon konvoyu geliyor	Un convoi de camions arrive
+Polis helikopteri devriyede	Hélicoptère de police en patrouille
+Açık düzlük, hız sınırı yükseldi	Ligne droite dégagée, vitesse maximale plus élevée
+Polise takviye geldi, enerjisi hızlı doluyor	Renforts pour la police, son énergie remonte plus vite
+Sert rüzgâr, araba yalpalıyor	Vent fort, la voiture tangue
+Sağda yakıt istasyonu	Station-service à droite
+{0} açık	{0} libre
+{0} kapalı	{0} fermée
+Kaç!	Fuis !
+Kovala!	Poursuis-le !
+Gayzer {0} şeritte	Geyser sur la voie {0}
+Tren geçiyor, fren yap	Passage du train, freine
+Keskin viraj, yavaşla	Virage serré, ralentis
+Yağ {0} şeritte	Huile sur la voie {0}
+Çarptın: {0}, {1} hasar	Choc : {0}, {1} dégâts
+Kapana bastın, yavaşladın	Tu as roulé sur la herse, tu ralentis
+Savruldun	Tu as dérapé
+Elektrik çarptı, nitro kilitli	Choc électrique, nitro bloqué
+Elektrik çarptı	Choc électrique
+Drift, nitro kazandın	Dérapage, nitro gagné
+Virajı sert aldın, {0} hasar	Virage trop rapide, {0} dégâts
+Barikatı yardın	Tu as forcé le barrage
+Üstünden atladın	Tu as sauté par-dessus
+Hırsız engelin üstünden atladı	Le voleur a sauté l’obstacle
+Nitro {0} şeritte	Nitro sur la voie {0}
+Tamir {0} şeritte	Réparation sur la voie {0}
+Rüzgâr {0} şeride itti	Le vent te pousse sur la voie {0}
+Havadasın	Tu es en l’air
+{0} nitro aldın	Tu as pris {0} de nitro
+{0} can onarıldı	{0} de vie réparée
+Yol ayrımı. {0}	Bifurcation. {0}
+Sol	Gauche
+Orta	Centre
+Sağ	Droite
+Yolun: {0}	Ta route : {0}
+Hırsız {0} kola girdi, {1}	Le voleur a pris la branche {0}, {1}
+Hırsız başka kola girdi	Le voleur a pris une autre branche
+Yollar birleşti	Les routes se rejoignent
+Nitro yetmiyor	Pas assez de nitro
+Kilitli	Bloqué
+Yol kesilemiyor	Impossible de barrer la route
+{0} saniye sonra hazır	Prêt dans {0} secondes
+Enerji yetmiyor, {0} gerek	Pas assez d’énergie, il faut {0}
+Çok uzaksın	Tu es trop loin
+Duman bıraktın	Tu as lâché de la fumée
+İz bırakmıyorsun	Tu ne laisses aucune trace
+Sessiz kaçış bitti	Fin de la fuite silencieuse
+Tampon hazır	Pare-chocs prêt
+Yağ bıraktın	Tu as lâché de l’huile
+Telsizi karıştırdın	Tu as brouillé la radio
+Telsiz karıştı, 5 saniye yol kesilemez	Radio brouillée, pas de barrage pendant 5 secondes
+45 nitro yüklendi	45 de nitro rechargé
+20 can onarıldı	20 de vie réparée
+Şok tamponu açık	Pare-chocs renforcé actif
+Barikat kuruldu, {0} açık	Barrage posé, {0} libre
+Kapan {0} şeride atıldı	Herse sur la voie {0}
+Kamyon {0} şeritte	Camion sur la voie {0}
+Çıkışta pusu var	Embuscade à la sortie
+Pusu kuruldu: {0}	Embuscade posée : {0}
+Tepende helikopter var	Hélicoptère au-dessus de toi
+Helikopter gitti	L’hélicoptère est parti
+Helikopter ayrıldı	L’hélicoptère s’en va
+Nitro ve ekipman kilitlendi	Nitro et équipement bloqués
+Kilit açıldı	Verrou levé
+Polis yandan çarptı, {0} hasar	La police t’a percuté, {0} dégâts
+Yandan çarptın, {0} hasar verdin	Tu as percuté, {0} dégâts infligés
+Polis yanında, kaç!	La police est à côté de toi, fuis !
+Yakaladın, bırakma!	Tu le tiens, ne lâche pas !
+Kurtuldun	Tu t’es dégagé
+Hırsız uzaklaştı	Le voleur s’éloigne
+Polis yaklaştı	La police se rapproche
+Hırsıza yaklaştın	Tu es proche du voleur
+Araban devre dışı, 8 saniye sonra yedek ekip	Ta voiture est hors service, renfort dans 8 secondes
+Yedek ekip peşinde	Une équipe de réserve te poursuit
+Canın azaldı	Il te reste peu de vie
+Fren	Frein
+Orta hız	Vitesse moyenne
+Tam gaz	Plein gaz
+Gerçek zamanlı	Temps réel
+Bitişe {0} kilometre	{0} kilomètres avant l’arrivée

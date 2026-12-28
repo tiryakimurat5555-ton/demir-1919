@@ -67,6 +67,11 @@ Murat'ın tasarımı (27 Aralık). Sunucu sesi adıyla yollar, söz kuralı yokt
 - Plan yaparken çalan sesleri yalnız sahibi duyar; rakip mayın bıraktığını tek ortak sesten anlar, yerini anlamaz.
 - Tarifler araclar/stable-audio/bogaz.txt (üretirken ek konur, dosyanın başında yazar).
 
+## Hırsız Polis
+- Sürüş baştan sona sesle anlaşılır. Motorun perdesi hıza ve vitese göre değişir (src/ses/surus.js), polisin sireni yaklaştıkça yükselir, helikopter ve yol ayrı döngüdür. Her araba tipinin kendi motoru vardır (hpm…).
+- Uyarıların sol ve sağ hâli vardır (sonda s, g): ses engelin bulunduğu yandan gelir, iki şerit kapalıysa kapalı yanın ağırlığından. Şerit değiştirme sesi de gidilen yandadır.
+- hp… sürüş olayları, hpc… neye çarpıldığı, hpo… yol olayı, hpa… on bölgenin ortamı. Hepsi `hp` paketlerindedir. Tarifler hirsiz.txt ve hirsizdongu.txt; üretim toplu.py, tek vuruş seçimi kaossec.py, döngü, ortam ve yan sesler hirsizses.py.
+
 ## Oyunların kendi sesleri
 Her oyunun sesleri araclar/stable-audio/ozgu.txt'te, oyunun başlığı altında yazılıdır: hangi olayda çaldığı ve tarifi. İki oyun aynı sesi kullanmaz. Mekânın ortam ve sıra sesi ortak kalır.
 

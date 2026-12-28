@@ -14,6 +14,7 @@ import { derli } from '../arayuz/derli';
 import { yerinde } from '../arayuz/yerinde';
 import { sesAnahtari, sesBul, sessizSes, ekSes, kahramanli } from '../ses/tema';
 import { okuyucuAcik, olaySoyle, soyle } from '../ses/anlatici';
+import Canli from './Canli';
 import { ayarMetni, Kurallar, Secenekler } from './OyunSayfasi';
 import { MenuDugmesi, UygulamaMenusu } from './Menu';
 import { cevrimici } from '../sunucu';
@@ -77,11 +78,13 @@ export default function Masa({ masa, istek, git, geri, ana, say, hataSoyle, bild
   const { r } = useTema();
   useOlaylar(masa);
   const ortamV = useAyar().ortam, oyunId = masa && sesAnahtari(masa.oyun, masa.ayar, masa.g);
-  useEffect(() => { ortam(oyunId); }, [oyunId, ortamV]);
+  const surus = !!(masa && masa.durum === 'oynaniyor' && !masa.izleyici && masa.g && masa.g.surus); // canlı sürüşte ortamı Canli.js değiştirir
+  useEffect(() => { if (!surus) ortam(oyunId); }, [oyunId, ortamV, surus]);
   useEffect(() => () => ortam(null), []);
   if (!masa) return <Sayfa ad="Masa" geri={ana}><Yazi>Şu anda bir masada değilsin.</Yazi><Tas tur="ana" stil={{ marginTop: ARA.l }} e="Oyunlara dön" bas={ana} /></Sayfa>;
   const p = { masa, istek, git, geri, ana, say, hataSoyle, bildir };
   if (masa.izleyici) return <Izleme {...p} />;
+  if (surus) return <Canli {...p} Dugmeler={Dugmeler} MasaSecenekleri={MasaSecenekleri} />;
   return masa.durum === 'bekliyor' ? <Bekleme {...p} /> : <Oynanis {...p} />;
 }
 

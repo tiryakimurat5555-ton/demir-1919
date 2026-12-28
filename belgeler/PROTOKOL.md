@@ -65,3 +65,8 @@ Eksikler: belirteçlere son kullanma tarihi (hesap başına son 5 geçerli), şi
 ## İzleyici ol (22.0)
 `izleyici` {v}. v true: oturan koltuğunu bırakır, aynı masayı izler (bekleyen ya da biten masada; turnuvada olmaz). Masayı kuransa masa öteki gerçek oyuncuya geçer, yoksa istek reddedilir.
 v false: bekleyen masada boş yere oturur. Oyun sürüyorsa ya da bittiyse sıraya yazılır (`masa.oturacak`, izleyene `g.oturacak`), yeni oyun kurulurken yer varsa oturur; ikinci istek sıradan çıkarır.
+
+## Canlı oyun (23.0, Hırsız Polis)
+Oyun modülünde `canli(d)` doğruysa masa sırayla değil zamanla yürür (sunucu.js `canliSur`): 200 milisaniyede bir geçen süre kadar ilerletilir, her oyuncuya yalnız kendisine ait durum gider.
+`canli` bildirimi {id, s: durum, o: [{no, kod, p}]}; sözleri uygulama yazar (hirsizveri.js DUYURU), böylece çevrilir. `canli` isteği {g: {k: 'sol' | 'sag' | 'gaz' (v 0-2) | 'nitro' | 'ozel' | 'ekip' (i) | 'kes' (i)}} hemen işler.
+İzleyene 2 saniyede bir olağan `masa` görünümü gider; duyacağı olaylar `b.izle` ile yazılır, oyunculara gitmez. Bağlı olmayan oyuncunun arabasını hemen bot sürer (45 saniye beklenmez, koltuk kuralı aynıdır). Kimse bağlı değilse durur, dönünce üçten sayılıp sürer. Durum 15 saniyede bir saklanır.

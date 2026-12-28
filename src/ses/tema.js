@@ -49,6 +49,8 @@ const MEKAN = {
   bogazsis: { ortam: 'ortbogazsis', sira: 'ybsira', kazandin: 'ybkazan', bitis: 'ybkazan', kaybettin: 'ybuzul' },
   bogazfir: { ortam: 'ortbogazfir', sira: 'ybsira', kazandin: 'ybkazan', bitis: 'ybkazan', kaybettin: 'ybuzul' },
   bogazsak: { ortam: 'ortbogazsak', sira: 'ybsira', kazandin: 'ybkazan', bitis: 'ybkazan', kaybettin: 'ybuzul' },
+  // Hırsız Polis: ortam sesi arabanın bulunduğu bölgeye göre değişir (Canli.js), olayların sesi DUYURU'da yazar
+  ...Object.fromEntries(['sehir', 'liman', 'kanyon', 'us', 'col', 'buz', 'sahil', 'tunel', 'firtina', 'acikyol'].map((x) => [`hp${x}`, { ortam: `hpa${x}`, sira: 'hpayrim', kazandin: 'hpkazan', bitis: 'hpkazan', kaybettin: 'hpkaybet' }])),
   bahce: { ortam: 'ortbahce', sira: 'sira', kazandin: 'nazikalkis', bitis: 'nazikalkis', kaybettin: 'kahveoo' },
 };
 // Tahtanın sesleri: takas ve ipotek imzası her tahtada aynıdır, gerisi tahtaya özgüdür
@@ -113,6 +115,7 @@ export const kahramanli = (soz, masa) => {
 // Demir Taht: 64 kartın her birinin kendi sesi vardır (da01…da40 ortak, da41…da64 imza kartları); hükümdar, konsey, hikâye ve kader sesleri oyundan adıyla gelir
 const DT_NO = new Map(Object.entries(DT_KARTLAR).map(([c, k]) => [k[0], `da${iki((c[0] === 'i' ? 40 : 0) + +c.slice(1), 2)}`]));
 const dtSes = (soz) => { const k = oynananKart(soz); return (k && DT_NO.get(k)) || null; };
+const HP = { dagit: 'hpekip', kacti: 'hpkacti', yakalandi: 'hpyakalandi', dagildi: 'hpdagildi' };
 const OYUN = {
   // Kendi sesleri ozgu.js'te olan oyunlarda burada yalnız mekân yazar (ortam sesi ve sıra sesi)
   pisti: ['kahve', {}], batak: ['kahve', {}], okey: ['kahve', {}], tavla: ['kahve', {}], scopa: ['italya', {}], doksandokuz: ['casino', {}], blof: ['casino', {}], papaz: ['ev', {}], renk: ['ev', {}], binkm: ['yol', {}], barut: ['kedi', {}], kizma: ['soba', {}], tombala: ['soba', {}], mangala: ['bozkir', {}], domino: ['ada', {}], yalanci: ['gemi', {}], acgozlu: ['taverna', {}], satranc: ['kulup', {}], dama: ['park', {}], dorttas: ['okul', {}], amiral: ['deniz', {}], bilgi: ['studyo', {}], kelime: ['sinif', {}], hafiza: ['bahce', {}], tkm: ['okul', {}], emlak: ['gar', {}],
@@ -120,6 +123,7 @@ const OYUN = {
   kaos: ['arena', { kart: 'kxcek', cek: 'kxcek', dagit: 'kxdiz', pas: 'kxpas', yumrukvur: 'kxvur', kalkanvur: 'kxkalkan', zirhgiy: 'kxzirh', sifacan: 'kxsifa', zehirkayna: 'kxzehir', alevparla: 'kxyanma', kesik: 'kxkanama', siyril: 'kxsiyril', kemikdagil: 'kxbirimgit', kurtulu: 'kxbirimgel', kapankapan: 'kxyasak', kapankur: 'kxtuzak', govdedus: 'kxyorgun', buyuruzgar: 'kxtas' }, null, null, KD_EK, kdSes, true], olayufku: ['uzay', {}], 'olayufku:ic': ['cekirdek', {}],
   // Olayların ve kartların sesi oyundan adıyla gelir (yb01…yb65 kartlar, yu ulti, yg komutan, yq cep, yo olay, ys S.O.S., yk iklim, yb+söz)
   bogaz: ['bogaz', {}], 'bogaz:sis': ['bogazsis', {}], 'bogaz:firtina': ['bogazfir', {}], 'bogaz:sakin': ['bogazsak', {}],
+  hirsiz: ['hpsehir', HP], ...Object.fromEntries(['sehir', 'liman', 'kanyon', 'us', 'col', 'buz', 'sahil', 'tunel', 'firtina', 'acikyol'].map((x) => [`hirsiz:${x}`, [`hp${x}`, HP]])),
   demirtaht: ['kale', {}, null, null, null, dtSes], 'demirtaht:yaz': ['kaleyaz', {}, null, null, null, dtSes], 'demirtaht:guz': ['kaleguz', {}, null, null, null, dtSes], 'demirtaht:kis': ['kalekis', {}, null, null, null, dtSes],
   // Emlak Turu'nun öteki tahtaları: anahtar oyun:tahta
   'emlak:italya': emlakSes('italyan', { pul: 'scooter', tas: 'damga', para: 'madenipara', cek: 'zarf', ihale: 'tokmak', dus: 'mermer', saldiri: 'yikim', yol: 'gisebar', ceza: 'grev', topla: 'bisikletsur', pisti: 'italyahey', batti: 'kepenk', karistir: 'cesmepara' }),

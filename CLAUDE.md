@@ -24,7 +24,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 
 ## Yapı
 - src/cekirdek/masa.js: oyun modülü sözleşmesi (dosya başında), olaylar (b.yap → "Defne attı" / "attın"), hamle denetimi, kişiye özel görünüm.
-- src/oyunlar/*.js: 31 oyun; her biri kur, hamleler, dogrula?, serbest?, oyna, bot(0 kolay 1 orta 2 zor), gorunum. index.js listeler.
+- src/oyunlar/*.js: 32 oyun; her biri kur, hamleler, dogrula?, serbest?, oyna, bot(0 kolay 1 orta 2 zor), gorunum. index.js listeler.
   gorunum → {durum, oyuncular[], bolgeler[], eylemler[], bilgi, duzen}. Bölge türleri src/arayuz/bolgeler.js'te:
   sira (coklu, grup, istaka, masa, el, kolon, buyuk, tekOge), siralar (satirlar), tahta dogrudan (tek adımlık hamle listesi), mangala (benim, rakip, hz), liste, tahta (gidis: kaynak → hedef), tavla, dort, zincir, perler, tombala, yol, kizma, emlak, kelime, harfler, soru.
 - src/cekirdek/sunucu.js: SunucuCekirdegi (hesap, lobi, masa, sohbet, arkadaş, engel, şikâyet, davet, seviye). Telefonda src/sunucu/yerel.js
@@ -197,6 +197,13 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   İzleyici ekranında da Menü ve Seçenekler var, "İzlemeyi bırak" düğmesi kalktı. Takımlı oyunda bitirenin sırası yalnız Son Viraj'da geliyordu (şartname: destekçi modu): artık elinde arkadaşına yarayan kart (YARDIM) yoksa kendiliğinden geçer.
   Elenen oyuncu tur arasında "Beklemeden başla"ya basmak zorunda değil (masa.js `elendiMi`). Dosya sayısı 948: yeni oyundan önce ozgu sesleri de pakete alınmalı. testler/izleyici.test.js.
 
+- 23.0 (28 Aralık, Murat kendi tasarımını yazısız gönderdi: hirsiz_polis_tasarim_ve_sesler.zip; öncekiler gibi oyuna eklendi): Hırsız Polis, ilk GERÇEK ZAMANLI oyun (kategori "Gerçek zamanlı"). src/oyunlar/hirsiz.js (masa akışı), hirsizsim.js (sürüş, saniyede 20 adım, saf),
+  hirsizveri.js (araçlar, engeller, DUYURU sözleri), src/ekran/Canli.js (ekran), src/ses/surus.js (motor, siren, helikopter döngüleri), surussoz.js (olayın sesi ve sözü). Sunucu döngüsü `canliSur`, PROTOKOL "Canlı oyun". Şartname belgeler/HIRSIZ-POLIS*.md. `surum: 23`.
+  Paketteki 363 ses KULLANILMADI: başka bir oyundan (Asphalt) çıkarılmış; depo ve güncelleme herkese açık. Murat "sadece deneyeceğiz" dedi, yine de konmaz; sesler hirsiz.txt ve hirsizdongu.txt'ten bizim. Murat'a söylendi.
+  Benim yorumlarım hirsizsim.js başında; azami hızlar birbirine yakınlaştırıldı (PAY, botlarla ayarlandı), bu yüzden arabanın azami hızı söylenmez. Yapılmayan ayarlar: motor sesi kipi, hava sesi kipi, anlatım ayrıntısı; iki parmakla kaydırma yerine durum kutusunun rotorunda üç okuma.
+  Sürüş alanı iPhone'da `allowsDirectInteraction` rolüyle doğrudan dokunma alanıdır: kod okunarak bulundu, TELEFONDA DENENMEDİ. Çalışmazsa alttaki düğmeler aynı işi yapar. Sesler ölçümle seçildi. Botlarla: eşit güçte hırsız yüzde 40 ile 65 arası kaçar, maç 2 dakika sürer.
+  Ortam sesi artık paketten de çalar (ses.js `ortam`). Dosya sayısı 955, sınır denetimi 975: sıradaki oyundan önce ozgu sesleri de PAKETLI olmalı. testler/hirsiz.test.js. "Kara Şimşek" bilinen bir dizinin Türkçe adıdır: mağazadan önce hatırlat.
+
 ## Ses kuralı
 - Murat (27 Aralık): "bu kuralı mevcut tüm oyunlara uygulayıp yeniden efektler üretmelisin ve bundan sonra da". Bütün oyunlarda ses tarifi kartın, taşın, hamlenin oyunda yaptığı işe göre yazılır (belgeler/SES-TEMALARI.md "Ses tarifi yazma kuralı"). Yeni oyunda sorulmadan uygulanır.
 
@@ -212,7 +219,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - Murat (26 Aralık): "Dakika yemeyen güncellemeleri bana tekrardan sormadan yayınlayabilirsin… düzelttikten sonra tekrar sormana gerek yok". İstediği düzeltme bitip sınanınca main'e sormadan gönderilir (bu depo herkese açık, dakika gitmez).
   Kapsam yalnız uygulama güncellemesi: sunucu yenilemesi (gizli Deneme deposu, yaklaşık 2 dakika) ve APK derlemesi için yine sorulur.
 - Murat (27 Aralık): "Dakika harcayan güncellemeleri biriktirip toptan göndeririz". Sunucu işi bitince hemen yenileme teklif etme; burada biriktir, o isteyince ya da birkaç iş olunca tek seferde sor.
-  SUNUCUDA BEKLEYEN: 22.0 (101, izleyici ol, bitirenin sırası; sunucu uygulamadan ÖNCE yüklenmeli). 28 Aralık 08.41'de 21.0'a kadar hepsi yüklendi (20.5 masadan ayrılma ve Yılan Boğazı dahil).
+  SUNUCUDA BEKLEYEN: 22.0 (101, izleyici ol, bitirenin sırası) ve 23.0 (Hırsız Polis'in canlı döngüsü); sunucu uygulamadan ÖNCE yüklenmeli. Murat (28 Aralık): "Şimdilik bekle. Toplu halde yayınlarız", yani ikisi de main'e gönderilmedi, `surum-23` dalında. 28 Aralık 08.41'de 21.0'a kadar hepsi yüklendi (20.5 masadan ayrılma ve Yılan Boğazı dahil).
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,
   EXPO_GO_BAGLANTISI satırı. Anahtar yoksa atlar; o zaman Expo iş akışı yayin.yml (mcp workflow_run).
 - runtimeVersion = sürüm 1.0.0. Aethelis APK'sı main kanalı 0.1.0'da; ona güncelleme gitmez.

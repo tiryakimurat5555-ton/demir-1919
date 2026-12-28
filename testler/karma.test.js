@@ -20,6 +20,7 @@ for (const o of OYUNLAR.filter((x) => !SEC || SEC.split(',').includes(x.id))) te
       const e = baslat(m); if (e) { say(o.id, 'başlamadı ' + e); continue; }
       let c = 0, son = 0;
       while (m.durum === 'oynaniyor' && c++ < (o.id === 'emlak' ? 60000 : 6000)) {
+        if (o.canli && o.canli(m.d)) { botHamlesi(m); continue; }
         const k = m.d.sira; if (!(k >= 0 && k < n)) { say(o.id, 'sıra bozuk ' + k); break; }
         const ras = kip === 2 || (kip === 1 && k === 0);
         if (ras) {
