@@ -63,6 +63,8 @@ export function cal(ad, oran = 1, oyun, soz) {
   }
   calan(ad, a.ses * oran);
 }
+// Adı önceden bulunmuş ses (operasyon raporu)
+export function calHazir(ad) { const a = ayarOku(); if (!a.ses) return; if (paketli(ad) && !adres(ad)) return void ac(ad).then(() => calan(ad, a.ses), () => {}); calan(ad, a.ses); }
 function calan(ad, ses) {
   if (!K[ad] && !adres(ad)) return;
   if (globalThis.__calinan) globalThis.__calinan.push(ad); // sınama için

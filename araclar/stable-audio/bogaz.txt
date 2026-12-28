@@ -171,3 +171,13 @@ ybbat|Deep underwater bubbles and rumbling
 ybsira|Two short boatswain metal taps on a ship rail
 ybkazan|Ship horns celebrating together and a crowd cheering in a harbor
 ybuzul|Lonely ship creaking and slowly sinking, last bubbles
+yt00|Missile hitting a huge metal airship hull, deep metal boom
+yt01|Giant airship exploding and crashing down
+yt02|Shell hitting a cargo ship, metal and wood debris
+yt03|Cargo ship exploding and sinking
+yt04|Artillery shells exploding on an island beach, sand and rocks
+yt05|Explosion next to a floating metal buoy, bell clanging
+yt06|Rocket engine sputtering and dying out
+yt07|Heavy ship anchor chain dropping into water
+yt08|Low ship foghorn
+yt09|Morse code radio transmission with static

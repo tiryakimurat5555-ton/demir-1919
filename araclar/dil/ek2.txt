@@ -1835,3 +1835,17 @@ Kahraman {0}, yakında
 normal
 kahraman
 boss
+Operasyon başlıyor
+Operasyon. {0}
+Operasyon
+Yeni tur {0} saniye sonra başlıyor
+Sonuca geç
+ikmal konvoyu
+zırhlı zeplin
+{0}. karedeki şamandıra
+{0} hazır, hedef {1}, şu an {2} kare menzil dışında.
+Rapor
+Son operasyon
+Henüz operasyon yapılmadı
+P {0} yollayamadı, hedef {1} kare uzakta, menzili {2}
+P {0} yollayamadı, hedef {1} kare uzakta

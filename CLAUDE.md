@@ -210,6 +210,12 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   Yapılmayanlar: ayrı zorluk ayarı (botun gücü 9.0 kuralı), anlatım ayrıntısı ayarı, iki parmak kısayolları (yerine durum kutusunun rotorunda okumalar), seçimde ses önizlemesi. Şartnamenin andığı başka oyunlara ait ses havuzları KULLANILMADI, bütün sesler bizim.
   Parry telefonun saatine göre ölçülür (PROTOKOL). Sesler ölçümle seçildi. Dokunma alanı TELEFONDA DENENMEDİ. testler/kiyamet.test.js. Sıradaki oyundan önce ozgu sesleri de PAKETLI olmalı.
 
+- 24.1 (28 Aralık, Murat: "bu yılan boğazı oyununda bi gariplik var… karşı hamlelerde yada bizim hamlelerimizde ilgili metinler yazmıyo bide sesler gelmiyo, mesela zepline saldırı ayarlıyorum sonucu belirtilmiyo"): kök neden: operasyonun bütün olayları (ortalama 11 ses, 450 harf)
+  tek seferde geliyor, Masa.js yalnız son dört sesi çalıyor, uzun söz 10 saniye sonra yeni turun sözüyle kesiliyordu. Artık src/ekran/Operasyon.js: olaylar adım adım, kalkış ve sonuç sesiyle, söz bitince sonraki (iPhone'da announcementFinished); adımlar src/ses/rapor.js.
+  Yeni tur başlasa da rapor bitene ya da düğmeye basılana dek durur. Son operasyon "Rapor" düğmesinde yeniden okunur. Silah seçilince sonuç durum satırında yazar (paneldeki seçim odak yüzünden yutuluyordu; bütün kutulu oyunlarda düzeldi). Zeplin, konvoy, ada, şamandıra vuruşu,
+  kalkmayan saldırı, yerinde kalma, sis ve S.O.S. için 10 yeni ses (yt00…yt09, paketli). Sunucuda bekleyen: hedefin adı ("15. kare" yerine "zırhlı zeplin"), menzil dışı uyarısı, "Son olaylar" rotoru. iPhone'da doğrulanmadı. testler/rapor.test.js.
+  Aynı kusur (son dört ses) toplu olay yollayan öbür oyunlarda da olabilir (Olay Ufku, Demir Taht, Kaos): Murat söylerse RAPORLU'ya eklenir.
+
 ## Ses kuralı
 - Murat (27 Aralık): "bu kuralı mevcut tüm oyunlara uygulayıp yeniden efektler üretmelisin ve bundan sonra da". Bütün oyunlarda ses tarifi kartın, taşın, hamlenin oyunda yaptığı işe göre yazılır (belgeler/SES-TEMALARI.md "Ses tarifi yazma kuralı"). Yeni oyunda sorulmadan uygulanır.
 
@@ -225,7 +231,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - Murat (26 Aralık): "Dakika yemeyen güncellemeleri bana tekrardan sormadan yayınlayabilirsin… düzelttikten sonra tekrar sormana gerek yok". İstediği düzeltme bitip sınanınca main'e sormadan gönderilir (bu depo herkese açık, dakika gitmez).
   Kapsam yalnız uygulama güncellemesi: sunucu yenilemesi (gizli Deneme deposu, yaklaşık 2 dakika) ve APK derlemesi için yine sorulur.
 - Murat (27 Aralık): "Dakika harcayan güncellemeleri biriktirip toptan göndeririz". Sunucu işi bitince hemen yenileme teklif etme; burada biriktir, o isteyince ya da birkaç iş olunca tek seferde sor.
-  SUNUCUDA BEKLEYEN: yok. 28 Aralık 16.25'te 24.0'a kadar hepsi yüklendi (Kıyamet Meydanı, Hırsız Polis'te uydurma istek düzeltmesi).
+  SUNUCUDA BEKLEYEN: 24.1 (Yılan Boğazı'nda hedefin adı, menzil dışı uyarısı, Son olaylar rotoru). 24.0'a kadar hepsi 28 Aralık 16.25'te yüklendi.
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,
   EXPO_GO_BAGLANTISI satırı. Anahtar yoksa atlar; o zaman Expo iş akışı yayin.yml (mcp workflow_run).
 - runtimeVersion = sürüm 1.0.0. Aethelis APK'sı main kanalı 0.1.0'da; ona güncelleme gitmez.

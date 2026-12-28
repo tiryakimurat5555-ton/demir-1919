@@ -8036,3 +8036,16 @@ Kahraman {0}, yakında	Hero {0}, close
 normal	normal
 kahraman	hero
 boss	boss
+Operasyon başlıyor	The operation is starting
+Operasyon. {0}	Operation. {0}
+Operasyon	Operation
+Yeni tur {0} saniye sonra başlıyor	The new round starts in {0} seconds
+Sonuca geç	Go to the result
+ikmal konvoyu	supply convoy
+zırhlı zeplin	armoured airship
+{0}. karedeki şamandıra	the buoy on square {0}
+{0} hazır, hedef {1}, şu an {2} kare menzil dışında.	{0} ready, target {1}, currently {2} squares out of range.
+Rapor	Report
+Son operasyon	Last operation
+Henüz operasyon yapılmadı	No operation yet
+{0} yollayamadı, hedef {1} kare uzakta, menzili {2}	could not send {0}, the target is {1} squares away, its range is {2}

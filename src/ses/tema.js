@@ -119,13 +119,17 @@ const DT_NO = new Map(Object.entries(DT_KARTLAR).map(([c, k]) => [k[0], `da${iki
 const dtSes = (soz) => { const k = oynananKart(soz); return (k && DT_NO.get(k)) || null; };
 const KM = { dagit: 'qgsec', bossoldu: 'qgsersem', yenildi: 'qgisabet' };
 const HP = { dagit: 'hpekip', kacti: 'hpkacti', yakalandi: 'hpyakalandi', dagildi: 'hpdagildi' };
+// Yılan Boğazı: neyin vurulduğu sesten anlaşılsın (zeplin, konvoy, ada, şamandıra); sunucunun sessiz yolladığı olaylar da duyulsun
+const BZ_SOZ = [[/zepline son darbe/, 'yt01'], [/konvoyuna son darbe/, 'yt03'], [/zepline \d+ hasar/, 'yt00'], [/konvoyuna \d+ hasar/, 'yt02'], [/ile adaya \d+ hasar/, 'yt04'], [/şamandıraya \d+ hasar/, 'yt05'], [/yollayamadı|ile vuramadı/, 'yt06']];
+const BZ_SESSIZ = [[/karede kaldı|burun buruna/, 'yt07'], [/iste yavaşladı/, 'yt08'], [/yardım çağrısına/, 'yt09'], [/hasar almadı/i, 'ybkalkan'], [/modülün sustu/, 'ybkor']];
+const bzSes = (soz) => { const x = soz && BZ_SOZ.find(([r]) => r.test(soz)); return x ? x[1] : null; };
 const OYUN = {
   // Kendi sesleri ozgu.js'te olan oyunlarda burada yalnız mekân yazar (ortam sesi ve sıra sesi)
   pisti: ['kahve', {}], batak: ['kahve', {}], okey: ['kahve', {}], tavla: ['kahve', {}], scopa: ['italya', {}], doksandokuz: ['casino', {}], blof: ['casino', {}], papaz: ['ev', {}], renk: ['ev', {}], binkm: ['yol', {}], barut: ['kedi', {}], kizma: ['soba', {}], tombala: ['soba', {}], mangala: ['bozkir', {}], domino: ['ada', {}], yalanci: ['gemi', {}], acgozlu: ['taverna', {}], satranc: ['kulup', {}], dama: ['park', {}], dorttas: ['okul', {}], amiral: ['deniz', {}], bilgi: ['studyo', {}], kelime: ['sinif', {}], hafiza: ['bahce', {}], tkm: ['okul', {}], emlak: ['gar', {}],
   sonviraj: svSes('sehir'), 'sonviraj:otoyol': svSes('otoyol'), 'sonviraj:buz': svSes('buzdag'), 'sonviraj:orman': svSes('camurorman'), 'sonviraj:col': svSes('colyol'),
   kaos: ['arena', { kart: 'kxcek', cek: 'kxcek', dagit: 'kxdiz', pas: 'kxpas', yumrukvur: 'kxvur', kalkanvur: 'kxkalkan', zirhgiy: 'kxzirh', sifacan: 'kxsifa', zehirkayna: 'kxzehir', alevparla: 'kxyanma', kesik: 'kxkanama', siyril: 'kxsiyril', kemikdagil: 'kxbirimgit', kurtulu: 'kxbirimgel', kapankapan: 'kxyasak', kapankur: 'kxtuzak', govdedus: 'kxyorgun', buyuruzgar: 'kxtas' }, null, null, KD_EK, kdSes, true], olayufku: ['uzay', {}], 'olayufku:ic': ['cekirdek', {}],
   // Olayların ve kartların sesi oyundan adıyla gelir (yb01…yb65 kartlar, yu ulti, yg komutan, yq cep, yo olay, ys S.O.S., yk iklim, yb+söz)
-  bogaz: ['bogaz', {}], 'bogaz:sis': ['bogazsis', {}], 'bogaz:firtina': ['bogazfir', {}], 'bogaz:sakin': ['bogazsak', {}],
+  bogaz: ['bogaz', {}, null, null, BZ_SESSIZ, bzSes], 'bogaz:sis': ['bogazsis', {}, null, null, BZ_SESSIZ, bzSes], 'bogaz:firtina': ['bogazfir', {}, null, null, BZ_SESSIZ, bzSes], 'bogaz:sakin': ['bogazsak', {}, null, null, BZ_SESSIZ, bzSes],
   kiyamet: ['qsutun', KM], ...Object.fromEntries(['normal', 'sutun', 'ocak', 'sirt', 'duzluk', 'sikilik', 'platform'].map((x) => [`kiyamet:${x}`, [`q${x}`, KM]])),
   hirsiz: ['hpsehir', HP], ...Object.fromEntries(['sehir', 'liman', 'kanyon', 'us', 'col', 'buz', 'sahil', 'tunel', 'firtina', 'acikyol'].map((x) => [`hirsiz:${x}`, [`hp${x}`, HP]])),
   demirtaht: ['kale', {}, null, null, null, dtSes], 'demirtaht:yaz': ['kaleyaz', {}, null, null, null, dtSes], 'demirtaht:guz': ['kaleguz', {}, null, null, null, dtSes], 'demirtaht:kis': ['kalekis', {}, null, null, null, dtSes],
@@ -146,7 +150,7 @@ export const sessizSes = (oyun, soz) => { const z = soz && ozguBul(oyun, '-', so
 export const ekSes = (oyun, soz) => (OYUN[oyun] && OYUN[oyun][6] ? sessizSes(oyun, soz) : null);
 // Sınama için: söz kurallarının verebileceği bütün sesler
 export const OZGU_SESLERI = Object.values(OZGU).flatMap((l) => l.map((x) => x[0]));
-export const SOZ_SESLERI = [...SV_SOZ, ...SV_SESSIZ, ...Object.values(SV_KOMBO).map((x) => [0, x]), ...[SV_KART, SV_SINIF, SV_PARCA, SV_OLAYLAR, SV_BOLGE, SV_HAVA].flatMap((m) => [...m.values()].map((x) => [0, x])), ...KD_SOZ, ...KD_EK].map((x) => x[1]).concat([...KD_NO.values()], [...KG_NO.values(), ...DT_NO.values()]);
+export const SOZ_SESLERI = [...SV_SOZ, ...SV_SESSIZ, ...Object.values(SV_KOMBO).map((x) => [0, x]), ...[SV_KART, SV_SINIF, SV_PARCA, SV_OLAYLAR, SV_BOLGE, SV_HAVA].flatMap((m) => [...m.values()].map((x) => [0, x])), ...KD_SOZ, ...KD_EK, ...BZ_SOZ, ...BZ_SESSIZ].map((x) => x[1]).concat([...KD_NO.values()], [...KG_NO.values(), ...DT_NO.values()]);
 // Oyunun kendi sesleri (ozgu.js): önce olay ve söz kuralına bakılır. Emlak Turu'nun ülke tahtalarında ülkenin kendi sesi öncedir
 const ozguBul = (oyun, ad, soz) => { const l = OZGU[oyun.split(':')[0]]; if (!l) return null; const x = l.find(([, o, r]) => (o.includes(ad) || (ad !== '-' && o[0] === '*')) && (!r || (soz && r.test(soz)))); return x ? x[0] : null; };
 const ULKE = new Set(['italyan', 'ingiliz', 'alman', 'japon', 'misir', 'amerikan']), ULKE_DEGIL = new Set(['damga', 'tokmak', 'yikim', 'kepenk', 'imza', 'zar', 'pas', 'dagit', 'kart', 'celikkasa']);

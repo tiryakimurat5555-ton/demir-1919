@@ -38,4 +38,14 @@ export function soyle(metin, { kes = false } = {}) {
   if (kes) Speech.stop();
   Speech.speak(metin, { language: sesDili(), rate: ayarOku().konusma });
 }
+// Sözü söyler, bitince çözülür. iPhone sözün bittiğini kendisi haber verir; öbür durumlarda uzunluğundan kestirilir
+export function soyleBekle(metin) {
+  const m = cv(metin), a = ayarOku().anlatim, sesli = okuyucu && a === 'oto', ms = (k, b) => b + m.length * k;
+  if (sesli && Platform.OS === 'ios') return new Promise((f) => {
+    let oldu = false; const bit = () => { if (oldu) return; oldu = true; clearTimeout(t); d.remove(); f(); };
+    const d = AccessibilityInfo.addEventListener('announcementFinished', (x) => { if (!x || !x.announcement || x.announcement === m) bit(); }), t = setTimeout(bit, ms(95, 2500)); soyle(metin);
+  });
+  if (!sesli && a === 'kendi') return new Promise((f) => { const t = setTimeout(f, ms(110, 3000)); Speech.speak(m, { language: sesDili(), rate: ayarOku().konusma, onDone: () => { clearTimeout(t); f(); }, onError: () => { clearTimeout(t); f(); } }); });
+  soyle(metin); return new Promise((f) => setTimeout(f, sesli ? ms(75, 700) : ms(24, 600)));
+}
 export const sus = () => { Speech.stop(); };

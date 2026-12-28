@@ -82,3 +82,5 @@ Murat (27 Aralık): tarifler her oyunda oyunun mantığına göre yazılır. Kar
 - Her kahramanın vuruşu, üç yeteneği ve iki ultisi, her bossun hazırlığı, vuruşu, iki saldırısı, iki öfkesi ve yaralanması ayrı sestir (kiyamet.txt). Hiçbiri iki karakterde ortak değildir.
 - Hazırlık uyarısı `qu`: ortadan gelen sabit perde, alçak yükselen perde ve gümbürtü, yüksek inen perde ve ıslık, havadakine de vuran hızlı titreyen perde ve cızırtı. Doruğu tam 2 saniyededir; hazırlık süresi neyse o hızda çalınır, doruk darbedir. Yanı s ve g dosyalarındadır.
 - `qgping` parry anıdır, başka hiçbir yerde kullanılmaz. Arena ortamı uyarıların altında kalır (-32 LUFS).
+
+Yılan Boğazı (24.1): yt00-yt05 vurulanı söyler (zeplin, konvoy, ada, şamandıra; son darbeler ayrı), yt06 kalkmayan saldırı, yt07 yerinde kalma, yt08 sis, yt09 S.O.S. yanıtı. Operasyonda kalkış sesi önce, vuruşun sesi 0,85 saniye sonra gelir.
