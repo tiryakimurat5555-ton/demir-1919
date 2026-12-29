@@ -1,12 +1,13 @@
-// Yılan Boğazı'nın operasyonu tek seferde çözülür ve bir turda on beşe varan olay birden gelir. Hepsi birden söylenince söz yeni turda yarıda kalıyor, seslerin çoğu hiç çalmıyordu.
+// Yılan Boğazı'nın ve Sızma Hattı'nın operasyonu tek seferde çözülür ve bir turda on beşe varan olay birden gelir. Hepsi birden söylenince söz yeni turda yarıda kalıyor, seslerin çoğu hiç çalmıyordu.
 // Burada olaylar adımlara bölünür: saldırının kalkışı ile sonucu tek adımdır, ardından gelen ganimet o adıma eklenir. Ekranı src/ekran/Operasyon.js. Telefondan bağımsızdır, testler/rapor.test.js dener
 import { sesBul, sessizSes } from './tema';
-const BAS = 'ybop', SON = 'ybtur', EK = new Set(['ybal', 'ybcek', 'ybseviye', 'ybultihazir', 'ybgorev']);
-export const RAPORLU = new Set(['bogaz']);
-const kes = (l, i) => { const j = l.findIndex((x, q) => q > i && (x.ses === SON || x.ses === 'bitis')); return l.slice(i, j < 0 ? undefined : j); };
+const BAS = new Set(['ybop', 'wg04']), SON = new Set(['ybtur', 'wtur']), EK = new Set(['wg10', 'wg26', 'wg02', 'ybal', 'ybcek', 'ybseviye', 'ybultihazir', 'ybgorev']);
+export const RAPORLU = new Set(['bogaz', 'sizma']);
+const sonBas = (l) => { for (let i = l.length - 1; i >= 0; i--) if (BAS.has(l[i].ses)) return i; return -1; };
+const kes = (l, i) => { const j = l.findIndex((x, q) => q > i && (SON.has(x.ses) || x.ses === 'bitis')); return l.slice(i, j < 0 ? undefined : j); };
 // `no`dan sonra gelen olaylarda bir operasyon varsa olayları
-export function operasyonAl(olaylar, no) { const l = olaylar.filter((x) => x.no > no), i = l.map((x) => x.ses).lastIndexOf(BAS); return i < 0 ? null : kes(l, i); }
-export function sonOperasyon(olaylar) { const i = olaylar.map((x) => x.ses).lastIndexOf(BAS); return i < 0 ? [] : kes(olaylar, i); }
+export function operasyonAl(olaylar, no) { const l = olaylar.filter((x) => x.no > no), i = sonBas(l); return i < 0 ? null : kes(l, i); }
+export function sonOperasyon(olaylar) { const i = sonBas(olaylar); return i < 0 ? [] : kes(olaylar, i); }
 export function adimlar(l, anahtar) {
   const y = [];
   for (const o of l) {

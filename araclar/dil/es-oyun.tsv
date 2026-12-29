@@ -54,3 +54,5 @@ okey	{0} tane {1}	{0} veces {1}
 hirsiz	sol	izquierdo
 hirsiz	orta	central
 hirsiz	sağ	derecho
+sizma	{0} geldi.	Has robado {0}.
+sizma	{0} attın.	Has descartado {0}.

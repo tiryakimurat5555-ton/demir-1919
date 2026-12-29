@@ -8049,3 +8049,840 @@ Rapor	Report
 Son operasyon	Last operation
 Henüz operasyon yapılmadı	No operation yet
 {0} yollayamadı, hedef {1} kare uzakta, menzili {2}	could not send {0}, the target is {1} squares away, its range is {2}
+İnşa	Build
+Eylemler	Actions
+{0} odası	room {0}
+{0} malzeme	{0} materials
+{0}, {1} hasar aldın, kalan can {2}.	{0}, you took {1} damage, {2} health left.
+{0}, bu tur daha çok hasar almazsın.	{0}, you take no more damage this turn.
+{0}, {1} hasar.	{0}, {1} damage.
+Görüldün: {0}.	You were spotted: {0}.
+{0} timi gördü: {1}.	{0} spotted the team: {1}.
+içi bilinmiyor, duvarı {0}	inside unknown, wall {0}
+ana çekirdek	main core
+sahte çekirdek	decoy core
+direnç {0}	strength {0}
+ağır yüklü	overloaded
+{0} odasındaki ana çekirdek yıkıldı!	The main core in room {0} is destroyed!
+{0} odasındaki ana çekirdeğin yıkıldı!	Your main core in room {0} is destroyed!
+Ana çekirdek çöktü ama bina içinde yedek çekirdek devreye girdi.	The main core fell, but a backup core came online in the building.
+Ana çekirdeğin çöktü, {0} odasındaki yedek çekirdek devreye girdi.	Your main core fell, the backup core in room {0} came online.
+{0} odasındaki yedek çekirdeği yıktın.	You destroyed the backup core in room {0}.
+{0} odasındaki yedek çekirdeğin yıkıldı.	Your backup core in room {0} is destroyed.
+{0} odasındaki çekirdek sahteydi.	The core in room {0} was a decoy.
+{0} odasındaki yapı yıkıldı: {1}.	The structure in room {0} is destroyed: {1}.
+{0} odasındaki yapın yıkıldı: {1}. Jeneratörün kalmadı, elektrikli savunmalar 1 tur sonra kapanır.	Your structure in room {0} is destroyed: {1}. You have no generator left, powered defenses shut down in 1 turn.
+{0} odasındaki yapın yıkıldı: {1}.	Your structure in room {0} is destroyed: {1}.
+Yıkılan {0} odasının yerine siper indi, direnç 20.	A barrier dropped into the destroyed room {0}, strength 20.
+Yedek siper {0} odasının yerine indi, direnç 20.	Your spare barrier dropped into room {0}, strength 20.
+{0}: {1} odasını enerji kalkanı korudu.	{0}: an energy shield protected room {1}.
+Kalkanın {0} odasındaki darbeyi karşıladı.	Your shield took the hit in room {0}.
+{0}: {1} odası {2} direnç yitirdi, kalan {3}. Geçiş açıldı.	{0}: room {1} lost {2} strength, {3} left. The way is open.
+{0}: {1} odası {2} direnç yitirdi, kalan {3}.	{0}: room {1} lost {2} strength, {3} left.
+{0}: {1} odan {2} direnç yitirdi, kalan {3}.	{0}: your room {1} lost {2} strength, {3} left.
+Patlama	Explosion
+{0} ters tepti	{0} backfired
+Aşın tuttu, {0} odasındaki patlama time sekti	Your charge worked, the explosion in room {0} hit the team
+Söndürücü {0} odasındaki patlamayı durdurdu.	An extinguisher stopped the explosion in room {0}.
+Söndürücün {0} odasındaki patlamayı durdurdu.	Your extinguisher stopped the explosion in room {0}.
+Patlama yan odalara yayıldı, {0} direnç: {1}.	The explosion spread next door, {0} strength: {1}.
+Patlama yan odalarına yayıldı, {0} direnç: {1}.	The explosion spread to your rooms next door, {0} strength: {1}.
+Patlamaya yakalandın	You were caught in the explosion
+Patlama timi de vurdu	The explosion hit the team too
+{0} odasındaki	in room {0}
+{0}. karedeki	on square {0}
+Tarayıcı {0} mayını temizledi.	The detector cleared the mine {0}.
+Tim {0} mayınını temizledi.	The team cleared your mine {0}.
+Öncü bot {0} mayını üstüne çekti.	The lead bot took the mine {0}.
+Öncü bot {0} mayınını patlattı.	The lead bot set off your mine {0}.
+Mayına bastın	You stepped on a mine
+Tim {0} mayınına bastı	The team stepped on your mine {0}
+Kazı titreşimin yakalandı, yerin açığa çıktı.	Your digging was picked up, your position is known.
+Sismik sensörün tüneli yakaladı: {0}.	Your seismic sensor caught the tunnel: {0}.
+Matkap {0} odasının beton tabanına çarptı, giremedin.	The drill hit the concrete floor of room {0}, you could not get in.
+Beton taban {0} odasına kazılan tüneli durdurdu.	The concrete floor stopped a tunnel into room {0}.
+Köpek sesi duydu, nöbetçiler pusu attı	The dog heard you, the guards ambushed you
+Köpek tüneli duydu, nöbetçilerin pusu attı	The dog heard the tunnel, your guards ambushed them
+Tünelden {0} odasına çıktın.	You came out of the tunnel into room {0}.
+Tünel çıkışında mayın patladı	A mine went off at the tunnel exit
+Yeraltı mayının {0} odasında patladı	Your underground mine went off in room {0}
+Havalandırmadan {0} odasına indin.	You dropped from the vent into room {0}.
+Fana takıldın	You got caught in a fan
+Fanın {0} odasına inen timi yaraladı	Your fan hurt the team dropping into room {0}
+Asansör kilitli, 2. ve 3. satır arasında geçilmiyor.	The elevator is locked, there is no way between rows 2 and 3.
+Asansör kilidi timi durdurdu.	The elevator lock stopped the team.
+Öncü bot	Lead bot
+{0} odasına giremedin: mühürlü.	You could not enter room {0}: it is sealed.
+{0} odasına giremedin: kilitli.	You could not enter room {0}: it is locked.
+{0} odasına giremedin: direnci {1}, en çok {2} olmalı.	You could not enter room {0}: its strength is {1}, it must be {2} or less.
+{0} odasına girdin.	You entered room {0}.
+Buradaki çekirdek sahte: {0}.	The core here is a decoy: {0}.
+Oda gazlı	The room is full of gas
+{0} odasındaki gaz timi zehirledi	The gas in room {0} poisoned the team
+Oda donmuş, sonraki tur kımıldayamazsın.	The room is frozen, you cannot move next turn.
+Donmuş {0} odası timi yavaşlattı.	The frozen room {0} slowed the team.
+Kapılar kapandı, 1 tur bu odada kalırsın.	The doors closed, you stay in this room for 1 turn.
+Karantina kapısı timi {0} odasında tutuyor.	The quarantine door is holding the team in room {0}.
+Kalkan taşıyıcı ıslak ya da gevşek zemine saplandı, 1 tur işe yaramaz.	The shield bearer sank into wet or loose ground, it does nothing for 1 turn.
+Dinamit hattı patladı	The dynamite line went off
+Dinamit hattın {0} odasında patladı	Your dynamite line went off in room {0}
+Oda bilerek çökertildi	The room was brought down on purpose
+{0} odasını timin üstüne çökerttin	You brought room {0} down on the team
+Geri çekildin: {0}.	You fell back: {0}.
+Ray makası odayı kaydırdı, {0} odasındasın.	The rail switch moved the room, you are in room {0}.
+Ray makası timi {0} odasına kaydırdı.	The rail switch moved the team to room {0}.
+Bu tur kımıldayamadın.	You could not move this turn.
+Dış hat kapalı, ilerleyemedin.	The outer line is closed, you could not advance.
+Dış hat kapalı, tim ilerleyemedi.	The outer line is closed, the team could not advance.
+{0}. kareye geldin, bina önünde.	You reached square {0}, at the building.
+{0}. kareye geldin.	You reached square {0}.
+{0} yapılamadı, {1}.	{0} failed, {1}.
+Duvarı zorlama yapılamadı, {0}.	You could not force the wall, {0}.
+{0} odası uzakta kaldı	room {0} is too far
+elektronik kartların kilitli	your electronic cards are locked
+Levye	Crowbar
+Tim zorladı	The team forced it
+Tarama, {0}: {1}.	Scan, {0}: {1}.
+{0} odasının sistemini devraldın: {1}.	You took over the system in room {0}: {1}.
+{0} odasında devralınacak sistem yoktu.	There was no system to take over in room {0}.
+Tim {0} odandaki sistemi devraldı.	The team took over the system in your room {0}.
+Kapsül	Capsule
+Çift yükleme	Double charge
+Ses dedektörü seni duydu.	The sound detector heard you.
+Ses dedektörün {0} odasındaki sesi yakaladı.	Your sound detector caught the noise in room {0}.
+Hava savunması yem dronunu düşürdü.	Air defense shot down the decoy drone.
+Hava savunması keşif dronunu düşürdü.	Air defense shot down the scout drone.
+Hava savunman bir dron düşürdü.	Your air defense shot down a drone.
+{0} saptırıldı, boşa gitti.	{0} was deflected, no effect.
+Paratoner bir EMP dalgasını boşa çıkardı.	The lightning rod grounded an EMP pulse.
+Paratoner bir taramayı boşa çıkardı.	The lightning rod blocked a scan.
+Karıştırıcın bir EMP dalgasını boşa çıkardı.	Your jammer blocked an EMP pulse.
+Karıştırıcın bir taramayı boşa çıkardı.	Your jammer blocked a scan.
+Dron {0} oda gösterdi. {1}.	The drone showed {0} rooms. {1}.
+Bina üstünde bir dron dolaştı.	A drone flew over the building.
+Radar ve kameralar bu tur görmüyor.	Radar and cameras are blind this turn.
+Sensör sinyallerin bu tur karıştı.	Your sensor signals were scrambled this turn.
+Duman seni gizledi.	The smoke hid you.
+Havalandırma dumanı dağıttı.	The ventilation cleared the smoke.
+Sahte ihbar tuttu, tehdit azalıyor.	The false tip worked, the threat is dropping.
+İhbar: tim {0} odasında görülmüş.	Tip: the team was seen in room {0}.
+İhbar: tim {0}. karede görülmüş.	Tip: the team was seen on square {0}.
+{0} odasındaki sensör 2 tur kör: {1}.	The sensor in room {0} is blind for 2 turns: {1}.
+{0} odandaki sensör 2 tur kör oldu.	The sensor in your room {0} went blind for 2 turns.
+{0} odasında kör edilecek bir şey yoktu.	There was nothing to blind in room {0}.
+{0} odasının ilk kilidi açıldı, biri daha var.	The first lock of room {0} is open, one more to go.
+{0} odasının kilidi açıldı.	The lock of room {0} is open.
+Tim {0} odandaki kilidi çözdü.	The team cracked the lock of your room {0}.
+{0} odasında kilit yoktu.	There was no lock on room {0}.
+Patlama sivil alana sıçradı, tehdit artıyor.	The blast spread to a civilian area, the threat is rising.
+Tahliye bariyerin ağır patlamayı bildirdi.	Your evacuation barrier reported the heavy blast.
+{0} odasındaki yakıt şişti, bir kıvılcım ya da fünye patlatır.	The fuel in room {0} is swollen, a spark or a charge will set it off.
+{0} odandaki yakıtın basıncı tehlikeli.	The fuel pressure in your room {0} is dangerous.
+Payanda {0} odasını tuttu, çökmedi.	A prop held room {0} up, it did not collapse.
+Payanda {0} odanı çökmekten kurtardı.	A prop saved your room {0} from collapse.
+{0} odası kendi ağırlığıyla çöktü!	Room {0} collapsed under its own weight!
+{0} odan kendi ağırlığıyla çöktü!	Your room {0} collapsed under its own weight!
+Kablo botu yapıştı, {0} odasında 2 tur çalışmaz: {1}.	The cable bot latched on, disabled in room {0} for 2 turns: {1}.
+Bir bot {0} odandaki sisteme yapıştı, 2 tur çalışmaz.	A bot latched on to the system in your room {0}, it is down for 2 turns.
+Kablo botu {0} odasında elektronik bulamadı.	The cable bot found no electronics in room {0}.
+Yakıt patlaması	Fuel explosion
+Fazla akım sana aktı, 3 komuta çaldın.	The extra current flowed to you, you stole 3 command.
+Yüklediğin akımın 3 komutasını tim çaldı.	The team stole 3 command from the current you loaded.
+Kısa devre: {0} odasındaki elektronik yandı.	Short circuit: the electronics in room {0} burned out.
+Kısa devre: {0} odandaki elektronik yandı.	Short circuit: the electronics in your room {0} burned out.
+Yüksek voltaj	High voltage
+Kısa devre	Short circuit
+Akım seni de çarptı	The current hit you too
+Akım timi de çarptı	The current hit the team too
+{0} odasında elektronik yok, EMP boşa gitti.	There are no electronics in room {0}, the EMP was wasted.
+Yalıtım {0} odasını EMP dalgasından korudu.	Insulation protected room {0} from the EMP pulse.
+Yalıtımın {0} odanı EMP dalgasından korudu.	Your insulation protected your room {0} from the EMP pulse.
+Kablo botu akımı suya iletti, {0} ve yanı birden yandı!	The cable bot carried the current into the water, {0} and a room next to it burned at once!
+Bot akımı suya iletti, {0} ve yanı birden yandı!	The bot carried the current into the water, {0} and a room next to it burned at once!
+Çift kısa devre	Double short circuit
+EMP {0} odasını 1 tur kapattı: {1}.	The EMP shut down room {0} for 1 turn: {1}.
+EMP {0} odandaki sistemi 1 tur kapattı.	The EMP shut down the system in your room {0} for 1 turn.
+Statik yük	Static charge
+Nötrleştirici duş {0} odasındaki kimyasalı yıkadı.	The neutralizing shower washed the chemical out of room {0}.
+Duşun {0} odasındaki kimyasalı yıkadı.	Your shower washed the chemical out of room {0}.
+Yalıtım {0} odasındaki kısa devreyi engelledi.	Insulation prevented a short circuit in room {0}.
+Yalıtımın {0} odasındaki kısa devreyi engelledi.	Your insulation prevented a short circuit in room {0}.
+{0}: {1} odası ıslandı.	{0}: room {1} is wet.
+{0} odana su sızdı.	Water leaked into your room {0}.
+Havalandırma {0} odasındaki gazı dağıttı.	The ventilation cleared the gas in room {0}.
+Fanın {0} odasındaki gazı dağıttı.	Your fan cleared the gas in room {0}.
+{0}: {1} odası gazlandı.	{0}: room {1} is full of gas.
+{0} odana gaz doldu.	Gas filled your room {0}.
+Havalandırma köpüğü dağıttı, işe yaramadı.	The ventilation cleared the foam, it had no effect.
+Fanın köpüğü dağıttı.	Your fan cleared the foam.
+{0} odasının termal duvarı çatladı, sonraki kesim iki kat vurur.	The thermal wall of room {0} cracked, the next cut hits twice as hard.
+Köpük {0} odandaki termal duvarı kırılganlaştırdı.	The foam made the thermal wall in your room {0} brittle.
+Köpük sesi yuttu, bu turun tehdidi yarıya iner.	The foam swallowed the noise, this turn's threat is halved.
+Mıknatıs {0} odasındaki tareti çevirdi, 2 tur savunanın yan odasını vuracak.	The magnet turned the turret in room {0}, for 2 turns it will shoot the defender's room next to it.
+Mıknatıs {0} odandaki tareti çevirdi, 2 tur kendi yan odanı vuracak.	A magnet turned the turret in your room {0}, for 2 turns it will shoot your own room next to it.
+{0} odasında taret yoktu, mıknatıs işe yaramadı.	There was no turret in room {0}, the magnet did nothing.
+Zincirleme patlama	Chain explosion
+Yakıt alevlendi	The fuel caught fire
+Tutuşacak bir şey yoktu, fişek yalnız ışık verdi.	There was nothing to ignite, the flare only gave light.
+Bina tarafında bir fişek parladı.	A flare lit up near the building.
+{0} odasının çeliği dondu, tek darbede kırılır.	The steel of room {0} is frozen, one hit will break it.
+{0} odası dondu.	Room {0} is frozen.
+{0} odan dondu, çeliği kırılgan.	Your room {0} is frozen, its steel is brittle.
+{0} odan dondu.	Your room {0} is frozen.
+Ses çelik odada yankılandı, bütün sensörler 2 tur sağır.	The sound echoed in the steel room, all sensors are deaf for 2 turns.
+Çelik odadaki yankı bütün sensörlerini 2 tur sağır etti.	The echo in the steel room deafened all your sensors for 2 turns.
+Ses bombası nöbetçileri 2 tur sağır etti.	The sound bomb deafened the guards for 2 turns.
+Ses bombası nöbetçilerini 2 tur sağır etti.	A sound bomb deafened your guards for 2 turns.
+Çevre devriyesi seni fark etti.	The perimeter patrol noticed you.
+Çevre devriyesi dış hatta bir iz buldu.	The perimeter patrol found a trace on the outer line.
+Gözcü dron	Watch drone
+Havan atışını kalkan taşıyıcı karşıladı.	The shield bearer took the mortar shell.
+Havan düştü ama kalkan taşıyıcı karşıladı.	The mortar landed, but the shield bearer took it.
+Üstüne havan düştü	A mortar shell landed on you
+Havan {0} ile {1}. kareler arasında timi buldu	The mortar found the team between squares {0} and {1}
+Uzağa bir havan mermisi düştü.	A mortar shell landed far away.
+Havan boş yere düştü.	The mortar hit empty ground.
+Zırhlı araç yanından geçti, görmedi.	The armored car passed by and did not see you.
+Devriye aracı yem dronunu vurdu.	The patrol car shot the decoy drone.
+Devriye aracın yem dronunu vurdu.	Your patrol car shot the decoy drone.
+Devriye aracı ateş açtı	The patrol car opened fire
+Devriye aracın timi bastırdı	Your patrol car hit the team
+Nöbetçiler	Guards
+Köpek gazlı {0} odasında duramadı, gitti.	The dog could not stay in room {0} because of the gas, it left.
+İzleyici köpek	Tracker dog
+Çapraz tarama	Cross scan
+Çapraz tarama {0} ve {1} odalarında kimseyi bulmadı.	The cross scan found no one in rooms {0} and {1}.
+Nöbetçinin ateşi yakıtı patlattı	The guard's fire set off the fuel
+Nöbetçiler ateş açtı	The guards opened fire
+Nöbetçilerin timi vurdu	Your guards hit the team
+Taret ateşini kalkan taşıyıcı karşıladı.	The shield bearer took the turret fire.
+Taretin ateş etti, kalkan taşıyıcı karşıladı.	Your turret fired, the shield bearer took it.
+Taret ateş açtı	A turret opened fire
+{0} odandaki taret timi vurdu	The turret in your room {0} hit the team
+Çevrilen taret	Turned turret
+Keskin nişancı yem dronunu vurdu.	A sniper shot the decoy drone.
+Keskin nişancın yem dronunu vurdu.	Your sniper shot the decoy drone.
+Keskin nişancı ateş etti	A sniper fired
+Keskin nişancın timi vurdu	Your sniper hit the team
+Bataryan ateş etti, kalkan taşıyıcı karşıladı.	Your battery fired, the shield bearer took it.
+Üstüne ateş açıldı: {0}	You came under fire: {0}
+Time ateş açtın: {0}	You fired on the team: {0}
+Vinç kolu seni {0} kare geri taşıdı, {1}. karedesin.	The crane arm carried you back {0} squares, you are on square {1}.
+Vincin timi {0} kare geri taşıdı.	Your crane carried the team back {0} squares.
+Odada yaralandın: {0}	You were hurt in the room: {0}
+{0} odanda time zarar verdin: {1}	You hurt the team in your room {0}: {1}
+Radyasyon seni yıprattı	Radiation wore you down
+{0} odandaki radyasyon timi yıprattı	The radiation in your room {0} wore the team down
+EMP kulesi elektronik kartlarını {0} tur kilitledi.	The EMP tower locked your electronic cards for {0} turns.
+EMP kulen timin elektronik kartlarını kilitledi.	Your EMP tower locked the team's electronic cards.
+Deney çekirdeği seni yaktı	The test core burned you
+Deney çekirdeğin timi yaktı	Your test core burned the team
+Deney çekirdeği alarm çaldı.	The test core set off an alarm.
+Deney çekirdeğin alarm çaldı.	Your test core set off an alarm.
+Deney çekirdeği seni yere yapıştırdı, sonraki tur kımıldayamazsın.	The test core pinned you down, you cannot move next turn.
+Deney çekirdeğin timi yere yapıştırdı.	Your test core pinned the team down.
+Deney çekirdeği {0} odasını gaza boğdu.	The test core flooded room {0} with gas.
+Deney çekirdeğin {0} odasını gaza boğdu.	Your test core flooded room {0} with gas.
+Deney çekirdeği taştı	The test core overflowed
+Arşiv imhacı bir kartını yaktı: {0}.	The shredder burned one of your cards: {0}.
+Arşiv imhacın timin bir kartını yaktı.	Your shredder burned one of the team's cards.
+Bina içinden {0} yeni inşaat sesi geldi.	You heard {0} new construction sounds from the building.
+Bina içinden yeni inşaat sesi geldi.	You heard new construction in the building.
+{0} odası tarafından kaynak sesi geldi.	You heard welding from room {0}.
+Mayın ararken tuzak yemine bastın	You stepped on a trap while looking for mines
+Tuzak yemin timin tarayıcısını patlattı	Your trap blew up the team's mine detector
+{0} yola çıktı.	{0} is on the way.
+Bir operasyonda {0} oda çöktü, bina ayakta kalamadı.	{0} rooms collapsed in one operation, the building could not stand.
+Tehdit {0} arttı, {1} oldu.	Threat rose by {0} to {1}.
+Tehdit {0} azaldı, {1} oldu.	Threat fell by {0} to {1}.
+tehdit {0}	threat {0}
+Ana çekirdek yıkıldı, üs düştü.	The main core is destroyed, the base has fallen.
+Üs çöktü.	The base collapsed.
+Tim saf dışı kaldı, üs savunuldu.	The team is out of action, the base held.
+Tehdit 150 oldu, bölge kuşatıldı.	Threat reached 150, the area is surrounded.
+{0}. tur bitti, üs savunuldu.	Turn {0} is over, the base held.
+{0} can, saldıran	{0} health, attacker
+tehdit {0}, savunan	threat {0}, defender
+{0}. tur, {1} turun {2} turu kaldı.	Turn {0}, {2} of {1} turns left.
+Ücretsiz gözcü dron havalandı: {0}.	A free watch drone took off: {0}.
+Güvenlik odasından {0} odasına nöbetçi çıktı.	A guard came from the security room to room {0}.
+Saha olayı: {0}, {1}.	Field event: {0}, {1}.
+{0} odasına tünelle gir	tunnel into room {0}
+{0} odasına havalandırmadan in	drop from the vent into room {0}
+{0} odasına {1} üstünden koş	run to room {0} through {1}
+{0} odasına gir	enter room {0}
+yerinde kal	stay put
+duvarı zorla	force the wall
+çift yükleme	double charge
+oda tara	scan room
+sistem devral	take over system
+su kapsülü	water capsule
+gaz kapsülü	gas capsule
+Geri alındı: {0}.	Taken back: {0}.
+{0} bırakıldı.	{0} dropped.
+Tünel hazır, hedef {0}.	Tunnel ready, target {0}.
+Hazır: {0}.	Ready: {0}.
+{0} yükseltildi: {1}, {2}. seviye, direnç {3}.	{0} upgraded: {1}, level {2}, strength {3}.
+{0} odasına kuruldu: {1}, direnç {2}.	Built in room {0}: {1}, strength {2}.
+{0} odası onarıldı, direnç {1}.	Room {0} repaired, strength {1}.
+Çapraz tarama hazır: {0} ve {1}.	Cross scan ready: {0} and {1}.
+{0} odasına çelik bölme çekildi, direnç {1}.	A steel partition went up in room {0}, strength {1}.
+{0} odası aşılandı, patlama time seker.	Room {0} is rigged, an explosion will hit the team.
+Karşı baskın hazır, tim sonraki tur sıkışacak.	Counter raid ready, the team will be cornered next turn.
+{0} odası: {1}.	Room {0}: {1}.
+kripto kapı kilitlendi	crypto door locked
+termal duvar örüldü, direnç {0}	thermal wall built, strength {0}
+duvar güçlendi, direnç {0}	wall reinforced, strength {0}
+çelikle kaplandı, direnç {0}	plated with steel, strength {0}
+Hava savunman sonraki 2 dronu düşürür.	Your air defense will shoot down the next 2 drones.
+Karıştırıcın sonraki 2 EMP ya da taramayı boşa çıkarır.	Your jammer will block the next 2 EMPs or scans.
+Gözcü dron 4 tur dış hattı tarar.	The watch drone scans the outer line for 4 turns.
+Devriye aracı {0} ve {1}. karelerde bekliyor.	The patrol car is waiting on squares {0} and {1}.
+nöbetçiler yerleşti	guards posted
+izleyici köpek yerleşti	tracker dog posted
+zırhlı taşıyıcı siper oldu	armored carrier as cover
+2 tur kalkan altında	shielded for 2 turns
+yedek çekirdek kuruldu	backup core built
+gazla dolduruldu	filled with gas
+2 komuta aldın.	You got 2 command.
+Birim {0} odasından {1} odasına geçti.	The unit moved from room {0} to room {1}.
+2 tur mühürlendi	sealed for 2 turns
+Gerçek ve sahte çekirdek 3 tur taramalarda karışır.	The real and the decoy core get mixed up in scans for 3 turns.
+Taramalar 2 tur yanlış oda gösterir.	Scans show the wrong room for 2 turns.
+Havan {0} ile {1}. kareler arasına düşecek.	The mortar will land between squares {0} and {1}.
+Tuzak yemi kuruldu.	The trap is set.
+sismik sensör kuruldu	seismic sensor installed
+altı betonla kapatıldı	floor sealed with concrete
+yeraltı mayını kuruldu	underground mine laid
+yalıtıldı	insulated
+söndürücü takıldı	extinguisher installed
+payandayla desteklendi	propped up
+fan takıldı	fan installed
+{0} odasına mayın bıraktın.	You left a mine in room {0}.
+{0}. kareye mayın bıraktın.	You left a mine on square {0}.
+Baskına karşı durdun, kalan can {0}.	You stood your ground, {0} health left.
+Tim baskına direndi, 5 can verdi.	The team resisted the raid and paid 5 health.
+Tim baskında geri çekildi.	The team fell back in the raid.
+Sızma Hattı	Infiltration Line
+Biriniz tim olup üsse sızar ve çekirdeği yıkar, öbürü binayı kurup savunur. Planlar gizlidir, operasyonda birlikte çözülür. Yeni oyunda taraflar değişir.	One of you is the team that sneaks into the base and destroys the core, the other builds and defends the building. Plans are secret and play out together in the operation. Sides switch in a new game.
+Saldıran dış hattı yürür, binaya girer ve ana çekirdeği yıkarsa kazanır. Tek operasyonda 3 yapılı oda çökerse de kazanır. Tehdit 150 olursa, timin canı biterse ya da turlar dolarsa savunan kazanır.	The attacker wins by crossing the outer line, entering the building and destroying the main core, or by collapsing 3 built rooms in one operation. The defender wins if the threat reaches 150, the team runs out of health or the turns run out.
+Tur iki evredir. Önce iki taraf planını gizlice kurar. İkisi de kilitleyince operasyon başlar: önce hareket, sonra kartlar, sonra savunmanın ateşi. Kimse öbürünün planını görmez, yalnız olanları duyar.	A turn has two phases. First both sides plan in secret. When both have locked their plans the operation starts: movement first, then cards, then the defense fires. No one sees the other's plan, you only hear what happens.
+Bina 3 kanat, 3 ya da 4 satırdır. Odalar satır numarası ve kanat harfiyle söylenir: 1A sol ön, 2B merkez orta. Boş odanın 15 direnci vardır. Direnci 10 ve altına inen odaya girilir, 0 olunca içindeki yapı yıkılır. Açılan gedik onarılsa bile sonraki operasyonda geçilir, yalnız acil kilit kapatır. Çekirdek odasına tek kat zırh yapılabilir. Kilitli oda kripto çözücüyle açılır ya da yıkılır.	The building has 3 wings and 3 or 4 rows. Rooms are named by row number and wing letter: 1A is front left, 2B is middle center. An empty room has 15 strength. A room at 10 or less can be entered, at 0 its structure is destroyed. A breach stays open in the next operation even if repaired, only an emergency lock closes it. The core room can get one layer of armor. A locked room is opened with a crypto cracker or destroyed.
+Saldıran her tur timine göre 7 ya da 8 komuta alır, artan 2 komutası sonraki tura geçer. Bir kare yürümek ücretsiz, iki kare 1 komutadır. Kartların çoğu yanındaki odalara uygulanır. Kartsız da 2 komutaya duvarı zorlayabilir: 9 vurur, 3 tehdit verir.	The attacker gets 7 or 8 command each turn depending on the team, and up to 2 unspent command carry over. Walking one square is free, two squares cost 1 command. Most cards work on rooms next to you. Without a card you can force a wall for 2 command: 9 damage, 3 threat.
+Savunan her tur 1 komuta alır. Güç jeneratörü 2 komuta, malzeme deposu 1 malzeme ekler ve ilk elinde ikisi de vardır. Jeneratör kalmazsa taret, kamera ve radar 1 tur sonra kapanır. Artan 2 komutası sonraki tura geçer.	The defender gets 1 command each turn. A power generator adds 2 command, a supply depot adds 1 material, and both are in the first hand. Without a generator, turrets, cameras and radars shut down 1 turn later. Up to 2 unspent command carry over.
+Savunan çekirdeği binanın son iki satırına koyar, yeri sonra değişmez. Bir odada tek yapı bulunur. Kart oynamadan da odayı onarabilir, mayın bırakabilir, yapıyı yükseltebilir. Kompleksin beş özel yapısının her biri bir kez kurulur.	The defender puts the core in the last two rows of the building, and it never moves. A room holds one structure. Without cards the defender can also repair a room, leave a mine and upgrade a structure. Each of the five special structures of the complex is built once.
+İki tarafın da eli en çok 4 karttır, her tur 1 kart gelir, elinde 3 karttan az varsa 2 kart gelir. Turda bir kez 1 komutaya bir kart değiştirilir.	Both sides hold at most 4 cards and draw 1 card each turn, or 2 cards with fewer than 3 in hand. Once per turn a card can be swapped for 1 command.
+Tehdit turda en çok 40 artar, tim turda en çok 10 hasar alır. Bina içinde her tur 3 tehdit birikir. Savunan timi ancak bir sensör, köpek ya da mayın yakalayınca görür. Dış hatta ateş eden kule ve bataryalar yalnız binaya en yakın 8 kareyi vurur.	Threat rises by at most 40 per turn, and the team takes at most 10 damage per turn. Inside the building 3 threat builds up each turn. The defender only sees the team when a sensor, a dog or a mine catches it. Towers and batteries that fire on the outer line only hit the 8 squares closest to the building.
+Su: elektronik bulunan oda kısa devre yapar, 25 direnç gider. Yalıtım engeller.	Water: a room with electronics short-circuits and loses 25 strength. Insulation prevents it.
+Kıvılcım: gazlı odada 30, basınç valfiyle şişmiş yakıtta 35 vurur ve yan odalara yayılır. Söndürücü durdurur.	Spark: 30 damage in a room with gas, 35 to fuel swollen by a pressure valve, and it spreads to rooms next door. An extinguisher stops it.
+Köpük: termal duvarı çatlatır, sonraki kesim iki kat vurur. Fan dağıtır.	Foam: cracks a thermal wall, the next cut hits twice as hard. A fan clears it.
+Nitrojen: çelik kaplı odayı tek darbelik yapar.	Nitrogen: a steel-plated room breaks with one hit.
+Mıknatıs: tareti savunanın yan odasına çevirir.	Magnet: turns a turret on the defender's room next to it.
+Takoz: 3. seviye ya da iki kez güçlendirilmiş oda kendi ağırlığıyla çöker. Payanda tutar.	Wedge: a level 3 or twice reinforced room collapses under its own weight. A prop holds it.
+Ses bombası: çelik odada bütün sensörleri 2 tur sağır eder.	Sound bomb: in a steel room it deafens all sensors for 2 turns.
+Kablo botu yapışmış ıslak odaya EMP yollanırsa oda ve yanı birden yanar.	If an EMP is sent into a wet room with a cable bot attached, the room and one next to it burn at once.
+Dış hatta her dördüncü karede ikmal vardır: 2 komuta, bir kart, 4 can ya da bir kimya kartı. Saha olayları çıkabilir. {0}.	Every fourth square of the outer line has supplies: 2 command, a card, 4 health or a chemistry card. Field events may happen. {0}.
+Tim: {0}	Team: {0}
+{0} can, {1} komuta. {2}. {3}: {4}.	{0} health, {1} command. {2}. {3}: {4}.
+Kompleks: {0}	Complex: {0}
+Kompleks	Complex
+Kim saldıran	Who attacks
+Sırayla	In turn
+Öteki oyuncu	The other player
+Dış hat	Outer line
+Bina	Building
+3 satır, 9 oda	3 rows, 9 rooms
+4 satır, 12 oda	4 rows, 12 rooms
+Hatta göre	By line length
+Timin canı	Team health
+Time göre	By team
+Çekirdeğin yeri	Core position
+Savunan seçer	Defender chooses
+Merkez arka	Back center
+Saha olayları	Field events
+Ara sıra	Now and then
+Sık sık	Often
+{0} saldıran, {1} savunan. Kompleks: {2}.	{0} attacks, {1} defends. Complex: {2}.
+timini seçti: {0}	chose a team: {0}
+Timin: {0}	Your team: {0}
+Planın kilitlendi.	Your plan is locked.
+Ana çekirdek {0} odasında, direnci {1}.	The main core is in room {0}, strength {1}.
+yedek çekirdek	backup core
+mühürlü	sealed
+yandı	burned out
+çalışmıyor	not working
+nöbetçili	guarded
+köpekli	with a dog
+taşıyıcı {0}	carrier {0}
+kalkanlı	shielded
+aşılı	rigged
+yakıtı şişmiş	fuel under pressure
+mayınlı	mined
+termal duvarlı	thermal wall
+çelik kaplı	steel-plated
+yalıtımlı	insulated
+söndürücülü	with extinguisher
+payandalı	propped up
+fanlı	with fan
+sismik sensörlü	seismic sensor
+tabanı betonlu	concrete floor
+altı mayınlı	mine underneath
+{0} odasından {1} odasına	from room {0} to room {1}
+{0} ile {1}. kareler	squares {0} to {1}
+{0} ve {1}. kareler	squares {0} and {1}
+. {0} tur sonra	. In {0} turns
+Tim en son {0} odasında yakalandı, geçen tur	The team was last caught in room {0}, last turn
+Tim en son {0} odasında yakalandı, {1} tur önce	The team was last caught in room {0}, {1} turns ago
+Tim en son {0}. karede yakalandı, geçen tur	The team was last caught on square {0}, last turn
+Tim en son {0}. karede yakalandı, {1} tur önce	The team was last caught on square {0}, {1} turns ago
+Tim daha görülmedi	The team has not been seen yet
+bina önünde	at the building
+binaya {0} kare	{0} squares to the building
+bina içinde	inside the building
+Saldıransın, timini seç	You attack, choose your team
+{0} timini seçiyor	{0} is choosing a team
+Savunansın, komutanını seç	You defend, choose your commander
+Çekirdeğin odasını seç	Choose the core's room
+{0} çekirdeğini yerleştiriyor	{0} is placing the core
+Karşı baskın! Geri çekil ya da diren	Counter raid! Fall back or stand your ground
+{0}. kare, {1}, {2} can, {3} komuta. Tehdit {4}	Square {0}, {1}, {2} health, {3} command. Threat {4}
+{0} odası, {1} can, {2} komuta. Tehdit {3}	Room {0}, {1} health, {2} command. Threat {3}
+{0} komuta, {1} malzeme. Tehdit {2}. {3}	{0} command, {1} materials. Threat {2}. {3}
+{0} planını kuruyor. Tehdit {1}	{0} is planning. Threat {1}
+Planın kilitli. {0} planını kuruyor	Your plan is locked. {0} is planning
+Timler	Teams
+{0} can, {1} komuta. {2}. {3}: {4}. İlk kartların: {5}	{0} health, {1} command. {2}. {3}: {4}. First cards: {5}
+{0}. {1}: {2}. İlk kartların: {3}	{0}. {1}: {2}. First cards: {3}
+Odalar	Rooms
+En arkada, tim en geç buraya varır	At the back, the team gets here last
+Ortada, dört yanına savunma kurulur	In the middle, defenses fit on all sides
+Bir adım geri çekil	Fall back one step
+Diren, 5 can ver	Stand your ground, pay 5 health
+Üs	Base
+{0}. {1} malzeme. {2}	{0}. {1} materials. {2}
+Kart değiştir	Swap card
+Hangi kartı bırakıyorsun	Which card do you drop
+{0} hakkın var	{0} uses left
+Duvarı zorla	Force the wall
+2 komuta. {0} vurur, 3 tehdit, turda en çok 2	2 command. {0} damage, 3 threat, at most 2 per turn
+Oda tara	Scan room
+Ücretsiz, 3 turda bir{0}	Free, once every 3 turns{0}
+Sistem devral	Take over system
+Ücretsiz, 3 turda bir{0}. En çok 2 oda uzaktaki sistemi ya da kilidi 2 tur kapatır	Free, once every 3 turns{0}. Shuts down a system or lock up to 2 rooms away for 2 turns
+Su kapsülü	Water capsule
+Gaz kapsülü	Gas capsule
+Ücretsiz, turda bir kapsül, en çok 2 oda uzağa	Free, one capsule per turn, up to 2 rooms away
+İki yıkım kartının komutası, 2 turda bir{0}. 10 fazla vurur, odayı 1 seviye düşürür, 15 tehdit	The command of two demolition cards, once every 2 turns{0}. 10 extra damage, lowers the room 1 level, 15 threat
+{0} ve {1}, {2}	{0} and {1}, {2}
+Bir kez kuruldu	Already built once
+{0}, direnç {1}. {2}	{0}, strength {1}. {2}
+Yapı yükselt	Upgrade structure
+{0}, turda bir kez. 10 direnç verir	{0}, once per turn. Adds 10 strength
+Oda onar	Repair room
+1 komuta, turda bir kez. 6 direnç verir	1 command, once per turn. Adds 6 strength
+2 komuta, turda bir kez. {0} mayının var, en çok 3. Basana 5 vurur	2 command, once per turn. You have {0} mines, at most 3. Deals 5 to whoever steps on it
+Ücretsiz. {0}. {1} hakkın kaldı	Free. {0}. {1} uses left
+Ücretsiz. {0}	Free. {0}
+Durum	Status
+{0} odan dolu	{0} of your rooms are built
+En çok {0}	At most {0}
+Elektrik var	Power is on
+Elektrik yok	Power is out
+Taret, kamera ve radar çalışmaz	Turrets, cameras and radars do not work
+Dinleme kulesi	Listening tower
+Timin elinde kart yok	The team has no cards in hand
+Devriye aracı	Patrol car
+Mayınlar	Mines
+Hava savunması	Air defense
+dron düşürür	drones to shoot down
+Karıştırıcı	Jammer
+EMP ya da tarama saptırır	EMPs or scans to block
+tur daha uçar	more turns in the air
+buradasın	you are here
+tim burada	the team is here
+{0} ile {1}. kareler, {2}	Squares {0} to {1}, {2}
+buradasın, {0}. kare	you are here, square {0}
+ikmal alındı	supplies taken
+{0}. karede ikmal	supplies on square {0}
+Binaya {0} kare var.	{0} squares to the building.
+Yanımdaki odalar	Rooms next to me
+Timim ve planım	My team and plan
+{0}. {1}. Plan: {2}.	{0}. {1}. Plan: {2}.
+öncü bot {0} can	lead bot {0} health
+yem dronu	decoy drone
+kalkan taşıyıcı {0} can	shield bearer {0} health
+Bilinen çekirdek	Known core
+Çekirdeğin yeri daha bilinmiyor.	The core's position is not known yet.
+Son görülen yer	Last seen position
+Çekirdeğim ve gelirim	My core and income
+{0}. Her tur {1}.	{0}. Each turn {1}.
+Dolu odalarım	My built rooms
+Yok.	None.
+saldıran, {0} can	attacker, {0} health
+saldıran	attacker
+{0}. tur, {1} tur var. {2}. {3}	Turn {0} of {1}. {2}. {3}
+{0}. tur, {1} tur var. {2}	Turn {0} of {1}. {2}
+Sessiz Sızma Timi	Silent Infiltration Team
+Tehdit dörtte bir az artar	Threat rises a quarter less
+Havalandırma atlayışı	Vent jump
+Maçta 2 kez önündeki odayı atlayıp arkasındakine iner	2 times per game, skips the room ahead and drops into the one behind it
+İstihkam Yıkım Timi	Breaching Team
+Yapılara 5 fazla vurur, ağır patlamalar 5 fazla tehdit verir	Deals 5 more to structures, heavy blasts add 5 more threat
+2 turda bir iki yıkım kartını tek odaya bağlar, 10 fazla vurur ve odayı 1 seviye düşürür	Every 2 turns, puts two demolition cards on one room, deals 10 more and lowers the room 1 level
+Siber Kırıcı Tim	Cyber Breaker Team
+3 turda bir bir odayı ücretsiz tarar	Scans a room for free every 3 turns
+Sistem devralma	System takeover
+3 turda bir yakındaki bir odanın sistemini ya da kilidini 2 tur kapatır	Every 3 turns, shuts down the system or lock of a nearby room for 2 turns
+Kimya ve Basınç Timi	Chemistry and Pressure Team
+Kendi çıkardığı patlamadan ve gazdan etkilenmez	Is not harmed by its own explosions and gas
+Uzak kimya kapsülü	Remote chemistry capsule
+Her tur ücretsiz, 2 oda uzağa su ya da gaz atar	Free every turn, throws water or gas up to 2 rooms away
+Gözetim Subayı	Surveillance Officer
+Yakalanan tim 10 fazla tehdit alır, ilk kamerası ücretsizdir	A caught team takes 10 more threat, the first camera is free
+Çapraz kilit taraması	Cross-lock scan
+3 turda bir aynı satırdaki iki odayı birden tarar, yakaladığı time sonraki turda yarım kat fazla vurulur	Every 3 turns, scans two rooms of one row at once, a caught team is hit half again as hard next turn
+Tahkimat Mühendisi	Fortification Engineer
+Yükseltmeler 1 komuta ucuzdur, ana çekirdeği 48 dirençtir	Upgrades cost 1 command less, the main core has 48 strength
+Acil bölme duvarı	Emergency partition
+Maçta 2 kez yıkılan ya da direnci 10 ve altındaki odaya 15 direnç verir	2 times per game, gives 15 strength to a destroyed room or one at 10 or less
+Tuzak ve Kimya Uzmanı	Trap and Chemistry Expert
+Yakıt tankı ve havalandırma fanıyla başlar	Starts with a fuel tank and a ventilation fan
+Ters tepki aşısı	Backlash charge
+2 turda bir gazlı ya da yakıtlı bir odayı aşılar, patlama time seker	Every 2 turns, rigs a room with gas or fuel, the explosion hits the team
+Acil Müdahale Komutanı	Emergency Response Commander
+6 komutayla başlar, tehdit 75 olunca her tur 1 komuta fazla alır	Starts with 6 command, gets 1 more command each turn once the threat is 75
+Hızlı karşı baskın	Quick counter raid
+Tehdit 60 olunca 3 turda bir tim ya bir adım geri çekilir ya 5 can verir	Once the threat is 60, every 3 turns the team either falls back a step or pays 5 health
+Keşif dronu	Scout drone
+Uzaktaki bir odayı ve komşularını gösterir	Shows a distant room and the rooms next to it
+Uzaktan EMP	Remote EMP
+Bir odanın elektroniğini 1 tur kapatır, ıslak odada patlatır	Shuts down a room's electronics for 1 turn, blows them up in a wet room
+Sinyal karıştırıcı	Signal jammer
+Bu turun operasyonunda radar ve kameralar görmez	Radar and cameras see nothing in this turn's operation
+Duman atışı	Smoke shot
+Bu turun operasyonunda gizler, izleyici köpek yine bulur	Hides you in this turn's operation, a tracker dog still finds you
+Hızlı sızma	Fast infiltration
+Bu tur 4 kareye ya da 2 odaya kadar ilerletir	Moves you up to 4 squares or 2 rooms this turn
+Sahte ihbar	False tip
+Tehdidi 12 azaltır, savunana yanlış yer bildirir	Lowers the threat by 12, reports a wrong position to the defender
+Mayın tarayıcı	Mine detector
+Bu tur geçtiğin yerlerdeki mayınları temizler	Clears the mines where you pass this turn
+Gizli tünel	Secret tunnel
+Komşu odaya duvarının altından girer	Enters the room next door from under its wall
+Su sızıntısı	Water leak
+Odayı ıslatır. Elektronik varsa kısa devreyle 25 vurur	Wets the room. With electronics inside, a short circuit deals 25
+Gürültü köpüğü	Noise foam
+Bu turun tehdidini yarıya indirir, termal duvarı kırılgan yapar	Halves this turn's threat, makes a thermal wall brittle
+Hurda mıknatısı	Scrap magnet
+Odadaki tareti 2 tur savunanın yan odasına çevirir	Turns the turret in the room on the defender's room next to it for 2 turns
+Kıvılcım fişeği	Spark flare
+5 tehdit. Gazlı odada 30, şişmiş tankta 35 vurur	5 threat. Deals 30 in a room with gas, 35 to a swollen tank
+Sıvı nitrojen	Liquid nitrogen
+Odayı dondurur, çelik kaplı odayı tek darbelik yapar	Freezes the room, a steel-plated room then breaks with one hit
+Ses bombası	Sound bomb
+Nöbetçileri 2 tur sağır eder. 15 tehdit, çelik odada tehditsizdir ve bütün sensörleri susturur	Deafens the guards for 2 turns. 15 threat, but none in a steel room, where it silences all sensors
+Kamera körleyici	Camera blinder
+Yakındaki bir odanın kamerasını ve sensörünü 2 tur kör eder	Blinds the camera and sensor of a nearby room for 2 turns
+Kripto çözücü	Crypto cracker
+Odanın kilidini açar	Opens the room's lock
+Termal kesici	Thermal cutter
+Sessiz fünye	Silent charge
+Ağır fünye	Heavy charge
+Basınç valfi	Pressure valve
+7 vurur, yakıtlı odayı patlamaya hazırlar	Deals 7, primes a room with fuel to explode
+Denge takozu	Balance wedge
+6 vurur, ağır yüklü odayı çökertir	Deals 6, collapses an overloaded room
+Son darbe patlayıcısı	Final blow explosive
+Direnci 15 ve altındaki odayı yıkar, değilse 7 vurur	Destroys a room with 15 strength or less, otherwise deals 7
+Öncü kırıcı bot	Lead breaker bot
+10 can. Mayınları üstüne çeker, girmeye çalıştığın odaya 12 vurur	10 health. Draws mines to itself, deals 12 to the room you try to enter
+Sahte yem dronu	Decoy drone
+6 can. Keskin nişancıyı ve devriyeyi üstüne çeker	6 health. Draws the sniper and the patrol
+Kablo sızma botu	Cable infiltration bot
+Elektronik bir odaya yapışır, 2 tur çalıştırmaz	Latches on to a room with electronics, shuts it down for 2 turns
+Kalkan taşıyıcı	Shield bearer
+14 can. Taret ve havan hasarını alır, yanındayken turda bir kare gidilir	14 health. Takes turret and mortar damage, while with you, you move one square per turn
+Güç jeneratörü	Power generator
+Her tur 2 komuta. Taret, kamera ve radar onsuz çalışmaz	2 command each turn. Turrets, cameras and radars do not work without it
+Malzeme deposu	Supply depot
+Her tur 1 malzeme	1 material each turn
+Optik kamera	Optical camera
+Kendi odasında ve komşularında timi görür, 8 tehdit	Sees the team in its room and the rooms next to it, 8 threat
+Kripto kapı	Crypto door
+Oda kripto çözücü olmadan açılmaz, ancak yıkılır	The room does not open without a crypto cracker, it can only be destroyed
+Termal duvar	Thermal wall
+Odaya 15 direnç, termal kesici yarım vurur	15 strength for the room, a thermal cutter deals half
+2 oda yakındaki time her tur 5 vurur	Deals 5 each turn to a team within 2 rooms
+Yakıt tankı	Fuel tank
+Her tur 1 komuta, patlarsa komşulara da vurur	1 command each turn, if it explodes it hits the rooms next to it too
+Radar çanağı	Radar dish
+Dış hattaki timi görür, 6 tehdit	Sees the team on the outer line, 6 threat
+Sahte çekirdek	Decoy core
+Taramada ana çekirdek gibi görünür	Looks like the main core in a scan
+Duvar güçlendirme	Wall reinforcement
+Odaya 15 direnç	15 strength for the room
+Modül yükseltmesi	Module upgrade
+Bir yapıyı 1 seviye yükseltir	Raises a structure 1 level
+Çelik kaplama	Steel plating
+Odaya 20 direnç, her darbe 3 az vurur	20 strength for the room, every hit deals 3 less
+Sismik kazı sensörü	Seismic dig sensor
+Bu odada ve komşularında tüneli yakalar, 20 tehdit	Catches tunnels in this room and the rooms next to it, 20 threat
+Beton taban plakası	Concrete floor plate
+Bu odaya tünelle girilemez	No tunnel can enter this room
+Yeraltı basınç mayını	Underground pressure mine
+Tünelden bu odaya çıkana 7 vurur	Deals 7 to whoever comes out of a tunnel here
+Sonraki 2 dronu düşürür	Shoots down the next 2 drones
+Savunma karıştırıcısı	Defense jammer
+Sonraki 2 EMP ya da taramayı boşa çıkarır	Blocks the next 2 EMPs or scans
+Gözcü dron ağı	Watch drone network
+4 tur dış hattı tarar, gördüğü time 6 tehdit	Scans the outer line for 4 turns, 6 threat when it sees the team
+Zırhlı devriye aracı	Armored patrol car
+Dış hatta 2 kareyi bekler. 6 hasar, 18 tehdit	Guards 2 squares on the outer line. 6 damage, 18 threat
+Gece nöbetçi timi	Night guard team
+Odayı ve iki yanını gözler. 3 hasar, 10 tehdit	Watches the room and both sides of it. 3 damage, 10 threat
+Odayı ve komşularını gözler, dumanı ve sessiz fünyeyi yakalar, 10 tehdit	Watches the room and the rooms next to it, catches smoke and silent charges, 10 threat
+Keskin nişancı kulesi	Sniper tower
+Dış hatta görünen time her tur 4 vurur	Deals 4 each turn to a team visible on the outer line
+Zırhlı taşıyıcı	Armored carrier
+Odanın önüne geçer, 25 hasarı üstüne alır	Parks in front of the room, takes 25 damage for it
+Yalıtım zırhı	Insulation armor
+Odada kısa devreyi ve EMP dalgasını engeller	Prevents short circuits and EMP pulses in the room
+Acil köpük söndürücü	Emergency foam extinguisher
+Odadaki ilk patlamayı durdurur	Stops the first explosion in the room
+Takviye payanda	Support prop
+Oda kendi ağırlığıyla çökmez	The room does not collapse under its own weight
+Kalkan jeneratörü	Shield generator
+Odaya 2 tur hasar işlemez	The room takes no damage for 2 turns
+Yedek çekirdek	Backup core
+Maçta 1 kez, 20 dirençli ikinci çekirdek	1 time per game, a second core with 20 strength
+Havalandırma fanı	Ventilation fan
+Odada köpük ve gaz tutunmaz	Foam and gas do not stay in the room
+Gaz sızıntısı tuzağı	Gas leak trap
+Odaya giren tim 4 hasar alır, kıvılcımla patlar	A team entering the room takes 4 damage, a spark blows it up
+Akım yüklemesi	Current surge
+Jeneratörden 2 komuta. Tim o tur kilit çözerse 3 komuta çalar	2 command from the generator. If the team cracks a lock this turn, it steals 3 command
+Yol mayını	Road mine
+Seçtiğin kareye basana 5 vurur	Deals 5 to whoever steps on the square you choose
+Devriye kaydır	Shift patrol
+Nöbetçiyi ya da köpeği başka odaya taşır	Moves a guard or dog to another room
+Acil kilit	Emergency lock
+Odaya bu tur ve sonraki tur girilemez	No one can enter the room this turn or the next
+Sahte sinyal	False signal
+2 tur taramalar yanlış oda gösterir	For 2 turns scans show the wrong room
+Havan atışı	Mortar shot
+Dış hatta seçtiğin 4 kareye düşer, 6 vurur	Lands on 4 squares you choose on the outer line, deals 6
+Tuzak yemi	Trap bait
+Tim mayın tararsa 4 hasar alır ve tarama boşa gider	If the team looks for mines, it takes 4 damage and the search fails
+Yaklaşma	Approach
+Kimya	Chemistry
+Sabotaj	Sabotage
+Saha birimi	Field unit
+Kaynak	Resource
+Yeraltı	Underground
+Koruma	Protection
+Anlık	Instant
+Askeri liman	Military port
+Kıyı vinci	Shore crane
+Dış hattaki timi 3 turda bir 1, 2, 3 kare geri taşır	Every 3 turns carries the team on the outer line back 1, 2, 3 squares
+Torpido rampası	Torpedo ramp
+Dış hattaki time 2 turda bir 4, 6, 8 vurur	Every 2 turns deals 4, 6, 8 to the team on the outer line
+Deniz radarı	Sea radar
+Dış hattaki timi dumanda bile görür, 4, 6, 8 tehdit	Sees the team on the outer line even in smoke, 4, 6, 8 threat
+Yakıt iskelesi	Fuel dock
+Her tur 2, 3, 4 komuta, patlayabilir	2, 3, 4 command each turn, can explode
+Konteyner duvarı	Container wall
+Ucuz siper, 30 direnç, her seviyede 10 fazla	Cheap cover, 30 strength, 10 more per level
+İstihbarat merkezi	Intelligence center
+Timin elindeki 1, 2, 3 kartı gösterir	Shows 1, 2, 3 cards in the team's hand
+Kripto sunucu	Crypto server
+Her tur 1, 2, 2 komuta, açılan kilitleri yeniler	1, 2, 2 command each turn, relocks opened locks
+Sahte sinyal vericisi	False signal transmitter
+Kurulunca ve yükselince 2, 3, 4 tur taramaları şaşırtır	Confuses scans for 2, 3, 4 turns when built and upgraded
+Biyometrik kapı	Biometric door
+Kilitlidir. Zorla girene 15, 20, 25 tehdit	Locked. 15, 20, 25 threat for forcing it
+Arşiv imhacı	Archive shredder
+Tehdit 100, 85, 70 olunca her tur timin bir kartını yakar	Once the threat is 100, 85, 70, burns one of the team's cards each turn
+Petrol rafinerisi	Oil refinery
+Basınçlı tank	Pressure tank
+Her tur 2, 3, 3 komuta, patlarsa ağır vurur	2, 3, 3 command each turn, hits hard if it explodes
+Buhar vanası	Steam valve
+Oda ıslaktır, kesiciler ve fünyeler yarım vurur	The room is wet, cutters and charges deal half
+Köpük söndürücü	Foam extinguisher
+Binada 2, 3, 4 patlamayı durdurur	Stops 2, 3, 4 explosions in the building
+Ham petrol hattı	Crude oil line
+Her tur 2, 2, 3 komuta, komşu odalar da tutuşur	2, 2, 3 command each turn, rooms next to it catch fire too
+Tahliye bacası	Exhaust chimney
+Kendi odası ve komşuları patlamadan hasar almaz	Its own room and the rooms next to it take no explosion damage
+Zırhlı kale	Armored fortress
+Çelik burç	Steel bastion
+Ağır duvar, 40 direnç, her seviyede 10 fazla	Heavy wall, 40 strength, 10 more per level
+Havan bataryası	Mortar battery
+Dış hattaki time 2 turda bir 5, 7, 9 vurur	Every 2 turns deals 5, 7, 9 to the team on the outer line
+Çift kilitli kapı	Double-locked door
+Açmak için iki kez kilit çözmek gerekir	Two locks must be cracked to open it
+Yedek siper	Spare barrier
+Yıkılan ilk 1, 2, 3 odanın yerine 20 dirençlik siper iner	A barrier with 20 strength drops in for the first 1, 2, 3 destroyed rooms
+Mühimmat mahzeni	Ammunition cellar
+Her tur 1, 2, 2 malzeme	1, 2, 2 materials each turn
+Yasak bölge	Forbidden zone
+EMP kulesi	EMP tower
+Yaklaşan timin elektronik kartlarını 3 turda bir 1, 2, 2 tur kilitler	Every 3 turns locks an approaching team's electronic cards for 1, 2, 2 turns
+Lazer kafesi	Laser cage
+Odadaki time 4, 6, 8 vurur	Deals 4, 6, 8 to a team in the room
+Radyasyon kilidi	Radiation lock
+Odada bir turdan çok kalana 3, 5, 5 vurur	Deals 3, 5, 5 to anyone who stays more than one turn
+Kriyojenik soğutucu	Cryogenic cooler
+Oda donmuştur, giren tim sonraki tur kımıldayamaz	The room is frozen, a team that enters cannot move next turn
+Deney çekirdeği	Test core
+Tim yaklaşınca her tur rastgele bir tepkime çıkarır	Causes a random reaction each turn when the team is near
+Şehir bloğu	City block
+Tahliye bariyeri	Evacuation barrier
+Ağır fünye patlatana 15, 20, 25 tehdit	15, 20, 25 threat for setting off a heavy charge
+Trafik kameraları	Traffic cameras
+Dış hattaki timi görür, 5, 7, 9 tehdit	See the team on the outer line, 5, 7, 9 threat
+Doğalgaz vanası	Natural gas valve
+Oda gazlıdır, girene 4 vurur, kıvılcımla patlar	The room is full of gas, 4 damage on entry, a spark blows it up
+Çatı gözcüsü	Rooftop lookout
+Dış hattaki timi görür, 6, 8, 10 tehdit, elektrik istemez	Sees the team on the outer line, 6, 8, 10 threat, needs no power
+Şehir trafosu	City transformer
+Her tur 2, 3, 3 komuta, jeneratör yerine geçer	2, 3, 3 command each turn, counts as a generator
+Cephane tren garı	Ammunition rail depot
+Ray makası	Rail switch
+Giren timi 3, 2, 1 turda bir başka kanada kaydırır	Every 3, 2, 1 turns shifts an entering team to another wing
+Zırhlı vagon siperi	Armored wagon barrier
+Hareketli duvar, 35 direnç, her seviyede 10 fazla	Moving wall, 35 strength, 10 more per level
+Tünel havalandırması	Tunnel ventilation
+Binada köpük, gaz ve duman tutunmaz	Foam, gas and smoke do not stay in the building
+Tren sinyal kilidi	Train signal lock
+Kurulunca ve yükselince dış hattı 1 tur kapatır	Closes the outer line for 1 turn when built and upgraded
+Dinamit deposu	Dynamite depot
+Her tur 2, 2, 3 malzeme, vurulursa patlar	2, 2, 3 materials each turn, explodes when destroyed
+İHA üssü	Drone base
+İHA hangarı	Drone hangar
+3, 2, 2 turda bir ücretsiz gözcü dron çıkarır	Every 3, 2, 2 turns launches a free watch drone
+Uçaksavar kulesi	Anti-aircraft tower
+Bütün düşman dronlarını düşürür	Shoots down all enemy drones
+Pist aydınlatması	Runway lights
+Bu satırda ve komşularında duman ve sessizlik işe yaramaz, 4, 6, 8 tehdit	Smoke and silence do not work in this row and the rows next to it, 4, 6, 8 threat
+Yakıt tankeri	Fuel tanker
+Her tur 2, 3, 3 komuta, patlayabilir	2, 3, 3 command each turn, can explode
+Uçuş kontrol kulesi	Flight control tower
+Taretler 1, 2, 3 oda uzağa ateş eder	Turrets shoot 1, 2, 3 rooms farther
+Nükleer santral	Nuclear plant
+Soğutma kulesi	Cooling tower
+Binada termal kesiciler yarım vurur	Thermal cutters deal half in the building
+Yüksek voltaj hattı	High voltage line
+Odadaki time 3, 5, 7 vurur. Islanırsa bütün kanadı yakar	Deals 3, 5, 7 to a team in the room. If it gets wet, it burns the whole wing
+Kurşun zırh duvarı	Lead armor wall
+50 direnç, her seviyede 10 fazla, çok ağır	50 strength, 10 more per level, very heavy
+Acil durdurma çubuğu	Emergency control rod
+Binada 1, 2, 3 patlamayı durdurur	Stops 1, 2, 3 explosions in the building
+Dev türbin	Giant turbine
+Her tur 3, 4, 4 komuta, jeneratör yerine geçer	3, 4, 4 command each turn, counts as a generator
+Finans kulesi	Finance tower
+Lazer kasa kapısı	Laser vault door
+Kilitlidir. Zorlayana 10, 15, 20 tehdit	Locked. 10, 15, 20 threat for forcing it
+Ses dedektörü	Sound detector
+Köpüksüz her kesim ve patlama 8, 12, 15 tehdit	8, 12, 15 threat for every cut and blast without foam
+Asansör kilidi	Elevator lock
+Kurulunca ve yükselince 2. satırdan 3. satıra geçişi 2 tur kapatır	Closes the way from row 2 to row 3 for 2 turns when built and upgraded
+Zırhlı güvenlik odası	Armored security room
+4, 3, 2 turda bir komşu odaya nöbetçi çıkarır	Every 4, 3, 2 turns sends a guard to a room next to it
+Sahte kasa	Decoy vault
+Kimya laboratuvarı	Chemistry lab
+Asit püskürtücü	Acid sprayer
+Odadaki time 3, 5, 7 vurur, elektrik istemez	Deals 3, 5, 7 to a team in the room, needs no power
+Hava kilidi	Airlock
+4, 3, 3 turda bir oda 1 tur mühürlenir	Every 4, 3, 3 turns the room is sealed for 1 turn
+Basınçlı gaz odası	Pressurized gas room
+Oda gazlıdır, girene 4 vurur, patlarsa time de vurur	The room is full of gas, 4 damage on entry, an explosion hits the team too
+Karantina kapısı	Quarantine door
+Giren tim 1 tur odada kalır	A team that enters stays in the room for 1 turn
+Nötrleştirici duş	Neutralizing shower
+Bu odada ve komşularında kimya kartları işlemez	Chemistry cards do not work in this room and the rooms next to it
+Dağ füze üssü	Mountain missile base
+Uzun menzil radarı	Long-range radar
+Füze silosu	Missile silo
+Dış hattaki time 3 turda bir 7, 10, 10 vurur	Every 3 turns deals 7, 10, 10 to the team on the outer line
+Kaya sığınağı	Rock shelter
+38 direnç, patlayıcılar yarım vurur	38 strength, explosives deal half
+Paratoner direği	Lightning rod
+Uzaktan EMP binada işlemez	Remote EMP does not work in the building
+Çığ tetikleyici	Avalanche trigger
+Veri merkezi	Data center
+Güvenlik duvarı sunucusu	Firewall server
+Kripto çözücü 2 komuta pahalıdır	Crypto crackers cost 2 more command
+Nitrojen soğutma	Nitrogen cooling
+Oda donmuştur, giren tim sonraki tur kımıldayamaz, ama darbeler yarım kat fazla vurur	The room is frozen, a team that enters cannot move next turn, but hits deal half again as much
+Yedek güç bankası	Backup power bank
+Jeneratör yıkılınca 2, 3, 4 tur elektrik verir	Gives power for 2, 3, 4 turns when the generator is destroyed
+Veri tuzak ağı	Data trap network
+Taramalar yanlış oda gösterir	Scans show the wrong room
+Dron şarj ünitesi	Drone charging station
+Her 3, 2, 2 turda bir ücretsiz gözcü dron	A free watch drone every 3, 2, 2 turns
+Yeraltı madeni	Underground mine complex
+Çelik payanda	Steel prop
+Bu oda ve komşuları kendi ağırlığıyla çökmez	This room and the rooms next to it do not collapse under their own weight
+Dinamit hattı	Dynamite line
+Komşu odaya giren time 1, 2, 3 kez 7 vurur	1, 2, 3 times deals 7 to a team entering a room next to it
+Maden vagonu	Mine cart
+Metan sensörü	Methane sensor
+Bu odada ve komşularında timi görür, 7, 9, 11 tehdit, gazlı odada iki katı	Sees the team in this room and the rooms next to it, 7, 9, 11 threat, double in a room with gas
+Çökertme düğmesi	Collapse button
+Önündeki odaya giren time 1, 2, 3 kez 5 vurur ve geri iter	1, 2, 3 times deals 5 to a team entering the room in front and pushes it back
+Elektrik kesintisi	Power cut
+jeneratörler bu tur durur, elektrikli savunmalar susar	generators stop this turn, powered defenses go silent
+Nemli gece	Humid night
+3 bina karesi ıslandı	3 rooms got wet
+Güçlü rüzgâr	Strong wind
+odalardaki gaz, köpük ve duman dağılır	gas, foam and smoke in the rooms clear away
+Statik fırtına	Static storm
+kıvılcım ve EMP elektronik odada 10 vurur	sparks and EMPs deal 10 in a room with electronics
+Gece devriyesi	Night patrol
+dış hatta dumansız kalan tim 12 tehdit alır	a team on the outer line without smoke takes 12 threat
+Açık hava ikmali	Clear sky supply
+saldıran 1 komuta ve 1 kart alır	the attacker gets 1 command and 1 card
+Tahkimat sevkiyatı	Fortification delivery
+savunan 1 malzeme ve bir duvar kartı alır	the defender gets 1 material and a wall card
+Gevşek zemin	Loose ground
+ağır yüklü odalar 10 direnç yitirir	overloaded rooms lose 10 strength
+Yüksek alarm	High alert
+Düşük görüş	Low visibility
+6 adımdan uzağa dron ve EMP gitmez	drones and EMPs do not reach farther than 6 steps
+ön	front
+iç	inner
+Dış çevre	Outer area
+Servis yolu	Service road
+Tel örgü hattı	Wire fence line
+Ön avlu	Front yard
+ıslak	wet
+gazlı	gassy
+köpüklü	foamed
+donmuş	frozen
+savunan	defender
+bilinmiyor	unknown
+sol ön	front left
+merkez ön	front center
+sağ ön	front right
+sol orta	middle left
+merkez orta	middle center
+sağ orta	middle right
+sol iç	inner left
+merkez iç	inner center
+sağ iç	inner right
+sol arka	back left
+merkez arka	back center
+sağ arka	back right
+{0} tur sonra	in {0} turns
+Ücretsiz, 3 turda bir	Free, once every 3 turns
+içi bilinmiyor	inside unknown
+duvarı {0}	wall {0}
+{0} vurur	deals {0}
+tehdit vermez	no threat
+{0} tehdit	{0} threat
+bu tur her yakalanma 5 fazla tehdit verir	being caught gives 5 more threat this turn
+İki yıkım kartının komutası, 2 turda bir	The command of two demolition cards, once every 2 turns
+Zırhlı taşıyıcı {0} hasarı üstüne aldı.	The armored carrier took {0} damage.
+Zırhlı taşıyıcı devre dışı kaldı.	The armored carrier is out of action.
+Donmuş çelik cam gibi kırıldı.	The frozen steel shattered like glass.
+Görüldüğü tur {0}	Seen on turn {0}

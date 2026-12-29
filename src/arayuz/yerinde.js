@@ -22,12 +22,13 @@ const YER = {
   kaos: () => [[y('bitir', 'Turu bitir', 1)]],
   sonviraj: () => [[y('guvenli', 'Güvenli Sürüş'), y('gaz', 'Tam Gaz')]],
   bogaz: () => [[y('kilitle', 'Operasyonu başlat', 1)]],
+  sizma: () => [[y('kilitle', 'Operasyonu başlat', 1)]],
   demirtaht: () => [[y('bitir', 'Turu bitir'), y('zar', 'Zar at', 1)]],
 };
 // Öbür eylemler bu oyunlarda ayrı, yeri hep ayrılmış bir alanda durur (kaç sıralık)
 const EK = { acgozlu: 2, yalanci: 2, emlak: 1 };
 // Seçim ekranı olan oyunlarda (gemi, karakter…) düğmeler ancak oyun başlayınca, bilgi düğmeleriyle birlikte gelir
-const SECIMLI = new Set(['olayufku', 'kaos', 'sonviraj', 'demirtaht', 'bogaz']);
+const SECIMLI = new Set(['olayufku', 'kaos', 'sonviraj', 'demirtaht', 'bogaz', 'sizma']);
 const uyar = (s, x) => (x.h && x.h.k && s.k.includes(x.h.k)) || x.e === s.e;
 
 // → null (oyunun sabit düğmesi yok) ya da { siralar: [[{ e, h…, soluk, ana, no }]], ek: [eylem], ekSira }

@@ -1,0 +1,14 @@
+wx00|_|30|Ambient harbour at night, calm waves against a wooden pier, distant crane chains
+wx01|_|30|Ambient quiet office with server fans and soft clicking
+wx02|_|30|Ambient oil refinery, pipes hissing steam softly
+wx03|_|30|Ambient stone fortress interior, low wind through thick walls
+wx04|_|30|Ambient secret laboratory, low magnetic hum
+wx05|_|30|Ambient distant city traffic at night heard from a corridor
+wx06|_|30|Ambient underground railway tunnel, faint echo and dripping
+wx07|_|30|Ambient airfield, steady wind and far propellers
+wx08|_|30|Ambient nuclear plant, deep turbine drone and flowing coolant
+wx09|_|30|Ambient marble bank lobby at night, soft air conditioning
+wx10|_|30|Ambient chemistry laboratory, bubbling liquids and extractor fan
+wx11|_|30|Ambient steady cold mountain wind, continuous, distant low machinery hum
+wx12|_|30|Ambient data center, cold fans and electrical buzz
+wx13|_|30|Ambient steady low ventilation rumble in an underground mine tunnel, continuous air flow

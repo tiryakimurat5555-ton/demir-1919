@@ -24,7 +24,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 
 ## Yapı
 - src/cekirdek/masa.js: oyun modülü sözleşmesi (dosya başında), olaylar (b.yap → "Defne attı" / "attın"), hamle denetimi, kişiye özel görünüm.
-- src/oyunlar/*.js: 33 oyun; her biri kur, hamleler, dogrula?, serbest?, oyna, bot(0 kolay 1 orta 2 zor), gorunum. index.js listeler.
+- src/oyunlar/*.js: 34 oyun; her biri kur, hamleler, dogrula?, serbest?, oyna, bot(0 kolay 1 orta 2 zor), gorunum. index.js listeler.
   gorunum → {durum, oyuncular[], bolgeler[], eylemler[], bilgi, duzen}. Bölge türleri src/arayuz/bolgeler.js'te:
   sira (coklu, grup, istaka, masa, el, kolon, buyuk, tekOge), siralar (satirlar), tahta dogrudan (tek adımlık hamle listesi), mangala (benim, rakip, hz), liste, tahta (gidis: kaynak → hedef), tavla, dort, zincir, perler, tombala, yol, kizma, emlak, kelime, harfler, soru.
 - src/cekirdek/sunucu.js: SunucuCekirdegi (hesap, lobi, masa, sohbet, arkadaş, engel, şikâyet, davet, seviye). Telefonda src/sunucu/yerel.js
@@ -216,6 +216,12 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   kalkmayan saldırı, yerinde kalma, sis ve S.O.S. için 10 yeni ses (yt00…yt09, paketli). Sunucuda (yüklendi): hedefin adı ("15. kare" yerine "zırhlı zeplin"), menzil dışı uyarısı, "Son olaylar" rotoru. iPhone'da doğrulanmadı. testler/rapor.test.js.
   Aynı kusur (son dört ses) toplu olay yollayan öbür oyunlarda da olabilir (Olay Ufku, Demir Taht, Kaos): Murat söylerse RAPORLU'ya eklenir.
 
+- 25.0 (29 Aralık, Murat kendi tasarımını yazısız gönderdi: sizma_hatti_tasarim.zip; öncekiler gibi oyuna eklendi): Sızma Hattı (src/oyunlar/sizma.js, sizmaveri.js; şartname belgeler/SIZMA-HATTI*.md). İki kişi: tim binaya sızar, savunan binayı kurar; roller her yeni oyunda değişir.
+  Akış Yılan Boğazı'nınki: gizli plan, birlikte çözülen operasyon, adım adım rapor (rapor.js artık iki oyuna bakar). Benim yorumlarım sizma.js başında. Şartnamedeki sayılarla botlar arası bütün maçları savunan kazanıyordu; ayarlananlar: timin komutası 7 ya da 8, yıkım kartları 1,4 kat,
+  tehdit sınırı 100 yerine 150, savunanın geliri 1, onarım turda bir, çekirdek odasına tek kat zırh, elinde 3 karttan az olana 2 kart, dış ateş son 8 kareye, açılan gedik sonraki operasyonda açık kalır. Botlarla saldıran yüzde 40 ile 45 kazanır, maç 14, 15 tur. Kimya timi zayıf, Siber ve Sessiz iyi.
+  Yapılmayanlar: iki parmak kısayolları (yerine durum satırının rotorunda dört okuma). Şartnamenin andığı başka oyunların ses paketleri KULLANILMADI; 214 ses ve 14 kompleks ortamı bizim (sizma.txt, sizmaortam.txt, sizmases.py), ölçümle seçildi, kulakla dinlenmedi. Hepsi `w` paketinde, paket başına 120 ses.
+  Dosya sayısı 973, sınır denetimi 985: SIRADAKİ OYUNDAN ÖNCE ozgu sesleri de pakete alınmalı. `surum: 25`. TELEFONDA DENENMEDİ. testler/sizma.test.js.
+
 ## Ses kuralı
 - Murat (27 Aralık): "bu kuralı mevcut tüm oyunlara uygulayıp yeniden efektler üretmelisin ve bundan sonra da". Bütün oyunlarda ses tarifi kartın, taşın, hamlenin oyunda yaptığı işe göre yazılır (belgeler/SES-TEMALARI.md "Ses tarifi yazma kuralı"). Yeni oyunda sorulmadan uygulanır.
 
@@ -231,7 +237,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - Murat (26 Aralık): "Dakika yemeyen güncellemeleri bana tekrardan sormadan yayınlayabilirsin… düzelttikten sonra tekrar sormana gerek yok". İstediği düzeltme bitip sınanınca main'e sormadan gönderilir (bu depo herkese açık, dakika gitmez).
   Kapsam yalnız uygulama güncellemesi: sunucu yenilemesi (gizli Deneme deposu, yaklaşık 2 dakika) ve APK derlemesi için yine sorulur.
 - Murat (27 Aralık): "Dakika harcayan güncellemeleri biriktirip toptan göndeririz". Sunucu işi bitince hemen yenileme teklif etme; burada biriktir, o isteyince ya da birkaç iş olunca tek seferde sor.
-  SUNUCUDA BEKLEYEN: yok. 28 Aralık 17.53'te 24.1'e kadar hepsi yüklendi.
+  SUNUCUDA BEKLEYEN: 25.0 Sızma Hattı (28 Aralık 17.53'te 24.1'e kadar yüklendi).
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,
   EXPO_GO_BAGLANTISI satırı. Anahtar yoksa atlar; o zaman Expo iş akışı yayin.yml (mcp workflow_run).
 - runtimeVersion = sürüm 1.0.0. Aethelis APK'sı main kanalı 0.1.0'da; ona güncelleme gitmez.

@@ -578,6 +578,29 @@ function Bogaz({ b, alan, elSay }) {
   );
 }
 
+// Sızma Hattı: altta dış hat, üstte bina (ön satır altta). Görülmeyen oda soru işaretlidir; odadaki sayı direncidir
+const SZ_ET = [null, '#3FA7E0', '#B4D63C', '#F2E6EC', '#BFEFFF'];
+function Sizma({ b, alan, elSay }) {
+  const { r, olcek } = useTema(), { width } = useEkran(), bos = b.ust ? (alan || 500) - 60 - b.ust.reduce((a, n) => a + (n < 14 ? 58 : 40 + 21 * Math.ceil((n * olcek) / (width * 0.13))) * (olcek > 1.2 ? 1.15 : 1), 0) : cizimBoy(alan, elSay, olcek), H = 20 + b.R * 25 + 6, en = Math.min(width - ARA.l * 2, 420, Math.max(118, bos / (H / 140)));
+  if (b.ust && bos < 105) return null;
+  const rw = 34, rh = 23, ox = 19, oy = (s) => 4 + (b.R - 1 - s) * 25, kare = 132 / b.N, kx = (h) => 4 + (h - 0.5) * kare, ky = H - 9, oda = (o) => [ox + (o % 3) * rw, oy((o / 3) | 0)], sira = (x, y, f, solgun) => <G transform={`translate(${x} ${y})`} opacity={solgun ? 0.55 : 1}><Circle r="5.400" fill={f} stroke="#1E0A1D" strokeWidth="1.100" /><Circle cy="-1.600" r="1.700" fill="#1E0A1D" /><Path d="M-3 3.200a3 3 0 0 1 6 0Z" fill="#1E0A1D" /></G>;
+  const nok = (t, f, s) => (t ? sira(t[1] >= 0 ? oda(t[1])[0] + 27 : kx(t[0]), t[1] >= 0 ? oda(t[1])[1] + 7 : ky, f, s) : null);
+  return (
+    <View {...GIZLI} style={{ alignItems: 'center', paddingVertical: 6 }}>
+      <Svg width={en} height={(en * H) / 140} viewBox={`0 0 140 ${H}`}>
+        <Rect width="140" height={H} rx="4" fill="#22303A" /><Path d={`M0 ${H - 20}H140V${H}H0Z`} fill="#3B4A33" /><Path d={`M4 ${ky}H136`} stroke="#8A7A58" strokeWidth="8" strokeLinecap="round" /><Rect x={ox - 3} y="1" width={rw * 3 + 6} height={b.R * 25 + 3} rx="2" fill="#6E7480" stroke="#11181E" strokeWidth="1" />
+        {b.ikmal.map((c, i) => (c ? <Rect key={`i${i}`} x={kx(i * 4 + 4) - 3} y={ky - 8} width="6" height="4.500" rx=".8" fill="#5FE0CF" stroke="#1E0A1D" strokeWidth=".7" /> : null))}
+        {Array.from({ length: b.N }, (_, i) => <Circle key={i} cx={kx(i + 1)} cy={ky} r="2" fill={r.fildisi} stroke="#1E0A1D" strokeWidth=".6" />)}
+        {b.mayin.map((h) => <G key={`m${h}`} transform={`translate(${kx(h)} ${ky})`}><Path d="M0-4.400V4.400M-4.400 0H4.400" stroke="#1E0A1D" strokeWidth="1.300" /><Circle r="2.700" fill="#C2263C" stroke="#1E0A1D" strokeWidth=".8" /></G>)}{b.devriye ? <G transform={`translate(${(kx(b.devriye) + kx(b.devriye + 1)) / 2} ${ky + 4})`}><Rect x="-6" y="-4" width="12" height="5" rx="1" fill="#7FA6C9" stroke="#1E0A1D" strokeWidth=".8" /><Path d="M0-4V-6H7" stroke="#1E0A1D" strokeWidth="1.200" fill="none" /></G> : null}
+        {b.odalar.map((q, o) => { const [x, y] = oda(o), f = !q ? '#39434D' : q[0] === 3 ? r.safran : q[0] === 2 ? '#5FA9A0' : '#CFC6B4', yik = q && q[1] <= 0; return <G key={`o${o}`}><Rect x={x + 1} y={y + 1} width={rw - 2} height={rh - 1} rx="1.500" fill={yik ? '#1A1F24' : f} stroke={b.hedef === o ? '#fff' : '#11181E'} strokeWidth={b.hedef === o ? 1.8 : 0.9} />
+          {!q ? <SayiYaz x={x + rw / 2} y={y + 15.5} t="?" f="#AEB8C2" b={11} /> : yik ? <Path d={`M${x + 5} ${y + 18}l4-6 4 3 5-7 5 8 5-4 2 6Z`} fill="#6E7480" /> : <><SayiYaz x={x + 9} y={y + 16} t={q[1]} f="#1E0A1D" b={11} />{q[0] === 3 ? <Path transform={`translate(${x + 25} ${y + 13.5})`} d="M0-5.500 1.600-1.900 5.500-1.700 2.500.8 3.500 4.600 0 2.500-3.500 4.600-2.500.8-5.500-1.700-1.600-1.900Z" fill="#8E1B2E" /> : null}</>}
+          {q && q[2] ? <G transform={`translate(${x + 20} ${y + 7})`}><Path d="M-2 0V-1.500a2 2 0 0 1 4 0V0" fill="none" stroke="#1E0A1D" strokeWidth="1.100" /><Rect x="-3" width="6" height="4.500" rx=".8" fill="#1E0A1D" /></G> : null}{q && SZ_ET[q[3]] ? <Circle cx={x + 5} cy={y + 5} r="2.400" fill={SZ_ET[q[3]]} stroke="#1E0A1D" strokeWidth=".7" /> : null}{q && q[4] ? <Path d={`M${x + 11} ${y + 3}l-2.500 4h2l-1.500 3M${x + 6.5} ${y + 3}l6 7`} fill="none" stroke="#8E1B2E" strokeWidth="1" /> : null}{q && q[5] ? <Path d={`M${x + 20} ${y + 21}v-4a2 2 0 0 1 4 0v4Z`} fill="#24425E" stroke="#fff" strokeWidth=".5" /> : null}</G>; })}
+        {nok(b.iz, '#FF9285', true)}{nok(b.tim, '#FF9285')}
+      </Svg>
+    </View>
+  );
+}
+
 // Kaos Düellosu: karşı karşıya iki kalkan, ailenin simgesi, can çubuğu, zırh, birim ve tuzak sayısı
 const AILE_RENK = ['#FF7A3D', '#7FA6C9', '#8CCB3F', '#FFD869', '#B78CFF'], AILE_SIMGE = ['M4-16-10 2H-1L-5 16 10-3H1Z', 'M0-16 13-11V1C13 9 6 14 0 17-6 14-13 9-13 1V-11Z', 'M0-16C8-5 12 0 12 6A12 11 0 0 1-12 6C-12 0-8-5 0-16Z', 'M-5-15H5V-5H15V5H5V15H-5V5H-15V-5H-5Z', 'M0-17 4.500-5 17-4 7 4 11 16 0 9-11 16-7 4-17-4-4.500-5Z'];
 function Duello({ b, alan, elSay }) {
@@ -614,11 +637,11 @@ export default function Bolge({ b, elSay, yap, sor, secim, setSecim, hamleNo, ek
   const [acik, setAcik] = useState(!b.kapali);
   const okuyucu = useOkuyucu();
   const sessiz = !izleyici && sessizMi(b);
-  const adsiz = tekBolge || sessiz || b.adsiz || ['yol', 'kizma', 'emlak', 'pist', 'uzay', 'duello', 'krallik', 'bogaz'].includes(b.tur);
+  const adsiz = tekBolge || sessiz || b.adsiz || ['yol', 'kizma', 'emlak', 'pist', 'uzay', 'duello', 'krallik', 'bogaz', 'sizma'].includes(b.tur);
   if (b.gizleBos && !(b.ogeler || b.taslar).length) return null;
   const { olcek } = useTema();
-  if (['uzay', 'duello', 'pist', 'krallik', 'bogaz'].includes(b.tur) && alan && cizimBoy(alan, elSay || 0, olcek) < 30) return null; // küçük telefon, büyük yazı: yer kartlara kalır
-  const T = { liste: Liste, tahta: Tahta, tavla: Tavla, dort: Dort, zincir: Zincir, perler: Perler, siralar: Siralar, mangala: Mangala, tombala: TombalaKart, yol: Yol, kizma: Kizma, emlak: Emlak, pist: Pist, uzay: Uzay, krallik: Krallik, bogaz: Bogaz, duello: Duello, kelime: Kelime, harfler: Harfler, soru: Soru }[b.tur];
+  if (['uzay', 'duello', 'pist', 'krallik', 'bogaz', 'sizma'].includes(b.tur) && alan && cizimBoy(alan, elSay || 0, olcek) < 30) return null; // küçük telefon, büyük yazı: yer kartlara kalır
+  const T = { liste: Liste, tahta: Tahta, tavla: Tavla, dort: Dort, zincir: Zincir, perler: Perler, siralar: Siralar, mangala: Mangala, tombala: TombalaKart, yol: Yol, kizma: Kizma, emlak: Emlak, pist: Pist, uzay: Uzay, krallik: Krallik, bogaz: Bogaz, sizma: Sizma, duello: Duello, kelime: Kelime, harfler: Harfler, soru: Soru }[b.tur];
   const { r } = useTema(), ortu = !izleyici && ((b.masa && !TAHTA.includes(b.tur)) || ORTU.includes(b.tur)), buyur = ortu || (!izleyici && !b.kapali && (TAHTA.includes(b.tur) || b.kolon));
   return (
     <View {...(sessiz ? GIZLI : null)} style={{ marginTop: ARA.m, ...(buyur ? { flexGrow: 1, justifyContent: 'center' } : {}), ...(ortu ? { backgroundColor: r.ortu, borderRadius: 4 } : {}) }}>

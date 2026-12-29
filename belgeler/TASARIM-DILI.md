@@ -49,7 +49,7 @@ Bir bilgi ekranda bir kez okunur:
 - Oyun ekranı baştan sona doludur, boş yarı kalmaz: durum üstte, masa örtüsü ortada boşluğu doldurur (Bolge `buyur`), elin hep altta, düğmelerin hemen üstündedir. Tahtalar boşluğun ortasında durur.
 - Elin ve yerdeki kartlar ortalanır, sıralar dengeli bölünür (5 kart: 3 + 2). Istakadaki okey taşları sola dayalıdır.
 - Oyuncular eşit sütunlardadır: 2 ve 4 kişi ikişer; 3, 5, 6 kişi üçer ve bilgisi adının altında; 7, 8 kişi dörder.
-- Çok bilgili oyunlar (Olay Ufku, Kaos Düellosu, Son Viraj, Demir Taht, Yılan Boğazı) da tek ekrana sığar: ekranda yalnız çizim, elin (ikişerli kart kutusu) ve düğmeler durur. Gemi, bölge, birim, harita gibi listeler altta hep aynı yerde duran düğmelerin
+- Çok bilgili oyunlar (Olay Ufku, Kaos Düellosu, Son Viraj, Demir Taht, Yılan Boğazı, Sızma Hattı) da tek ekrana sığar: ekranda yalnız çizim, elin (ikişerli kart kutusu) ve düğmeler durur. Gemi, bölge, birim, harita gibi listeler altta hep aynı yerde duran düğmelerin
   panelindedir (src/arayuz/derli.js KUTU). Yeni böyle bir oyunda listeyi ekrana dizme, KUTU'ya yaz. Çizim, kartlardan artan yere göre küçülür. Sınama: 390x800, yazı 1.36'da kayma payı 0 olmalı.
 - Böyle bir oyunda soru sorulurken de düğmeler yerinde kalır: seçenekler üstte, çizim altında artan yerde (yer yoksa çekilir), Harita düğmesi hep altta. Vazgeçme düğmesi ("Geç", "Alma", "Bitir") safran olmaz; safran yalnız asıl eylemdir.
 

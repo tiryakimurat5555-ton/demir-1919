@@ -1,0 +1,215 @@
+# Sızma Hattı: ad|kesim saniyesi|tarif. wa saldıran kartı, wd savunan kartı, wb tim ve komutan yeteneği, wm seçim, ws tepkime, wk karşı önlem, wo saha olayı, wg genel, wy kompleks yapısı (set sırası x 5)
+wa00|2.0|Quadcopter drone propellers buzzing loudly
+wa01|1.8|Electromagnetic pulse, deep electric hum dropping, power dying
+wa02|1.6|Radio static interference burst
+wa03|1.8|Smoke grenade hissing gas
+wa04|1.6|Soldier sprinting fast on concrete, gear rattling
+wa05|1.8|Old telephone ringing then handset picked up
+wa06|1.6|Metal detector beeping faster and faster
+wa07|2.0|Hand drill digging through packed earth underground, muffled
+wa08|1.8|Water gushing from a burst pipe onto the floor
+wa09|1.8|Thick foam spraying from a fire extinguisher
+wa10|1.8|Heavy magnet clanking onto steel plate
+wa11|1.6|Signal flare igniting and fizzing
+wa12|1.8|Liquid nitrogen spraying, ice crackling
+wa13|1.8|Stun grenade bang echoing in a metal room
+wa14|1.4|Spray can spraying paint on a lens
+wa15|1.8|Heavy steel lock bolt sliding open
+wa16|2.0|Plasma cutter cutting steel, sizzling sparks
+wa17|1.4|Dull muffled explosion thud
+wa18|2.2|Huge breaching charge explosion, bricks and rubble falling
+wa19|1.8|Rusty valve wheel squeaking, steam pressure rising
+wa20|1.8|Wooden support beam cracking and snapping
+wa21|2.0|Demolition explosion followed by concrete collapse
+wa22|2.0|Small tracked robot motor driving over gravel
+wa23|1.8|Tiny propeller drone launching upward
+wa24|1.8|Small robot magnetically clamping on metal with electric zap
+wa25|2.0|Heavy robot stomping steps, hydraulic servo
+wd00|2.2|Diesel power generator starting up and running
+wd01|2.0|Wooden ammunition crates being stacked in a warehouse
+wd02|1.4|Security camera motor whirring and clicking into place
+wd03|1.8|Heavy security door closing with electronic lock beep
+wd04|1.8|Bricks being laid and mortar scraped with a trowel
+wd05|2.0|Machine gun turret unfolding with servo motors and cocking
+wd06|2.0|Large fuel tank being filled, liquid sloshing in metal
+wd07|2.0|Radar dish rotating with a slow mechanical hum
+wd08|2.0|Fake reactor humming with hollow metal knocks
+wd09|1.8|Sandbags dropped and stacked with thuds
+wd10|1.8|Impact wrench tightening bolts on steel
+wd11|2.0|Welding steel plates, arc welder crackling
+wd12|1.6|Seismograph needle scratching on paper
+wd13|2.0|Wet concrete pouring from a mixer
+wd14|1.6|Shovel digging into soil
+wd15|2.0|Anti aircraft gun rotating and loading shells
+wd16|1.8|Signal jammer switching on, buzzing static
+wd17|1.8|Surveillance drone taking off and hovering
+wd18|2.2|Armoured truck engine starting and driving on gravel
+wd19|1.8|Two soldiers marching in boots on gravel
+wd20|1.8|Guard dog barking twice
+wd21|1.6|Sniper rifle bolt action being cocked
+wd22|2.2|Military tank driving past on tracks
+wd23|1.4|Rubber insulation being wrapped, tape tearing
+wd24|1.4|Water sprinkler spraying
+wd25|1.6|Hammer striking a steel post
+wd26|2.0|Low electric hum rising steadily in pitch
+wd27|2.2|Backup turbine spinning up in a machine room
+wd28|1.8|Large industrial fan starting up, blowing air
+wd29|1.8|Gas leaking from a pipe with a quiet hiss
+wd30|1.8|Electric transformer surging, voltage buzzing louder
+wd31|1.4|Shovel digging in gravel
+wd32|1.8|Soldiers running to a new position, boots and gear
+wd33|1.4|Emergency steel shutter slamming down
+wd34|1.6|Shortwave radio tuning through static
+wd35|2.0|Mortar shell launched from a tube with a thump
+wd36|1.4|Bear trap snapping shut, metal spring clang
+wb00|1.8|Metal air vent cover opening then sliding through a duct
+wb01|2.2|Big explosion followed by falling debris
+wb02|1.8|Fast typing on a mechanical keyboard
+wb03|1.4|Glass capsule launched and shattering with liquid splash
+wb04|1.8|Two big electrical power switches thrown, loud clunk clunk
+wb05|1.6|Steel wall panel dropped quickly and bolted
+wb06|1.6|Chemist mixing liquid, bubbling in a glass flask
+wb07|2.0|Assault team kicking a door and running in
+wm00|1.4|Quiet cloth rustle and careful footsteps
+wm01|1.4|Heavy tool bag dropped on the ground with metal tools
+wm02|1.4|Typing on a laptop keyboard
+wm03|1.4|Glass chemical bottles clinking in a case
+wm04|1.4|Binoculars case opened and camera shutter click
+wm05|1.4|Hammer hitting an iron anvil twice
+wm06|1.4|Gas mask being put on with a breath through the filter
+wm07|1.4|Rifle being cocked and loaded
+ws00|2.2|Water splash then high voltage electric arc explosion
+ws01|1.8|Hot metal quenched in foam, cracking and steaming
+ws02|2.2|Pressurised fuel tank exploding, second explosion, metal falling
+ws03|2.2|Gas igniting into a big fireball whoosh
+ws04|2.0|Machine gun turret firing and hitting a metal wall nearby
+ws05|1.8|Two radar pings overlapping and warping
+ws06|1.6|Electricity being drained, power down whine
+ws07|2.0|Loud boom reverberating inside a steel chamber, ringing
+ws08|2.4|Building collapsing, concrete rubble falling
+ws09|1.8|Frozen steel shattering like glass
+ws10|1.4|Booby trap small explosion with a metal clang
+ws11|2.2|Two electric arcs exploding one after another
+ws12|2.0|Dog barking, guards shouting wordlessly and gunshots
+ws13|1.8|Heavy machine stuck in mud, engine straining
+ws14|1.6|Dog whining and running away
+wk00|1.4|Electric zap stopped by rubber, dull fizz
+wk01|1.6|Fire suppression foam blasting out a flame
+wk02|1.4|Metal beam creaking and groaning under stress
+wk03|1.6|Drill screeching against hard concrete and stopping
+wk04|1.8|Anti aircraft burst and a small drone crashing
+wk05|1.6|Radio static with a tuning whine
+wk06|1.6|Shower water rinsing the floor
+wk07|1.4|Heavy blow absorbed by an energy shield, dull boom
+wk08|1.6|Low earthquake rumble shaking the ground
+wk09|1.6|Dog sniffing and growling
+wk10|1.6|Strong fan blowing foam and gas away
+wk11|1.4|Tool scraping thick steel without cutting
+wo00|2.0|Whole building power outage, machines winding down
+wo01|2.0|Heavy fog rain dripping in the night
+wo02|2.0|Strong wind gust howling
+wo03|2.0|Static electricity crackling in a thunderstorm
+wo04|2.0|Police patrol car driving by slowly at night
+wo05|2.0|Supply crate dropped by parachute landing
+wo06|2.0|Truck reversing and unloading steel plates
+wo07|2.0|Ground cracking and soil sliding
+wo08|2.2|Facility alarm siren wailing
+wo09|2.0|Dense fog horn far away, muffled quiet
+wg00|1.0|Two careful boot steps on gravel
+wg01|1.0|Footsteps in boots on concrete with echo
+wg02|1.4|Zipper of a bag being opened
+wg03|0.8|Double mechanical lock click
+wg04|1.4|Military radio squelch and radar room coming alive
+wg05|1.4|Landmine explosion on a dirt road
+wg06|1.4|Punch hitting a body, heavy thud
+wg07|1.6|Wood and plaster cracking as a crowbar pries it
+wg08|1.6|Hammer hitting nails into wood
+wg09|1.4|Boot kicking a locked steel door that does not open
+wg10|2.0|Building wall collapsing into rubble
+wg11|2.4|Giant reactor exploding and powering down
+wg12|2.2|Diesel power generator starting up
+wg13|1.6|Short alarm bell ringing
+wg14|1.4|Paper map unfolded on a table
+wg15|1.6|Bandage wrapping and medical kit
+wg16|1.4|Sniper rifle shot in the open
+wg17|1.6|Machine gun turret short burst
+wg18|1.6|Mortar shell landing and exploding in dirt
+wg19|1.4|Truck mounted gun firing short burst
+wg20|1.2|Playing card slid out of a deck
+wg21|1.0|Paper torn in half
+wg22|1.4|Electric drill drilling into concrete
+wg23|2.2|Crowd of soldiers cheering after a mission
+wg24|2.2|Heavy metal prison gate slamming shut with a long echo
+wg25|1.2|Radio handset click, short beep
+wg26|1.6|Machine stopping and lights buzzing out
+wg27|1.4|Camera shutter bursts and spotlight switching on
+wy00|2.0|Huge dockyard crane swinging with chains
+wy01|2.0|Torpedo launched from a ramp into water
+wy02|1.8|Ship sonar ping in deep water
+wy03|2.0|Fuel pump on a wooden pier, waves lapping
+wy04|2.0|Huge metal container crashing down on concrete
+wy05|1.8|Wind around a tall antenna mast with headphone chatter noise
+wy06|1.8|Computer server room, loud cooling fans whirring
+wy07|1.6|Radio transmitter sending garbled bursts
+wy08|1.6|Fingerprint scanner beep and door bolts sliding
+wy09|1.8|Paper shredder shredding documents
+wy10|2.0|Boiler tank pressure building with metal ticking
+wy11|1.8|Steam valve releasing hot steam
+wy12|1.8|Fire extinguisher spraying foam
+wy13|2.0|Crude oil flowing through a big pipe
+wy14|2.0|Pressure blowing out of a tall chimney
+wy15|2.0|Stone castle gate slamming shut
+wy16|2.0|Heavy artillery battery firing
+wy17|1.8|Key turning in a door lock, latch clicking twice
+wy18|1.8|Steel barricade rising from the floor
+wy19|1.8|Cannon shells rolling in a stone cellar
+wy20|2.0|Tesla coil electric arcs crackling
+wy21|1.8|Laser beams humming and sizzling
+wy22|1.6|Geiger counter clicking rapidly
+wy23|1.8|Cold gas venting, long hiss
+wy24|2.0|Strange unstable reactor pulsing and crackling
+wy25|1.8|Metal fence dragged and scraping on asphalt
+wy26|1.6|Traffic camera clicks at a busy street
+wy27|1.8|Gas valve opened, natural gas hissing
+wy28|1.6|Flock of pigeons taking off, wings flapping
+wy29|1.8|Loud electrical transformer hum buzzing
+wy30|1.8|Railroad switch lever, loud metal clank
+wy31|2.0|Armoured train wagon rolling and braking
+wy32|1.8|Subway tunnel wind and fan
+wy33|1.8|Railway crossing bell ringing
+wy34|1.8|Wooden dynamite boxes stacked carefully, fuse rope
+wy35|2.0|Large metal hangar door rolling open
+wy36|2.0|Anti aircraft tower firing rapid shots
+wy37|1.6|Airfield floodlights switching on one by one
+wy38|2.0|Fuel tanker truck parking with air brakes
+wy39|1.6|Air traffic control room beeps and switches
+wy40|2.0|Water rushing down a cooling tower
+wy41|1.8|High voltage power line buzzing dangerously
+wy42|1.8|Heavy metal slab falling on concrete, loud thud
+wy43|1.6|Heavy metal rods dropping into place, clank
+wy44|2.2|Jet engine turbine spinning up
+wy45|2.0|Heavy bank vault door slamming shut
+wy46|1.6|Microphone feedback squeal
+wy47|1.8|Elevator stopping abruptly with cable twang
+wy48|1.8|Heavy metal door opening with creaking hinges
+wy49|1.8|Empty safe knocked, hollow metal
+wy50|1.8|Sizzling acid burning metal
+wy51|1.8|Airlock door closing with a pneumatic hiss
+wy52|1.8|High pressure gas hissing out of a pipe
+wy53|1.8|Quarantine plastic doors sealing with alarm buzz
+wy54|1.8|Decontamination shower spraying
+wy55|2.0|Huge mountain radar sweeping in strong wind
+wy56|2.2|Missile launching from a silo
+wy57|2.0|Huge stone boulder grinding and sliding over rock
+wy58|1.8|Lightning striking a metal rod
+wy59|2.2|Avalanche of rocks rolling down a mountain
+wy60|1.6|Computer firewall racks powering on
+wy61|1.8|Water pump running, liquid flowing through metal pipes
+wy62|1.8|Row of heavy electrical relays clacking on one after another
+wy63|1.6|Reel tape machine spinning, mechanical whirr
+wy64|1.6|Drone landing on a charging pad with a plug click
+wy65|1.8|Sledgehammer hitting a steel pole three times
+wy66|1.8|Dynamite plunger pushed and explosion in a tunnel
+wy67|2.0|Train wheels rolling on rails, metallic clatter
+wy68|1.6|Canary chirping in a mine and gas alarm tick
+wy69|2.0|Mine tunnel roof collapsing on purpose

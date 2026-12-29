@@ -5,14 +5,15 @@ const KUTU = {
   kaos: [['Masadakiler', ['rb', 'kb', 'tz', 'kr']]],
   demirtaht: [['Krallığın', ['kral']], ['Harita', ['on', 'krallar', 'harita']]],
   bogaz: [['Hareket', ['hareket']], ['Silahlar', ['silah']], ['Gemin', ['gemi']], ['Harita', ['on', 'gemiler', 'harita']]],
+  sizma: [['Hareket', ['hareket']], ['İnşa', ['insa']], ['Eylemler', ['eylem']], ['Harita', ['durum', 'odalar', 'hat']]],
   sonviraj: [['Aracın', ['ben']], ['Araçlar', ['arac']]],
 };
-const TUR = /^(Saldırı|Savunma|Kuşatma|Efsane|İmza|Hız|Engel|Destek|Drone|Hareket|Taktik|Birim|Tuzak|Keşif|Prototip|Kontrol|Zırha karşı|Hıza karşı|Zehre karşı|Şifaya karşı|Komboya karşı)(, |\. )/;
+const TUR = /^(Saldırı|Savunma|Kuşatma|Efsane|İmza|Hız|Engel|Destek|Drone|Hareket|Taktik|Birim|Tuzak|Keşif|Prototip|Kontrol|Zırha karşı|Hıza karşı|Zehre karşı|Şifaya karşı|Komboya karşı|Yaklaşma|Kimya|Sabotaj|Saha birimi|Kaynak|İnşa|Yeraltı|Hava|Koruma|Anlık)(, |\. )/;
 // Kartın çizimi için parçaları; ekran okuyucu yine satırın kendi adını okur
 export function kartParca(o) {
   let ad = String(o.e).replace(/^Oynanmaz, /, ''), metin = o.deger || '', tur = '', m = ad.match(TUR); if (m) { tur = m[1]; ad = ad.slice(m[0].length); } else if ((m = metin.match(TUR))) { tur = m[1]; metin = metin.slice(m[0].length); }
-  const mana = ad.match(/, (\d+) (?:mana|altın|komuta)/), adet = ad.match(/, (\d+) tane$/);
-  return { ad: ad.replace(/, \d+ (mana|altın|komuta)/, '').replace(/, \d+ tane$/, ''), mana: mana ? mana[1] : null, adet: adet ? +adet[1] : 1, tur, metin, pasif: /^Oynanmaz/.test(o.e) };
+  const mana = ad.match(/, (\d+) (?:mana|altın|komuta)/) || (/, ücretsiz/.test(ad) && [0, '0']), adet = ad.match(/, (\d+) tane$/);
+  return { ad: ad.replace(/, (\d+ (mana|altın|komuta)|ücretsiz)/, '').replace(/, \d+ tane$/, ''), mana: mana ? mana[1] : null, adet: adet ? +adet[1] : 1, tur, metin, pasif: /^Oynanmaz/.test(o.e) };
 }
 // VoiceOver "4 / 30" yazısını "4 eğik çizgi 30" diye okuyor
 export const egiksiz = (t) => t.replace(/(\d+) \/ \d+ puan/g, '$1 puan').replace(/(\d+) \/ (\d+)/g, '$1, hedef $2');
@@ -30,13 +31,13 @@ export function derli(g, oyun) {
     const l = ['on', 'krallar', 'harita'].map((no) => g.bolgeler.find((b) => b.no === no)).filter(Boolean), s = g.bolgeler.filter((b) => b.el); if (!l.length) return g;
     return { ...g, kutular: [{ e: 'Harita', bolgeler: l.map((b) => (b.no === 'harita' ? b : { ...b, kapali: false })) }], bolgeler: [...s.map((b) => ({ ...b, adsiz: true })), ...g.bolgeler.filter((b) => b.tur === 'krallik').map((b) => ({ ...b, ust: s.flatMap((x) => x.ogeler.map((o) => (o.deger || '').length)) }))] };
   }
-  if (!elin && oyun === 'bogaz') { // seçim ekranında (S.O.S., görev) dört düğme yerinde kalır, seçenekler çizimden önce gelir
+  if (!elin && (oyun === 'bogaz' || oyun === 'sizma')) { // seçim ekranında (S.O.S., görev) dört düğme yerinde kalır, seçenekler çizimden önce gelir
     const kutular = K.map(([e, l]) => ({ e, bolgeler: l.map((no) => g.bolgeler.find((b) => b.no === no)).filter(Boolean).map((b) => (b.no === 'harita' ? b : { ...b, kapali: false })) })).filter((k) => k.bolgeler.length), s = g.bolgeler.filter((b) => b.no === 'soru'); if (!kutular.length) return g;
-    return { ...g, kutular, bolgeler: [...s.map((b) => ({ ...b, adsiz: true })), ...g.bolgeler.filter((b) => b.tur === 'bogaz').map((b) => ({ ...b, ust: s.flatMap((x) => x.ogeler.map((o) => (o.deger || '').length)) }))] };
+    return { ...g, kutular, bolgeler: [...s.map((b) => ({ ...b, adsiz: true })), ...g.bolgeler.filter((b) => b.tur === oyun).map((b) => ({ ...b, ust: s.flatMap((x) => x.ogeler.map((o) => (o.deger || '').length)) }))] };
   }
   if (!elin) return g;
   const al = (no) => g.bolgeler.find((b) => b.no === no), guc = al('guc');
-  const kutular = K.map(([e, l]) => ({ e, bolgeler: l.map(al).filter(Boolean).map((b, i, a) => (['gemiler', 'on', 'arac', 'ben', 'kr', 'krallar'].includes(b.no) || a.length === 1 ? { ...b, kapali: false } : b)) })).filter((k) => k.bolgeler.length);
+  const kutular = K.map(([e, l]) => ({ e, bolgeler: l.map(al).filter(Boolean).map((b, i, a) => (['durum', 'odalar', 'gemiler', 'on', 'arac', 'ben', 'kr', 'krallar'].includes(b.no) || a.length === 1 ? { ...b, kapali: false } : b)) })).filter((k) => k.bolgeler.length);
   const giden = new Set(['guc', ...K.flatMap(([, l]) => l)]);
   return {
     ...g, kutular,

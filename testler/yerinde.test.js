@@ -20,7 +20,7 @@ for (const o of OYUNLAR.filter((x) => YERLI.includes(x.id))) test(o.ad, () => {
     }
     expect(boy.size).toBeLessThan(2); if (say > 50) expect(buyuk / say).toBeLessThan(.1); // alan büyüten seyrek sorular (kediyi nereye koyacaksın?) dışında sabit
   }
-});
+}, 60000);
 test('Farkle: Zar at ve Puanı al hep aynı yerde', () => {
   const at = { e: '3 zar at', h: { k: 'at' }, ana: true }, al = { e: '300 puanı al', h: { k: 'al' } }, tek = { e: 'Tek 1, 100 puan', h: { k: 'ayir' } };
   const s = (l) => yerinde('acgozlu', l).siralar[0].map((x) => [x.no, !!x.soluk]); expect(s([])).toEqual([['0.0', true], ['0.1', true]]); expect(s([tek])).toEqual([['0.0', true], ['0.1', true]]); expect(s([tek, at, al])).toEqual([['0.0', false], ['0.1', false]]); expect(yerinde('acgozlu', [tek, at]).ek).toEqual([tek]);

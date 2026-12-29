@@ -83,7 +83,7 @@ function yurut(p, hedef, bitince) {
   ortamZaman = setInterval(() => { try { v += adim; p.volume = Math.max(0, Math.min(1, v)); } catch (e) {} if (++n >= 12) { clearInterval(ortamZaman); if (bitince) bitince(); } }, 60);
 }
 const sil = birak;
-const PAKET_ON = { kaos: 'k', sonviraj: 'v', demirtaht: 'd', olayufku: 'u', bogaz: 'y', hirsiz: 'h', kiyamet: 'q' };
+const PAKET_ON = { kaos: 'k', sonviraj: 'v', demirtaht: 'd', olayufku: 'u', bogaz: 'y', hirsiz: 'h', kiyamet: 'q', sizma: 'w' };
 export function ortam(oyun) {
   const on = oyun && PAKET_ON[oyun.split(':')[0]]; if (on && ayarOku().ses) hazirla(on);
   const ad = oyun ? ortamAdi(oyun) : null, v = ayarOku().ortam || 0, yeni = ad && (K[ad] || paketli(ad)) && v ? ad : null;

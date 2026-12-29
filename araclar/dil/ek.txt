@@ -119,3 +119,30 @@ tahkimli
 101, el sonu
 atarsan 101 ceza
 {0} attı: {1}
+savunan
+bilinmiyor
+sol ön
+merkez ön
+sağ ön
+sol orta
+merkez orta
+sağ orta
+sol iç
+merkez iç
+sağ iç
+sol arka
+merkez arka
+sağ arka
+{0} tur sonra
+Ücretsiz, 3 turda bir
+içi bilinmiyor
+duvarı {0}
+{0} vurur
+tehdit vermez
+{0} tehdit
+bu tur her yakalanma 5 fazla tehdit verir
+İki yıkım kartının komutası, 2 turda bir
+Zırhlı taşıyıcı {0} hasarı üstüne aldı.
+Zırhlı taşıyıcı devre dışı kaldı.
+Donmuş çelik cam gibi kırıldı.
+Görüldüğü tur {0}

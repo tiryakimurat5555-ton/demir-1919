@@ -8047,3 +8047,840 @@ Rapor	Bericht
 Son operasyon	Letzte Operation
 Henüz operasyon yapılmadı	Noch keine Operation
 {0} yollayamadı, hedef {1} kare uzakta, menzili {2}	hat {0} nicht losgeschickt, das Ziel ist {1} Felder entfernt, die Reichweite ist {2}
+İnşa	Bauen
+Eylemler	Aktionen
+{0} odası	Raum {0}
+{0} malzeme	{0} Material
+{0}, {1} hasar aldın, kalan can {2}.	{0}, du hast {1} Schaden genommen, noch {2} Leben.
+{0}, bu tur daha çok hasar almazsın.	{0}, du nimmst in dieser Runde keinen weiteren Schaden.
+{0}, {1} hasar.	{0}, {1} Schaden.
+Görüldün: {0}.	Du wurdest entdeckt: {0}.
+{0} timi gördü: {1}.	{0} hat das Team entdeckt: {1}.
+içi bilinmiyor, duvarı {0}	Inneres unbekannt, Wand {0}
+ana çekirdek	Hauptkern
+sahte çekirdek	Scheinkern
+direnç {0}	Stärke {0}
+ağır yüklü	überlastet
+{0} odasındaki ana çekirdek yıkıldı!	Der Hauptkern in Raum {0} ist zerstört!
+{0} odasındaki ana çekirdeğin yıkıldı!	Dein Hauptkern in Raum {0} ist zerstört!
+Ana çekirdek çöktü ama bina içinde yedek çekirdek devreye girdi.	Der Hauptkern ist gefallen, aber im Gebäude ist ein Ersatzkern angesprungen.
+Ana çekirdeğin çöktü, {0} odasındaki yedek çekirdek devreye girdi.	Dein Hauptkern ist gefallen, der Ersatzkern in Raum {0} ist angesprungen.
+{0} odasındaki yedek çekirdeği yıktın.	Du hast den Ersatzkern in Raum {0} zerstört.
+{0} odasındaki yedek çekirdeğin yıkıldı.	Dein Ersatzkern in Raum {0} ist zerstört.
+{0} odasındaki çekirdek sahteydi.	Der Kern in Raum {0} war eine Attrappe.
+{0} odasındaki yapı yıkıldı: {1}.	Das Bauwerk in Raum {0} ist zerstört: {1}.
+{0} odasındaki yapın yıkıldı: {1}. Jeneratörün kalmadı, elektrikli savunmalar 1 tur sonra kapanır.	Dein Bauwerk in Raum {0} ist zerstört: {1}. Du hast keinen Generator mehr, elektrische Abwehr fällt in 1 Runde aus.
+{0} odasındaki yapın yıkıldı: {1}.	Dein Bauwerk in Raum {0} ist zerstört: {1}.
+Yıkılan {0} odasının yerine siper indi, direnç 20.	In den zerstörten Raum {0} fiel eine Barriere, Stärke 20.
+Yedek siper {0} odasının yerine indi, direnç 20.	Deine Reservebarriere fiel in Raum {0}, Stärke 20.
+{0}: {1} odasını enerji kalkanı korudu.	{0}: Ein Energieschild hat Raum {1} geschützt.
+Kalkanın {0} odasındaki darbeyi karşıladı.	Dein Schild hat den Treffer in Raum {0} abgefangen.
+{0}: {1} odası {2} direnç yitirdi, kalan {3}. Geçiş açıldı.	{0}: Raum {1} verlor {2} Stärke, noch {3}. Der Weg ist frei.
+{0}: {1} odası {2} direnç yitirdi, kalan {3}.	{0}: Raum {1} verlor {2} Stärke, noch {3}.
+{0}: {1} odan {2} direnç yitirdi, kalan {3}.	{0}: Dein Raum {1} verlor {2} Stärke, noch {3}.
+Patlama	Explosion
+{0} ters tepti	{0} ging nach hinten los
+Aşın tuttu, {0} odasındaki patlama time sekti	Deine Ladung hat gewirkt, die Explosion in Raum {0} traf das Team
+Söndürücü {0} odasındaki patlamayı durdurdu.	Ein Löscher hat die Explosion in Raum {0} gestoppt.
+Söndürücün {0} odasındaki patlamayı durdurdu.	Dein Löscher hat die Explosion in Raum {0} gestoppt.
+Patlama yan odalara yayıldı, {0} direnç: {1}.	Die Explosion griff auf Nachbarräume über, {0} Stärke: {1}.
+Patlama yan odalarına yayıldı, {0} direnç: {1}.	Die Explosion griff auf deine Nachbarräume über, {0} Stärke: {1}.
+Patlamaya yakalandın	Du bist in die Explosion geraten
+Patlama timi de vurdu	Die Explosion traf auch das Team
+{0} odasındaki	in Raum {0}
+{0}. karedeki	auf Feld {0}
+Tarayıcı {0} mayını temizledi.	Der Detektor hat die Mine {0} geräumt.
+Tim {0} mayınını temizledi.	Das Team hat deine Mine {0} geräumt.
+Öncü bot {0} mayını üstüne çekti.	Der Vorhut-Bot hat die Mine {0} abgefangen.
+Öncü bot {0} mayınını patlattı.	Der Vorhut-Bot hat deine Mine {0} ausgelöst.
+Mayına bastın	Du bist auf eine Mine getreten
+Tim {0} mayınına bastı	Das Team trat auf deine Mine {0}
+Kazı titreşimin yakalandı, yerin açığa çıktı.	Dein Graben wurde geortet, deine Position ist bekannt.
+Sismik sensörün tüneli yakaladı: {0}.	Dein Erschütterungssensor hat den Tunnel geortet: {0}.
+Matkap {0} odasının beton tabanına çarptı, giremedin.	Der Bohrer traf auf den Betonboden von Raum {0}, du kamst nicht hinein.
+Beton taban {0} odasına kazılan tüneli durdurdu.	Der Betonboden hat einen Tunnel in Raum {0} gestoppt.
+Köpek sesi duydu, nöbetçiler pusu attı	Der Hund hat dich gehört, die Wachen lauerten dir auf
+Köpek tüneli duydu, nöbetçilerin pusu attı	Der Hund hat den Tunnel gehört, deine Wachen lauerten ihnen auf
+Tünelden {0} odasına çıktın.	Du bist aus dem Tunnel in Raum {0} gekommen.
+Tünel çıkışında mayın patladı	Am Tunnelausgang ging eine Mine hoch
+Yeraltı mayının {0} odasında patladı	Deine Bodenmine ging in Raum {0} hoch
+Havalandırmadan {0} odasına indin.	Du bist aus dem Lüftungsschacht in Raum {0} gesprungen.
+Fana takıldın	Du bist in einen Lüfter geraten
+Fanın {0} odasına inen timi yaraladı	Dein Lüfter hat das Team beim Sprung in Raum {0} verletzt
+Asansör kilitli, 2. ve 3. satır arasında geçilmiyor.	Der Aufzug ist gesperrt, zwischen Reihe 2 und 3 kommt man nicht durch.
+Asansör kilidi timi durdurdu.	Die Aufzugsperre hat das Team aufgehalten.
+Öncü bot	Vorhut-Bot
+{0} odasına giremedin: mühürlü.	Du kamst nicht in Raum {0}: Er ist versiegelt.
+{0} odasına giremedin: kilitli.	Du kamst nicht in Raum {0}: Er ist verschlossen.
+{0} odasına giremedin: direnci {1}, en çok {2} olmalı.	Du kamst nicht in Raum {0}: Seine Stärke ist {1}, sie darf höchstens {2} sein.
+{0} odasına girdin.	Du hast Raum {0} betreten.
+Buradaki çekirdek sahte: {0}.	Der Kern hier ist eine Attrappe: {0}.
+Oda gazlı	Der Raum ist voller Gas
+{0} odasındaki gaz timi zehirledi	Das Gas in Raum {0} hat das Team vergiftet
+Oda donmuş, sonraki tur kımıldayamazsın.	Der Raum ist vereist, nächste Runde kannst du dich nicht bewegen.
+Donmuş {0} odası timi yavaşlattı.	Der vereiste Raum {0} hat das Team gebremst.
+Kapılar kapandı, 1 tur bu odada kalırsın.	Die Türen sind zu, du bleibst 1 Runde in diesem Raum.
+Karantina kapısı timi {0} odasında tutuyor.	Die Quarantänetür hält das Team in Raum {0} fest.
+Kalkan taşıyıcı ıslak ya da gevşek zemine saplandı, 1 tur işe yaramaz.	Der Schildträger ist in nassem oder lockerem Boden eingesunken, er hilft 1 Runde nicht.
+Dinamit hattı patladı	Die Dynamitleitung ging hoch
+Dinamit hattın {0} odasında patladı	Deine Dynamitleitung ging in Raum {0} hoch
+Oda bilerek çökertildi	Der Raum wurde absichtlich zum Einsturz gebracht
+{0} odasını timin üstüne çökerttin	Du hast Raum {0} über dem Team einstürzen lassen
+Geri çekildin: {0}.	Du hast dich zurückgezogen: {0}.
+Ray makası odayı kaydırdı, {0} odasındasın.	Die Weiche hat den Raum verschoben, du bist in Raum {0}.
+Ray makası timi {0} odasına kaydırdı.	Die Weiche hat das Team in Raum {0} verschoben.
+Bu tur kımıldayamadın.	Du konntest dich in dieser Runde nicht bewegen.
+Dış hat kapalı, ilerleyemedin.	Die Außenlinie ist gesperrt, du kamst nicht voran.
+Dış hat kapalı, tim ilerleyemedi.	Die Außenlinie ist gesperrt, das Team kam nicht voran.
+{0}. kareye geldin, bina önünde.	Du bist auf Feld {0}, vor dem Gebäude.
+{0}. kareye geldin.	Du bist auf Feld {0}.
+{0} yapılamadı, {1}.	{0} ging nicht, {1}.
+Duvarı zorlama yapılamadı, {0}.	Du konntest die Wand nicht aufbrechen, {0}.
+{0} odası uzakta kaldı	Raum {0} ist zu weit weg
+elektronik kartların kilitli	deine elektronischen Karten sind gesperrt
+Levye	Brecheisen
+Tim zorladı	Das Team hat aufgebrochen
+Tarama, {0}: {1}.	Scan, {0}: {1}.
+{0} odasının sistemini devraldın: {1}.	Du hast das System in Raum {0} übernommen: {1}.
+{0} odasında devralınacak sistem yoktu.	In Raum {0} gab es kein System zu übernehmen.
+Tim {0} odandaki sistemi devraldı.	Das Team hat das System in deinem Raum {0} übernommen.
+Kapsül	Kapsel
+Çift yükleme	Doppelladung
+Ses dedektörü seni duydu.	Der Geräuschmelder hat dich gehört.
+Ses dedektörün {0} odasındaki sesi yakaladı.	Dein Geräuschmelder hat den Lärm in Raum {0} erfasst.
+Hava savunması yem dronunu düşürdü.	Die Flugabwehr hat die Köderdrohne abgeschossen.
+Hava savunması keşif dronunu düşürdü.	Die Flugabwehr hat die Spähdrohne abgeschossen.
+Hava savunman bir dron düşürdü.	Deine Flugabwehr hat eine Drohne abgeschossen.
+{0} saptırıldı, boşa gitti.	{0} wurde abgelenkt, ohne Wirkung.
+Paratoner bir EMP dalgasını boşa çıkardı.	Der Blitzableiter hat einen EMP-Stoß abgeleitet.
+Paratoner bir taramayı boşa çıkardı.	Der Blitzableiter hat einen Scan vereitelt.
+Karıştırıcın bir EMP dalgasını boşa çıkardı.	Dein Störsender hat einen EMP-Stoß vereitelt.
+Karıştırıcın bir taramayı boşa çıkardı.	Dein Störsender hat einen Scan vereitelt.
+Dron {0} oda gösterdi. {1}.	Die Drohne hat {0} Räume gezeigt. {1}.
+Bina üstünde bir dron dolaştı.	Eine Drohne flog über das Gebäude.
+Radar ve kameralar bu tur görmüyor.	Radar und Kameras sehen in dieser Runde nichts.
+Sensör sinyallerin bu tur karıştı.	Deine Sensorsignale waren in dieser Runde gestört.
+Duman seni gizledi.	Der Rauch hat dich verborgen.
+Havalandırma dumanı dağıttı.	Die Lüftung hat den Rauch vertrieben.
+Sahte ihbar tuttu, tehdit azalıyor.	Der falsche Hinweis hat gewirkt, die Bedrohung sinkt.
+İhbar: tim {0} odasında görülmüş.	Hinweis: Das Team wurde in Raum {0} gesehen.
+İhbar: tim {0}. karede görülmüş.	Hinweis: Das Team wurde auf Feld {0} gesehen.
+{0} odasındaki sensör 2 tur kör: {1}.	Der Sensor in Raum {0} ist 2 Runden blind: {1}.
+{0} odandaki sensör 2 tur kör oldu.	Der Sensor in deinem Raum {0} ist 2 Runden blind.
+{0} odasında kör edilecek bir şey yoktu.	In Raum {0} gab es nichts zu blenden.
+{0} odasının ilk kilidi açıldı, biri daha var.	Das erste Schloss von Raum {0} ist offen, eins fehlt noch.
+{0} odasının kilidi açıldı.	Das Schloss von Raum {0} ist offen.
+Tim {0} odandaki kilidi çözdü.	Das Team hat das Schloss deines Raums {0} geknackt.
+{0} odasında kilit yoktu.	Raum {0} hatte kein Schloss.
+Patlama sivil alana sıçradı, tehdit artıyor.	Die Explosion griff auf Wohngebiet über, die Bedrohung steigt.
+Tahliye bariyerin ağır patlamayı bildirdi.	Deine Räumungssperre hat die schwere Explosion gemeldet.
+{0} odasındaki yakıt şişti, bir kıvılcım ya da fünye patlatır.	Der Treibstoff in Raum {0} steht unter Druck, ein Funke oder Sprengsatz lässt ihn hochgehen.
+{0} odandaki yakıtın basıncı tehlikeli.	Der Treibstoffdruck in deinem Raum {0} ist gefährlich.
+Payanda {0} odasını tuttu, çökmedi.	Eine Stütze hielt Raum {0}, er stürzte nicht ein.
+Payanda {0} odanı çökmekten kurtardı.	Eine Stütze hat deinen Raum {0} vor dem Einsturz bewahrt.
+{0} odası kendi ağırlığıyla çöktü!	Raum {0} ist unter dem eigenen Gewicht eingestürzt!
+{0} odan kendi ağırlığıyla çöktü!	Dein Raum {0} ist unter dem eigenen Gewicht eingestürzt!
+Kablo botu yapıştı, {0} odasında 2 tur çalışmaz: {1}.	Der Kabel-Bot hat angedockt, in Raum {0} 2 Runden außer Betrieb: {1}.
+Bir bot {0} odandaki sisteme yapıştı, 2 tur çalışmaz.	Ein Bot hat am System in deinem Raum {0} angedockt, es fällt 2 Runden aus.
+Kablo botu {0} odasında elektronik bulamadı.	Der Kabel-Bot fand in Raum {0} keine Elektronik.
+Yakıt patlaması	Treibstoffexplosion
+Fazla akım sana aktı, 3 komuta çaldın.	Der Überstrom floss zu dir, du hast 3 Kommando gestohlen.
+Yüklediğin akımın 3 komutasını tim çaldı.	Das Team hat 3 Kommando aus deinem Überstrom gestohlen.
+Kısa devre: {0} odasındaki elektronik yandı.	Kurzschluss: Die Elektronik in Raum {0} ist durchgebrannt.
+Kısa devre: {0} odandaki elektronik yandı.	Kurzschluss: Die Elektronik in deinem Raum {0} ist durchgebrannt.
+Yüksek voltaj	Hochspannung
+Kısa devre	Kurzschluss
+Akım seni de çarptı	Der Strom hat auch dich getroffen
+Akım timi de çarptı	Der Strom hat auch das Team getroffen
+{0} odasında elektronik yok, EMP boşa gitti.	In Raum {0} gibt es keine Elektronik, der EMP war umsonst.
+Yalıtım {0} odasını EMP dalgasından korudu.	Isolierung hat Raum {0} vor dem EMP-Stoß geschützt.
+Yalıtımın {0} odanı EMP dalgasından korudu.	Deine Isolierung hat deinen Raum {0} vor dem EMP-Stoß geschützt.
+Kablo botu akımı suya iletti, {0} ve yanı birden yandı!	Der Kabel-Bot leitete den Strom ins Wasser, {0} und ein Nachbarraum brannten zugleich durch!
+Bot akımı suya iletti, {0} ve yanı birden yandı!	Der Bot leitete den Strom ins Wasser, {0} und ein Nachbarraum brannten zugleich durch!
+Çift kısa devre	Doppelter Kurzschluss
+EMP {0} odasını 1 tur kapattı: {1}.	Der EMP hat Raum {0} für 1 Runde abgeschaltet: {1}.
+EMP {0} odandaki sistemi 1 tur kapattı.	Der EMP hat das System in deinem Raum {0} für 1 Runde abgeschaltet.
+Statik yük	Statische Ladung
+Nötrleştirici duş {0} odasındaki kimyasalı yıkadı.	Die Neutralisationsdusche hat die Chemikalie aus Raum {0} gespült.
+Duşun {0} odasındaki kimyasalı yıkadı.	Deine Dusche hat die Chemikalie aus Raum {0} gespült.
+Yalıtım {0} odasındaki kısa devreyi engelledi.	Isolierung hat einen Kurzschluss in Raum {0} verhindert.
+Yalıtımın {0} odasındaki kısa devreyi engelledi.	Deine Isolierung hat einen Kurzschluss in Raum {0} verhindert.
+{0}: {1} odası ıslandı.	{0}: Raum {1} ist nass.
+{0} odana su sızdı.	In deinen Raum {0} ist Wasser gelaufen.
+Havalandırma {0} odasındaki gazı dağıttı.	Die Lüftung hat das Gas in Raum {0} vertrieben.
+Fanın {0} odasındaki gazı dağıttı.	Dein Lüfter hat das Gas in Raum {0} vertrieben.
+{0}: {1} odası gazlandı.	{0}: Raum {1} ist voller Gas.
+{0} odana gaz doldu.	Gas hat deinen Raum {0} gefüllt.
+Havalandırma köpüğü dağıttı, işe yaramadı.	Die Lüftung hat den Schaum vertrieben, er hat nichts gebracht.
+Fanın köpüğü dağıttı.	Dein Lüfter hat den Schaum vertrieben.
+{0} odasının termal duvarı çatladı, sonraki kesim iki kat vurur.	Die Thermowand von Raum {0} ist gerissen, der nächste Schnitt trifft doppelt.
+Köpük {0} odandaki termal duvarı kırılganlaştırdı.	Der Schaum hat die Thermowand in deinem Raum {0} spröde gemacht.
+Köpük sesi yuttu, bu turun tehdidi yarıya iner.	Der Schaum schluckt den Lärm, die Bedrohung dieser Runde halbiert sich.
+Mıknatıs {0} odasındaki tareti çevirdi, 2 tur savunanın yan odasını vuracak.	Der Magnet hat den Geschützturm in Raum {0} gedreht, 2 Runden lang beschießt er den Nachbarraum des Verteidigers.
+Mıknatıs {0} odandaki tareti çevirdi, 2 tur kendi yan odanı vuracak.	Ein Magnet hat den Geschützturm in deinem Raum {0} gedreht, 2 Runden lang beschießt er deinen eigenen Nachbarraum.
+{0} odasında taret yoktu, mıknatıs işe yaramadı.	In Raum {0} gab es keinen Geschützturm, der Magnet hat nichts gebracht.
+Zincirleme patlama	Kettenexplosion
+Yakıt alevlendi	Der Treibstoff fing Feuer
+Tutuşacak bir şey yoktu, fişek yalnız ışık verdi.	Es gab nichts zu entzünden, die Fackel gab nur Licht.
+Bina tarafında bir fişek parladı.	Am Gebäude blitzte eine Fackel auf.
+{0} odasının çeliği dondu, tek darbede kırılır.	Der Stahl von Raum {0} ist gefroren, ein Treffer zerbricht ihn.
+{0} odası dondu.	Raum {0} ist gefroren.
+{0} odan dondu, çeliği kırılgan.	Dein Raum {0} ist gefroren, sein Stahl ist spröde.
+{0} odan dondu.	Dein Raum {0} ist gefroren.
+Ses çelik odada yankılandı, bütün sensörler 2 tur sağır.	Der Knall hallte im Stahlraum, alle Sensoren sind 2 Runden taub.
+Çelik odadaki yankı bütün sensörlerini 2 tur sağır etti.	Das Echo im Stahlraum hat alle deine Sensoren 2 Runden taub gemacht.
+Ses bombası nöbetçileri 2 tur sağır etti.	Die Schallbombe hat die Wachen 2 Runden taub gemacht.
+Ses bombası nöbetçilerini 2 tur sağır etti.	Eine Schallbombe hat deine Wachen 2 Runden taub gemacht.
+Çevre devriyesi seni fark etti.	Die Außenstreife hat dich bemerkt.
+Çevre devriyesi dış hatta bir iz buldu.	Die Außenstreife hat auf der Außenlinie eine Spur gefunden.
+Gözcü dron	Wachdrohne
+Havan atışını kalkan taşıyıcı karşıladı.	Der Schildträger hat das Mörsergeschoss abgefangen.
+Havan düştü ama kalkan taşıyıcı karşıladı.	Der Mörser schlug ein, aber der Schildträger fing ihn ab.
+Üstüne havan düştü	Ein Mörsergeschoss traf dich
+Havan {0} ile {1}. kareler arasında timi buldu	Der Mörser traf das Team zwischen Feld {0} und {1}
+Uzağa bir havan mermisi düştü.	Weit weg schlug ein Mörsergeschoss ein.
+Havan boş yere düştü.	Der Mörser schlug ins Leere.
+Zırhlı araç yanından geçti, görmedi.	Das Panzerfahrzeug fuhr vorbei und sah dich nicht.
+Devriye aracı yem dronunu vurdu.	Das Streifenfahrzeug hat die Köderdrohne abgeschossen.
+Devriye aracın yem dronunu vurdu.	Dein Streifenfahrzeug hat die Köderdrohne abgeschossen.
+Devriye aracı ateş açtı	Das Streifenfahrzeug eröffnete das Feuer
+Devriye aracın timi bastırdı	Dein Streifenfahrzeug traf das Team
+Nöbetçiler	Wachen
+Köpek gazlı {0} odasında duramadı, gitti.	Der Hund hielt es wegen des Gases in Raum {0} nicht aus und lief weg.
+İzleyici köpek	Spürhund
+Çapraz tarama	Kreuzscan
+Çapraz tarama {0} ve {1} odalarında kimseyi bulmadı.	Der Kreuzscan fand niemanden in den Räumen {0} und {1}.
+Nöbetçinin ateşi yakıtı patlattı	Das Feuer der Wache ließ den Treibstoff hochgehen
+Nöbetçiler ateş açtı	Die Wachen eröffneten das Feuer
+Nöbetçilerin timi vurdu	Deine Wachen trafen das Team
+Taret ateşini kalkan taşıyıcı karşıladı.	Der Schildträger hat das Turmfeuer abgefangen.
+Taretin ateş etti, kalkan taşıyıcı karşıladı.	Dein Geschützturm feuerte, der Schildträger fing es ab.
+Taret ateş açtı	Ein Geschützturm eröffnete das Feuer
+{0} odandaki taret timi vurdu	Der Geschützturm in deinem Raum {0} traf das Team
+Çevrilen taret	Umgedrehter Turm
+Keskin nişancı yem dronunu vurdu.	Ein Scharfschütze hat die Köderdrohne abgeschossen.
+Keskin nişancın yem dronunu vurdu.	Dein Scharfschütze hat die Köderdrohne abgeschossen.
+Keskin nişancı ateş etti	Ein Scharfschütze hat geschossen
+Keskin nişancın timi vurdu	Dein Scharfschütze traf das Team
+Bataryan ateş etti, kalkan taşıyıcı karşıladı.	Deine Batterie feuerte, der Schildträger fing es ab.
+Üstüne ateş açıldı: {0}	Du stehst unter Beschuss: {0}
+Time ateş açtın: {0}	Du hast auf das Team gefeuert: {0}
+Vinç kolu seni {0} kare geri taşıdı, {1}. karedesin.	Der Kranarm hat dich {0} Felder zurückgetragen, du bist auf Feld {1}.
+Vincin timi {0} kare geri taşıdı.	Dein Kran hat das Team {0} Felder zurückgetragen.
+Odada yaralandın: {0}	Du wurdest im Raum verletzt: {0}
+{0} odanda time zarar verdin: {1}	Du hast das Team in deinem Raum {0} verletzt: {1}
+Radyasyon seni yıprattı	Strahlung hat dich geschwächt
+{0} odandaki radyasyon timi yıprattı	Die Strahlung in deinem Raum {0} hat das Team geschwächt
+EMP kulesi elektronik kartlarını {0} tur kilitledi.	Der EMP-Turm hat deine elektronischen Karten für {0} Runden gesperrt.
+EMP kulen timin elektronik kartlarını kilitledi.	Dein EMP-Turm hat die elektronischen Karten des Teams gesperrt.
+Deney çekirdeği seni yaktı	Der Versuchskern hat dich verbrannt
+Deney çekirdeğin timi yaktı	Dein Versuchskern hat das Team verbrannt
+Deney çekirdeği alarm çaldı.	Der Versuchskern hat Alarm ausgelöst.
+Deney çekirdeğin alarm çaldı.	Dein Versuchskern hat Alarm ausgelöst.
+Deney çekirdeği seni yere yapıştırdı, sonraki tur kımıldayamazsın.	Der Versuchskern hat dich festgehalten, nächste Runde kannst du dich nicht bewegen.
+Deney çekirdeğin timi yere yapıştırdı.	Dein Versuchskern hat das Team festgehalten.
+Deney çekirdeği {0} odasını gaza boğdu.	Der Versuchskern hat Raum {0} mit Gas geflutet.
+Deney çekirdeğin {0} odasını gaza boğdu.	Dein Versuchskern hat Raum {0} mit Gas geflutet.
+Deney çekirdeği taştı	Der Versuchskern ist übergelaufen
+Arşiv imhacı bir kartını yaktı: {0}.	Der Aktenvernichter hat eine deiner Karten verbrannt: {0}.
+Arşiv imhacın timin bir kartını yaktı.	Dein Aktenvernichter hat eine Karte des Teams verbrannt.
+Bina içinden {0} yeni inşaat sesi geldi.	Aus dem Gebäude kamen {0} neue Baugeräusche.
+Bina içinden yeni inşaat sesi geldi.	Aus dem Gebäude kam ein neues Baugeräusch.
+{0} odası tarafından kaynak sesi geldi.	Aus Richtung Raum {0} kam Schweißgeräusch.
+Mayın ararken tuzak yemine bastın	Bei der Minensuche bist du in eine Falle getreten
+Tuzak yemin timin tarayıcısını patlattı	Deine Falle hat den Minendetektor des Teams gesprengt
+{0} yola çıktı.	{0} ist unterwegs.
+Bir operasyonda {0} oda çöktü, bina ayakta kalamadı.	In einer Operation stürzten {0} Räume ein, das Gebäude hielt nicht stand.
+Tehdit {0} arttı, {1} oldu.	Die Bedrohung stieg um {0} auf {1}.
+Tehdit {0} azaldı, {1} oldu.	Die Bedrohung sank um {0} auf {1}.
+tehdit {0}	Bedrohung {0}
+Ana çekirdek yıkıldı, üs düştü.	Der Hauptkern ist zerstört, die Basis ist gefallen.
+Üs çöktü.	Die Basis ist eingestürzt.
+Tim saf dışı kaldı, üs savunuldu.	Das Team ist außer Gefecht, die Basis hielt stand.
+Tehdit 150 oldu, bölge kuşatıldı.	Die Bedrohung erreichte 150, das Gebiet ist umstellt.
+{0}. tur bitti, üs savunuldu.	Runde {0} ist vorbei, die Basis hielt stand.
+{0} can, saldıran	{0} Leben, Angreifer
+tehdit {0}, savunan	Bedrohung {0}, Verteidiger
+{0}. tur, {1} turun {2} turu kaldı.	Runde {0}, noch {2} von {1} Runden.
+Ücretsiz gözcü dron havalandı: {0}.	Eine kostenlose Wachdrohne ist gestartet: {0}.
+Güvenlik odasından {0} odasına nöbetçi çıktı.	Aus dem Wachraum kam eine Wache in Raum {0}.
+Saha olayı: {0}, {1}.	Ereignis: {0}, {1}.
+{0} odasına tünelle gir	durch den Tunnel in Raum {0}
+{0} odasına havalandırmadan in	durch die Lüftung in Raum {0}
+{0} odasına {1} üstünden koş	über {1} in Raum {0} laufen
+{0} odasına gir	Raum {0} betreten
+yerinde kal	stehen bleiben
+duvarı zorla	Wand aufbrechen
+çift yükleme	Doppelladung
+oda tara	Raum scannen
+sistem devral	System übernehmen
+su kapsülü	Wasserkapsel
+gaz kapsülü	Gaskapsel
+Geri alındı: {0}.	Zurückgenommen: {0}.
+{0} bırakıldı.	{0} abgelegt.
+Tünel hazır, hedef {0}.	Tunnel bereit, Ziel {0}.
+Hazır: {0}.	Bereit: {0}.
+{0} yükseltildi: {1}, {2}. seviye, direnç {3}.	{0} ausgebaut: {1}, Stufe {2}, Stärke {3}.
+{0} odasına kuruldu: {1}, direnç {2}.	In Raum {0} gebaut: {1}, Stärke {2}.
+{0} odası onarıldı, direnç {1}.	Raum {0} repariert, Stärke {1}.
+Çapraz tarama hazır: {0} ve {1}.	Kreuzscan bereit: {0} und {1}.
+{0} odasına çelik bölme çekildi, direnç {1}.	In Raum {0} wurde eine Stahlwand gezogen, Stärke {1}.
+{0} odası aşılandı, patlama time seker.	Raum {0} ist präpariert, eine Explosion trifft das Team.
+Karşı baskın hazır, tim sonraki tur sıkışacak.	Gegenangriff bereit, das Team gerät nächste Runde in Bedrängnis.
+{0} odası: {1}.	Raum {0}: {1}.
+kripto kapı kilitlendi	Kryptotür verschlossen
+termal duvar örüldü, direnç {0}	Thermowand gebaut, Stärke {0}
+duvar güçlendi, direnç {0}	Wand verstärkt, Stärke {0}
+çelikle kaplandı, direnç {0}	mit Stahl verkleidet, Stärke {0}
+Hava savunman sonraki 2 dronu düşürür.	Deine Flugabwehr schießt die nächsten 2 Drohnen ab.
+Karıştırıcın sonraki 2 EMP ya da taramayı boşa çıkarır.	Dein Störsender vereitelt die nächsten 2 EMPs oder Scans.
+Gözcü dron 4 tur dış hattı tarar.	Die Wachdrohne sucht 4 Runden lang die Außenlinie ab.
+Devriye aracı {0} ve {1}. karelerde bekliyor.	Das Streifenfahrzeug wartet auf den Feldern {0} und {1}.
+nöbetçiler yerleşti	Wachen postiert
+izleyici köpek yerleşti	Spürhund postiert
+zırhlı taşıyıcı siper oldu	Panzerwagen als Deckung
+2 tur kalkan altında	2 Runden abgeschirmt
+yedek çekirdek kuruldu	Ersatzkern gebaut
+gazla dolduruldu	mit Gas gefüllt
+2 komuta aldın.	Du hast 2 Kommando bekommen.
+Birim {0} odasından {1} odasına geçti.	Die Einheit ist von Raum {0} in Raum {1} gewechselt.
+2 tur mühürlendi	2 Runden versiegelt
+Gerçek ve sahte çekirdek 3 tur taramalarda karışır.	Echter Kern und Scheinkern werden 3 Runden lang in Scans verwechselt.
+Taramalar 2 tur yanlış oda gösterir.	Scans zeigen 2 Runden lang den falschen Raum.
+Havan {0} ile {1}. kareler arasına düşecek.	Der Mörser schlägt zwischen Feld {0} und {1} ein.
+Tuzak yemi kuruldu.	Die Falle ist gestellt.
+sismik sensör kuruldu	Erschütterungssensor eingebaut
+altı betonla kapatıldı	Boden mit Beton verschlossen
+yeraltı mayını kuruldu	Bodenmine gelegt
+yalıtıldı	isoliert
+söndürücü takıldı	Löscher eingebaut
+payandayla desteklendi	abgestützt
+fan takıldı	Lüfter eingebaut
+{0} odasına mayın bıraktın.	Du hast eine Mine in Raum {0} gelegt.
+{0}. kareye mayın bıraktın.	Du hast eine Mine auf Feld {0} gelegt.
+Baskına karşı durdun, kalan can {0}.	Du hast standgehalten, noch {0} Leben.
+Tim baskına direndi, 5 can verdi.	Das Team hielt dem Angriff stand und verlor 5 Leben.
+Tim baskında geri çekildi.	Das Team hat sich beim Angriff zurückgezogen.
+Sızma Hattı	Infiltrationslinie
+Biriniz tim olup üsse sızar ve çekirdeği yıkar, öbürü binayı kurup savunur. Planlar gizlidir, operasyonda birlikte çözülür. Yeni oyunda taraflar değişir.	Einer ist das Team, das in die Basis eindringt und den Kern zerstört, der andere baut und verteidigt das Gebäude. Die Pläne sind geheim und werden in der Operation zugleich ausgeführt. Im neuen Spiel wechseln die Seiten.
+Saldıran dış hattı yürür, binaya girer ve ana çekirdeği yıkarsa kazanır. Tek operasyonda 3 yapılı oda çökerse de kazanır. Tehdit 150 olursa, timin canı biterse ya da turlar dolarsa savunan kazanır.	Der Angreifer gewinnt, wenn er die Außenlinie überquert, ins Gebäude eindringt und den Hauptkern zerstört, oder wenn in einer Operation 3 bebaute Räume einstürzen. Der Verteidiger gewinnt, wenn die Bedrohung 150 erreicht, das Team kein Leben mehr hat oder die Runden enden.
+Tur iki evredir. Önce iki taraf planını gizlice kurar. İkisi de kilitleyince operasyon başlar: önce hareket, sonra kartlar, sonra savunmanın ateşi. Kimse öbürünün planını görmez, yalnız olanları duyar.	Eine Runde hat zwei Phasen. Zuerst planen beide Seiten geheim. Sind beide Pläne gesperrt, beginnt die Operation: erst Bewegung, dann Karten, dann das Feuer der Abwehr. Niemand sieht den Plan des anderen, man hört nur, was geschieht.
+Bina 3 kanat, 3 ya da 4 satırdır. Odalar satır numarası ve kanat harfiyle söylenir: 1A sol ön, 2B merkez orta. Boş odanın 15 direnci vardır. Direnci 10 ve altına inen odaya girilir, 0 olunca içindeki yapı yıkılır. Açılan gedik onarılsa bile sonraki operasyonda geçilir, yalnız acil kilit kapatır. Çekirdek odasına tek kat zırh yapılabilir. Kilitli oda kripto çözücüyle açılır ya da yıkılır.	Das Gebäude hat 3 Flügel und 3 oder 4 Reihen. Räume heißen nach Reihe und Flügelbuchstabe: 1A ist vorn links, 2B in der Mitte. Ein leerer Raum hat 15 Stärke. Ab 10 oder weniger kann man eintreten, bei 0 ist das Bauwerk darin zerstört. Eine Bresche bleibt in der nächsten Operation offen, auch wenn sie repariert wird, nur eine Notsperre schließt sie. Der Kernraum kann eine Panzerschicht bekommen. Ein verschlossener Raum wird mit dem Kryptoknacker geöffnet oder zerstört.
+Saldıran her tur timine göre 7 ya da 8 komuta alır, artan 2 komutası sonraki tura geçer. Bir kare yürümek ücretsiz, iki kare 1 komutadır. Kartların çoğu yanındaki odalara uygulanır. Kartsız da 2 komutaya duvarı zorlayabilir: 9 vurur, 3 tehdit verir.	Der Angreifer bekommt je nach Team 7 oder 8 Kommando pro Runde, bis zu 2 übrige Kommando bleiben erhalten. Ein Feld gehen ist kostenlos, zwei Felder kosten 1 Kommando. Die meisten Karten wirken auf Nachbarräume. Ohne Karte kannst du für 2 Kommando eine Wand aufbrechen: 9 Schaden, 3 Bedrohung.
+Savunan her tur 1 komuta alır. Güç jeneratörü 2 komuta, malzeme deposu 1 malzeme ekler ve ilk elinde ikisi de vardır. Jeneratör kalmazsa taret, kamera ve radar 1 tur sonra kapanır. Artan 2 komutası sonraki tura geçer.	Der Verteidiger bekommt 1 Kommando pro Runde. Ein Stromgenerator bringt 2 Kommando, ein Materiallager 1 Material, beide sind in der ersten Hand. Ohne Generator fallen Türme, Kameras und Radare 1 Runde später aus. Bis zu 2 übrige Kommando bleiben erhalten.
+Savunan çekirdeği binanın son iki satırına koyar, yeri sonra değişmez. Bir odada tek yapı bulunur. Kart oynamadan da odayı onarabilir, mayın bırakabilir, yapıyı yükseltebilir. Kompleksin beş özel yapısının her biri bir kez kurulur.	Der Verteidiger setzt den Kern in die letzten zwei Reihen des Gebäudes, er wird nie bewegt. Ein Raum fasst ein Bauwerk. Auch ohne Karten kann der Verteidiger einen Raum reparieren, eine Mine legen und ein Bauwerk ausbauen. Jedes der fünf Spezialbauwerke der Anlage wird einmal gebaut.
+İki tarafın da eli en çok 4 karttır, her tur 1 kart gelir, elinde 3 karttan az varsa 2 kart gelir. Turda bir kez 1 komutaya bir kart değiştirilir.	Beide Seiten halten höchstens 4 Karten und ziehen pro Runde 1 Karte, mit weniger als 3 Karten 2. Einmal pro Runde kann man für 1 Kommando eine Karte tauschen.
+Tehdit turda en çok 40 artar, tim turda en çok 10 hasar alır. Bina içinde her tur 3 tehdit birikir. Savunan timi ancak bir sensör, köpek ya da mayın yakalayınca görür. Dış hatta ateş eden kule ve bataryalar yalnız binaya en yakın 8 kareyi vurur.	Die Bedrohung steigt pro Runde höchstens um 40, das Team nimmt höchstens 10 Schaden pro Runde. Im Gebäude kommen jede Runde 3 Bedrohung dazu. Der Verteidiger sieht das Team nur, wenn ein Sensor, ein Hund oder eine Mine es erwischt. Türme und Batterien, die auf die Außenlinie feuern, treffen nur die 8 Felder vor dem Gebäude.
+Su: elektronik bulunan oda kısa devre yapar, 25 direnç gider. Yalıtım engeller.	Wasser: Ein Raum mit Elektronik bekommt einen Kurzschluss und verliert 25 Stärke. Isolierung verhindert das.
+Kıvılcım: gazlı odada 30, basınç valfiyle şişmiş yakıtta 35 vurur ve yan odalara yayılır. Söndürücü durdurur.	Funke: 30 Schaden in einem Raum mit Gas, 35 an Treibstoff unter Druck, und er greift auf Nachbarräume über. Ein Löscher stoppt ihn.
+Köpük: termal duvarı çatlatır, sonraki kesim iki kat vurur. Fan dağıtır.	Schaum: lässt eine Thermowand reißen, der nächste Schnitt trifft doppelt. Ein Lüfter vertreibt ihn.
+Nitrojen: çelik kaplı odayı tek darbelik yapar.	Stickstoff: Ein stahlverkleideter Raum zerbricht mit einem Treffer.
+Mıknatıs: tareti savunanın yan odasına çevirir.	Magnet: dreht einen Turm auf den Nachbarraum des Verteidigers.
+Takoz: 3. seviye ya da iki kez güçlendirilmiş oda kendi ağırlığıyla çöker. Payanda tutar.	Keil: Ein Raum der Stufe 3 oder mit doppelter Verstärkung stürzt unter dem eigenen Gewicht ein. Eine Stütze hält ihn.
+Ses bombası: çelik odada bütün sensörleri 2 tur sağır eder.	Schallbombe: Im Stahlraum macht sie alle Sensoren 2 Runden taub.
+Kablo botu yapışmış ıslak odaya EMP yollanırsa oda ve yanı birden yanar.	Geht ein EMP in einen nassen Raum mit angedocktem Kabel-Bot, brennen der Raum und ein Nachbarraum zugleich durch.
+Dış hatta her dördüncü karede ikmal vardır: 2 komuta, bir kart, 4 can ya da bir kimya kartı. Saha olayları çıkabilir. {0}.	Jedes vierte Feld der Außenlinie hat Nachschub: 2 Kommando, eine Karte, 4 Leben oder eine Chemiekarte. Es kann Ereignisse geben. {0}.
+Tim: {0}	Team: {0}
+{0} can, {1} komuta. {2}. {3}: {4}.	{0} Leben, {1} Kommando. {2}. {3}: {4}.
+Kompleks: {0}	Anlage: {0}
+Kompleks	Anlage
+Kim saldıran	Wer greift an
+Sırayla	Abwechselnd
+Öteki oyuncu	Der andere Spieler
+Dış hat	Außenlinie
+Bina	Gebäude
+3 satır, 9 oda	3 Reihen, 9 Räume
+4 satır, 12 oda	4 Reihen, 12 Räume
+Hatta göre	Nach Linienlänge
+Timin canı	Leben des Teams
+Time göre	Je nach Team
+Çekirdeğin yeri	Ort des Kerns
+Savunan seçer	Verteidiger wählt
+Merkez arka	Hinten Mitte
+Saha olayları	Ereignisse
+Ara sıra	Ab und zu
+Sık sık	Oft
+{0} saldıran, {1} savunan. Kompleks: {2}.	{0} greift an, {1} verteidigt. Anlage: {2}.
+timini seçti: {0}	hat das Team gewählt: {0}
+Timin: {0}	Dein Team: {0}
+Planın kilitlendi.	Dein Plan ist gesperrt.
+Ana çekirdek {0} odasında, direnci {1}.	Der Hauptkern ist in Raum {0}, Stärke {1}.
+yedek çekirdek	Ersatzkern
+mühürlü	versiegelt
+yandı	durchgebrannt
+çalışmıyor	außer Betrieb
+nöbetçili	bewacht
+köpekli	mit Hund
+taşıyıcı {0}	Panzerwagen {0}
+kalkanlı	abgeschirmt
+aşılı	präpariert
+yakıtı şişmiş	Treibstoff unter Druck
+mayınlı	vermint
+termal duvarlı	Thermowand
+çelik kaplı	stahlverkleidet
+yalıtımlı	isoliert
+söndürücülü	mit Löscher
+payandalı	abgestützt
+fanlı	mit Lüfter
+sismik sensörlü	Erschütterungssensor
+tabanı betonlu	Betonboden
+altı mayınlı	Mine darunter
+{0} odasından {1} odasına	von Raum {0} in Raum {1}
+{0} ile {1}. kareler	Felder {0} bis {1}
+{0} ve {1}. kareler	Felder {0} und {1}
+. {0} tur sonra	. In {0} Runden
+Tim en son {0} odasında yakalandı, geçen tur	Das Team wurde zuletzt in Raum {0} erwischt, letzte Runde
+Tim en son {0} odasında yakalandı, {1} tur önce	Das Team wurde zuletzt in Raum {0} erwischt, vor {1} Runden
+Tim en son {0}. karede yakalandı, geçen tur	Das Team wurde zuletzt auf Feld {0} erwischt, letzte Runde
+Tim en son {0}. karede yakalandı, {1} tur önce	Das Team wurde zuletzt auf Feld {0} erwischt, vor {1} Runden
+Tim daha görülmedi	Das Team wurde noch nicht gesehen
+bina önünde	vor dem Gebäude
+binaya {0} kare	{0} Felder bis zum Gebäude
+bina içinde	im Gebäude
+Saldıransın, timini seç	Du greifst an, wähle dein Team
+{0} timini seçiyor	{0} wählt ein Team
+Savunansın, komutanını seç	Du verteidigst, wähle deinen Kommandanten
+Çekirdeğin odasını seç	Wähle den Raum für den Kern
+{0} çekirdeğini yerleştiriyor	{0} setzt den Kern
+Karşı baskın! Geri çekil ya da diren	Gegenangriff! Zieh dich zurück oder halte stand
+{0}. kare, {1}, {2} can, {3} komuta. Tehdit {4}	Feld {0}, {1}, {2} Leben, {3} Kommando. Bedrohung {4}
+{0} odası, {1} can, {2} komuta. Tehdit {3}	Raum {0}, {1} Leben, {2} Kommando. Bedrohung {3}
+{0} komuta, {1} malzeme. Tehdit {2}. {3}	{0} Kommando, {1} Material. Bedrohung {2}. {3}
+{0} planını kuruyor. Tehdit {1}	{0} plant. Bedrohung {1}
+Planın kilitli. {0} planını kuruyor	Dein Plan ist gesperrt. {0} plant
+Timler	Teams
+{0} can, {1} komuta. {2}. {3}: {4}. İlk kartların: {5}	{0} Leben, {1} Kommando. {2}. {3}: {4}. Erste Karten: {5}
+{0}. {1}: {2}. İlk kartların: {3}	{0}. {1}: {2}. Erste Karten: {3}
+Odalar	Räume
+En arkada, tim en geç buraya varır	Ganz hinten, hierher kommt das Team zuletzt
+Ortada, dört yanına savunma kurulur	In der Mitte, Abwehr passt ringsum
+Bir adım geri çekil	Einen Schritt zurück
+Diren, 5 can ver	Standhalten, 5 Leben zahlen
+Üs	Basis
+{0}. {1} malzeme. {2}	{0}. {1} Material. {2}
+Kart değiştir	Karte tauschen
+Hangi kartı bırakıyorsun	Welche Karte legst du ab
+{0} hakkın var	noch {0}-mal
+Duvarı zorla	Wand aufbrechen
+2 komuta. {0} vurur, 3 tehdit, turda en çok 2	2 Kommando. {0} Schaden, 3 Bedrohung, höchstens 2 pro Runde
+Oda tara	Raum scannen
+Ücretsiz, 3 turda bir{0}	Kostenlos, alle 3 Runden einmal{0}
+Sistem devral	System übernehmen
+Ücretsiz, 3 turda bir{0}. En çok 2 oda uzaktaki sistemi ya da kilidi 2 tur kapatır	Kostenlos, alle 3 Runden einmal{0}. Schaltet ein System oder Schloss bis zu 2 Räume weit 2 Runden ab
+Su kapsülü	Wasserkapsel
+Gaz kapsülü	Gaskapsel
+Ücretsiz, turda bir kapsül, en çok 2 oda uzağa	Kostenlos, eine Kapsel pro Runde, bis zu 2 Räume weit
+İki yıkım kartının komutası, 2 turda bir{0}. 10 fazla vurur, odayı 1 seviye düşürür, 15 tehdit	Das Kommando zweier Sprengkarten, alle 2 Runden einmal{0}. 10 Schaden extra, senkt den Raum um 1 Stufe, 15 Bedrohung
+{0} ve {1}, {2}	{0} und {1}, {2}
+Bir kez kuruldu	Schon einmal gebaut
+{0}, direnç {1}. {2}	{0}, Stärke {1}. {2}
+Yapı yükselt	Bauwerk ausbauen
+{0}, turda bir kez. 10 direnç verir	{0}, einmal pro Runde. Gibt 10 Stärke
+Oda onar	Raum reparieren
+1 komuta, turda bir kez. 6 direnç verir	1 Kommando, einmal pro Runde. Gibt 6 Stärke
+2 komuta, turda bir kez. {0} mayının var, en çok 3. Basana 5 vurur	2 Kommando, einmal pro Runde. Du hast {0} Minen, höchstens 3. Wer darauf tritt, nimmt 5
+Ücretsiz. {0}. {1} hakkın kaldı	Kostenlos. {0}. Noch {1}-mal
+Ücretsiz. {0}	Kostenlos. {0}
+Durum	Stand
+{0} odan dolu	{0} deiner Räume sind bebaut
+En çok {0}	Höchstens {0}
+Elektrik var	Strom ist da
+Elektrik yok	Kein Strom
+Taret, kamera ve radar çalışmaz	Türme, Kameras und Radare arbeiten nicht
+Dinleme kulesi	Abhörturm
+Timin elinde kart yok	Das Team hat keine Karten auf der Hand
+Devriye aracı	Streifenfahrzeug
+Mayınlar	Minen
+Hava savunması	Flugabwehr
+dron düşürür	Drohnen abzuschießen
+Karıştırıcı	Störsender
+EMP ya da tarama saptırır	EMPs oder Scans zu vereiteln
+tur daha uçar	weitere Runden in der Luft
+buradasın	du bist hier
+tim burada	das Team ist hier
+{0} ile {1}. kareler, {2}	Felder {0} bis {1}, {2}
+buradasın, {0}. kare	du bist hier, Feld {0}
+ikmal alındı	Nachschub geholt
+{0}. karede ikmal	Nachschub auf Feld {0}
+Binaya {0} kare var.	{0} Felder bis zum Gebäude.
+Yanımdaki odalar	Räume neben mir
+Timim ve planım	Mein Team und Plan
+{0}. {1}. Plan: {2}.	{0}. {1}. Plan: {2}.
+öncü bot {0} can	Vorhut-Bot {0} Leben
+yem dronu	Köderdrohne
+kalkan taşıyıcı {0} can	Schildträger {0} Leben
+Bilinen çekirdek	Bekannter Kern
+Çekirdeğin yeri daha bilinmiyor.	Der Ort des Kerns ist noch unbekannt.
+Son görülen yer	Zuletzt gesehen
+Çekirdeğim ve gelirim	Mein Kern und Einkommen
+{0}. Her tur {1}.	{0}. Pro Runde {1}.
+Dolu odalarım	Meine bebauten Räume
+Yok.	Keine.
+saldıran, {0} can	Angreifer, {0} Leben
+saldıran	Angreifer
+{0}. tur, {1} tur var. {2}. {3}	Runde {0} von {1}. {2}. {3}
+{0}. tur, {1} tur var. {2}	Runde {0} von {1}. {2}
+Sessiz Sızma Timi	Stilles Infiltrationsteam
+Tehdit dörtte bir az artar	Bedrohung steigt um ein Viertel weniger
+Havalandırma atlayışı	Lüftungssprung
+Maçta 2 kez önündeki odayı atlayıp arkasındakine iner	2-mal pro Spiel den Raum davor überspringen und im Raum dahinter landen
+İstihkam Yıkım Timi	Sprengteam
+Yapılara 5 fazla vurur, ağır patlamalar 5 fazla tehdit verir	5 Schaden mehr an Bauwerken, schwere Sprengungen geben 5 Bedrohung mehr
+2 turda bir iki yıkım kartını tek odaya bağlar, 10 fazla vurur ve odayı 1 seviye düşürür	Alle 2 Runden zwei Sprengkarten auf einen Raum, 10 Schaden mehr und der Raum sinkt um 1 Stufe
+Siber Kırıcı Tim	Cyberteam
+3 turda bir bir odayı ücretsiz tarar	Scannt alle 3 Runden einen Raum kostenlos
+Sistem devralma	Systemübernahme
+3 turda bir yakındaki bir odanın sistemini ya da kilidini 2 tur kapatır	Alle 3 Runden das System oder Schloss eines nahen Raums für 2 Runden abschalten
+Kimya ve Basınç Timi	Chemie- und Druckteam
+Kendi çıkardığı patlamadan ve gazdan etkilenmez	Nimmt von eigenen Explosionen und Gas keinen Schaden
+Uzak kimya kapsülü	Chemie-Fernkapsel
+Her tur ücretsiz, 2 oda uzağa su ya da gaz atar	Jede Runde kostenlos Wasser oder Gas bis zu 2 Räume weit werfen
+Gözetim Subayı	Überwachungsoffizier
+Yakalanan tim 10 fazla tehdit alır, ilk kamerası ücretsizdir	Ein erwischtes Team bekommt 10 Bedrohung mehr, die erste Kamera ist kostenlos
+Çapraz kilit taraması	Kreuzscan
+3 turda bir aynı satırdaki iki odayı birden tarar, yakaladığı time sonraki turda yarım kat fazla vurulur	Alle 3 Runden zwei Räume einer Reihe zugleich scannen, ein erwischtes Team wird nächste Runde anderthalbmal so hart getroffen
+Tahkimat Mühendisi	Festungsingenieur
+Yükseltmeler 1 komuta ucuzdur, ana çekirdeği 48 dirençtir	Ausbauten kosten 1 Kommando weniger, der Hauptkern hat 48 Stärke
+Acil bölme duvarı	Notwand
+Maçta 2 kez yıkılan ya da direnci 10 ve altındaki odaya 15 direnç verir	2-mal pro Spiel 15 Stärke für einen zerstörten Raum oder einen mit höchstens 10
+Tuzak ve Kimya Uzmanı	Fallen- und Chemieexperte
+Yakıt tankı ve havalandırma fanıyla başlar	Beginnt mit Treibstofftank und Lüfter
+Ters tepki aşısı	Rückschlagladung
+2 turda bir gazlı ya da yakıtlı bir odayı aşılar, patlama time seker	Alle 2 Runden einen Raum mit Gas oder Treibstoff präparieren, die Explosion trifft das Team
+Acil Müdahale Komutanı	Einsatzkommandant
+6 komutayla başlar, tehdit 75 olunca her tur 1 komuta fazla alır	Beginnt mit 6 Kommando, ab Bedrohung 75 jede Runde 1 Kommando mehr
+Hızlı karşı baskın	Schneller Gegenangriff
+Tehdit 60 olunca 3 turda bir tim ya bir adım geri çekilir ya 5 can verir	Ab Bedrohung 60 muss das Team alle 3 Runden einen Schritt zurück oder 5 Leben zahlen
+Keşif dronu	Spähdrohne
+Uzaktaki bir odayı ve komşularını gösterir	Zeigt einen entfernten Raum und seine Nachbarräume
+Uzaktan EMP	Fern-EMP
+Bir odanın elektroniğini 1 tur kapatır, ıslak odada patlatır	Schaltet die Elektronik eines Raums 1 Runde ab, im nassen Raum explodiert sie
+Sinyal karıştırıcı	Signalstörer
+Bu turun operasyonunda radar ve kameralar görmez	Radar und Kameras sehen in der Operation dieser Runde nichts
+Duman atışı	Rauchgranate
+Bu turun operasyonunda gizler, izleyici köpek yine bulur	Verbirgt dich in der Operation dieser Runde, ein Spürhund findet dich trotzdem
+Hızlı sızma	Schnelle Infiltration
+Bu tur 4 kareye ya da 2 odaya kadar ilerletir	Bringt dich in dieser Runde bis zu 4 Felder oder 2 Räume weit
+Sahte ihbar	Falscher Hinweis
+Tehdidi 12 azaltır, savunana yanlış yer bildirir	Senkt die Bedrohung um 12, meldet dem Verteidiger einen falschen Ort
+Mayın tarayıcı	Minendetektor
+Bu tur geçtiğin yerlerdeki mayınları temizler	Räumt in dieser Runde die Minen auf deinem Weg
+Gizli tünel	Geheimtunnel
+Komşu odaya duvarının altından girer	Führt unter der Wand hindurch in den Nachbarraum
+Su sızıntısı	Wasserleck
+Odayı ıslatır. Elektronik varsa kısa devreyle 25 vurur	Macht den Raum nass. Mit Elektronik verursacht ein Kurzschluss 25 Schaden
+Gürültü köpüğü	Dämmschaum
+Bu turun tehdidini yarıya indirir, termal duvarı kırılgan yapar	Halbiert die Bedrohung dieser Runde, macht eine Thermowand spröde
+Hurda mıknatısı	Schrottmagnet
+Odadaki tareti 2 tur savunanın yan odasına çevirir	Dreht den Turm im Raum 2 Runden lang auf den Nachbarraum des Verteidigers
+Kıvılcım fişeği	Funkenfackel
+5 tehdit. Gazlı odada 30, şişmiş tankta 35 vurur	5 Bedrohung. 30 Schaden im Raum mit Gas, 35 am Tank unter Druck
+Sıvı nitrojen	Flüssigstickstoff
+Odayı dondurur, çelik kaplı odayı tek darbelik yapar	Vereist den Raum, ein stahlverkleideter Raum zerbricht dann mit einem Treffer
+Ses bombası	Schallbombe
+Nöbetçileri 2 tur sağır eder. 15 tehdit, çelik odada tehditsizdir ve bütün sensörleri susturur	Macht die Wachen 2 Runden taub. 15 Bedrohung, im Stahlraum keine, dort legt sie alle Sensoren lahm
+Kamera körleyici	Kamerablender
+Yakındaki bir odanın kamerasını ve sensörünü 2 tur kör eder	Blendet Kamera und Sensor eines nahen Raums für 2 Runden
+Kripto çözücü	Kryptoknacker
+Odanın kilidini açar	Öffnet das Schloss des Raums
+Termal kesici	Thermoschneider
+Sessiz fünye	Leise Sprengladung
+Ağır fünye	Schwere Sprengladung
+Basınç valfi	Druckventil
+7 vurur, yakıtlı odayı patlamaya hazırlar	7 Schaden, macht einen Raum mit Treibstoff explosionsbereit
+Denge takozu	Kippkeil
+6 vurur, ağır yüklü odayı çökertir	6 Schaden, lässt einen überlasteten Raum einstürzen
+Son darbe patlayıcısı	Gnadenstoß-Sprengsatz
+Direnci 15 ve altındaki odayı yıkar, değilse 7 vurur	Zerstört einen Raum mit höchstens 15 Stärke, sonst 7 Schaden
+Öncü kırıcı bot	Vorhut-Brecherbot
+10 can. Mayınları üstüne çeker, girmeye çalıştığın odaya 12 vurur	10 Leben. Zieht Minen auf sich, 12 Schaden am Raum, den du betreten willst
+Sahte yem dronu	Köderdrohne
+6 can. Keskin nişancıyı ve devriyeyi üstüne çeker	6 Leben. Lenkt Scharfschütze und Streife auf sich
+Kablo sızma botu	Kabel-Bot
+Elektronik bir odaya yapışır, 2 tur çalıştırmaz	Dockt an einen Raum mit Elektronik an, der 2 Runden ausfällt
+Kalkan taşıyıcı	Schildträger
+14 can. Taret ve havan hasarını alır, yanındayken turda bir kare gidilir	14 Leben. Fängt Turm- und Mörserschaden ab, mit ihm gehst du nur ein Feld pro Runde
+Güç jeneratörü	Stromgenerator
+Her tur 2 komuta. Taret, kamera ve radar onsuz çalışmaz	2 Kommando pro Runde. Ohne ihn arbeiten Türme, Kameras und Radare nicht
+Malzeme deposu	Materiallager
+Her tur 1 malzeme	1 Material pro Runde
+Optik kamera	Optische Kamera
+Kendi odasında ve komşularında timi görür, 8 tehdit	Sieht das Team im eigenen Raum und in Nachbarräumen, 8 Bedrohung
+Kripto kapı	Kryptotür
+Oda kripto çözücü olmadan açılmaz, ancak yıkılır	Ohne Kryptoknacker öffnet sich der Raum nicht, man kann ihn nur zerstören
+Termal duvar	Thermowand
+Odaya 15 direnç, termal kesici yarım vurur	15 Stärke für den Raum, der Thermoschneider trifft nur halb
+2 oda yakındaki time her tur 5 vurur	5 Schaden pro Runde an einem Team im Umkreis von 2 Räumen
+Yakıt tankı	Treibstofftank
+Her tur 1 komuta, patlarsa komşulara da vurur	1 Kommando pro Runde, explodiert er, trifft es auch die Nachbarräume
+Radar çanağı	Radarschüssel
+Dış hattaki timi görür, 6 tehdit	Sieht das Team auf der Außenlinie, 6 Bedrohung
+Sahte çekirdek	Scheinkern
+Taramada ana çekirdek gibi görünür	Sieht im Scan wie der Hauptkern aus
+Duvar güçlendirme	Wandverstärkung
+Odaya 15 direnç	15 Stärke für den Raum
+Modül yükseltmesi	Modulausbau
+Bir yapıyı 1 seviye yükseltir	Hebt ein Bauwerk um 1 Stufe
+Çelik kaplama	Stahlverkleidung
+Odaya 20 direnç, her darbe 3 az vurur	20 Stärke für den Raum, jeder Treffer 3 weniger
+Sismik kazı sensörü	Erschütterungssensor
+Bu odada ve komşularında tüneli yakalar, 20 tehdit	Ortet Tunnel in diesem Raum und den Nachbarräumen, 20 Bedrohung
+Beton taban plakası	Betonbodenplatte
+Bu odaya tünelle girilemez	Kein Tunnel führt in diesen Raum
+Yeraltı basınç mayını	Druckmine im Boden
+Tünelden bu odaya çıkana 7 vurur	7 Schaden an jedem, der hier aus einem Tunnel kommt
+Sonraki 2 dronu düşürür	Schießt die nächsten 2 Drohnen ab
+Savunma karıştırıcısı	Abwehr-Störsender
+Sonraki 2 EMP ya da taramayı boşa çıkarır	Vereitelt die nächsten 2 EMPs oder Scans
+Gözcü dron ağı	Wachdrohnennetz
+4 tur dış hattı tarar, gördüğü time 6 tehdit	Sucht 4 Runden die Außenlinie ab, 6 Bedrohung, wenn sie das Team sieht
+Zırhlı devriye aracı	Gepanzertes Streifenfahrzeug
+Dış hatta 2 kareyi bekler. 6 hasar, 18 tehdit	Bewacht 2 Felder der Außenlinie. 6 Schaden, 18 Bedrohung
+Gece nöbetçi timi	Nachtwache
+Odayı ve iki yanını gözler. 3 hasar, 10 tehdit	Überwacht den Raum und beide Seiten. 3 Schaden, 10 Bedrohung
+Odayı ve komşularını gözler, dumanı ve sessiz fünyeyi yakalar, 10 tehdit	Überwacht den Raum und die Nachbarräume, wittert Rauch und leise Ladungen, 10 Bedrohung
+Keskin nişancı kulesi	Scharfschützenturm
+Dış hatta görünen time her tur 4 vurur	4 Schaden pro Runde an einem sichtbaren Team auf der Außenlinie
+Zırhlı taşıyıcı	Panzerwagen
+Odanın önüne geçer, 25 hasarı üstüne alır	Stellt sich vor den Raum und fängt 25 Schaden ab
+Yalıtım zırhı	Isolierpanzer
+Odada kısa devreyi ve EMP dalgasını engeller	Verhindert Kurzschluss und EMP-Stoß im Raum
+Acil köpük söndürücü	Notfall-Schaumlöscher
+Odadaki ilk patlamayı durdurur	Stoppt die erste Explosion im Raum
+Takviye payanda	Stützpfeiler
+Oda kendi ağırlığıyla çökmez	Der Raum stürzt nicht unter dem eigenen Gewicht ein
+Kalkan jeneratörü	Schildgenerator
+Odaya 2 tur hasar işlemez	Der Raum nimmt 2 Runden keinen Schaden
+Yedek çekirdek	Ersatzkern
+Maçta 1 kez, 20 dirençli ikinci çekirdek	1-mal pro Spiel, ein zweiter Kern mit 20 Stärke
+Havalandırma fanı	Lüfter
+Odada köpük ve gaz tutunmaz	Schaum und Gas halten sich nicht im Raum
+Gaz sızıntısı tuzağı	Gasfalle
+Odaya giren tim 4 hasar alır, kıvılcımla patlar	Ein Team, das eintritt, nimmt 4 Schaden, ein Funke sprengt den Raum
+Akım yüklemesi	Überstrom
+Jeneratörden 2 komuta. Tim o tur kilit çözerse 3 komuta çalar	2 Kommando vom Generator. Knackt das Team in dieser Runde ein Schloss, stiehlt es 3 Kommando
+Yol mayını	Straßenmine
+Seçtiğin kareye basana 5 vurur	5 Schaden an jedem, der auf das gewählte Feld tritt
+Devriye kaydır	Streife verlegen
+Nöbetçiyi ya da köpeği başka odaya taşır	Verlegt eine Wache oder einen Hund in einen anderen Raum
+Acil kilit	Notsperre
+Odaya bu tur ve sonraki tur girilemez	In dieser und der nächsten Runde kommt niemand in den Raum
+Sahte sinyal	Falsches Signal
+2 tur taramalar yanlış oda gösterir	2 Runden lang zeigen Scans den falschen Raum
+Havan atışı	Mörserschuss
+Dış hatta seçtiğin 4 kareye düşer, 6 vurur	Trifft 4 gewählte Felder der Außenlinie, 6 Schaden
+Tuzak yemi	Köderfalle
+Tim mayın tararsa 4 hasar alır ve tarama boşa gider	Sucht das Team Minen, nimmt es 4 Schaden und die Suche scheitert
+Yaklaşma	Annäherung
+Kimya	Chemie
+Sabotaj	Sabotage
+Saha birimi	Feldeinheit
+Kaynak	Ressource
+Yeraltı	Unterirdisch
+Koruma	Schutz
+Anlık	Sofort
+Askeri liman	Militärhafen
+Kıyı vinci	Hafenkran
+Dış hattaki timi 3 turda bir 1, 2, 3 kare geri taşır	Trägt das Team auf der Außenlinie alle 3 Runden 1, 2, 3 Felder zurück
+Torpido rampası	Torpedorampe
+Dış hattaki time 2 turda bir 4, 6, 8 vurur	Alle 2 Runden 4, 6, 8 Schaden am Team auf der Außenlinie
+Deniz radarı	Seeradar
+Dış hattaki timi dumanda bile görür, 4, 6, 8 tehdit	Sieht das Team auf der Außenlinie auch im Rauch, 4, 6, 8 Bedrohung
+Yakıt iskelesi	Treibstoffpier
+Her tur 2, 3, 4 komuta, patlayabilir	2, 3, 4 Kommando pro Runde, kann explodieren
+Konteyner duvarı	Containerwand
+Ucuz siper, 30 direnç, her seviyede 10 fazla	Billige Deckung, 30 Stärke, 10 mehr pro Stufe
+İstihbarat merkezi	Geheimdienstzentrale
+Timin elindeki 1, 2, 3 kartı gösterir	Zeigt 1, 2, 3 Karten auf der Hand des Teams
+Kripto sunucu	Kryptoserver
+Her tur 1, 2, 2 komuta, açılan kilitleri yeniler	1, 2, 2 Kommando pro Runde, schließt geöffnete Schlösser wieder
+Sahte sinyal vericisi	Störsignalsender
+Kurulunca ve yükselince 2, 3, 4 tur taramaları şaşırtır	Verwirrt Scans beim Bau und Ausbau für 2, 3, 4 Runden
+Biyometrik kapı	Biometrische Tür
+Kilitlidir. Zorla girene 15, 20, 25 tehdit	Verschlossen. 15, 20, 25 Bedrohung bei gewaltsamem Öffnen
+Arşiv imhacı	Aktenvernichter
+Tehdit 100, 85, 70 olunca her tur timin bir kartını yakar	Ab Bedrohung 100, 85, 70 verbrennt er jede Runde eine Karte des Teams
+Petrol rafinerisi	Ölraffinerie
+Basınçlı tank	Drucktank
+Her tur 2, 3, 3 komuta, patlarsa ağır vurur	2, 3, 3 Kommando pro Runde, trifft hart, wenn er explodiert
+Buhar vanası	Dampfventil
+Oda ıslaktır, kesiciler ve fünyeler yarım vurur	Der Raum ist nass, Schneider und Sprengladungen treffen nur halb
+Köpük söndürücü	Schaumlöscher
+Binada 2, 3, 4 patlamayı durdurur	Stoppt 2, 3, 4 Explosionen im Gebäude
+Ham petrol hattı	Rohölleitung
+Her tur 2, 2, 3 komuta, komşu odalar da tutuşur	2, 2, 3 Kommando pro Runde, auch Nachbarräume fangen Feuer
+Tahliye bacası	Abzugsschacht
+Kendi odası ve komşuları patlamadan hasar almaz	Der eigene Raum und die Nachbarräume nehmen keinen Explosionsschaden
+Zırhlı kale	Panzerfestung
+Çelik burç	Stahlbastion
+Ağır duvar, 40 direnç, her seviyede 10 fazla	Schwere Wand, 40 Stärke, 10 mehr pro Stufe
+Havan bataryası	Mörserbatterie
+Dış hattaki time 2 turda bir 5, 7, 9 vurur	Alle 2 Runden 5, 7, 9 Schaden am Team auf der Außenlinie
+Çift kilitli kapı	Doppelt gesicherte Tür
+Açmak için iki kez kilit çözmek gerekir	Zum Öffnen muss man zwei Schlösser knacken
+Yedek siper	Reservebarriere
+Yıkılan ilk 1, 2, 3 odanın yerine 20 dirençlik siper iner	Für die ersten 1, 2, 3 zerstörten Räume fällt eine Barriere mit 20 Stärke
+Mühimmat mahzeni	Munitionskeller
+Her tur 1, 2, 2 malzeme	1, 2, 2 Material pro Runde
+Yasak bölge	Sperrgebiet
+EMP kulesi	EMP-Turm
+Yaklaşan timin elektronik kartlarını 3 turda bir 1, 2, 2 tur kilitler	Sperrt alle 3 Runden die elektronischen Karten eines nahen Teams für 1, 2, 2 Runden
+Lazer kafesi	Laserkäfig
+Odadaki time 4, 6, 8 vurur	4, 6, 8 Schaden am Team im Raum
+Radyasyon kilidi	Strahlenschleuse
+Odada bir turdan çok kalana 3, 5, 5 vurur	3, 5, 5 Schaden an jedem, der länger als eine Runde bleibt
+Kriyojenik soğutucu	Kryokühler
+Oda donmuştur, giren tim sonraki tur kımıldayamaz	Der Raum ist vereist, wer eintritt, kann sich nächste Runde nicht bewegen
+Deney çekirdeği	Versuchskern
+Tim yaklaşınca her tur rastgele bir tepkime çıkarır	Löst jede Runde eine zufällige Reaktion aus, wenn das Team nah ist
+Şehir bloğu	Stadtviertel
+Tahliye bariyeri	Räumungssperre
+Ağır fünye patlatana 15, 20, 25 tehdit	15, 20, 25 Bedrohung für eine schwere Sprengladung
+Trafik kameraları	Verkehrskameras
+Dış hattaki timi görür, 5, 7, 9 tehdit	Sieht das Team auf der Außenlinie, 5, 7, 9 Bedrohung
+Doğalgaz vanası	Erdgasventil
+Oda gazlıdır, girene 4 vurur, kıvılcımla patlar	Der Raum ist voller Gas, 4 Schaden beim Eintreten, ein Funke sprengt ihn
+Çatı gözcüsü	Dachposten
+Dış hattaki timi görür, 6, 8, 10 tehdit, elektrik istemez	Sieht das Team auf der Außenlinie, 6, 8, 10 Bedrohung, braucht keinen Strom
+Şehir trafosu	Stadttransformator
+Her tur 2, 3, 3 komuta, jeneratör yerine geçer	2, 3, 3 Kommando pro Runde, gilt als Generator
+Cephane tren garı	Munitionsbahnhof
+Ray makası	Weiche
+Giren timi 3, 2, 1 turda bir başka kanada kaydırır	Verschiebt ein eintretendes Team alle 3, 2, 1 Runden in einen anderen Flügel
+Zırhlı vagon siperi	Panzerwaggon
+Hareketli duvar, 35 direnç, her seviyede 10 fazla	Bewegliche Wand, 35 Stärke, 10 mehr pro Stufe
+Tünel havalandırması	Tunnellüftung
+Binada köpük, gaz ve duman tutunmaz	Schaum, Gas und Rauch halten sich nicht im Gebäude
+Tren sinyal kilidi	Bahnsignalsperre
+Kurulunca ve yükselince dış hattı 1 tur kapatır	Sperrt beim Bau und Ausbau die Außenlinie für 1 Runde
+Dinamit deposu	Dynamitlager
+Her tur 2, 2, 3 malzeme, vurulursa patlar	2, 2, 3 Material pro Runde, explodiert bei Zerstörung
+İHA üssü	Drohnenbasis
+İHA hangarı	Drohnenhangar
+3, 2, 2 turda bir ücretsiz gözcü dron çıkarır	Startet alle 3, 2, 2 Runden eine kostenlose Wachdrohne
+Uçaksavar kulesi	Flakturm
+Bütün düşman dronlarını düşürür	Schießt alle feindlichen Drohnen ab
+Pist aydınlatması	Landebahnlichter
+Bu satırda ve komşularında duman ve sessizlik işe yaramaz, 4, 6, 8 tehdit	In dieser und den Nachbarreihen helfen Rauch und Stille nicht, 4, 6, 8 Bedrohung
+Yakıt tankeri	Tankwagen
+Her tur 2, 3, 3 komuta, patlayabilir	2, 3, 3 Kommando pro Runde, kann explodieren
+Uçuş kontrol kulesi	Flugleitturm
+Taretler 1, 2, 3 oda uzağa ateş eder	Türme schießen 1, 2, 3 Räume weiter
+Nükleer santral	Atomkraftwerk
+Soğutma kulesi	Kühlturm
+Binada termal kesiciler yarım vurur	Thermoschneider treffen im Gebäude nur halb
+Yüksek voltaj hattı	Hochspannungsleitung
+Odadaki time 3, 5, 7 vurur. Islanırsa bütün kanadı yakar	3, 5, 7 Schaden am Team im Raum. Wird sie nass, brennt der ganze Flügel durch
+Kurşun zırh duvarı	Bleipanzerwand
+50 direnç, her seviyede 10 fazla, çok ağır	50 Stärke, 10 mehr pro Stufe, sehr schwer
+Acil durdurma çubuğu	Notabschaltstab
+Binada 1, 2, 3 patlamayı durdurur	Stoppt 1, 2, 3 Explosionen im Gebäude
+Dev türbin	Riesenturbine
+Her tur 3, 4, 4 komuta, jeneratör yerine geçer	3, 4, 4 Kommando pro Runde, gilt als Generator
+Finans kulesi	Finanzturm
+Lazer kasa kapısı	Laser-Tresortür
+Kilitlidir. Zorlayana 10, 15, 20 tehdit	Verschlossen. 10, 15, 20 Bedrohung bei gewaltsamem Öffnen
+Ses dedektörü	Geräuschmelder
+Köpüksüz her kesim ve patlama 8, 12, 15 tehdit	8, 12, 15 Bedrohung für jeden Schnitt und jede Sprengung ohne Schaum
+Asansör kilidi	Aufzugsperre
+Kurulunca ve yükselince 2. satırdan 3. satıra geçişi 2 tur kapatır	Sperrt beim Bau und Ausbau den Weg von Reihe 2 zu Reihe 3 für 2 Runden
+Zırhlı güvenlik odası	Gepanzerter Wachraum
+4, 3, 2 turda bir komşu odaya nöbetçi çıkarır	Schickt alle 4, 3, 2 Runden eine Wache in einen Nachbarraum
+Sahte kasa	Scheintresor
+Kimya laboratuvarı	Chemielabor
+Asit püskürtücü	Säuresprüher
+Odadaki time 3, 5, 7 vurur, elektrik istemez	3, 5, 7 Schaden am Team im Raum, braucht keinen Strom
+Hava kilidi	Luftschleuse
+4, 3, 3 turda bir oda 1 tur mühürlenir	Alle 4, 3, 3 Runden wird der Raum 1 Runde versiegelt
+Basınçlı gaz odası	Druckgasraum
+Oda gazlıdır, girene 4 vurur, patlarsa time de vurur	Der Raum ist voller Gas, 4 Schaden beim Eintreten, eine Explosion trifft auch das Team
+Karantina kapısı	Quarantänetür
+Giren tim 1 tur odada kalır	Ein eintretendes Team bleibt 1 Runde im Raum
+Nötrleştirici duş	Neutralisationsdusche
+Bu odada ve komşularında kimya kartları işlemez	Chemiekarten wirken in diesem Raum und den Nachbarräumen nicht
+Dağ füze üssü	Raketenbasis im Berg
+Uzun menzil radarı	Fernradar
+Füze silosu	Raketensilo
+Dış hattaki time 3 turda bir 7, 10, 10 vurur	Alle 3 Runden 7, 10, 10 Schaden am Team auf der Außenlinie
+Kaya sığınağı	Felsbunker
+38 direnç, patlayıcılar yarım vurur	38 Stärke, Sprengstoff trifft nur halb
+Paratoner direği	Blitzableiter
+Uzaktan EMP binada işlemez	Fern-EMP wirkt im Gebäude nicht
+Çığ tetikleyici	Lawinenauslöser
+Veri merkezi	Rechenzentrum
+Güvenlik duvarı sunucusu	Firewall-Server
+Kripto çözücü 2 komuta pahalıdır	Kryptoknacker kosten 2 Kommando mehr
+Nitrojen soğutma	Stickstoffkühlung
+Oda donmuştur, giren tim sonraki tur kımıldayamaz, ama darbeler yarım kat fazla vurur	Der Raum ist vereist, Wer eintritt, kann sich nächste Runde nicht bewegen, aber Treffer wirken anderthalbfach
+Yedek güç bankası	Notstrombank
+Jeneratör yıkılınca 2, 3, 4 tur elektrik verir	Liefert nach Zerstörung des Generators 2, 3, 4 Runden Strom
+Veri tuzak ağı	Datenfallennetz
+Taramalar yanlış oda gösterir	Scans zeigen den falschen Raum
+Dron şarj ünitesi	Drohnen-Ladestation
+Her 3, 2, 2 turda bir ücretsiz gözcü dron	Alle 3, 2, 2 Runden eine kostenlose Wachdrohne
+Yeraltı madeni	Bergwerk
+Çelik payanda	Stahlstütze
+Bu oda ve komşuları kendi ağırlığıyla çökmez	Dieser Raum und die Nachbarräume stürzen nicht unter dem eigenen Gewicht ein
+Dinamit hattı	Dynamitleitung
+Komşu odaya giren time 1, 2, 3 kez 7 vurur	1, 2, 3-mal 7 Schaden an einem Team, das einen Nachbarraum betritt
+Maden vagonu	Grubenwagen
+Metan sensörü	Methansensor
+Bu odada ve komşularında timi görür, 7, 9, 11 tehdit, gazlı odada iki katı	Sieht das Team in diesem Raum und den Nachbarräumen, 7, 9, 11 Bedrohung, im Raum mit Gas doppelt
+Çökertme düğmesi	Einsturzknopf
+Önündeki odaya giren time 1, 2, 3 kez 5 vurur ve geri iter	1, 2, 3-mal 5 Schaden an einem Team, das den Raum davor betritt, und stößt es zurück
+Elektrik kesintisi	Stromausfall
+jeneratörler bu tur durur, elektrikli savunmalar susar	Generatoren stehen in dieser Runde still, elektrische Abwehr schweigt
+Nemli gece	Feuchte Nacht
+3 bina karesi ıslandı	3 Räume wurden nass
+Güçlü rüzgâr	Starker Wind
+odalardaki gaz, köpük ve duman dağılır	Gas, Schaum und Rauch in den Räumen verfliegen
+Statik fırtına	Statischer Sturm
+kıvılcım ve EMP elektronik odada 10 vurur	Funken und EMPs machen 10 Schaden im Raum mit Elektronik
+Gece devriyesi	Nachtstreife
+dış hatta dumansız kalan tim 12 tehdit alır	ein Team ohne Rauch auf der Außenlinie bekommt 12 Bedrohung
+Açık hava ikmali	Nachschub aus der Luft
+saldıran 1 komuta ve 1 kart alır	der Angreifer bekommt 1 Kommando und 1 Karte
+Tahkimat sevkiyatı	Befestigungslieferung
+savunan 1 malzeme ve bir duvar kartı alır	der Verteidiger bekommt 1 Material und eine Wandkarte
+Gevşek zemin	Lockerer Boden
+ağır yüklü odalar 10 direnç yitirir	überlastete Räume verlieren 10 Stärke
+Yüksek alarm	Hohe Alarmstufe
+Düşük görüş	Schlechte Sicht
+6 adımdan uzağa dron ve EMP gitmez	Drohnen und EMPs reichen nicht weiter als 6 Schritte
+ön	vorn
+iç	innen
+Dış çevre	Außenbereich
+Servis yolu	Versorgungsweg
+Tel örgü hattı	Drahtzaunlinie
+Ön avlu	Vorhof
+ıslak	nass
+gazlı	gasgefüllt
+köpüklü	eingeschäumt
+donmuş	gefroren
+savunan	Verteidiger
+bilinmiyor	unbekannt
+sol ön	vorn links
+merkez ön	vorn Mitte
+sağ ön	vorn rechts
+sol orta	Mitte links
+merkez orta	ganz in der Mitte
+sağ orta	Mitte rechts
+sol iç	innen links
+merkez iç	innen Mitte
+sağ iç	innen rechts
+sol arka	hinten links
+merkez arka	hinten Mitte
+sağ arka	hinten rechts
+{0} tur sonra	in {0} Runden
+Ücretsiz, 3 turda bir	Kostenlos, alle 3 Runden einmal
+içi bilinmiyor	Inneres unbekannt
+duvarı {0}	Wand {0}
+{0} vurur	{0} Schaden
+tehdit vermez	keine Bedrohung
+{0} tehdit	{0} Bedrohung
+bu tur her yakalanma 5 fazla tehdit verir	Erwischtwerden gibt in dieser Runde 5 Bedrohung mehr
+İki yıkım kartının komutası, 2 turda bir	Das Kommando zweier Sprengkarten, alle 2 Runden einmal
+Zırhlı taşıyıcı {0} hasarı üstüne aldı.	Der Panzerwagen nahm {0} Schaden.
+Zırhlı taşıyıcı devre dışı kaldı.	Der Panzerwagen ist außer Gefecht.
+Donmuş çelik cam gibi kırıldı.	Der gefrorene Stahl zersprang wie Glas.
+Görüldüğü tur {0}	Gesehen in Runde {0}

@@ -60,6 +60,9 @@ Murat'ın tasarımı (27 Aralık). Hiçbir sesi başka oyunla ortak değildir.
 - Gizli hendeğin yeri ve gizli görev sesten anlaşılmaz: görev sesini yalnız sahibi duyar.
 - Kartın sesinden 0,42 saniye sonra sonucu gelir. Tarifler araclar/stable-audio/demirtaht.txt, seçme ve yerleştirme kaossec.py.
 
+## Sızma Hattı
+Bütün sesleri kendine özgüdür (sizma.txt): wa saldıran kartı, wd savunan kartı, wy kompleks yapısı, wb tim ve komutan yeteneği, wm seçim, ws tepkime, wk karşı önlem, wo saha olayı, wg genel, wx kompleksin ortamı. Olayın sesi sunucunun yolladığı addır.
+
 ## Yılan Boğazı
 Murat'ın tasarımı (27 Aralık). Sunucu sesi adıyla yollar, söz kuralı yoktur.
 - 61 kartın her birinin kendi sesi vardır: yb01…yb36 taktik, yb41…yb60 imza, yb61…yb65 prototip. yu00…yu09 ulti, yg00…yg09 komutan, yq00…yq05 cebin içi, yo00…yo09 yol olayı, ys00…ys09 S.O.S., yk00…yk03 iklim.
