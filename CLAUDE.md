@@ -254,6 +254,6 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 
 ## Test
 - Tür ekranları: seçenekleri oyunAyar ile yükleyip 390x800 ve 375x647'de bak.
-- `bun test testler` (N=oyun başına parti): bilgisayarlar birbirine karşı oynar; ekrandaki her hamlenin geçerliliği, metinlerde boşluk,
+- `bun test --timeout 120000 testler` (N=oyun başına parti): bilgisayarlar birbirine karşı oynar; ekrandaki her hamlenin geçerliliği, metinlerde boşluk,
   satranç hamle sayıları, okey per çözücü kaba kuvvetle, iki oyunculu sunucu, gizli kart sızması.
 - Görsel: `npx expo export --platform web --output-dir /tmp/web`, http.server, Playwright + /usr/bin/google-chrome, 390x844.
