@@ -4,7 +4,7 @@
 import { AILE, KAHRAMAN, TUR, anlat, birimAnlat, birimCoz, coz, gucAnlat, kart } from './kaosveri';
 import { kopyaMasa } from './deneme';
 
-const EL = 7, ZIRH = 25, YUK = 12, DIKEN = 6, YUVA = 2, TUR_SINIRI = 60;
+const EL = 7, ZIRH = 25, YUK = 12, DIKEN = 6, YUVA = 2, TUR_SINIRI = 60, KARI = 10;
 const oteki = (k) => 1 - k;
 const anti = (t) => t[0] === 'A';
 const buyuMu = (c) => !['B', 'U'].includes(kart(c).tur);
@@ -31,10 +31,19 @@ function duyur(b, e, once = '') {
 // ---- kart çekme ve el
 function cekBir(b, k) {
   const s = b.d.s[k];
+  // Ayara göre biten deste, oynanan, atılan, yanan ve düşen birim kartlarından yeniden karıştırılır. Dirilen birimin kartı desteye döndüğü için ikinci kez sayılmaz.
+  if (!s.deste.length && b.d.donus) {
+    const l = [...s.atik]; s.mezar.forEach((u) => { if (u.c !== undefined) { l.push(u.c); u.c = undefined; } });
+    if (l.length) {
+      // İlk karıştırma bedava; sonrakiler artan can götürür, yoksa iyileşen ve zırhlı karakterlerin maçı hiç bitmiyordu
+      const n = (s.kari = (s.kari || 0) + 1) > 1 ? (s.kari - 1) * KARI : 0; s.can -= n; s.deste = b.karistir(l); s.atik = [];
+      b.yap(k, `destesini yeniden karıştırdı${n ? `, ${n} can yitirdi` : ''}`, 'karistir', `Desten yeniden karıştırıldı${n ? `, ${n} can yitirdin` : ''}`);
+    }
+  }
   if (!s.deste.length) { s.yorgun++; s.can -= s.yorgun; b.yap(k, `destesi bittiği için ${s.yorgun} can yitirdi`, 'govdedus', `Desten bitti, ${s.yorgun} can yitirdin`); return null; }
   return eleKoy(b, k, { c: s.deste.shift() });
 }
-function eleKoy(b, k, x) { const s = b.d.s[k]; if (s.el.length >= EL) { b.ozel(k, `Elin dolu, ${kart(x.c).ad} yandı.`, 'alevparla'); return null; } s.el.push(x); s.gelen.push(x.c); return x; }
+function eleKoy(b, k, x) { const s = b.d.s[k]; if (s.el.length >= EL) { b.ozel(k, `Elin dolu, ${kart(x.c).ad} yandı.`, 'alevparla'); s.atik.push(x.c); return null; } s.el.push(x); s.gelen.push(x.c); return x; }
 const cek = (b, k, n) => { for (let i = 0; i < n; i++) cekBir(b, k); };
 // Çekilenler hamlenin sonunda bir kez okunur
 function geldi(b) { b.d.s.forEach((s, k) => { if (s.gelen.length) b.ozel(k, `${s.gelen.map((c) => kart(c).ad).join(', ')} geldi.`, 'cek'); s.gelen = []; }); }
@@ -269,7 +278,7 @@ export default {
     'Sersemleyen o tur kahraman gücünü kullanamaz, ilk kartı 2 mana pahalıdır; ardından bir tur sersemletilemez. Susturulanın birimleri ve komboları bir tur çalışmaz.',
     'Kaçınma gelen bir vuruşu boşa çıkarır, en çok iki tane birikir. Diken sana vurana o kadar hasar verir, en çok 6 olur.',
     'Masada en çok iki birimin, en çok iki gizli tuzağın olur. Rakibin birimi varsa saldırının kime gideceğini seçersin. Tuzak yalnız rakibin turunda patlar.',
-    'Elde en çok 7 kart durur, fazlası yanar. Desten bitince her çekişte artan can yitirirsin: 1, 2, 3.',
+    'Elde en çok 7 kart durur, fazlası yanar. Desten bitince oynadığın kartlar yeniden karıştırılır. İlki bedavadır, sonrakiler 10, 20, 30 can götürür. Ayarlardan yenilenmeyi kapatırsan desten bitince her çekişte 1, 2, 3 can yitirirsin.',
     'Aileler çember gibidir: Hızlı Kombo\'yu, Kombo Şifacı\'yı, Şifacı Zehirli\'yi, Zehirli Zırhlı\'yı, Zırhlı Hızlı\'yı zorlar.',
     'İkinizin canı aynı anda biterse el berabere sayılır.',
   ],
@@ -281,9 +290,10 @@ export default {
     A('mod', 'Maç', 'tek', [['tek', 'Tek düello'], ['iki', 'İki el kazanan'], ['yasak', 'Seç ve yasakla, iki el kazanan']]),
     A('can', 'Başlangıç canı', '30', [['25', '25, kısa'], ['30', '30'], ['40', '40, uzun']]),
     A('mana', 'Mana tavanı', '8', [['6', '6'], ['8', '8'], ['10', '10']]),
+    A('deste', 'Deste bitince', 'yeni', [['yeni', 'Yeniden karıştırılır'], ['yok', 'Yenilenmez']]),
   ],
   kur(b) {
-    const d = b.d; Object.assign(d, { can: +b.ayar.can || 30, manaTavan: +b.ayar.mana || 8, gerek: b.ayar.mod === 'tek' ? 1 : 2, galip: [0, 0], havuz: [[], []], elNo: 0 }); d.s = [{}, {}];
+    const d = b.d; Object.assign(d, { can: +b.ayar.can || 30, manaTavan: +b.ayar.mana || 8, donus: b.ayar.deste !== 'yok', gerek: b.ayar.mod === 'tek' ? 1 : 2, galip: [0, 0], havuz: [[], []], elNo: 0 }); d.s = [{}, {}];
     if (b.ayar.mod === 'yasak') { d.asama = 'havuz'; d.sira = b.tam(2); d.ilkHavuz = d.sira; b.yaz(`Karakter seçimi. ${b.ad(d.sira)} başlıyor.`, 'gongvur'); } else secimBasla(b, 0);
   },
   hamleler(d, k) {
@@ -366,6 +376,6 @@ const yukD = (n) => Math.min(8, (n * (n + 1)) / 2);
 const vurusD = (u) => { let y = 0; for (const a of ['tb', 'kk', 'rk', 'by', 'k2']) if (u[a]) for (const t of u[a].split(',')) { const x = coz(t); y += { h: 1, H: 1.3, z: 0.7, i: 0.8, p: 1.3, y: 1, c: 2, t: 1, v: 1.5, zk: 0.5, te: 0.7 }[x.op] * (x.n + (['h', 'H'].includes(x.op) ? u.ek : 0)) * (a === 'tb' ? 1 : 1.3); } return y; };
 function deger(b, k) {
   const d = b.d, s = d.s[k], r = d.s[oteki(k)]; if (r.can <= 0 && s.can > 0) return 1e6; if (s.can <= 0) return -1e6;
-  const t = (x) => x.can + (x.can < 10 ? (x.can - 10) * 0.6 : 0) + x.zirh * 0.75 - yukD(x.zehir) * 0.9 - yukD(x.yanma) * 0.7 - x.kanama * 1.3 - x.sersem * 2.2 - x.sus * (1 + x.birim.length * 2) - x.vergi * 1.8 + x.kacin * 3.2 + x.diken * 1.6 + x.dikenG * 1 + x.toksik + x.birim.reduce((a, u) => a + 0.6 + u.can * 0.4 + vurusD(u) * 2.4 + u.gecici - u.sus * 1.5, 0) + Math.min(EL, x.el.length) * 1.3 - Math.max(0, 6 - x.deste.length) * 1.7 + x.tuzak.length * 3.4 + x.yenile * 0.8 - x.isaret - x.pahali - x.pahaliB - x.zayif * 1.5 - (x.sifaYok + x.sifaSifir + x.sifaYak + x.sifaLanet + x.sifaCal + (x.sifaYari ? 1 : 0)) * (aile(x.kahraman) === 3 ? 3 : 0.8) + (x.kul ? 0.8 : 0);
+  const t = (x) => x.can + (x.can < 10 ? (x.can - 10) * 0.6 : 0) + x.zirh * 0.75 - yukD(x.zehir) * 0.9 - yukD(x.yanma) * 0.7 - x.kanama * 1.3 - x.sersem * 2.2 - x.sus * (1 + x.birim.length * 2) - x.vergi * 1.8 + x.kacin * 3.2 + x.diken * 1.6 + x.dikenG * 1 + x.toksik + x.birim.reduce((a, u) => a + 0.6 + u.can * 0.4 + vurusD(u) * 2.4 + u.gecici - u.sus * 1.5, 0) + Math.min(EL, x.el.length) * 1.3 - (d.donus ? 0 : Math.max(0, 6 - x.deste.length) * 1.7) + x.tuzak.length * 3.4 + x.yenile * 0.8 - x.isaret - x.pahali - x.pahaliB - x.zayif * 1.5 - (x.sifaYok + x.sifaSifir + x.sifaYak + x.sifaLanet + x.sifaCal + (x.sifaYari ? 1 : 0)) * (aile(x.kahraman) === 3 ? 3 : 0.8) + (x.kul ? 0.8 : 0);
   return t(s) - t(r) + Math.min(3, s.mana) * 0.25 + (s.cift ? (s.mana >= 3 ? 2 : -2) : 0) + (s.bonus + s.sBonus) * Math.min(3, s.el.filter((x) => kart(x.c).tur === 'S' && bedel(s, x) <= s.mana).length) * 0.9 + (s.ucuz ? s.el.length * 0.4 : 0);
 }

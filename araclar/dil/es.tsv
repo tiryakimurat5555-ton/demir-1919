@@ -9869,3 +9869,13 @@ Bugün görüldü	Visto hoy
 sende {0}	tienes {0}
 Takım arkadaşın. Kaynağı {0}	De tu equipo. Recursos: {0}
 Takım arkadaşın. Kaynağı yok	De tu equipo. No tiene recursos
+Elde en çok 7 kart durur, fazlası yanar. Desten bitince oynadığın kartlar yeniden karıştırılır. İlki bedavadır, sonrakiler 10, 20, 30 can götürür. Ayarlardan yenilenmeyi kapatırsan desten bitince her çekişte 1, 2, 3 can yitirirsin.	Puedes tener como máximo 7 cartas, las demás se queman. Cuando se acaba tu mazo, las cartas que jugaste se vuelven a barajar. La primera vez es gratis, después cuesta 10, 20, 30 de vida. Si desactivas la renovación en los ajustes, con el mazo vacío pierdes 1, 2, 3 de vida en cada robo.
+destesini yeniden karıştırdı	volvió a barajar su mazo
+destesini yeniden karıştırdı, {0} can yitirdi	volvió a barajar su mazo, perdió {0} de vida
+Desten yeniden karıştırıldı, {0} can yitirdin	Tu mazo se barajó de nuevo, perdiste {0} de vida
+Lich'in Hükmü	Decreto del lich
+Desten yeniden karıştırıldı	Tu mazo se barajó de nuevo
+Deste bitince	Al acabarse el mazo
+Yeniden karıştırılır	Se vuelve a barajar
+Yenilenmez	No se renueva
+her biri rakibe ya da bir birimine rastgele	cada uno al azar contra el rival o una de sus unidades

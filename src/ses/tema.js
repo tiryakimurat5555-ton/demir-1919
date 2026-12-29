@@ -102,6 +102,7 @@ const svSes = (mekan) => [mekan, { kalkis: 'vxkisa', gazkok: 'vxuzun', motorsus:
 const iki = (n, u) => String(n).padStart(u, '0');
 const KD_NO = new Map(KAHRAMAN.flatMap((h, i) => h.kartlar.map((k, j) => [k[0], `kd${iki(i * 20 + j, 3)}`]))), KG_NO = new Map(KAHRAMAN.map((h, i) => [h.ad, `kg${iki(i, 2)}`]));
 const KD_SOZ = [
+  [/yeniden karıştır/, 'kxkaristir'],
   [/gizli bir tuzak kurdu|tuzağını kurdun/, 'kxtuzak'], [/^Tur başı.*can gitti.*zehir/, 'kxzehir'], [/^Tur başı.*can gitti.*yanma/, 'kxyanma'], [/bu eli kazandı|Bu eli kazandın/, 'kxelbitti'], [/destesi bittiği|Desten bitti/, 'kxyorgun'], [/^Desten/, 'kxiyiyok'],
   [/karakterini yasakladı/, 'kxyasak'], [/karakterini seçti/, 'kxbirimgel'], [/^Elin dolu/, 'kxkartyan'], [/^[^:]*: zırh bitti/, 'kxkirik'],
 ];

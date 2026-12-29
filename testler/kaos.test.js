@@ -56,3 +56,11 @@ test('rakibin karakteri ikisi de seçene dek gizli; seç ve yasakla', () => {
   const y = yeniMasa({ id: 'y', oyun: 'kaos', kuran: 'a', ayar: { mod: 'yasak' }, tohum: 2 }); y.koltuklar = [{ ad: 'Ada', bot: true, zorluk: 2 }, { ad: 'Bora', bot: true, zorluk: 2 }]; baslat(y); for (let i = 0; i < 6; i++) botHamlesi(y); expect(new Set(y.d.havuz.flat()).size).toBe(6); botHamlesi(y); botHamlesi(y); expect(y.d.havuz.map((l) => l.length)).toEqual([2, 2]);
   let c = 0; while (y.durum === 'oynaniyor' && c++ < 4000) botHamlesi(y); expect(y.durum).toBe('bitti'); expect(Math.max(...y.sonuc.siralama.map((q) => q.p))).toBe(2);
 });
+
+test('biten deste ayara göre yeniden karıştırılır: ilki bedava, ikincisi 10 can', () => {
+  const m = kur(4, 8), s = m.d.s[1]; m.d.donus = true; s.deste = []; s.atik = [160, 161, 162]; s.mezar = [{ ad: 'Eski', c: 163, can: 2 }];
+  bitir(m); expect(s.can).toBe(30); expect(s.el.length).toBe(1); expect(s.deste.length).toBe(3); expect(s.atik).toEqual([]); expect([...s.deste, s.el[0].c].sort()).toEqual([160, 161, 162, 163]); expect(s.yorgun).toBe(0);
+  expect(m.olaylar.some((o) => /destesini yeniden karıştırdı/.test(o.m || ''))).toBe(true);
+  bitir(m); s.deste = []; s.atik = [160, 161]; bitir(m); expect(s.can).toBe(20);
+  bitir(m); m.d.donus = false; s.deste = []; s.atik = [160]; bitir(m); expect(s.can).toBe(19); expect(s.atik).toEqual([160]);
+});

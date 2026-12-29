@@ -228,6 +228,9 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   Yapılmayanlar: ısı göstergesi, zorluk ayarı (9.0 kuralı), ortak iskele ve ortak vahşi bölge (takımda), casus raporu paylaşımı, liderin 4 yuvalık çanta seçimi (yerine en çok 6 eşya). Şartnamenin andığı başka oyunların ses arşivleri KULLANILMADI; 341 ses ve 10 ortam bizim (kiyi.txt, kiyiortam.txt, kiyises.py), ölçümle seçildi, kulakla dinlenmedi.
   Takım arkadaşına kaynak verme "Adalar" panelinin başındadır (aynı adada yaşadıkları için ada satırına konamaz). Dil motoru: "2 odun" artık fiil sanılmaz. `surum: 26`. TELEFONDA DENENMEDİ. testler/kiyi.test.js. Dosya sayısı sınıra yakın: sıradaki oyundan önce listele.py'deki BOY notuna bak.
 
+- 26.1 (29 Aralık, Bahtiyar, Murat iletti: Kaos Düellosu'nda "deste tekrar yenilensin yenilenmesin ayarı"): `deste` ayarı (yeni varsayılan, yok = eski kural). Biten deste oynanan, atılan, yanan kartlardan ve düşen birimlerin kartlarından karışır.
+  Benim ekim: ilk karıştırma bedava, sonrakiler 10, 20, 30 can götürür; bedelsizken botlar arası maçların yüzde 15 kadarı 60 tur sınırına dayanıyordu, bedelle yüzde 1. Süren maçlar eski kuralla biter (`d.donus` yok). Sunucu işi.
+
 ## Ses kuralı
 - Murat (27 Aralık): "bu kuralı mevcut tüm oyunlara uygulayıp yeniden efektler üretmelisin ve bundan sonra da". Bütün oyunlarda ses tarifi kartın, taşın, hamlenin oyunda yaptığı işe göre yazılır (belgeler/SES-TEMALARI.md "Ses tarifi yazma kuralı"). Yeni oyunda sorulmadan uygulanır.
 
@@ -243,7 +246,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - Murat (26 Aralık): "Dakika yemeyen güncellemeleri bana tekrardan sormadan yayınlayabilirsin… düzelttikten sonra tekrar sormana gerek yok". İstediği düzeltme bitip sınanınca main'e sormadan gönderilir (bu depo herkese açık, dakika gitmez).
   Kapsam yalnız uygulama güncellemesi: sunucu yenilemesi (gizli Deneme deposu, yaklaşık 2 dakika) ve APK derlemesi için yine sorulur.
 - Murat (27 Aralık): "Dakika harcayan güncellemeleri biriktirip toptan göndeririz". Sunucu işi bitince hemen yenileme teklif etme; burada biriktir, o isteyince ya da birkaç iş olunca tek seferde sor.
-  SUNUCUDA BEKLEYEN: 26.0 (Kıyı Hakimiyeti ve eşzamanlı tur). 29 Aralık 11.07'te 25.0'a kadar hepsi yüklendi.
+  SUNUCUDA BEKLEYEN: 26.0 (Kıyı Hakimiyeti ve eşzamanlı tur), 26.1 (Kaos Düellosu deste ayarı). 29 Aralık 11.07'te 25.0'a kadar hepsi yüklendi.
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,
   EXPO_GO_BAGLANTISI satırı. Anahtar yoksa atlar; o zaman Expo iş akışı yayin.yml (mcp workflow_run).
 - runtimeVersion = sürüm 1.0.0. Aethelis APK'sı main kanalı 0.1.0'da; ona güncelleme gitmez.

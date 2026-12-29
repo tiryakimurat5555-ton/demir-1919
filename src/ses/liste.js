@@ -208,6 +208,7 @@ export const K = {
   kxiyiyok: require('../../assets/ses/kxiyiyok.wav'),
   kxkalkan: require('../../assets/ses/kxkalkan.wav'),
   kxkanama: require('../../assets/ses/kxkanama.wav'),
+  kxkaristir: require('../../assets/ses/kxkaristir.wav'),
   kxkartyan: require('../../assets/ses/kxkartyan.wav'),
   kxkirik: require('../../assets/ses/kxkirik.wav'),
   kxmana: require('../../assets/ses/kxmana.wav'),

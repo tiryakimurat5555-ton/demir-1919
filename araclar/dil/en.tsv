@@ -9871,3 +9871,13 @@ Bugün görüldü	Seen today
 sende {0}	you have {0}
 Takım arkadaşın. Kaynağı {0}	Your teammate. Resources: {0}
 Takım arkadaşın. Kaynağı yok	Your teammate. Has no resources
+Elde en çok 7 kart durur, fazlası yanar. Desten bitince oynadığın kartlar yeniden karıştırılır. İlki bedavadır, sonrakiler 10, 20, 30 can götürür. Ayarlardan yenilenmeyi kapatırsan desten bitince her çekişte 1, 2, 3 can yitirirsin.	You can hold at most 7 cards, any more are burned. When your deck runs out, the cards you played are reshuffled. The first time is free, after that it costs 10, 20, 30 health. If you turn renewal off in the settings, you lose 1, 2, 3 health with each draw once your deck is empty.
+destesini yeniden karıştırdı	reshuffled the deck
+destesini yeniden karıştırdı, {0} can yitirdi	reshuffled the deck, lost {0} health
+Desten yeniden karıştırıldı, {0} can yitirdin	Your deck was reshuffled, you lost {0} health
+Lich'in Hükmü	Lich's Decree
+Desten yeniden karıştırıldı	Your deck was reshuffled
+Deste bitince	When the deck runs out
+Yeniden karıştırılır	Reshuffled
+Yenilenmez	Not renewed
+her biri rakibe ya da bir birimine rastgele	each at the opponent or one of their units at random

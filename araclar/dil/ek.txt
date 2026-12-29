@@ -190,3 +190,5 @@ sustu
 5 turluk ittifak
 {0}. aşama
 sende {0}
+Lich'in Hükmü
+her biri rakibe ya da bir birimine rastgele

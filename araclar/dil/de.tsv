@@ -9869,3 +9869,13 @@ Bugün görüldü	Heute gesehen
 sende {0}	du hast {0}
 Takım arkadaşın. Kaynağı {0}	In deinem Team. Rohstoffe: {0}
 Takım arkadaşın. Kaynağı yok	In deinem Team. Hat keine Rohstoffe
+Elde en çok 7 kart durur, fazlası yanar. Desten bitince oynadığın kartlar yeniden karıştırılır. İlki bedavadır, sonrakiler 10, 20, 30 can götürür. Ayarlardan yenilenmeyi kapatırsan desten bitince her çekişte 1, 2, 3 can yitirirsin.	Du kannst höchstens 7 Karten halten, weitere verbrennen. Ist dein Deck leer, werden deine gespielten Karten neu gemischt. Das erste Mal ist frei, danach kostet es 10, 20, 30 Leben. Schaltest du das Erneuern in den Einstellungen aus, verlierst du mit leerem Deck bei jedem Ziehen 1, 2, 3 Leben.
+destesini yeniden karıştırdı	hat das Deck neu gemischt
+destesini yeniden karıştırdı, {0} can yitirdi	hat das Deck neu gemischt und {0} Leben verloren
+Desten yeniden karıştırıldı, {0} can yitirdin	Dein Deck wurde neu gemischt, du hast {0} Leben verloren
+Lich'in Hükmü	Erlass des Lichs
+Desten yeniden karıştırıldı	Dein Deck wurde neu gemischt
+Deste bitince	Wenn das Deck leer ist
+Yeniden karıştırılır	Wird neu gemischt
+Yenilenmez	Wird nicht erneuert
+her biri rakibe ya da bir birimine rastgele	jeder zufällig auf den Gegner oder eine seiner Einheiten

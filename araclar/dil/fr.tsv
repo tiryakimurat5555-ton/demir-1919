@@ -9869,3 +9869,13 @@ Bugün görüldü	Vu aujourd'hui
 sende {0}	tu en as {0}
 Takım arkadaşın. Kaynağı {0}	Dans ton équipe. Ressources : {0}
 Takım arkadaşın. Kaynağı yok	Dans ton équipe. N'a pas de ressources
+Elde en çok 7 kart durur, fazlası yanar. Desten bitince oynadığın kartlar yeniden karıştırılır. İlki bedavadır, sonrakiler 10, 20, 30 can götürür. Ayarlardan yenilenmeyi kapatırsan desten bitince her çekişte 1, 2, 3 can yitirirsin.	Tu peux avoir 7 cartes au maximum, les autres brûlent. Quand ton paquet est vide, les cartes que tu as jouées sont mélangées à nouveau. La première fois est gratuite, ensuite cela coûte 10, 20, 30 points de vie. Si tu désactives le renouvellement dans les réglages, tu perds 1, 2, 3 points de vie à chaque pioche une fois le paquet vide.
+destesini yeniden karıştırdı	a remélangé son paquet
+destesini yeniden karıştırdı, {0} can yitirdi	a remélangé son paquet et perdu {0} points de vie
+Desten yeniden karıştırıldı, {0} can yitirdin	Ton paquet a été remélangé, tu as perdu {0} points de vie
+Lich'in Hükmü	Décret de la liche
+Desten yeniden karıştırıldı	Ton paquet a été remélangé
+Deste bitince	Quand le paquet est vide
+Yeniden karıştırılır	Remélangé
+Yenilenmez	Non renouvelé
+her biri rakibe ya da bir birimine rastgele	chacune au hasard sur l'adversaire ou l'une de ses unités
