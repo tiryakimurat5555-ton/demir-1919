@@ -3,6 +3,10 @@ import { test, expect } from 'bun:test';
 import { yeniMasa, baslat, hamleYap, botHamlesi, masaGorunumu, izleyiciGorunumu, baglam } from '../src/cekirdek/masa';
 import { oyunBul } from '../src/oyunlar';
 import { ADA, BAZALT, BINA, BIRIM, DENGE, ESYA, KATMAN, KIYI, KOTU, KULTUR, OZEL } from '../src/oyunlar/kiyiveri';
+import { readFileSync } from 'fs';
+import { SunucuCekirdegi } from '../src/cekirdek/sunucu';
+import { adimlar, operasyonAl, raporKutusu } from '../src/ses/rapor';
+import { sesBul } from '../src/ses/tema';
 const O = oyunBul('kiyi'), l = (m, k) => O.hamleler(m.d, k, baglam(m)), yap = (m, k, ...h) => h.forEach((x) => { const e = hamleYap(m, k, x); if (e) throw new Error(JSON.stringify(x) + e); }), bitir = (m) => m.d.s.forEach((s, k) => { if (m.durum === 'oynaniyor' && O.eszaman(m.d, k)) yap(m, k, { k: 'bitir' }); });
 const kur = (n = 2, ayar = {}, tohum = 5) => { const m = yeniMasa({ id: 'x', oyun: 'kiyi', kuran: 'a', ayar, tohum }); m.koltuklar = Array.from({ length: n }, (_, i) => ({ ad: `Oyuncu${i}`, h: `o${i}` })); expect(baslat(m)).toBeFalsy(); m.d.kosul = 1; return m; };
 const zengin = (m, k, g = {}) => { const s = m.d.s[k]; ['o', 't', 'e', 'm', 's0', 's1', 's2', 's3', 's4', 's5', 's6', 's7', 's8'].forEach((a) => { s.dep[a] = 60; }); Object.assign(s, { cag: 4, ap: 40, ...g }); return s; };
@@ -56,3 +60,22 @@ test('bilgisayar maçları biter, değerler sağlam, ekrandaki her hamle geçerl
     } expect(m.durum).toBe('bitti'); expect(sozler(m, 0)).not.toMatch(/undefined|NaN/);
   }
 }, 60000);
+// ---- sunucu: herkes aynı anda oynar
+const sunucu = async (sure) => {
+  const isler = []; let n = 0, an = 1e6; const s = new SunucuCekirdegi({ ozet: async (p, t) => p + t, kaydet: () => {}, gonder: () => {}, rasgeleMetin: () => ((n = (n * 48271 + 11) % 2147483647).toString(16).padStart(8, '0') + String(++an) + 'abcdef'), simdi: () => an, sonra: (f, ms) => isler.push({ f, son: an + ms }), iptal: (i) => { if (i) isler[i - 1] = null; } });
+  s.i = async (o, t, v) => { const y = await s.istek(o, t, v); expect(y.hata).toBe(undefined); return y.veri; }; s.ilerle = (ms) => { const hedef = an + ms; for (;;) { let k = -1; isler.forEach((x, i) => { if (x && x.son <= hedef && (k < 0 || x.son < isler[k].son)) k = i; }); if (k < 0) break; const x = isler[k]; isler[k] = null; an = Math.max(an, x.son); x.f(); } an = hedef; };
+  for (const [o, ad] of [['a', 'Murat'], ['b', 'Bahar']]) await s.i(o, 'kayit', { ad, parola: 'gizli12' }); const m = await s.i('a', 'masaKur', { oyun: 'kiyi' }); await s.i('b', 'katil', { id: m.id }); await s.i('a', 'botEkle'); s.masa = Object.values(s.masalar)[0]; if (sure) s.masa.sure = sure; await s.i('a', 'baslat'); return s;
+};
+test('sunucuda botlar beklemeden oynar, bir oyuncunun hamlesi öbürününkini geçersiz saymaz', async () => {
+  const s = await sunucu(), m = s.masa, g = async (o) => s.i(o, 'masam'); const na = (await g('a')).hamleNo; await s.i('b', 'hamle', { h: { k: 'topla', a: 'o' }, no: (await g('b')).hamleNo }); s.ilerle(20000); expect(m.d.s[2].bitti).toBe(1); expect((await g('a')).hamleNo).toBe(na); expect((await g('a')).sira).toBe(0); expect((await g('b')).sira).toBe(1);
+  await s.i('a', 'hamle', { h: { k: 'topla', a: 't' }, no: na }); expect(m.d.s[0].ap).toBe(2); await s.i('a', 'hamle', { h: { k: 'topla', a: 't' }, no: na }); expect(m.d.s[0].ap).toBe(2); // çift dokunma
+  for (const o of ['a', 'b']) await s.i(o, 'hamle', { h: { k: 'bitir' }, no: (await g(o)).hamleNo }); expect(m.d.tur).toBe(2);
+});
+test('süre: insanın süresi yalnız kendi hamlesiyle yenilenir, dolunca yerine bot oynar', async () => {
+  const s = await sunucu(60), m = s.masa, g = async (o) => s.i(o, 'masam'); s.ilerle(10000); expect(m.d.s[2].bitti).toBe(1); s.ilerle(30000); await s.i('b', 'hamle', { h: { k: 'topla', a: 'o' }, no: (await g('b')).hamleNo }); const a = (await g('a')).sonAn, b = (await g('b')).sonAn; expect(b - a).toBeGreaterThan(35000); s.ilerle(25000); expect(m.d.s[0].bitti).toBe(1); expect(m.d.s[1].bitti).toBe(0); expect((await g('a')).sonAn).toBe(0); s.ilerle(40000); expect(m.d.tur).toBe(2); expect((await g('a')).sonAn).toBeGreaterThan(0);
+});
+test('gece raporu: her adımın sesi vardır, hiçbir söz dışarıda kalmaz', () => {
+  const var_ = new Set([...readFileSync(new URL('../src/ses/liste.js', import.meta.url), 'utf8').matchAll(/^  (\w+): (?:require|\[)/gm)].map((x) => x[1])); let n = 0; const eksik = new Set();
+  for (let t = 1; t <= 8; t++) { const m = yeniMasa({ id: 'x', oyun: 'kiyi', kuran: 'a', ayar: {}, tohum: t * 13 }); m.koltuklar = [0, 1, 2].map((i) => ({ ad: `O${i}`, bot: true, zorluk: 1 })); baslat(m); let no = m.no; while (m.durum === 'oynaniyor') { botHamlesi(m); masaGorunumu(m, 0).olaylar.filter((x) => x.no > no).forEach((x) => { const a = sesBul(x.ses, 'kiyi:a3', x.m); if (!var_.has(a)) eksik.add(a); }); const l = operasyonAl(masaGorunumu(m, 0).olaylar, no); no = m.no; if (!l) continue; n++; const a = adimlar(l, 'kiyi'), hepsi = a.map((x) => x.m).join(' '); l.forEach((x) => expect(hepsi).toContain(x.m)); expect(l[0].m).toMatch(/^\d+\. gece\./); } }
+  expect(n).toBeGreaterThan(80); expect([...eksik]).toEqual([]); expect(raporKutusu([], 'kiyi').bolgeler[0].ogeler[0].e).toBe('Henüz gece olmadı');
+});

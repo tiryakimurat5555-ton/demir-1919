@@ -60,6 +60,10 @@ Murat'ın tasarımı (27 Aralık). Hiçbir sesi başka oyunla ortak değildir.
 - Gizli hendeğin yeri ve gizli görev sesten anlaşılmaz: görev sesini yalnız sahibi duyar.
 - Kartın sesinden 0,42 saniye sonra sonucu gelir. Tarifler araclar/stable-audio/demirtaht.txt, seçme ve yerleştirme kaossec.py.
 
+## Kıyı Hakimiyeti
+Mekân oyuncunun adasıdır: on adanın kendi ortam sesi (jx00…jx09) sahneyle (`a0`…`a9`) değişir. 341 kısa ses olayın adıyla sunucudan gelir ve hepsi paketlidir; tarifler araclar/stable-audio/kiyi.txt'te.
+Aileler: jb ortak bina, jo özel bina, ju birim, je eşya, ji imza ekipmanı, js şema, jl lider, jm kıyı savunması, jk keşif katmanı (tehdidin sesi), jy iyi olay, jd dengeli olay, jt kötü olay, jc ada kültürü, jr takımada olayı, jf efsane (uyanış ve yenilgi), jg genel (tur, toplama, ticaret, deniz, baskın, gece).
+
 ## Sızma Hattı
 Bütün sesleri kendine özgüdür (sizma.txt): wa saldıran kartı, wd savunan kartı, wy kompleks yapısı, wb tim ve komutan yeteneği, wm seçim, ws tepkime, wk karşı önlem, wo saha olayı, wg genel, wx kompleksin ortamı. Olayın sesi sunucunun yolladığı addır.
 

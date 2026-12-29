@@ -17,7 +17,7 @@ const HARF = /[A-Za-zÇĞİÖŞÜçğıöşüâîû]/, KOORD = R(`^[${L}]?\\d*(-
 const SOZCUK = R(`[${L}\\d’']+`, 'g');
 const CUMLE = R(`(?<=[.!?…])(?<!\\b[IVX]+\\.) (?=[${B}\\d\u0002\uE002“-]|iPhone)|(?<=^[A-D]\\.) `); // "3. el" bölünmez, "Toplam 5. Defne" bölünür
 const KOSUL = /([ıiuü]nc[ae]|s[ae]|yerine|turda|oynadıkça)$/u;
-const FIIL2 = /[dt][ıiuü]n$/, FIIL = /([dt][ıiuü]n?|[ıiuü]r(sın|sin|sun|sün)?|yor|yorsun)$/, HAZIR = /(hazır|sıfır|[ıiuü]ncü|ayrı|Bakır|Sır)$/;
+const FIIL2 = /(?:(?<!(?:^|\s)o)dun|tun|[dt][ıiü]n)$/, /* odun fiil değildir */ FIIL = /([dt][ıiuü]n?|[ıiuü]r(sın|sin|sun|sün)?|yor|yorsun)$/, HAZIR = /(hazır|sıfır|[ıiuü]ncü|ayrı|Bakır|Sır)$/;
 
 export function motorKur({ anahtar, ceviri, yuklem = [], dil, ozel = {}, eksik }) {
   const adlar = new Set(), onbellek = new Map(), kalip = [], T0 = { D: new Map(), Y: new Map() }, T = {};

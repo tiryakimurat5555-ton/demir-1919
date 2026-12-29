@@ -189,3 +189,4 @@ dost
 sustu
 5 turluk ittifak
 {0}. aşama
+sende {0}

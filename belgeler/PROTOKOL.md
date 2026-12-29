@@ -72,3 +72,9 @@ Oyun modülünde `canli(d)` doğruysa masa sırayla değil zamanla yürür (sunu
 Oyun `canliAra` verirse adım aralığı odur (Kıyamet Meydanı: 100 ms). Orada `g`: kahraman 'sol', 'sag', 'zipla', 'egil', 'geri', 'yaklas', 'kalkan' (v 0-1; no: saldırının numarası, d: dokunma anında darbeye kalan saniye, telefonun saatiyle), 'vur', 'alan', 'imza' (i 1-2), 'ulti', 'esya' (i 0-1);
 boss 'saldir' (i, s), 'vazgec'. Sunucu d'ye en çok 0,9 saniye güvenir. Darbeden 0,35 saniye sonra karar verir, ağ gecikmesinde kalan kaçış sayılır.
 İzleyene 2 saniyede bir olağan `masa` görünümü gider; duyacağı olaylar `b.izle` ile yazılır, oyunculara gitmez. Bağlı olmayan oyuncunun arabasını hemen bot sürer (45 saniye beklenmez, koltuk kuralı aynıdır). Kimse bağlı değilse durur, dönünce üçten sayılıp sürer. Durum 15 saniyede bir saklanır.
+
+## Eşzamanlı oyun (26.0, Kıyı Hakimiyeti)
+- Modülde `eszaman(d, k)` varsa herkes aynı turu aynı anda oynar. `masa.sira` her oyuncuya, turunu bitirmediyse kendi koltuğu olarak gider; bitirdiyse daha oynamakta olan birininki.
+- `hamleNo` kişiye özeldir (`d.hn`): başkasının hamlesi oyuncunun açık panelini kapatmaz, dokunuşunu gecikmiş saydırmaz. Sunucu da `hamle` isteğindeki `no`yu oyuncunun kendi sayacıyla karşılaştırır.
+- Botlar beklemeden oynar. Sıra süresi her oyuncu için ayrı işler, yalnız kendi hamlesiyle yenilenir; `sonAn` oyuncunun kendi süresidir, turunu bitirenin süresi yoktur.
+- Tur, son oyuncu bitirince çözülür; gecenin olayları `jg01` ile başlar, `jg00` ile yeni tur gelir (ses/rapor.js).
