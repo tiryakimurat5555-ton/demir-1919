@@ -10,6 +10,7 @@
 //                     el ya da tur bitip yenisi kurulmadan hemen önce b.ara('el'): sunucu yenisini TUR_ARASI saniye bekletir
 //   bot(b,k,zorluk)   bilgisayarın hamlesi
 //                     gorunum.kisa: sıra gelince okunan kısa söz ('' → yalnız "Sıra sende"); az önce okunanı yineleme
+//   eszaman?(d,k)     herkesin aynı anda oynadığı oyun: k bu turda hâlâ oynayabilir mi. d.hn koltuk başına hamle sayacı, d.sira oynamamış ilk koltuk
 //   gorunum(b,k)      k koltuğunun GÖREBİLECEĞİ her şey (gizli bilgi buraya konmaz)
 import { buyuk } from './dil';
 import { oyunBul } from '../oyunlar';
@@ -131,7 +132,7 @@ export function hamleYap(m, k, h) {
   if (!h || typeof h !== 'object') return 'Geçersiz hamle.';
   // Sıra beklemeyen kişisel düzenlemeler (ıstaka dizme gibi)
   if (o.serbest && o.serbest(b, k, h)) return '';
-  if (m.d.sira !== k) return 'Sıra sende değil.';
+  if (m.d.sira !== k && !(o.eszaman && o.eszaman(m.d, k))) return 'Sıra sende değil.';
   let hata = o.dogrula ? o.dogrula(b, k, h) : undefined;
   if (hata === undefined) hata = o.hamleler(m.d, k, b).some((x) => ayni(x, h)) ? '' : 'Bu hamle şu anda yapılamaz.';
   if (hata) return hata;
@@ -198,14 +199,19 @@ function araGorunumu(m, g, k) {
   return g;
 }
 
+// Eşzamanlı oyunda (modülde eszaman(d, k): k bu turda hâlâ oynayabilir mi) her oyuncu sıra kendisindeymiş gibi oynar; hamle sayacı da kişiye özeldir,
+// yoksa başkasının hamlesi açık paneli kapatır, dokunuşu gecikmiş saydırır
+export const hamleNosu = (m, k) => (m.d && m.d.hn && m.d.hn[k] !== undefined ? m.d.hn[k] + (m.durum === 'bitti' ? 1e6 : 0) : m.hamleNo);
+const siraGoster = (m, k) => { const o = oyunBul(m.oyun); return o.eszaman && m.durum === 'oynaniyor' && o.eszaman(m.d, k) ? k : m.d.sira; };
+
 // Bir oyuncunun ekranına gidecek her şey. Başkasının gizli bilgisi içermez.
 export function masaGorunumu(m, k) {
   const g = {
     id: m.id, oyun: m.oyun, kuran: m.kuran, acik: m.acik, ayar: m.ayar, durum: m.durum, ben: k, sonuc: m.sonuc,
-    hamleNo: m.hamleNo, no: m.no, sohbet: m.sohbet,
+    hamleNo: hamleNosu(m, k), no: m.no, sohbet: m.sohbet,
     koltuklar: m.koltuklar.map((x) => ({ ad: x.ad, bot: !!x.bot, ayrildi: !!x.ayrildi })),
     olaylar: m.olaylar.filter((x) => !x.izle && (x.m || (x.ozel && x.ozel[k]))).map((x) => ({ no: x.no, m: eksi(banaGore((x.ozel && x.ozel[k]) || x.m, m.koltuklar[k].ad)), ses: x.ses, ben: x.kim === k, sus: x.sus === true || (x.sus === 'diger' && x.kim !== k) || undefined })),
-    sira: m.d ? m.d.sira : -1,
+    sira: m.d ? siraGoster(m, k) : -1,
   };
   if (m.d) { g.g = oyunBul(m.oyun).gorunum(baglam(m), k); g.g.bilgi = eksi(banaGore(g.g.bilgi, m.koltuklar[k].ad)); }
   return m.ara && m.ara.son && m.durum === 'oynaniyor' ? araGorunumu(m, g, k) : g;

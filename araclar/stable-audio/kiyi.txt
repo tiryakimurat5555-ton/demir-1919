@@ -1,0 +1,342 @@
+# Kıyı Hakimiyeti: ad|kesim saniyesi|tarif. jb ortak bina, jo özel bina (ada*3+i), ju birim (ada*3+i), je eşya, ji imza ekipmanı, js şema, jl lider, jm savunma, jr dünya olayı, jk keşif katmanı (ada*5+i), jy iyi, jd dengeli, jt kötü olay, jc ada kültürü (ada*3+i), jf efsanevi birlik, jg genel
+jb00|1.6|Hammering wooden planks to build a small hut
+jb01|1.4|Axe chopping a tree trunk, wood cracking
+jb02|1.4|Pickaxe striking stone, rock pieces falling
+jb03|1.6|Hoe digging soil on a farm, chickens clucking
+jb04|1.4|Hammer striking metal on an anvil
+jb05|1.6|Swords being placed in a weapon rack, metal clatter
+jb06|1.6|Waves lapping under a wooden pier, rope creaking
+jb07|1.6|Heavy stone blocks stacked on a wall
+jb08|2|Huge stone monolith grinding upright, deep thud
+jb09|1.6|Driftwood dragged over a pebble beach
+jb10|1.6|Digging a pit, shovel and small stones rolling
+jo00|1.8|Molten steel pouring in a foundry, roaring furnace
+jo01|1.6|Wooden training swords clashing in a yard
+jo02|2|Long deep war horn blowing from a tower
+jo03|1.6|Glass crystals clinking and ringing
+jo04|1.8|Shimmering glassy wind chimes, mysterious
+jo05|1.8|Electric arc buzzing inside a glass dome
+jo06|1.6|Heavy wooden barrels rolling in a cellar
+jo07|1.6|Ship hull being sawed and hammered in a shipyard
+jo08|1.6|Coins counted secretly on a wooden table
+jo09|1.6|Tent canvas opening, herbs crushed in a mortar
+jo10|1.6|Liquid bubbling in glass flasks
+jo11|1.6|Rope ladder creaking on a tree, owl hooting
+jo12|1.8|Chain pulling a bucket up from a deep mine shaft
+jo13|1.6|Metal file grinding and small hammer taps in a workshop
+jo14|1.4|Heavy iron safe door closing and locking
+jo15|1.6|Leather and fur being cut with big scissors
+jo16|1.6|Bow string released, arrow hitting wood
+jo17|1.8|Ice blocks sliding and cracking together
+jo18|1.8|Ship bell ringing in a busy harbor with seagulls
+jo19|1.6|Pile of gold coins poured into a chest
+jo20|1.6|Tavern door opening, men in chain armor walking in
+jo21|1.8|Thick poison bubbling in an iron cauldron
+jo22|1.4|Mud trap snapping, wet splash
+jo23|1.6|Gas lamp igniting with a hiss and steady burning
+jo24|1.6|Mechanical crossbow firing repeatedly, wooden clicks
+jo25|1.6|Paper maps unrolled, brass telescope sliding open
+jo26|1.8|Wooden windmill gears turning and creaking
+jo27|1.8|Lava furnace roaring and hissing
+jo28|1.8|Stone golem heavy footsteps
+jo29|1.6|Stone tablets sliding on a shelf
+ju00|1.4|Sword banging on a metal shield
+ju01|1.2|Javelin thrown through the air and hitting wood
+ju02|1.6|Heavy battering ram hitting a gate
+ju03|1.4|Glass armor steps, crystals tinkling
+ju04|1.2|Electric spark shot zap
+ju05|1.6|Glass cannon charging up and firing
+ju06|1.2|Cutlass sword drawn and swung
+ju07|1.2|Two flintlock pistol shots
+ju08|1.6|Old cannon wheels rolling, then a cannon shot
+ju09|1.4|Light running footsteps on forest leaves
+ju10|1.2|Bow creaking and arrow released
+ju11|1.6|Wooden catapult arm swinging and creaking
+ju12|1.4|Pickaxe swung against metal armor
+ju13|1.2|Leather sling spinning and releasing a stone
+ju14|1.8|Big drill digging through rock
+ju15|1.4|Spear stabbing into packed snow and ice
+ju16|1.2|Frozen arrow flying and shattering ice
+ju17|1.8|Bear roaring
+ju18|1.4|Sword unsheathed, coins jingling
+ju19|1.2|Crossbow cocked and fired
+ju20|1.6|Horse wagon with iron wheels rolling on cobblestones
+ju21|1.4|Walking through mud with a long spear
+ju22|1.2|Blowgun dart puff
+ju23|1.6|Acid sizzling after a barrel breaks
+ju24|1.4|Wind-up clockwork soldier walking, metal ticking
+ju25|1.2|Clockwork winding, then crossbow shot
+ju26|1.8|Steam engine piston hammering
+ju27|1.6|Stone statue moving, rock scraping
+ju28|1.4|Fireball launched with a whoosh
+ju29|1.8|Giant stone monster stomping the ground
+je00|1.4|Torch catching fire with a whoosh
+je01|1.2|Thick fur coat being shaken and put on
+je02|1.2|Heavy iron shield lifted, metal clang
+je03|1.2|Sword sharpened on a whetstone
+je04|1.4|Sledgehammer dropped on stone
+je05|1.4|Small crystal chime ringing
+je06|1.2|Cork pulled from a small glass bottle
+je07|1.4|Drinking a potion, liquid gulping
+je08|1.2|Rope net thrown with a whoosh
+je09|1.4|Gunpowder poured into a wooden barrel
+je10|1.2|Brass spyglass extending with clicks
+je11|1.2|Silk cloth fluttering in the wind
+je12|1.2|Lockpicks and small metal tools rattling
+je13|1.4|Burning arrow lit and shot
+ji00|1.6|Two axes clashing and scraping together
+ji01|1.6|Electric staff humming with sparks
+ji02|1.6|Flintlock pistols cocked, chain and hook rattling
+ji03|1.4|Large wooden bow drawn slowly
+ji04|1.6|Diamond pickaxe ringing against hard rock
+ji05|1.6|Icy spear pulled out of cracking ice
+ji06|1.4|Small dagger slid out, coin pouch jingling
+ji07|1.4|Dagger dipped in thick bubbling liquid
+ji08|1.6|Clockwork gauntlet winding up, gears clicking
+ji09|1.6|Massive stone hammer slamming down
+js00|1.6|Ship bow breaking through sea ice
+js01|1.4|Oars dipping quietly in calm water
+js02|1.4|Compass lid clicking open, gentle chime
+js03|1.6|Storm bell ringing in heavy wind
+js04|1.4|Large flag flapping in strong wind
+js05|1.6|Fire bomb bursting into flames
+js06|1.4|Incense lit, slow exhale and soft crackle
+js07|1.6|Steel cable tightening and heavy ram hitting stone
+js08|1.4|Balance scale clinking with gold coins
+js09|1.2|Steel spring crossbow snapping loudly
+js10|1.4|Wooden storehouse door closing tightly
+js11|1.4|Pickaxe hitting metal ore, bright ringing
+jl00|1.4|Sword swung hard and striking armor
+jl01|1.6|Glowing crystal ball humming
+jl02|1.6|Ship wheel turning, sea waves and rope creak
+jl03|1.4|Leaves and herbs rustling, bird singing
+jl04|1.4|Mining cart and pickaxe clank
+jl05|1.6|Boots walking in deep snow, wind
+jl06|1.6|Camel caravan bells jingling
+jl07|1.6|Frogs croaking and footsteps in a swamp
+jl08|1.4|Wrench turning gears, mechanical ratchet
+jl09|1.6|Stone door sliding, deep rumble
+jm00|1.4|Wooden spikes hammered into sand
+jm01|1.4|Volley of arrows whistling
+jm02|1.4|Mirror glass set in place, thin ringing
+jm03|1.8|Large bell echoing in fog
+jm04|1.6|Underwater explosion, big water splash
+jm05|1.4|Iron lantern squeaking and swinging on a hook
+jm06|1.4|Thorn bushes scraping and rustling
+jm07|1.4|Smoke hissing from burning resin
+jm08|1.4|Iron rails dropped into place
+jm09|1.8|Tunnel collapsing, rocks falling
+jm10|1.4|Ice spikes cracking up from the ground
+jm11|1.8|Snow avalanche rumbling
+jm12|1.6|Heavy harbor chain pulled tight
+jm13|1.4|Watch tower bell and rope pulled
+jm14|1.6|Acid moat bubbling and hissing
+jm15|1.4|Deep mud sucking boots
+jm16|1.2|Spring trap snapping with metal clang
+jm17|1.6|Big wooden gear gate rotating
+jm18|1.4|Sharp stone spikes shooting out of the ground
+jm19|1.8|Lava flowing and crackling
+jr00|1.8|Freezing blizzard wind howling
+jr01|1.8|Foghorn in the distance at sea
+jr02|1.6|Wooden wreckage washed ashore by waves
+jr03|1.8|Pack of wolves howling
+jr04|1.6|Warm breeze with coins and small bells
+jr05|1.8|Stormy sea waves crashing and thunder
+jr06|1.6|Wheat field being harvested with a scythe
+jr07|1.6|Hail and icy rain falling
+jr08|1.4|Old parchment map unfolded
+jr09|1.6|Pirates shouting, small cannon shot at sea
+jr10|1.6|Rock cracking open in a mine
+jr11|1.8|Quiet night with crickets
+jr12|1.8|Volcano rumbling with ash falling
+jr13|1.8|Volcanic eruption explosion with falling rocks
+jr14|1.8|Huge wave flooding the shore
+jr15|1.8|Giant whirlpool roaring
+jr16|1.6|Beasts growling near a village at night
+jr17|1.8|Iceberg cracking and groaning
+jr18|1.6|Wooden crate floating and bumping in water
+jr19|1.6|Sail filling with wind, boat gliding fast
+jk00|1.4|Wild boar grunting
+jk01|1.4|Man running through an old camp, pots knocked over
+jk02|1.6|Wolves snarling and attacking
+jk03|1.6|Skeleton bones rattling in armor
+jk04|1.6|Heavy knight sword duel
+jk05|1.4|Snake hissing
+jk06|1.6|Strange echoing voice in a stone stairwell
+jk07|1.6|Old library book falling, magical echo
+jk08|1.6|Stone wings flapping
+jk09|1.8|Giant crystal monster cracking and roaring
+jk10|1.4|Crabs scuttling on pebbles
+jk11|1.4|Rotten wood plank breaking
+jk12|1.6|Pirate sword fight on a wet deck
+jk13|1.6|Cannon trap firing in a small room
+jk14|1.6|Armored pirate captain laughing in a cave
+jk15|1.4|Fox yelping
+jk16|1.4|Thorny vines whipping and creaking
+jk17|1.6|Big bear growling
+jk18|1.6|Mushroom spores puffing, dizzy whoosh
+jk19|1.8|Giant tree creaking and groaning
+jk20|1.4|Loose rocks tumbling down
+jk21|1.4|Bats flapping and screeching
+jk22|1.6|Cave-in with gas hissing
+jk23|1.6|Stone golem punching the ground
+jk24|1.8|Giant iron golem stomping, metal clanging
+jk25|1.4|Arctic fox barking in snow
+jk26|1.4|Thin ice cracking under feet
+jk27|1.6|White wolves howling in a snowstorm
+jk28|1.8|Ice cave avalanche with a monster growl
+jk29|1.8|Frozen giant awakening, ice shattering
+jk30|1.4|Thief running on a wooden dock
+jk31|1.4|Guard dogs barking
+jk32|1.4|Locked iron chest with clicking trap
+jk33|1.6|Mercenary drawing a sword in a cellar
+jk34|1.6|Armored guard hitting the floor with a halberd
+jk35|1.4|Squelching mud with leeches
+jk36|1.4|Large toad croaking
+jk37|1.6|Crocodile snapping its jaws in water
+jk38|1.6|Swarm of buzzing insects
+jk39|1.8|Giant reptile roaring in a swamp
+jk40|1.4|Rusty metal scrap falling, spring snap
+jk41|1.4|Broken spring launching an arrow
+jk42|1.6|Spinning blades whirring
+jk43|1.6|Creepy mechanical puppet walking
+jk44|1.8|Giant bronze machine starting up
+jk45|1.4|Scorpions crawling on dry burnt bushes
+jk46|1.6|Flame jet trap bursting
+jk47|1.6|Stone statue throwing a spear
+jk48|1.8|Two stone statues moving with a heavy door
+jk49|1.8|Enormous stone guardian roaring in a hall
+jy00|1.4|Abandoned wagon cover pulled open, wooden boxes
+jy01|1.6|Hot spring bubbling, relaxing water
+jy02|1.4|Old wooden chest creaking open
+jy03|1.4|Gold nuggets clinking in rock
+jy04|1.4|Pages of an old diary turned
+jy05|1.6|Campfire crackling with friendly men laughing
+jy06|1.4|Wind blowing through an open mountain pass
+jy07|1.6|Pulling thick timber from a shipwreck
+jy08|1.4|Small stone tablet picked up, soft chime
+jy09|1.4|Horse neighing gently
+jy10|1.4|Climbing wooden stairs of a watchtower
+jy11|1.4|Picking berries and leaves from a bush
+jy12|1.4|Sword box opened, blades sliding
+jy13|1.4|Rain water dripping into a barrel
+jy14|1.4|Running through an echoing tunnel
+jy15|1.4|Craftsman whistling with tools in a bag
+jy16|1.4|Embers blown back into flame
+jy17|1.2|Small brass gears poured from a box
+jy18|1.6|Calm sea with gentle seagulls
+jy19|1.4|Heavy dusty door opened, blueprint unrolled
+jd00|1.4|Wounded traveler groaning by a mule
+jd01|1.4|Knocking on a locked iron door
+jd02|1.6|Lantern flickering in thick fog, distant bell
+jd03|1.4|Hungry wolves growling and sniffing
+jd04|1.4|Blacksmith bellows pumping air into fire
+jd05|1.4|Rope bridge creaking over a canyon
+jd06|1.4|Small boat bumping on rocks at night, whisper
+jd07|1.4|Dog whimpering
+jd08|1.4|Man clearing his throat, stamping a paper
+jd09|1.4|Cracked crystal buzzing unstably
+jd10|1.2|Bag of metal traps shaken
+jd11|1.4|Wet rope pulled out of water
+jd12|1.4|Man shivering and footsteps in snow
+jd13|1.6|Bucket lowered into a deep well, echo
+jd14|1.8|Old church bell rung once
+jd15|1.4|Villager calling for help
+jd16|1.4|Wooden cannon cart breaking apart
+jd17|1.4|Sailor whistling and rowing
+jd18|1.4|Food sizzling on hot stones
+jd19|1.4|Chest opening while rocks fall
+jt00|1.2|Thorn trap snapping, painful grunt
+jt01|1.4|Rotten floor collapsing under feet
+jt02|1.6|Rockslide blocking a path
+jt03|1.4|Dry grass suddenly bursting into flames
+jt04|1.4|Man sighing, throwing a wooden sign
+jt05|1.4|Boots stuck in a foggy swamp
+jt06|1.2|Bear trap snapping shut
+jt07|1.4|Sneaky footsteps and bag being stolen
+jt08|1.4|Ice breaking and falling into a crevasse
+jt09|1.4|Crystal shattering with a screech
+jt10|1.4|Slimy seaweed dropped on food
+jt11|1.6|Monsters surrounding, many growls
+jt12|1.6|Sudden storm gust ripping a sail
+jt13|1.2|Leather strap tearing, items falling
+jt14|1.4|Crowd of villagers screaming in panic
+jt15|1.4|Angry bees buzzing
+jt16|1.4|Coughing in thick smoke
+jt17|1.2|Metal shield cracking
+jt18|1.6|Water flooding into a wooden hut
+jt19|1.8|Stone guardian waking up with a deep growl
+jc00|1.4|Sharpening a broken sword on stone
+jc01|1.4|Two swords crossing in a duel
+jc02|1.4|War drums in a tent
+jc03|1.6|Whispering voices around stones
+jc04|1.4|Glass sphere cracking
+jc05|1.4|Crystal box humming and opening
+jc06|1.4|Bottles and barrels clinking in a cellar
+jc07|1.4|Digging up a chest in sand
+jc08|1.4|Ambush, men jumping out with knives
+jc09|1.4|Old woman stirring herbs in a pot
+jc10|1.4|Cutting through vines with a machete
+jc11|1.4|Bird nest with chirping chicks high in a tree
+jc12|1.6|Mine cart racing down rails
+jc13|1.4|Sledgehammer hitting an iron vault door
+jc14|1.4|Gas hissing in a mine
+jc15|1.4|Frozen cart broken open with an axe
+jc16|1.4|Walking on a cracking ice bridge
+jc17|1.6|Frosty stone humming in icy wind
+jc18|1.4|Underwater chest pulled up, water dripping
+jc19|1.4|Old market scale weighing metal
+jc20|1.4|Inn door opening, coins given to a man
+jc21|1.4|Rotten boat creaking and sinking
+jc22|1.4|Gas bubbles popping in mud
+jc23|1.4|Many frogs croaking in a chorus
+jc24|1.4|Clockwork door unlocking with many gears
+jc25|1.4|Large telescope rotating on metal gears
+jc26|1.4|Rusty robot squeaking
+jc27|1.6|Stone seal rotating and locking
+jc28|1.6|Hot steam bursting from a lava crack
+jc29|1.8|Giant stone throne grinding on the floor
+jf00|2|Army marching on breaking ice
+jf01|2|Cannon broadside from pirate ships
+jf02|2|Stone legion marching in unison
+jf03|2|Massive insect swarm buzzing loudly
+jf04|1.8|Ice army shattering into pieces
+jf05|1.8|Ship exploding and sinking
+jf06|1.8|Stone statues crumbling to rubble
+jf07|1.8|Insect swarm burning in fire
+jg00|1.8|Rooster crowing at dawn
+jg01|1.6|Night falling, owl hooting and campfire
+jg02|1.4|Axe chopping, branches gathered by hand
+jg03|1.4|Stones picked up and dropped into a basket
+jg04|1.4|Picking fruit into a wicker basket
+jg05|1.8|Victory horn with tribal drums
+jg06|1.4|Small village crowd cheering softly
+jg07|1.2|Leather boots walking on gravel carefully
+jg08|1.4|Treasure chest opened with coins
+jg09|1.4|Fast running and heavy breathing
+jg10|1.4|Punch and pained grunt
+jg11|1.8|Body falling to the ground, fading heartbeat
+jg12|1.4|Man waking up with a gasp
+jg13|1.6|Ship launched into water, big splash and sail
+jg14|1.4|Coins clinking and a handshake
+jg15|1.4|Rowing quietly at night, whispered report
+jg16|1.4|Alarm bell ringing and chains rattling
+jg17|1.8|Naval cannons firing and wood splintering
+jg18|1.8|Battering ram breaking a stone wall
+jg19|1.8|Large battle, many swords and shouting
+jg20|1.8|Building burning and collapsing
+jg21|1.8|Flag raised with a cheering crowd
+jg22|1.6|Ghostly whispers in the wind
+jg23|1.8|Large gong hit once
+jg24|1.4|Quill writing on parchment, wax seal stamped
+jg25|1.4|Empty stomach growling, wooden bowl put down
+jg26|1.4|Hammer repairing a stone wall
+jg27|1.6|Volcano valve wheel turned, steam stopping
+jg28|1.6|Lighthouse fire lit with a whoosh
+jg29|1.4|Wooden cart full of loot rolling away
+jg30|1.6|Warship leaving harbor, sailors shouting
+jg31|1.8|Ship sinking, bubbles and creaking wood
+jg32|1.6|Boat patrolling, oars and sea wind
+jg33|1.4|Hourglass turned over, sand flowing
+jg34|2|Triumphant crowd roaring with trumpets
+jg35|2|Fire dying out, sad low horn

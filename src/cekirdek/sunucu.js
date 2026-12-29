@@ -4,7 +4,7 @@
 import { kucukHarf } from './dil';
 import { oyunBul, OYUNLAR } from '../oyunlar';
 import { ulkeAdi } from '../veri/ulkeler';
-import { yeniMasa, baslat, hamleYap, botHamlesi, masaGorunumu, izleyiciGorunumu, ipucu, elendiMi, baglam } from './masa';
+import { yeniMasa, baslat, hamleYap, botHamlesi, masaGorunumu, hamleNosu, izleyiciGorunumu, ipucu, elendiMi, baglam } from './masa';
 
 export const BOT_ADLARI = ['Defne', 'Kerem', 'Nehir', 'Aras', 'Zeynep', 'Toprak', 'Leyla', 'Ozan', 'İpek', 'Deniz', 'Selim', 'Yaman'];
 export const HIZLAR = { yavas: 3200, normal: 1900, hizli: 900 };
@@ -219,7 +219,7 @@ export class SunucuCekirdegi {
     g.kazanc = m.durum === 'bitti' && k >= 0 ? m.koltuklar[k].kazanc : 0;
     g.ipucuVar = yalniz && !o.ipucuYok && k >= 0;
     g.geriVar = yalniz && !!(m.geri && m.geri.length) && m.durum === 'oynaniyor';
-    g.sure = m.sure; g.hiz = m.hiz; g.sonAn = m.sonAn || 0; if (g.ara) g.ara.kalan = Math.max(0, m.ara.son - this.simdi());
+    g.sure = m.sure; g.hiz = m.hiz; g.sonAn = m.sure && k >= 0 && o.eszaman && m.durum === 'oynaniyor' ? (o.eszaman(m.d, k) && m.esSon && m.esSon[k] ? m.esSon[k].son : 0) : m.sonAn || 0; if (g.ara) g.ara.kalan = Math.max(0, m.ara.son - this.simdi());
     g.koltuklar = g.koltuklar.map((x, i) => ({ ...x, simge: m.koltuklar[i].simge, kopuk: (this.kopmaBekle > 0 && !!m.koltuklar[i].h && !m.koltuklar[i].ayrildi && !this.cevrimici(m.koltuklar[i].h)) || undefined }));
     return g;
   }
@@ -246,7 +246,7 @@ export class SunucuCekirdegi {
     this.iptal(this.saat[m.id]);
     m.sonAn = 0;
     this.kopanlar(m);
-    if (!this.masalar[m.id] || m.durum !== 'oynaniyor') return;
+    if (!this.masalar[m.id] || m.durum !== 'oynaniyor') { delete m.esSon; return; }
     if (m.ara && !this.turArasi) delete m.ara;
     if (m.ara && !m.ara.son) m.ara.son = this.simdi() + this.turArasi * 1000;
     if (this.kopmaBekle && !m.koltuklar.some((k) => k.h && !k.ayrildi && this.cevrimici(k.h))) return; // masada kimse yok, oyun bekler
@@ -255,11 +255,18 @@ export class SunucuCekirdegi {
       return;
     }
     if (o_canli(m)) return this.canliSur(m);
+    const es = oyunBul(m.oyun).eszaman, botMu = (q) => !!(q.bot || q.ayrildi || q.vekil);
+    // Eşzamanlı oyun: önce botlar oynar, insanın süresi yalnız kendi hamlesiyle yenilenir; süresi en önce dolacak olan beklenir
+    if (es) {
+      const l = m.koltuklar.map((_, i) => i).filter((i) => es(m.d, i)), bt = l.find((i) => botMu(m.koltuklar[i])), e = (m.esSon = m.esSon || {});
+      if (m.sure) l.forEach((i) => { const a = hamleNosu(m, i); if (!e[i] || e[i].a !== a) e[i] = { a, son: this.simdi() + m.sure * 1000 }; });
+      if (l.length) m.d.sira = bt !== undefined ? bt : m.sure ? l.sort((x, y) => e[x].son - e[y].son)[0] : l[0];
+    }
     const s = m.koltuklar[m.d.sira];
     if (!s) return;
-    const bot = s.bot || s.ayrildi || s.vekil;
+    const bot = botMu(s);
     if (!bot && !m.sure) return;
-    const bekle = bot ? HIZLAR[m.hiz] || HIZLAR.normal : m.sure * 1000;
+    const bekle = bot ? HIZLAR[m.hiz] || HIZLAR.normal : es ? Math.max(0, m.esSon[m.d.sira].son - this.simdi()) : m.sure * 1000;
     if (!bot) m.sonAn = this.simdi() + bekle;
     this.saat[m.id] = this.sonra(() => {
       if (!this.masalar[m.id] || m.durum !== 'oynaniyor') return;
@@ -683,7 +690,7 @@ const ISTEK = {
   },
   hamle({ h, no }, ben) {
     const m = this.masaZorunlu(ben);
-    if (no !== undefined && no !== m.hamleNo && !(h && h.k === 'duzen')) return; // çift dokunma ya da gecikmiş istek
+    if (no !== undefined && no !== hamleNosu(m, this.koltugu(m, ben)) && !(h && h.k === 'duzen')) return; // çift dokunma ya da gecikmiş istek
     if (m.ara && m.durum === 'oynaniyor') {
       const k = this.koltugu(m, ben);
       if (!h || h.k !== 'araGec' || k < 0) olmaz(`Yeni ${m.ara.ad} birazdan başlıyor.`);

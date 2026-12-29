@@ -50,6 +50,7 @@ const MEKAN = {
   bogazfir: { ortam: 'ortbogazfir', sira: 'ybsira', kazandin: 'ybkazan', bitis: 'ybkazan', kaybettin: 'ybuzul' },
   bogazsak: { ortam: 'ortbogazsak', sira: 'ybsira', kazandin: 'ybkazan', bitis: 'ybkazan', kaybettin: 'ybuzul' },
   // Sızma Hattı: ortam sesi komplekse göre
+  ...Object.fromEntries(Array.from({ length: 10 }, (_, i) => [`ky${i}`, { ortam: `jx${String(i).padStart(2, '0')}`, sira: 'jg33', kazandin: 'jg34', bitis: 'jg34', kaybettin: 'jg35' }])),
   ...Object.fromEntries(Array.from({ length: 14 }, (_, i) => [`sz${i}`, { ortam: `wx${String(i).padStart(2, '0')}`, sira: 'wg25', kazandin: 'wg23', bitis: 'wg23', kaybettin: 'wg24' }])),
   // Kıyamet Meydanı: ortam arenaya göre (Arena.js); normal arenanın ortamı yoktur, şartname öyle ister. Seçim sırasında sütunlu salonun ortamı çalar
   ...Object.fromEntries(['normal', 'sutun', 'ocak', 'sirt', 'duzluk', 'sikilik', 'platform'].map((x) => [`q${x}`, { ortam: x === 'normal' ? null : `qa${x}`, sira: 'qggeribas', kazandin: 'qgkazan', bitis: 'qgkazan', kaybettin: 'qgkaybet' }])),
@@ -131,6 +132,7 @@ const OYUN = {
   sonviraj: svSes('sehir'), 'sonviraj:otoyol': svSes('otoyol'), 'sonviraj:buz': svSes('buzdag'), 'sonviraj:orman': svSes('camurorman'), 'sonviraj:col': svSes('colyol'),
   kaos: ['arena', { kart: 'kxcek', cek: 'kxcek', dagit: 'kxdiz', pas: 'kxpas', yumrukvur: 'kxvur', kalkanvur: 'kxkalkan', zirhgiy: 'kxzirh', sifacan: 'kxsifa', zehirkayna: 'kxzehir', alevparla: 'kxyanma', kesik: 'kxkanama', siyril: 'kxsiyril', kemikdagil: 'kxbirimgit', kurtulu: 'kxbirimgel', kapankapan: 'kxyasak', kapankur: 'kxtuzak', govdedus: 'kxyorgun', buyuruzgar: 'kxtas' }, null, null, KD_EK, kdSes, true], olayufku: ['uzay', {}], 'olayufku:ic': ['cekirdek', {}],
   // Olayların ve kartların sesi oyundan adıyla gelir (yb01…yb65 kartlar, yu ulti, yg komutan, yq cep, yo olay, ys S.O.S., yk iklim, yb+söz)
+  kiyi: ['ky0', {}], ...Object.fromEntries(Array.from({ length: 10 }, (_, i) => [`kiyi:a${i}`, [`ky${i}`, {}]])), // olaylar ses adıyla gelir (jb bina, jk katman, jy iyi olay…)
   sizma: ['sz0', { wtur: 'wg14' }], ...Object.fromEntries(Array.from({ length: 14 }, (_, i) => [`sizma:s${i}`, [`sz${i}`, { wtur: 'wg14' }]])),
   bogaz: ['bogaz', {}, null, null, BZ_SESSIZ, bzSes], 'bogaz:sis': ['bogazsis', {}, null, null, BZ_SESSIZ, bzSes], 'bogaz:firtina': ['bogazfir', {}, null, null, BZ_SESSIZ, bzSes], 'bogaz:sakin': ['bogazsak', {}, null, null, BZ_SESSIZ, bzSes],
   kiyamet: ['qsutun', KM], ...Object.fromEntries(['normal', 'sutun', 'ocak', 'sirt', 'duzluk', 'sikilik', 'platform'].map((x) => [`kiyamet:${x}`, [`q${x}`, KM]])),

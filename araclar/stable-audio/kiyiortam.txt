@@ -1,0 +1,10 @@
+jx00|_|30|Ambient distant blacksmith hammering and wind in a red rocky canyon by the sea
+jx01|_|30|Ambient soft crystal shimmer and sea wind on cliffs
+jx02|_|30|Ambient pirate cove, gentle waves and creaking wooden ships
+jx03|_|30|Ambient pine forest birds and a small stream
+jx04|_|30|Ambient mine entrance, distant pickaxes and wind
+jx05|_|30|Ambient steady cold arctic wind over snow and sea
+jx06|_|30|Ambient quiet harbor, seagulls and lapping water
+jx07|_|30|Ambient swamp at night, insects and frogs
+jx08|_|30|Ambient slow clockwork ticking and wind on a hill
+jx09|_|30|Ambient volcanic rocks, low rumble and faint hot steam

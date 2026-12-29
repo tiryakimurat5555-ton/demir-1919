@@ -8886,3 +8886,985 @@ Zırhlı taşıyıcı {0} hasarı üstüne aldı.	The armored carrier took {0} d
 Zırhlı taşıyıcı devre dışı kaldı.	The armored carrier is out of action.
 Donmuş çelik cam gibi kırıldı.	The frozen steel shattered like glass.
 Görüldüğü tur {0}	Seen on turn {0}
+Köyüm	My village
+Ordum	My army
+Zanaat	Crafting
+Adalar	Islands
+Gece	Night
+Gece oldu	Night has fallen
+Sabaha geç	Skip to morning
+{0} özel kaynak	{0} special resource
+liderin düştü, bugünkü ganimet yolda kaldı. Yarın geceye dek baygın, sonra 15 canla uyanır	your leader fell, today's loot was left on the road. Unconscious until tomorrow night, then wakes with 15 health
+liderin düştü. Yarın geceye dek baygın, sonra 15 canla uyanır	your leader fell. Unconscious until tomorrow night, then wakes with 15 health
+{0} buldun	you found {0}
+{0} çantana sığmadı	{0} did not fit in your bag
+{0} yandı	{0} burned
+{0} puan aldın	you gained {0} points
+köyüne 1 köylü katıldı	1 villager joined your village
+kulübelerde yer yok, 3 erzak bıraktılar	no room in the huts, they left 3 food
+{0} orduna katıldı	{0} joined your army
+liderin {0} tur {1} güç kazandı	your leader gained {1} power for {0} turns
+sıradaki katmana bedelsiz girersin	you enter the next layer for free
+sıradaki eşya 1 kaynak ucuz	the next item costs 1 resource less
+taş ocağın bu gece iki kat çalışır	your quarry works double tonight
+{0} eylem hakkı kazandın	you gained {0} action
+kayıp şema buldun. {0}. {1}	you found a lost plan. {0}. {1}
+kıyın {0} gece gözleniyor, gelen çıkarmayı duyarsın	your shore is watched for {0} nights, you will hear of any landing
+{0} bu gece duruyor	{0} stands still tonight
+bir şey olmadı	nothing happened
+{0} suru {1}	{0} has a wall of {1}
+söylenti yayıldı	a rumor spread
+liderin {0} can kazandı	your leader gained {0} health
+liderin {0} can kaybetti	your leader lost {0} health
+bir şey çıkmadı	nothing turned up
+{0}. {1} karşına çıktı, {2} kullandın	{0}. {1} stood in your way, you used {2}
+{0}. {1} karşına çıktı	{0}. {1} stood in your way
+{0} yenildi. {1}, 3 puan aldın	{0} defeated. {1}, you gained 3 points
+{0} yenildi. {1}	{0} defeated. {1}
+{0} {1}. seviyeye çıktı, 2 güç ve 4 can kazandı	{0} reached level {1}, gained 2 power and 4 health
+{0} artık liderinin. {1} güç. {2}	{0} now belongs to your leader. {1} power. {2}
+{0} karşına çıktı	you came upon {0}
+yanında ateş yok	you carry no fire
+liderin hazırlıklı	your leader is prepared
+liderin güçlü	your leader is strong
+{0}. Zarar görmedin, {1}	{0}. You took no harm, {1}
+{0} rastgele özel kaynak	{0} random special resource
+{0} rastgele eşya	{0} random items
+1 köylü	1 villager
+{0} tur {1} güç	{1} power for {0} turns
+bir rakibin suru	a rival's wall
+söylenti	a rumor
+dişini sıktın, liderin {0} can kaybetti	you gritted your teeth, your leader lost {0} health
+geri çekildin, {0}	you retreated, {0}
+geri çekildin	you retreated
+yoluna devam ettin	you went on your way
+{0}. Tutmadı, {1}	{0}. It failed, {1}
+{0}. Olmadı, {1}	{0}. It didn't work, {1}
+ticaret gemin {0} oyuncusuna teklif götürüyor. {1} verip {2} istedin	your trade ship carries an offer to {0}. You give {1} and ask for {2}
+{0} köylü odunda, {1} köylü taşta, {2} köylü erzakta	{0} villagers on wood, {1} on stone, {2} on food
+iksiri içtin, liderin {0} can kazandı	you drank the elixir, your leader gained {0} health
+{0} oyuncusuna {1} verdin	you gave {0} {1}
+{0} sana {1} verdi	{0} gave you {1}
+{0} pazarında {1} verdin, {2} aldın. {3} puan	at the market of {0} you gave {1} and got {2}. {3} points
+liderin {0} topladı	your leader gathered {0}
+köyüne 1 köylü katıldı, {0} gitti	1 villager joined your village and went {0}
+taşa	to the stone
+erzağa	to the food
+{0} {1}. seviye. {2}	{0} is now level {1}. {2}
+{0} açıldı. {1}	{0} is open. {1}
+{0} {1} orduna katıldı. Ordun {2} birim	{0} {1} joined your army. Your army has {2} units
+surun {0}	your wall is {0}
+ocağın {0}	your hearth is {0}
+{0} başladı, 10 puan. {1}. {2}	{0} began, 10 points. {1}. {2}
+Takımada Dikilitaşı'nın {0}. aşamasını bitirdi	finished stage {0} of the Archipelago Obelisk
+{0} iki gece dikilitaşını korursa kazanır.	{0} will win if the obelisk stands for two nights.
+{0} kuruldu. {1}	{0} is ready. {1}
+{0} suya indi	{0} is afloat
+{0} karakolu güçlendi, {1} güç	the outpost on {0} grew stronger, {1} power
+{0} hazır. {1}	{0} is made. {1}
+casus teknen gece {0} kıyısına varacak	your spy boat reaches the shore of {0} tonight
+{0} oyuncusuna 5 turluk ittifak teklif ettin	you offered {0} a 5 turn alliance
+{0} oyuncusuna 3 turluk barış için {1} önerdin	you offered {0} {1} for 3 turns of peace
+savaş gemin bu gece {0} önünde ablukada	your warship blockades {0} tonight
+söylentin gece bütün adalara yayılacak	your rumor will spread to every island tonight
+{0} bu gece uyanacak	{0} will wake tonight
+ordun {0} yolunda, {1} birim, liderin başında, savaş gemisi eşliğinde. Bu gece varır	your army is on its way to {0}, {1} units, your leader in command, escorted by a warship. It arrives tonight
+ordun {0} yolunda, {1} birim, liderin başında, savaş gemisi eşliğinde. {2} gece sonra varır	your army is on its way to {0}, {1} units, your leader in command, escorted by a warship. It arrives in {2} nights
+ordun {0} yolunda, {1} birim, liderin başında. Bu gece varır	your army is on its way to {0}, {1} units, your leader in command. It arrives tonight
+ordun {0} yolunda, {1} birim, liderin başında. {2} gece sonra varır	your army is on its way to {0}, {1} units, your leader in command. It arrives in {2} nights
+ordun {0} yolunda, {1} birim, savaş gemisi eşliğinde. Bu gece varır	your army is on its way to {0}, {1} units, escorted by a warship. It arrives tonight
+ordun {0} yolunda, {1} birim, savaş gemisi eşliğinde. {2} gece sonra varır	your army is on its way to {0}, {1} units, escorted by a warship. It arrives in {2} nights
+ordun {0} yolunda, {1} birim. Bu gece varır	your army is on its way to {0}, {1} units. It arrives tonight
+ordun {0} yolunda, {1} birim. {2} gece sonra varır	your army is on its way to {0}, {1} units. It arrives in {2} nights
+antlaşmayı bozdu, 10 puan kaybetti. İhanet eden 3 tur pazara giremez	broke the treaty and lost 10 points. Traitors are barred from the market for 3 turns
+Antlaşmayı bozdun, 10 puan kaybettin. 3 tur pazara giremezsin	You broke the treaty and lost 10 points. You can't use the market for 3 turns
+{0} üzerinden bir çıkarma geliyor	A landing force is coming from {0}
+teklifi geri çevirdin	you turned the offer down
+{0} teklifini kabul etmedi	{0} did not accept your offer
+takas tamam. {0} aldın, {1} puan	trade done. You got {0}, {1} points
+{0} takası kabul etti. {1} aldın, {2} puan	{0} accepted the trade. You got {1}, {2} points
+3 turluk barış	3 turn peace
+{0} ile {1} kurdun	you made a pact with {0}, {1}
+{0} birim kaybetti	{0} units lost
+kayıp vermedi	no losses
+{0} birim kaybettin	you lost {0} units
+kayıp vermedin	you had no losses
+savaş gemileri kıyıda çarpıştı	warships clashed off the shore
+savaş gemileri çıkarmayı kıyıda karşıladı, {0} güç eksildi	warships met the landing at the shore, {0} power lost
+{0} çoktan susmuş, ordun döndü	{0} had already gone quiet, your army came back
+Uğuldayan Resif üzerindeki feneri yaktı, taşkınlar durdu	lit the lighthouse on the Howling Reef, the floods stopped
+Kızıl Krater vanasını kapattı, yanardağ sustu	closed the valve of the Red Crater, the volcano fell silent
+{0} için gücün yetmedi, {1} güç, gereken {2}. {3}	you were too weak for {0}, {1} power, {2} needed. {3}
+{0} muhafızı güçlü çıktı. {1} güçle vurdun, onda {2} vardı. {3}	the guardian of {0} proved strong. You struck with {1} power, it had {2}. {3}
+{0} karakolun {1} oyuncusunun baskınını geri püskürttü	your outpost on {0} beat back a raid by {1}
+{0} adasını ele geçirdi	captured the island of {0}
+adada 1 birim nöbete kaldı	1 unit stayed on the island as a guard
+tapınakta 1 Kurucu Yazıtı buldun	you found 1 Founder's Inscription in the temple
+sahte liman feneri bir çıkarmayı kayalıklara çekti, 1 gece gecikti	your false harbor light lured a landing onto the rocks, it is 1 night late
+sahte bir fener gemini kayalıklara çekti, 1 gece geciktin	a false light lured your ship onto the rocks, you are 1 night late
+{0} çıkarmayı karşıladı	{0} met the landing
+{0} kıyına çıktı ama geri püskürttün. {1} güçle geldi, sen {2} güçle durdun. {3}	{0} landed on your shore but you drove them back. They came with {1} power, you held with {2}. {3}
+{0} baskını tutmadı. {1} güçle vardın, {2} güçle durduruldun. {3}	the raid on {0} failed. You arrived with {1} power and were stopped by {2}. {3}
+{0} köyüne saldırdı, surun {1} kaldı. {2}	{0} attacked your village, your wall is down to {1}. {2}
+{0} surunu dövdün, {1} idi, {2} kaldı. {3}	you battered the wall of {0}, it was {1}, now {2}. {3}
+{0} oyuncusunun dikilitaşını yıktı, 2. aşamaya düştü	toppled the obelisk of {0}, it fell to stage 2
+{0} surunu yıktı, ocağın {1} kaldı. {2}	{0} broke your wall, your hearth is down to {1}. {2}
+{0} suru yıkıldı, ocağa {1} vurdun, 5 puan. {2}	the wall of {0} fell, you hit the hearth for {1}, 5 points. {2}
+yağmada {0} aldın	you plundered {0}
+yağmada {0} gitti	you lost {0} to plunder
+{0} oyuncusunun ocağını düşürdü	brought down the hearth of {0}
+köyün düştü. Artık arkadaşına liderinle destek verirsin, topladıkların gece ona gider	your village has fallen. From now on you support your teammate with your leader, what you gather goes to them at night
+adanı kaybettin, {0} adasına çekildin	you lost your island and withdrew to {0}
+sis yüzünden casus teknen {0} kıyısını bulamadı, geri döndü	in the fog your spy boat could not find the shore of {0} and came back
+casus teknen {0} kıyısında yakalandı	your spy boat was caught off {0}
+kıyında {0} oyuncusunun casus teknesi yakalandı	a spy boat of {0} was caught on your shore
+kıyında bir casus teknesi yakalandı, kimin olduğu belli değil	a spy boat was caught on your shore, no one knows whose
+sur {0}, savunma gücü {1}, {2} savaş gemisi	wall {0}, defense power {1}, {2} warships
+sur {0}, savunma gücü {1}, savaş gemisi yok	wall {0}, defense power {1}, no warship
+çok	plentiful
+kaynağı {0}, özel binaları: {1}	resources {0}, special buildings: {1}
+kaynağı {0}, özel binası yok	resources {0}, no special building
+dikilitaşı {0}. aşamada, {1} Kurucu Yazıtı var, yakında söylenti yaydı	obelisk at stage {0}, {1} Founder's Inscriptions, spread rumors lately
+dikilitaşı {0}. aşamada, {1} Kurucu Yazıtı var, söylenti yaymadı	obelisk at stage {0}, {1} Founder's Inscriptions, spread no rumors
+dikilitaşı yok, {0} Kurucu Yazıtı var, yakında söylenti yaydı	no obelisk, {0} Founder's Inscriptions, spread rumors lately
+dikilitaşı yok, {0} Kurucu Yazıtı var, söylenti yaymadı	no obelisk, {0} Founder's Inscriptions, spread no rumors
+casusun {0} adasından döndü. {1}	your spy is back from {0}. {1}
+Efsane uyandı. {0}. {1}.	A legend has awoken. {0}. {1}.
+{0} tehdidini yendi, {1} puan aldı	defeated the threat of {0} and gained {1} points
+ganimetin {0}	your loot: {0}
+{0} üstüne yürüdün, {1} vurdun, zayıf yanını buldun. Gücü {2} kaldı. {3}	you marched on {0}, hit for {1} and found the weak spot. {2} power left. {3}
+{0} üstüne yürüdün, {1} vurdun. Gücü {2} kaldı. {3}	you marched on {0} and hit for {1}. {2} power left. {3}
+{0} geldiği gibi çekildi.	{0} left as suddenly as they came.
+, ocağın {0}	, your hearth {0}
+, tarlan yarın durur	, your farm stops tomorrow
+{0} köyüne geldi. Surun {1} kaldı{2}. Ona {3} vurdun, gücü {4}	{0} came to your village. Your wall is down to {1}{2}. You hit back for {3}, {4} power left
+{0} köyüne geldi. Surun dayandı{1}. Ona {2} vurdun, gücü {3}	{0} came to your village. Your wall held{1}. You hit back for {2}, {3} power left
+liderin zehirden {0} can kaybetti	your leader lost {0} health to poison
+{0} Gaz Feneri'ni görünce uzaklaştı	{0} saw the Gas Lantern and left
+{0} köyüne indi, {1} güçle durdurdun	{0} came down on your village, you stopped it with {1} power
+, {0} yarın durur	, {0} stops tomorrow
+{0} köyüne indi. Gücün {1}, gereken {2}. {3}	{0} came down on your village. Your power {1}, {2} needed. {3}
+Simya Bahçesi {0} verdi	the Alchemy Garden gave {0}
+kıyına bir sandık vurdu. {0}	a chest washed up on your shore. {0}
+Köye {0} geldi	{0} came to the village
+Köye bir şey gelmedi	Nothing came to the village
+Erzak yetmedi, {0} köylü aç kaldı, biri köyden ayrıldı	Not enough food, {0} villagers went hungry, one left the village
+Erzak yetmedi, {0} köylü aç kaldı. Yarın 1 eylem hakkın az	Not enough food, {0} villagers went hungry. You have 1 action less tomorrow
+Köylüler {0} erzak yedi, {1} kaldı	The villagers ate {0} food, {1} left
+{0}. gece	Night {0}
+ablukan bir ticaret gemisi yakaladı, {0} aldın	your blockade caught a trade ship, you took {0}
+ticaret gemin ablukaya takıldı, {0} gitti	your trade ship ran into a blockade, {0} lost
+ablukayı yararak çıktın, {0}	you broke through the blockade, {0}
+ablukan {0} çıkarmasını hırpaladı	your blockade battered the landing force of {0}
+liderin {0} can yeniledi, {1} canı var	your leader recovered {0} health and has {1}
+liderin 15 canla uyandı	your leader woke up with 15 health
+Söylenti: {0}.	Rumor: {0}.
+Dürbün Evi söylentinin sahte olduğunu gördü, yayan {0}	the Spyglass House saw the rumor is false, spread by {0}
+{0} ile antlaşman bitti	your treaty with {0} has ended
+{0} {1} veriyor, {2} istiyor	{0} gives {1} and wants {2}
+{0} 5 turluk ittifak öneriyor	{0} proposes a 5 turn alliance
+{0} 3 turluk barış için {1} öneriyor	{0} offers {1} for 3 turns of peace
+soğuk liderine işlemedi	the cold did not touch your leader
+liderin soğuktan 5 can kaybetti	your leader lost 5 health to the cold
+liderin zehir yağmurunda {0} can kaybetti	your leader lost {0} health in the poison rain
+Kurt sürüsü	Wolf pack
+yağmacı teknesi kıyına yanaştı, {0}	a raider boat came to your shore, {0}
+köyün kaya tünellerine sığındı, zarar görmedi	your village sheltered in the rock tunnels, no damage
+surun {0}, {1}	your wall is {0}, {1}
+savaş gemilerin girdapta 10 can kaybetti	your warships lost 10 health in the whirlpool
+Adanın yaratıkları	The island's beasts
+denizde bir sandık buldun, {0}	you found a chest at sea, {0}
+kıyına enkaz vurdu, {0}	wreckage washed up on your shore, {0}
+{0} dikilitaşını bir gece daha korursa kazanır.	{0} will win if the obelisk stands one more night.
+Fetih	Conquest
+Dikilitaş	Obelisk
+Puan	Points
+{0} takımadanın hâkimi oldu.	{0} rules the archipelago.
+{0} dikilitaşını korudu.	{0} kept the obelisk standing.
+{0} {1} puana ulaştı.	{0} reached {1} points.
+Son tur bitti, en çok puan {0} oyuncusunda.	The last turn is over, {0} has the most points.
+kaynağın yok	you have no resources
+Lider {0} can, seferde	Leader {0} health, away at sea
+Lider {0} can	Leader {0} health
+Lider baygın	Leader unconscious
+{0} ağır bastı, {1} güç eksik	{0} is too strong, {1} power short
+{0} oyuncusuna {1} veriyorsun. Ne istiyorsun?	You are giving {0} {1}. What do you want?
+Turunu bitirdin. {0}	You finished your turn. {0}
+{0} eylem hakkı. {1}. {2}. {3} teklif var	{0} actions. {1}. {2}. {3} offers
+{0} eylem hakkı. {1}. {2}	{0} actions. {1}. {2}
+Devam et	Press on
+{0} can gider, ganimet senin olur. Liderin düşer	{0} health lost, the loot is yours. Your leader falls
+{0} can gider, ganimet senin olur	{0} health lost, the loot is yours
+Geri çekil	Retreat
+Bir şey kaybetmezsin	You lose nothing
+Yolda 1 kaynak düşebilir	You may drop 1 resource on the way
+{0}. Yarı ihtimalle tutmaz, {1} gider	{0}. Half the time it fails, {1} lost
+{0} verirsin	you give {0}
+{0} alırsın	you get {0}
+{0} can gider	{0} health lost
+Yoluna devam edersin	You go on your way
+{0} gerek, sende var. Olursa {1}, olmazsa {2} gider	{0} needed, you have it. Success: {1}, failure: {2} lost
+{0} gerek, sende yok. Olursa {1}, olmazsa {2} gider	{0} needed, you don't have it. Success: {1}, failure: {2} lost
+{0} güç gerek, liderin {1}. Olursa {2}, olmazsa {3} gider	{0} power needed, your leader has {1}. Success: {2}, failure: {3} lost
+Yarı yarıya. Olursa {0}, olmazsa {1} gider	Even odds. Success: {0}, failure: {1} lost
+Takımada	Archipelago
+Oduncular	Woodcutters
+Taşçılar	Stonecutters
+Çiftçiler	Farmers
+{0}, {1} köylü	{0}, {1} villagers
+Bu gece çalışmaz	Not working tonight
+Gecede {0} {1}	{0} {1} per night
+Elle topla	Gather by hand
+Liderin 2 kaynak toplar	Your leader gathers 2 resources
+Köylü çağır	Call a villager
+Yer dolu, {0} köylü	No room, {0} villagers
+3 erzak. {0} köylü, {1} yer	3 food. {0} villagers, room for {1}
+{0}. 10 puan	{0}. 10 points
+{0} için yolunu seç	Choose your path for {0}
+Çağ	Age
+Son çağdasın	You are in the last age
+{0}. Sonra: {1}. {2}	{0}. Next: {1}. {2}
+Onarım	Repair
+2 taş. Sura 20, ocağa 10. Şimdi sur {0}, en çok {1}. Ocak {2}, en çok {3}	2 stone. 20 to the wall, 10 to the hearth. Wall now {0}, at most {1}. Hearth {2}, at most {3}
+Takımada Dikilitaşı, {0}. aşama	Archipelago Obelisk, stage {0}
+Takımada Dikilitaşı	Archipelago Obelisk
+{0}. aşama: {1}. {2}	Stage {0}: {1}. {2}
+{0}. aşama: {1}	Stage {0}: {1}
+{0} ayrı adanın özel kaynağı	{0} special resources from different islands
+{0} Kurucu Yazıtı	{0} Founder's Inscriptions
+Özel binalar	Special buildings
+{0}. Sonra {1}	{0}. Next {1}
+{0}. Sonra {1}. {2}	{0}. Next {1}. {2}
+{0} saldırı	{0} attack
+{0} savunma	{0} defense
+sura iki kat vurur	hits walls twice as hard
+{0}, {1} birim	{0}, {1} units
+{0}. Kışla gerek	{0}. Barracks needed
+{0} birim	{0} units
+{0}, kaç birim	{0}, how many units
+Ordu, {0} birim	Army, {0} units
+Savunma gücün {0}, surun {1}	Your defense power {0}, your wall {1}
+Orduda {0} yer	Room for {0} units
+Kışlan yok	You have no barracks
+{0}, kurulu	{0}, built
+{0}. Canı {1}. İskele gerek	{0}. Health {1}. Pier needed
+{0}. Canı {1}. {2}	{0}. Health {1}. {2}
+{0}. İskele gerek	{0}. Pier needed
+{0}. katman, {1}	Layer {0}, {1}
+Önce önceki katman	The layer before comes first
+Temizlendi. Yeniden gezersen ödülün yarısı. Eşik {0}, gücün {1}	Cleared. Explore again for half the reward. {0} needed, your power {1}
+{0}. Eşik {1}, gücün {2}. Ödül {3}. Gereken {4}	{0}. {1} needed, your power {2}. Reward {3}. Required {4}
+{0}. Eşik {1}, gücün {2}. Ödül {3}	{0}. {1} needed, your power {2}. Reward {3}
+Çanta, {0} eşya	Bag, {0} items
+{0} güç, {1} can, en çok {2}. {3}	{0} power, {1} health, at most {2}. {3}
+{0} güç. {1}	{0} power. {1}
+Can iksiri iç	Drink the elixir of life
+{0} tane. Lider 12 can kazanır, eylem istemez	You have {0}. Your leader gains 12 health, no action needed
+{0}. Sende var	{0}. You have it
+{0}. Çanta dolu	{0}. Bag full
+Zanaat tezgâhın yok	You have no workbench
+Teklifler	Offers
+Yarısı, liderle	Half, with the leader
+Bütün ordu, liderle	Whole army, with the leader
+Yalnız lider	Only the leader
+Yarısı, lidersiz	Half, without the leader
+Bütün ordu, lidersiz	Whole army, without the leader
+Sur ve ordu	Wall and army
+Kaynak ve özel binalar	Resources and special buildings
+Dikilitaş ve söylenti	Obelisk and rumors
+Karakolu güçlendir, 2 taş	Strengthen the outpost, 2 stone
+Pazara git, {0} kaynağa 1 {1}	Go to market, {0} resources for 1 {1}
+Ne veriyorsun?	What do you give?
+Kaç tane?	How many?
+{0}Takas öner	{0}Offer a trade
+{0}Casus gönder	{0}Send a spy
+Neyi öğrensin?	What should it find out?
+{0}5 turluk ittifak öner	{0}Propose a 5 turn alliance
+{0}Barış satın al, 3 tur	{0}Buy peace, 3 turns
+2 özel kaynak	2 special resources
+Ne öneriyorsun?	What do you offer?
+{0}Abluka kur	{0}Set up a blockade
+{0} oyuncusuna kaynak ver	Give resources to {0}
+Çıkarma yap, antlaşma bozulur	Make a landing, breaks the treaty
+Çıkarma yap	Make a landing
+Kim gitsin?	Who should go?
+{0}, dost	{0}, friendly
+{0} gece uzakta	{0} nights away
+karakol {0} güç	outpost {0} power
+muhafızı {0} güç	guardian {0} power
+antlaşma {0} tur daha	treaty {0} more turns
+savunması {0} güç	defense {0} power
+suru {0}	wall {0}
+kaynağı {0}	resources {0}
+dikilitaşı {0}. aşamada	obelisk at stage {0}
+bugün görüldü	seen today
+{0} tur önce görüldü	seen {0} turns ago
+{0}, sustu	{0}, quiet now
+{0}, {1} güç gerek. {2} puan. {3}	{0}, {1} power needed. {2} points. {3}
+{0}, {1} güç	{0}, {1} power
+{0}. Yenen {1} puan alır	{0}. Whoever defeats it gains {1} points
+Söylenti yay	Spread a rumor
+1 özel kaynak. Yayan belli olmaz	1 special resource. No one knows who spread it
+{0}, yüzde {1}	{0}, {1} percent
+Hangi söylenti?	Which rumor?
+{0} uyansın	Wake {0}
+2 eylem, 3 özel kaynak	2 actions, 3 special resources
+Açık deniz	Open sea
+Ordun {0} yolunda	Your army is on its way to {0}
+Bu gece varır	Arrives tonight
+{0} gece sonra varır	Arrives in {0} nights
+{0}. {1}. çağ. {2} köylü. Sur {3}. Ocak {4}. Ordu {5} birim. {6}.	{0}. Age {1}. {2} villagers. Wall {3}. Hearth {4}. Army {5} units. {6}.
+Rakiplerim	My rivals
+{0}, {1}, {2} puan	{0}, {1}, {2} points
+Henüz bir şey olmadı.	Nothing has happened yet.
+{0} puan, takım {1}, {2}, hazır	{0} points, team {1}, {2}, ready
+{0} puan, takım {1}, {2}	{0} points, team {1}, {2}
+{0} puan, {1}, hazır	{0} points, {1}, ready
+{0} puan, {1}	{0} points, {1}
+{0}. tur, son tur {1}. Hedef {2} puan. {3}	Turn {0}, last turn {1}. Goal {2} points. {3}
+Kıyı Hakimiyeti	Rule of the Shores
+Adanda köy kur, vahşi bölgeyi keşfet, ticaret yap ya da takımadayı ele geçir.	Build a village on your island, explore the wild land, trade, or conquer the archipelago.
+Herkes bir adada 3 köylüyle ve kaynaksız başlar. Turlar aynı anda oynanır: her turda 3, Donanma Çağı ile 4 eylem hakkın olur. Herkes turunu bitirince gece çözülür.	Everyone starts on an island with 3 villagers and no resources. Turns are played at the same time: you have 3 actions each turn, 4 from the Naval Age on. When everyone has finished, the night is resolved.
+Köylülerin her gece odun, taş ya da erzak getirir. İlk üç turda köylü başına 2, sonra kampın yoksa 1. Kamp kurdukça 2, 3 ve 4 olur. Köylünün işini değiştirmek eylem istemez.	Every night your villagers bring wood, stone or food. In the first three turns 2 per villager, later 1 without a camp. With camps it becomes 2, 3 and 4. Changing a villager's job costs no action.
+İkinci geceden başlayarak her köylü 1 erzak yer. Erzak yetmezse ertesi gün 1 eylem hakkın azalır, çok köylü aç kalırsa biri köyden ayrılır.	From the second night on every villager eats 1 food. If there is not enough, you have 1 action less the next day, and if many go hungry one leaves the village.
+Dört çağ vardır: Kamp, Yerleşke, Donanma ve Hâkimiyet. Her çağ yeni bina, birim ve gemi açar, 10 puan verir. Çağ atlarken iki yoldan birini seçersin.	There are four ages: Camp, Settlement, Naval and Dominion. Each age opens new buildings, units and ships and gives 10 points. When you advance you choose one of two paths.
+Sekiz ortak binanın her birinin üç seviyesi, her adanın kendine özgü üç özel binası, üç birimi, iki kıyı savunması ve bir lideri vardır.	Each of the eight common buildings has three levels, and every island has its own three special buildings, three units, two coastal defenses and a leader.
+Liderin adanın beş katmanlı vahşi bölgesini gezer. Liderin gücü, eşyaları ve şansı eşiği geçerse ganimeti alırsın; geçmezse canından verip devam eder ya da geri çekilirsin. Lider düşerse o günün ganimeti yolda kalır, köydeki kaynaklara bir şey olmaz.	Your leader explores the island's wild land, five layers deep. If your leader's power, items and luck beat the threshold you take the loot; if not you pay with health to go on, or retreat. If the leader falls, that day's loot is left on the road, the resources in the village are safe.
+Derin katmanlar kaynak ya da eşya ister. Tek kullanımlık eşyalar harcanır, kalıcılar sende kalır. Üçüncü ve beşinci katman lideri seviye atlatır, dördüncü katman adaya özel ekipmanı verir.	Deep layers ask for resources or items. Single-use items are spent, lasting ones stay with you. The third and fifth layers raise your leader's level, the fourth gives the island's own gear.
+İskele kurunca pazara gidersin: boş bir adada 3 odun, taş ya da erzak verip oranın özel kaynağından 1 alırsın. Oyunculara da takas, ittifak ve barış önerebilirsin. Antlaşma varken saldıran 10 puan kaybeder, 3 tur pazara giremez.	With a pier you can go to market: on an empty island give 3 wood, stone or food and get 1 of its special resource. You can also offer players trades, alliances and peace. Whoever attacks despite a treaty loses 10 points and is barred from the market for 3 turns.
+Donanma Çağı'nda çıkarma gemisiyle ordunu yollarsın. Komşu ada 1, uzak ada 2 gece sürer. Boş adada muhafızı, rakip adada orduyu, suru ve ocağı yenmen gerekir. Sur yıkılırsa yağma olur, ocak sıfırlanırsa ada el değiştirir.	In the Naval Age you send your army by landing ship. A neighboring island takes 1 night, a distant one 2. On an empty island you must beat the guardian, on a rival's island the army, the wall and the hearth. If the wall falls there is plunder, if the hearth reaches zero the island changes hands.
+Savaşta her 8 güç karşı taraftan 1 birim düşürür. Artan güç sura, sur bitince ocağa vurur. Ağır birimler sura iki kat vurur.	In battle every 8 power takes down 1 unit on the other side. Power left over hits the wall, and once the wall is gone the hearth. Heavy units hit walls twice as hard.
+Rakiplerin köyünde ne olduğunu ancak casusla öğrenirsin. Söylenti yayılıp yüzde yüze varınca bir efsane uyanır: Donmuş Yürüyenler, Kara Yelken Armadası, Obsidyen Kolordusu ya da Zehirli Sürü. Son darbeyi vuran büyük puan alır.	You only learn what goes on in a rival village through spies. When a rumor spreads to one hundred percent a legend awakens: the Frozen Walkers, the Black Sail Armada, the Obsidian Legion or the Poison Swarm. Whoever lands the last blow gains many points.
+Puan: çağ 10, bina seviyesi 3, yeni katman 3, ada 15, Kurucu Yazıtı 8, oyuncularla takas 3, pazar 2, sur yıkmak 5, baskını püskürtmek 3, efsane 15 ile 20, felaket adasını susturmak 15.	Points: age 10, building level 3, new layer 3, island 15, Founder's Inscription 8, trade with players 3, market 2, breaking a wall 5, repelling a raid 3, legend 15 to 20, silencing a disaster island 15.
+Üç yolla kazanılır: hedef puana ulaşmak, Takımada Dikilitaşı'nın üç aşamasını bitirip bir gece daha korumak ya da adaların yarıdan fazlasını almak. Son tur bitince puanı çok olan kazanır.	There are three ways to win: reach the goal in points, finish the three stages of the Archipelago Obelisk and hold it one more night, or take more than half of the islands. When the last turn ends, the most points win.
+Takımlı oyunda arkadaşlar aynı adada ayrı köy kurar, birlikte savunur, birbirine karşılıksız kaynak verir. Puanlar toplanır.	In team games teammates build separate villages on the same island, defend together and give each other resources freely. Points are added up.
+{0}, {1} can. {2}. {3}. Özel kaynağı {4}. {5}.	{0}, {1} health. {2}. {3}. Special resource: {4}. {5}.
+Dünya: {0}	World: {0}
+Efsane: {0}	Legend: {0}
+{0}. Gücü {1}, yenen {2} puan alır.	{0}. Power {1}, whoever defeats it gains {2} points.
+İki takım	Two teams
+Ada sayısı	Number of islands
+Tur sayısı	Number of turns
+Adan {0}. Liderin {1}. {2}. {3}.	Your island is {0}. Your leader is {1}. {2}. {3}.
+Takım arkadaşların: {0}.	Your teammates: {0}.
+çelik	steel
+kara barut	black powder
+şifalı reçine	healing resin
+saf cevher	pure ore
+kürk	fur
+zehir özü	poison essence
+bakır dişli	copper gears
+Kurucu Yazıtı	Founder's Inscription
+Demir Kıyı	Iron Shore
+Kızıl Kanyon	Red Canyon
+Kılıç Ustası	Sword Master
+Çelik kılıçla başlar, keşifte ve baskında 3 güç fazladır	Starts with a steel sword, 3 more power when exploring and raiding
+Baskına gelen her gece karşı darbe yer, 4 güç kaybeder	Every raider takes a counterblow, losing 4 power
+Kristal Kayalıkları	Crystal Cliffs
+Yankılı Kule	Echoing Tower
+Kristal Okuyucu	Crystal Reader
+Soğuktan etkilenmez, keşifte 1 kristal fazla bulur	Unharmed by cold, finds 1 more crystal when exploring
+Zehrin ve soğuğun zararı yarıya iner	Poison and cold do half the harm
+Barut Koyu	Powder Cove
+Korsan	Pirate
+Batık İskele	Sunken Pier
+Uzak adaya 1 gecede varır, iskeleyi yarı fiyata kurar	Reaches distant islands in 1 night, builds the pier at half price
+Üç gecede bir kıyıya sandık vurur	Every three nights a chest washes ashore
+Yeşil Kök	Green Root
+Kızılçam Korusu	Red Pine Grove
+Bitki Hekimi	Herb Healer
+Her gece 4 can yeniler	Recovers 4 health every night
+Köy her gece 1 erzak az yer	The village eats 1 food less every night
+Derin Damar	Deep Vein
+Madenci	Miner
+Çökmüş Galeri	Collapsed Gallery
+Damar Kazıcısı	Vein Digger
+İkinci ve üçüncü katmanın ödülü iki kattır	The second and third layers give double loot
+Fırtına ve don köye zarar vermez	Storm and frost do not harm the village
+Ak Sırt	White Ridge
+Avcı	Hunter
+Donmuş Geçit	Frozen Pass
+Kuzey Avcısı	Northern Hunter
+Soğuktan etkilenmez, her keşifte 2 erzak getirir	Unharmed by cold, brings 2 food from every exploration
+Adaya çıkan düşmanın gücü dörtte bir düşer	Enemies landing here lose a quarter of their power
+Altın İskele	Golden Pier
+Tüccar	Merchant
+Eski Gümrük	Old Customs House
+Kervanbaşı	Caravan Master
+İskelesi olmadan pazara gider, her ticarette 2 puan fazla alır	Goes to market without a pier, gains 2 more points in every trade
+Her gece 1 odun, taş ya da erzak gelir	1 wood, stone or food arrives every night
+Boz Sazlık	Gray Reeds
+Çürük Bataklık	Rotten Swamp
+Simya İzcisi	Alchemist Scout
+Zehirden etkilenmez, kıyı savunmasını yarı fiyata kurar	Unharmed by poison, builds coastal defenses at half price
+Casuslar binaların yarısını göremez	Spies can't see half of the buildings
+Çark Tepesi	Gear Hill
+Mühendis	Engineer
+Saat Kulesi	Clock Tower
+Her yeni binada 1 odun az öder	Pays 1 wood less for every new building
+Üç turda bir 1 eylem hakkı fazladır	1 extra action every three turns
+Bazalt Hisarı	Basalt Keep
+Tapınak	Temple
+Mühürlü Zindan	Sealed Dungeon
+Kalıntı Muhafızı	Relic Guardian
+Dikilitaşta 1 özel kaynak az ödenir	The obelisk costs 1 special resource less
+Surlara 10 ekler	Adds 10 to walls
+Ocak ve kulübeler	Hearth and huts
+5 köylülük yer, ocak 50	Room for 5 villagers, hearth 50
+7 köylülük yer, ocak 75	Room for 7 villagers, hearth 75
+9 köylülük yer, ocak 100	Room for 9 villagers, hearth 100
+Oduncu kampı	Woodcutters' camp
+Oduncu başına 2 odun	2 wood per woodcutter
+Oduncu başına 3 odun	3 wood per woodcutter
+Oduncu başına 4 odun	4 wood per woodcutter
+Taş ocağı	Quarry
+Taşçı başına 2 taş	2 stone per stonecutter
+Taşçı başına 3 taş	3 stone per stonecutter
+Taşçı başına 4 taş	4 stone per stonecutter
+Tarla	Farm
+Çiftçi başına 2 erzak	2 food per farmer
+Çiftçi başına 3 erzak	3 food per farmer
+Çiftçi başına 4 erzak	4 food per farmer
+Zanaat tezgâhı	Workbench
+Eşya yapılır	Makes items
+Eşyalar 1 kaynak ucuz	Items cost 1 resource less
+Eşyalar 2 kaynak ucuz	Items cost 2 resource less
+Kıyı iskelesi	Pier
+Gemi yapılır	Builds ships
+Gemiler 1 odun ucuz	Ships cost 1 wood less
+Gemiler 2 odun ucuz	Ships cost 2 wood less
+Sur ve nöbet kulesi	Wall and watchtower
+Sur 20	Wall 20
+Sur 35	Wall 35
+Sur 50	Wall 50
+Kıyı enkazı	Shore wreckage
+İki gecede bir 1 odun, taş ya da erzak ile 1 malzeme getirir	Every two nights brings 1 wood, stone or food and 1 supplies
+Özel damar çukuru	Special vein pit
+Her gece adanın özel kaynağından 1 çıkarır	Digs 1 of the island's special resource every night
+Çelik Dökümhanesi	Steel Foundry
+Liderin gücüne {v} ekler	Adds {v} to your leader's power
+Liderin gücüne {0} ekler	Adds {0} to your leader's power
+Talim Alanı	Training Ground
+Her birime {v} güç verir	Gives every unit {v} power
+Her birime {0} güç verir	Gives every unit {0} power
+Savaş Borusu Kulesi	War Horn Tower
+Baskına giden orduya {v} güç verir	Gives a raiding army {v} power
+Baskına giden orduya {0} güç verir	Gives a raiding army {0} power
+Kristal Ocağı	Crystal Hearth
+Sura {v} ekler	Adds {v} to the wall
+Sura {0} ekler	Adds {0} to the wall
+Serap Sunağı	Mirage Altar
+Casusu yüzde {v} yakalar	Catches spies {v} percent of the time
+Casusu yüzde {0} yakalar	Catches spies {0} percent of the time
+İlim Kubbesi	Dome of Learning
+Lidere 2 güç, sura {v} verir	Gives the leader 2 power and the wall {v}
+Lidere 2 güç, sura {0} verir	Gives the leader 2 power and the wall {0}
+Barut Mahzeni	Powder Cellar
+Sura vuran orduya {v} güç verir, barut fıçısı 1 kaynak ucuz	Gives an army hitting a wall {v} power, powder kegs cost 1 resource less
+Sura vuran orduya {0} güç verir, barut fıçısı 1 kaynak ucuz	Gives an army hitting a wall {0} power, powder kegs cost 1 resource less
+Hızlı Tersane	Swift Shipyard
+Uzak adaya 1 gecede varılır, baskında {v} kaynak fazla yağmalanır	Distant islands are 1 night away, raids plunder {v} more resources
+Uzak adaya 1 gecede varılır, baskında {0} kaynak fazla yağmalanır	Distant islands are 1 night away, raids plunder {0} more resources
+Kaçakçı Pazarı	Smugglers' Market
+Pazarda 2 kaynağa özel kaynak alınır, {v} malzeme de gelir	At market 2 resources buy a special one, plus {v} supplies
+Pazarda 2 kaynağa özel kaynak alınır, {0} malzeme de gelir	At market 2 resources buy a special one, plus {0} supplies
+Şifa Çadırı	Healing Tent
+Lider her gece {v} can yeniler	The leader recovers {v} health every night
+Lider her gece {0} can yeniler	The leader recovers {0} health every night
+Simya Bahçesi	Alchemy Garden
+{v} gecede bir panzehir ya da can iksiri verir	Every {v} nights gives an antidote or an elixir of life
+{0} gecede bir panzehir ya da can iksiri verir	Every {0} nights gives an antidote or an elixir of life
+Gizli Ağaç Gözcüsü	Hidden Tree Lookout
+Keşifte tehdidin eşiği {v} düşer	Lowers the threshold of threats by {v} when exploring
+Keşifte tehdidin eşiği {0} düşer	Lowers the threshold of threats by {0} when exploring
+Derin Kuyu Ocağı	Deep Shaft Mine
+Her gece {v} taş, 1 saf cevher çıkarır	Digs {v} stone and 1 pure ore every night
+Her gece {0} taş, 1 saf cevher çıkarır	Digs {0} stone and 1 pure ore every night
+Usta Atölye	Master Workshop
+Bina yükseltmek {v} taş ucuz	Upgrading buildings costs {v} stone less
+Bina yükseltmek {0} taş ucuz	Upgrading buildings costs {0} stone less
+Zırhlı Kasa	Armored Vault
+Baskında kaynakların yüzde {v} kadarı korunur	{v} percent of your resources are safe in raids
+Baskında kaynakların yüzde {0} kadarı korunur	{0} percent of your resources are safe in raids
+Kürk İşliği	Furrier's Workshop
+{v} gecede bir 2 kürk verir, soğuk lidere işlemez	Every {v} nights gives 2 fur, cold does not touch the leader
+{0} gecede bir 2 kürk verir, soğuk lidere işlemez	Every {0} nights gives 2 fur, cold does not touch the leader
+Avcı Kulübesi	Hunter's Lodge
+Her gece {v} erzak, 1 kürk getirir	Brings {v} food and 1 fur every night
+Her gece {0} erzak, 1 kürk getirir	Brings {0} food and 1 fur every night
+Buz Duvarı	Ice Wall
+Büyük Ticaret Limanı	Great Trade Harbor
+Pazara gitmek eylem hakkı istemez, turda {v} kez	Going to market costs no action, {v} times a turn
+Pazara gitmek eylem hakkı istemez, turda {0} kez	Going to market costs no action, {0} times a turn
+Takas Evi	Exchange House
+Oyuncularla her takasta {v} puan fazla	{v} more points for every trade with players
+Oyuncularla her takasta {0} puan fazla	{0} more points for every trade with players
+Kiralık Muhafız Hanı	Hired Guards' Inn
+Köyün savunmasına {v} güç verir	Gives the village {v} power in defense
+Köyün savunmasına {0} güç verir	Gives the village {0} power in defense
+Zehir Kazanı	Poison Cauldron
+Bataklık Kapanı	Swamp Snare
+Adaya çıkan düşman {v} güç kaybeder	Enemies landing here lose {v} power
+Adaya çıkan düşman {0} güç kaybeder	Enemies landing here lose {0} power
+Gaz Feneri	Gas Lantern
+Gece yaratıkları ve korsanlar gelmez, sura {v} ekler	Night beasts and raiders stay away, adds {v} to the wall
+Gece yaratıkları ve korsanlar gelmez, sura {0} ekler	Night beasts and raiders stay away, adds {0} to the wall
+Mekanik Kule	Mechanical Tower
+Dürbün Evi	Spyglass House
+Komşu adaların seferlerini ve sahte söylentiyi haber verir, casusu yüzde {v} yakalar	Reports expeditions of neighboring islands and false rumors, catches spies {v} percent of the time
+Komşu adaların seferlerini ve sahte söylentiyi haber verir, casusu yüzde {0} yakalar	Reports expeditions of neighboring islands and false rumors, catches spies {0} percent of the time
+Otomatik Değirmen	Automatic Mill
+Her gece {v} odun, {v} erzak üretir	Makes {v} wood and {v} food every night
+Her gece {0} odun, {1} erzak üretir	Makes {0} wood and {1} food every night
+Obsidyen Fırını	Obsidian Furnace
+Ağır birimlere {v} güç verir	Gives heavy units {v} power
+Ağır birimlere {0} güç verir	Gives heavy units {0} power
+Taş Nöbetçi Kulesi	Stone Sentinel Tower
+Yazıt Arşivi	Inscription Archive
+Dikilitaşta {v} özel kaynak az ödenir	The obelisk costs {v} special resources less
+Dikilitaşta {0} özel kaynak az ödenir	The obelisk costs {0} special resources less
+Kızıl Kalkanlı	Red Shieldbearer
+Ciritçi	Javelin Thrower
+Kristal Muhafız	Crystal Guard
+Kıvılcım Atıcı	Spark Shooter
+Kristal Topu	Crystal Cannon
+Pala Tayfası	Cutlass Crew
+Çifte Tabancalı	Double Pistoleer
+Seyyar Top	Field Cannon
+Kızılçam İzcisi	Red Pine Scout
+Reçine Okçusu	Resin Archer
+Kök Mancınığı	Root Catapult
+Demir Kazmacı	Iron Pickman
+Kundakçı	Firestarter
+Tünel Kazıcı	Tunnel Digger
+Buzul Mızrakçısı	Glacier Spearman
+Kırağı Okçusu	Frost Archer
+Ayı Süvarisi	Bear Rider
+Kiralık Kılıç	Hired Blade
+Kervan Arbaletçisi	Caravan Crossbowman
+Zırhlı Araba	Armored Wagon
+Sazlık Kargıcısı	Reed Lancer
+Üfleme Borucu	Blowgunner
+Asit Atıcı	Acid Thrower
+Çarklı Piyade	Clockwork Soldier
+Kurmalı Arbaletçi	Clockwork Crossbowman
+Buharlı Şahmerdan	Steam Ram
+Taş Bekçisi	Stone Sentry
+Lav Sapanı	Lava Slinger
+Obsidyen Golem	Obsidian Golem
+Ticaret gemisi	Trade ship
+Pazara gider, oyunculara takas götürür	Goes to market, carries trades to players
+Casus teknesi	Spy boat
+Bir adanın surunu, ordusunu ya da kaynağını öğrenir	Finds out an island's wall, army or resources
+Savaş gemisi	Warship
+30 can, 8 güç. Kıyını korur, abluka kurar, çıkarmaya eşlik eder	30 health, 8 power. Guards your shore, blockades, escorts landings
+Çıkarma gemisi	Landing ship
+Orduyu başka adaya taşır	Carries the army to another island
+Mızraklı Barikat	Spear Barricade
+Çıkarmanın gücü 5 düşer	Landings lose 5 power
+Çıkarmanın gücü 6 düşer	Landings lose 6 power
+Çıkarmanın gücü 3 düşer	Landings lose 3 power
+Çıkarmanın gücü 4 düşer	Landings lose 4 power
+Savunmaya 4 güç	4 power in defense
+Savunmaya 6 güç	6 power in defense
+Kristal Ayna Çiti	Crystal Mirror Fence
+Casusu yüzde 80 yakalar	Catches spies 80 percent of the time
+Yankı Çanı	Echo Bell
+Yola çıkan çıkarmayı haber verir	Reports landings that have set out
+Sualtı Fıçısı	Underwater Keg
+Sahte Liman Feneri	False Harbor Light
+Çıkarma ilk gelişinde 1 gece gecikir	The first landing arrives 1 night late
+Dikenli Çalı Duvarı	Thornbush Wall
+Reçine Tütsüsü	Resin Incense
+Çıkarmanın gücü dörtte bir düşer	Landings lose a quarter of their power
+Demir Raylı Siper	Iron Rail Trench
+Ağır birimler sura iki kat vuramaz	Heavy units can't hit the wall twice as hard
+Çökertme Tüneli	Collapsing Tunnel
+Ağır birimle gelen çıkarmanın gücü 5 düşer	Landings with heavy units lose 5 power
+Buz Kazığı Hattı	Ice Stake Line
+Çığ Tuzağı	Avalanche Trap
+Zincirli Liman Ağzı	Chained Harbor Mouth
+Baskında yağma yarıya iner	Raids plunder only half
+Gümrük Kulesi	Customs Tower
+Asitli Hendek	Acid Moat
+Çamur Tuzağı	Mud Trap
+Kurmalı Kapan	Spring Snare
+Çarklı Kapı	Gear Gate
+Ocağın direncine 15 ekler	Adds 15 to the hearth
+Obsidyen Dikeni	Obsidian Spikes
+Lav Hendeği	Lava Moat
+Meşale	Torch
+Karanlıkta ve soğukta 3 güç. Barut yakınında 3 can yakar	3 power in darkness and cold. Burns 3 health near powder
+Kürk pelerin	Fur cloak
+Soğuk işlemez, soğuk katmanda 3 güç. Bataklıkta 1 güç eksiltir	Cold does no harm, 3 power in cold layers. 1 power less in the swamp
+Demir kalkan	Iron shield
+Yenilince 4 can az gider, hayvana ve askere karşı 2 güç. Bataklıkta 1 erzak yer	Lose 4 less health when beaten, 2 power against beasts and soldiers. Costs 1 food in the swamp
+Çelik kılıç	Steel sword
+Lidere 4 güç, taş düşmana karşı 2	4 power for the leader, 2 against stone enemies
+Ağır balyoz	Heavy sledgehammer
+Taş düşmana karşı 6 güç. Hızlı hayvana karşı 1 güç eksiltir	6 power against stone enemies. 1 power less against swift beasts
+Kehribar mührü	Amber seal
+Büyüye ve yankıya karşı 5 güç	5 power against magic and echoes
+Zehre karşı 5 güç, zehirli tuzağı siler	5 power against poison, cures a poison trap
+Can iksiri	Elixir of life
+İçince lider 12 can kazanır	The leader gains 12 health when drinking it
+Avcı ağı	Hunting net
+Hızlı hayvana karşı 4 güç, 1 erzak getirir. Dev düşmana işlemez	4 power against swift beasts, brings 1 food. No use against giants
+Barut fıçısı	Powder keg
+Baskında sura 25 vurur, kilitli kapıyı açar	Hits the wall for 25 in a raid, opens locked doors
+İzci dürbünü	Scout's spyglass
+Katmanın eşiğini 1 düşürür	Lowers the layer's threshold by 1
+İpek pelerin	Silk cloak
+Geri çekilince ganimet düşmez	You drop no loot when you retreat
+Tuzak kiti	Trap kit
+Tuzağa karşı 6 güç, kapanı söker	6 power against traps, disarms a snare
+Ateş oku	Fire arrow
+Buzdan düşmana 5 güç	5 power against enemies of ice
+Kızıl Çift Balta	Red Twin Axes
+Baskında 3 güç daha	3 more power in raids
+Kıvılcım Asası	Spark Staff
+Sura 6 ekler	Adds 6 to the wall
+Sura 15 ekler	Adds 15 to the wall
+Çifte Çakmaklı	Twin Flintlocks
+Baskında 2 kaynak daha yağmalar	Raids plunder 2 more resources
+Reçine Yayı	Resin Bow
+Her keşifte 4 can yeniler	Recovers 4 health on every exploration
+Elmas Kazma	Diamond Pickaxe
+Göçük ve kaya zarar vermez	Cave-ins and rocks do no harm
+Kırağı Mızrağı	Frost Spear
+Soğuk zarar vermez	Cold does no harm
+Mühürlü Hançer	Sealed Dagger
+Lider düşse de ganimetin yarısı kalır	Half the loot is kept even if the leader falls
+Zehirli Hançer	Poisoned Dagger
+Zehir zarar vermez	Poison does no harm
+Kurmalı El Arbaleti	Clockwork Hand Crossbow
+Tuzaklar zarar vermez	Traps do no harm
+Obsidyen Çekici	Obsidian Hammer
+Taş düşmana karşı 3 güç daha	3 more power against stone enemies
+Buz Kıran Pruva	Icebreaker Prow
+Buz ve fırtına gemilerini geciktirmez	Ice and storms don't delay your ships
+Sessiz Kürek	Silent Oars
+Casusunun yakalanma ihtimali yarıya iner	Your spies are caught half as often
+Yıldız Pusulası	Star Compass
+Uzak adaya 1 gecede varılır	Distant islands are 1 night away
+Fırtına Çanı	Storm Bell
+Gece olaylarının sura zararı yarıya iner	Night events harm the wall half as much
+Sahte Korsan Bayrağı	False Pirate Flag
+Kara Yelken sana saldırmaz	The Black Sails don't attack you
+Ateş Yağı Bombası	Fire Oil Bomb
+Baskında sura 15 vurur, efsaneye karşı 5 güç	Hits walls for 15 in raids, 5 power against legends
+Şifacı Tütsüsü	Healer's Incense
+Her savaşta 1 birim az kaybedersin	You lose 1 unit less in every battle
+Demir Halatlı Koçbaşı	Iron-Roped Ram
+Ağır birimler 3 güç daha vurur	Heavy units hit for 3 more power
+Altın Terazi	Golden Scales
+Her ticarette 1 odun, taş ya da erzak da gelir	Every trade also brings 1 wood, stone or food
+Çelik Yaylı Arbalet	Steel-Spring Crossbow
+Menzilli birimlere 1 güç	1 power for ranged units
+Sızdırmaz Ambar	Watertight Storehouse
+Taşkında ve yosunda kaynak gitmez	Floods and seaweed cost you no resources
+Usta Kazma	Master Pickaxe
+Keşifte 1 özel kaynak daha çıkar	1 more special resource from exploring
+Yamaç Patikası	Hillside Trail
+Vahşi domuz	Wild boar
+Eski Kamp	Old Camp
+Çapulcu izci	Raider scout
+Kanlı Boğaz	Bloody Gorge
+Demir pençeli kurt sürüsü	Iron-clawed wolf pack
+Çökmüş Kışla	Ruined Barracks
+Zırhlı iskelet nöbetçi	Armored skeleton sentry
+Kanyon Zirvesi	Canyon Summit
+Kızıl Kılıç Muhafızı	Red Sword Guardian
+Dış Avlu	Outer Courtyard
+Kaya yılanı	Rock snake
+Kırık Merdiven	Broken Stairs
+Yankı tuzağı	Echo trap
+Kapalı Kütüphane	Closed Library
+Yankı kapanı	Echo snare
+Çatlak Kubbe	Cracked Dome
+Uçan taş nöbetçiler	Flying stone sentries
+Tepe Gözlemevi	Hilltop Observatory
+Kristal Gözcü	Crystal Watcher
+Çakıllı Koy	Pebble Cove
+Yengeçler ve bir kaçakçı	Crabs and a smuggler
+Kırık Fıçı Deposu	Broken Barrel Store
+Çürük iskele	Rotten pier
+Batık Kalyon Güvertesi	Sunken Galleon Deck
+Deniz yağmacısı	Sea raider
+Kaptan Kamarası	Captain's Cabin
+Kurmalı top tuzağı	Rigged cannon trap
+Mercan Mağarası	Coral Cave
+Zırhlı Korsan Kaptanı	Armored Pirate Captain
+Dış Çalılık	Outer Thicket
+Yaban tilkisi	Wild fox
+Dere Kenarı	Streamside
+Dikenli sarmaşık	Thorny vines
+Sık Orman	Dense Forest
+Dev yaban ayısı	Giant wild bear
+Mantar Vadisi	Mushroom Valley
+Uyutan spor bulutu	Sleeping spore cloud
+Kök Tapınağı	Root Temple
+Ağaç Kabuğu Muhafızı	Bark Guardian
+Açık Ocak Ağzı	Open Pit Mouth
+Gevşek kayalar	Loose rocks
+Eski Ray Hattı	Old Rail Line
+Yarasa sürüsü	Swarm of bats
+Derin Tünel	Deep Tunnel
+Göçük ve gaz	Cave-in and gas
+Kilitli Kasa Odası	Locked Vault Room
+Taş golem	Stone golem
+Ana Damar Çekirdeği	Mother Lode Core
+Dev Demir Golem	Giant Iron Golem
+Karlı Sahil	Snowy Beach
+Buz tilkisi	Ice fox
+Rüzgârlı Sırt	Windy Ridge
+İnce buz	Thin ice
+Beyaz kurt sürüsü	White wolf pack
+Buz Mağarası	Ice Cave
+Çığ ve buz yaratığı	Avalanche and ice creature
+Sonsuz Kırağı Sunağı	Altar of Endless Frost
+İlk Donmuş Muhafız	First Frozen Guardian
+Eski Rıhtım	Old Wharf
+Sokak hırsızı	Street thief
+Depo Avlusu	Warehouse Yard
+Bekçi köpekleri	Guard dogs
+Kilitli Gümrük	Locked Customs
+Mühürlü kasa tuzağı	Sealed vault trap
+Yeraltı Mahzeni	Underground Cellar
+Paralı asker	Mercenary
+Altın Kasa Salonu	Golden Vault Hall
+Eski Lonca Muhafızı	Old Guild Guardian
+Sazlık Kıyısı	Reedy Shore
+Sülükler ve çamur	Leeches and mud
+Yosunlu Geçit	Mossy Passage
+Zehirli kurbağa	Poisonous frog
+Boz Bataklık	Gray Swamp
+Asit buharı ve timsah	Acid vapor and a crocodile
+Çürük İskelet Tarlası	Rotten Bone Field
+Zehirli sürünün öncüsü	Vanguard of the poison swarm
+Bataklık Kuyusu	Swamp Well
+Dev Bataklık Sürüngeni	Giant Swamp Reptile
+Hurda Yığını	Scrap Heap
+Paslı tuzak	Rusty trap
+Eski Atölye	Old Workshop
+Bozuk yaylı ok	Faulty spring bolt
+Dişli Koridoru	Gear Corridor
+Dönen bıçaklar	Spinning blades
+Kule Çatı Katı	Tower Attic
+Mekanik kukla nöbetçi	Mechanical puppet sentry
+Saat Çekirdeği	Clock Core
+Dev Bronz Otomat	Giant Bronze Automaton
+Bazalt Sahili	Basalt Beach
+Akrepler	Scorpions
+Dış Taş Merdiven	Outer Stone Stairs
+Alev tuzağı	Flame trap
+Sütunlu Salon	Hall of Columns
+Taş mızrakçı	Stone spearman
+Mühürlü Kapı	Sealed Gate
+İkiz taş muhafız	Twin stone guardians
+Bazalt Taht Odası	Basalt Throne Room
+Baş Taş Muhafız	Chief Stone Guardian
+Terk edilmiş kervan	Abandoned caravan
+Sıcak yeraltı pınarı	Hot underground spring
+Kıyıya vuran eski sandık	Old chest washed ashore
+Gizli cevher damarı	Hidden ore vein
+Kayıp haritacının günlüğü	Lost mapmaker's diary
+Dost avcı kampı	Friendly hunters' camp
+Rüzgârlı açık geçit	Windy open pass
+Sağlam kalyon kalıntısı	Sound galleon wreck
+Kalıntı kırıntısı	Relic fragment
+Uysal yaban atı	Gentle wild horse
+Eski gözcü kulesi	Old watchtower
+Zengin şifa çalısı	Rich healing bush
+Paslanmamış silah sandığı	Chest of unrusted weapons
+Temiz yağmur birikintisi	Clean rainwater pool
+Unutulmuş tünel	Forgotten tunnel
+Kıyıya sığınan zanaatkâr	Craftsman washed ashore
+Sönmüş kamp ocağı	Dead campfire
+Bakır dişli kutusu	Box of copper gears
+Güneşli sakin deniz	Calm sunny sea
+Mühürsüz eski depo	Old unsealed store
+Yaralı gezgin tüccar	Wounded traveling merchant
+Kilitli demir kapı	Locked iron door
+Sis içindeki fener	Lantern in the fog
+Aç kurt sürüsü	Hungry wolf pack
+Terk edilmiş demirci ocağı	Abandoned forge
+Yıkık köprü	Ruined bridge
+Kaçakçı teknesi	Smuggler's boat
+Hasta av köpeği	Sick hunting dog
+Eski gümrük nöbetçisi	Old customs guard
+Bozuk çınlayan kristal	Broken ringing crystal
+Tuzakçı çantası	Trapper's bag
+Batık tekne ipi	Sunken boat rope
+Kuzeyli kâşif	Northern explorer
+Mühürlü kuyu	Sealed well
+Eski çan kulesi	Old bell tower
+Kayıp köylü	Lost villager
+Kırık top arabası	Broken cannon cart
+Tarafsız denizci	Neutral sailor
+Sıcak taş çukuru	Hot stone pit
+Taş düşen sandık	Chest under falling rocks
+Zehirli diken tuzağı	Poison thorn trap
+Çürük zemin	Rotten floor
+Kaya kayması	Rockslide
+Sahte harabe işareti	False ruin marker
+Sülükler ve bataklık sisi	Leeches and swamp fog
+Paslı ayı kapanı	Rusty bear trap
+Gece çapulcusu	Night marauder
+Buzul çatlağı	Glacier crevasse
+Yanlış kristal	Wrong crystal
+Zehirli yosun	Poisonous seaweed
+Kuşatılmış kamp	Besieged camp
+Fırtına patlaması	Storm burst
+Kopan sırt çantası kayışı	Snapped backpack strap
+Korkmuş köylüler	Frightened villagers
+Yaban arısı sürüsü	Swarm of wild bees
+Kör duman	Blinding smoke
+Çatlak zırh	Cracked armor
+Su baskını	Flood
+Uyanan sessiz muhafız	Silent guardian awakens
+Kırık Kılıç Anıtı	Broken Sword Monument
+Eski Düello Alanı	Old Dueling Ground
+Kızıl Sancak Çadırı	Red Banner Tent
+Fısıldayan Taş Çember	Whispering Stone Circle
+Kırık Küre Odası	Broken Orb Room
+Mühürlü Kristal Sandığı	Sealed Crystal Chest
+Gizli Barut Mahzeni	Hidden Powder Cellar
+Eski Korsan Haritası	Old Pirate Map
+Kıyı Pususu	Shore Ambush
+Yaşlı Şifacı Kulübesi	Old Healer's Hut
+Zehirli Sarmaşık Geçidi	Poison Ivy Passage
+Kuş Yuvası Ağacı	Bird's Nest Tree
+Raylı Vagon İnişi	Rail Wagon Descent
+Mühürlü Kasa Kapısı	Sealed Vault Door
+Gazlı Ocak Dibi	Gassy Pit Bottom
+Donmuş Kervan	Frozen Caravan
+Buzdan Köprü	Bridge of Ice
+Kırağı Taşındaki İz	Mark on the Frost Stone
+Batık Gümrük Kasası	Sunken Customs Safe
+Eski Pazar Tartısı	Old Market Scales
+Kiralık Gözcü Hanı	Hired Lookouts' Inn
+Çürük Kayık İskelesi	Rotten Boat Pier
+Kabarcıklı Gaz Çukuru	Bubbling Gas Pit
+Kurbağa Sunağı	Frog Altar
+Kurmalı Dişli Kapı	Clockwork Gear Door
+Eski Dürbün Kulesi	Old Spyglass Tower
+Paslı Otomat	Rusty Automaton
+Taş Mühür Odası	Stone Seal Chamber
+Sıcak Lav Çatlağı	Hot Lava Crack
+Kurucu Tahtı	Founder's Throne
+Kuzey ayazı	Northern frost
+Bu gece kürkü ve meşalesi olmayan lider 5 can kaybeder	Tonight a leader without fur or a torch loses 5 health
+Deniz sisi	Sea fog
+Bu gece casuslar bir şey göremez, Dürbün Evi olan etkilenmez	Tonight spies see nothing, except those with a Spyglass House
+Kıyıya vuran enkaz	Wreckage ashore
+İki adaya odun ve özel kaynak vurdu	Wood and a special resource washed up on two islands
+Bu gece köylere 15 güçle kurtlar iner	Tonight wolves come to the villages with 15 power
+Altın rüzgâr	Golden wind
+Bu tur her ticaret 4 puan fazla verir	This turn every trade gives 4 more points
+Fırtınalı deniz	Stormy sea
+Yoldaki gemiler 1 gece gecikir	Ships at sea are delayed by 1 night
+Bereketli hasat	Rich harvest
+Bu gece her tarla 2 erzak fazla verir	Tonight every farm gives 2 more food
+Bu gece Kehribar mührü olmayan lider 4 can kaybeder	Tonight a leader without the Amber seal loses 4 health
+Kayıp harabe haritası	Lost ruins map
+Bu tur keşifte özel kaynak iki kat çıkar	This turn exploring yields double special resources
+Yağmacı teknesi	Raider boat
+Bu gece suru 20 olmayan en zayıf köyden 2 kaynak çalınır	Tonight 2 resources are stolen from the weakest village whose wall is under 20
+Maden damarı	Rich seam
+Bu gece her taş ocağı 2 taş fazla verir	Tonight every quarry gives 2 more stone
+Sessiz gece	Quiet night
+Bu gece yaratık gelmez, liderler 5 can dinlenir	No beasts come tonight, leaders recover 5 health
+Kor ve toz yağmuru	Rain of embers and ash
+Kızıl Krater patladı. Tarlalar bu gece 1 erzak az verir	The Red Crater erupted. Farms give 1 food less tonight
+Kor fırtınası	Ember storm
+Kızıl Krater patladı. Bu gece bütün surlar 5 zarar görür	The Red Crater erupted. Tonight every wall takes 5 damage
+Kıyı taşkını	Coastal flood
+Uğuldayan Resif kabardı. Surlar 5 zarar görür, her kıyıdan 1 kaynak gider	The Howling Reef swelled. Walls take 5 damage, every shore loses 1 resource
+Deniz girdabı	Sea whirlpool
+Uğuldayan Resif kabardı. Bu gece savaş gemileri 10 can kaybeder	The Howling Reef swelled. Tonight warships lose 10 health
+Ada içi baskın	Raid from within
+Bu gece üçüncü katmanı temizlenmemiş adalarda yaratıklar köye iner	Tonight beasts come down on villages whose third layer isn't cleared
+Buz dağı	Iceberg
+Bu gece uzak adalara giden gemiler 1 gece gecikir	Tonight ships bound for distant islands are 1 night late
+Kayıp kargo	Lost cargo
+Bu gece denizde gemisi olan bir köy 3 kaynak bulur	Tonight a village with a ship at sea finds 3 resources
+Uygun akıntı	Fair current
+Bu tur yola çıkan gemiler uzak adaya da 1 gecede varır	Ships setting out this turn reach even distant islands in 1 night
+Uzun kış	Long winter
+Soğuk olaylar sık gelir, Donmuş Yürüyenler söylentisi iki kat yayılır	Cold events are frequent, the rumor of the Frozen Walkers spreads twice as fast
+Korsan denizi	Pirate sea
+Yağmacı tekneleri ve kıyı enkazı sık gelir	Raider boats and shore wreckage are frequent
+Bereketli takımada	Bountiful archipelago
+Her tarla 1 erzak fazla verir, ticaret 1 puan fazladır	Every farm gives 1 more food, every trade 1 more point
+Yanardağ çağı	Volcano age
+Kızıl Krater sık patlar, keşifte 1 saf cevher de çıkar	The Red Crater erupts often, exploring also yields 1 pure ore
+Sert savaş rüzgârı	Harsh wind of war
+Birimler 1 odun ucuzdur, bir eylemde 3 birim eğitilir	Units cost 1 wood less, one action trains 3 units
+Altın ticaret çağı	Golden age of trade
+Oyuncular arası takas 2 puan fazla verir	Trades between players give 2 more points
+Donmuş Yürüyenler	Frozen Walkers
+Buzun üstünden yürüyen ordu her gece bir adaya vurur. Ateş ve çelik iki kat işler	An army walking on the ice strikes an island every night. Fire and steel work twice as well
+Kara Yelken Armadası	Black Sail Armada
+İskelesi olan kıyıları topa tutar, ticareti keser. Savaş gemisi ve barut iki kat işler	Shells shores with a pier and cuts off trade. Warships and powder work twice as well
+Obsidyen Kolordusu	Obsidian Legion
+En yüksek puanlı iki köye yürür. Balyoz ve ağır birim iki kat işler	Marches on the two villages with the most points. Sledgehammers and heavy units work twice as well
+Zehirli Sürü	Poison Swarm
+Üç köyün tarlasını durdurur, lideri zehirler. Panzehir ve ateş iki kat işler	Stops the farms of three villages and poisons the leader. Antidote and fire work twice as well
+Kuzey denizinde suyun donduğu, buzun üstünde birilerinin yürüdüğü konuşuluyor	They say the northern sea is freezing and someone is walking on the ice
+Açık denizde kara yelkenler görüldüğü konuşuluyor	They say black sails were seen on the open sea
+Tapınaktan taş ayak sesleri geldiği konuşuluyor	They say stone footsteps are heard from the temple
+Bataklıktan kara bir bulutun yükseldiği konuşuluyor	They say a black cloud is rising from the swamp
+Sahte seferberlik	False mobilization
+Adalardan birinin büyük bir çıkarmaya hazırlandığı konuşuluyor	They say one of the islands is preparing a great landing
+Sahte zengin damar	False rich vein
+Boş adalardan birinde zengin bir damar bulunduğu konuşuluyor	They say a rich vein was found on one of the empty islands
+Yerleşke Çağı	Settlement Age
+Üretim	Production
+Her meslek her gece 1 fazla getirir	Every job brings 1 more every night
+Donanma Çağı	Naval Age
+Donanma	Navy
+Baskına giden orduya 4 güç	4 power for a raiding army
+Hâkimiyet Çağı	Dominion Age
+Anıt	Monument
+Seçkin ordu	Elite army
+Her birime 1 güç	1 power for every unit
+Kızıl Krater	Red Crater
+Krater vanasını kapat	Close the crater valve
+Yanardağ bir daha patlamaz	The volcano never erupts again
+Uğuldayan Resif	Howling Reef
+Eski feneri yak	Light the old lighthouse
+Taşkın ve girdap durur, gemilerin uzak adaya 1 gecede varır	Floods and whirlpools stop, your ships reach distant islands in 1 night
+Son gece	Last night
+Henüz gece olmadı	No night has passed yet
+odun	wood
+erzak	food
+ipek	silk
+Takas öner	Offer a trade
+Casus gönder	Send a spy
+5 turluk ittifak öner	Propose a 5 turn alliance
+Barış satın al, 3 tur	Buy peace, 3 turns
+Abluka kur	Set up a blockade
+{0} birimlik yer	Room for {0} units
+kurulu	built
+{0}. katman	Layer {0}
+{0} ada	{0} islands
+Uğuldayan Resif üzerindeki feneri yaktın, taşkınlar durdu	You lit the lighthouse on the Howling Reef, the floods stopped
+Kızıl Krater vanasını kapattın, yanardağ sustu	You closed the valve of the Red Crater, the volcano fell silent
+{0} oyuncusunun dikilitaşını yıktın, 2. aşamaya düştü	You toppled the obelisk of {0}, it fell to stage 2
+dost	friendly
+sustu	quiet now
+5 turluk ittifak	5 turn alliance
+{0}. aşama	stage {0}
+{0} yarın durur	{0} stops tomorrow
+{0} köyüne indi. Gücün {1}, gereken {2}	{0} came down on your village. Your power {1}, {2} needed
+Ocağın {0} kaldı	Your hearth is down to {0}
+Tarlan yarın durur	Your farm stops tomorrow
+{0} köyüne geldi	{0} came to your village
+Surun {0} kaldı	Your wall is down to {0}
+Surun dayandı	Your wall held
+Ona {0} vurdun, gücü {1} kaldı	You hit back for {0}, {1} power left
+köyüne 1 köylü katıldı, işi {0}	1 villager joined your village, working on {0}
+{0}: {1} veriyor, {2} istiyor	{0}: gives {1}, wants {2}
+Gecede {0}	{0} per night
+Bugün görüldü	Seen today

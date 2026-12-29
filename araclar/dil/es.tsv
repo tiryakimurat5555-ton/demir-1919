@@ -8884,3 +8884,985 @@ Zırhlı taşıyıcı {0} hasarı üstüne aldı.	El blindado ha absorbido {0} d
 Zırhlı taşıyıcı devre dışı kaldı.	El blindado está fuera de combate.
 Donmuş çelik cam gibi kırıldı.	El acero congelado se ha roto como cristal.
 Görüldüğü tur {0}	Vista en el turno {0}
+Köyüm	Mi aldea
+Ordum	Mi ejército
+Zanaat	Artesanía
+Adalar	Islas
+Gece	Noche
+Gece oldu	Ha caído la noche
+Sabaha geç	Pasar a la mañana
+{0} özel kaynak	{0} recurso especial
+liderin düştü, bugünkü ganimet yolda kaldı. Yarın geceye dek baygın, sonra 15 canla uyanır	tu líder ha caído, el botín de hoy se quedó en el camino. Inconsciente hasta mañana por la noche, luego despierta con 15 de vida
+liderin düştü. Yarın geceye dek baygın, sonra 15 canla uyanır	tu líder ha caído. Inconsciente hasta mañana por la noche, luego despierta con 15 de vida
+{0} buldun	encontraste {0}
+{0} çantana sığmadı	{0} no cupo en tu bolsa
+{0} yandı	{0} se quemó
+{0} puan aldın	ganaste {0} puntos
+köyüne 1 köylü katıldı	1 aldeano se unió a tu aldea
+kulübelerde yer yok, 3 erzak bıraktılar	no hay sitio en las cabañas, dejaron 3 de comida
+{0} orduna katıldı	{0} se unió a tu ejército
+liderin {0} tur {1} güç kazandı	tu líder ganó {1} de fuerza durante {0} turnos
+sıradaki katmana bedelsiz girersin	entras gratis en la siguiente capa
+sıradaki eşya 1 kaynak ucuz	el próximo objeto cuesta 1 recurso menos
+taş ocağın bu gece iki kat çalışır	tu cantera trabaja el doble esta noche
+{0} eylem hakkı kazandın	ganaste {0} acción
+kayıp şema buldun. {0}. {1}	encontraste un plano perdido. {0}. {1}
+kıyın {0} gece gözleniyor, gelen çıkarmayı duyarsın	tu costa está vigilada {0} noches, oirás cualquier desembarco
+{0} bu gece duruyor	{0} se detiene esta noche
+bir şey olmadı	no pasó nada
+{0} suru {1}	{0} tiene una muralla de {1}
+söylenti yayıldı	se extendió un rumor
+liderin {0} can kazandı	tu líder ganó {0} de vida
+liderin {0} can kaybetti	tu líder perdió {0} de vida
+bir şey çıkmadı	no apareció nada
+{0}. {1} karşına çıktı, {2} kullandın	{0}. {1} te cerró el paso, usaste {2}
+{0}. {1} karşına çıktı	{0}. {1} te cerró el paso
+{0} yenildi. {1}, 3 puan aldın	{0}, amenaza vencida. {1}, ganaste 3 puntos
+{0} yenildi. {1}	{0}, amenaza vencida. {1}
+{0} {1}. seviyeye çıktı, 2 güç ve 4 can kazandı	{0} alcanzó el nivel {1}, ganó 2 de fuerza y 4 de vida
+{0} artık liderinin. {1} güç. {2}	{0} ya es de tu líder. {1} de fuerza. {2}
+{0} karşına çıktı	te encuentras con {0}
+yanında ateş yok	no llevas fuego
+liderin hazırlıklı	tu líder está preparado
+liderin güçlü	tu líder es fuerte
+{0}. Zarar görmedin, {1}	{0}. No sufriste daños, {1}
+{0} rastgele özel kaynak	{0} recurso especial al azar
+{0} rastgele eşya	{0} objetos al azar
+1 köylü	1 aldeano
+{0} tur {1} güç	{1} de fuerza durante {0} turnos
+bir rakibin suru	la muralla de un rival
+söylenti	un rumor
+dişini sıktın, liderin {0} can kaybetti	apretaste los dientes, tu líder perdió {0} de vida
+geri çekildin, {0}	te retiraste, {0}
+geri çekildin	te retiraste
+yoluna devam ettin	seguiste tu camino
+{0}. Tutmadı, {1}	{0}. Salió mal, {1}
+{0}. Olmadı, {1}	{0}. No funcionó, {1}
+ticaret gemin {0} oyuncusuna teklif götürüyor. {1} verip {2} istedin	tu barco mercante lleva una oferta a {0}. Das {1} y pides {2}
+{0} köylü odunda, {1} köylü taşta, {2} köylü erzakta	{0} aldeanos en madera, {1} en piedra, {2} en comida
+iksiri içtin, liderin {0} can kazandı	bebiste el elixir, tu líder ganó {0} de vida
+{0} oyuncusuna {1} verdin	diste a {0} {1}
+{0} sana {1} verdi	{0} te dio {1}
+{0} pazarında {1} verdin, {2} aldın. {3} puan	en el mercado de {0} diste {1} y recibiste {2}. {3} puntos
+liderin {0} topladı	tu líder recogió {0}
+köyüne 1 köylü katıldı, {0} gitti	1 aldeano se unió a tu aldea y fue {0}
+taşa	a la piedra
+erzağa	a la comida
+{0} {1}. seviye. {2}	{0} ya es de nivel {1}. {2}
+{0} açıldı. {1}	{0} ya está abierto. {1}
+{0} {1} orduna katıldı. Ordun {2} birim	{0} {1} se unieron a tu ejército. Tu ejército tiene {2} unidades
+surun {0}	tu muralla tiene {0}
+ocağın {0}	tu hogar tiene {0}
+{0} başladı, 10 puan. {1}. {2}	comenzó {0}, 10 puntos. {1}. {2}
+Takımada Dikilitaşı'nın {0}. aşamasını bitirdi	terminó la etapa {0} del Obelisco del Archipiélago ¦ terminaste la etapa {0} del Obelisco del Archipiélago
+{0} iki gece dikilitaşını korursa kazanır.	{0} ganará si el obelisco resiste dos noches.
+{0} kuruldu. {1}	{0} ya está en pie. {1}
+{0} suya indi	{0} ya está a flote
+{0} karakolu güçlendi, {1} güç	el puesto de {0} se reforzó, {1} de fuerza
+{0} hazır. {1}	{0}, objeto listo. {1}
+casus teknen gece {0} kıyısına varacak	tu bote espía llega esta noche a la costa de {0}
+{0} oyuncusuna 5 turluk ittifak teklif ettin	ofreciste a {0} una alianza de 5 turnos
+{0} oyuncusuna 3 turluk barış için {1} önerdin	ofreciste a {0} por 3 turnos de paz {1}
+savaş gemin bu gece {0} önünde ablukada	tu barco de guerra bloquea {0} esta noche
+söylentin gece bütün adalara yayılacak	tu rumor llegará esta noche a todas las islas
+{0} bu gece uyanacak	{0} despertará esta noche
+ordun {0} yolunda, {1} birim, liderin başında, savaş gemisi eşliğinde. Bu gece varır	tu ejército va hacia {0}, {1} unidades, con tu líder al frente, escoltado por un barco de guerra. Llega esta noche
+ordun {0} yolunda, {1} birim, liderin başında, savaş gemisi eşliğinde. {2} gece sonra varır	tu ejército va hacia {0}, {1} unidades, con tu líder al frente, escoltado por un barco de guerra. Llega en {2} noches
+ordun {0} yolunda, {1} birim, liderin başında. Bu gece varır	tu ejército va hacia {0}, {1} unidades, con tu líder al frente. Llega esta noche
+ordun {0} yolunda, {1} birim, liderin başında. {2} gece sonra varır	tu ejército va hacia {0}, {1} unidades, con tu líder al frente. Llega en {2} noches
+ordun {0} yolunda, {1} birim, savaş gemisi eşliğinde. Bu gece varır	tu ejército va hacia {0}, {1} unidades, escoltado por un barco de guerra. Llega esta noche
+ordun {0} yolunda, {1} birim, savaş gemisi eşliğinde. {2} gece sonra varır	tu ejército va hacia {0}, {1} unidades, escoltado por un barco de guerra. Llega en {2} noches
+ordun {0} yolunda, {1} birim. Bu gece varır	tu ejército va hacia {0}, {1} unidades. Llega esta noche
+ordun {0} yolunda, {1} birim. {2} gece sonra varır	tu ejército va hacia {0}, {1} unidades. Llega en {2} noches
+antlaşmayı bozdu, 10 puan kaybetti. İhanet eden 3 tur pazara giremez	rompió el tratado y perdió 10 puntos. Los traidores no entran al mercado durante 3 turnos ¦ rompiste el tratado y perdiste 10 puntos. Los traidores no entran al mercado durante 3 turnos
+Antlaşmayı bozdun, 10 puan kaybettin. 3 tur pazara giremezsin	Rompiste el tratado y perdiste 10 puntos. No puedes ir al mercado durante 3 turnos
+{0} üzerinden bir çıkarma geliyor	Viene un desembarco desde {0}
+teklifi geri çevirdin	rechazaste la oferta
+{0} teklifini kabul etmedi	{0} no aceptó tu oferta
+takas tamam. {0} aldın, {1} puan	trueque hecho. Recibiste {0}, {1} puntos
+{0} takası kabul etti. {1} aldın, {2} puan	{0} aceptó el trueque. Recibiste {1}, {2} puntos
+3 turluk barış	paz de 3 turnos
+{0} ile {1} kurdun	hiciste un pacto con {0}, {1}
+{0} birim kaybetti	perdió {0} unidades
+kayıp vermedi	sin bajas
+{0} birim kaybettin	perdiste {0} unidades
+kayıp vermedin	no tuviste bajas
+savaş gemileri kıyıda çarpıştı	los barcos de guerra chocaron en la costa
+savaş gemileri çıkarmayı kıyıda karşıladı, {0} güç eksildi	los barcos de guerra frenaron el desembarco en la costa, {0} de fuerza menos
+{0} çoktan susmuş, ordun döndü	{0} ya estaba en calma, tu ejército volvió
+Uğuldayan Resif üzerindeki feneri yaktı, taşkınlar durdu	encendió el faro del Arrecife Aullante, cesaron las inundaciones ¦ encendiste el faro del Arrecife Aullante, cesaron las inundaciones
+Kızıl Krater vanasını kapattı, yanardağ sustu	cerró la válvula del Cráter Rojo, el volcán calló ¦ cerraste la válvula del Cráter Rojo, el volcán calló
+{0} için gücün yetmedi, {1} güç, gereken {2}. {3}	te faltó fuerza para {0}, {1} de fuerza, se necesitan {2}. {3}
+{0} muhafızı güçlü çıktı. {1} güçle vurdun, onda {2} vardı. {3}	el guardián de {0} resultó fuerte. Atacaste con {1} de fuerza, él tenía {2}. {3}
+{0} karakolun {1} oyuncusunun baskınını geri püskürttü	tu puesto en {0} rechazó un asalto de {1}
+{0} adasını ele geçirdi	conquistó la isla de {0} ¦ conquistaste la isla de {0}
+adada 1 birim nöbete kaldı	1 unidad quedó de guardia en la isla
+tapınakta 1 Kurucu Yazıtı buldun	encontraste 1 Inscripción Fundadora en el templo
+sahte liman feneri bir çıkarmayı kayalıklara çekti, 1 gece gecikti	tu faro falso atrajo un desembarco a las rocas, llega 1 noche tarde
+sahte bir fener gemini kayalıklara çekti, 1 gece geciktin	un faro falso atrajo tu barco a las rocas, llegas 1 noche tarde
+{0} çıkarmayı karşıladı	{0} frenó el desembarco
+{0} kıyına çıktı ama geri püskürttün. {1} güçle geldi, sen {2} güçle durdun. {3}	{0} desembarcó en tu costa, pero lo rechazaste. Vino con {1} de fuerza, resististe con {2}. {3}
+{0} baskını tutmadı. {1} güçle vardın, {2} güçle durduruldun. {3}	el asalto a {0} fracasó. Llegaste con {1} de fuerza y te frenaron {2}. {3}
+{0} köyüne saldırdı, surun {1} kaldı. {2}	{0} atacó tu aldea, a tu muralla le quedan {1}. {2}
+{0} surunu dövdün, {1} idi, {2} kaldı. {3}	golpeaste la muralla de {0}, tenía {1}, ahora {2}. {3}
+{0} oyuncusunun dikilitaşını yıktı, 2. aşamaya düştü	derribó el obelisco de {0}, bajó a la etapa 2 ¦ derribaste el obelisco de {0}, bajó a la etapa 2
+{0} surunu yıktı, ocağın {1} kaldı. {2}	{0} rompió tu muralla, a tu hogar le quedan {1}. {2}
+{0} suru yıkıldı, ocağa {1} vurdun, 5 puan. {2}	cayó la muralla de {0}, golpeaste el hogar con {1}, 5 puntos. {2}
+yağmada {0} aldın	saqueaste {0}
+yağmada {0} gitti	te saquearon {0}
+{0} oyuncusunun ocağını düşürdü	apagó el hogar de {0} ¦ apagaste el hogar de {0}
+köyün düştü. Artık arkadaşına liderinle destek verirsin, topladıkların gece ona gider	tu aldea ha caído. Ahora ayudas a tu compañero con tu líder, lo que recojas va a él por la noche
+adanı kaybettin, {0} adasına çekildin	perdiste tu isla y te retiraste a {0}
+sis yüzünden casus teknen {0} kıyısını bulamadı, geri döndü	con la niebla tu bote espía no halló la costa de {0} y volvió
+casus teknen {0} kıyısında yakalandı	tu bote espía fue capturado en la costa de {0}
+kıyında {0} oyuncusunun casus teknesi yakalandı	capturaste en tu costa un bote espía de {0}
+kıyında bir casus teknesi yakalandı, kimin olduğu belli değil	capturaste en tu costa un bote espía, no se sabe de quién
+sur {0}, savunma gücü {1}, {2} savaş gemisi	muralla {0}, fuerza de defensa {1}, {2} barcos de guerra
+sur {0}, savunma gücü {1}, savaş gemisi yok	muralla {0}, fuerza de defensa {1}, sin barco de guerra
+çok	abundantes
+kaynağı {0}, özel binaları: {1}	recursos {0}, edificios especiales: {1}
+kaynağı {0}, özel binası yok	recursos {0}, sin edificio especial
+dikilitaşı {0}. aşamada, {1} Kurucu Yazıtı var, yakında söylenti yaydı	obelisco en la etapa {0}, {1} Inscripciones Fundadoras, difundió rumores hace poco
+dikilitaşı {0}. aşamada, {1} Kurucu Yazıtı var, söylenti yaymadı	obelisco en la etapa {0}, {1} Inscripciones Fundadoras, no difundió rumores
+dikilitaşı yok, {0} Kurucu Yazıtı var, yakında söylenti yaydı	sin obelisco, {0} Inscripciones Fundadoras, difundió rumores hace poco
+dikilitaşı yok, {0} Kurucu Yazıtı var, söylenti yaymadı	sin obelisco, {0} Inscripciones Fundadoras, no difundió rumores
+casusun {0} adasından döndü. {1}	tu espía volvió de {0}. {1}
+Efsane uyandı. {0}. {1}.	Ha despertado una leyenda. {0}. {1}.
+{0} tehdidini yendi, {1} puan aldı	venció la amenaza {0} y ganó {1} puntos ¦ venciste la amenaza {0} y ganaste {1} puntos
+ganimetin {0}	tu botín: {0}
+{0} üstüne yürüdün, {1} vurdun, zayıf yanını buldun. Gücü {2} kaldı. {3}	marchaste contra {0}, golpeaste con {1} y hallaste su punto débil. Le quedan {2} de fuerza. {3}
+{0} üstüne yürüdün, {1} vurdun. Gücü {2} kaldı. {3}	marchaste contra {0} y golpeaste con {1}. Le quedan {2} de fuerza. {3}
+{0} geldiği gibi çekildi.	{0} se marchó tan de repente como vino.
+, ocağın {0}	, tu hogar {0}
+, tarlan yarın durur	, tu granja se detiene mañana
+{0} köyüne geldi. Surun {1} kaldı{2}. Ona {3} vurdun, gücü {4}	{0} llegó a tu aldea. A tu muralla le quedan {1}{2}. Devolviste {3}, le quedan {4} de fuerza
+{0} köyüne geldi. Surun dayandı{1}. Ona {2} vurdun, gücü {3}	{0} llegó a tu aldea. Tu muralla resistió{1}. Devolviste {2}, le quedan {3} de fuerza
+liderin zehirden {0} can kaybetti	tu líder perdió {0} de vida por veneno
+{0} Gaz Feneri'ni görünce uzaklaştı	{0} vio el Farol de Gas y se alejó
+{0} köyüne indi, {1} güçle durdurdun	{0} bajó a tu aldea, lo frenaste con {1} de fuerza
+, {0} yarın durur	, {0} se detiene mañana
+{0} köyüne indi. Gücün {1}, gereken {2}. {3}	{0} bajó a tu aldea. Tu fuerza {1}, se necesitan {2}. {3}
+Simya Bahçesi {0} verdi	el Jardín Alquímico dio {0}
+kıyına bir sandık vurdu. {0}	un cofre llegó a tu costa. {0}
+Köye {0} geldi	A la aldea llegaron {0}
+Köye bir şey gelmedi	A la aldea no llegó nada
+Erzak yetmedi, {0} köylü aç kaldı, biri köyden ayrıldı	Faltó comida, {0} aldeanos pasaron hambre, uno se fue de la aldea
+Erzak yetmedi, {0} köylü aç kaldı. Yarın 1 eylem hakkın az	Faltó comida, {0} aldeanos pasaron hambre. Mañana tienes 1 acción menos
+Köylüler {0} erzak yedi, {1} kaldı	Los aldeanos comieron {0} de comida, quedan {1}
+{0}. gece	Noche {0}
+ablukan bir ticaret gemisi yakaladı, {0} aldın	tu bloqueo atrapó un barco mercante, tomaste {0}
+ticaret gemin ablukaya takıldı, {0} gitti	tu barco mercante topó con un bloqueo, perdiste {0}
+ablukayı yararak çıktın, {0}	rompiste el bloqueo, {0}
+ablukan {0} çıkarmasını hırpaladı	tu bloqueo castigó el desembarco de {0}
+liderin {0} can yeniledi, {1} canı var	tu líder recuperó {0} de vida y tiene {1}
+liderin 15 canla uyandı	tu líder despertó con 15 de vida
+Söylenti: {0}.	Rumor: {0}.
+Dürbün Evi söylentinin sahte olduğunu gördü, yayan {0}	la Casa del Catalejo vio que el rumor es falso, lo difundió {0}
+{0} ile antlaşman bitti	terminó tu tratado con {0}
+{0} {1} veriyor, {2} istiyor	{0} da {1} y pide {2}
+{0} 5 turluk ittifak öneriyor	{0} propone una alianza de 5 turnos
+{0} 3 turluk barış için {1} öneriyor	{0} ofrece {1} por 3 turnos de paz
+soğuk liderine işlemedi	el frío no afectó a tu líder
+liderin soğuktan 5 can kaybetti	tu líder perdió 5 de vida por el frío
+liderin zehir yağmurunda {0} can kaybetti	tu líder perdió {0} de vida en la lluvia venenosa
+Kurt sürüsü	Manada de lobos
+yağmacı teknesi kıyına yanaştı, {0}	una lancha saqueadora llegó a tu costa, {0}
+köyün kaya tünellerine sığındı, zarar görmedi	tu aldea se refugió en los túneles de roca, sin daños
+surun {0}, {1}	tu muralla tiene {0}, {1}
+savaş gemilerin girdapta 10 can kaybetti	tus barcos de guerra perdieron 10 de vida en el remolino
+Adanın yaratıkları	Las bestias de la isla
+denizde bir sandık buldun, {0}	hallaste un cofre en el mar, {0}
+kıyına enkaz vurdu, {0}	llegaron restos a tu costa, {0}
+{0} dikilitaşını bir gece daha korursa kazanır.	{0} ganará si el obelisco resiste una noche más.
+Fetih	Conquista
+Dikilitaş	Obelisco
+Puan	Puntos
+{0} takımadanın hâkimi oldu.	{0} domina el archipiélago.
+{0} dikilitaşını korudu.	{0} mantuvo en pie el obelisco.
+{0} {1} puana ulaştı.	{0} llegó a {1} puntos.
+Son tur bitti, en çok puan {0} oyuncusunda.	Terminó el último turno, {0} tiene más puntos.
+kaynağın yok	no tienes recursos
+Lider {0} can, seferde	Líder {0} de vida, de expedición
+Lider {0} can	Líder {0} de vida
+Lider baygın	Líder inconsciente
+{0} ağır bastı, {1} güç eksik	{0} te supera, te faltan {1} de fuerza
+{0} oyuncusuna {1} veriyorsun. Ne istiyorsun?	Das a {0} {1}. ¿Qué quieres?
+Turunu bitirdin. {0}	Terminaste tu turno. {0}
+{0} eylem hakkı. {1}. {2}. {3} teklif var	{0} acciones. {1}. {2}. {3} ofertas
+{0} eylem hakkı. {1}. {2}	{0} acciones. {1}. {2}
+Devam et	Seguir
+{0} can gider, ganimet senin olur. Liderin düşer	Pierdes {0} de vida, el botín es tuyo. Tu líder cae
+{0} can gider, ganimet senin olur	Pierdes {0} de vida, el botín es tuyo
+Geri çekil	Retirarse
+Bir şey kaybetmezsin	No pierdes nada
+Yolda 1 kaynak düşebilir	Puedes perder 1 recurso en el camino
+{0}. Yarı ihtimalle tutmaz, {1} gider	{0}. La mitad de las veces falla, pierdes {1}
+{0} verirsin	das {0}
+{0} alırsın	recibes {0}
+{0} can gider	pierdes {0} de vida
+Yoluna devam edersin	Sigues tu camino
+{0} gerek, sende var. Olursa {1}, olmazsa {2} gider	Hace falta {0}, lo tienes. Si sale bien {1}, si no pierdes {2}
+{0} gerek, sende yok. Olursa {1}, olmazsa {2} gider	Hace falta {0}, no lo tienes. Si sale bien {1}, si no pierdes {2}
+{0} güç gerek, liderin {1}. Olursa {2}, olmazsa {3} gider	Hacen falta {0} de fuerza, tu líder tiene {1}. Si sale bien {2}, si no pierdes {3}
+Yarı yarıya. Olursa {0}, olmazsa {1} gider	Mitad y mitad. Si sale bien {0}, si no pierdes {1}
+Takımada	Archipiélago
+Oduncular	Leñadores
+Taşçılar	Canteros
+Çiftçiler	Granjeros
+{0}, {1} köylü	{0}, {1} aldeanos
+Bu gece çalışmaz	Esta noche no trabaja
+Gecede {0} {1}	{0} {1} por noche
+Elle topla	Recoger a mano
+Liderin 2 kaynak toplar	Tu líder recoge 2 recursos
+Köylü çağır	Llamar a un aldeano
+Yer dolu, {0} köylü	Sin sitio, {0} aldeanos
+3 erzak. {0} köylü, {1} yer	3 de comida. {0} aldeanos, sitio para {1}
+{0}. 10 puan	{0}. 10 puntos
+{0} için yolunu seç	Elige tu camino para {0}
+Çağ	Edad
+Son çağdasın	Estás en la última edad
+{0}. Sonra: {1}. {2}	{0}. Después: {1}. {2}
+Onarım	Reparación
+2 taş. Sura 20, ocağa 10. Şimdi sur {0}, en çok {1}. Ocak {2}, en çok {3}	2 de piedra. 20 a la muralla, 10 al hogar. Muralla ahora {0}, máximo {1}. Hogar {2}, máximo {3}
+Takımada Dikilitaşı, {0}. aşama	Obelisco del Archipiélago, etapa {0}
+Takımada Dikilitaşı	Obelisco del Archipiélago
+{0}. aşama: {1}. {2}	Etapa {0}: {1}. {2}
+{0}. aşama: {1}	Etapa {0}: {1}
+{0} ayrı adanın özel kaynağı	{0} recursos especiales de islas distintas
+{0} Kurucu Yazıtı	{0} Inscripciones Fundadoras
+Özel binalar	Edificios especiales
+{0}. Sonra {1}	{0}. Después {1}
+{0}. Sonra {1}. {2}	{0}. Después {1}. {2}
+{0} saldırı	{0} de ataque
+{0} savunma	{0} de defensa
+sura iki kat vurur	golpea el doble a las murallas
+{0}, {1} birim	{0}, {1} unidades
+{0}. Kışla gerek	{0}. Hace falta un cuartel
+{0} birim	{0} unidades
+{0}, kaç birim	{0}, cuántas unidades
+Ordu, {0} birim	Ejército, {0} unidades
+Savunma gücün {0}, surun {1}	Tu fuerza de defensa {0}, tu muralla {1}
+Orduda {0} yer	Sitio para {0} unidades
+Kışlan yok	No tienes cuartel
+{0}, kurulu	{0}, construido
+{0}. Canı {1}. İskele gerek	{0}. Vida {1}. Hace falta un muelle
+{0}. Canı {1}. {2}	{0}. Vida {1}. {2}
+{0}. İskele gerek	{0}. Hace falta un muelle
+{0}. katman, {1}	Capa {0}, {1}
+Önce önceki katman	Primero la capa anterior
+Temizlendi. Yeniden gezersen ödülün yarısı. Eşik {0}, gücün {1}	Despejada. Si vuelves, la mitad del premio. Hacen falta {0}, tu fuerza {1}
+{0}. Eşik {1}, gücün {2}. Ödül {3}. Gereken {4}	{0}. Hacen falta {1}, tu fuerza {2}. Premio {3}. Requiere {4}
+{0}. Eşik {1}, gücün {2}. Ödül {3}	{0}. Hacen falta {1}, tu fuerza {2}. Premio {3}
+Çanta, {0} eşya	Bolsa, {0} objetos
+{0} güç, {1} can, en çok {2}. {3}	{0} de fuerza, {1} de vida, máximo {2}. {3}
+{0} güç. {1}	{0} de fuerza. {1}
+Can iksiri iç	Beber el elixir de vida
+{0} tane. Lider 12 can kazanır, eylem istemez	Tienes {0}. Tu líder gana 12 de vida, no gasta acción
+{0}. Sende var	{0}. Lo tienes
+{0}. Çanta dolu	{0}. Bolsa llena
+Zanaat tezgâhın yok	No tienes taller
+Teklifler	Ofertas
+Yarısı, liderle	La mitad, con el líder
+Bütün ordu, liderle	Todo el ejército, con el líder
+Yalnız lider	Solo el líder
+Yarısı, lidersiz	La mitad, sin el líder
+Bütün ordu, lidersiz	Todo el ejército, sin el líder
+Sur ve ordu	Muralla y ejército
+Kaynak ve özel binalar	Recursos y edificios especiales
+Dikilitaş ve söylenti	Obelisco y rumores
+Karakolu güçlendir, 2 taş	Reforzar el puesto, 2 de piedra
+Pazara git, {0} kaynağa 1 {1}	Ir al mercado, {0} recursos por 1 {1}
+Ne veriyorsun?	¿Qué das?
+Kaç tane?	¿Cuántos?
+{0}Takas öner	{0}Ofrecer un trueque
+{0}Casus gönder	{0}Enviar un espía
+Neyi öğrensin?	¿Qué debe averiguar?
+{0}5 turluk ittifak öner	{0}Proponer una alianza de 5 turnos
+{0}Barış satın al, 3 tur	{0}Comprar la paz, 3 turnos
+2 özel kaynak	2 recursos especiales
+Ne öneriyorsun?	¿Qué ofreces?
+{0}Abluka kur	{0}Montar un bloqueo
+{0} oyuncusuna kaynak ver	Dar recursos a {0}
+Çıkarma yap, antlaşma bozulur	Desembarcar, se rompe el tratado
+Çıkarma yap	Desembarcar
+Kim gitsin?	¿Quién va?
+{0}, dost	{0}, aliada
+{0} gece uzakta	a {0} noches
+karakol {0} güç	puesto {0} de fuerza
+muhafızı {0} güç	guardián {0} de fuerza
+antlaşma {0} tur daha	tratado {0} turnos más
+savunması {0} güç	defensa {0} de fuerza
+suru {0}	muralla {0}
+kaynağı {0}	recursos {0}
+dikilitaşı {0}. aşamada	obelisco en la etapa {0}
+bugün görüldü	visto hoy
+{0} tur önce görüldü	visto hace {0} turnos
+{0}, sustu	{0}, en calma
+{0}, {1} güç gerek. {2} puan. {3}	{0}, hacen falta {1} de fuerza. {2} puntos. {3}
+{0}, {1} güç	{0}, {1} de fuerza
+{0}. Yenen {1} puan alır	{0}. Quien la venza gana {1} puntos
+Söylenti yay	Difundir un rumor
+1 özel kaynak. Yayan belli olmaz	1 recurso especial. Nadie sabe quién lo difundió
+{0}, yüzde {1}	{0}, {1} por ciento
+Hangi söylenti?	¿Qué rumor?
+{0} uyansın	Despertar: {0}
+2 eylem, 3 özel kaynak	2 acciones, 3 recursos especiales
+Açık deniz	Mar abierto
+Ordun {0} yolunda	Tu ejército va hacia {0}
+Bu gece varır	Llega esta noche
+{0} gece sonra varır	Llega en {0} noches
+{0}. {1}. çağ. {2} köylü. Sur {3}. Ocak {4}. Ordu {5} birim. {6}.	{0}. Edad {1}. {2} aldeanos. Muralla {3}. Hogar {4}. Ejército {5} unidades. {6}.
+Rakiplerim	Mis rivales
+{0}, {1}, {2} puan	{0}, {1}, {2} puntos
+Henüz bir şey olmadı.	Todavía no ha pasado nada.
+{0} puan, takım {1}, {2}, hazır	{0} puntos, equipo {1}, {2}, listo
+{0} puan, takım {1}, {2}	{0} puntos, equipo {1}, {2}
+{0} puan, {1}, hazır	{0} puntos, {1}, listo
+{0} puan, {1}	{0} puntos, {1}
+{0}. tur, son tur {1}. Hedef {2} puan. {3}	Turno {0}, último turno {1}. Meta {2} puntos. {3}
+Kıyı Hakimiyeti	Dominio de la Costa
+Adanda köy kur, vahşi bölgeyi keşfet, ticaret yap ya da takımadayı ele geçir.	Funda una aldea en tu isla, explora la zona salvaje, comercia o conquista el archipiélago.
+Herkes bir adada 3 köylüyle ve kaynaksız başlar. Turlar aynı anda oynanır: her turda 3, Donanma Çağı ile 4 eylem hakkın olur. Herkes turunu bitirince gece çözülür.	Todos empiezan en una isla con 3 aldeanos y sin recursos. Los turnos se juegan a la vez: tienes 3 acciones por turno, 4 desde la Edad Naval. Cuando todos terminan, se resuelve la noche.
+Köylülerin her gece odun, taş ya da erzak getirir. İlk üç turda köylü başına 2, sonra kampın yoksa 1. Kamp kurdukça 2, 3 ve 4 olur. Köylünün işini değiştirmek eylem istemez.	Cada noche tus aldeanos traen madera, piedra o comida. En los tres primeros turnos 2 por aldeano, luego 1 si no hay campamento. Con campamentos pasa a 2, 3 y 4. Cambiar de trabajo a un aldeano no gasta acción.
+İkinci geceden başlayarak her köylü 1 erzak yer. Erzak yetmezse ertesi gün 1 eylem hakkın azalır, çok köylü aç kalırsa biri köyden ayrılır.	Desde la segunda noche cada aldeano come 1 de comida. Si no alcanza, al día siguiente tienes 1 acción menos, y si muchos pasan hambre uno se va.
+Dört çağ vardır: Kamp, Yerleşke, Donanma ve Hâkimiyet. Her çağ yeni bina, birim ve gemi açar, 10 puan verir. Çağ atlarken iki yoldan birini seçersin.	Hay cuatro edades: Campamento, Asentamiento, Naval y Dominio. Cada una abre edificios, unidades y barcos nuevos y da 10 puntos. Al avanzar eliges uno de dos caminos.
+Sekiz ortak binanın her birinin üç seviyesi, her adanın kendine özgü üç özel binası, üç birimi, iki kıyı savunması ve bir lideri vardır.	Cada uno de los ocho edificios comunes tiene tres niveles, y cada isla tiene sus tres edificios especiales, tres unidades, dos defensas costeras y un líder.
+Liderin adanın beş katmanlı vahşi bölgesini gezer. Liderin gücü, eşyaları ve şansı eşiği geçerse ganimeti alırsın; geçmezse canından verip devam eder ya da geri çekilirsin. Lider düşerse o günün ganimeti yolda kalır, köydeki kaynaklara bir şey olmaz.	Tu líder explora la zona salvaje de la isla, de cinco capas. Si su fuerza, sus objetos y la suerte superan el umbral, te llevas el botín; si no, pagas con vida para seguir o te retiras. Si el líder cae, el botín del día se queda en el camino, los recursos de la aldea están a salvo.
+Derin katmanlar kaynak ya da eşya ister. Tek kullanımlık eşyalar harcanır, kalıcılar sende kalır. Üçüncü ve beşinci katman lideri seviye atlatır, dördüncü katman adaya özel ekipmanı verir.	Las capas profundas piden recursos u objetos. Los de un solo uso se gastan, los duraderos se quedan contigo. La tercera y la quinta capa suben de nivel a tu líder, la cuarta da el equipo propio de la isla.
+İskele kurunca pazara gidersin: boş bir adada 3 odun, taş ya da erzak verip oranın özel kaynağından 1 alırsın. Oyunculara da takas, ittifak ve barış önerebilirsin. Antlaşma varken saldıran 10 puan kaybeder, 3 tur pazara giremez.	Con un muelle puedes ir al mercado: en una isla vacía das 3 de madera, piedra o comida y recibes 1 de su recurso especial. También puedes ofrecer a los jugadores trueques, alianzas y paz. Quien ataca con un tratado pierde 10 puntos y no entra al mercado durante 3 turnos.
+Donanma Çağı'nda çıkarma gemisiyle ordunu yollarsın. Komşu ada 1, uzak ada 2 gece sürer. Boş adada muhafızı, rakip adada orduyu, suru ve ocağı yenmen gerekir. Sur yıkılırsa yağma olur, ocak sıfırlanırsa ada el değiştirir.	En la Edad Naval envías tu ejército en un barco de desembarco. A una isla vecina tarda 1 noche, a una lejana 2. En una isla vacía debes vencer al guardián, en la de un rival al ejército, la muralla y el hogar. Si cae la muralla hay saqueo, si el hogar llega a cero la isla cambia de dueño.
+Savaşta her 8 güç karşı taraftan 1 birim düşürür. Artan güç sura, sur bitince ocağa vurur. Ağır birimler sura iki kat vurur.	En combate cada 8 de fuerza eliminan 1 unidad del otro bando. La fuerza sobrante golpea la muralla y, cuando cae, el hogar. Las unidades pesadas golpean el doble a las murallas.
+Rakiplerin köyünde ne olduğunu ancak casusla öğrenirsin. Söylenti yayılıp yüzde yüze varınca bir efsane uyanır: Donmuş Yürüyenler, Kara Yelken Armadası, Obsidyen Kolordusu ya da Zehirli Sürü. Son darbeyi vuran büyük puan alır.	Solo con espías sabes qué pasa en las aldeas rivales. Cuando un rumor llega al cien por cien despierta una leyenda: los Caminantes Helados, la Armada de Velas Negras, la Legión de Obsidiana o el Enjambre Venenoso. Quien da el último golpe gana muchos puntos.
+Puan: çağ 10, bina seviyesi 3, yeni katman 3, ada 15, Kurucu Yazıtı 8, oyuncularla takas 3, pazar 2, sur yıkmak 5, baskını püskürtmek 3, efsane 15 ile 20, felaket adasını susturmak 15.	Puntos: edad 10, nivel de edificio 3, capa nueva 3, isla 15, Inscripción Fundadora 8, trueque con jugadores 3, mercado 2, romper una muralla 5, rechazar un asalto 3, leyenda de 15 a 20, calmar una isla del desastre 15.
+Üç yolla kazanılır: hedef puana ulaşmak, Takımada Dikilitaşı'nın üç aşamasını bitirip bir gece daha korumak ya da adaların yarıdan fazlasını almak. Son tur bitince puanı çok olan kazanır.	Se gana de tres formas: llegar a la meta de puntos, terminar las tres etapas del Obelisco del Archipiélago y defenderlo una noche más, o tomar más de la mitad de las islas. Al acabar el último turno gana quien tenga más puntos.
+Takımlı oyunda arkadaşlar aynı adada ayrı köy kurar, birlikte savunur, birbirine karşılıksız kaynak verir. Puanlar toplanır.	En equipo, los compañeros fundan aldeas separadas en la misma isla, defienden juntos y se dan recursos sin pedir nada. Los puntos se suman.
+{0}, {1} can. {2}. {3}. Özel kaynağı {4}. {5}.	{0}, {1} de vida. {2}. {3}. Recurso especial: {4}. {5}.
+Dünya: {0}	Mundo: {0}
+Efsane: {0}	Leyenda: {0}
+{0}. Gücü {1}, yenen {2} puan alır.	{0}. Fuerza {1}, quien la venza gana {2} puntos.
+İki takım	Dos equipos
+Ada sayısı	Número de islas
+Tur sayısı	Número de turnos
+Adan {0}. Liderin {1}. {2}. {3}.	Tu isla es {0}. Tu líder es {1}. {2}. {3}.
+Takım arkadaşların: {0}.	Tus compañeros: {0}.
+çelik	acero
+kara barut	pólvora negra
+şifalı reçine	resina curativa
+saf cevher	mineral puro
+kürk	piel
+zehir özü	esencia de veneno
+bakır dişli	engranajes de cobre
+Kurucu Yazıtı	Inscripción Fundadora
+Demir Kıyı	Costa de Hierro
+Kızıl Kanyon	Cañón Rojo
+Kılıç Ustası	Maestro de la Espada
+Çelik kılıçla başlar, keşifte ve baskında 3 güç fazladır	Empieza con una espada de acero, 3 más de fuerza al explorar y asaltar
+Baskına gelen her gece karşı darbe yer, 4 güç kaybeder	Todo asaltante recibe un contragolpe y pierde 4 de fuerza
+Kristal Kayalıkları	Acantilados de Cristal
+Yankılı Kule	Torre del Eco
+Kristal Okuyucu	Lector de Cristales
+Soğuktan etkilenmez, keşifte 1 kristal fazla bulur	El frío no le afecta, halla 1 cristal más al explorar
+Zehrin ve soğuğun zararı yarıya iner	El veneno y el frío dañan la mitad
+Barut Koyu	Cala de la Pólvora
+Korsan	Pirata
+Batık İskele	Muelle Hundido
+Uzak adaya 1 gecede varır, iskeleyi yarı fiyata kurar	Llega a islas lejanas en 1 noche, construye el muelle a mitad de precio
+Üç gecede bir kıyıya sandık vurur	Cada tres noches llega un cofre a la costa
+Yeşil Kök	Raíz Verde
+Kızılçam Korusu	Pinar Rojo
+Bitki Hekimi	Herborista
+Her gece 4 can yeniler	Recupera 4 de vida cada noche
+Köy her gece 1 erzak az yer	La aldea come 1 de comida menos cada noche
+Derin Damar	Veta Profunda
+Madenci	Minero
+Çökmüş Galeri	Galería Hundida
+Damar Kazıcısı	Excavador de Vetas
+İkinci ve üçüncü katmanın ödülü iki kattır	La segunda y la tercera capa dan el doble de botín
+Fırtına ve don köye zarar vermez	Las tormentas y las heladas no dañan la aldea
+Ak Sırt	Cresta Blanca
+Avcı	Cazador
+Donmuş Geçit	Paso Helado
+Kuzey Avcısı	Cazador del Norte
+Soğuktan etkilenmez, her keşifte 2 erzak getirir	El frío no le afecta, trae 2 de comida de cada exploración
+Adaya çıkan düşmanın gücü dörtte bir düşer	El enemigo que desembarca pierde un cuarto de su fuerza
+Altın İskele	Muelle Dorado
+Tüccar	Mercader
+Eski Gümrük	Antigua Aduana
+Kervanbaşı	Jefe de Caravana
+İskelesi olmadan pazara gider, her ticarette 2 puan fazla alır	Va al mercado sin muelle, gana 2 puntos más en cada trueque
+Her gece 1 odun, taş ya da erzak gelir	Cada noche llega 1 de madera, piedra o comida
+Boz Sazlık	Juncal Gris
+Çürük Bataklık	Pantano Podrido
+Simya İzcisi	Explorador Alquimista
+Zehirden etkilenmez, kıyı savunmasını yarı fiyata kurar	El veneno no le afecta, construye defensas costeras a mitad de precio
+Casuslar binaların yarısını göremez	Los espías no ven la mitad de los edificios
+Çark Tepesi	Colina del Engranaje
+Mühendis	Ingeniero
+Saat Kulesi	Torre del Reloj
+Her yeni binada 1 odun az öder	Paga 1 de madera menos por cada edificio nuevo
+Üç turda bir 1 eylem hakkı fazladır	1 acción extra cada tres turnos
+Bazalt Hisarı	Bastión de Basalto
+Tapınak	Templo
+Mühürlü Zindan	Mazmorra Sellada
+Kalıntı Muhafızı	Guardián de Reliquias
+Dikilitaşta 1 özel kaynak az ödenir	El obelisco cuesta 1 recurso especial menos
+Surlara 10 ekler	Añade 10 a las murallas
+Ocak ve kulübeler	Hogar y cabañas
+5 köylülük yer, ocak 50	Sitio para 5 aldeanos, hogar 50
+7 köylülük yer, ocak 75	Sitio para 7 aldeanos, hogar 75
+9 köylülük yer, ocak 100	Sitio para 9 aldeanos, hogar 100
+Oduncu kampı	Campamento de leñadores
+Oduncu başına 2 odun	2 de madera por leñador
+Oduncu başına 3 odun	3 de madera por leñador
+Oduncu başına 4 odun	4 de madera por leñador
+Taş ocağı	Cantera
+Taşçı başına 2 taş	2 de piedra por cantero
+Taşçı başına 3 taş	3 de piedra por cantero
+Taşçı başına 4 taş	4 de piedra por cantero
+Tarla	Granja
+Çiftçi başına 2 erzak	2 de comida por granjero
+Çiftçi başına 3 erzak	3 de comida por granjero
+Çiftçi başına 4 erzak	4 de comida por granjero
+Zanaat tezgâhı	Taller
+Eşya yapılır	Fabrica objetos
+Eşyalar 1 kaynak ucuz	Los objetos cuestan 1 recurso menos
+Eşyalar 2 kaynak ucuz	Los objetos cuestan 2 recurso menos
+Kıyı iskelesi	Muelle
+Gemi yapılır	Construye barcos
+Gemiler 1 odun ucuz	Los barcos cuestan 1 de madera menos
+Gemiler 2 odun ucuz	Los barcos cuestan 2 de madera menos
+Sur ve nöbet kulesi	Muralla y torre de vigía
+Sur 20	Muralla 20
+Sur 35	Muralla 35
+Sur 50	Muralla 50
+Kıyı enkazı	Restos en la costa
+İki gecede bir 1 odun, taş ya da erzak ile 1 malzeme getirir	Cada dos noches trae 1 de madera, piedra o comida y 1 de material
+Özel damar çukuru	Pozo de la veta especial
+Her gece adanın özel kaynağından 1 çıkarır	Extrae cada noche 1 del recurso especial de la isla
+Çelik Dökümhanesi	Fundición de Acero
+Liderin gücüne {v} ekler	Añade {v} a la fuerza de tu líder
+Liderin gücüne {0} ekler	Añade {0} a la fuerza de tu líder
+Talim Alanı	Campo de Entrenamiento
+Her birime {v} güç verir	Da {v} de fuerza a cada unidad
+Her birime {0} güç verir	Da {0} de fuerza a cada unidad
+Savaş Borusu Kulesi	Torre del Cuerno de Guerra
+Baskına giden orduya {v} güç verir	Da {v} de fuerza al ejército que asalta
+Baskına giden orduya {0} güç verir	Da {0} de fuerza al ejército que asalta
+Kristal Ocağı	Fragua de Cristal
+Sura {v} ekler	Añade {v} a la muralla
+Sura {0} ekler	Añade {0} a la muralla
+Serap Sunağı	Altar del Espejismo
+Casusu yüzde {v} yakalar	Atrapa espías el {v} por ciento de las veces
+Casusu yüzde {0} yakalar	Atrapa espías el {0} por ciento de las veces
+İlim Kubbesi	Cúpula del Saber
+Lidere 2 güç, sura {v} verir	Da 2 de fuerza al líder y {v} a la muralla
+Lidere 2 güç, sura {0} verir	Da 2 de fuerza al líder y {0} a la muralla
+Barut Mahzeni	Bodega de Pólvora
+Sura vuran orduya {v} güç verir, barut fıçısı 1 kaynak ucuz	Da {v} de fuerza contra murallas, los barriles de pólvora cuestan 1 recurso menos
+Sura vuran orduya {0} güç verir, barut fıçısı 1 kaynak ucuz	Da {0} de fuerza contra murallas, los barriles de pólvora cuestan 1 recurso menos
+Hızlı Tersane	Astillero Veloz
+Uzak adaya 1 gecede varılır, baskında {v} kaynak fazla yağmalanır	Las islas lejanas quedan a 1 noche, los asaltos saquean {v} recursos más
+Uzak adaya 1 gecede varılır, baskında {0} kaynak fazla yağmalanır	Las islas lejanas quedan a 1 noche, los asaltos saquean {0} recursos más
+Kaçakçı Pazarı	Mercado de Contrabando
+Pazarda 2 kaynağa özel kaynak alınır, {v} malzeme de gelir	En el mercado 2 recursos compran uno especial, más {v} de material
+Pazarda 2 kaynağa özel kaynak alınır, {0} malzeme de gelir	En el mercado 2 recursos compran uno especial, más {0} de material
+Şifa Çadırı	Tienda de Curación
+Lider her gece {v} can yeniler	El líder recupera {v} de vida cada noche
+Lider her gece {0} can yeniler	El líder recupera {0} de vida cada noche
+Simya Bahçesi	Jardín Alquímico
+{v} gecede bir panzehir ya da can iksiri verir	Cada {v} noches da un antídoto o un elixir de vida
+{0} gecede bir panzehir ya da can iksiri verir	Cada {0} noches da un antídoto o un elixir de vida
+Gizli Ağaç Gözcüsü	Vigía Oculto del Árbol
+Keşifte tehdidin eşiği {v} düşer	Baja en {v} el umbral de las amenazas al explorar
+Keşifte tehdidin eşiği {0} düşer	Baja en {0} el umbral de las amenazas al explorar
+Derin Kuyu Ocağı	Mina de Pozo Profundo
+Her gece {v} taş, 1 saf cevher çıkarır	Extrae cada noche {v} de piedra y 1 de mineral puro
+Her gece {0} taş, 1 saf cevher çıkarır	Extrae cada noche {0} de piedra y 1 de mineral puro
+Usta Atölye	Taller Maestro
+Bina yükseltmek {v} taş ucuz	Mejorar edificios cuesta {v} de piedra menos
+Bina yükseltmek {0} taş ucuz	Mejorar edificios cuesta {0} de piedra menos
+Zırhlı Kasa	Bóveda Blindada
+Baskında kaynakların yüzde {v} kadarı korunur	El {v} por ciento de tus recursos está a salvo en los asaltos
+Baskında kaynakların yüzde {0} kadarı korunur	El {0} por ciento de tus recursos está a salvo en los asaltos
+Kürk İşliği	Peletería
+{v} gecede bir 2 kürk verir, soğuk lidere işlemez	Cada {v} noches da 2 de piel, el frío no afecta al líder
+{0} gecede bir 2 kürk verir, soğuk lidere işlemez	Cada {0} noches da 2 de piel, el frío no afecta al líder
+Avcı Kulübesi	Cabaña del Cazador
+Her gece {v} erzak, 1 kürk getirir	Trae cada noche {v} de comida y 1 de piel
+Her gece {0} erzak, 1 kürk getirir	Trae cada noche {0} de comida y 1 de piel
+Buz Duvarı	Muro de Hielo
+Büyük Ticaret Limanı	Gran Puerto Comercial
+Pazara gitmek eylem hakkı istemez, turda {v} kez	Ir al mercado no gasta acción, {v} veces por turno
+Pazara gitmek eylem hakkı istemez, turda {0} kez	Ir al mercado no gasta acción, {0} veces por turno
+Takas Evi	Casa de Cambio
+Oyuncularla her takasta {v} puan fazla	{v} puntos más en cada trueque con jugadores
+Oyuncularla her takasta {0} puan fazla	{0} puntos más en cada trueque con jugadores
+Kiralık Muhafız Hanı	Posada de Guardias
+Köyün savunmasına {v} güç verir	Da {v} de fuerza a la defensa de la aldea
+Köyün savunmasına {0} güç verir	Da {0} de fuerza a la defensa de la aldea
+Zehir Kazanı	Caldero de Veneno
+Bataklık Kapanı	Trampa del Pantano
+Adaya çıkan düşman {v} güç kaybeder	El enemigo que desembarca pierde {v} de fuerza
+Adaya çıkan düşman {0} güç kaybeder	El enemigo que desembarca pierde {0} de fuerza
+Gaz Feneri	Farol de Gas
+Gece yaratıkları ve korsanlar gelmez, sura {v} ekler	Bestias nocturnas y saqueadores no vienen, añade {v} a la muralla
+Gece yaratıkları ve korsanlar gelmez, sura {0} ekler	Bestias nocturnas y saqueadores no vienen, añade {0} a la muralla
+Mekanik Kule	Torre Mecánica
+Dürbün Evi	Casa del Catalejo
+Komşu adaların seferlerini ve sahte söylentiyi haber verir, casusu yüzde {v} yakalar	Avisa de las expediciones vecinas y los rumores falsos, atrapa espías el {v} por ciento de las veces
+Komşu adaların seferlerini ve sahte söylentiyi haber verir, casusu yüzde {0} yakalar	Avisa de las expediciones vecinas y los rumores falsos, atrapa espías el {0} por ciento de las veces
+Otomatik Değirmen	Molino Automático
+Her gece {v} odun, {v} erzak üretir	Produce cada noche {v} de madera y {v} de comida
+Her gece {0} odun, {1} erzak üretir	Produce cada noche {0} de madera y {1} de comida
+Obsidyen Fırını	Horno de Obsidiana
+Ağır birimlere {v} güç verir	Da {v} de fuerza a las unidades pesadas
+Ağır birimlere {0} güç verir	Da {0} de fuerza a las unidades pesadas
+Taş Nöbetçi Kulesi	Torre del Centinela de Piedra
+Yazıt Arşivi	Archivo de Inscripciones
+Dikilitaşta {v} özel kaynak az ödenir	El obelisco cuesta {v} recursos especiales menos
+Dikilitaşta {0} özel kaynak az ödenir	El obelisco cuesta {0} recursos especiales menos
+Kızıl Kalkanlı	Escudero Rojo
+Ciritçi	Jabalinero
+Kristal Muhafız	Guardia de Cristal
+Kıvılcım Atıcı	Tirador de Chispas
+Kristal Topu	Cañón de Cristal
+Pala Tayfası	Tripulante con Sable
+Çifte Tabancalı	Pistolero Doble
+Seyyar Top	Cañón de Campaña
+Kızılçam İzcisi	Explorador del Pinar
+Reçine Okçusu	Arquero de Resina
+Kök Mancınığı	Catapulta de Raíces
+Demir Kazmacı	Piquero de Hierro
+Kundakçı	Incendiario
+Tünel Kazıcı	Excavador de Túneles
+Buzul Mızrakçısı	Lancero Glacial
+Kırağı Okçusu	Arquero de Escarcha
+Ayı Süvarisi	Jinete de Oso
+Kiralık Kılıç	Espada a Sueldo
+Kervan Arbaletçisi	Ballestero de Caravana
+Zırhlı Araba	Carro Blindado
+Sazlık Kargıcısı	Lancero del Juncal
+Üfleme Borucu	Cerbatanero
+Asit Atıcı	Lanzador de Ácido
+Çarklı Piyade	Soldado Mecánico
+Kurmalı Arbaletçi	Ballestero Mecánico
+Buharlı Şahmerdan	Ariete de Vapor
+Taş Bekçisi	Vigía de Piedra
+Lav Sapanı	Hondero de Lava
+Obsidyen Golem	Gólem de Obsidiana
+Ticaret gemisi	Barco mercante
+Pazara gider, oyunculara takas götürür	Va al mercado, lleva trueques a los jugadores
+Casus teknesi	Bote espía
+Bir adanın surunu, ordusunu ya da kaynağını öğrenir	Averigua la muralla, el ejército o los recursos de una isla
+Savaş gemisi	Barco de guerra
+30 can, 8 güç. Kıyını korur, abluka kurar, çıkarmaya eşlik eder	30 de vida, 8 de fuerza. Protege tu costa, bloquea, escolta desembarcos
+Çıkarma gemisi	Barco de desembarco
+Orduyu başka adaya taşır	Lleva el ejército a otra isla
+Mızraklı Barikat	Barricada de Lanzas
+Çıkarmanın gücü 5 düşer	Los desembarcos pierden 5 de fuerza
+Çıkarmanın gücü 6 düşer	Los desembarcos pierden 6 de fuerza
+Çıkarmanın gücü 3 düşer	Los desembarcos pierden 3 de fuerza
+Çıkarmanın gücü 4 düşer	Los desembarcos pierden 4 de fuerza
+Savunmaya 4 güç	4 de fuerza en defensa
+Savunmaya 6 güç	6 de fuerza en defensa
+Kristal Ayna Çiti	Cerca de Espejos
+Casusu yüzde 80 yakalar	Atrapa espías el 80 por ciento de las veces
+Yankı Çanı	Campana del Eco
+Yola çıkan çıkarmayı haber verir	Avisa de los desembarcos en camino
+Sualtı Fıçısı	Barril Submarino
+Sahte Liman Feneri	Faro Falso
+Çıkarma ilk gelişinde 1 gece gecikir	El primer desembarco llega 1 noche tarde
+Dikenli Çalı Duvarı	Muro de Espinos
+Reçine Tütsüsü	Incienso de Resina
+Çıkarmanın gücü dörtte bir düşer	Los desembarcos pierden un cuarto de su fuerza
+Demir Raylı Siper	Trinchera de Raíles
+Ağır birimler sura iki kat vuramaz	Las unidades pesadas no golpean el doble a la muralla
+Çökertme Tüneli	Túnel de Derrumbe
+Ağır birimle gelen çıkarmanın gücü 5 düşer	Los desembarcos con unidades pesadas pierden 5 de fuerza
+Buz Kazığı Hattı	Línea de Estacas de Hielo
+Çığ Tuzağı	Trampa de Avalancha
+Zincirli Liman Ağzı	Bocana Encadenada
+Baskında yağma yarıya iner	Los asaltos saquean solo la mitad
+Gümrük Kulesi	Torre de Aduanas
+Asitli Hendek	Foso de Ácido
+Çamur Tuzağı	Trampa de Barro
+Kurmalı Kapan	Cepo de Resorte
+Çarklı Kapı	Puerta de Engranajes
+Ocağın direncine 15 ekler	Añade 15 al hogar
+Obsidyen Dikeni	Púas de Obsidiana
+Lav Hendeği	Foso de Lava
+Meşale	Antorcha
+Karanlıkta ve soğukta 3 güç. Barut yakınında 3 can yakar	3 de fuerza en la oscuridad y el frío. Junto a la pólvora quema 3 de vida
+Kürk pelerin	Capa de piel
+Soğuk işlemez, soğuk katmanda 3 güç. Bataklıkta 1 güç eksiltir	El frío no daña, 3 de fuerza en capas frías. En el pantano 1 de fuerza menos
+Demir kalkan	Escudo de hierro
+Yenilince 4 can az gider, hayvana ve askere karşı 2 güç. Bataklıkta 1 erzak yer	Pierdes 4 menos de vida si te vencen, 2 de fuerza contra bestias y soldados. En el pantano gasta 1 de comida
+Çelik kılıç	Espada de acero
+Lidere 4 güç, taş düşmana karşı 2	4 de fuerza para el líder, 2 contra enemigos de piedra
+Ağır balyoz	Mazo pesado
+Taş düşmana karşı 6 güç. Hızlı hayvana karşı 1 güç eksiltir	6 de fuerza contra enemigos de piedra. 1 de fuerza menos contra bestias veloces
+Kehribar mührü	Sello de ámbar
+Büyüye ve yankıya karşı 5 güç	5 de fuerza contra la magia y los ecos
+Zehre karşı 5 güç, zehirli tuzağı siler	5 de fuerza contra el veneno, anula una trampa venenosa
+Can iksiri	Elixir de vida
+İçince lider 12 can kazanır	El líder gana 12 de vida al beberlo
+Avcı ağı	Red de caza
+Hızlı hayvana karşı 4 güç, 1 erzak getirir. Dev düşmana işlemez	4 de fuerza contra bestias veloces, trae 1 de comida. No sirve contra gigantes
+Barut fıçısı	Barril de pólvora
+Baskında sura 25 vurur, kilitli kapıyı açar	En un asalto golpea la muralla con 25, abre puertas cerradas
+İzci dürbünü	Catalejo de explorador
+Katmanın eşiğini 1 düşürür	Baja en 1 el umbral de la capa
+İpek pelerin	Capa de seda
+Geri çekilince ganimet düşmez	No pierdes botín al retirarte
+Tuzak kiti	Juego antitrampas
+Tuzağa karşı 6 güç, kapanı söker	6 de fuerza contra trampas, desarma un cepo
+Ateş oku	Flecha de fuego
+Buzdan düşmana 5 güç	5 de fuerza contra enemigos de hielo
+Kızıl Çift Balta	Hachas Gemelas Rojas
+Baskında 3 güç daha	3 más de fuerza en los asaltos
+Kıvılcım Asası	Bastón de Chispas
+Sura 6 ekler	Añade 6 a la muralla
+Sura 15 ekler	Añade 15 a la muralla
+Çifte Çakmaklı	Pistolas de Chispa Gemelas
+Baskında 2 kaynak daha yağmalar	Los asaltos saquean 2 recursos más
+Reçine Yayı	Arco de Resina
+Her keşifte 4 can yeniler	Recupera 4 de vida en cada exploración
+Elmas Kazma	Pico de Diamante
+Göçük ve kaya zarar vermez	Los derrumbes y las rocas no dañan
+Kırağı Mızrağı	Lanza de Escarcha
+Soğuk zarar vermez	El frío no daña
+Mühürlü Hançer	Daga Sellada
+Lider düşse de ganimetin yarısı kalır	La mitad del botín se conserva aunque caiga el líder
+Zehirli Hançer	Daga Envenenada
+Zehir zarar vermez	El veneno no daña
+Kurmalı El Arbaleti	Ballesta Mecánica de Mano
+Tuzaklar zarar vermez	Las trampas no dañan
+Obsidyen Çekici	Martillo de Obsidiana
+Taş düşmana karşı 3 güç daha	3 más de fuerza contra enemigos de piedra
+Buz Kıran Pruva	Proa Rompehielos
+Buz ve fırtına gemilerini geciktirmez	El hielo y las tormentas no retrasan tus barcos
+Sessiz Kürek	Remos Silenciosos
+Casusunun yakalanma ihtimali yarıya iner	A tus espías los atrapan la mitad de las veces
+Yıldız Pusulası	Brújula Estelar
+Uzak adaya 1 gecede varılır	Las islas lejanas quedan a 1 noche
+Fırtına Çanı	Campana de Tormenta
+Gece olaylarının sura zararı yarıya iner	Los sucesos nocturnos dañan la mitad a la muralla
+Sahte Korsan Bayrağı	Bandera Pirata Falsa
+Kara Yelken sana saldırmaz	Las Velas Negras no te atacan
+Ateş Yağı Bombası	Bomba de Aceite Ardiente
+Baskında sura 15 vurur, efsaneye karşı 5 güç	Golpea murallas con 15 en los asaltos, 5 de fuerza contra leyendas
+Şifacı Tütsüsü	Incienso de Curandero
+Her savaşta 1 birim az kaybedersin	Pierdes 1 unidad menos en cada batalla
+Demir Halatlı Koçbaşı	Ariete de Cable de Hierro
+Ağır birimler 3 güç daha vurur	Las unidades pesadas golpean con 3 más de fuerza
+Altın Terazi	Balanza de Oro
+Her ticarette 1 odun, taş ya da erzak da gelir	Cada trueque trae también 1 de madera, piedra o comida
+Çelik Yaylı Arbalet	Ballesta de Muelle de Acero
+Menzilli birimlere 1 güç	1 de fuerza para unidades a distancia
+Sızdırmaz Ambar	Almacén Estanco
+Taşkında ve yosunda kaynak gitmez	Las inundaciones y las algas no te quitan recursos
+Usta Kazma	Pico Maestro
+Keşifte 1 özel kaynak daha çıkar	1 recurso especial más al explorar
+Yamaç Patikası	Sendero de la Ladera
+Vahşi domuz	Jabalí
+Eski Kamp	Campamento Viejo
+Çapulcu izci	Explorador saqueador
+Kanlı Boğaz	Garganta Sangrienta
+Demir pençeli kurt sürüsü	Lobos de garras de hierro
+Çökmüş Kışla	Cuartel en Ruinas
+Zırhlı iskelet nöbetçi	Centinela esqueleto con armadura
+Kanyon Zirvesi	Cima del Cañón
+Kızıl Kılıç Muhafızı	Guardián de la Espada Roja
+Dış Avlu	Patio Exterior
+Kaya yılanı	Serpiente de roca
+Kırık Merdiven	Escalera Rota
+Yankı tuzağı	Trampa de ecos
+Kapalı Kütüphane	Biblioteca Cerrada
+Yankı kapanı	Cepo de ecos
+Çatlak Kubbe	Cúpula Agrietada
+Uçan taş nöbetçiler	Centinelas de piedra voladores
+Tepe Gözlemevi	Observatorio de la Cima
+Kristal Gözcü	Vigía de Cristal
+Çakıllı Koy	Cala de Guijarros
+Yengeçler ve bir kaçakçı	Cangrejos y un contrabandista
+Kırık Fıçı Deposu	Depósito de Barriles Rotos
+Çürük iskele	Muelle podrido
+Batık Kalyon Güvertesi	Cubierta del Galeón Hundido
+Deniz yağmacısı	Saqueador marino
+Kaptan Kamarası	Camarote del Capitán
+Kurmalı top tuzağı	Trampa de cañón
+Mercan Mağarası	Cueva de Coral
+Zırhlı Korsan Kaptanı	Capitán Pirata Acorazado
+Dış Çalılık	Matorral Exterior
+Yaban tilkisi	Zorro salvaje
+Dere Kenarı	Orilla del Arroyo
+Dikenli sarmaşık	Zarzas espinosas
+Sık Orman	Bosque Espeso
+Dev yaban ayısı	Oso salvaje gigante
+Mantar Vadisi	Valle de los Hongos
+Uyutan spor bulutu	Nube de esporas somníferas
+Kök Tapınağı	Templo de las Raíces
+Ağaç Kabuğu Muhafızı	Guardián de Corteza
+Açık Ocak Ağzı	Boca de la Mina
+Gevşek kayalar	Rocas sueltas
+Eski Ray Hattı	Vieja Vía
+Yarasa sürüsü	Bandada de murciélagos
+Derin Tünel	Túnel Profundo
+Göçük ve gaz	Derrumbe y gas
+Kilitli Kasa Odası	Cámara Acorazada
+Taş golem	Gólem de piedra
+Ana Damar Çekirdeği	Corazón de la Veta Madre
+Dev Demir Golem	Gólem de Hierro Gigante
+Karlı Sahil	Playa Nevada
+Buz tilkisi	Zorro ártico
+Rüzgârlı Sırt	Cresta Ventosa
+İnce buz	Hielo fino
+Beyaz kurt sürüsü	Manada de lobos blancos
+Buz Mağarası	Cueva de Hielo
+Çığ ve buz yaratığı	Avalancha y criatura de hielo
+Sonsuz Kırağı Sunağı	Altar de la Escarcha Eterna
+İlk Donmuş Muhafız	Primer Guardián Helado
+Eski Rıhtım	Embarcadero Viejo
+Sokak hırsızı	Ladrón callejero
+Depo Avlusu	Patio del Almacén
+Bekçi köpekleri	Perros guardianes
+Kilitli Gümrük	Aduana Cerrada
+Mühürlü kasa tuzağı	Trampa de la caja sellada
+Yeraltı Mahzeni	Bodega Subterránea
+Paralı asker	Mercenario
+Altın Kasa Salonu	Sala de la Bóveda Dorada
+Eski Lonca Muhafızı	Viejo Guardián del Gremio
+Sazlık Kıyısı	Orilla de Juncos
+Sülükler ve çamur	Sanguijuelas y barro
+Yosunlu Geçit	Paso Musgoso
+Zehirli kurbağa	Rana venenosa
+Boz Bataklık	Pantano Gris
+Asit buharı ve timsah	Vapor ácido y un cocodrilo
+Çürük İskelet Tarlası	Campo de Huesos
+Zehirli sürünün öncüsü	Avanzada del enjambre venenoso
+Bataklık Kuyusu	Pozo del Pantano
+Dev Bataklık Sürüngeni	Reptil Gigante del Pantano
+Hurda Yığını	Montón de Chatarra
+Paslı tuzak	Trampa oxidada
+Eski Atölye	Taller Viejo
+Bozuk yaylı ok	Dardo de resorte averiado
+Dişli Koridoru	Pasillo de Engranajes
+Dönen bıçaklar	Cuchillas giratorias
+Kule Çatı Katı	Ático de la Torre
+Mekanik kukla nöbetçi	Marioneta centinela
+Saat Çekirdeği	Corazón del Reloj
+Dev Bronz Otomat	Autómata de Bronce Gigante
+Bazalt Sahili	Playa de Basalto
+Akrepler	Escorpiones
+Dış Taş Merdiven	Escalera Exterior de Piedra
+Alev tuzağı	Trampa de fuego
+Sütunlu Salon	Sala de las Columnas
+Taş mızrakçı	Lancero de piedra
+Mühürlü Kapı	Puerta Sellada
+İkiz taş muhafız	Guardianes gemelos de piedra
+Bazalt Taht Odası	Sala del Trono de Basalto
+Baş Taş Muhafız	Gran Guardián de Piedra
+Terk edilmiş kervan	Caravana abandonada
+Sıcak yeraltı pınarı	Manantial subterráneo caliente
+Kıyıya vuran eski sandık	Cofre viejo en la orilla
+Gizli cevher damarı	Veta de mineral oculta
+Kayıp haritacının günlüğü	Diario del cartógrafo perdido
+Dost avcı kampı	Campamento de cazadores amigos
+Rüzgârlı açık geçit	Paso abierto y ventoso
+Sağlam kalyon kalıntısı	Restos sanos de un galeón
+Kalıntı kırıntısı	Fragmento de reliquia
+Uysal yaban atı	Caballo salvaje manso
+Eski gözcü kulesi	Vieja torre de vigía
+Zengin şifa çalısı	Arbusto curativo
+Paslanmamış silah sandığı	Cofre de armas sin óxido
+Temiz yağmur birikintisi	Charca de agua de lluvia limpia
+Unutulmuş tünel	Túnel olvidado
+Kıyıya sığınan zanaatkâr	Artesano náufrago
+Sönmüş kamp ocağı	Hoguera apagada
+Bakır dişli kutusu	Caja de engranajes de cobre
+Güneşli sakin deniz	Mar tranquilo y soleado
+Mühürsüz eski depo	Viejo almacén sin sellar
+Yaralı gezgin tüccar	Mercader viajero herido
+Kilitli demir kapı	Puerta de hierro cerrada
+Sis içindeki fener	Farol en la niebla
+Aç kurt sürüsü	Manada de lobos hambrientos
+Terk edilmiş demirci ocağı	Herrería abandonada
+Yıkık köprü	Puente en ruinas
+Kaçakçı teknesi	Bote de contrabandista
+Hasta av köpeği	Perro de caza enfermo
+Eski gümrük nöbetçisi	Viejo guardia de aduanas
+Bozuk çınlayan kristal	Cristal resonante roto
+Tuzakçı çantası	Bolsa de trampero
+Batık tekne ipi	Cuerda de un bote hundido
+Kuzeyli kâşif	Explorador del norte
+Mühürlü kuyu	Pozo sellado
+Eski çan kulesi	Viejo campanario
+Kayıp köylü	Aldeano perdido
+Kırık top arabası	Carro de cañón roto
+Tarafsız denizci	Marinero neutral
+Sıcak taş çukuru	Hoyo de piedras calientes
+Taş düşen sandık	Cofre bajo rocas que caen
+Zehirli diken tuzağı	Trampa de espinas venenosas
+Çürük zemin	Suelo podrido
+Kaya kayması	Desprendimiento
+Sahte harabe işareti	Señal falsa de ruinas
+Sülükler ve bataklık sisi	Sanguijuelas y niebla del pantano
+Paslı ayı kapanı	Cepo de oso oxidado
+Gece çapulcusu	Merodeador nocturno
+Buzul çatlağı	Grieta del glaciar
+Yanlış kristal	Cristal equivocado
+Zehirli yosun	Algas venenosas
+Kuşatılmış kamp	Campamento sitiado
+Fırtına patlaması	Estallido de tormenta
+Kopan sırt çantası kayışı	Correa de mochila rota
+Korkmuş köylüler	Aldeanos asustados
+Yaban arısı sürüsü	Enjambre de abejas salvajes
+Kör duman	Humo cegador
+Çatlak zırh	Armadura agrietada
+Su baskını	Inundación
+Uyanan sessiz muhafız	Despierta el guardián silencioso
+Kırık Kılıç Anıtı	Monumento de la Espada Rota
+Eski Düello Alanı	Viejo Campo de Duelo
+Kızıl Sancak Çadırı	Tienda del Estandarte Rojo
+Fısıldayan Taş Çember	Círculo de Piedras Susurrantes
+Kırık Küre Odası	Sala del Orbe Roto
+Mühürlü Kristal Sandığı	Cofre de Cristal Sellado
+Gizli Barut Mahzeni	Bodega de Pólvora Oculta
+Eski Korsan Haritası	Viejo Mapa Pirata
+Kıyı Pususu	Emboscada en la Costa
+Yaşlı Şifacı Kulübesi	Cabaña del Viejo Curandero
+Zehirli Sarmaşık Geçidi	Paso de la Hiedra Venenosa
+Kuş Yuvası Ağacı	Árbol de los Nidos
+Raylı Vagon İnişi	Bajada en Vagoneta
+Mühürlü Kasa Kapısı	Puerta de Bóveda Sellada
+Gazlı Ocak Dibi	Fondo de Mina con Gas
+Donmuş Kervan	Caravana Congelada
+Buzdan Köprü	Puente de Hielo
+Kırağı Taşındaki İz	Marca en la Piedra Helada
+Batık Gümrük Kasası	Caja de Aduana Hundida
+Eski Pazar Tartısı	Vieja Balanza del Mercado
+Kiralık Gözcü Hanı	Posada de Vigías
+Çürük Kayık İskelesi	Embarcadero Podrido
+Kabarcıklı Gaz Çukuru	Pozo de Gas Burbujeante
+Kurbağa Sunağı	Altar de las Ranas
+Kurmalı Dişli Kapı	Puerta Mecánica
+Eski Dürbün Kulesi	Vieja Torre del Catalejo
+Paslı Otomat	Autómata Oxidado
+Taş Mühür Odası	Cámara del Sello de Piedra
+Sıcak Lav Çatlağı	Grieta de Lava Caliente
+Kurucu Tahtı	Trono del Fundador
+Kuzey ayazı	Helada del norte
+Bu gece kürkü ve meşalesi olmayan lider 5 can kaybeder	Esta noche el líder sin piel ni antorcha pierde 5 de vida
+Deniz sisi	Niebla marina
+Bu gece casuslar bir şey göremez, Dürbün Evi olan etkilenmez	Esta noche los espías no ven nada, salvo con una Casa del Catalejo
+Kıyıya vuran enkaz	Restos en la orilla
+İki adaya odun ve özel kaynak vurdu	Llegaron madera y un recurso especial a dos islas
+Bu gece köylere 15 güçle kurtlar iner	Esta noche bajan lobos a las aldeas con 15 de fuerza
+Altın rüzgâr	Viento dorado
+Bu tur her ticaret 4 puan fazla verir	Este turno cada trueque da 4 puntos más
+Fırtınalı deniz	Mar tormentoso
+Yoldaki gemiler 1 gece gecikir	Los barcos en ruta se retrasan 1 noche
+Bereketli hasat	Buena cosecha
+Bu gece her tarla 2 erzak fazla verir	Esta noche cada granja da 2 más de comida
+Bu gece Kehribar mührü olmayan lider 4 can kaybeder	Esta noche el líder sin Sello de ámbar pierde 4 de vida
+Kayıp harabe haritası	Mapa de ruinas perdido
+Bu tur keşifte özel kaynak iki kat çıkar	Este turno explorar da el doble de recursos especiales
+Yağmacı teknesi	Lancha saqueadora
+Bu gece suru 20 olmayan en zayıf köyden 2 kaynak çalınır	Esta noche roban 2 recursos a la aldea más débil con muralla menor de 20
+Maden damarı	Filón rico
+Bu gece her taş ocağı 2 taş fazla verir	Esta noche cada cantera da 2 más de piedra
+Sessiz gece	Noche tranquila
+Bu gece yaratık gelmez, liderler 5 can dinlenir	Esta noche no vienen bestias, los líderes recuperan 5 de vida
+Kor ve toz yağmuru	Lluvia de brasas y ceniza
+Kızıl Krater patladı. Tarlalar bu gece 1 erzak az verir	El Cráter Rojo entró en erupción. Las granjas dan esta noche 1 menos de comida
+Kor fırtınası	Tormenta de brasas
+Kızıl Krater patladı. Bu gece bütün surlar 5 zarar görür	El Cráter Rojo entró en erupción. Esta noche todas las murallas sufren 5 de daño
+Kıyı taşkını	Inundación costera
+Uğuldayan Resif kabardı. Surlar 5 zarar görür, her kıyıdan 1 kaynak gider	El Arrecife Aullante se agitó. Las murallas sufren 5 de daño, cada costa pierde 1 recurso
+Deniz girdabı	Remolino marino
+Uğuldayan Resif kabardı. Bu gece savaş gemileri 10 can kaybeder	El Arrecife Aullante se agitó. Esta noche los barcos de guerra pierden 10 de vida
+Ada içi baskın	Ataque desde el interior
+Bu gece üçüncü katmanı temizlenmemiş adalarda yaratıklar köye iner	Esta noche las bestias bajan a las aldeas cuya tercera capa no esté despejada
+Buz dağı	Iceberg
+Bu gece uzak adalara giden gemiler 1 gece gecikir	Esta noche los barcos a islas lejanas se retrasan 1 noche
+Kayıp kargo	Carga perdida
+Bu gece denizde gemisi olan bir köy 3 kaynak bulur	Esta noche una aldea con barco halla 3 recursos
+Uygun akıntı	Corriente favorable
+Bu tur yola çıkan gemiler uzak adaya da 1 gecede varır	Los barcos que zarpen este turno llegan incluso a islas lejanas en 1 noche
+Uzun kış	Invierno largo
+Soğuk olaylar sık gelir, Donmuş Yürüyenler söylentisi iki kat yayılır	Los sucesos de frío son frecuentes, el rumor de los Caminantes Helados se extiende el doble
+Korsan denizi	Mar de piratas
+Yağmacı tekneleri ve kıyı enkazı sık gelir	Lanchas saqueadoras y restos en la costa son frecuentes
+Bereketli takımada	Archipiélago fértil
+Her tarla 1 erzak fazla verir, ticaret 1 puan fazladır	Cada granja da 1 más de comida, cada trueque 1 punto más
+Yanardağ çağı	Era del volcán
+Kızıl Krater sık patlar, keşifte 1 saf cevher de çıkar	El Cráter Rojo entra a menudo en erupción, explorar da también 1 de mineral puro
+Sert savaş rüzgârı	Duro viento de guerra
+Birimler 1 odun ucuzdur, bir eylemde 3 birim eğitilir	Las unidades cuestan 1 de madera menos, una acción entrena 3 unidades
+Altın ticaret çağı	Edad de oro del comercio
+Oyuncular arası takas 2 puan fazla verir	Los trueques entre jugadores dan 2 puntos más
+Donmuş Yürüyenler	Caminantes Helados
+Buzun üstünden yürüyen ordu her gece bir adaya vurur. Ateş ve çelik iki kat işler	Un ejército que camina sobre el hielo golpea una isla cada noche. El fuego y el acero hacen el doble
+Kara Yelken Armadası	Armada de Velas Negras
+İskelesi olan kıyıları topa tutar, ticareti keser. Savaş gemisi ve barut iki kat işler	Cañonea las costas con muelle y corta el comercio. Los barcos de guerra y la pólvora hacen el doble
+Obsidyen Kolordusu	Legión de Obsidiana
+En yüksek puanlı iki köye yürür. Balyoz ve ağır birim iki kat işler	Marcha contra las dos aldeas con más puntos. El mazo y las unidades pesadas hacen el doble
+Zehirli Sürü	Enjambre Venenoso
+Üç köyün tarlasını durdurur, lideri zehirler. Panzehir ve ateş iki kat işler	Detiene las granjas de tres aldeas y envenena al líder. El antídoto y el fuego hacen el doble
+Kuzey denizinde suyun donduğu, buzun üstünde birilerinin yürüdüğü konuşuluyor	Dicen que el mar del norte se hiela y que alguien camina sobre el hielo
+Açık denizde kara yelkenler görüldüğü konuşuluyor	Dicen que se vieron velas negras en mar abierto
+Tapınaktan taş ayak sesleri geldiği konuşuluyor	Dicen que se oyen pasos de piedra en el templo
+Bataklıktan kara bir bulutun yükseldiği konuşuluyor	Dicen que una nube negra sube del pantano
+Sahte seferberlik	Movilización falsa
+Adalardan birinin büyük bir çıkarmaya hazırlandığı konuşuluyor	Dicen que una de las islas prepara un gran desembarco
+Sahte zengin damar	Falsa veta rica
+Boş adalardan birinde zengin bir damar bulunduğu konuşuluyor	Dicen que hallaron una veta rica en una isla vacía
+Yerleşke Çağı	Edad del Asentamiento
+Üretim	Producción
+Her meslek her gece 1 fazla getirir	Cada oficio trae 1 más cada noche
+Donanma Çağı	Edad Naval
+Donanma	Armada
+Baskına giden orduya 4 güç	4 de fuerza para el ejército que asalta
+Hâkimiyet Çağı	Edad del Dominio
+Anıt	Monumento
+Seçkin ordu	Ejército de élite
+Her birime 1 güç	1 de fuerza para cada unidad
+Kızıl Krater	Cráter Rojo
+Krater vanasını kapat	Cerrar la válvula del cráter
+Yanardağ bir daha patlamaz	El volcán no vuelve a entrar en erupción
+Uğuldayan Resif	Arrecife Aullante
+Eski feneri yak	Encender el viejo faro
+Taşkın ve girdap durur, gemilerin uzak adaya 1 gecede varır	Cesan inundaciones y remolinos, tus barcos llegan a islas lejanas en 1 noche
+Son gece	Anoche
+Henüz gece olmadı	Aún no ha pasado ninguna noche
+odun	madera
+erzak	comida
+ipek	seda
+Takas öner	Ofrecer un trueque
+Casus gönder	Enviar un espía
+5 turluk ittifak öner	Proponer una alianza de 5 turnos
+Barış satın al, 3 tur	Comprar la paz, 3 turnos
+Abluka kur	Montar un bloqueo
+{0} birimlik yer	Sitio para {0} unidades
+kurulu	construido
+{0}. katman	Capa {0}
+{0} ada	{0} islas
+Uğuldayan Resif üzerindeki feneri yaktın, taşkınlar durdu	Encendiste el faro del Arrecife Aullante, cesaron las inundaciones
+Kızıl Krater vanasını kapattın, yanardağ sustu	Cerraste la válvula del Cráter Rojo, el volcán calló
+{0} oyuncusunun dikilitaşını yıktın, 2. aşamaya düştü	Derribaste el obelisco de {0}, bajó a la etapa 2
+dost	aliada
+sustu	en calma
+5 turluk ittifak	alianza de 5 turnos
+{0}. aşama	etapa {0}
+{0} yarın durur	{0} se detiene mañana
+{0} köyüne indi. Gücün {1}, gereken {2}	{0} bajó a tu aldea. Tu fuerza {1}, se necesitan {2}
+Ocağın {0} kaldı	A tu hogar le quedan {0}
+Tarlan yarın durur	Tu granja se detiene mañana
+{0} köyüne geldi	{0} llegó a tu aldea
+Surun {0} kaldı	A tu muralla le quedan {0}
+Surun dayandı	Tu muralla resistió
+Ona {0} vurdun, gücü {1} kaldı	Devolviste {0}, le quedan {1} de fuerza
+köyüne 1 köylü katıldı, işi {0}	1 aldeano se unió a tu aldea, su trabajo: {0}
+{0}: {1} veriyor, {2} istiyor	{0}: da {1}, pide {2}
+Gecede {0}	{0} por noche
+Bugün görüldü	Visto hoy

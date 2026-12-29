@@ -146,3 +146,46 @@ Zırhlı taşıyıcı {0} hasarı üstüne aldı.
 Zırhlı taşıyıcı devre dışı kaldı.
 Donmuş çelik cam gibi kırıldı.
 Görüldüğü tur {0}
+Liderin gücüne {0} ekler
+Her birime {0} güç verir
+Baskına giden orduya {0} güç verir
+Sura {0} ekler
+Casusu yüzde {0} yakalar
+Lidere 2 güç, sura {0} verir
+Sura vuran orduya {0} güç verir, barut fıçısı 1 kaynak ucuz
+Uzak adaya 1 gecede varılır, baskında {0} kaynak fazla yağmalanır
+Pazarda 2 kaynağa özel kaynak alınır, {0} malzeme de gelir
+Lider her gece {0} can yeniler
+{0} gecede bir panzehir ya da can iksiri verir
+Keşifte tehdidin eşiği {0} düşer
+Her gece {0} taş, 1 saf cevher çıkarır
+Bina yükseltmek {0} taş ucuz
+Baskında kaynakların yüzde {0} kadarı korunur
+{0} gecede bir 2 kürk verir, soğuk lidere işlemez
+Her gece {0} erzak, 1 kürk getirir
+Pazara gitmek eylem hakkı istemez, turda {0} kez
+Oyuncularla her takasta {0} puan fazla
+Köyün savunmasına {0} güç verir
+Adaya çıkan düşman {0} güç kaybeder
+Gece yaratıkları ve korsanlar gelmez, sura {0} ekler
+Komşu adaların seferlerini ve sahte söylentiyi haber verir, casusu yüzde {0} yakalar
+Her gece {0} odun, {1} erzak üretir
+Ağır birimlere {0} güç verir
+Dikilitaşta {0} özel kaynak az ödenir
+odun
+erzak
+kristal
+ipek
+Takas öner
+Casus gönder
+5 turluk ittifak öner
+Barış satın al, 3 tur
+Abluka kur
+{0} birimlik yer
+kurulu
+{0}. katman
+{0} ada
+dost
+sustu
+5 turluk ittifak
+{0}. aşama

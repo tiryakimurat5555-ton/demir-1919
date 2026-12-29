@@ -2,7 +2,7 @@
 import { etk } from '../dil';
 import React, { memo, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { Pressable, ScrollView, useWindowDimensions, View } from 'react-native';
-import Svg, { Circle, G, Path, Rect, Text as SvgText } from 'react-native-svg';
+import Svg, { Circle, Ellipse, G, Path, Rect, Text as SvgText } from 'react-native-svg';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { ARA, TUR_RENK, useTema } from './tema';
 import { GIZLI, odakla, rotor, rotorOku, Satir, Tas, Yazi, Yerles } from './bilesen';
@@ -601,6 +601,33 @@ function Sizma({ b, alan, elSay }) {
   );
 }
 
+// Kıyı Hakimiyeti: çember dizili adalar (safran senin, nar rakibin, camgöbeği dostun, açık renk boş), ortada köyün: ocak, kamplar, sur, iskele, dikilitaş
+const KY_RENK = ['#D8C9A3', '#F4B63F', '#E4657A', '#5FC7BA'], KY_ZEMIN = ['#B5533C', '#8C7BD6', '#5B6B7A', '#4E9A57', '#9A7B4F', '#E6F1F7', '#D9A441', '#6E7F4A', '#B08D57', '#3B3540'];
+function Kiyi({ b, alan, elSay }) {
+  const { r, olcek } = useTema(), { width } = useEkran(), bos = b.ust ? (alan || 500) - 60 - b.ust.reduce((a, n) => a + (n < 14 ? 58 : 40 + 21 * Math.ceil((n * olcek) / (width * 0.13))) * (olcek > 1.2 ? 1.15 : 1), 0) : cizimBoy(alan, elSay, olcek), H = 104, en = Math.min(width - ARA.l * 2, 420, Math.max(130, bos / (H / 160)));
+  if (b.ust && bos < 90) return null;
+  const n = b.adalar.length, yer = (i) => { const a = (i / n) * Math.PI * 2 - Math.PI / 2; return [80 + Math.cos(a) * 64, 52 + Math.sin(a) * 39]; }, [bina, ozel, sur, surTam, ocak, ocakTam, dik, tip] = b.koy, K = '#1E0A1D';
+  const ev = (x, y, s, f) => <G transform={`translate(${x} ${y}) scale(${s})`}><Rect x="-5" y="-4" width="10" height="8" fill="#F2E3C2" stroke={K} strokeWidth="1" /><Path d="M-7-4 0-11 7-4Z" fill={f} stroke={K} strokeWidth="1" /><Rect x="-1.500" y="-1" width="3" height="5" fill={K} /></G>;
+  return (
+    <View {...GIZLI} style={{ alignItems: 'center', paddingVertical: 6 }}>
+      <Svg width={en} height={(en * H) / 160} viewBox={`0 0 160 ${H}`}>
+        <Rect width="160" height={H} rx="5" fill={b.gece ? '#142A46' : '#1D5C86'} />{[[14, 20], [40, 96], [118, 98], [146, 16], [30, 58], [131, 56]].map(([x, y], i) => <Path key={`d${i}`} d={`M${x} ${y}q3-3 6 0t6 0`} stroke="#fff" strokeOpacity=".28" strokeWidth="1.100" fill="none" />)}
+        <Ellipse cx="80" cy="54" rx="41" ry="25" fill="#E9D8A6" /><Ellipse cx="80" cy="53" rx="37" ry="21.500" fill={KY_ZEMIN[tip]} stroke={K} strokeWidth="1" />
+        {bina[7] ? <Ellipse cx="80" cy="53" rx="33" ry="18.500" fill="none" stroke={sur > 0 ? '#DDE3EA' : '#8A8F98'} strokeWidth={1 + bina[7]} strokeDasharray={sur < surTam * 0.5 ? '4 3' : undefined} /> : null}
+        {bina[1] ? ev(60, 50, 0.7, '#6E8B3D') : null}{bina[2] ? ev(100, 50, 0.7, '#7C8794') : null}{bina[3] ? <G transform="translate(66 61)"><Rect x="-7" y="-3" width="14" height="6" fill="#E7C04A" stroke={K} strokeWidth=".8" /><Path d="M-4-3V3M0-3V3M4-3V3" stroke="#8A6A1E" strokeWidth=".8" /></G> : null}
+        {bina[4] ? ev(94, 62, 0.65, '#B5533C') : null}{bina[5] ? <G transform="translate(66 42)"><Path d="M-5 4 0-5 5 4Z" fill="#C2263C" stroke={K} strokeWidth=".8" /><Path d="M0-5V-9L4-7.500 0-6" fill="#C2263C" stroke={K} strokeWidth=".7" /></G> : null}{ozel ? ev(94, 43, 0.65, '#8C7BD6') : null}
+        {bina[6] ? <Path d="M80 72V80M76 76H84M76 72V80M84 72V80" stroke="#7A5230" strokeWidth="1.800" /> : null}{b.gemiler[0] || b.gemiler[1] ? <G transform="translate(94 80)"><Path d="M-6 0H6L4 4H-4Z" fill="#7A5230" stroke={K} strokeWidth=".7" /><Path d="M0-1V-9L5-2Z" fill={b.gemiler[0] ? '#C2263C' : '#fff'} stroke={K} strokeWidth=".7" /></G> : null}
+        {ev(80, 57, 1.05 + bina[0] * 0.12, '#C8552B')}{dik ? <G transform="translate(80 44)"><Path d={`M-3 4 -2 ${-2 - dik * 4} 0 ${-5 - dik * 4} 2 ${-2 - dik * 4} 3 4Z`} fill="#3B3540" stroke={r.safran} strokeWidth="1" /></G> : null}
+        <Rect x="60" y="66.500" width="40" height="4.500" rx="1.500" fill={K} /><Rect x="60.700" y="67.200" width={Math.max(0, 38.6 * Math.min(1, ocak / Math.max(1, ocakTam)))} height="3.100" rx="1" fill={ocak > ocakTam * 0.4 ? '#5FC777' : '#E4657A'} />
+        {b.adalar.map(([t, d, koy], i) => { const [x, y] = yer(i); return <G key={i} transform={`translate(${x} ${y})`}><Ellipse rx="11" ry="7.500" cy="1" fill="#E9D8A6" stroke={K} strokeWidth=".8" /><Ellipse rx="9" ry="5.800" cy=".5" fill={KY_ZEMIN[t]} /><Path d="M0 3V-9" stroke={K} strokeWidth="1.200" /><Path d={d ? 'M0-9H9L6.500-6.300 9-3.500H0Z' : 'M0-9H5V-6H0Z'} fill={KY_RENK[d]} stroke={K} strokeWidth=".8" />{koy ? <Path d="M-7 3V0L-4.500-2.500-2 0V3Z" fill="#F2E3C2" stroke={K} strokeWidth=".7" /> : null}{t === 9 ? <Path d="M-6 3-5-3H-3L-2 3Z" fill="#8C7BD6" stroke={K} strokeWidth=".6" /> : null}</G>; })}
+        {b.sefer.map(([h, kal], i) => { const ev0 = b.adalar.findIndex((a) => a[1] === 1), [x1, y1] = yer(Math.max(0, ev0)), [x2, y2] = h < 0 ? [h === -1 ? 14 : 146, 94] : yer(h), o = kal > 1 ? 0.35 : 0.65; return <G key={`s${i}`} transform={`translate(${x1 + (x2 - x1) * o} ${y1 + (y2 - y1) * o})`}><Path d="M-6 0H6L4 4H-4Z" fill="#7A5230" stroke={K} strokeWidth=".7" /><Path d="M0-1V-9L6-2Z" fill={r.safran} stroke={K} strokeWidth=".7" /></G>; })}
+        {b.felaket[0] ? null : <G transform="translate(10 94)"><Path d="M-7 5-2-4H2L7 5Z" fill="#5A3A3A" stroke={K} strokeWidth=".8" /><Path d="M-2-4 0-9 2-4Z" fill="#FF7A3D" /></G>}{b.felaket[1] ? null : <Path transform="translate(150 94)" d="M0 0a2 2 0 1 1 2 2a4 4 0 1 1-4-4a6 6 0 1 1 6 6" stroke="#BFEFFF" strokeWidth="1.300" fill="none" />}
+        {b.efs >= 0 ? <G transform="translate(148 11)"><Circle r="8" fill={['#DDF3FF', '#2A2A33', '#6B4FA0', '#7FA83A'][b.efs]} stroke="#fff" strokeWidth="1" /><Path d="M-4 1C-4-6 4-6 4 1V4H-4Z" fill={['#3FA7E0', '#fff', '#1E0A1D', '#1E0A1D'][b.efs]} /><Circle cx="-1.700" cy="-.5" r=".9" fill="#E4657A" /><Circle cx="1.700" cy="-.5" r=".9" fill="#E4657A" /></G> : null}
+      </Svg>
+    </View>
+  );
+}
+
 // Kaos Düellosu: karşı karşıya iki kalkan, ailenin simgesi, can çubuğu, zırh, birim ve tuzak sayısı
 const AILE_RENK = ['#FF7A3D', '#7FA6C9', '#8CCB3F', '#FFD869', '#B78CFF'], AILE_SIMGE = ['M4-16-10 2H-1L-5 16 10-3H1Z', 'M0-16 13-11V1C13 9 6 14 0 17-6 14-13 9-13 1V-11Z', 'M0-16C8-5 12 0 12 6A12 11 0 0 1-12 6C-12 0-8-5 0-16Z', 'M-5-15H5V-5H15V5H5V15H-5V5H-15V-5H-5Z', 'M0-17 4.500-5 17-4 7 4 11 16 0 9-11 16-7 4-17-4-4.500-5Z'];
 function Duello({ b, alan, elSay }) {
@@ -637,11 +664,11 @@ export default function Bolge({ b, elSay, yap, sor, secim, setSecim, hamleNo, ek
   const [acik, setAcik] = useState(!b.kapali);
   const okuyucu = useOkuyucu();
   const sessiz = !izleyici && sessizMi(b);
-  const adsiz = tekBolge || sessiz || b.adsiz || ['yol', 'kizma', 'emlak', 'pist', 'uzay', 'duello', 'krallik', 'bogaz', 'sizma'].includes(b.tur);
+  const adsiz = tekBolge || sessiz || b.adsiz || ['yol', 'kizma', 'emlak', 'pist', 'uzay', 'duello', 'krallik', 'bogaz', 'sizma', 'kiyi'].includes(b.tur);
   if (b.gizleBos && !(b.ogeler || b.taslar).length) return null;
   const { olcek } = useTema();
-  if (['uzay', 'duello', 'pist', 'krallik', 'bogaz', 'sizma'].includes(b.tur) && alan && cizimBoy(alan, elSay || 0, olcek) < 30) return null; // küçük telefon, büyük yazı: yer kartlara kalır
-  const T = { liste: Liste, tahta: Tahta, tavla: Tavla, dort: Dort, zincir: Zincir, perler: Perler, siralar: Siralar, mangala: Mangala, tombala: TombalaKart, yol: Yol, kizma: Kizma, emlak: Emlak, pist: Pist, uzay: Uzay, krallik: Krallik, bogaz: Bogaz, sizma: Sizma, duello: Duello, kelime: Kelime, harfler: Harfler, soru: Soru }[b.tur];
+  if (['uzay', 'duello', 'pist', 'krallik', 'bogaz', 'sizma', 'kiyi'].includes(b.tur) && alan && cizimBoy(alan, elSay || 0, olcek) < 30) return null; // küçük telefon, büyük yazı: yer kartlara kalır
+  const T = { liste: Liste, tahta: Tahta, tavla: Tavla, dort: Dort, zincir: Zincir, perler: Perler, siralar: Siralar, mangala: Mangala, tombala: TombalaKart, yol: Yol, kizma: Kizma, emlak: Emlak, pist: Pist, uzay: Uzay, krallik: Krallik, bogaz: Bogaz, sizma: Sizma, kiyi: Kiyi, duello: Duello, kelime: Kelime, harfler: Harfler, soru: Soru }[b.tur];
   const { r } = useTema(), ortu = !izleyici && ((b.masa && !TAHTA.includes(b.tur)) || ORTU.includes(b.tur)), buyur = ortu || (!izleyici && !b.kapali && (TAHTA.includes(b.tur) || b.kolon));
   return (
     <View {...(sessiz ? GIZLI : null)} style={{ marginTop: ARA.m, ...(buyur ? { flexGrow: 1, justifyContent: 'center' } : {}), ...(ortu ? { backgroundColor: r.ortu, borderRadius: 4 } : {}) }}>
