@@ -16,7 +16,7 @@ import { UygulamaMenusu } from './Menu';
 import Kureler from './Kureler';
 
 export default function Kure({ masa, istek, git, ana, say, hataSoyle, bildir, Dugmeler, MasaSecenekleri }) {
-  const { r } = useTema(), kenar = useSafeAreaInsets(), ayar = useAyar(), boyut = useWindowDimensions(), kucuk = boyut.height < 700;
+  const { r, olcek } = useTema(), kenar = useSafeAreaInsets(), ayar = useAyar(), boyut = useWindowDimensions(), kucuk = boyut.height < 700;
   const [s, setS] = useState(null), [a, setA] = useState(6), [i, setI] = useState(0), [panel, setPanel] = useState(null), [soz, setSoz] = useState('Hazırlan'), [atis, setAtis] = useState(null);
   const d = useRef({ s: null, T: null, a: 6, i: 0, no: 0, v: -1, atti: 0, tik: 0, nisT: null, saat: [], kalp: 0 }).current, alan = useRef(null);
 
@@ -64,7 +64,7 @@ export default function Kure({ masa, istek, git, ana, say, hataSoyle, bildir, Du
   return (
     <View onMagicTap={oku} onAccessibilityEscape={() => setPanel('ayril')} style={{ flex: 1, backgroundColor: r.zemin, paddingTop: kenar.top }}>
       <UstSerit kucuk ad="Küre Avcısı" {...Dugmeler({ masa, istek, hataSoyle, bildir, setPanel })} />
-      <Pressable accessible accessibilityRole="button" {...etk(tam)} onPress={oku} {...rotor(okuma)} style={{ marginHorizontal: ARA.l, paddingVertical: 8, paddingHorizontal: ARA.m, borderRadius: 4, backgroundColor: r.ortu, height: (kucuk ? 78 : 92) + (o && o.rakip ? 18 : 0), justifyContent: 'center' }}>
+      <Pressable accessible accessibilityRole="button" {...etk(tam)} onPress={oku} {...rotor(okuma)} style={{ marginHorizontal: ARA.l, paddingVertical: 8, paddingHorizontal: ARA.m, borderRadius: 4, backgroundColor: r.ortu, height: 18 + Math.round(olcek * (48 + 20 * (o && o.rakip ? 2 : 1))), justifyContent: 'center' }}>
         <Yazi agirlik="agir" numberOfLines={2} maxFontSizeMultiplier={1.1}>{soz}</Yazi>
         {o ? <Yazi boy="kucuk" numberOfLines={1} maxFontSizeMultiplier={1.1}>{o.skor}</Yazi> : null}
         {o && o.rakip ? <Yazi boy="kucuk" numberOfLines={1} maxFontSizeMultiplier={1.1}>{o.rakip}</Yazi> : null}
