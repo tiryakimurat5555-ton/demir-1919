@@ -140,3 +140,4 @@ rhsira|0.9|Hourglass flipped, soft bell
 rhkazan|2.8|Royal fanfare trumpets and crowd cheering
 rhkaybet|2.6|Slow funeral bell and wind
 rhtahtdus|2.6|Palace collapsing, crowd screaming, crown rolling
+rhcark|1.5|Ratchet wheel cranked, gears clicking into place

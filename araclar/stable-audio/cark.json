@@ -1,0 +1,4 @@
+{"rhcev0": {"doku": [["A0", 51], ["A1", 54]], "kilit": ["Kilit", 53], "sn": 3.3, "hiz": 0.86},
+ "rhcev1": {"doku": [["A1", 54], ["A0", 53]], "kilit": ["Kilit", 52], "sn": 3.0, "hiz": 1.0},
+ "rhcev2": {"doku": [["A2", 53], ["A0", 52]], "kilit": ["Kilit", 51], "sn": 2.7, "hiz": 1.15},
+ "rhcark": {"doku": [["A2", 53], ["A1", 53]], "kilit": ["Kilit", 54], "sn": 1.5, "hiz": 1.2, "duzey": -19}}

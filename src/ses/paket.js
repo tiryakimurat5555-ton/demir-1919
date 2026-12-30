@@ -5,8 +5,10 @@ import { Asset } from 'expo-asset';
 import { P, PAKETLER } from './liste';
 import { acici } from './acici';
 
+// pvgv: lisansı tek tek ses dosyası olarak dağıtmayı yasaklayan gerçek kayıtlar; pakette karıştırılmış durur (araclar/stable-audio/gercek.py)
+const coz = (ad, v) => { if (ad === 'pvgv') for (let i = 0; i < v.length; i++) v[i] ^= 0x5a; return v; };
 const web = async (ad, ozet, modul, icindekiler) => {
-  const v = await (await fetch(Asset.fromModule(modul).uri)).arrayBuffer(), y = {};
+  const v = coz(ad, new Uint8Array(await (await fetch(Asset.fromModule(modul).uri)).arrayBuffer())), y = {};
   icindekiler.forEach(([a, bas, boy, tur]) => { y[a] = URL.createObjectURL(new Blob([v.slice(bas, bas + boy)], { type: tur === 'wav' ? 'audio/wav' : 'audio/mp4' })); });
   return y;
 };
@@ -22,7 +24,7 @@ const telefon = async (ad, ozet, modul, icindekiler) => {
   if (eksik) dizin.create({ intermediates: true, idempotent: true });
   icindekiler.forEach(([a, , boy, tur]) => { const f = dosya(a, tur); y[a] = f.uri; if (!eksik && (!f.exists || f.size !== boy)) eksik = true; }); // sistem önbelleği boşaltmış ya da yazma yarım kalmış olabilir
   if (!eksik) return y;
-  const o = Asset.fromModule(modul); await o.downloadAsync(); const v = await new File(o.localUri || o.uri).bytes();
+  const o = Asset.fromModule(modul); await o.downloadAsync(); const v = coz(ad, await new File(o.localUri || o.uri).bytes());
   for (const [a, bas, boy, tur] of icindekiler) { const f = dosya(a, tur); if (f.exists) f.delete(); f.create(); await f.write(v.slice(bas, bas + boy)); }
   return y;
 };

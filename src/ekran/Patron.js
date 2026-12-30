@@ -8,8 +8,9 @@ import { odakla, Panel, rotor, rotorOku, Satir, Tas, UstSerit, Yazi } from '../a
 import { useAyar } from '../arayuz/ayarlar';
 import { cv, etk } from '../dil';
 import { ALAN, BINA, DUYURU, ESYA, hedefSoz, SILAH, TEKNO, yerSoz } from '../oyunlar/patronveri';
-import { binaSoz, duvarSoz, okunus, olaySesi, olaySozu, sahne, seslik, uzakSoz } from '../ses/patronsoz';
+import { adimSesi, binaSoz, duvarSoz, okunus, olaySesi, olaySozu, sahne, seslik, uzakSoz } from '../ses/patronsoz';
 import { cal, ortam } from '../ses/ses';
+import { dongu } from '../ses/surus';
 import { soyle } from '../ses/anlatici';
 import { sunucu } from '../sunucu';
 import { UygulamaMenusu } from './Menu';
@@ -25,12 +26,17 @@ export default function Patron({ masa, istek, git, ana, say, hataSoyle, bildir, 
     const kapat = sunucu().dinle((tur, v) => {
       if (tur !== 'canli' || !v || v.id !== masa.id) return; const x = v.s, y = x.ben, su = y.yol ? y.yol[0] : y.b; d.s = x; setS(x); if (su !== d.b && su >= 0 && (x.w === 'e' || d.b === null)) imle(su, Math.max(0, y.yol ? y.yol[1] : y.a)); d.b = su;
       const yeni = v.o.filter((o) => o.no > d.no); if (!yeni.length) return; d.no = yeni[yeni.length - 1].no;
+      if (yeni.some((o) => o.kod === 'arac' && o.p && o.p.k === ben)) d.arac = true;
       const calan = new Set(); yeni.forEach((o) => { const a = olaySesi(o); if (a && !calan.has(a) && calan.size < 5) { calan.add(a); cal(a, seslik(o, ben)); } });
       const l = yeni.map((o) => ({ m: olaySozu(o, ben, x.w), on: DUYURU[o.kod] && DUYURU[o.kod].on })).filter((q) => q.m), on = l.filter((q) => q.on);
       if (on.length) { const m = [...new Set(on.map((q) => q.m))].join('. '); d.onemli = Date.now(); setSoz(m); soyle(m, { kes: true }); } else if (l.length && Date.now() - d.onemli > 1200) { const m = l.map((q) => q.m).join('. '); setSoz(m); soyle(m); }
     });
     odakla(alan, 700); return kapat;
   }, [masa.id, ben]);
+  // Adımlar yol boyunca sürer, varınca ya da siper alınca susar
+  if (s && !s.ben.yol) d.arac = false;
+  const adim = s ? adimSesi(s, d.arac) : null, adimAd = adim && adim[0], adimHiz = adim ? adim[1] : 1;
+  useEffect(() => { if (!adimAd) return; const p = dongu(adimAd, true); p.ayarla(adimHiz, adimAd === 'pvkosic' ? 0.6 : 0.55); return () => p.kapat(); }, [adimAd, adimHiz]);
   const yer = s ? sahne(s) : 'patron'; useEffect(() => { ortam(yer); }, [yer, ayar.ortam]);
 
   const el = useMemo(() => {

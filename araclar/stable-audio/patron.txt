@@ -1,24 +1,22 @@
-# Patron Avı: ad|kesim saniyesi|tarif. Olay → ses eşlemesi patronveri.js DUYURU, silahların sesi SILAH; ortamlar patronortam.txt. Seçme kaossec.py
-pvadimsokak|1.5|Man in boots jogging on asphalt street at night
-pvadimic|1.3|Footsteps on a wooden floor inside a house, door creaking
+# Patron Avı: ad|kesim saniyesi|tarif. Olay → ses eşlemesi patronveri.js DUYURU, silahların sesi SILAH; ortamlar patronortam.txt. Seçme kaossec.py. "#gerçek" satırları artık gerçek atış kaydıdır (gercek.py); adım döngüleri pvkossokak, pvkosic adimses.py ile
 pvkanca|1.4|Metal hook clanking on concrete ledge, rope stretching
 pvsiper|0.6|Person sliding quickly on concrete behind cover
 pvsipercik|0.5|Quick clothing rustle, standing up from the ground
 pvkalkan|0.6|Riot shield unfolding, heavy metal click
 pvkalkanvur|0.5|Bullets ricocheting off a metal shield
 pvkalkanbit|0.6|Metal shield breaking and dropping on the floor
-pvtarama|0.9|Submachine gun burst
-pvpompali|1.0|Pump action shotgun blast and pump
-pvsusturucu|0.4|Silenced pistol shot
-pvtufek|1.2|Sniper rifle shot with long echo
-pvkisanamlu|1.0|Double barrel shotgun blast, very loud
-pvlmg|1.0|Heavy machine gun burst
-pvtermal|0.7|Loud rifle gunshot with echo
-pvzirhdelici|0.6|Powerful magnum pistol shot
-pvaltin|0.6|Heavy handgun shot, deep bang
-pvmafyatarama|0.9|Tommy gun burst
-pvpatrontufek|1.1|Hunting shotgun blast in a large hall
-pvyedek|0.4|Small pistol shot
+#gerçek pvtarama|0.9|Submachine gun burst
+#gerçek pvpompali|1.0|Pump action shotgun blast and pump
+#gerçek pvsusturucu|0.4|Silenced pistol shot
+#gerçek pvtufek|1.2|Sniper rifle shot with long echo
+#gerçek pvkisanamlu|1.0|Double barrel shotgun blast, very loud
+#gerçek pvlmg|1.0|Heavy machine gun burst
+#gerçek pvtermal|0.7|Loud rifle gunshot with echo
+#gerçek pvzirhdelici|0.6|Powerful magnum pistol shot
+#gerçek pvaltin|0.6|Heavy handgun shot, deep bang
+#gerçek pvmafyatarama|0.9|Tommy gun burst
+#gerçek pvpatrontufek|1.1|Hunting shotgun blast in a large hall
+#gerçek pvyedek|0.4|Small pistol shot
 pvsarjor|1.2|Reloading a rifle, magazine out and in, bolt click
 pvsarjoruzun|1.8|Loading a machine gun ammo belt, metal cover closing
 pvbos|0.25|Empty gun trigger click
@@ -37,11 +35,11 @@ pvpredvur|2.0|Missile strike, massive explosion
 pvpredbos|1.6|Distant explosion, debris falling
 pvpredol|1.4|Jet engine failing and crashing far away
 pvdronkalk|1.2|Small quadcopter drone motor buzzing and rising in pitch
-pvdronates|0.9|Drone buzzing while firing a machine gun
+#gerçek pvdronates|0.9|Drone buzzing while firing a machine gun
 pvdrondus|1.2|Plastic toy smashing on concrete, pieces scattering
 pvtaretkur|1.1|Heavy metal clank, gun bolt pulled and locked
 pvtaretuyan|0.7|Servo motor turning quickly, mechanical beep
-pvtaretates|0.9|Heavy machine gun burst, rapid gunfire
+#gerçek pvtaretates|0.9|Heavy machine gun burst, rapid gunfire
 pvtaretdus|1.1|Machine breaking apart, sparks and metal falling
 pvtara|1.0|Scanner sweeping, electronic pulse
 pvbozucu|1.0|Loud radio static interference

@@ -256,6 +256,11 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   Benim yorumlarım halkakural.js başında; mana gelirleri, kule hasarları ve 2-3 kişide sur hasarı (PAY) botlarla ayarlandı. Botlarla savunan 2 kişide yüzde 56, 3 kişide 52, 4 kişide 41 kazanır; oyun yaklaşık 18 tur.
   Yapılmayanlar (ikisinde de): zorluk ayarı (9.0 kuralı), anlatım ayrıntısı ayarı. Sesler patron.txt, halka.txt (paket `pv`, `rh`), ortamlar patronses.py, halkases.py; ölçümle seçildi, kulakla dinlenmedi. `surum: 28`. TELEFONDA DENENMEDİ. testler/patron.test.js, halka.test.js.
 
+- 28.1 (30 Aralık, Bahtiyar, Murat iletti: Patron Avı'na "daha gerçekçi silah sesleri… olmazsa drive deki efektler klasöründeki… silah efektlerinden kullansın", "halka imparatorluğu oyunundaki seslerde çark döndürme sesi olsun… rapor okunurken gelen sesler çok cılız", "yürüme sesi 2 3 saniye geliyo halbuki daha uzun süre yürüdüğü oluyo"):
+  Silahlar gerçek atış kaydıdır (gercek.py; Sonniss GDC 2016 paketi, Bahtiyar'ın Drive'ı). Lisans oyunda serbest bırakır, ses dosyası olarak dağıtmayı yasaklar: asıl ve işlenmiş tek dosyalar depoya KONMAZ, yalnız karıştırılmış assets/paket/pvgv.db durur (listele.py ona dokunmaz, paket.js çözer).
+  Drive'daki öbür dosyaların bir kısmının kaynağı belli değil: kullanmadan önce dosyanın içindeki kayıt bilgisine ve Sonniss listesine bak. Drive bağlantısı 10 MB'tan büyük dosyayı indirmez.
+  Adımlar yol boyunca süren döngü (adimses.py, patronsoz.js `adimSesi`). Halka: halkazengin.py (uzun, dolgun, yankılı; kaossec.py'den sonra çalışmalı), halkaların dönüşü ve plandaki çark cark.json'dan. Yalnız uygulama. Kulakla dinlenmedi, telefonda denenmedi.
+
 ## Ses kuralı
 - Murat (27 Aralık): "bu kuralı mevcut tüm oyunlara uygulayıp yeniden efektler üretmelisin ve bundan sonra da". Bütün oyunlarda ses tarifi kartın, taşın, hamlenin oyunda yaptığı işe göre yazılır (belgeler/SES-TEMALARI.md "Ses tarifi yazma kuralı"). Yeni oyunda sorulmadan uygulanır.
 

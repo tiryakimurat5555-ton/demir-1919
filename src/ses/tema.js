@@ -127,7 +127,7 @@ export const kahramanli = (soz, masa) => {
 const DT_NO = new Map(Object.entries(DT_KARTLAR).map(([c, k]) => [k[0], `da${iki((c[0] === 'i' ? 40 : 0) + +c.slice(1), 2)}`]));
 const dtSes = (soz) => { const k = oynananKart(soz); return (k && DT_NO.get(k)) || null; };
 const PV = { dagit: 'pvesya', pkazan: 'pvkazan', pmafya: 'pvmafya' };
-const RH = {};
+const RH = {}, rhSes = (soz, ad) => (ad === 'rhsec' && /Halka çevir: /.test(soz) ? 'rhcark' : null); // halka çevirme planlanınca çark kurulur, tur çözülürken bütün halka döner (rhcev0-2)
 const KM = { dagit: 'qgsec', bossoldu: 'qgsersem', yenildi: 'qgisabet' };
 const HP = { dagit: 'hpekip', kacti: 'hpkacti', yakalandi: 'hpyakalandi', dagildi: 'hpdagildi' };
 // Yılan Boğazı: neyin vurulduğu sesten anlaşılsın (zeplin, konvoy, ada, şamandıra); sunucunun sessiz yolladığı olaylar da duyulsun
@@ -143,7 +143,7 @@ const OYUN = {
   kaos: ['arena', { kart: 'kxcek', cek: 'kxcek', dagit: 'kxdiz', pas: 'kxpas', yumrukvur: 'kxvur', kalkanvur: 'kxkalkan', zirhgiy: 'kxzirh', sifacan: 'kxsifa', zehirkayna: 'kxzehir', alevparla: 'kxyanma', kesik: 'kxkanama', siyril: 'kxsiyril', kemikdagil: 'kxbirimgit', kurtulu: 'kxbirimgel', kapankapan: 'kxyasak', kapankur: 'kxtuzak', govdedus: 'kxyorgun', buyuruzgar: 'kxtas' }, null, null, KD_EK, kdSes, true], olayufku: ['uzay', {}], 'olayufku:ic': ['cekirdek', {}],
   // Olayların ve kartların sesi oyundan adıyla gelir (yb01…yb65 kartlar, yu ulti, yg komutan, yq cep, yo olay, ys S.O.S., yk iklim, yb+söz)
   kure: ['kuremag', {}],
-  halka: ['rhbosluk', RH], ...Object.fromEntries(['rituel', 'taht', 'firtina'].map((x) => [`halka:${x}`, [`rh${x}`, RH]])),
+  halka: ['rhbosluk', RH, null, null, null, rhSes], ...Object.fromEntries(['rituel', 'taht', 'firtina'].map((x) => [`halka:${x}`, [`rh${x}`, RH, null, null, null, rhSes]])),
   patron: ['pvsokak', PV], ...Object.fromEntries(['ic', 'kumar', 'yakit', 'harabe'].map((x) => [`patron:${x}`, [`pv${x}`, PV]])),
   duduk: ['stat', {}, null, null, DD_TRIBUN, null, true], 'duduk:yagmur': ['statyagmur', {}, null, null, DD_TRIBUN, null, true], 'duduk:ruzgar': ['statruzgar', {}, null, null, DD_TRIBUN, null, true],
   kiyi: ['ky0', {}], ...Object.fromEntries(Array.from({ length: 10 }, (_, i) => [`kiyi:a${i}`, [`ky${i}`, {}]])), // olaylar ses adıyla gelir (jb bina, jk katman, jy iyi olay…)

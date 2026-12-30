@@ -2,7 +2,9 @@
 import { ALAN, ALANK, BINA, DUYURU, ESYA, hedefSoz, KUMAR, SILAH, YAKIT, yerSoz } from '../oyunlar/patronveri';
 import { uzaklik } from '../oyunlar/patronsim';
 const v = (x) => String(x).replace('.', ',');
-export const olaySesi = (o) => { if (o.kod === 'ates') return `pv${o.p.s}`; if (o.kod === 'yola') return o.p.v >= 4 ? 'pvadimsokak' : 'pvadimic'; const d = DUYURU[o.kod], a = o.ses || (d && d.ses); return a ? `pv${a}` : null; };
+export const olaySesi = (o) => { if (o.kod === 'ates') return `pv${o.p.s}`; const d = DUYURU[o.kod], a = o.ses || (d && d.ses); return a ? `pv${a}` : null; };
+// Yürürken varana dek süren adım sesi: [döngü, hız]. Siperde, çatı kancasında ve arabada adım yoktur; ağır silah taşıyan yavaş basar
+export const adimSesi = (s, arac) => { const b = s.ben, y = b.yol; if (!y || arac || b.siper || b.can <= 0 || s.t < 0 || y[3] <= 1.5) return null; return [y[4] === y[0] ? 'pvkosic' : 'pvkossokak', SILAH[b.sil] && SILAH[b.sil].agir ? 0.86 : 1]; };
 // Uzaktaki binadan gelen sıradan olay kısık duyulur ve söylenmez
 export const olaySozu = (o, k, w) => { const d = DUYURU[o.kod], p = o.p || {}; if (!d) return ''; const x = p.k === k && d.b !== undefined ? d.b : d[w]; if (o.uz && p.k !== k && ['gaz', 'molotof', 'dronduss'].includes(o.kod)) return ''; return (typeof x === 'function' ? x(p) : x) || ''; };
 export const seslik = (o, k) => (o.kod === 'ates' ? ((o.p || {}).k === k ? 0.85 : o.uz ? 0.18 : 0.6) : ['isabet', 'duvar', 'kalkanvur'].includes(o.kod) ? 0.6 : o.uz && !(o.p && o.p.k === k) ? (DUYURU[o.kod] && DUYURU[o.kod].on ? 0.75 : 0.3) : ['taretates', 'dronates'].includes(o.kod) ? 0.55 : 1);

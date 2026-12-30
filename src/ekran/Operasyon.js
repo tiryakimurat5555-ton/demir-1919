@@ -23,7 +23,8 @@ export default function Operasyon({ masa, rapor, bitir, istek, git, ana, say, ha
         setN(i + 1); const { sesler, m } = l[i];
         // Kalkış, vuruş ve ganimet ayrı ayrı duyulur; söz sonucun sesiyle başlar
         sesler.forEach((a, q) => setTimeout(() => { if (!dur) calHazir(a); }, q ? 850 + (q - 1) * 550 : 0));
-        await bekle(sesler.length > 1 ? 1250 : 450); if (dur) return;
+        await bekle((sesler.length > 1 ? 1250 : 450) + (masa.oyun === 'halka' ? 350 : 0)); // Halka'nın sesleri uzundur, sözden önce duyulsun
+         if (dur) return;
         await Promise.all([soyleBekle(m), bekle(850 + Math.max(0, sesler.length - 2) * 550)]);
       }
       if (!dur) setTamam(true);
