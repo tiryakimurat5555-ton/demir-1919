@@ -245,6 +245,9 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - 27.1 (30 Aralık, Murat: "Bilgi yarışması oyunumuza her dile çevrilecek, yani global geçerliliği olan 200/300 soru daha ekler misin. Soruların şıkları hep aynı düzende olmasın"): 288 yeni soru, toplam 572. Yeni soru hep listenin SONUNA eklenir (süren oyun soruyu sırasıyla tutar), her ülkede geçerli ve değişmeyen bilgi olur.
   Şıklar zaten her soruda karışıyordu (ölçüldü: dört harf de yüzde 25). Benim ekim: aynı masada sorulan soru konu tükenene dek yeniden gelmez (`m.sorulan`). Şıklarda yanlış çeviriler düzeldi (At satranç taşı, Fil "Bishop", Al "Buy", Mısır ülke diye çevriliyordu; `bilgi` satırları <dil>-oyun.tsv'de). testler/bilgi.test.js.
 
+- 27.2 (30 Aralık, Bahtiyar, Murat iletti: "son düdükteki gollerin sesleri çok cılız onları güçlendirsin"): gol sesleri katmanlı (araclar/stable-audio/golses.py, tarifler gol.txt): vuruş + golün kendi sesi + file, 6 desibel yüksek; tribün xt10 iki ayrı kayıttan iki kulaklı, 5 saniye, üç çeşit.
+  kaossec.py xv, xt10 ya da xt11'i yeniden yazarsa ardından golses.py çalıştırılmalı (ham seçimler golham/). Paketteki seslerin _2, _3 çeşitleri artık çalar (ses.js secCesit). Yalnız uygulama.
+
 ## Ses kuralı
 - Murat (27 Aralık): "bu kuralı mevcut tüm oyunlara uygulayıp yeniden efektler üretmelisin ve bundan sonra da". Bütün oyunlarda ses tarifi kartın, taşın, hamlenin oyunda yaptığı işe göre yazılır (belgeler/SES-TEMALARI.md "Ses tarifi yazma kuralı"). Yeni oyunda sorulmadan uygulanır.
 

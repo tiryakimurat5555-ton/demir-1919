@@ -44,7 +44,7 @@ function basaSar(p) {
 }
 // Sık duyulan seslerin kart_2, kart_3 gibi çeşitleri vardır: üst üste aynısı çalmaz
 const cesit = {};
-const secCesit = (ad) => { let n = 1; while (K[`${ad}_${n + 1}`]) n++; if (n === 1) return ad; const c = (cesit[ad] = ((cesit[ad] || 0) + 1 + Math.floor(Math.random() * (n - 1))) % n); return c ? `${ad}_${c + 1}` : ad; };
+const secCesit = (ad) => { let n = 1; while (K[`${ad}_${n + 1}`] || adres(`${ad}_${n + 1}`)) n++; if (n === 1) return ad; const c = (cesit[ad] = ((cesit[ad] || 0) + 1 + Math.floor(Math.random() * (n - 1))) % n); return c ? `${ad}_${c + 1}` : ad; };
 export function cal(ad, oran = 1, oyun, soz) {
   const a = ayarOku();
   if (a.titresim && TITRE[ad] && Platform.OS !== 'web') {

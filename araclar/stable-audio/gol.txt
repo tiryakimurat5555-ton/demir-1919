@@ -1,0 +1,7 @@
+r1|_|8|Huge football stadium crowd explodes in a deafening roar after a goal, screaming and cheering, very loud, no music, no speech
+r2|_|8|Real recording inside a packed stadium, tens of thousands of fans erupt when a goal is scored, massive roar, no music
+r3|_|8|Enormous crowd roar at a soccer goal, wild screaming, clapping and whistling, overwhelming loud, no music
+v1|_|4|One extremely powerful kick of a soccer ball, deep loud thump, close microphone, starts immediately, no music, no speech
+v2|_|4|One hard booming football shot, heavy leather impact, close microphone, starts immediately, no music, no speech
+f1|_|4|Soccer ball slamming hard into the goal net, net rattling loudly, close microphone, starts immediately, no music, no speech
+a1|_|8|Away fans roaring loudly in one corner of a stadium after a goal while the rest of the crowd groans, no music
