@@ -1,0 +1,34 @@
+// Son Düdük: eşzamanlı gizli seçim, saat, kart, kupa, gizlilik, denge
+import { test, expect } from 'bun:test';
+import { yeniMasa, baslat, botHamlesi, hamleYap, masaGorunumu, izleyiciGorunumu } from '../src/cekirdek/masa';
+import { HAMLE, SOZ, BAZ, FAUL } from '../src/oyunlar/dudukveri';
+import { oyunBul } from '../src/oyunlar';
+import { sesBul, ekSes, SOZ_SESLERI } from '../src/ses/tema';
+import { readFileSync } from 'fs';
+const SES = new Set([...readFileSync(new URL('../src/ses/liste.js', import.meta.url), 'utf8').matchAll(/^  (\w+): (?:require|\[)/gm)].map((x) => x[1]));
+const kur = (n = 2, ayar = {}, tohum = 7) => { const m = yeniMasa({ id: 'x', oyun: 'duduk', kuran: 'Ali', ayar, tohum }); m.koltuklar = ['Ali', 'Veli', 'Defne', 'Can', 'Ece', 'Naz', 'Su', 'Efe'].slice(0, n).map((ad) => ({ ad, bot: true, zorluk: 1 })); expect(baslat(m)).toBe(''); return m; };
+const hazirla = (m) => { while (m.d.maclar[0].faz !== 'oyun') botHamlesi(m); return m.d.maclar[0]; };
+const koy = (M, top, yer, tur = 'oyun') => { M.P = { top, yer, tur }; M.sec = [null, null]; };
+const bitirene = (m, f) => { let c = 0; while (m.durum === 'oynaniyor' && c++ < 4000) { botHamlesi(m); expect(m.botHatasi).toBeUndefined(); if (f) f(); } expect(m.durum).toBe('bitti'); };
+
+test('2, 4 ve 8 kişiyle başlar, 3 kişiyle başlamaz', () => { const m = yeniMasa({ id: 'x', oyun: 'duduk', kuran: 'A', ayar: {}, tohum: 1 }); m.koltuklar = ['A', 'B', 'C'].map((ad) => ({ ad })); expect(baslat(m)).not.toBe(''); [2, 4, 8].forEach((n) => kur(n)); });
+test('iki taraf aynı anda seçer, rakibinin ne seçtiğini görmez', () => {
+  const m = kur(), M = hazirla(m); koy(M, 0, [1, 1]); const once = JSON.stringify(masaGorunumu(m, 1)); expect(hamleYap(m, 0, { k: 'h', v: 'ara' })).toBe(''); expect(M.sec[0]).toBeTruthy();
+  expect(JSON.stringify(masaGorunumu(m, 1))).toBe(once); expect(JSON.stringify(izleyiciGorunumu(m))).not.toMatch(/Seçildi/); expect(hamleYap(m, 0, { k: 'h', v: 'kisa' })).not.toBe(''); // seçim değişmez
+  expect(hamleYap(m, 1, { k: 'h', v: 'ara' })).not.toBe(''); expect(hamleYap(m, 1, { k: 'h', v: 'tuzak' })).toBe(''); expect(M.dk).toBeGreaterThan(0);
+});
+test('şutta vuran köşe, savunan kaleci seçer', () => { const m = kur(), M = hazirla(m); koy(M, 0, [2, 1], 'yay'); const h = oyunBul('duduk').hamleler; expect(h(m.d, 0).filter((x) => x.v === 'plase').length).toBe(2); expect(h(m.d, 1).filter((x) => x.v === 'blok').length).toBe(4); });
+test('beşinci kırmızı kart maçı hükmen bitirir', () => { let oldu = 0; for (let t = 1; t < 60 && !oldu; t++) { const m = kur(2, {}, t), M = hazirla(m); M.Y[0].kir = 4; M.Y[0].sari = [1, 1, 1]; M.Y[0].kiz = 1; koy(M, 0, [1, 1]); hamleYap(m, 0, { k: 'itiraz' }); if (m.durum === 'bitti') { oldu++; expect(M.skor).toEqual([0, 3]); expect(m.sonuc.siralama[0].k).toBe(1); } } expect(oldu).toBe(1); });
+test('değişiklik yalnız duran topta ve devrede, diziliş maçta bir kez', () => {
+  const m = kur(), M = hazirla(m), h = () => oyunBul('duduk').hamleler(m.d, 0).map((x) => x.k); koy(M, 0, [1, 1]); expect(h()).not.toContain('degis'); koy(M, 0, [2, 1], 'korner'); expect(h()).toContain('degis'); M.Y[0].kond = 50; expect(hamleYap(m, 0, { k: 'degis', v: 1 })).toBe(''); expect(M.Y[0].kond).toBe(70); expect(M.Y[0].g[1]).toBe(2); expect(M.Y[0].deg).toBe(2);
+  expect(h()).not.toContain('dizdeg'); M.dk = 65; M.devre = 2; const v = (M.diz[0] + 1) % 5; expect(hamleYap(m, 0, { k: 'dizdeg', v })).toBe(''); expect(M.diz[0]).toBe(v); expect(h()).not.toContain('dizdeg');
+});
+test('zaman geçirme yalnız öndeyken, 70. dakikadan sonra', () => { const m = kur(), M = hazirla(m), h = () => oyunBul('duduk').hamleler(m.d, 0).map((x) => x.k); koy(M, 0, [1, 1]); M.devre = 2; M.dk = 72; expect(h()).not.toContain('zaman'); M.skor = [1, 0]; expect(h()).toContain('zaman'); hamleYap(m, 0, { k: 'zaman' }); expect(M.dk).toBe(75); expect(h()).not.toContain('zaman'); });
+test('uzatma ve penaltılar: kazanan hep bellidir', () => { let pen = 0; for (let t = 1; t < 60; t++) { const m = kur(2, { uzatma: 'var' }, t * 31); bitirene(m); expect(m.sonuc.berabere).toBe(false); if (m.d.sonMac.pen) { pen++; const [a, b] = m.d.sonMac.pen.g; expect(a).not.toBe(b); expect(m.sonuc.siralama[0].k).toBe(a > b ? 0 : 1); } } expect(pen).toBeGreaterThan(2); }, 60000);
+test('kupa: 4 ve 8 takım, tek şampiyon, elenen bekler', () => {
+  for (const n of [4, 8]) for (let t = 1; t < 8; t++) { const m = kur(n, {}, t * 13); bitirene(m, () => { if (m.durum === 'oynaniyor') m.d.T.forEach((x, k) => { if (x.elendi) expect(oyunBul('duduk').eszaman(m.d, k)).toBe(false); masaGorunumu(m, k); }); }); expect(m.sonuc.siralama.filter((x) => x.yer === 1).length).toBe(1); expect(m.sonuc.siralama[0].not).toBe('şampiyon'); expect(m.sonuc.siralama[1].not).toBe('finalde elendi'); }
+}, 60000);
+test('kupada maçını oynayan, öbür maçların golünü duymaz', () => { const m = kur(4, {}, 5); while (m.d.maclar.filter((M) => M.faz === 'oyun').length < 2) { const k = m.d.T.findIndex((_, i) => oyunBul('duduk').eszaman(m.d, i) && m.d.maclar.some((M) => M.faz !== 'oyun' && M.a.includes(i))); m.d.sira = k; botHamlesi(m); } const [A, B] = m.d.maclar, no = m.no; koy(A, 0, [2, 1], 'penalti'); hamleYap(m, A.a[0], { k: 'h', v: 'solalt' }); hamleYap(m, A.a[1], { k: 'h', v: 'sagy' }); expect(m.olaylar.filter((o) => o.no > no).every((o) => !o.ozel || !o.ozel[B.a[0]])).toBe(true); expect(m.no).toBeGreaterThan(no); });
+test('her söz üç kişilik, her hamlenin adı ve karşılığı var', () => { for (const [a, s] of Object.entries(SOZ)) { expect(s.length).toBe(4); expect(s[0].length).toBeGreaterThan(5); s.slice(0, 3).filter(Boolean).forEach((x) => expect(/ {2}|undefined|\/$/.test(x)).toBe(false)); if (!s[2]) expect(['yorgun', 'tukendi']).toContain(a); } Object.keys(BAZ).forEach((v) => { expect(HAMLE[v]).toBeTruthy(); expect(FAUL[v]).toBeGreaterThan(0); }); });
+test('her olayın kendi sesi var, golde tribün de duyulur', () => { for (const s of Object.values(SOZ)) { const a = sesBul(s[3], 'duduk', s[0]); expect(SES.has(a)).toBe(true); } ['xt10', 'xt11', 'xt12', 'xzsira', 'xzkazan', 'xzkaybet', 'xa00', 'xa01', 'xa02', 'xt00', 'xt01', 'xt02', 'xd00', 'xd13', 'xd14', 'xd15', 'xd16', 'xd17'].forEach((a) => expect(SES.has(a)).toBe(true)); expect(ekSes('duduk', 'Güçlü kafa köşeden ağlara gitti. Gol!')).toBe('xt10'); expect(ekSes('duduk', 'Rakibin volesi ağlarında. Gol yedin.')).toBe('xt11'); expect(SOZ_SESLERI).toContain('xt12'); });
+test('denge: gol sayısı gerçekçi, iki taraf eşit', () => { let g = 0, w = 0, N = 300; for (let t = 1; t <= N; t++) { const m = kur(2, {}, t * 977); m.koltuklar.forEach((k) => { k.zorluk = 2; }); bitirene(m); const [a, b] = m.d.sonMac.skor; g += a + b; w += a > b ? 1 : a === b ? 0.5 : 0; } expect(g / N).toBeGreaterThan(1.7); expect(g / N).toBeLessThan(3.6); expect(Math.abs(w / N - 0.5)).toBeLessThan(0.1); }, 60000);

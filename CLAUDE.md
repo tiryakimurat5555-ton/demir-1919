@@ -24,7 +24,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 
 ## Yapı
 - src/cekirdek/masa.js: oyun modülü sözleşmesi (dosya başında), olaylar (b.yap → "Defne attı" / "attın"), hamle denetimi, kişiye özel görünüm.
-- src/oyunlar/*.js: 35 oyun; her biri kur, hamleler, dogrula?, serbest?, oyna, bot(0 kolay 1 orta 2 zor), gorunum. index.js listeler.
+- src/oyunlar/*.js: 36 oyun; her biri kur, hamleler, dogrula?, serbest?, oyna, bot(0 kolay 1 orta 2 zor), gorunum. index.js listeler.
   gorunum → {durum, oyuncular[], bolgeler[], eylemler[], bilgi, duzen}. Bölge türleri src/arayuz/bolgeler.js'te:
   sira (coklu, grup, istaka, masa, el, kolon, buyuk, tekOge), siralar (satirlar), tahta dogrudan (tek adımlık hamle listesi), mangala (benim, rakip, hz), liste, tahta (gidis: kaynak → hedef), tavla, dort, zincir, perler, tombala, yol, kizma, emlak, kelime, harfler, soru.
 - src/cekirdek/sunucu.js: SunucuCekirdegi (hesap, lobi, masa, sohbet, arkadaş, engel, şikâyet, davet, seviye). Telefonda src/sunucu/yerel.js
@@ -230,6 +230,11 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 
 - 26.1 (29 Aralık, Bahtiyar, Murat iletti: Kaos Düellosu'nda "deste tekrar yenilensin yenilenmesin ayarı"): `deste` ayarı (yeni varsayılan, yok = eski kural). Biten deste oynanan, atılan, yanan kartlardan ve düşen birimlerin kartlarından karışır.
   Benim ekim: ilk karıştırma bedava, sonrakiler 10, 20, 30 can götürür; bedelsizken botlar arası maçların yüzde 15 kadarı 60 tur sınırına dayanıyordu, bedelle yüzde 1. Süren maçlar eski kuralla biter (`d.donus` yok). Sunucu işi.
+
+- 27.0 (30 Aralık, Murat kendi tasarımını yazısız gönderdi: son_duduk_tasarim.zip; öncekiler gibi oyuna eklendi): Son Düdük (src/oyunlar/duduk.js, dudukveri.js; şartname belgeler/SON-DUDUK*.md). Futbol, `eszaman` oyun: iki taraf gizlice hamle seçer, ikisi de seçince pozisyon çözülür. 2 kişi maç, 4 ve 8 kişi eleme kupası (`sayilar`);
+  kupada maçlar aynı anda, her biri kendi hızında (`d.maclar`), maçı süren öbür maçlardan yalnız tur atlayanı duyar. Söz tablosu SOZ: [yapanın, rakibinin, izleyenin duyduğu, ses]. Benim yorumlarım duduk.js başında; savunan ceza sahasında tek dokunuşta savunma + açılan listede kaleci seçer.
+  Yüzdeler şartnameninkidir, ayarlananlar: son adamın penaltısı 35 yerine 22, uzun top ve uzaktan şut biraz düşük, hava markajı vuruşa göre 12 ile 26. Botlar yumuşak en iyi cevap (`karisik`) oynar. Botlarla: maç başına 2,2 gol, 35 pozisyon, yüzde 35 beraberlik; dizilişler ve tarzlar yüzde 46 ile 55 arası.
+  Golde ve kaçan şutta tribün ikinci sestir (tema.js DD_TRIBUN). Saha çizimi `tur: 'saha'`, hep altı karta göre ölçülür, yeri oynamaz. 113 ses ve 3 stadyum ortamı bizim (duduk.txt, dudukortam.txt, duduses.py), `x` paketinde; ölçümle seçildi, kulakla dinlenmedi. `surum: 27`. TELEFONDA DENENMEDİ. testler/duduk.test.js.
 
 ## Ses kuralı
 - Murat (27 Aralık): "bu kuralı mevcut tüm oyunlara uygulayıp yeniden efektler üretmelisin ve bundan sonra da". Bütün oyunlarda ses tarifi kartın, taşın, hamlenin oyunda yaptığı işe göre yazılır (belgeler/SES-TEMALARI.md "Ses tarifi yazma kuralı"). Yeni oyunda sorulmadan uygulanır.

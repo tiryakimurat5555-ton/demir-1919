@@ -108,7 +108,7 @@ export function motorKur({ anahtar, ceviri, yuklem = [], dil, ozel = {}, eksik }
       const denenen = son && !/[.!?]$/.test(x.k) ? govde : s, kapat = denenen === s ? '' : son;
       for (const r of x.delik > 1 ? [ifade(x, 'r'), ifade(x, 'r2')] : [ifade(x, 'r')]) {
         const m = r.exec(denenen); if (!m) continue;
-        const p = m.slice(1), lit = x.k.split(/\{\d\}/); if (!/;/.test(x.k) && p.some((q) => /; /.test(q))) continue; if (x.cumle && !x.ilk && p.length > 1 && CUMLE.test(p[0])) continue; if (p.some((q, i) => x.sira[i] && !/^(\d+(, \d+)*( ve \d+)?|\{\w+\})$/.test(q))) continue; if (x.dar && (FIIL2.test(p[0]) || p[0].split(' ').length > 3 || (/[,;:.] /.test(p[0]) && HARF.test(p[0])))) break;
+        const p = m.slice(1), lit = x.k.split(/\{\d\}/); if (!/;/.test(x.k) && p.some((q) => /; /.test(q))) continue; if (x.cumle && !x.ilk && p.length > 1 && CUMLE.test(p[0])) continue; if (p.some((q, i) => x.sira[i] && !/^(\d+(\+\d+)?(, \d+)*( ve \d+)?|\{\w+\})$/.test(q))) continue; if (x.dar && (FIIL2.test(p[0]) || p[0].split(' ').length > 3 || (/[,;:.] /.test(p[0]) && HARF.test(p[0])))) break;
         const l = p.map((q, i) => (x.c.includes(`{${i}:h}`) ? { t: q, ok: true } : cevir(q))); // {0:h}: olduğu gibi (Kelime Avı'nın sözcüğü)
         let t = y ? x.c.split(' ¦ ').map((q) => yerlestir(q, l)).join(' ¦ ') : yerlestir(x.c.split(' ¦ ')[0], l);
         if (!y && x.ilk && HARF.test(x.ilk[0])) { if (denenen[0] !== x.ilk[0]) t = denenen[0] === x.ilk[0].toLowerCase() || denenen[0] === kucuk1(x.ilk)[0] ? (dil.buyukAd ? t : Kucuk(t)) : Buyuk(t); } else if (!y && R(`^[${B}]`).test(denenen) && x.y === false && R(`^[${K}]`).test(t)) t = Buyuk(t);

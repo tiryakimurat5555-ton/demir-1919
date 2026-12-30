@@ -9879,3 +9879,669 @@ Deste bitince	Al acabarse el mazo
 Yeniden karıştırılır	Se vuelve a barajar
 Yenilenmez	No se renueva
 her biri rakibe ya da bir birimine rastgele	cada uno al azar contra el rival o una de sus unidades
+Takımın	Tu equipo
+Yönetim	Gestión
+Rakibin	Rival
+Yağmurlu	Lluvia
+Rüzgarlı	Viento
+Sen {0}, rakip {1}	Tú {0}, rival {1}
+{0}, {1} gol. {2}, {3} gol	{0}, {1} goles. {2}, {3} goles
+Hakem {0} dakika uzatma gösterdi	El árbitro añade {0} minutos
+İlk yarı bitti. {0}	Descanso. {0}
+Doksan dakika berabere bitti, uzatmaya gidiliyor	Empate a los noventa minutos, hay prórroga
+Uzatmanın ilk yarısı bitti	Termina la primera parte de la prórroga
+Uzatmalar da eşit bitti, seri penaltılara geçiliyor	Sigue el empate tras la prórroga, hay tanda de penaltis
+{0} santrayı yaptı	{0} ha sacado de centro
+Penaltılar: sen {0}, rakip {1}	Penaltis: tú {0}, rival {1}
+Penaltılar {0}, {1}	Penaltis {0}, {1}
+{0} karşında. {1}	{0} es tu rival. {1}
+{0} ile {1} sahada. {2}	{0} y {1} están en el campo. {2}
+Bitiş düdüğü çaldı. {0}. Penaltılar {1}	Final del partido. {0}. Penaltis {1}
+Bitiş düdüğü çaldı. {0}	Final del partido. {0}
+{0} gol, penaltılarda {1}	{0} goles, {1} en los penaltis
+{0} biletini aldın	Pasas de ronda: {0}
+Kupadan elendin	Quedas fuera de la copa
+{0} tur atladı	{0} pasa de ronda
+şampiyon	campeón
+finalde elendi	eliminado en la final
+yarı finalde elendi	eliminado en la semifinal
+çeyrek finalde elendi	eliminado en cuartos de final
+Kupayı {0} kaldırdı.	{0} ha levantado la copa.
+Hakem parayı attı, yazı geldi	El árbitro lanza la moneda, cara
+Hakem parayı attı, tura geldi	El árbitro lanza la moneda, cruz
+{0}. {1} başlıyor	{0}. {1} empieza
+Maç başladı	Empieza el partido
+Takımın {0} düzenine geçti	Tu equipo pasa a {0}
+Rakip {0} düzenine geçti	El rival pasa a {0}
+{0} {1} düzenine geçti	{0} pasa a {1}
+{0} güçlü	{0} más fuerte
+{0} zayıf	{0} más débil
+Forma	Camiseta
+Diziliş	Formación
+Oyun tarzı	Estilo de juego
+Kondisyon	Forma física
+{0}, tükendi	{0}, agotado
+{0}, yorgun	{0}, cansado
+{0} sarı, {1} kırmızı	{0} amarillas, {1} rojas
+{0}, sarı kartı var	{0}, con tarjeta amarilla
+Değişiklik hakkı	Cambios restantes
+sırasını bekleyen	a la espera del próximo partido
+hazırlıkta	en preparación
+{0} gol, kondisyon {1}, {2} sarı, {3} kırmızı	{0} goles, forma {1}, {2} amarillas, {3} rojas
+{0} gol, kondisyon {1}, {2} sarı	{0} goles, forma {1}, {2} amarillas
+{0} gol, kondisyon {1}	{0} goles, forma {1}
+Sen {0}, {1} {2}	Tú {0}, {1} {2}
+Seri penaltılar	Tanda de penaltis
+{0}. dakika	Minuto {0}
+Top sende, {0}	Tienes el balón, {0}
+Top rakipte, {0}	El rival tiene el balón, {0}
+Maç bitti	El partido ha terminado
+Elendin. {0} sürüyor	Estás eliminado. {0} en juego
+{0} rakibini bekliyorsun	{0}, esperas a tu rival
+Hazırsın	Estás listo
+Formanı seç	Elige tu camiseta
+Dizilişini seç	Elige tu formación
+Oyun tarzını seç	Elige tu estilo de juego
+Yazı mı, tura mı?	¿Cara o cruz?
+Yazı turayı o seçiyor	El rival elige cara o cruz
+Devre arası. {0}. Kondisyonun {1}	Descanso. {0}. Tu forma {1}
+Devre arası. {0}. Kondisyonun {1}. Hazırsın	Descanso. {0}. Tu forma {1}. Estás listo
+Uzatma arası. {0}. Kondisyonun {1}	Pausa de la prórroga. {0}. Tu forma {1}
+Uzatma arası. {0}. Kondisyonun {1}. Hazırsın	Pausa de la prórroga. {0}. Tu forma {1}. Estás listo
+{0}. {1}. Seçimin {2}	{0}. {1}. Tu elección: {2}
+{0}. Seçimin {1}	{0}. Tu elección: {1}
+Saha	Campo
+Yazı	Cara
+Tura	Cruz
+Hangi köşeye?	¿A qué lado?
+Kalecin ne yapsın?	¿Qué hace tu portero?
+Seçildi, {0}	Elegido, {0}
+Oyuncu değiştir	Cambiar jugador
+{0} hakkın var. 20 kondisyon ve seçtiğin hatta 2 güç	Te quedan {0}. Da 20 de forma y 2 de fuerza a la línea que elijas
+Hangi hatta?	¿Qué línea?
+Dizilişi değiştir	Cambiar formación
+Maçta bir kez, devrede ya da 60. dakikadan sonra	Una vez por partido, en el descanso o desde el minuto 60
+Hakkını kullandın	Ya lo has usado
+Yeni diziliş	Nueva formación
+İkinci yarıya başla	Empezar la segunda parte
+Uzatmaya başla	Empezar la prórroga
+Kaleciyi İleri Çıkar	Subir al portero
+Korner güçlenir, top kapılırsa kalen boş kalır	El córner gana fuerza, pero tu portería queda vacía si pierdes el balón
+Hamlen	Tu jugada
+Zaman geçir	Perder tiempo
+Öndeyken 70. dakikadan sonra. 3 dakika erir, yarı ihtimalle sarı kart	Si vas ganando, desde el minuto 70. Gasta 3 minutos, la mitad de las veces amarilla
+Hakeme itiraz et	Protestar al árbitro
+Aleyhine karardan sonra. Yarı ihtimalle sarı kart, yarı ihtimalle sonraki sınır kararı sana yakın	Tras una decisión en contra. La mitad de las veces amarilla, la otra mitad la próxima jugada dudosa te favorece
+Skor	Marcador
+Tur	Ronda
+Skor ve süre	Marcador y tiempo
+Henüz bir şey olmadı	Aún no ha pasado nada
+Son Düdük	Pitido Final
+Futbol. İki takım aynı anda, birbirini görmeden hamlesini seçer. 2 kişi maç, 4 ya da 8 kişi kupa oynar.	Fútbol. Los dos equipos eligen su jugada a la vez, sin ver la del otro. 2 personas juegan un partido, 4 u 8 una copa.
+Herkes formasını, dizilişini ve oyun tarzını seçer. Yazı turayı kazanan santrayı yapar.	Cada uno elige camiseta, formación y estilo de juego. Quien gana el sorteo saca de centro.
+Her pozisyonda iki taraf da hamlesini gizlice seçer, ikisi de seçince hakem düdüğü çalar. Top sendeyse hücum, rakipteyse savunma hamlesi seçersin. Her hamlenin zayıf olduğu bir karşılık vardır.	En cada jugada los dos eligen en secreto y, cuando ambos han elegido, suena el silbato. Con el balón eliges un ataque, sin él una defensa. Cada jugada tiene una respuesta que la frena.
+Açık oyunda bir pozisyon 4 ya da 5 dakika, şut ve duran top 1 ya da 2 dakika sürer. Hücum bitmeden devre bitmez.	En juego abierto una jugada dura 4 o 5 minutos, los tiros y las jugadas a balón parado 1 o 2. Una parte no termina en pleno ataque.
+Şutta vuran köşeyi seçer. Savunan önce savunma hamlesini, sonra kalecisinin ne yapacağını seçer. Köşeler vuran oyuncuya göre söylenir.	Quien tira elige un lado. Quien defiende elige primero la defensa y luego qué hace el portero. Los lados se dicen desde la vista del tirador.
+Takımın 100 kondisyonla başlar. Pres, çalım, duvar pası, bek bindirmesi ve kayarak müdahale 5, öteki hamleler 3 yorar. 70'in altında ve 40'ın altında isabet düşer. Devre arası 8 kazandırır.	Tu equipo empieza con 100 de forma. Presión, regate, pared, subida del lateral y entrada deslizante cuestan 5, el resto 3. Por debajo de 70 y otra vez de 40 baja tu precisión. El descanso devuelve 8.
+Üç oyuncu değişikliği hakkın var: devre arasında ve duran toplarda. Dizilişini maçta bir kez, devre arasında ya da 60. dakikadan sonra değiştirebilirsin.	Tienes tres cambios, en el descanso y a balón parado. Puedes cambiar la formación una vez por partido, en el descanso o desde el minuto 60.
+Aynı hatta ikinci sarı kart kırmızıdır. Kırmızı kart o hattı maç sonuna dek zayıflatır. Beşinci kırmızı kartta maç hükmen 3-0 biter.	La segunda amarilla en la misma línea es roja. La roja debilita esa línea hasta el final. Con la quinta roja el partido se pierde 3-0.
+Öndeyken 70. dakikadan sonra zaman geçirebilirsin. 88. dakikadan sonra gerideysen kornerde kalecini ileri çıkarabilirsin. İkisi de risklidir.	Si ganas puedes perder tiempo desde el minuto 70. Si pierdes puedes subir al portero en los córners desde el minuto 88. Ambas cosas son arriesgadas.
+Yağmurda kayarak müdahale daha çok faul getirir, top kaleciden sekebilir. Rüzgarda trivela ve uzun toplar sapar.	Con lluvia las entradas deslizantes causan más faltas y el balón puede rebotar en el portero. Con viento se desvían las trivelas y los balones largos.
+Kupada berabere biten maç uzatmaya, sonra seri penaltılara gider. Kırmızı kart gören takım sonraki turun ilk yarısına zayıf başlar.	En la copa los empates van a prórroga y luego a penaltis. Quien vio una roja empieza más débil la primera parte de la ronda siguiente.
+Dizilişler	Formaciones
+Oyun tarzları	Estilos de juego
+Hücum hamleleri	Jugadas de ataque
+Savunma hamleleri	Jugadas de defensa
+Vuruşlar	Tiros
+Maç uzunluğu	Duración del partido
+Berabere biterse	Si hay empate
+Berabere kalır	Queda en empate
+Uzatma ve penaltılar	Prórroga y penaltis
+Yazı turayı kim seçsin	Quién elige en el sorteo
+Rakibi	Su rival
+{0} takımlı kupa başlıyor.	Empieza una copa de {0} equipos.
+Sol köşeye	Al lado izquierdo
+Sağ köşeye	Al lado derecho
+Kırmızı formalı ekip	El equipo de rojo
+Lacivert formalı ekip	El equipo de azul marino
+Yeşil formalı ekip	El equipo de verde
+Siyah formalı ekip	El equipo de negro
+Beyaz formalı ekip	El equipo de blanco
+Sarı formalı ekip	El equipo de amarillo
+Bordo	Granate
+Bordo formalı ekip	El equipo de granate
+Turuncu formalı ekip	El equipo de naranja
+Sarı lacivert	Amarillo y azul marino
+Sarı lacivertli ekip	El equipo amarillo y azul
+Siyah beyaz	Negro y blanco
+Siyah beyazlı ekip	El equipo blanco y negro
+Sarı kırmızı	Amarillo y rojo
+Sarı kırmızılı ekip	El equipo amarillo y rojo
+Bordo mavi	Granate y azul
+Bordo mavili ekip	El equipo granate y azul
+Yeşil beyaz	Verde y blanco
+Yeşil beyazlı ekip	El equipo verde y blanco
+Dengeli. Kafa vuruşu ve duvar pası güçlü, orta sahada 3-5-2 karşısında ezilir	Equilibrada. Buenos cabezazos y paredes, el 3-5-2 la supera en el centro
+Kanat atağı ve ortalar güçlü, orta saha savunması zayıf	Fuerte por las bandas y en los centros, débil en el medio campo
+Orta sahada pas ve pres güçlü, kanat savunması 4-3-3 karşısında açık	Fuerte en pases y presión en el medio, bandas abiertas ante el 4-3-3
+Savunma ve ofsayt tuzağı güçlü, hücum zayıf, 4-2-3-1 karşısında zorlanır	Gran defensa y trampa del fuera de juego, ataque débil, sufre ante el 4-2-3-1
+Ara pası, duvar pası ve uzaktan şut güçlü, pres çok yorar	Fuerte en pases filtrados, paredes y tiros lejanos, la presión cansa mucho
+Kanat Fırtınası	Tormenta por las Bandas
+Kanada açma ve ortalar güçlü	Fuerte en aperturas y centros
+Demir Savunma	Defensa de Hierro
+Alan kapatma, blok ve ofsayt tuzağı güçlü	Fuerte al cerrar espacios, bloquear y en el fuera de juego
+Pas Makinesi	Máquina de Pases
+Kısa pas ve ara pasında top kaybı azalır	Menos pérdidas en pases cortos y filtrados
+Duran Top Ustası	Maestro del Balón Parado
+Korner, frikik ve uzun taç güçlü	Fuerte en córners, faltas y saques largos
+Yüksek Pres Ekibi	Equipo de Presión Alta
+Pres güçlü, kondisyon daha hızlı düşer	Gran presión, la forma baja antes
+Uzaktan Şutörler	Tiradores Lejanos
+Trivela ve uzaktan şut güçlü	Fuerte en trivelas y tiros lejanos
+Kontra Şimşeği	Rayo al Contragolpe
+Topu kaptıktan sonraki ilk hamle güçlü	La primera jugada tras robar es fuerte
+Sert ve İnatçı	Duro y Tenaz
+İkili mücadele güçlü, kondisyon yavaş düşer	Fuerte en los duelos, la forma baja despacio
+Orta saha	Medio campo
+Hücum	Ataque
+sol bekte	en el lateral izquierdo
+sağ bekte	en el lateral derecho
+sol kanatta	en la banda izquierda
+orta sahada	en el medio campo
+sağ kanatta	en la banda derecha
+sol çaprazda	junto al área por la izquierda
+ceza sahası önünde	en la frontal del área
+sağ çaprazda	junto al área por la derecha
+sol çaprazında	en tu ataque por la izquierda
+kendi sahasında	en su propio campo
+sağ çaprazında	en tu ataque por la derecha
+sol kanadında	en tu banda izquierda
+sağ kanadında	en tu banda derecha
+sol bekinin yanında	junto a tu lateral izquierdo
+ceza sahanın önünde	en la frontal de tu área
+sağ bekinin yanında	junto a tu lateral derecho
+Orta geliyor, vuruşunu seç	Llega el centro, elige tu remate
+Rakibin ortası geliyor	Llega el centro del rival
+Şut açın var	Tienes tiro
+Rakibin şut açısı var	El rival puede tirar
+Kaleciyle karşı karşıyasın	Estás solo ante el portero
+Rakibin kalecinle karşı karşıya	El rival está solo ante tu portero
+Frikik senin	Falta a tu favor
+Rakip frikik kullanıyor	Falta para el rival
+Korner senin	Córner a tu favor
+Rakip korner kullanıyor	Córner para el rival
+Penaltı senin	Penalti a tu favor
+Rakip penaltı kullanıyor	Penalti para el rival
+Ceza sahasında karambol, top önünde	Barullo en el área, tienes el balón delante
+Kalende karambol var	Barullo ante tu portería
+Kale vuruşu senin	Saque de puerta a tu favor
+Rakip kale vuruşu kullanıyor	Saque de puerta para el rival
+Taç senin	Saque de banda a tu favor
+Rakip taç kullanıyor	Saque de banda para el rival
+Kısa Pas	Pase Corto
+Bir hat ilerler, preste kesilir	Avanza una línea, la presión lo corta
+Duvar Pası	Pared
+Presi ve ofsayt tuzağını deler, alan kapatmada kesilir	Supera la presión y el fuera de juego, falla con espacios cerrados
+Kanada Aç	Abrir a la Banda
+Çapraza taşır, kanat kilidinde kesilir	Llega al costado del área, falla con la banda cerrada
+Ara Pası	Pase Filtrado
+Ceza sahasına indirir, ofsayta düşebilir	Entra en el área, puede ser fuera de juego
+Çalım	Regate
+Geçerse şutun güçlenir, kayarak müdahale durdurur	Si sale, tu tiro mejora, la entrada deslizante lo frena
+Uzaktan Şut	Tiro Lejano
+Doğrudan kaleye, alan kapatma keser	Directo a puerta, falla con espacios cerrados
+Bek Bindirmesi	Subida del Lateral
+Orta saha kanadına çıkar, prese yakalanmaz	Sale por la banda, la presión no lo atrapa
+Uzun Top	Balón Largo
+Presi atlayıp hücuma gider	Salta la presión y llega al ataque
+Kaleciye Dön	Atrás al Portero
+Dinlendirir, preste hata çıkabilir	Da descanso, con presión puede haber errores
+Havadan Orta	Centro Alto
+Kafa, vole ve rövaşata açar	Permite cabezazo, volea y chilena
+Geriye Çıkar	Pase Atrás
+Yayın önündeki arkadaşına şut açar	Deja tiro a un compañero en la frontal
+İçe Kat Et	Recortar Adentro
+Merkeze girer, trivela güçlenir	Va al centro, mejora la trivela
+Kafa Vuruşu	Cabezazo
+İsabeti yüksek	Mucha precisión
+Gelişine Vole	Volea
+Çok sert, kaleciden sekebilir	Muy fuerte, puede rebotar en el portero
+Rövaşata	Chilena
+İsabeti düşük, tutarsa kurtarmak çok zor	Poca precisión, casi imparable si va a puerta
+Trivela	Trivela
+Dış ayakla, doğru köşeye uzanan kaleciyi de aşabilir	Con el exterior, puede superar al portero que acierta el lado
+Sert Şut	Tiro Fuerte
+Güçlü, kaleciden sekebilir	Potente, puede rebotar en el portero
+Plase	Tiro Colocado
+İsabeti yüksek, çıkan kaleci kapatır	Mucha precisión, el portero que sale lo tapa
+Yerden Sert Şut	Tiro Raso Fuerte
+Köşeye, çıkan kaleci kapatır	Al rincón, el portero que sale lo tapa
+Aşırtma	Vaselina
+Çıkan kaleciyi aşar, yerinde kalan tutar	Supera al portero que sale, lo atrapa el que se queda
+Topuk Pası	Pase de Tacón
+Boş arkadaşına, pas açısı kapalıysa kesilir	A un compañero libre, falla si cierran la línea
+Kendini Bırak	Tirarse
+Hakem kanarsa penaltı, kanmazsa sarı kart	Penalti si engañas al árbitro, amarilla si no
+Baraj Üstünden Falso	Sobre la Barrera
+Yere yatan oyuncuya takılmaz, zıplayan baraj keser	No la frena quien se tumba, la corta la barrera que salta
+Baraj Altından Yerden	Bajo la Barrera
+Zıplayan barajın altından geçer	Pasa por debajo de la barrera que salta
+Baraj Yanından Sert	Fuerte Junto a la Barrera
+Her baraja karşı dengeli	Equilibrado ante cualquier barrera
+Paslı Organizasyon	Jugada Ensayada
+Barajı boşa çıkarır, atak sürer	Evita la barrera, el ataque sigue
+Ön Direğe Kes	Al Primer Palo
+Ön direkte kafa	Cabezazo en el primer palo
+Arka Direğe Aç	Al Segundo Palo
+Arka direkte vole	Volea en el segundo palo
+Penaltı Noktasına	Al Punto de Penalti
+Kaleciye yakın, sert	Cerca del portero, fuerte
+Kısa Kullan	Sacar en Corto
+Atak çaprazdan sürer	El ataque sigue desde el costado del área
+Sol Üst	Arriba a la Izquierda
+Kurtarması zor, dışarı gidebilir	Difícil de parar, puede irse fuera
+Sol Alt	Abajo a la Izquierda
+Güvenli	Seguro
+Sağ Üst	Arriba a la Derecha
+Sağ Alt	Abajo a la Derecha
+Ortaya Sert	Fuerte al Centro
+Kaleci ortada kalırsa çıkarır	Lo para el portero si se queda en el centro
+Panenka	Panenka
+Kaleci köşeye yatarsa gol, ortada kalırsa tutar	Gol si el portero se tira, la atrapa si se queda
+Tamamla	Rematar
+Yakından dokunuş	Toque de cerca
+Vole	Volea Directa
+Üstüne yatılan topu kaçırmaz	Supera al portero que se tumba sobre el balón
+Kısa Pasla Çık	Salir en Corto
+Güvenli, preste tehlikeli	Seguro, peligroso con presión
+Uzun Degaj	Saque Largo
+Orta sahada hava topu olur	Acaba en un duelo aéreo en el medio
+Hızlı Başlat	Saque Rápido
+Rakip yerleşmeden çıkar	Sale antes de que el rival se coloque
+Kısa Taç	Saque de Banda Corto
+Top sende kalır	Conservas el balón
+Uzun Taç	Saque de Banda Largo
+Ceza sahasına hava topu atar	Manda un balón alto al área
+Hızlı Taç	Saque de Banda Rápido
+Rakip yerleşmeden bir hat ilerler	Avanza una línea antes de que el rival se coloque
+Yüksek Pres	Presión Alta
+Kısa pası boğar, ara pası ve duvar pası geçer	Ahoga el pase corto, la superan el pase filtrado y la pared
+Kanadı Kapat	Cerrar la Banda
+Kanat oyununu keser	Corta el juego por banda
+Ofsayt Tuzağı	Trampa del Fuera de Juego
+Ara pasını ofsayta düşürür, çalım ve duvar pası arkana sarkar	Deja en fuera de juego el pase filtrado, el regate y la pared te superan
+Ayakta Müdahale	Entrada de Pie
+Dengeli, faul riski az	Equilibrada, poco riesgo de falta
+Kayarak Müdahale	Entrada Deslizante
+Çalımı ve şutu keser, faul ve kart riski var	Corta regates y tiros, riesgo de falta y tarjeta
+Alan Kapat	Cerrar Espacios
+Uzaktan şutu ve duvar pasını keser	Corta tiros lejanos y paredes
+Şuta Blok	Bloquear el Tiro
+Sert ve plase vuruşu zayıflatır	Debilita tiros fuertes y colocados
+Hava Markajı	Marcaje Aéreo
+Kafa, vole ve rövaşatayı bozar	Estropea cabezazos, voleas y chilenas
+Pas Açısını Kapat	Cerrar la Línea de Pase
+Topuk pasını keser, aşırtmaya açık	Corta el tacón, expuesto a la vaselina
+Son Adam Müdahalesi	Entrada del Último Hombre
+Topu keser ya da penaltı yaptırır	Roba el balón o hace penalti
+Barajı Zıplat	La Barrera Salta
+Üstten geleni keser, alttan geleni kaçırır	Corta por arriba, se le cuela por abajo
+Barajın Altına Yat	Tumbarse Tras la Barrera
+Yerden geleni keser	Corta el balón raso
+İki Kişilik Baraj	Barrera de Dos
+Az keser, kapılan top kontra olur	Corta poco, un robo se vuelve contragolpe
+Ön Direği Kapat	Cubrir el Primer Palo
+Ön direğe geleni keser	Corta los balones al primer palo
+Arka Direği Kapat	Cubrir el Segundo Palo
+Arka direğe geleni keser	Corta los balones al segundo palo
+Kaleci Yumruklasın	El Portero Despeja de Puños
+Penaltı noktasına geleni keser	Corta los balones al punto de penalti
+Alan Savunması	Defensa en Zona
+Her kornere karşı dengeli	Equilibrada ante cualquier córner
+Sola Yat	Tirarse a la Izquierda
+Sol köşeyi tutar	Cubre el lado izquierdo
+Sağa Yat	Tirarse a la Derecha
+Sağ köşeyi tutar	Cubre el lado derecho
+Ortada Kal	Quedarse en el Centro
+Ortayı ve panenkayı tutar	Cubre el centro y la panenka
+Uzaklaştır	Despejar
+Voleyi keser	Corta la volea
+Üstüne Yat	Tirarse Encima
+Yakın dokunuşu keser	Corta el toque cercano
+Sol köşeye uzansın	Que vaya al lado izquierdo
+Sağ köşeye uzansın	Que vaya al lado derecho
+Çıksın, açıyı kapatsın	Que salga a cerrar el ángulo
+Ortada kalsın	Que se quede en el centro
+Kısa paslarla rahat çıktın, bir hat ileridesin	Con pases cortos avanzas una línea
+Rakip kısa paslarla bir hat ilerledi	El rival avanza una línea con pases cortos
+kısa paslarla bir hat ilerledi	avanza una línea con pases cortos
+Harika duvar pası, savunmayı geçtin	Gran pared, superas a la defensa
+Rakip duvar pasıyla savunmanı geçti	El rival supera tu defensa con una pared
+duvar pasıyla savunmayı geçti	supera a la defensa con una pared
+Duvar pasıyla presi kırdın, ceza sahası önündesin	Tu pared rompe la presión, estás en la frontal
+Rakip duvar pasıyla presini kırdı	El rival rompe tu presión con una pared
+duvar pasıyla presi kırdı	rompe la presión con una pared
+Top hızla kanada açıldı, orta yolun açık	El balón llega a la banda, puedes centrar
+Rakip topu kanada açtı	El rival abre a la banda
+topu kanada açtı	abre a la banda
+Müthiş ara pası savunmayı yardı, ceza sahasındasın	Magnífico pase filtrado, estás en el área
+Rakibin ara pası savunmanı yardı	El pase filtrado del rival rompe tu defensa
+ara pasıyla savunmayı yardı	rompe la defensa con un pase filtrado
+Ofsayt tuzağı tutmadı, kaleciyle baş başasın	Falla el fuera de juego, estás solo ante el portero
+Ofsayt tuzağın tutmadı, rakip kalecinle baş başa	Falla tu fuera de juego, el rival está solo ante tu portero
+ofsayt tuzağını deldi, kaleciyle baş başa kaldı	supera el fuera de juego y queda solo ante el portero
+Şık çalımla rakibini geçtin, şutun güçlendi	Gran regate, tu tiro es más fuerte
+Rakip çalımla seni geçti	El rival te regatea
+şık bir çalımla rakibini geçti	regatea al rival
+Bekin bindirdi, kanattan orta sahaya çıktın	Tu lateral sube, estás en la banda del medio campo
+Rakibin beki kanattan çıktı	El lateral rival sale por la banda
+bekiyle kanattan çıktı	sale por la banda con el lateral
+Bekin presin arkasındaki boşluğu buldu, çaprazdasın	Tu lateral halla el hueco tras la presión, estás junto al área
+Presin arkada boşluk bıraktı, rakip çaprazda	Tu presión deja un hueco, el rival está junto al área
+presin arkasındaki boşluğu buldu	halla el hueco tras la presión
+Uzun top forvete indi, baskıyı aştın	El balón largo llega a tu delantero, superas la presión
+Rakibin uzun topu forvetine indi	El balón largo del rival llega a su delantero
+uzun topla baskıyı aştı	supera la presión con un balón largo
+Kaleciye dönüp tempoyu düşürdün, takımın nefes aldı	Vuelves al portero y bajas el ritmo, tu equipo respira
+Rakip kaleciye dönüp tempoyu düşürdü	El rival vuelve al portero y baja el ritmo
+kaleciye dönüp tempoyu düşürdü	vuelve al portero y baja el ritmo
+Orta ceza sahasına geldi, hava topu senin	El centro llega al área, el balón alto es tuyo
+Rakip ceza sahana orta yaptı	El rival centra a tu área
+ceza sahasına orta yaptı	centra al área
+Yerden geriye harika pas, yayın önü bomboş	Gran pase atrás, la frontal está libre
+Rakip topu geriye çıkardı, yayın önü boş	El rival la pone atrás, la frontal está libre
+topu yayın önüne çıkardı	la pone atrás a la frontal
+İçe kat ettin, trivela açısı yakalandı	Recortas hacia dentro, tienes la trivela
+Rakip içe kat etti	El rival recorta hacia dentro
+içe kat etti	recorta hacia dentro
+Pas trafiği sürüyor, açık arıyorsun	Sigue el toque, buscas un hueco
+Rakip açık arıyor, top onda	El rival busca un hueco y conserva el balón
+açık arıyor, topu bırakmadı	busca un hueco y conserva el balón
+Yüksek pres sonuç verdi, topu kaptın	La presión alta funciona, robas el balón
+Yüksek pres pasını kesti, top rakipte	La presión alta corta tu pase, balón para el rival
+yüksek presle topu kaptı	roba el balón con presión alta
+Kanat koridorunu kilitledin, topu kazandın	Cierras la banda y ganas el balón
+Rakip kanadı kapattı, topu kaybettin	El rival cierra la banda, pierdes el balón
+kanadı kapatıp topu kazandı	cierra la banda y gana el balón
+Savunma çizgin kusursuz çıktı. Ofsayt	Tu línea sale perfecta. Fuera de juego
+Yan hakem bayrağını kaldırdı. Ofsayt	El asistente levanta la bandera. Fuera de juego
+rakibini ofsayta düşürdü	deja al rival en fuera de juego
+Temiz omuz müdahalesiyle topu kazandın	Carga limpia, ganas el balón
+Rakip omuz omuza mücadelede topu aldı	El rival gana el balón hombro con hombro
+omuz müdahalesiyle topu kazandı	gana el balón con una carga
+Zamanlaması kusursuz kayış, topu söktün	Entrada perfecta, robas el balón
+Rakip kayarak topu temiz söktü	El rival entra deslizándose y roba limpio
+kayarak topu temiz söktü	entra deslizándose y roba limpio
+Alanı kapattın, pas ayağına geldi	Cierras el espacio, el pase te llega
+Savunma alanı kapattı, pasın kesildi	La defensa cierra el espacio, cortan tu pase
+alanı kapatıp pası kesti	cierra el espacio y corta el pase
+Savunma çizgin yerindeydi, topu kazandın	Tu línea aguanta, ganas el balón
+Savunma çizgisi yerindeydi, topu kaybettin	Su línea aguanta, pierdes el balón
+savunma çizgisiyle topu kazandı	gana el balón con su línea defensiva
+Stoperin uzun topu kafayla karşıladı	Tu central despeja de cabeza el balón largo
+Rakip stoper uzun topunu kafayla karşıladı	Su central despeja de cabeza tu balón largo
+uzun topu kafayla karşıladı	despeja de cabeza el balón largo
+Savunman ortayı uzaklaştırdı, top sende	Tu defensa despeja el centro, balón tuyo
+Ortan savunmada kaldı	Tu centro se queda en la defensa
+ortayı uzaklaştırdı	despeja el centro
+Hava topu orta sahada kaldı, top sende	El balón alto cae en el medio, es tuyo
+Hava topu orta sahada kaldı, top rakipte	El balón alto cae en el medio, es del rival
+orta sahadaki hava topunu kazandı	gana el duelo aéreo en el medio
+İkili mücadelede top taca çıktı, taç senin	El balón sale en la disputa, saque para ti
+İkili mücadelede top taca çıktı, taç rakibin	El balón sale en la disputa, saque para el rival
+taç kazandı	gana un saque de banda
+Rakip kanatta topu kornere attı	El rival la manda a córner en la banda
+Kanatta topu kornere attın	La mandas a córner en la banda
+kanattan korner kazandı	gana un córner por la banda
+Presin kaleciyi zora soktu, korner senin	Tu presión apura al portero, córner tuyo
+Sert pres kalecini zora soktu, top kornere gitti	La presión apura a tu portero, acaba en córner
+presle kaleciyi zora soktu, korner kazandı	apura al portero con la presión y gana un córner
+Rakip kaleci hata yaptı, top ceza sahası önünde sende	Falla su portero, tienes el balón en la frontal
+Kalecin pres altında hata yaptı, top rakipte	Tu portero falla bajo presión, balón para el rival
+kaleciye hata yaptırdı	provoca un fallo del portero
+Faul kazandın, top sende	Te hacen falta, balón tuyo
+Geç kaldın, faul yaptın	Llegas tarde, haces falta
+faul kazandı	recibe una falta
+Tehlikeli yerde faul, frikik senin	Falta en zona peligrosa, tiro libre tuyo
+Geç kaldın, tehlikeli yerde faul yaptın	Llegas tarde, falta en zona peligrosa
+tehlikeli yerde frikik kazandı	gana una falta en zona peligrosa
+Hakem noktayı gösterdi. Penaltı senin	El árbitro señala el punto. Penalti para ti
+Hakem noktayı gösterdi. Penaltı rakibin	El árbitro señala el punto. Penalti para el rival
+penaltı kazandı	gana un penalti
+Sarı kart gördün	Ves tarjeta amarilla
+Rakip sarı kart gördü	El rival ve tarjeta amarilla
+sarı kart gördü	ve tarjeta amarilla
+Aynı hatta ikinci sarı, kırmızı kart gördün	Segunda amarilla en la misma línea, ves la roja
+Rakip ikinci sarıdan kırmızı kart gördü	El rival ve la roja por doble amarilla
+ikinci sarıdan kırmızı kart gördü	ve la roja por doble amarilla
+Kırmızı kart gördün, o hattın zayıfladı	Ves la roja, esa línea se debilita
+Rakip kırmızı kart gördü, o hattı zayıfladı	El rival ve la roja, esa línea se debilita
+kırmızı kart gördü	ve la roja
+Kalecin atıldı, yedek kaleci girdi	Expulsan a tu portero, entra el suplente
+Rakip kaleci atıldı, yedeği girdi	Expulsan a su portero, entra el suplente
+kalecisini kırmızı kartla kaybetti	pierde al portero por roja
+Kalecin atıldı, kaleye saha oyuncusu geçti	Expulsan a tu portero, un jugador de campo va a la portería
+Rakip kaleci atıldı, kaleye saha oyuncusu geçti	Expulsan a su portero, un jugador de campo va a la portería
+kaleye saha oyuncusunu geçirdi	pone a un jugador de campo de portero
+Oyuncun sakatlandı, yerine yedeği girdi	Tu jugador se lesiona, entra un suplente
+Rakibin sakatlanan oyuncusunun yerine yedeği girdi	El rival cambia a un lesionado
+sakatlanan oyuncusunu değiştirdi	cambia a un lesionado
+Oyuncun sakatlandı, değişiklik hakkın yok, o hattın zayıfladı	Tu jugador se lesiona, no hay cambios, esa línea se debilita
+Rakibin oyuncusu sakatlandı, değişiklik hakkı yok	El rival tiene un lesionado y no le quedan cambios
+sakatlık yüzünden zayıfladı	queda debilitado por una lesión
+Beşinci kırmızı kartı gördün, hükmen 3-0 yenildin	Tu quinta roja, pierdes el partido 3-0
+Rakip beşinci kırmızı kartı gördü, maç hükmen 3-0 senin	Quinta roja del rival, ganas el partido 3-0
+beşinci kırmızı kartla hükmen yenildi	pierde el partido por la quinta roja
+Güçlü kafa köşeden ağlara gitti. Gol!	Potente cabezazo al rincón. ¡Gol!
+Rakibin kafası köşeden ağlara gitti. Gol yedin	El cabezazo del rival entra por el rincón. Gol en contra
+kafayla golü attı	marca de cabeza
+Gelişine vole ağları havalandırdı. Gol!	La volea infla la red. ¡Gol!
+Rakibin volesi ağlarında. Gol yedin	La volea del rival acaba en tu red. Gol en contra
+voleyle golü attı	marca de volea
+Sırtı dönük muhteşem rövaşata. Gol!	Magnífica chilena. ¡Gol!
+Rakipten muhteşem rövaşata. Gol yedin	Magnífica chilena del rival. Gol en contra
+rövaşatayla golü attı	marca de chilena
+Dış ayakla trivela, top ters köşeye kıvrıldı. Gol!	Con el exterior, el balón se cierra al otro lado. ¡Gol!
+Rakibin trivelası ters köşeye kıvrıldı. Gol yedin	La trivela del rival entra por el otro lado. Gol en contra
+trivelayla golü attı	marca de trivela
+Füze gibi şut ağlara gömüldü. Gol!	Un cañonazo a la red. ¡Gol!
+Rakibin füzesi ağlarına gömüldü. Gol yedin	El cañonazo del rival entra. Gol en contra
+sert şutla golü attı	marca de un tiro fuerte
+Köşeye bıraktın, kaleci uzanamadı. Gol!	Colocado al rincón, no llega el portero. ¡Gol!
+Rakip köşeye bıraktı, kalecin uzanamadı. Gol yedin	El rival la coloca, tu portero no llega. Gol en contra
+plaseyle golü attı	marca con un tiro colocado
+Yerden sert şut köşeden girdi. Gol!	Raso y fuerte al rincón. ¡Gol!
+Rakibin yerden şutu köşeden girdi. Gol yedin	El tiro raso del rival entra por el rincón. Gol en contra
+yerden şutla golü attı	marca de tiro raso
+Kalecinin üstünden ince aşırtma. Gol!	Fina vaselina sobre el portero. ¡Gol!
+Rakip kalecinin üstünden aşırttı. Gol yedin	El rival pica el balón sobre tu portero. Gol en contra
+aşırtmayla golü attı	marca de vaselina
+Topuk pası kaleciyi ters köşeye yatırdı, arkadaşın boş kaleye attı. Gol!	El tacón engaña al portero, tu compañero empuja a puerta vacía. ¡Gol!
+Rakibin topuk pası savunmanı dağıttı. Gol yedin	El tacón del rival desarma tu defensa. Gol en contra
+topuk pasından golü attı	marca tras un pase de tacón
+Otuz metreden doksana. Gol!	Desde treinta metros a la escuadra. ¡Gol!
+Rakip otuz metreden doksana taktı. Gol yedin	El rival la clava en la escuadra desde treinta metros. Gol en contra
+otuz metreden golü attı	marca desde treinta metros
+Frikik barajı geçti, top ağlarda. Gol!	La falta supera la barrera y entra. ¡Gol!
+Rakibin frikiği barajını geçti. Gol yedin	La falta del rival supera tu barrera. Gol en contra
+frikikten golü attı	marca de falta
+Yerden şut zıplayan barajın altından geçti. Gol!	El tiro raso pasa bajo la barrera que salta. ¡Gol!
+Rakip zıplayan barajının altından geçirdi. Gol yedin	El rival la mete bajo tu barrera. Gol en contra
+barajın altından golü attı	marca por debajo de la barrera
+Kornerde yükselip ağları buldun. Gol!	Te elevas en el córner y marcas. ¡Gol!
+Rakip kornerden vurdu. Gol yedin	El rival marca en el córner. Gol en contra
+kornerden golü attı	marca de córner
+Kaleci bir köşeye, top öbür köşeye. Gol!	El portero a un lado, el balón al otro. ¡Gol!
+Rakip penaltıyı gole çevirdi	El rival transforma el penalti
+penaltıyı gole çevirdi	transforma el penalti
+Ortaya sert vurdun, kaleci köşeye yatmıştı. Gol!	Fuerte al centro, el portero se había tirado. ¡Gol!
+Rakip penaltıyı ortaya vurdu. Gol yedin	El rival tira el penalti al centro. Gol en contra
+penaltıyı ortaya vurup golü attı	marca el penalti por el centro
+Kaleci köşeye uçtu, ortadan yumuşacık panenka. Gol!	El portero vuela a un lado, suave panenka al centro. ¡Gol!
+Rakip panenka attı, kalecin köşeye uçmuştu. Gol yedin	El rival tira una panenka, tu portero se había tirado. Gol en contra
+panenkayla golü attı	marca de panenka
+Karambolde topu içeri ittin. Gol!	La empujas en el barullo. ¡Gol!
+Rakip karambolde topu içeri itti. Gol yedin	El rival la empuja en el barullo. Gol en contra
+karambolden golü attı	marca en el barullo
+Kaleci ilerideydi, uzaktan boş kaleye yuvarladın. Gol!	Su portero había subido, marcas a puerta vacía. ¡Gol!
+Kalecin ilerideydi, rakip boş kaleye attı. Gol yedin	Tu portero había subido, el rival marca a puerta vacía. Gol en contra
+boş kaleye golü attı	marca a puerta vacía
+Rakip ters dokundu, top kendi kalesine girdi. Gol!	El rival la toca mal y entra en su propia portería. ¡Gol!
+Savunman ters dokundu, kendi kalene gol	Tu defensa la toca mal, gol en propia puerta
+rakibinin ters dokunuşuyla golü kazandı	marca gracias a un gol en propia puerta
+Kalecin topu iki hamlede kontrol etti	Tu portero la atrapa en dos tiempos
+Kaleci şutunu tuttu	El portero atrapa tu tiro
+kalecisiyle topu kurtardı	la para con su portero
+Kaleci şutunu parmaklarının ucuyla kornere çeldi	El portero desvía tu tiro a córner
+Kalecin topu parmaklarının ucuyla kornere çeldi	Tu portero la desvía a córner
+şutundan korner kazandı	gana un córner con el tiro
+Kalecin yerinde kaldı, aşırtmayı rahatça tuttu	Tu portero se queda y atrapa fácil la vaselina
+Kaleci yerinde kaldı, aşırtmanı rahatça tuttu	El portero se queda y atrapa fácil tu vaselina
+kalecisiyle aşırtmayı tuttu	atrapa la vaselina con su portero
+Kalecin çıkıp açıyı kapattı, top göğsünde	Tu portero sale y la para con el pecho
+Kaleci çıkıp açıyı kapattı	El portero sale y cierra el ángulo
+kalecisiyle açıyı kapattı	cierra el ángulo con su portero
+Islak top kaleciden sekti, karambol	El balón mojado rebota en el portero, barullo
+Islak top kalecinden sekti, karambol	El balón mojado rebota en tu portero, barullo
+şutunda top kaleciden sekti	ve su tiro rebotar en el portero
+Vuruşun auta gitti	Tu tiro se va fuera
+Rakibin vuruşu auta gitti	El tiro del rival se va fuera
+topu auta attı	la manda fuera
+Rövaşata denemesi üstten auta çıktı	Tu chilena se va alta
+Rakibin rövaşatası üstten auta çıktı	La chilena del rival se va alta
+rövaşatayı üstten auta attı	manda alta la chilena
+Rüzgara takılan trivela auta çıktı	El viento se lleva fuera tu trivela
+Rakibin trivelası rüzgara takıldı	El viento se lleva la trivela del rival
+trivelayı rüzgara kaptırdı	pierde la trivela por el viento
+Top direkten döndü, ceza sahasında karambol	Da en el palo, barullo en el área
+Rakibin şutu direğinden döndü, karambol	El tiro del rival da en tu palo, barullo
+direğe nişanladı	da en el palo
+Şutu gövdenle kestin, top sende	Bloqueas el tiro con el cuerpo, balón tuyo
+Şutun savunmaya çarptı, top rakipte	Tu tiro da en la defensa, balón para el rival
+şutu gövdesiyle kesti	bloquea el tiro
+Şutun savunmadan sekip kornere çıktı	Tu tiro se desvía a córner
+Şut savunmandan sekip kornere çıktı	El tiro se desvía en tu defensa a córner
+Hava markajın vuruşu bozdu, top sende	Tu marcaje aéreo estropea el remate, balón tuyo
+Markaj altında vuruşun auta gitti	Con el marcaje encima tu remate se va fuera
+hava markajıyla vuruşu bozdu	estropea el remate con el marcaje aéreo
+Pas açısını kapattın, topuk pası sende kaldı	Cierras la línea, el tacón se queda contigo
+Pas açın kapalıydı, topuk pasın kesildi	La línea estaba cerrada, cortan tu tacón
+topuk pasını kesti	corta el pase de tacón
+Son adam müdahalesi tuttu, topu kestin	La entrada del último hombre funciona, cortas el balón
+Son adam yetişti, topu kesti	El último hombre llega y corta el balón
+son anda topu kesti	corta el balón en el último momento
+Stoperin topu çizgiden çıkardı, korner	Tu central la saca de la línea, córner
+Stoper topu çizgiden çıkardı, korner senin	El central la saca de la línea, córner tuyo
+topu çizgiden çıkardı	la saca de la línea
+Vuruş barajına çarptı, top sende	El tiro da en tu barrera, balón tuyo
+Vuruşun baraja çarptı	Tu tiro da en la barrera
+barajıyla vuruşu kesti	frena el tiro con la barrera
+Vuruşun barajdan sekip kornere çıktı	Tu tiro se desvía en la barrera a córner
+Vuruş barajından sekip kornere çıktı	El tiro se desvía en tu barrera a córner
+frikikten korner kazandı	gana un córner con la falta
+İki kişilik baraj topu kaptı, kontraya çıktın	La barrera de dos roba el balón, sales al contragolpe
+Baraj topu kaptı, rakip kontraya çıktı	La barrera roba el balón, el rival sale al contragolpe
+barajdan kontraya çıktı	sale al contragolpe desde la barrera
+Paslı frikik barajı boşa çıkardı, şut açın var	La falta en corto evita la barrera, tienes tiro
+Rakip frikiği pasla kullandı, barajın boşa çıktı	El rival saca la falta en corto, evita tu barrera
+frikiği pasla kullandı	saca la falta en corto
+Paslı frikiği okudun, topu kestin	Lees la jugada de la falta y cortas el balón
+Paslı frikiğin kesildi	Cortan tu jugada de falta
+paslı frikiği kesti	corta la jugada de la falta
+Savunman kornerde topu uzaklaştırdı	Tu defensa despeja el córner
+Kornerin savunmadan döndü	Despejan tu córner
+kornerde topu uzaklaştırdı	despeja el córner
+Kalecin çıkıp topu yumrukladı	Tu portero sale y despeja de puños
+Kaleci çıkıp kornerini yumrukladı	El portero sale y despeja de puños tu córner
+kalecisiyle korneri yumrukladı	despeja el córner de puños
+Korneri kısa kullandın, top çaprazda sende	Sacas en corto, tienes el balón junto al área
+Rakip korneri kısa kullandı	El rival saca el córner en corto
+korneri kısa kullandı	saca el córner en corto
+Kalecin penaltıyı kurtardı	Tu portero para el penalti
+Kaleci penaltını kurtardı	El portero para tu penalti
+kalecisiyle penaltıyı kurtardı	para el penalti con su portero
+Penaltın dışarı gitti	Tu penalti se va fuera
+Rakibin penaltısı dışarı gitti	El penalti del rival se va fuera
+penaltıyı dışarı attı	manda fuera el penalti
+Kalecin yerinden kıpırdamadı, panenkayı kucağında tuttu	Tu portero no se mueve y abraza la panenka
+Kaleci yerinden kıpırdamadı, panenkanı tuttu	El portero no se mueve y atrapa tu panenka
+kalecisiyle panenkayı tuttu	atrapa la panenka con su portero
+Karambolde topu uzaklaştırdın	Despejas en el barullo
+Rakip karambolde topu uzaklaştırdı	El rival despeja en el barullo
+karambolde topu uzaklaştırdı	despeja en el barullo
+Kalecin topun üstüne yattı	Tu portero se tira sobre el balón
+Kaleci topun üstüne yattı	El portero se tira sobre el balón
+kalecisiyle topun üstüne yattı	ahoga el balón con su portero
+Kalecin kısa pasla çıktı, top orta sahada sende	Tu portero sale en corto, tienes el balón en el medio
+Rakip kaleci kısa pasla çıktı	El portero rival sale en corto
+kaleden kısa pasla çıktı	sale en corto desde la portería
+Presin kale önünde topu kaptı	Tu presión roba el balón ante la portería
+Kısa çıkarken topu kale önünde kaptırdın	Al salir en corto pierdes el balón ante tu portería
+kale önünde topu kaptı	roba el balón ante la portería
+Uzun degajda hava topunu kazandın	Ganas el duelo aéreo tras el saque largo
+Rakip uzun degajda hava topunu kazandı	El rival gana el duelo aéreo tras el saque largo
+uzun degajda hava topunu kazandı	gana el duelo aéreo tras el saque largo
+Uzun degajda hava topunu aldın	Te quedas el balón alto del saque largo
+Uzun degajda hava topunu rakip aldı	El rival se queda el balón alto del saque largo
+uzun degajda hava topunu aldı	se queda el balón alto del saque largo
+Hızlı başladın, rakip yerleşemeden çıktın	Sacas rápido, sales antes de que se coloque el rival
+Rakip hızlı başladı, savunman yerleşemedi	El rival saca rápido, tu defensa no está colocada
+hızlı başlayıp çıktı	saca rápido y sale
+Kısa taç, top sende	Saque corto, tienes el balón
+Rakip tacı kısa kullandı	El rival saca de banda en corto
+tacı kısa kullandı	saca de banda en corto
+Uzun taç ceza sahasına düştü	El saque largo cae en el área
+Rakibin uzun tacı ceza sahana düştü	El saque largo del rival cae en tu área
+tacı ceza sahasına attı	saca de banda al área
+Hızlı taç, rakip eksik yakalandı	Saque rápido, el rival descolocado
+Rakip hızlı taç attı, eksik yakalandın	El rival saca rápido, te pilla descolocado
+hızlı taçla ilerledi	avanza con un saque rápido
+Taçta topu kaptın	Robas el balón en el saque de banda
+Tacında topu rakip kaptı	El rival roba el balón en tu saque de banda
+taçta topu kaptı	roba el balón en el saque de banda
+Kendini bıraktın, hakem kandı	Te tiras, el árbitro pica
+Rakip kendini bıraktı, hakem kandı	El rival se tira, el árbitro pica
+kendini bıraktı, hakem kandı	se tira y engaña al árbitro
+Hakem aldatmayı gördü, top rakipte	El árbitro ve el piscinazo, balón para el rival
+Rakip kendini bıraktı, hakem kanmadı, top sende	El rival se tira, el árbitro no pica, balón tuyo
+kendini bıraktı, hakem kanmadı	se tira pero no engaña al árbitro
+Köşe bayrağında üç dakika erittin	Gastas tres minutos en el banderín
+Rakip köşe bayrağında zaman geçirdi	El rival pierde tiempo en el banderín
+köşe bayrağında zaman geçirdi	pierde tiempo en el banderín
+Kaptanın hakemi etkiledi, sonraki sınır kararı sana yakın	Tu capitán influye en el árbitro, la próxima dudosa te favorece
+Rakip kaptan hakeme baskı yaptı	El capitán rival presiona al árbitro
+hakeme baskı yaptı	presiona al árbitro
+Kaptanın itirazdan kart gördü	Tu capitán ve tarjeta por protestar
+Rakip kaptan itirazdan kart gördü	El capitán rival ve tarjeta por protestar
+itirazdan kart gördü	ve tarjeta por protestar
+Şutun savunmanın eline çarptı	Tu tiro da en la mano de un defensa
+Şut savunmanın eline çarptı	El tiro da en la mano de un defensa
+topu savunmanın eline çarptırdı	da en la mano de un defensa
+VAR incelemesi bitti, gol geçerli	Revisión del VAR, el gol vale
+VAR incelemesinden golle çıktı	conserva el gol tras el VAR
+VAR incelemesi bitti, golün iptal	Revisión del VAR, tu gol queda anulado
+VAR incelemesi bitti, rakibin golü iptal	Revisión del VAR, anulan el gol del rival
+golünü VAR incelemesinde kaybetti	pierde el gol por el VAR
+VAR incelemesi bitti, ofsayt yok, kaleciyle baş başasın	Revisión del VAR, no hay fuera de juego, estás solo ante el portero
+VAR incelemesi bitti, ofsayt yok, rakip kalecinle baş başa	Revisión del VAR, no hay fuera de juego, el rival está solo ante tu portero
+VAR incelemesiyle ofsayttan kurtuldu	se libra del fuera de juego por el VAR
+VAR incelemesi bitti, penaltı iptal, top sende	Revisión del VAR, no hay penalti, balón tuyo
+VAR incelemesi bitti, penaltın iptal, top rakipte	Revisión del VAR, anulan tu penalti, balón para el rival
+VAR incelemesiyle penaltıdan kurtuldu	se libra del penalti por el VAR
+Kalecin kornere çıktı, kalen boş	Tu portero sube al córner, tu portería queda vacía
+Rakip kaleci kornere çıktı, kalesi boş	El portero rival sube al córner, su portería queda vacía
+kalecisini kornere çıkardı	sube al portero al córner
+Tribün takımını itiyor	La grada empuja a tu equipo
+Tribün rakibini itiyor	La grada empuja al rival
+tribünün desteğini aldı	tiene el apoyo de la grada
+Taze oyuncu girdi, kondisyonun yükseldi	Entra un jugador fresco, sube tu forma
+Rakip oyuncu değiştirdi	El rival hace un cambio
+oyuncu değiştirdi	hace un cambio
+Dizilişini değiştirdin	Cambias tu formación
+Rakip dizilişini değiştirdi	El rival cambia su formación
+dizilişini değiştirdi	cambia su formación
+Takımın yoruldu, isabetin düşüyor	Tu equipo está cansado, baja tu precisión
+Takımın tükendi, isabetin çok düştü	Tu equipo está agotado, tu precisión es muy baja
+gol	goles
+dengede	equilibrada
+stoperde	en el central

@@ -9881,3 +9881,669 @@ Deste bitince	When the deck runs out
 Yeniden karıştırılır	Reshuffled
 Yenilenmez	Not renewed
 her biri rakibe ya da bir birimine rastgele	each at the opponent or one of their units at random
+Takımın	Your team
+Yönetim	Management
+Rakibin	Opponent
+Yağmurlu	Rainy
+Rüzgarlı	Windy
+Sen {0}, rakip {1}	You {0}, opponent {1}
+{0}, {1} gol. {2}, {3} gol	{0}, {1} goals. {2}, {3} goals
+Hakem {0} dakika uzatma gösterdi	The referee adds {0} minutes
+İlk yarı bitti. {0}	Half time. {0}
+Doksan dakika berabere bitti, uzatmaya gidiliyor	Ninety minutes end in a draw, extra time follows
+Uzatmanın ilk yarısı bitti	First half of extra time is over
+Uzatmalar da eşit bitti, seri penaltılara geçiliyor	Still level after extra time, penalty shootout follows
+{0} santrayı yaptı	{0} kicked off
+Penaltılar: sen {0}, rakip {1}	Penalties: you {0}, opponent {1}
+Penaltılar {0}, {1}	Penalties {0}, {1}
+{0} karşında. {1}	{0} is your opponent. {1}
+{0} ile {1} sahada. {2}	{0} and {1} are on the pitch. {2}
+Bitiş düdüğü çaldı. {0}. Penaltılar {1}	Full time. {0}. Penalties {1}
+Bitiş düdüğü çaldı. {0}	Full time. {0}
+{0} gol, penaltılarda {1}	{0} goals, {1} on penalties
+{0} biletini aldın	You are through: {0}
+Kupadan elendin	You are out of the cup
+{0} tur atladı	{0} went through
+şampiyon	champion
+finalde elendi	out in the final
+yarı finalde elendi	out in the semi-final
+çeyrek finalde elendi	out in the quarter-final
+Kupayı {0} kaldırdı.	{0} lifted the cup.
+Hakem parayı attı, yazı geldi	The referee tossed the coin, heads
+Hakem parayı attı, tura geldi	The referee tossed the coin, tails
+{0}. {1} başlıyor	{0}. {1} kicks off
+Maç başladı	The match has started
+Takımın {0} düzenine geçti	Your team switched to {0}
+Rakip {0} düzenine geçti	The opponent switched to {0}
+{0} {1} düzenine geçti	{0} switched to {1}
+{0} güçlü	{0} stronger
+{0} zayıf	{0} weaker
+Forma	Kit
+Diziliş	Formation
+Oyun tarzı	Style of play
+Kondisyon	Fitness
+{0}, tükendi	{0}, exhausted
+{0}, yorgun	{0}, tired
+{0} sarı, {1} kırmızı	{0} yellow, {1} red
+{0}, sarı kartı var	{0}, on a yellow card
+Değişiklik hakkı	Substitutions left
+sırasını bekleyen	waiting for the next match
+hazırlıkta	getting ready
+{0} gol, kondisyon {1}, {2} sarı, {3} kırmızı	{0} goals, fitness {1}, {2} yellow, {3} red
+{0} gol, kondisyon {1}, {2} sarı	{0} goals, fitness {1}, {2} yellow
+{0} gol, kondisyon {1}	{0} goals, fitness {1}
+Sen {0}, {1} {2}	You {0}, {1} {2}
+Seri penaltılar	Penalty shootout
+{0}. dakika	Minute {0}
+Top sende, {0}	You have the ball, {0}
+Top rakipte, {0}	The opponent has the ball, {0}
+Maç bitti	The match is over
+Elendin. {0} sürüyor	You are out. {0} in progress
+{0} rakibini bekliyorsun	{0}, waiting for your opponent
+Hazırsın	You are ready
+Formanı seç	Choose your kit
+Dizilişini seç	Choose your formation
+Oyun tarzını seç	Choose your style of play
+Yazı mı, tura mı?	Heads or tails?
+Yazı turayı o seçiyor	The opponent is calling the toss
+Devre arası. {0}. Kondisyonun {1}	Half time. {0}. Your fitness {1}
+Devre arası. {0}. Kondisyonun {1}. Hazırsın	Half time. {0}. Your fitness {1}. You are ready
+Uzatma arası. {0}. Kondisyonun {1}	Extra time break. {0}. Your fitness {1}
+Uzatma arası. {0}. Kondisyonun {1}. Hazırsın	Extra time break. {0}. Your fitness {1}. You are ready
+{0}. {1}. Seçimin {2}	{0}. {1}. Your choice: {2}
+{0}. Seçimin {1}	{0}. Your choice: {1}
+Saha	Pitch
+Yazı	Heads
+Tura	Tails
+Hangi köşeye?	Which corner?
+Kalecin ne yapsın?	What should your keeper do?
+Seçildi, {0}	Chosen, {0}
+Oyuncu değiştir	Substitute a player
+{0} hakkın var. 20 kondisyon ve seçtiğin hatta 2 güç	{0} left. Gives 20 fitness and 2 strength to the line you pick
+Hangi hatta?	Which line?
+Dizilişi değiştir	Change formation
+Maçta bir kez, devrede ya da 60. dakikadan sonra	Once per match, at half time or after minute 60
+Hakkını kullandın	You have used it
+Yeni diziliş	New formation
+İkinci yarıya başla	Start the second half
+Uzatmaya başla	Start extra time
+Kaleciyi İleri Çıkar	Send the Keeper Forward
+Korner güçlenir, top kapılırsa kalen boş kalır	The corner gets stronger, but your goal is empty if you lose the ball
+Hamlen	Your move
+Zaman geçir	Waste time
+Öndeyken 70. dakikadan sonra. 3 dakika erir, yarı ihtimalle sarı kart	When leading, after minute 70. Burns 3 minutes, half the time a yellow card
+Hakeme itiraz et	Protest to the referee
+Aleyhine karardan sonra. Yarı ihtimalle sarı kart, yarı ihtimalle sonraki sınır kararı sana yakın	After a decision against you. Half the time a yellow card, half the time the next close call leans your way
+Skor	Score
+Tur	Round
+Skor ve süre	Score and time
+Henüz bir şey olmadı	Nothing has happened yet
+Son Düdük	Final Whistle
+Futbol. İki takım aynı anda, birbirini görmeden hamlesini seçer. 2 kişi maç, 4 ya da 8 kişi kupa oynar.	Football. Both teams choose their move at the same time without seeing each other's. 2 players play a match, 4 or 8 play a cup.
+Herkes formasını, dizilişini ve oyun tarzını seçer. Yazı turayı kazanan santrayı yapar.	Everyone chooses a kit, a formation and a style of play. Whoever wins the toss kicks off.
+Her pozisyonda iki taraf da hamlesini gizlice seçer, ikisi de seçince hakem düdüğü çalar. Top sendeyse hücum, rakipteyse savunma hamlesi seçersin. Her hamlenin zayıf olduğu bir karşılık vardır.	In every play both sides choose secretly, and the whistle blows once both have chosen. With the ball you pick an attacking move, without it a defending move. Every move has a counter it is weak against.
+Açık oyunda bir pozisyon 4 ya da 5 dakika, şut ve duran top 1 ya da 2 dakika sürer. Hücum bitmeden devre bitmez.	In open play an action takes 4 or 5 minutes, shots and set pieces take 1 or 2. A half does not end during an attack.
+Şutta vuran köşeyi seçer. Savunan önce savunma hamlesini, sonra kalecisinin ne yapacağını seçer. Köşeler vuran oyuncuya göre söylenir.	The shooter picks a corner. The defender first picks a defending move, then what the keeper does. Corners are named from the shooter's view.
+Takımın 100 kondisyonla başlar. Pres, çalım, duvar pası, bek bindirmesi ve kayarak müdahale 5, öteki hamleler 3 yorar. 70'in altında ve 40'ın altında isabet düşer. Devre arası 8 kazandırır.	Your team starts with 100 fitness. Press, dribble, one-two, overlapping run and sliding tackle cost 5, other moves 3. Below 70 and again below 40 your accuracy drops. Half time gives back 8.
+Üç oyuncu değişikliği hakkın var: devre arasında ve duran toplarda. Dizilişini maçta bir kez, devre arasında ya da 60. dakikadan sonra değiştirebilirsin.	You have three substitutions, at half time and at set pieces. You can change formation once per match, at half time or after minute 60.
+Aynı hatta ikinci sarı kart kırmızıdır. Kırmızı kart o hattı maç sonuna dek zayıflatır. Beşinci kırmızı kartta maç hükmen 3-0 biter.	A second yellow in the same line is a red. A red card weakens that line until the end. With the fifth red card the match is lost 3-0.
+Öndeyken 70. dakikadan sonra zaman geçirebilirsin. 88. dakikadan sonra gerideysen kornerde kalecini ileri çıkarabilirsin. İkisi de risklidir.	When leading you can waste time after minute 70. When behind you can send your keeper forward at corners after minute 88. Both are risky.
+Yağmurda kayarak müdahale daha çok faul getirir, top kaleciden sekebilir. Rüzgarda trivela ve uzun toplar sapar.	In the rain sliding tackles give away more fouls and the ball can bounce off the keeper. In the wind curled shots and long balls drift.
+Kupada berabere biten maç uzatmaya, sonra seri penaltılara gider. Kırmızı kart gören takım sonraki turun ilk yarısına zayıf başlar.	Drawn cup matches go to extra time, then penalties. A team that got a red card starts the first half of the next round weaker.
+Dizilişler	Formations
+Oyun tarzları	Styles of play
+Hücum hamleleri	Attacking moves
+Savunma hamleleri	Defending moves
+Vuruşlar	Shots
+Maç uzunluğu	Match length
+Berabere biterse	If it is a draw
+Berabere kalır	It stays a draw
+Uzatma ve penaltılar	Extra time and penalties
+Yazı turayı kim seçsin	Who calls the toss
+Rakibi	Their opponent
+{0} takımlı kupa başlıyor.	A cup with {0} teams begins.
+Sol köşeye	To the left corner
+Sağ köşeye	To the right corner
+Kırmızı formalı ekip	The team in red
+Lacivert formalı ekip	The team in navy
+Yeşil formalı ekip	The team in green
+Siyah formalı ekip	The team in black
+Beyaz formalı ekip	The team in white
+Sarı formalı ekip	The team in yellow
+Bordo	Maroon
+Bordo formalı ekip	The team in maroon
+Turuncu formalı ekip	The team in orange
+Sarı lacivert	Yellow and navy
+Sarı lacivertli ekip	The team in yellow and navy
+Siyah beyaz	Black and white
+Siyah beyazlı ekip	The team in black and white
+Sarı kırmızı	Yellow and red
+Sarı kırmızılı ekip	The team in yellow and red
+Bordo mavi	Maroon and blue
+Bordo mavili ekip	The team in maroon and blue
+Yeşil beyaz	Green and white
+Yeşil beyazlı ekip	The team in green and white
+Dengeli. Kafa vuruşu ve duvar pası güçlü, orta sahada 3-5-2 karşısında ezilir	Balanced. Strong headers and one-twos, overrun in midfield by 3-5-2
+Kanat atağı ve ortalar güçlü, orta saha savunması zayıf	Strong wing play and crosses, weak midfield defence
+Orta sahada pas ve pres güçlü, kanat savunması 4-3-3 karşısında açık	Strong passing and pressing in midfield, exposed on the wings against 4-3-3
+Savunma ve ofsayt tuzağı güçlü, hücum zayıf, 4-2-3-1 karşısında zorlanır	Strong defence and offside trap, weak attack, struggles against 4-2-3-1
+Ara pası, duvar pası ve uzaktan şut güçlü, pres çok yorar	Strong through balls, one-twos and long shots, pressing is very tiring
+Kanat Fırtınası	Wing Storm
+Kanada açma ve ortalar güçlü	Strong wing passes and crosses
+Demir Savunma	Iron Defence
+Alan kapatma, blok ve ofsayt tuzağı güçlü	Strong at closing space, blocks and the offside trap
+Pas Makinesi	Passing Machine
+Kısa pas ve ara pasında top kaybı azalır	Fewer balls lost on short passes and through balls
+Duran Top Ustası	Set Piece Master
+Korner, frikik ve uzun taç güçlü	Strong corners, free kicks and long throws
+Yüksek Pres Ekibi	High Press Crew
+Pres güçlü, kondisyon daha hızlı düşer	Strong press, fitness drops faster
+Uzaktan Şutörler	Long Shooters
+Trivela ve uzaktan şut güçlü	Strong curled and long shots
+Kontra Şimşeği	Counter Lightning
+Topu kaptıktan sonraki ilk hamle güçlü	The first move after winning the ball is strong
+Sert ve İnatçı	Tough and Stubborn
+İkili mücadele güçlü, kondisyon yavaş düşer	Strong in duels, fitness drops slowly
+Orta saha	Midfield
+Hücum	Attack
+sol bekte	at left back
+sağ bekte	at right back
+sol kanatta	on the left wing
+orta sahada	in midfield
+sağ kanatta	on the right wing
+sol çaprazda	by the box on the left
+ceza sahası önünde	in front of the box
+sağ çaprazda	by the box on the right
+sol çaprazında	on your attacking left
+kendi sahasında	in their own half
+sağ çaprazında	on your attacking right
+sol kanadında	on your left wing
+sağ kanadında	on your right wing
+sol bekinin yanında	next to your left back
+ceza sahanın önünde	in front of your box
+sağ bekinin yanında	next to your right back
+Orta geliyor, vuruşunu seç	The cross is coming, choose your finish
+Rakibin ortası geliyor	The opponent's cross is coming
+Şut açın var	You have a shot
+Rakibin şut açısı var	The opponent can shoot
+Kaleciyle karşı karşıyasın	You are one on one with the keeper
+Rakibin kalecinle karşı karşıya	The opponent is one on one with your keeper
+Frikik senin	Your free kick
+Rakip frikik kullanıyor	Opponent's free kick
+Korner senin	Your corner
+Rakip korner kullanıyor	Opponent's corner
+Penaltı senin	Your penalty
+Rakip penaltı kullanıyor	Opponent's penalty
+Ceza sahasında karambol, top önünde	Scramble in the box, the ball is at your feet
+Kalende karambol var	Scramble in front of your goal
+Kale vuruşu senin	Your goal kick
+Rakip kale vuruşu kullanıyor	Opponent's goal kick
+Taç senin	Your throw-in
+Rakip taç kullanıyor	Opponent's throw-in
+Kısa Pas	Short Pass
+Bir hat ilerler, preste kesilir	Moves up one line, cut off by the press
+Duvar Pası	One-Two
+Presi ve ofsayt tuzağını deler, alan kapatmada kesilir	Beats the press and the offside trap, cut off by closed space
+Kanada Aç	Open to the Wing
+Çapraza taşır, kanat kilidinde kesilir	Reaches the side of the box, cut off by a closed wing
+Ara Pası	Through Ball
+Ceza sahasına indirir, ofsayta düşebilir	Drops into the box, can be offside
+Çalım	Dribble
+Geçerse şutun güçlenir, kayarak müdahale durdurur	If it works your shot gets stronger, stopped by a sliding tackle
+Uzaktan Şut	Long Shot
+Doğrudan kaleye, alan kapatma keser	Straight at goal, blocked by closed space
+Bek Bindirmesi	Overlapping Run
+Orta saha kanadına çıkar, prese yakalanmaz	Comes out on the wing, not caught by the press
+Uzun Top	Long Ball
+Presi atlayıp hücuma gider	Skips the press and goes to the attack
+Kaleciye Dön	Back to the Keeper
+Dinlendirir, preste hata çıkabilir	Lets you rest, errors possible under the press
+Havadan Orta	High Cross
+Kafa, vole ve rövaşata açar	Sets up header, volley and overhead kick
+Geriye Çıkar	Cut Back
+Yayın önündeki arkadaşına şut açar	Sets up a teammate at the edge of the box
+İçe Kat Et	Cut Inside
+Merkeze girer, trivela güçlenir	Moves to the middle, makes the trivela stronger
+Kafa Vuruşu	Header
+İsabeti yüksek	High accuracy
+Gelişine Vole	Volley
+Çok sert, kaleciden sekebilir	Very hard, can bounce off the keeper
+Rövaşata	Overhead Kick
+İsabeti düşük, tutarsa kurtarmak çok zor	Low accuracy, very hard to save if on target
+Trivela	Trivela
+Dış ayakla, doğru köşeye uzanan kaleciyi de aşabilir	Outside of the foot, can beat a keeper diving the right way
+Sert Şut	Hard Shot
+Güçlü, kaleciden sekebilir	Powerful, can bounce off the keeper
+Plase	Placed Shot
+İsabeti yüksek, çıkan kaleci kapatır	High accuracy, an advancing keeper stops it
+Yerden Sert Şut	Low Hard Shot
+Köşeye, çıkan kaleci kapatır	Into the corner, an advancing keeper stops it
+Aşırtma	Chip
+Çıkan kaleciyi aşar, yerinde kalan tutar	Beats an advancing keeper, caught by one who stays
+Topuk Pası	Backheel Pass
+Boş arkadaşına, pas açısı kapalıysa kesilir	To a free teammate, cut off if the lane is closed
+Kendini Bırak	Go Down
+Hakem kanarsa penaltı, kanmazsa sarı kart	A penalty if the referee is fooled, a yellow card if not
+Baraj Üstünden Falso	Curl Over the Wall
+Yere yatan oyuncuya takılmaz, zıplayan baraj keser	Not stopped by a player lying down, blocked by a jumping wall
+Baraj Altından Yerden	Under the Wall
+Zıplayan barajın altından geçer	Goes under a jumping wall
+Baraj Yanından Sert	Hard Past the Wall
+Her baraja karşı dengeli	Balanced against every wall
+Paslı Organizasyon	Passing Routine
+Barajı boşa çıkarır, atak sürer	Bypasses the wall, the attack goes on
+Ön Direğe Kes	Cut to the Near Post
+Ön direkte kafa	Header at the near post
+Arka Direğe Aç	Lift to the Far Post
+Arka direkte vole	Volley at the far post
+Penaltı Noktasına	To the Penalty Spot
+Kaleciye yakın, sert	Close to the keeper, hard
+Kısa Kullan	Take It Short
+Atak çaprazdan sürer	The attack goes on from the side of the box
+Sol Üst	Top Left
+Kurtarması zor, dışarı gidebilir	Hard to save, can miss
+Sol Alt	Bottom Left
+Güvenli	Safe
+Sağ Üst	Top Right
+Sağ Alt	Bottom Right
+Ortaya Sert	Hard Down the Middle
+Kaleci ortada kalırsa çıkarır	Saved if the keeper stays in the middle
+Panenka	Panenka
+Kaleci köşeye yatarsa gol, ortada kalırsa tutar	A goal if the keeper dives, caught if he stays
+Tamamla	Finish It
+Yakından dokunuş	A touch from close range
+Vole	Volley Shot
+Üstüne yatılan topu kaçırmaz	Beats a keeper lying on the ball
+Kısa Pasla Çık	Play It Out Short
+Güvenli, preste tehlikeli	Safe, dangerous under the press
+Uzun Degaj	Long Goal Kick
+Orta sahada hava topu olur	Becomes an aerial duel in midfield
+Hızlı Başlat	Quick Start
+Rakip yerleşmeden çıkar	Goes out before the opponent is set
+Kısa Taç	Short Throw
+Top sende kalır	You keep the ball
+Uzun Taç	Long Throw
+Ceza sahasına hava topu atar	Sends a high ball into the box
+Hızlı Taç	Quick Throw
+Rakip yerleşmeden bir hat ilerler	Moves up one line before the opponent is set
+Yüksek Pres	High Press
+Kısa pası boğar, ara pası ve duvar pası geçer	Smothers short passes, beaten by through balls and one-twos
+Kanadı Kapat	Close the Wing
+Kanat oyununu keser	Stops wing play
+Ofsayt Tuzağı	Offside Trap
+Ara pasını ofsayta düşürür, çalım ve duvar pası arkana sarkar	Catches through balls offside, dribbles and one-twos get behind you
+Ayakta Müdahale	Standing Tackle
+Dengeli, faul riski az	Balanced, little risk of a foul
+Kayarak Müdahale	Sliding Tackle
+Çalımı ve şutu keser, faul ve kart riski var	Stops dribbles and shots, risk of fouls and cards
+Alan Kapat	Close Space
+Uzaktan şutu ve duvar pasını keser	Stops long shots and one-twos
+Şuta Blok	Block the Shot
+Sert ve plase vuruşu zayıflatır	Weakens hard and placed shots
+Hava Markajı	Aerial Marking
+Kafa, vole ve rövaşatayı bozar	Spoils headers, volleys and overhead kicks
+Pas Açısını Kapat	Close the Passing Lane
+Topuk pasını keser, aşırtmaya açık	Stops the backheel, open to the chip
+Son Adam Müdahalesi	Last Man Tackle
+Topu keser ya da penaltı yaptırır	Wins the ball or gives away a penalty
+Barajı Zıplat	Jumping Wall
+Üstten geleni keser, alttan geleni kaçırır	Stops the ball over the top, misses the one below
+Barajın Altına Yat	Lie Behind the Wall
+Yerden geleni keser	Stops the low ball
+İki Kişilik Baraj	Two-Man Wall
+Az keser, kapılan top kontra olur	Blocks little, a won ball becomes a counter
+Ön Direği Kapat	Cover the Near Post
+Ön direğe geleni keser	Stops balls to the near post
+Arka Direği Kapat	Cover the Far Post
+Arka direğe geleni keser	Stops balls to the far post
+Kaleci Yumruklasın	Keeper Punches
+Penaltı noktasına geleni keser	Stops balls to the penalty spot
+Alan Savunması	Zonal Defence
+Her kornere karşı dengeli	Balanced against every corner
+Sola Yat	Dive Left
+Sol köşeyi tutar	Covers the left corner
+Sağa Yat	Dive Right
+Sağ köşeyi tutar	Covers the right corner
+Ortada Kal	Stay in the Middle
+Ortayı ve panenkayı tutar	Covers the middle and the panenka
+Uzaklaştır	Clear It
+Voleyi keser	Stops the volley
+Üstüne Yat	Fall on It
+Yakın dokunuşu keser	Stops the close touch
+Sol köşeye uzansın	Reach for the left corner
+Sağ köşeye uzansın	Reach for the right corner
+Çıksın, açıyı kapatsın	Come out and close the angle
+Ortada kalsın	Stay in the centre
+Kısa paslarla rahat çıktın, bir hat ileridesin	Short passes take you up one line
+Rakip kısa paslarla bir hat ilerledi	The opponent moved up one line with short passes
+kısa paslarla bir hat ilerledi	moved up one line with short passes
+Harika duvar pası, savunmayı geçtin	Great one-two, you are past the defence
+Rakip duvar pasıyla savunmanı geçti	The opponent beat your defence with a one-two
+duvar pasıyla savunmayı geçti	beat the defence with a one-two
+Duvar pasıyla presi kırdın, ceza sahası önündesin	Your one-two broke the press, you are in front of the box
+Rakip duvar pasıyla presini kırdı	The opponent broke your press with a one-two
+duvar pasıyla presi kırdı	broke the press with a one-two
+Top hızla kanada açıldı, orta yolun açık	The ball is out on the wing, ready to cross
+Rakip topu kanada açtı	The opponent opened to the wing
+topu kanada açtı	opened to the wing
+Müthiş ara pası savunmayı yardı, ceza sahasındasın	Superb through ball splits the defence, you are in the box
+Rakibin ara pası savunmanı yardı	The opponent's through ball split your defence
+ara pasıyla savunmayı yardı	split the defence with a through ball
+Ofsayt tuzağı tutmadı, kaleciyle baş başasın	The offside trap failed, you are alone with the keeper
+Ofsayt tuzağın tutmadı, rakip kalecinle baş başa	Your offside trap failed, the opponent is alone with your keeper
+ofsayt tuzağını deldi, kaleciyle baş başa kaldı	beat the offside trap and is alone with the keeper
+Şık çalımla rakibini geçtin, şutun güçlendi	Neat dribble past your man, your shot is stronger
+Rakip çalımla seni geçti	The opponent dribbled past you
+şık bir çalımla rakibini geçti	dribbled past the opponent
+Bekin bindirdi, kanattan orta sahaya çıktın	Your full back overlapped, you are in midfield on the wing
+Rakibin beki kanattan çıktı	The opponent's full back came out on the wing
+bekiyle kanattan çıktı	came out on the wing with the full back
+Bekin presin arkasındaki boşluğu buldu, çaprazdasın	Your full back found the space behind the press, you are by the box
+Presin arkada boşluk bıraktı, rakip çaprazda	Your press left space behind, the opponent is by the box
+presin arkasındaki boşluğu buldu	found the space behind the press
+Uzun top forvete indi, baskıyı aştın	The long ball reached your striker, the press is beaten
+Rakibin uzun topu forvetine indi	The opponent's long ball reached their striker
+uzun topla baskıyı aştı	beat the press with a long ball
+Kaleciye dönüp tempoyu düşürdün, takımın nefes aldı	You went back to the keeper and slowed it down, your team catches its breath
+Rakip kaleciye dönüp tempoyu düşürdü	The opponent went back to the keeper and slowed it down
+kaleciye dönüp tempoyu düşürdü	went back to the keeper and slowed it down
+Orta ceza sahasına geldi, hava topu senin	The cross is in the box, the high ball is yours
+Rakip ceza sahana orta yaptı	The opponent crossed into your box
+ceza sahasına orta yaptı	crossed into the box
+Yerden geriye harika pas, yayın önü bomboş	Great cut back, the edge of the box is wide open
+Rakip topu geriye çıkardı, yayın önü boş	The opponent cut it back, the edge of the box is open
+topu yayın önüne çıkardı	cut the ball back to the edge of the box
+İçe kat ettin, trivela açısı yakalandı	You cut inside, the trivela is on
+Rakip içe kat etti	The opponent cut inside
+içe kat etti	cut inside
+Pas trafiği sürüyor, açık arıyorsun	Passing continues, you look for a gap
+Rakip açık arıyor, top onda	The opponent is looking for a gap and keeps the ball
+açık arıyor, topu bırakmadı	is looking for a gap and keeps the ball
+Yüksek pres sonuç verdi, topu kaptın	The high press paid off, you won the ball
+Yüksek pres pasını kesti, top rakipte	The high press cut out your pass, the opponent has the ball
+yüksek presle topu kaptı	won the ball with a high press
+Kanat koridorunu kilitledin, topu kazandın	You shut down the wing and won the ball
+Rakip kanadı kapattı, topu kaybettin	The opponent closed the wing, you lost the ball
+kanadı kapatıp topu kazandı	closed the wing and won the ball
+Savunma çizgin kusursuz çıktı. Ofsayt	Your back line stepped up perfectly. Offside
+Yan hakem bayrağını kaldırdı. Ofsayt	The assistant raised the flag. Offside
+rakibini ofsayta düşürdü	caught the opponent offside
+Temiz omuz müdahalesiyle topu kazandın	Clean shoulder challenge, you won the ball
+Rakip omuz omuza mücadelede topu aldı	The opponent won the ball shoulder to shoulder
+omuz müdahalesiyle topu kazandı	won the ball with a shoulder challenge
+Zamanlaması kusursuz kayış, topu söktün	Perfectly timed slide, you took the ball
+Rakip kayarak topu temiz söktü	The opponent slid in and took the ball cleanly
+kayarak topu temiz söktü	slid in and took the ball cleanly
+Alanı kapattın, pas ayağına geldi	You closed the space, the pass came to you
+Savunma alanı kapattı, pasın kesildi	The defence closed the space, your pass was cut out
+alanı kapatıp pası kesti	closed the space and cut out the pass
+Savunma çizgin yerindeydi, topu kazandın	Your back line held, you won the ball
+Savunma çizgisi yerindeydi, topu kaybettin	Their back line held, you lost the ball
+savunma çizgisiyle topu kazandı	won the ball with the back line
+Stoperin uzun topu kafayla karşıladı	Your centre back headed the long ball away
+Rakip stoper uzun topunu kafayla karşıladı	Their centre back headed your long ball away
+uzun topu kafayla karşıladı	headed the long ball away
+Savunman ortayı uzaklaştırdı, top sende	Your defence cleared the cross, you have the ball
+Ortan savunmada kaldı	Your cross was cleared
+ortayı uzaklaştırdı	cleared the cross
+Hava topu orta sahada kaldı, top sende	The high ball dropped in midfield, you have it
+Hava topu orta sahada kaldı, top rakipte	The high ball dropped in midfield, the opponent has it
+orta sahadaki hava topunu kazandı	won the aerial duel in midfield
+İkili mücadelede top taca çıktı, taç senin	The ball went out in the challenge, your throw-in
+İkili mücadelede top taca çıktı, taç rakibin	The ball went out in the challenge, opponent's throw-in
+taç kazandı	won a throw-in
+Rakip kanatta topu kornere attı	The opponent put it behind on the wing, corner
+Kanatta topu kornere attın	You put it behind on the wing, corner
+kanattan korner kazandı	won a corner on the wing
+Presin kaleciyi zora soktu, korner senin	Your press troubled the keeper, your corner
+Sert pres kalecini zora soktu, top kornere gitti	The hard press troubled your keeper, it went for a corner
+presle kaleciyi zora soktu, korner kazandı	troubled the keeper with the press and won a corner
+Rakip kaleci hata yaptı, top ceza sahası önünde sende	Their keeper slipped up, you have the ball in front of the box
+Kalecin pres altında hata yaptı, top rakipte	Your keeper slipped up under the press, the opponent has the ball
+kaleciye hata yaptırdı	forced the keeper into a mistake
+Faul kazandın, top sende	You won a foul, your ball
+Geç kaldın, faul yaptın	Too late, you committed a foul
+faul kazandı	won a foul
+Tehlikeli yerde faul, frikik senin	Foul in a dangerous spot, your free kick
+Geç kaldın, tehlikeli yerde faul yaptın	Too late, you fouled in a dangerous spot
+tehlikeli yerde frikik kazandı	won a free kick in a dangerous spot
+Hakem noktayı gösterdi. Penaltı senin	The referee points to the spot. Your penalty
+Hakem noktayı gösterdi. Penaltı rakibin	The referee points to the spot. Opponent's penalty
+penaltı kazandı	won a penalty
+Sarı kart gördün	You got a yellow card
+Rakip sarı kart gördü	The opponent got a yellow card
+sarı kart gördü	got a yellow card
+Aynı hatta ikinci sarı, kırmızı kart gördün	Second yellow in the same line, you got a red card
+Rakip ikinci sarıdan kırmızı kart gördü	The opponent got a red for a second yellow
+ikinci sarıdan kırmızı kart gördü	got a red for a second yellow
+Kırmızı kart gördün, o hattın zayıfladı	You got a red card, that line is weaker
+Rakip kırmızı kart gördü, o hattı zayıfladı	The opponent got a red card, that line is weaker
+kırmızı kart gördü	got a red card
+Kalecin atıldı, yedek kaleci girdi	Your keeper was sent off, the reserve keeper came on
+Rakip kaleci atıldı, yedeği girdi	Their keeper was sent off, the reserve came on
+kalecisini kırmızı kartla kaybetti	lost the keeper to a red card
+Kalecin atıldı, kaleye saha oyuncusu geçti	Your keeper was sent off, an outfield player goes in goal
+Rakip kaleci atıldı, kaleye saha oyuncusu geçti	Their keeper was sent off, an outfield player goes in goal
+kaleye saha oyuncusunu geçirdi	puts an outfield player in goal
+Oyuncun sakatlandı, yerine yedeği girdi	Your player is injured, a substitute came on
+Rakibin sakatlanan oyuncusunun yerine yedeği girdi	The opponent replaced an injured player
+sakatlanan oyuncusunu değiştirdi	replaced an injured player
+Oyuncun sakatlandı, değişiklik hakkın yok, o hattın zayıfladı	Your player is injured, no substitutions left, that line is weaker
+Rakibin oyuncusu sakatlandı, değişiklik hakkı yok	The opponent has an injured player and no substitutions left
+sakatlık yüzünden zayıfladı	is weaker because of an injury
+Beşinci kırmızı kartı gördün, hükmen 3-0 yenildin	Your fifth red card, you lose the match 3-0
+Rakip beşinci kırmızı kartı gördü, maç hükmen 3-0 senin	The opponent's fifth red card, you win the match 3-0
+beşinci kırmızı kartla hükmen yenildi	loses the match with a fifth red card
+Güçlü kafa köşeden ağlara gitti. Gol!	Powerful header into the corner. Goal!
+Rakibin kafası köşeden ağlara gitti. Gol yedin	The opponent's header went into the corner. You conceded
+kafayla golü attı	scored with a header
+Gelişine vole ağları havalandırdı. Gol!	The volley bulges the net. Goal!
+Rakibin volesi ağlarında. Gol yedin	The opponent's volley is in your net. You conceded
+voleyle golü attı	scored with a volley
+Sırtı dönük muhteşem rövaşata. Gol!	Magnificent overhead kick. Goal!
+Rakipten muhteşem rövaşata. Gol yedin	Magnificent overhead kick by the opponent. You conceded
+rövaşatayla golü attı	scored with an overhead kick
+Dış ayakla trivela, top ters köşeye kıvrıldı. Gol!	Outside of the foot, the ball curls into the far corner. Goal!
+Rakibin trivelası ters köşeye kıvrıldı. Gol yedin	The opponent's trivela curled into the far corner. You conceded
+trivelayla golü attı	scored with a trivela
+Füze gibi şut ağlara gömüldü. Gol!	A rocket into the net. Goal!
+Rakibin füzesi ağlarına gömüldü. Gol yedin	The opponent's rocket is in your net. You conceded
+sert şutla golü attı	scored with a hard shot
+Köşeye bıraktın, kaleci uzanamadı. Gol!	Placed into the corner, out of the keeper's reach. Goal!
+Rakip köşeye bıraktı, kalecin uzanamadı. Gol yedin	The opponent placed it in the corner, your keeper could not reach. You conceded
+plaseyle golü attı	scored with a placed shot
+Yerden sert şut köşeden girdi. Gol!	Low and hard into the corner. Goal!
+Rakibin yerden şutu köşeden girdi. Gol yedin	The opponent's low shot went into the corner. You conceded
+yerden şutla golü attı	scored with a low shot
+Kalecinin üstünden ince aşırtma. Gol!	A delicate chip over the keeper. Goal!
+Rakip kalecinin üstünden aşırttı. Gol yedin	The opponent chipped your keeper. You conceded
+aşırtmayla golü attı	scored with a chip
+Topuk pası kaleciyi ters köşeye yatırdı, arkadaşın boş kaleye attı. Gol!	The backheel fooled the keeper, your teammate tapped it in. Goal!
+Rakibin topuk pası savunmanı dağıttı. Gol yedin	The opponent's backheel tore your defence apart. You conceded
+topuk pasından golü attı	scored from a backheel
+Otuz metreden doksana. Gol!	From thirty metres into the top corner. Goal!
+Rakip otuz metreden doksana taktı. Gol yedin	The opponent hit the top corner from thirty metres. You conceded
+otuz metreden golü attı	scored from thirty metres
+Frikik barajı geçti, top ağlarda. Gol!	The free kick beats the wall and goes in. Goal!
+Rakibin frikiği barajını geçti. Gol yedin	The opponent's free kick beat your wall. You conceded
+frikikten golü attı	scored from a free kick
+Yerden şut zıplayan barajın altından geçti. Gol!	The low shot went under the jumping wall. Goal!
+Rakip zıplayan barajının altından geçirdi. Gol yedin	The opponent went under your jumping wall. You conceded
+barajın altından golü attı	scored under the wall
+Kornerde yükselip ağları buldun. Gol!	You rose at the corner and found the net. Goal!
+Rakip kornerden vurdu. Gol yedin	The opponent scored from the corner. You conceded
+kornerden golü attı	scored from a corner
+Kaleci bir köşeye, top öbür köşeye. Gol!	The keeper goes one way, the ball the other. Goal!
+Rakip penaltıyı gole çevirdi	The opponent converted the penalty
+penaltıyı gole çevirdi	converted the penalty
+Ortaya sert vurdun, kaleci köşeye yatmıştı. Gol!	Hard down the middle, the keeper had dived. Goal!
+Rakip penaltıyı ortaya vurdu. Gol yedin	The opponent hit the penalty down the middle. You conceded
+penaltıyı ortaya vurup golü attı	scored the penalty down the middle
+Kaleci köşeye uçtu, ortadan yumuşacık panenka. Gol!	The keeper flew to a corner, a soft panenka down the middle. Goal!
+Rakip panenka attı, kalecin köşeye uçmuştu. Gol yedin	The opponent played a panenka, your keeper had dived. You conceded
+panenkayla golü attı	scored with a panenka
+Karambolde topu içeri ittin. Gol!	You poked it in from the scramble. Goal!
+Rakip karambolde topu içeri itti. Gol yedin	The opponent poked it in from the scramble. You conceded
+karambolden golü attı	scored from the scramble
+Kaleci ilerideydi, uzaktan boş kaleye yuvarladın. Gol!	Their keeper was upfield, you rolled it into the empty net. Goal!
+Kalecin ilerideydi, rakip boş kaleye attı. Gol yedin	Your keeper was upfield, the opponent hit the empty net. You conceded
+boş kaleye golü attı	scored into the empty net
+Rakip ters dokundu, top kendi kalesine girdi. Gol!	The opponent got a bad touch, the ball went into their own net. Goal!
+Savunman ters dokundu, kendi kalene gol	Your defender got a bad touch, own goal
+rakibinin ters dokunuşuyla golü kazandı	got a goal from the opponent's bad touch
+Kalecin topu iki hamlede kontrol etti	Your keeper held it at the second attempt
+Kaleci şutunu tuttu	The keeper caught your shot
+kalecisiyle topu kurtardı	saved it with the keeper
+Kaleci şutunu parmaklarının ucuyla kornere çeldi	The keeper tipped your shot behind, corner
+Kalecin topu parmaklarının ucuyla kornere çeldi	Your keeper tipped it behind, corner
+şutundan korner kazandı	won a corner from the shot
+Kalecin yerinde kaldı, aşırtmayı rahatça tuttu	Your keeper stayed put and caught the chip easily
+Kaleci yerinde kaldı, aşırtmanı rahatça tuttu	The keeper stayed put and caught your chip easily
+kalecisiyle aşırtmayı tuttu	caught the chip with the keeper
+Kalecin çıkıp açıyı kapattı, top göğsünde	Your keeper came out and blocked it with the chest
+Kaleci çıkıp açıyı kapattı	The keeper came out and closed the angle
+kalecisiyle açıyı kapattı	closed the angle with the keeper
+Islak top kaleciden sekti, karambol	The wet ball bounced off the keeper, scramble
+Islak top kalecinden sekti, karambol	The wet ball bounced off your keeper, scramble
+şutunda top kaleciden sekti	saw the shot bounce off the keeper
+Vuruşun auta gitti	Your shot went wide
+Rakibin vuruşu auta gitti	The opponent's shot went wide
+topu auta attı	shot wide
+Rövaşata denemesi üstten auta çıktı	Your overhead kick went over
+Rakibin rövaşatası üstten auta çıktı	The opponent's overhead kick went over
+rövaşatayı üstten auta attı	put the overhead kick over
+Rüzgara takılan trivela auta çıktı	The wind took your trivela wide
+Rakibin trivelası rüzgara takıldı	The wind took the opponent's trivela
+trivelayı rüzgara kaptırdı	lost the trivela to the wind
+Top direkten döndü, ceza sahasında karambol	Off the post, scramble in the box
+Rakibin şutu direğinden döndü, karambol	The opponent's shot came back off your post, scramble
+direğe nişanladı	hit the post
+Şutu gövdenle kestin, top sende	You blocked the shot with your body, your ball
+Şutun savunmaya çarptı, top rakipte	Your shot hit the defence, the opponent has the ball
+şutu gövdesiyle kesti	blocked the shot
+Şutun savunmadan sekip kornere çıktı	Your shot deflected off the defence for a corner
+Şut savunmandan sekip kornere çıktı	The shot deflected off your defence for a corner
+Hava markajın vuruşu bozdu, top sende	Your aerial marking spoiled the shot, your ball
+Markaj altında vuruşun auta gitti	Under pressure your shot went wide
+hava markajıyla vuruşu bozdu	spoiled the shot with aerial marking
+Pas açısını kapattın, topuk pası sende kaldı	You closed the lane, the backheel stayed with you
+Pas açın kapalıydı, topuk pasın kesildi	The lane was closed, your backheel was cut out
+topuk pasını kesti	cut out the backheel
+Son adam müdahalesi tuttu, topu kestin	The last man tackle worked, you took the ball
+Son adam yetişti, topu kesti	The last man got there and took the ball
+son anda topu kesti	took the ball at the last moment
+Stoperin topu çizgiden çıkardı, korner	Your centre back cleared it off the line, corner
+Stoper topu çizgiden çıkardı, korner senin	The centre back cleared it off the line, your corner
+topu çizgiden çıkardı	cleared it off the line
+Vuruş barajına çarptı, top sende	The shot hit your wall, your ball
+Vuruşun baraja çarptı	Your shot hit the wall
+barajıyla vuruşu kesti	stopped the shot with the wall
+Vuruşun barajdan sekip kornere çıktı	Your shot deflected off the wall for a corner
+Vuruş barajından sekip kornere çıktı	The shot deflected off your wall for a corner
+frikikten korner kazandı	won a corner from the free kick
+İki kişilik baraj topu kaptı, kontraya çıktın	The two-man wall won the ball, you are on the counter
+Baraj topu kaptı, rakip kontraya çıktı	The wall won the ball, the opponent is on the counter
+barajdan kontraya çıktı	started a counter from the wall
+Paslı frikik barajı boşa çıkardı, şut açın var	The passed free kick bypassed the wall, you have a shot
+Rakip frikiği pasla kullandı, barajın boşa çıktı	The opponent played the free kick short, your wall was bypassed
+frikiği pasla kullandı	played the free kick short
+Paslı frikiği okudun, topu kestin	You read the passed free kick and cut it out
+Paslı frikiğin kesildi	Your passed free kick was cut out
+paslı frikiği kesti	cut out the passed free kick
+Savunman kornerde topu uzaklaştırdı	Your defence cleared the corner
+Kornerin savunmadan döndü	Your corner was cleared
+kornerde topu uzaklaştırdı	cleared the corner
+Kalecin çıkıp topu yumrukladı	Your keeper came out and punched it away
+Kaleci çıkıp kornerini yumrukladı	The keeper came out and punched your corner away
+kalecisiyle korneri yumrukladı	punched the corner away with the keeper
+Korneri kısa kullandın, top çaprazda sende	You took the corner short, you have the ball by the box
+Rakip korneri kısa kullandı	The opponent took the corner short
+korneri kısa kullandı	took the corner short
+Kalecin penaltıyı kurtardı	Your keeper saved the penalty
+Kaleci penaltını kurtardı	The keeper saved your penalty
+kalecisiyle penaltıyı kurtardı	saved the penalty with the keeper
+Penaltın dışarı gitti	Your penalty went wide
+Rakibin penaltısı dışarı gitti	The opponent's penalty went wide
+penaltıyı dışarı attı	put the penalty wide
+Kalecin yerinden kıpırdamadı, panenkayı kucağında tuttu	Your keeper did not move and hugged the panenka
+Kaleci yerinden kıpırdamadı, panenkanı tuttu	The keeper did not move and caught your panenka
+kalecisiyle panenkayı tuttu	caught the panenka with the keeper
+Karambolde topu uzaklaştırdın	You cleared the ball in the scramble
+Rakip karambolde topu uzaklaştırdı	The opponent cleared the ball in the scramble
+karambolde topu uzaklaştırdı	cleared the ball in the scramble
+Kalecin topun üstüne yattı	Your keeper fell on the ball
+Kaleci topun üstüne yattı	The keeper fell on the ball
+kalecisiyle topun üstüne yattı	smothered the ball with the keeper
+Kalecin kısa pasla çıktı, top orta sahada sende	Your keeper played it short, you have the ball in midfield
+Rakip kaleci kısa pasla çıktı	The opponent's keeper played it short
+kaleden kısa pasla çıktı	played it out short from goal
+Presin kale önünde topu kaptı	Your press won the ball in front of goal
+Kısa çıkarken topu kale önünde kaptırdın	Playing out short, you lost the ball in front of goal
+kale önünde topu kaptı	won the ball in front of goal
+Uzun degajda hava topunu kazandın	You won the aerial duel from the long kick
+Rakip uzun degajda hava topunu kazandı	The opponent won the aerial duel from the long kick
+uzun degajda hava topunu kazandı	won the aerial duel from the long kick
+Uzun degajda hava topunu aldın	You took the high ball from the long kick
+Uzun degajda hava topunu rakip aldı	The opponent took the high ball from the long kick
+uzun degajda hava topunu aldı	took the high ball from the long kick
+Hızlı başladın, rakip yerleşemeden çıktın	Quick start, you got out before the opponent was set
+Rakip hızlı başladı, savunman yerleşemedi	The opponent started quickly, your defence was not set
+hızlı başlayıp çıktı	started quickly and got out
+Kısa taç, top sende	Short throw, you have the ball
+Rakip tacı kısa kullandı	The opponent took a short throw
+tacı kısa kullandı	took a short throw
+Uzun taç ceza sahasına düştü	The long throw dropped into the box
+Rakibin uzun tacı ceza sahana düştü	The opponent's long throw dropped into your box
+tacı ceza sahasına attı	threw the ball into the box
+Hızlı taç, rakip eksik yakalandı	Quick throw, the opponent was caught short
+Rakip hızlı taç attı, eksik yakalandın	The opponent took a quick throw, you were caught short
+hızlı taçla ilerledi	moved up with a quick throw
+Taçta topu kaptın	You won the ball at the throw-in
+Tacında topu rakip kaptı	The opponent won the ball at your throw-in
+taçta topu kaptı	won the ball at the throw-in
+Kendini bıraktın, hakem kandı	You went down, the referee was fooled
+Rakip kendini bıraktı, hakem kandı	The opponent went down, the referee was fooled
+kendini bıraktı, hakem kandı	went down and fooled the referee
+Hakem aldatmayı gördü, top rakipte	The referee saw the dive, the opponent has the ball
+Rakip kendini bıraktı, hakem kanmadı, top sende	The opponent went down, the referee was not fooled, your ball
+kendini bıraktı, hakem kanmadı	went down but did not fool the referee
+Köşe bayrağında üç dakika erittin	You burned three minutes at the corner flag
+Rakip köşe bayrağında zaman geçirdi	The opponent wasted time at the corner flag
+köşe bayrağında zaman geçirdi	wasted time at the corner flag
+Kaptanın hakemi etkiledi, sonraki sınır kararı sana yakın	Your captain swayed the referee, the next close call leans your way
+Rakip kaptan hakeme baskı yaptı	The opponent's captain put pressure on the referee
+hakeme baskı yaptı	put pressure on the referee
+Kaptanın itirazdan kart gördü	Your captain was booked for protesting
+Rakip kaptan itirazdan kart gördü	The opponent's captain was booked for protesting
+itirazdan kart gördü	was booked for protesting
+Şutun savunmanın eline çarptı	Your shot hit a defender's hand
+Şut savunmanın eline çarptı	The shot hit a defender's hand
+topu savunmanın eline çarptırdı	hit a defender's hand
+VAR incelemesi bitti, gol geçerli	VAR check over, the goal stands
+VAR incelemesinden golle çıktı	keeps the goal after the VAR check
+VAR incelemesi bitti, golün iptal	VAR check over, your goal is ruled out
+VAR incelemesi bitti, rakibin golü iptal	VAR check over, the opponent's goal is ruled out
+golünü VAR incelemesinde kaybetti	loses the goal to the VAR check
+VAR incelemesi bitti, ofsayt yok, kaleciyle baş başasın	VAR check over, no offside, you are alone with the keeper
+VAR incelemesi bitti, ofsayt yok, rakip kalecinle baş başa	VAR check over, no offside, the opponent is alone with your keeper
+VAR incelemesiyle ofsayttan kurtuldu	escapes the offside after the VAR check
+VAR incelemesi bitti, penaltı iptal, top sende	VAR check over, no penalty, your ball
+VAR incelemesi bitti, penaltın iptal, top rakipte	VAR check over, your penalty is cancelled, the opponent has the ball
+VAR incelemesiyle penaltıdan kurtuldu	escapes the penalty after the VAR check
+Kalecin kornere çıktı, kalen boş	Your keeper went up for the corner, your goal is empty
+Rakip kaleci kornere çıktı, kalesi boş	The opponent's keeper went up for the corner, their goal is empty
+kalecisini kornere çıkardı	sent the keeper up for the corner
+Tribün takımını itiyor	The crowd is pushing your team on
+Tribün rakibini itiyor	The crowd is pushing the opponent on
+tribünün desteğini aldı	has the crowd behind them
+Taze oyuncu girdi, kondisyonun yükseldi	Fresh legs on, your fitness went up
+Rakip oyuncu değiştirdi	The opponent made a substitution
+oyuncu değiştirdi	made a substitution
+Dizilişini değiştirdin	You changed your formation
+Rakip dizilişini değiştirdi	The opponent changed formation
+dizilişini değiştirdi	changed formation
+Takımın yoruldu, isabetin düşüyor	Your team is tired, your accuracy is dropping
+Takımın tükendi, isabetin çok düştü	Your team is exhausted, your accuracy is very low
+gol	goals
+dengede	balanced
+stoperde	at centre back

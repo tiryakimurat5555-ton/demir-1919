@@ -3,16 +3,16 @@
 # Ortak ve sık sesler tek dosyadır: paket açılamazsa onlar çalar. Yeni oyunun kart sesleri de PAKETLI'ye eklenmeli.
 import os, glob, re, hashlib
 B = os.path.dirname(os.path.abspath(__file__)); KOK = os.path.dirname(os.path.dirname(B)); C = os.path.join(KOK, 'assets', 'ses'); H = os.path.join(KOK, 'assets', 'paket')
-PAKETLI = re.compile(r'(kd\d|kg\d|v[ksorhp]\d|vc|d[agkzem]\d|u[kdongxl]\d|y[bugqosk]\d|yt\d|hp|q[a-z]|w[a-z]\d|j[a-z]\d)')
+PAKETLI = re.compile(r'(kd\d|kg\d|v[ksorhp]\d|vc|d[agkzem]\d|u[kdongxl]\d|y[bugqosk]\d|yt\d|hp|q[a-z]|w[a-z]\d|j[a-z]\d|x[hsdvkta]\d)')
 def listele():
     A = {os.path.basename(f)[:-4]: os.path.basename(f) for f in sorted(glob.glob(C + '/*.*'))}; G = {}
     for a in A:
-        if PAKETLI.match(a): G.setdefault('jj' if a[0] == 'j' and a[1] != 'x' else 'qg' if a[:2] in ('qa', 'qm', 'qu') else 'wg' if a[:2] in ('wb', 'wm', 'ws', 'wk', 'wo') else a[:2], []).append(a)
+        if PAKETLI.match(a): G.setdefault('xx' if a[0] == 'x' else 'jj' if a[0] == 'j' and a[1] != 'x' else 'qg' if a[:2] in ('qa', 'qm', 'qu') else 'wg' if a[:2] in ('wb', 'wm', 'ws', 'wk', 'wo') else a[:2], []).append(a)
     os.makedirs(H, exist_ok=True)
     for f in glob.glob(H + '/*'): os.remove(f)
     P, K = {}, []
     for on, l in G.items():
-        BOY = 120 if on[0] in 'wj' and on != 'jx' else 20  # sıradaki oyunda yer kalmazsa k, v, d, u paketlerini 60'a çıkar: 23 dosya açılır (telefonlar o paketleri bir kez yeniden indirir)
+        BOY = 120 if on[0] in 'wjx' and on != 'jx' else 20  # sıradaki oyunda yer kalmazsa k, v, d, u paketlerini 60'a çıkar: 23 dosya açılır (telefonlar o paketleri bir kez yeniden indirir)
         for i in range(0, len(l), BOY):
             veri = b''; ad = f'{on}{i // BOY:02d}'
             for a in l[i:i + BOY]:

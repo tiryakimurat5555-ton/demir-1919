@@ -7,6 +7,7 @@ const KUTU = {
   bogaz: [['Hareket', ['hareket']], ['Silahlar', ['silah']], ['Gemin', ['gemi']], ['Harita', ['on', 'gemiler', 'harita']]],
   sizma: [['Hareket', ['hareket']], ['İnşa', ['insa']], ['Eylemler', ['eylem']], ['Harita', ['durum', 'odalar', 'hat']]],
   kiyi: [['Köyüm', ['bina', 'ozel']], ['Ordum', ['ordu', 'gemi']], ['Keşif', ['vahsi0', 'vahsi1', 'vahsi2', 'vahsi3', 'vahsi4', 'vahsi5', 'canta']], ['Zanaat', ['zanaat']], ['Adalar', ['gelen', 'adalar', 'deniz']]],
+  duduk: [['Takımın', ['takim']], ['Yönetim', ['yonet']], ['Rakibin', ['rakip']], ['Maç', ['mac']]],
   sonviraj: [['Aracın', ['ben']], ['Araçlar', ['arac']]],
 };
 const TUR = /^(Saldırı|Savunma|Kuşatma|Efsane|İmza|Hız|Engel|Destek|Drone|Hareket|Taktik|Birim|Tuzak|Keşif|Prototip|Kontrol|Zırha karşı|Hıza karşı|Zehre karşı|Şifaya karşı|Komboya karşı|Yaklaşma|Kimya|Sabotaj|Saha birimi|Kaynak|İnşa|Yeraltı|Hava|Koruma|Anlık)(, |\. )/;

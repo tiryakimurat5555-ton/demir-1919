@@ -192,3 +192,6 @@ sustu
 sende {0}
 Lich'in Hükmü
 her biri rakibe ya da bir birimine rastgele
+gol
+dengede
+stoperde
