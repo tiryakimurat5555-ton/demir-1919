@@ -1,0 +1,82 @@
+# Patron Avı: ad|kesim saniyesi|tarif. Olay → ses eşlemesi patronveri.js DUYURU, silahların sesi SILAH; ortamlar patronortam.txt. Seçme kaossec.py
+pvadimsokak|1.5|Man in boots jogging on asphalt street at night
+pvadimic|1.3|Footsteps on a wooden floor inside a house, door creaking
+pvkanca|1.4|Grappling hook thrown, rope pulled tight, climbing
+pvsiper|0.6|Person sliding quickly on concrete behind cover
+pvsipercik|0.5|Quick clothing rustle, standing up from the ground
+pvkalkan|0.6|Riot shield unfolding, heavy metal click
+pvkalkanvur|0.5|Bullets ricocheting off a metal shield
+pvkalkanbit|0.6|Metal shield breaking and dropping on the floor
+pvtarama|0.9|Submachine gun burst
+pvpompali|1.0|Pump action shotgun blast and pump
+pvsusturucu|0.4|Silenced pistol shot
+pvtufek|1.2|Sniper rifle shot with long echo
+pvkisanamlu|1.0|Double barrel shotgun blast, very loud
+pvlmg|1.0|Heavy machine gun burst
+pvtermal|0.7|Semi automatic rifle single shot
+pvzirhdelici|0.6|Powerful magnum pistol shot
+pvaltin|0.6|Heavy handgun shot, deep bang
+pvmafyatarama|0.9|Tommy gun burst
+pvpatrontufek|1.1|Hunting shotgun blast in a large hall
+pvyedek|0.4|Small pistol shot
+pvsarjor|1.2|Reloading a rifle, magazine out and in, bolt click
+pvsarjoruzun|1.8|Loading a machine gun ammo belt, metal cover closing
+pvbos|0.25|Empty gun trigger click
+pvc4koy|0.8|Sticking a metal device on a wall, switch click
+pvc4bip|2.3|Electronic bomb timer beeping faster and faster
+pvc4patla|1.8|Explosion blowing up a concrete wall, rubble falling
+pvmolotof|1.4|Glass bottle smashing and fire bursting
+pvyanma|0.9|Fire burning clothes, man screaming in pain
+pvflas|1.4|Stun grenade bang with high pitched ringing
+pvroket|1.7|Rocket launcher firing, whoosh and explosion
+pvemp|1.1|Electric discharge zap, power shutting down
+pvkit|1.0|Zipper opening, bandage wrapping
+pvyakit|2.2|Gas station exploding, huge fireball
+pvpredkilit|2.6|Jet aircraft diving from the sky, getting closer
+pvpredvur|2.0|Missile strike, massive explosion
+pvpredbos|1.6|Distant explosion, debris falling
+pvpredol|1.4|Jet engine failing and crashing far away
+pvdronkalk|1.2|Drone taking off, propellers buzzing
+pvdronates|0.9|Drone buzzing while firing a machine gun
+pvdrondus|1.2|Drone crashing on concrete, propellers breaking
+pvtaretkur|1.1|Mounting a heavy gun on a metal tripod
+pvtaretuyan|0.7|Servo motor turning quickly, mechanical beep
+pvtaretates|0.9|Automatic turret firing rapidly
+pvtaretdus|1.1|Machine breaking apart, sparks and metal falling
+pvtara|1.0|Scanner sweeping, electronic pulse
+pvbozucu|1.0|Loud radio static interference
+pvkepenk|1.1|Heavy steel shutter slamming down and locking
+pvmayinkur|0.6|Laser tripwire device armed, small beep
+pvmayin|1.2|Beep then a land mine explosion
+pvgaz|1.3|Gas grenade hissing, man coughing
+pvsahte|0.9|Walkie talkie radio static with garbled voice
+pvtik|0.3|Single clock tick
+pvele|1.0|Big electric power switch turned off, machines stopping
+pvgeri|1.0|Electric generator starting up, lights humming
+pvtunel|1.4|Heavy hatch closing, running footsteps echoing in a tunnel
+pvarac|1.6|Car engine roaring and tires screeching away
+pvoperator|1.2|Soldier shouting in pain and falling down
+pvkoruma|1.1|Bodyguard groaning and falling down stairs
+pvvurul|0.5|Bullet hitting a body, man grunting
+pvisabet|0.4|Bullet hitting a bulletproof vest
+pvduvar|0.5|Bullets hitting a concrete wall, chips falling
+pvkapi|1.3|Armored metal door blown off and falling
+pvyikil|1.5|Brick wall collapsing
+pvharabe|2.4|Whole building collapsing, steel and concrete
+pvgoruldu|0.8|Police radio alert beep
+pviz|0.7|Sonar ping
+pvikmal|1.0|Opening an ammunition crate, bullets rattling
+pvonar|0.9|Hammering metal plates, welding sparks
+pvazcan|1.2|Heavy heartbeat and hard breathing
+pvhazir|0.4|Soft electronic ready beep, two tones
+pvhedef|0.25|Short laser sight click
+pvyok|0.25|Low dull error buzz
+pvsinyal|0.5|Walkie talkie push to talk beep
+pvdegis|0.4|Pulling a gun out of a holster
+pvesya|0.35|Grabbing gear from a backpack pocket
+pvyeni|1.4|Van door sliding open, soldier jumping out
+pvbasla|2.0|Police siren in the distance, cars braking hard
+pvdakika|1.0|Church bell ringing once at night
+pvkazan|2.4|Police team cheering, handcuffs clicking, radio
+pvmafya|2.4|Gangsters laughing and clinking whiskey glasses
+pvkaybet|2.0|Police siren fading away in the rain

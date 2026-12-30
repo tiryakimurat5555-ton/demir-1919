@@ -36,7 +36,7 @@ export default function Operasyon({ masa, rapor, bitir, istek, git, ana, say, ha
   useEffect(() => { if (sureli && !tamam) { const k = l.slice(n).map((x) => x.m).join(' '); bitir(k); } }, [sureli]);
   const an = useMemo(() => (ara ? Date.now() + ara.kalan : 0), [masa]);
   useEffect(() => { if (!an || !tamam) return; const f = () => setKalan(Math.max(0, Math.ceil((an - Date.now()) / 1000))); f(); const t = setInterval(f, 1000); return () => clearInterval(t); }, [an, tamam]);
-  const kiyi = masa.oyun === 'kiyi', BAS = kiyi ? 'Gece' : 'Operasyon', simdi = n ? l[n - 1].m : kiyi ? 'Gece oldu' : 'Operasyon başlıyor', gec = async () => { if (!ara) return bitir(); const y = await istek('hamle', { h: { k: 'araGec' }, no: masa.hamleNo }); if (!y.tamam) bitir(); };
+  const kiyi = masa.oyun === 'kiyi', halka = masa.oyun === 'halka', BAS = kiyi ? 'Gece' : halka ? 'Tur' : 'Operasyon', simdi = n ? l[n - 1].m : kiyi ? 'Gece oldu' : halka ? 'Tur çözülüyor' : 'Operasyon başlıyor', gec = async () => { if (!ara) return bitir(); const y = await istek('hamle', { h: { k: 'araGec' }, no: masa.hamleNo }); if (!y.tamam) bitir(); };
   return (
     <View onMagicTap={() => soyle(simdi, { kes: true })} onAccessibilityEscape={() => setPanel('ayril')} style={{ flex: 1, backgroundColor: r.zemin, paddingTop: kenar.top }}>
       <UstSerit kucuk ad={oyunBul(masa.oyun).ad} {...Dugmeler({ masa, istek, hataSoyle, bildir, setPanel })} />
@@ -49,7 +49,7 @@ export default function Operasyon({ masa, rapor, bitir, istek, git, ana, say, ha
       <ScrollView ref={kay} onContentSizeChange={() => kay.current && kay.current.scrollToEnd({ animated: false })} contentContainerStyle={{ flexGrow: 1, paddingHorizontal: ARA.l, paddingBottom: ARA.m, width: '100%', maxWidth: 760, alignSelf: 'center' }}>
         {l.slice(0, Math.max(0, n - 1)).map((x, i) => <Satir key={x.no} e={x.m} son={i === n - 2} />)}
       </ScrollView>
-      <View style={{ borderTopWidth: 1, borderTopColor: r.kenar, paddingTop: ARA.m, paddingHorizontal: ARA.l, paddingBottom: Math.max(kenar.bottom, ARA.m) }}><Tas tur="ana" e={rapor.bitti ? 'Sonuca geç' : kiyi ? 'Sabaha geç' : 'Beklemeden başla'} bas={gec} /></View>
+      <View style={{ borderTopWidth: 1, borderTopColor: r.kenar, paddingTop: ARA.m, paddingHorizontal: ARA.l, paddingBottom: Math.max(kenar.bottom, ARA.m) }}><Tas tur="ana" e={rapor.bitti ? 'Sonuca geç' : kiyi ? 'Sabaha geç' : halka ? 'Yeni tura geç' : 'Beklemeden başla'} bas={gec} /></View>
       <UygulamaMenusu acik={panel === 'menu'} kapat={() => setPanel(null)} git={git} masada say={say} kapatAd="Oyuna dön" />
       <MasaSecenekleri {...{ masa, istek, ana, hataSoyle, bildir, panel, setPanel }} kapatAd="Oyuna dön" />
     </View>

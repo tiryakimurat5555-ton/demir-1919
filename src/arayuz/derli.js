@@ -7,6 +7,7 @@ const KUTU = {
   bogaz: [['Hareket', ['hareket']], ['Silahlar', ['silah']], ['Gemin', ['gemi']], ['Harita', ['on', 'gemiler', 'harita']]],
   sizma: [['Hareket', ['hareket']], ['İnşa', ['insa']], ['Eylemler', ['eylem']], ['Harita', ['durum', 'odalar', 'hat']]],
   kiyi: [['Köyüm', ['bina', 'ozel']], ['Ordum', ['ordu', 'gemi']], ['Keşif', ['vahsi0', 'vahsi1', 'vahsi2', 'vahsi3', 'vahsi4', 'vahsi5', 'canta']], ['Zanaat', ['zanaat']], ['Adalar', ['gelen', 'adalar', 'deniz']]],
+  halka: [['Kuleler', ['kule']], ['Şövalyeler', ['sov']], ['Baş Büyücü', ['buyu']], ['Ordu', ['ordu']], ['Canavarlar', ['dev']], ['Liderin', ['lider']], ['Planın', ['plan']], ['Harita', ['bos', 'h0', 'h1', 'h2']]],
   duduk: [['Takımın', ['takim']], ['Yönetim', ['yonet']], ['Rakibin', ['rakip']], ['Maç', ['mac']]],
   sonviraj: [['Aracın', ['ben']], ['Araçlar', ['arac']]],
 };
@@ -33,7 +34,7 @@ export function derli(g, oyun) {
     const l = ['on', 'krallar', 'harita'].map((no) => g.bolgeler.find((b) => b.no === no)).filter(Boolean), s = g.bolgeler.filter((b) => b.el); if (!l.length) return g;
     return { ...g, kutular: [{ e: 'Harita', bolgeler: l.map((b) => (b.no === 'harita' ? b : { ...b, kapali: false })) }], bolgeler: [...s.map((b) => ({ ...b, adsiz: true })), ...g.bolgeler.filter((b) => b.tur === 'krallik').map((b) => ({ ...b, ust: s.flatMap((x) => x.ogeler.map((o) => (o.deger || '').length)) }))] };
   }
-  if (!elin && (oyun === 'bogaz' || oyun === 'sizma' || oyun === 'kiyi')) { // seçim ekranında (S.O.S., görev) dört düğme yerinde kalır, seçenekler çizimden önce gelir
+  if (!elin && (oyun === 'bogaz' || oyun === 'sizma' || oyun === 'kiyi' || oyun === 'halka')) { // seçim ekranında (S.O.S., görev) dört düğme yerinde kalır, seçenekler çizimden önce gelir
     const kutular = K.map(([e, l]) => ({ e, bolgeler: l.map((no) => g.bolgeler.find((b) => b.no === no)).filter(Boolean).map((b) => (b.no === 'harita' ? b : { ...b, kapali: false })) })).filter((k) => k.bolgeler.length), s = g.bolgeler.filter((b) => b.no === 'soru'); if (!kutular.length) return g;
     return { ...g, kutular, bolgeler: [...s.map((b) => ({ ...b, adsiz: true })), ...g.bolgeler.filter((b) => b.tur === oyun).map((b) => ({ ...b, ust: s.flatMap((x) => x.ogeler.map((o) => (o.deger || '').length)) }))] };
   }

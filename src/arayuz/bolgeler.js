@@ -603,6 +603,29 @@ function Sizma({ b, alan, elSay }) {
 
 // Kıyı Hakimiyeti: çember dizili adalar (safran senin, nar rakibin, camgöbeği dostun, açık renk boş), ortada köyün: ocak, kamplar, sur, iskele, dikilitaş
 const KY_RENK = ['#D8C9A3', '#F4B63F', '#E4657A', '#5FC7BA'], KY_ZEMIN = ['#B5533C', '#8C7BD6', '#5B6B7A', '#4E9A57', '#9A7B4F', '#E6F1F7', '#D9A441', '#6E7F4A', '#B08D57', '#3B3540'];
+// Halka İmparatorluğu: ortada taht, çevresinde üç dönen halka, dışında boşluk. Saat 1 tepeden başlar
+const HALKA_R = [[44, 60], [28, 44], [12.5, 28]], HALKA_N = [12, 8, 4], HALKA_F = ['#8D95A8', '#C2A15F', '#C77F63'], KULE_F = ['#FFFFFF', '#FFC145', '#9BD0FF', '#FF7A3D', '#D9F3FF', '#5FD0E0', '#7FA6C9', '#FFF08A'];
+function Halka({ b, alan, elSay }) {
+  const { r, olcek } = useTema(), { width } = useEkran(), bos = b.ust ? (alan || 500) - 60 - b.ust.reduce((a, n) => a + (n < 14 ? 58 : 40 + 21 * Math.ceil((n * olcek) / (width * 0.13))) * (olcek > 1.2 ? 1.15 : 1), 0) : cizimBoy(alan, Math.max(6, elSay || 0), olcek), H = 154, en = Math.min(width - ARA.l * 2, 400, Math.max(110, bos / (H / 160)));
+  if (b.ust && bos < 105) return null; const K = '#1E0A1D', nk = (rr, a) => [80 + Math.sin((a * Math.PI) / 180) * rr, 77 - Math.cos((a * Math.PI) / 180) * rr], f = (x) => x.map((q) => q.toFixed(1)).join(' ');
+  const dilim = (h, p) => { const [i, o] = HALKA_R[h], w = 360 / HALKA_N[h], a = p * w + 0.6, z = (p + 1) * w - 0.6, g = w > 180 ? 1 : 0; return `M${f(nk(o, a))}A${o} ${o} 0 ${g} 1 ${f(nk(o, z))}L${f(nk(i, z))}A${i} ${i} 0 ${g} 0 ${f(nk(i, a))}Z`; }, yer = (h, p, kay = 0, d = 0) => (h < 0 ? nk(67 + d, p * 30 + 15 + kay) : nk((HALKA_R[h][0] + HALKA_R[h][1]) / 2 + d, (p + 0.5) * (360 / HALKA_N[h]) + kay));
+  const say = {}, sira = (h, p) => { const a = `${h}.${p}`; say[a] = (say[a] || 0) + 1; return say[a] - 1; };
+  return (
+    <View {...GIZLI} style={{ alignItems: 'center', paddingVertical: 4 }}>
+      <Svg width={en} height={(en * H) / 160} viewBox={`0 0 160 ${H}`}>
+        <Rect width="160" height={H} rx="4" fill={r.ortuKoyu} /><Circle cx="80" cy="77" r="74" fill="none" stroke={r.kenar} strokeWidth=".6" strokeDasharray="1.500 3" />
+        {b.R.map((R, h) => R.map(([, y, kule, sov, hav, giz], p) => { const w = 360 / HALKA_N[h], [kx, ky] = yer(h, p, sov.length ? -w * 0.2 : 0); return <G key={`${h}.${p}`}><Path d={dilim(h, p)} fill={y ? HALKA_F[h] : '#000'} fillOpacity={y ? 0.35 + (y / 100) * 0.65 : 0.55} stroke={b.son === h ? r.safran : K} strokeWidth={b.son === h ? 0.9 : 0.8} strokeDasharray={y ? undefined : '2 1.500'} />
+          {y && y < 60 ? <Path d={`M${f(yer(h, p, -w * 0.3, 4))}L${f(yer(h, p, -w * 0.08, 0))}L${f(yer(h, p, -w * 0.24, -4))}`} stroke={K} strokeWidth="1" fill="none" /> : null}{hav ? <Path d={dilim(h, p)} fill="none" stroke="#9BD0FF" strokeWidth="1.800" /> : null}{giz ? <Circle cx={yer(h, p, w * 0.36)[0]} cy={yer(h, p, w * 0.36)[1]} r="1.700" fill="none" stroke="#fff" strokeWidth=".8" /> : null}
+          {kule ? <G transform={`translate(${kx.toFixed(1)} ${ky.toFixed(1)})`} opacity={kule[1] ? 0.5 : 1}><Path d="M-3.600 4.500V-2.500H-4.500V-5.500H-2.400V-4.200H-1V-5.500H1V-4.200H2.400V-5.500H4.500V-2.500H3.600V4.500Z" fill={KULE_F[kule[0]]} stroke={K} strokeWidth=".9" /></G> : null}
+          {sov.map((t, i) => { const [x, z] = yer(h, p, kule ? w * 0.18 + (i * 150) / HALKA_R[h][1] : ((i - (sov.length - 1) / 2) * 330) / HALKA_R[h][1]); return <G key={i} transform={`translate(${x.toFixed(1)} ${z.toFixed(1)})`}><Path d="M-2.800-3H2.800V.500Q2.800 3 0 4-2.800 3-2.800.500Z" fill={t === 3 ? r.safran : '#3E8EF0'} stroke={K} strokeWidth=".8" /></G>; })}</G>; }))}
+        <Circle cx="80" cy="77" r="11.500" fill={b.kal ? '#9BD0FF' : '#5B1F3B'} stroke={r.safran} strokeWidth="1.200" /><Path d="M74 80.500 73 72 77 75 80 70 83 75 87 72 86 80.500Z" fill={r.safran} stroke={K} strokeWidth=".8" strokeLinejoin="round" /><Rect x="73" y="82" width="14" height="2.200" rx="1" fill={K} /><Rect x="73" y="82" width={(14 * b.taht) / 220} height="2.200" rx="1" fill={b.taht < 70 ? '#FF9285' : '#7ED492'} />
+        {b.top.map(([p, t], i) => { const n = sira(-1, p), [x, y] = yer(-1, p, n * 8); return <G key={`t${i}`} transform={`translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${p * 30 + 15})`}><Rect x="-3" y="-2" width="6" height="5" rx="1" fill={t ? '#9BD0FF' : '#B78B5A'} stroke={K} strokeWidth=".8" /><Path d="M0-1V5" stroke={K} strokeWidth="1.800" /></G>; })}
+        {b.rit.map(([p, , n], i) => { const [x, y] = yer(-1, p, sira(-1, p) * 8); return <G key={`r${i}`} transform={`translate(${x.toFixed(1)} ${y.toFixed(1)})`}><Circle r="4.600" fill="#6B3FA0" stroke="#fff" strokeWidth=".9" />{Array.from({ length: n }, (_, j) => <Circle key={j} cx={(j - (n - 1) / 2) * 2.4} r="1" fill="#fff" />)}</G>; })}
+        {b.B.map(([h, p, t, ev, bin, ben], i) => { const n = sira(h, p), [x, y] = yer(h, p, h < 0 ? n * 8 : (n * 260) / HALKA_R[h][1], h < 0 ? 0 : 3.500), uc = t[0] === 'e' || ['d1', 'd4', 'd5', 'd9', 'd10'].includes(t), iri = t[0] !== 'b'; return <G key={`u${i}`} transform={`translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${iri ? 1.25 : 0.9})`}><Path d={uc ? 'M0-3.500 1.200-1 4.500-2.500 3 1.500 1 1 0 3.500-1 1-3 1.500-4.500-2.500-1.200-1Z' : t[0] === 'l' ? 'M-3 3-3.500-2.500-1.400-.8 0-3.600 1.400-.8 3.500-2.500 3 3Z' : 'M-3 3V-1L0-3.500 3-1V3Z'} fill={ev ? '#3FA796' : ben ? r.safran : '#E5484D'} stroke={bin ? '#fff' : K} strokeWidth="1" strokeLinejoin="round" /></G>; })}
+      </Svg>
+    </View>
+  );
+}
 function Kiyi({ b, alan, elSay }) {
   const { r, olcek } = useTema(), { width } = useEkran(), bos = b.ust ? (alan || 500) - 60 - b.ust.reduce((a, n) => a + (n < 14 ? 58 : 40 + 21 * Math.ceil((n * olcek) / (width * 0.13))) * (olcek > 1.2 ? 1.15 : 1), 0) : cizimBoy(alan, elSay, olcek), H = 104, en = Math.min(width - ARA.l * 2, 420, Math.max(130, bos / (H / 160)));
   if (b.ust && bos < 90) return null;
@@ -688,11 +711,11 @@ export default function Bolge({ b, elSay, yap, sor, secim, setSecim, hamleNo, ek
   const [acik, setAcik] = useState(!b.kapali);
   const okuyucu = useOkuyucu();
   const sessiz = !izleyici && sessizMi(b);
-  const adsiz = tekBolge || sessiz || b.adsiz || ['yol', 'kizma', 'emlak', 'pist', 'uzay', 'duello', 'krallik', 'bogaz', 'sizma', 'kiyi', 'saha'].includes(b.tur);
+  const adsiz = tekBolge || sessiz || b.adsiz || ['yol', 'kizma', 'emlak', 'pist', 'uzay', 'duello', 'krallik', 'bogaz', 'sizma', 'kiyi', 'saha', 'halka'].includes(b.tur);
   if (b.gizleBos && !(b.ogeler || b.taslar).length) return null;
   const { olcek } = useTema();
-  if (['uzay', 'duello', 'pist', 'krallik', 'bogaz', 'sizma', 'kiyi', 'saha'].includes(b.tur) && alan && cizimBoy(alan, elSay || 0, olcek) < 30) return null; // küçük telefon, büyük yazı: yer kartlara kalır
-  const T = { liste: Liste, tahta: Tahta, tavla: Tavla, dort: Dort, zincir: Zincir, perler: Perler, siralar: Siralar, mangala: Mangala, tombala: TombalaKart, yol: Yol, kizma: Kizma, emlak: Emlak, pist: Pist, uzay: Uzay, krallik: Krallik, bogaz: Bogaz, sizma: Sizma, kiyi: Kiyi, saha: Saha, duello: Duello, kelime: Kelime, harfler: Harfler, soru: Soru }[b.tur];
+  if (['uzay', 'duello', 'pist', 'krallik', 'bogaz', 'sizma', 'kiyi', 'saha', 'halka'].includes(b.tur) && alan && cizimBoy(alan, elSay || 0, olcek) < 30) return null; // küçük telefon, büyük yazı: yer kartlara kalır
+  const T = { liste: Liste, tahta: Tahta, tavla: Tavla, dort: Dort, zincir: Zincir, perler: Perler, siralar: Siralar, mangala: Mangala, tombala: TombalaKart, yol: Yol, kizma: Kizma, emlak: Emlak, pist: Pist, uzay: Uzay, krallik: Krallik, bogaz: Bogaz, sizma: Sizma, kiyi: Kiyi, saha: Saha, halka: Halka, duello: Duello, kelime: Kelime, harfler: Harfler, soru: Soru }[b.tur];
   const { r } = useTema(), ortu = !izleyici && ((b.masa && !TAHTA.includes(b.tur)) || ORTU.includes(b.tur)), buyur = ortu || (!izleyici && !b.kapali && (TAHTA.includes(b.tur) || b.kolon));
   return (
     <View {...(sessiz ? GIZLI : null)} style={{ marginTop: ARA.m, ...(buyur ? { flexGrow: 1, justifyContent: 'center' } : {}), ...(ortu ? { backgroundColor: r.ortu, borderRadius: 4 } : {}) }}>

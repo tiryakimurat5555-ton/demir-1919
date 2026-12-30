@@ -8,6 +8,9 @@ import { KART as OU_KARTLAR } from '../oyunlar/olayufkuveri';
 import { KART as DT_KARTLAR } from '../oyunlar/demirtahtveri';
 const MEKAN = {
   ...Object.fromEntries([['stat', 'xa00'], ['statyagmur', 'xa01'], ['statruzgar', 'xa02']].map(([a, o]) => [a, { ortam: o, sira: 'xzsira', kazandin: 'xzkazan', bitis: 'xzkazan', kaybettin: 'xzkaybet' }])),
+  ...Object.fromEntries([['rhbosluk', 'rhosakin'], ['rhrituel', 'rhorituel'], ['rhtaht', 'rhotaht'], ['rhfirtina', 'rhofirtina']].map(([a, o]) => [a, { ortam: o, sira: 'rhsira', kazandin: 'rhkazan', bitis: 'rhkaybet', kaybettin: 'rhkaybet' }])),
+  ...Object.fromEntries([['pvic', 'pvoic'], ['pvkumar', 'pvokumar'], ['pvyakit', 'pvoyakit'], ['pvharabe', 'pvoharabe']].map(([a, o]) => [a, { ortam: o, sira: 'pvsinyal', kazandin: 'pvkazan', bitis: 'pvkaybet', kaybettin: 'pvkaybet' }])),
+  pvsokak: { ortam: 'pvosokak', sira: 'pvsinyal', kazandin: 'pvkazan', bitis: 'pvkaybet', kaybettin: 'pvkaybet' },
   kuremag: { ortam: 'zk00', sira: 'za0', kazandin: 'zkkazan', bitis: 'zkkaybet', kaybettin: 'zkkaybet' },
   kahve: { ortam: 'ortkahve', sira: 'caykasik', kazandin: 'kahvealkis', bitis: 'kahvealkis', kaybettin: 'kahveoo', pas: 'pas' },
   italya: { ortam: 'ortitalya', sira: 'fincan', kazandin: 'bravo', bitis: 'bravo', kaybettin: 'kahveoo' },
@@ -123,6 +126,8 @@ export const kahramanli = (soz, masa) => {
 // Demir Taht: 64 kartın her birinin kendi sesi vardır (da01…da40 ortak, da41…da64 imza kartları); hükümdar, konsey, hikâye ve kader sesleri oyundan adıyla gelir
 const DT_NO = new Map(Object.entries(DT_KARTLAR).map(([c, k]) => [k[0], `da${iki((c[0] === 'i' ? 40 : 0) + +c.slice(1), 2)}`]));
 const dtSes = (soz) => { const k = oynananKart(soz); return (k && DT_NO.get(k)) || null; };
+const PV = { dagit: 'pvesya', pkazan: 'pvkazan', pmafya: 'pvmafya' };
+const RH = {};
 const KM = { dagit: 'qgsec', bossoldu: 'qgsersem', yenildi: 'qgisabet' };
 const HP = { dagit: 'hpekip', kacti: 'hpkacti', yakalandi: 'hpyakalandi', dagildi: 'hpdagildi' };
 // Yılan Boğazı: neyin vurulduğu sesten anlaşılsın (zeplin, konvoy, ada, şamandıra); sunucunun sessiz yolladığı olaylar da duyulsun
@@ -138,6 +143,8 @@ const OYUN = {
   kaos: ['arena', { kart: 'kxcek', cek: 'kxcek', dagit: 'kxdiz', pas: 'kxpas', yumrukvur: 'kxvur', kalkanvur: 'kxkalkan', zirhgiy: 'kxzirh', sifacan: 'kxsifa', zehirkayna: 'kxzehir', alevparla: 'kxyanma', kesik: 'kxkanama', siyril: 'kxsiyril', kemikdagil: 'kxbirimgit', kurtulu: 'kxbirimgel', kapankapan: 'kxyasak', kapankur: 'kxtuzak', govdedus: 'kxyorgun', buyuruzgar: 'kxtas' }, null, null, KD_EK, kdSes, true], olayufku: ['uzay', {}], 'olayufku:ic': ['cekirdek', {}],
   // Olayların ve kartların sesi oyundan adıyla gelir (yb01…yb65 kartlar, yu ulti, yg komutan, yq cep, yo olay, ys S.O.S., yk iklim, yb+söz)
   kure: ['kuremag', {}],
+  halka: ['rhbosluk', RH], ...Object.fromEntries(['rituel', 'taht', 'firtina'].map((x) => [`halka:${x}`, [`rh${x}`, RH]])),
+  patron: ['pvsokak', PV], ...Object.fromEntries(['ic', 'kumar', 'yakit', 'harabe'].map((x) => [`patron:${x}`, [`pv${x}`, PV]])),
   duduk: ['stat', {}, null, null, DD_TRIBUN, null, true], 'duduk:yagmur': ['statyagmur', {}, null, null, DD_TRIBUN, null, true], 'duduk:ruzgar': ['statruzgar', {}, null, null, DD_TRIBUN, null, true],
   kiyi: ['ky0', {}], ...Object.fromEntries(Array.from({ length: 10 }, (_, i) => [`kiyi:a${i}`, [`ky${i}`, {}]])), // olaylar ses adıyla gelir (jb bina, jk katman, jy iyi olay…)
   sizma: ['sz0', { wtur: 'wg14' }], ...Object.fromEntries(Array.from({ length: 14 }, (_, i) => [`sizma:s${i}`, [`sz${i}`, { wtur: 'wg14' }]])),

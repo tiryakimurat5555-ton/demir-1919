@@ -18,6 +18,7 @@ import Canli from './Canli';
 import Arena from './Arena';
 import Operasyon from './Operasyon';
 import Kure from './Kure';
+import Patron from './Patron';
 import { adimlar, operasyonAl, raporKutusu, RAPORLU } from '../ses/rapor';
 import { ayarMetni, Kurallar, Secenekler } from './OyunSayfasi';
 import { MenuDugmesi, UygulamaMenusu } from './Menu';
@@ -82,7 +83,7 @@ function useOlaylar(masa, dur, atla) {
     siraSon.current = benim;
     durumSon.current = masa.durum;
     if (bitti && masa.sonuc) { const s = masa.sonuc.siralama.find((x) => x.k === masa.ben); sesler.push({ ad: masa.sonuc.berabere || !s || masa.koltuklar.length < 2 ? 'bitis' : s.yer === 1 ? 'kazandin' : 'kaybettin' }); }
-    const aralik = masa.oyun === 'duduk' ? 650 : ['kaos', 'sonviraj', 'demirtaht', 'bogaz', 'sizma', 'kiyi'].includes(masa.oyun) ? 420 : 230; // kartın kendi sesi vuruştan önce duyulsun
+    const aralik = masa.oyun === 'duduk' ? 650 : ['kaos', 'sonviraj', 'demirtaht', 'bogaz', 'sizma', 'kiyi', 'halka'].includes(masa.oyun) ? 420 : 230; // kartın kendi sesi vuruştan önce duyulsun
     sesler.forEach((a, i) => setTimeout(() => cal(a.ad, 1, anahtar, a.m), i * aralik));
     if (siraGeldi && masa.koltuklar.length > 1) { setTimeout(() => cal('sira', 1, sesAnahtari(masa.oyun, masa.ayar, masa.g)), sesler.length * aralik); { const k = yeni.length && masa.g.kisa !== undefined ? masa.g.kisa : masa.g.durum; if (!okunan) parca.push(k ? `Sıra sende. ${k}.` : 'Sıra sende.'); } } else if (ilk && masa.g) parca.push(`${masa.g.durum}.`);
     if (parca.length) olaySoyle(parca.join(' ').replace(/\.\./g, '.'), basladi || ilk || rapordan ? 1000 : okunan ? 700 : 300);
@@ -100,7 +101,7 @@ export default function Masa({ masa, istek, git, geri, ana, say, hataSoyle, bild
   if (!masa) return <Sayfa ad="Masa" geri={ana}><Yazi>Şu anda bir masada değilsin.</Yazi><Tas tur="ana" stil={{ marginTop: ARA.l }} e="Oyunlara dön" bas={ana} /></Sayfa>;
   const p = { masa, istek, git, geri, ana, say, hataSoyle, bildir };
   if (masa.izleyici) return <Izleme {...p} />;
-  if (surus) { const Ekran = masa.g.surus === 'arena' ? Arena : masa.g.surus === 'kure' ? Kure : Canli; return <Ekran {...p} Dugmeler={Dugmeler} MasaSecenekleri={MasaSecenekleri} />; }
+  if (surus) { const Ekran = masa.g.surus === 'arena' ? Arena : masa.g.surus === 'kure' ? Kure : masa.g.surus === 'patron' ? Patron : Canli; return <Ekran {...p} Dugmeler={Dugmeler} MasaSecenekleri={MasaSecenekleri} />; }
   if (rapor) return <Operasyon key={rapor.adimlar[0].no} {...p} rapor={rapor} bitir={bitir} Dugmeler={Dugmeler} MasaSecenekleri={MasaSecenekleri} />;
   return masa.durum === 'bekliyor' ? <Bekleme {...p} /> : <Oynanis {...p} />;
 }
@@ -286,7 +287,7 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
   const kenar = useSafeAreaInsets();
   const o = oyunBul(masa.oyun);
   const g = useMemo(() => {
-    const x0 = masa.ara ? masa.g : derli(sade(masa.g, masa.koltuklar.length), masa.oyun), x = RAPORLU.has(masa.oyun) && x0.kutular ? { ...x0, kutular: [...x0.kutular, raporKutusu(masa.olaylar, masa.oyun === 'kiyi' ? 'kiyi' : 'bogaz')] } : x0, s = x.oyuncular && x.oyuncular[masa.ben];
+    const x0 = masa.ara ? masa.g : derli(sade(masa.g, masa.koltuklar.length), masa.oyun), x = RAPORLU.has(masa.oyun) && x0.kutular ? { ...x0, kutular: [...x0.kutular, raporKutusu(masa.olaylar, ['kiyi', 'halka'].includes(masa.oyun) ? masa.oyun : 'bogaz')] } : x0, s = x.oyuncular && x.oyuncular[masa.ben];
     return s && dilKodu() === 'tr' && /^(seçiyor|seçti)(,|$)/.test(s) ? { ...x, oyuncular: x.oyuncular.map((y, i) => (i !== masa.ben ? y : y.startsWith('seçti') ? `seçtin${y.slice(5)}` : `seçiyorsun${y.slice(7)}`)) } : x; // "Sen seçiyor" denmesin
   }, [masa]);
   const [kutu, setKutu] = useState(null), [alan, setAlan] = useState(0); // kutu: açık bilgi paneli (Gemin, Harita…); alan: çizim ile elin payı
