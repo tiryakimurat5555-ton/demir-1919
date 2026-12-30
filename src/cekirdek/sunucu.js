@@ -679,7 +679,7 @@ const ISTEK = {
     if (m.durum === 'oynaniyor') olmaz('Oyun zaten sürüyor.');
     const bitti = m.durum === 'bitti';
     this.bekleyeDon(m);
-    if (doldur) { const o = oyunBul(m.oyun); while (m.koltuklar.length < (o.kisi || o.enAz) || (o.sayilar && !o.sayilar.includes(m.koltuklar.length))) this.botKoy(m); }
+    if (doldur) { const o = oyunBul(m.oyun); while (m.koltuklar.length < Math.max(2, o.kisi || o.enAz) || (o.sayilar && !o.sayilar.includes(m.koltuklar.length))) this.botKoy(m); }
     // Biten oyundan kalkanlar oldu: masa yeniden oyuncu bekler
     if (bitti && !this.sayiUygun(m)) return this.masaDegisti(m, 'Yeni oyun için masada yeterli oyuncu yok.', 'ayrildi');
     const e = baslat(m);
