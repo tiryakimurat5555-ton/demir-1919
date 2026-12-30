@@ -10545,3 +10545,244 @@ Takımın tükendi, isabetin çok düştü	Tu equipo está agotado, tu precisió
 gol	goles
 dengede	equilibrada
 stoperde	en el central
+Sol {0}	Izquierda {0}
+Sağ {0}	Derecha {0}
+Tam orta	Recto
+Tavana yapışır	Se pega al techo
+{0}. sıra	Fila {0}
+{0}, görünmeyen bir şey	{0}, algo invisible
+{0}, {1}, kapalı	{0}, {1}, cerrada
+{0}, rengi gizli, buzlu	{0}, color oculto, con hielo
+{0}, rengi gizli	{0}, color oculto
+{0}, {1}, buzlu	{0}, {1}, con hielo
+Yutulur	Se la traga
+Sınırı geçer, oyun biter	Pasa el límite, fin de la partida
+{0} patlar, {1} düşer	Explota {0}, tira {1}
+{0} patlar	Explota {0}
+Boşa gider	Se pierde
+{0} kilitliyor	{0} la bloquea
+İkili olur	Forma pareja
+Eşleşmez	Sin coincidencia
+İki duvardan	Por dos paredes
+Sağ duvardan	Por la pared derecha
+Sol duvardan	Por la pared izquierda
+Yosun Çemberi bir küreyi boyadı	El Anillo de Musgo tiñó una esfera
+Hızlı Karınca bir sıra indi	La Hormiga Veloz bajó una fila
+Zehirli Koza komşusunu zehirledi	El Capullo Tóxico envenenó a su vecina
+Üreyen Küf yeni küre çıkardı	El Moho Prolífico creó una esfera nueva
+Saatli Böcek taşlaştı	El Escarabajo Reloj se volvió piedra
+Buzul Mamutu tavanı itti	El Mamut Glaciar empujó el techo
+Derin Ahtapot küreleri karıştırdı	El Pulpo Abisal mezcló esferas
+Altın Böcek Kralı kaçtı	El Rey Escarabajo Dorado escapó
+Zehirli Dev Akrep bir yuvayı kapattı	El Escorpión Tóxico Gigante cerró un hueco
+Süre doldu	Se acabó el tiempo
+{0} patladı	Explotadas: {0}
+{0} yuva temizlendi	Huecos despejados: {0}
+Boşa gitti	Se perdió
+{0} küre düştü	Caídas: {0}
+{0} yaratık düştü	Cayeron {0} criaturas
+{0} düştü	Cae {0}
+{0} {1} canla kaldı	{0}, vidas restantes: {1}
+{0} etkilenmedi	{0}, sin efecto
+{0} küreyi yuttu	{0} se tragó la esfera
+{0} yer değiştirdi	{0} cambió de sitio
+Köpük Kozası açıldı, {0}	Capullo de Espuma abierto, {0}
+Ayna Balığı atışı yansıttı	El Pez Espejo reflejó el disparo
+Ejder yenildi, ekran temizlendi	Dragón vencido, pantalla despejada
+{0}. isabet üst üste	Racha de aciertos {0}
+Iska {0}, sınır {1}	Fallo {0}, límite {1}
+Özel küre: {0}	Esfera especial: {0}
+Güçlendirme: {0}	Potenciador: {0}
+Tavan bir sıra yukarı çıktı	El techo subió una fila
+Tavan Kancası inişi engelledi	El Gancho de Techo evitó la bajada
+Tavan bir sıra indi	El techo bajó una fila
+{0}. kademe açıldı	Nivel {0} desbloqueado
+Tahta boşaldı, 500 puan	Tablero vacío, 500 puntos
+Tavan sınıra çok yakın	El techo está muy cerca del límite
+Rakibin sıra yolladı, Tavan Kancası engelledi	Tu rival envió una fila, tu Gancho de Techo la detuvo
+Rakibin sana bir sıra yolladı. Tavan sınıra çok yakın	Tu rival te envió una fila. El techo está muy cerca del límite
+Rakibin sana bir sıra yolladı	Tu rival te envió una fila
+Tavan {0}. sıraya indi, sınır {1}	El techo llega a la fila {0}, límite {1}
+{0} puan, {1}. kademe, seri {2}	{0} puntos, nivel {1}, racha {2}
+{0} puan, {1}. kademe	{0} puntos, nivel {1}
+{0}. Iska {1}, sınır {2}	{0}. Fallos {1}, límite {2}
+Küren {0}. Elindekiler: {1}	Tu esfera {0}. En mano: {1}
+Rakip {0} puan, tavanı {1}. sırada	Rival {0} puntos, techo en la fila {1}
+Çift puan {0} atış	Puntos dobles, {0} disparos
+Üçlü seçim {0} atış	Triple elección, {0} disparos
+Tavan kancası hazır	Gancho de techo listo
+{0}. sıra: {1}	Fila {0}: {1}
+Başla. Küren {0}, sıradaki {1}	Ya. Tu esfera {0}, siguiente {1}
+Küren {0}	Tu esfera {0}
+Rakibine bir sıra yolladın	Enviaste una fila a tu rival
+Skor ve tavan	Puntos y techo
+Kürelerin	Tus esferas
+Tahtayı oku	Leer el tablero
+Küre Avcısı	Cazador de Esferas
+Nişan alanı	Zona de puntería
+Küre değiştir	Cambiar esfera
+Ateş	Disparar
+Tavan sınıra indi. {0}, {1} atış.	El techo llegó al límite. {0}, {1} disparos.
+{0} oyuncusunun tavanı çöktü. {1}.	Se derrumbó el techo de {0}. {1}.
+Rakibinin tavanı çöktü. {0}.	Se derrumbó el techo de tu rival. {0}.
+Tavanın çöktü. {0}.	Se derrumbó tu techo. {0}.
+Sesle nişan alıp aynı renk küreleri patlat. Tek başına puan için, iki kişi birbirinin tavanını indirmek için oynar.	Apunta de oído y explota esferas del mismo color. A solas se juega por puntos; entre dos, para bajar el techo del rival.
+Tavandan küreler sarkar, sen altta ortadan küre atarsın. Üç ya da daha çok aynı renk yan yana gelince patlar. Tavanla bağı kopan her şey düşer.	Las esferas cuelgan del techo y tú disparas desde el centro, abajo. Cuando tres o más del mismo color se tocan, explotan. Todo lo que queda sin unión al techo cae.
+On üç açı vardır, 60 derece soldan 60 derece sağa. Açıyı değiştirdikçe nereye çarpacağın okunur ve ses o yandan gelir. Küre yan duvardan sekebilir, böylece üst sıralara ulaşırsın.	Hay trece ángulos, de 60 grados a la izquierda a 60 grados a la derecha. Al cambiar de ángulo oyes a qué vas a dar y el sonido viene de ese lado. La esfera puede rebotar en las paredes y así llegar a las filas altas.
+Patlayan küre 10, düşen küre 25 puan verir. Düşen yaratık kendi puanının iki katını verir. Arka arkaya ikinci isabette puan 1,5 kat, üçüncüden sonra 2 kat olur.	Una esfera explotada da 10 puntos; una que cae, 25. Una criatura que cae da el doble de sus puntos. El segundo acierto seguido vale 1,5 veces y desde el tercero, el doble.
+Eşleşmeyen her atış ıskadır. Iska sınırı dolunca tavan bir sıra iner. Bir atışta 6 küre koparırsan ıska sayın sıfırlanır, 10 küre koparırsan tavan bir sıra yukarı çıkar.	Cada disparo sin coincidencia es un fallo. Al llegar al límite de fallos, el techo baja una fila. Si quitas 6 esferas de un disparo, los fallos vuelven a cero; si quitas 10, el techo sube una fila.
+Her atışın süresi vardır. Süre dolarsa küre durduğun açıyla atılır. Küreler alttaki sınırı geçerse oyun biter.	Cada disparo tiene un tiempo. Si se acaba, la esfera sale con el ángulo en que estés. Cuando las esferas pasan el límite de abajo, termina la partida.
+Dört kademe vardır: 2000, 5000 ve 9000 puanda daha güçlü yaratıklar gelir. Son kademede on atışta bir tavan kendiliğinden iner.	Hay cuatro niveles: a los 2000, 5000 y 9000 puntos llegan criaturas más fuertes. En el último, el techo baja solo cada diez disparos.
+Üst üste üç isabette ve yeni kademede özel küre kazanırsın. En çok iki tanesi elinde durur. Küre değiştir düğmesi elindeki kürelerin hepsini dolaşır.	Ganas una esfera especial con tres aciertos seguidos y en cada nivel nuevo. Puedes guardar dos como máximo. El botón Cambiar esfera recorre todas las que tienes en mano.
+İki kişi oynarken bir atışta 7 küre koparan, rakibinin tavanını bir sıra indirir. On atışta bir ikinizin de tavanı iner. Tavanı önce çöken kaybeder.	Entre dos, quitar 7 esferas de un disparo baja una fila el techo del rival. Además, ambos techos bajan cada diez disparos. Pierde quien primero vea caer su techo.
+Özel küreler	Esferas especiales
+Güçlendirmeler	Potenciadores
+{0}. kademenin yaratıkları	Criaturas del nivel {0}
+{0}, {1} puan: {2}	{0}, {1} puntos: {2}
+9 sütun	9 columnas
+11 sütun	11 columnas
+Atış süresi	Tiempo de disparo
+Iska sınırı	Límite de fallos
+Renk sayısı	Número de colores
+Küreler dizildi.	Las esferas están colocadas.
+Küreler havada	Esferas en el aire
+{0}, {1} atış, en uzun seri {2}	{0}, {1} disparos, racha más larga {2}
+{0} tek atışta {1} küre kopardı.	{0} quitó {1} esferas de un disparo.
+Bomba	Bomba
+Çarptığı yerin çevresindeki 7 yuvayı temizler	Despeja los 7 huecos alrededor del impacto
+Delici Işın	Rayo Perforante
+Yolundaki bütün küreleri deler, tavana kadar gider	Atraviesa todas las esferas de su camino hasta el techo
+Prizma	Prisma
+Her renkle eşleşir, komşularını kendi rengine boyar	Coincide con cualquier color y tiñe a sus vecinas
+Alev	Llama
+Çarptığı yaratığı ya da küreyi yakar, çevresindeki buzu çözer	Quema la criatura o esfera a la que da y derrite el hielo de alrededor
+Çift Sekme	Doble Rebote
+İki duvardan sekene dek her şeyin içinden geçer, sonra çarptığını kırar	Lo atraviesa todo hasta rebotar en dos paredes y luego rompe aquello a lo que da
+Zaman Dondurucu	Congelador de Tiempo
+Sıradaki atışta süre işlemez	En el próximo disparo no corre el tiempo
+Çift Puan	Puntos Dobles
+3 atış boyunca puanlar iki kat	Durante 3 disparos los puntos valen el doble
+Üçlü Seçim	Triple Elección
+3 atış boyunca üç küreden birini seçersin	Durante 3 disparos eliges una de tres esferas
+Tavan Kancası	Gancho de Techo
+Tavanın bir sonraki inişini engeller	Evita la próxima bajada del techo
+Yapışkan Salyangoz	Caracol Pegajoso
+Yanında patlama olunca düşer	Cae cuando algo explota a su lado
+Köpük Kozası	Capullo de Espuma
+İçindeki kürenin rengini gizler, vurulunca açılır	Oculta el color de la esfera que lleva dentro y se abre al recibir un golpe
+Tüy Yumağı	Bola de Plumas
+İlk vuruşta yan yuvaya kayar	Con el primer golpe se desliza al hueco de al lado
+Küçük Yengeç	Cangrejito
+Altındaki bir küreyi kilitler	Bloquea una esfera debajo
+Sığ Buz Kabuğu	Capa Fina de Hielo
+İki vuruşta ya da yanındaki patlamada kırılır	Se rompe con dos golpes o con una explosión a su lado
+Toprak Topağı	Terrón
+Yalnız kökü kesilince düşer	Solo cae si se corta su raíz
+Yosun Çemberi	Anillo de Musgo
+3 atışta bir yanındaki kürenin rengini değiştirir	Cada 3 disparos cambia el color de una esfera vecina
+Kuru Dal	Rama Seca
+Alttan düşmez, yanından ya da üstünden patlat	No cae desde abajo, explota a su lado o encima
+Minik Örümcek	Arañita
+Düşünce altındaki iki küreyi de düşürür	Al caer arrastra las dos esferas de debajo
+Cam Boncuk	Cuenta de Cristal
+Yanında eşleşme olunca kırılır	Se rompe con una coincidencia a su lado
+Sarı Toz Bulutu	Nube de Polvo Amarillo
+Patlayınca iki komşusunu sarıya boyar	Al explotar tiñe de amarillo a dos vecinas
+Mavi Su Damlası	Gota de Agua Azul
+Patlayınca iki komşusunu maviye boyar	Al explotar tiñe de azul a dos vecinas
+Kırmızı Kor Böceği	Escarabajo de Brasa Rojo
+Patlayınca iki komşusunu kırmızıya boyar	Al explotar tiñe de rojo a dos vecinas
+Yeşil Yaprak Böceği	Escarabajo de Hoja Verde
+Patlayınca iki komşusunu yeşile boyar	Al explotar tiñe de verde a dos vecinas
+Zıplayan Çekirge	Saltamontes Brincador
+İlk vuruşta başka bir yuvaya sıçrar	Con el primer golpe salta a otro hueco
+Kancalı Yengeç	Cangrejo Ganchudo
+Altındaki üç küreyi kilitler, yalnız kökünden kopar	Bloquea tres esferas debajo y solo cae de raíz
+Çift Katlı Taş	Piedra Doble
+Yanında iki patlama ister	Necesita dos explosiones a su lado
+Bukalemun	Camaleón
+Her atıştan sonra renk değiştirir	Cambia de color tras cada disparo
+Dikenli Kirpi	Erizo Espinoso
+Eşleşmeyen küreyi yutar	Se traga las esferas que no coinciden
+Sisli Midye	Almeja Brumosa
+İki atışta bir kapanır, yalnız açıkken vurulur	Se cierra un disparo sí y otro no; solo recibe golpes abierta
+Tuzakçı Akrep	Escorpión Trampero
+Kırılınca bir komşusunu taşa çevirir	Al romperse convierte a una vecina en piedra
+Yankı Yarasası	Murciélago del Eco
+Duvardan sekerek vurursan 120 puan daha verir, tavanı iter	Si le das de rebote suma 120 puntos más y empuja el techo
+Sarmaşık Düğümü	Nudo de Hiedra
+İki yanındaki küreleri kilitler, kökünden kopar ya da yanar	Bloquea las esferas de ambos lados; cae de raíz o se quema
+Kurşun Küre	Bola de Plomo
+Düşerken altındaki sırayı ezer	Al caer aplasta la fila de debajo
+Mıknatıslı Böcek	Escarabajo Imán
+Yakınından geçen atışı kendine çeker	Atrae los disparos que pasan cerca
+Buzul Yengeci	Cangrejo Glaciar
+Vurulunca bir komşusunu dondurur	Al recibir un golpe congela a una vecina
+Hırsız Saksağan	Urraca Ladrona
+Sıradaki kürenle aynı renkteyse görünmez olur	Se vuelve invisible si tiene el color de tu próxima esfera
+Kör Mürekkep Balığı	Calamar Ciego
+Kırılınca yakındaki üç kürenin rengi bir atış gizlenir	Al romperse oculta durante un disparo el color de tres esferas cercanas
+Hızlı Karınca	Hormiga Veloz
+4 atışta bir aşağı iner	Baja cada 4 disparos
+Sinyal Ateşböceği	Luciérnaga de Señales
+Vurulunca sırasındaki bir rengin puanı ikiye katlanır	Al recibir un golpe duplica los puntos de un color de su fila
+Zırhlı Kaplumbağa	Tortuga Acorazada
+Alttan gelen her şeyi sektirir	Rebota todo lo que llega desde abajo
+Zehirli Koza	Capullo Tóxico
+5 atışta kırılmazsa komşusunu zehirler	Si no se rompe en 5 disparos, envenena a una vecina
+Çift Çekirdekli İstiridye	Ostra de Doble Núcleo
+Yanında iki ayrı renk patlamalı	Necesita a su lado dos explosiones de colores distintos
+Girdap Ahtapotu	Pulpo Remolino
+Tuttuğu dört komşu gidince düşer	Cae cuando desaparecen las cuatro vecinas que sujeta
+Kıvılcım Çıyanı	Ciempiés de Chispas
+Yanınca sırasındaki hafif yaratıkları da yakar	Al arder quema también a las criaturas ligeras de su fila
+Demir Çene Timsah	Cocodrilo Mandíbula de Hierro
+Kendisine değen küreyi yutar	Se traga toda esfera que la toca
+Üreyen Küf	Moho Prolífico
+5 atışta bir yanında yeni küre çıkarır	Cada 5 disparos crea una esfera a su lado
+Kalkanlı Böcek	Escarabajo con Escudo
+Önce kalkanı düşer	Primero pierde el escudo
+Fırtına Martısı	Gaviota de Tormenta
+Kırılınca ıska sayını 2 azaltır	Al romperse te quita 2 fallos
+Kara Kömür Kayası	Roca de Carbón Negro
+Yalnız bomba, alev ya da kök koparma işler	Solo sirven la bomba, la llama o cortar la raíz
+Ayna Balığı	Pez Espejo
+İlk atışı karşı duvara yansıtır	Refleja el primer disparo a la pared contraria
+Zincir Halkası	Eslabón
+Altındaki küreleri kilitler	Bloquea las esferas de debajo
+Titreyen Köstebek	Topo Tembloroso
+Her patlamada yana kaçar, sıkışınca kırılır	Se aparta con cada explosión y se rompe si queda acorralado
+Asit Kurbağası	Rana Ácida
+Patlayınca altındaki iki küreyi eritir	Al explotar derrite las dos esferas de debajo
+Saatli Böcek	Escarabajo Reloj
+4 atış içinde vurursan çevresini temizler, yoksa taşlaşır	Si le das en 4 disparos despeja su entorno; si no, se vuelve piedra
+Kaya Golemi	Gólem de Roca
+Üç patlama ya da iki özel küre ister, düşünce altını da koparır	Pide tres explosiones o dos esferas especiales y al caer arranca lo de debajo
+Kızıl Ateş Kuşu	Ave de Fuego Carmesí
+Yenilince bütün sırasını yakar	Al ser vencida quema toda su fila
+Buzul Mamutu	Mamut Glaciar
+4 atışta bir tavanı indirir, alev iki kat işler	Baja el techo cada 4 disparos; la llama vale doble
+Çelik Kafes Örümceği	Araña Jaula de Acero
+Çevresindeki altı küreyi kilitler, kökünden kopar	Bloquea las seis esferas de alrededor y cae de raíz
+Çift Başlı Yılan	Serpiente Bicéfala
+Bir başı gidince renk değiştirir, ikisini de vur	Al perder una cabeza cambia de color; golpea las dos
+Mühürlü Sandık	Cofre Sellado
+Açılınca özel küre verir	Al abrirse da una esfera especial
+Derin Ahtapot	Pulpo Abisal
+3 atışta bir iki komşusunun yerini değiştirir	Cada 3 disparos intercambia a dos vecinas
+Altın Böcek Kralı	Rey Escarabajo Dorado
+5 atış kalır, yakalarsan tavan yukarı çıkar	Se queda 5 disparos; si lo atrapas, el techo sube
+Lav Yengeci	Cangrejo de Lava
+İkinci patlamada infilak eder	Estalla con la segunda explosión
+Fırtına Kartalı	Águila de Tormenta
+Yaşadıkça süren 2 saniye kısalır	Mientras viva tienes 2 segundos menos
+Mercan Duvarı	Muro de Coral
+Üç yuva genişliğinde, özel küre ya da kök koparma ister	Ocupa tres huecos; pide una esfera especial o cortar la raíz
+Zehirli Dev Akrep	Escorpión Tóxico Gigante
+4 atışta bir boş yuvayı kapatır	Cada 4 disparos cierra un hueco vacío
+Yalnız çift sekme, prizma ve bomba işler	Solo sirven doble rebote, prisma y bomba
+Büyük Kök Ağacı	Gran Árbol de Raíces
+Kesilince çevresindeki her şeyi düşürür	Al talarlo cae todo lo que lo rodea
+Takımada Ejderi	Dragón del Archipiélago
+Üç patlama ya da iki özel küre ister, yenilince ekranı temizler	Pide tres explosiones o dos esferas especiales; vencido, despeja la pantalla
+Zehir	Veneno

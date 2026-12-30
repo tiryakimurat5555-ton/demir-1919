@@ -17,6 +17,7 @@ import { okuyucuAcik, olaySoyle, soyle } from '../ses/anlatici';
 import Canli from './Canli';
 import Arena from './Arena';
 import Operasyon from './Operasyon';
+import Kure from './Kure';
 import { adimlar, operasyonAl, raporKutusu, RAPORLU } from '../ses/rapor';
 import { ayarMetni, Kurallar, Secenekler } from './OyunSayfasi';
 import { MenuDugmesi, UygulamaMenusu } from './Menu';
@@ -80,7 +81,7 @@ function useOlaylar(masa, dur, atla) {
     const basladi = !ilk && masa.durum === 'oynaniyor' && durumSon.current !== 'oynaniyor';
     siraSon.current = benim;
     durumSon.current = masa.durum;
-    if (bitti && masa.sonuc) { const s = masa.sonuc.siralama.find((x) => x.k === masa.ben); sesler.push({ ad: masa.sonuc.berabere || !s ? 'bitis' : s.yer === 1 ? 'kazandin' : 'kaybettin' }); }
+    if (bitti && masa.sonuc) { const s = masa.sonuc.siralama.find((x) => x.k === masa.ben); sesler.push({ ad: masa.sonuc.berabere || !s || masa.koltuklar.length < 2 ? 'bitis' : s.yer === 1 ? 'kazandin' : 'kaybettin' }); }
     const aralik = masa.oyun === 'duduk' ? 650 : ['kaos', 'sonviraj', 'demirtaht', 'bogaz', 'sizma', 'kiyi'].includes(masa.oyun) ? 420 : 230; // kartın kendi sesi vuruştan önce duyulsun
     sesler.forEach((a, i) => setTimeout(() => cal(a.ad, 1, anahtar, a.m), i * aralik));
     if (siraGeldi && masa.koltuklar.length > 1) { setTimeout(() => cal('sira', 1, sesAnahtari(masa.oyun, masa.ayar, masa.g)), sesler.length * aralik); { const k = yeni.length && masa.g.kisa !== undefined ? masa.g.kisa : masa.g.durum; if (!okunan) parca.push(k ? `Sıra sende. ${k}.` : 'Sıra sende.'); } } else if (ilk && masa.g) parca.push(`${masa.g.durum}.`);
@@ -99,7 +100,7 @@ export default function Masa({ masa, istek, git, geri, ana, say, hataSoyle, bild
   if (!masa) return <Sayfa ad="Masa" geri={ana}><Yazi>Şu anda bir masada değilsin.</Yazi><Tas tur="ana" stil={{ marginTop: ARA.l }} e="Oyunlara dön" bas={ana} /></Sayfa>;
   const p = { masa, istek, git, geri, ana, say, hataSoyle, bildir };
   if (masa.izleyici) return <Izleme {...p} />;
-  if (surus) { const Ekran = masa.g.surus === 'arena' ? Arena : Canli; return <Ekran {...p} Dugmeler={Dugmeler} MasaSecenekleri={MasaSecenekleri} />; }
+  if (surus) { const Ekran = masa.g.surus === 'arena' ? Arena : masa.g.surus === 'kure' ? Kure : Canli; return <Ekran {...p} Dugmeler={Dugmeler} MasaSecenekleri={MasaSecenekleri} />; }
   if (rapor) return <Operasyon key={rapor.adimlar[0].no} {...p} rapor={rapor} bitir={bitir} Dugmeler={Dugmeler} MasaSecenekleri={MasaSecenekleri} />;
   return masa.durum === 'bekliyor' ? <Bekleme {...p} /> : <Oynanis {...p} />;
 }
@@ -366,7 +367,7 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
   const altBoy = useRef(0), tutulan = !yerli && !benim && !bitti ? altBoy.current : 0;
   if (benim && !eylemler.length && !g.kutular) altBoy.current = 0;
   // Hamlenin sonucu ayrı duyuru olursa taşınan odağın okunuşu onu yutuyor (18.3 kaydı): sonuç, odağın gideceği durum satırının başına yazılır, kesin okunur
-  const [olan, setOlan] = useState(''), gorulen = useRef(masa.no);
+  const [olan, setOlan] = useState(''), gorulen = useRef(bitti && o.canli && masa.olaylar.length > 1 ? masa.olaylar[masa.olaylar.length - 2].no - 1 : masa.no); // canlı oyunun ekranı ayrıdır: bu ekran sonuçla açılır, son söz burada okunur
   const olanAl = () => { const l = masa.olaylar.filter((q) => q.no > gorulen.current && !q.sus).map((q) => q.m); return { l, m: l.filter((q) => !/^Oyun bitti/.test(q)).join(' ') }; };
   const satirda = olan && !bitti ? `${olan} ${benim ? durumMetni : siraMetni}` : durumMetni;
   const araNo = !ara ? 0 : ara.hazir ? 2 : 1, onceAra = useRef(araNo);

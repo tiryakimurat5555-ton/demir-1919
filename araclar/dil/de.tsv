@@ -10545,3 +10545,244 @@ Takımın tükendi, isabetin çok düştü	Dein Team ist erschöpft, deine Genau
 gol	Tore
 dengede	ausgeglichen
 stoperde	beim Innenverteidiger
+Sol {0}	Links {0}
+Sağ {0}	Rechts {0}
+Tam orta	Geradeaus
+Tavana yapışır	Bleibt an der Decke
+{0}. sıra	Reihe {0}
+{0}, görünmeyen bir şey	{0}, etwas Unsichtbares
+{0}, {1}, kapalı	{0}, {1}, geschlossen
+{0}, rengi gizli, buzlu	{0}, Farbe verborgen, vereist
+{0}, rengi gizli	{0}, Farbe verborgen
+{0}, {1}, buzlu	{0}, {1}, vereist
+Yutulur	Wird verschluckt
+Sınırı geçer, oyun biter	Über der Grenze, Spiel endet
+{0} patlar, {1} düşer	Lässt {0} platzen, {1} fallen
+{0} patlar	Lässt {0} platzen
+Boşa gider	Verpufft
+{0} kilitliyor	{0} blockiert
+İkili olur	Wird ein Paar
+Eşleşmez	Kein Treffer
+İki duvardan	Über zwei Wände
+Sağ duvardan	Über die rechte Wand
+Sol duvardan	Über die linke Wand
+Yosun Çemberi bir küreyi boyadı	Moosring hat eine Kugel umgefärbt
+Hızlı Karınca bir sıra indi	Flinke Ameise ist eine Reihe tiefer
+Zehirli Koza komşusunu zehirledi	Giftkokon hat seinen Nachbarn vergiftet
+Üreyen Küf yeni küre çıkardı	Wuchernder Schimmel hat eine neue Kugel gebildet
+Saatli Böcek taşlaştı	Uhrenkäfer ist versteinert
+Buzul Mamutu tavanı itti	Gletschermammut hat die Decke gedrückt
+Derin Ahtapot küreleri karıştırdı	Tiefseekrake hat Kugeln vertauscht
+Altın Böcek Kralı kaçtı	Goldener Käferkönig ist entkommen
+Zehirli Dev Akrep bir yuvayı kapattı	Riesiger Giftskorpion hat ein Feld versperrt
+Süre doldu	Zeit abgelaufen
+{0} patladı	{0} geplatzt
+{0} yuva temizlendi	{0} abgeräumt
+Boşa gitti	Verpufft
+{0} küre düştü	{0} gefallen
+{0} yaratık düştü	{0} Kreaturen gefallen
+{0} düştü	{0} gefallen
+{0} {1} canla kaldı	{0}, Leben übrig: {1}
+{0} etkilenmedi	{0} bleibt unberührt
+{0} küreyi yuttu	{0} hat die Kugel verschluckt
+{0} yer değiştirdi	{0} hat den Platz gewechselt
+Köpük Kozası açıldı, {0}	Schaumkokon geöffnet, {0}
+Ayna Balığı atışı yansıttı	Spiegelfisch hat den Schuss zurückgeworfen
+Ejder yenildi, ekran temizlendi	Drache besiegt, Feld geräumt
+{0}. isabet üst üste	Trefferserie {0}
+Iska {0}, sınır {1}	Fehlschuss {0}, Grenze {1}
+Özel küre: {0}	Spezialkugel: {0}
+Güçlendirme: {0}	Verstärkung: {0}
+Tavan bir sıra yukarı çıktı	Die Decke ist eine Reihe höher
+Tavan Kancası inişi engelledi	Deckenhaken hat das Absinken verhindert
+Tavan bir sıra indi	Die Decke ist eine Reihe tiefer
+{0}. kademe açıldı	Stufe {0} erreicht
+Tahta boşaldı, 500 puan	Feld leer, 500 Punkte
+Tavan sınıra çok yakın	Die Decke ist sehr nah an der Grenze
+Rakibin sıra yolladı, Tavan Kancası engelledi	Dein Gegner hat eine Reihe geschickt, dein Deckenhaken hat sie verhindert
+Rakibin sana bir sıra yolladı. Tavan sınıra çok yakın	Dein Gegner hat dir eine Reihe geschickt. Die Decke ist sehr nah an der Grenze
+Rakibin sana bir sıra yolladı	Dein Gegner hat dir eine Reihe geschickt
+Tavan {0}. sıraya indi, sınır {1}	Decke reicht bis Reihe {0}, Grenze {1}
+{0} puan, {1}. kademe, seri {2}	{0} Punkte, Stufe {1}, Serie {2}
+{0} puan, {1}. kademe	{0} Punkte, Stufe {1}
+{0}. Iska {1}, sınır {2}	{0}. Fehlschüsse {1}, Grenze {2}
+Küren {0}. Elindekiler: {1}	Deine Kugel {0}. Auf der Hand: {1}
+Rakip {0} puan, tavanı {1}. sırada	Gegner {0} Punkte, Decke bei Reihe {1}
+Çift puan {0} atış	Doppelte Punkte, {0} Schüsse
+Üçlü seçim {0} atış	Dreifachwahl, {0} Schüsse
+Tavan kancası hazır	Deckenhaken bereit
+{0}. sıra: {1}	Reihe {0}: {1}
+Başla. Küren {0}, sıradaki {1}	Los. Deine Kugel {0}, danach {1}
+Küren {0}	Deine Kugel {0}
+Rakibine bir sıra yolladın	Du hast deinem Gegner eine Reihe geschickt
+Skor ve tavan	Punkte und Decke
+Kürelerin	Deine Kugeln
+Tahtayı oku	Feld vorlesen
+Küre Avcısı	Kugeljäger
+Nişan alanı	Zielfläche
+Küre değiştir	Kugel wechseln
+Ateş	Schießen
+Tavan sınıra indi. {0}, {1} atış.	Die Decke hat die Grenze erreicht. {0}, {1} Schüsse.
+{0} oyuncusunun tavanı çöktü. {1}.	Die Decke von {0} ist eingestürzt. {1}.
+Rakibinin tavanı çöktü. {0}.	Die Decke deines Gegners ist eingestürzt. {0}.
+Tavanın çöktü. {0}.	Deine Decke ist eingestürzt. {0}.
+Sesle nişan alıp aynı renk küreleri patlat. Tek başına puan için, iki kişi birbirinin tavanını indirmek için oynar.	Ziele nach Gehör und lass gleichfarbige Kugeln platzen. Allein geht es um Punkte, zu zweit darum, die Decke des anderen zu senken.
+Tavandan küreler sarkar, sen altta ortadan küre atarsın. Üç ya da daha çok aynı renk yan yana gelince patlar. Tavanla bağı kopan her şey düşer.	Kugeln hängen von der Decke, du schießt unten aus der Mitte. Berühren sich drei oder mehr gleicher Farbe, platzen sie. Alles, was keine Verbindung zur Decke mehr hat, fällt.
+On üç açı vardır, 60 derece soldan 60 derece sağa. Açıyı değiştirdikçe nereye çarpacağın okunur ve ses o yandan gelir. Küre yan duvardan sekebilir, böylece üst sıralara ulaşırsın.	Es gibt dreizehn Winkel, von 60 Grad links bis 60 Grad rechts. Beim Drehen hörst du, was du triffst, und der Ton kommt von dieser Seite. Kugeln prallen von den Seitenwänden ab, so erreichst du die oberen Reihen.
+Patlayan küre 10, düşen küre 25 puan verir. Düşen yaratık kendi puanının iki katını verir. Arka arkaya ikinci isabette puan 1,5 kat, üçüncüden sonra 2 kat olur.	Eine geplatzte Kugel bringt 10 Punkte, eine fallende 25. Eine fallende Kreatur bringt das Doppelte ihrer Punkte. Der zweite Treffer in Folge zählt 1,5-fach, ab dem dritten doppelt.
+Eşleşmeyen her atış ıskadır. Iska sınırı dolunca tavan bir sıra iner. Bir atışta 6 küre koparırsan ıska sayın sıfırlanır, 10 küre koparırsan tavan bir sıra yukarı çıkar.	Jeder Schuss ohne Treffer ist ein Fehlschuss. Ist die Grenze erreicht, sinkt die Decke um eine Reihe. Räumst du mit einem Schuss 6 Kugeln ab, beginnt die Zählung neu, bei 10 steigt die Decke um eine Reihe.
+Her atışın süresi vardır. Süre dolarsa küre durduğun açıyla atılır. Küreler alttaki sınırı geçerse oyun biter.	Jeder Schuss hat ein Zeitlimit. Läuft es ab, wird die Kugel im aktuellen Winkel abgeschossen. Überschreiten Kugeln die untere Grenze, endet das Spiel.
+Dört kademe vardır: 2000, 5000 ve 9000 puanda daha güçlü yaratıklar gelir. Son kademede on atışta bir tavan kendiliğinden iner.	Es gibt vier Stufen: Bei 2000, 5000 und 9000 Punkten kommen stärkere Kreaturen. In der letzten Stufe sinkt die Decke alle zehn Schüsse von selbst.
+Üst üste üç isabette ve yeni kademede özel küre kazanırsın. En çok iki tanesi elinde durur. Küre değiştir düğmesi elindeki kürelerin hepsini dolaşır.	Für drei Treffer in Folge und bei jeder neuen Stufe bekommst du eine Spezialkugel. Du kannst höchstens zwei halten. Der Knopf Kugel wechseln geht alle deine Kugeln durch.
+İki kişi oynarken bir atışta 7 küre koparan, rakibinin tavanını bir sıra indirir. On atışta bir ikinizin de tavanı iner. Tavanı önce çöken kaybeder.	Zu zweit senkt, wer mit einem Schuss 7 Kugeln abräumt, die Decke des Gegners um eine Reihe. Alle zehn Schüsse sinken außerdem beide Decken. Wessen Decke zuerst einstürzt, verliert.
+Özel küreler	Spezialkugeln
+Güçlendirmeler	Verstärkungen
+{0}. kademenin yaratıkları	Kreaturen der Stufe {0}
+{0}, {1} puan: {2}	{0}, {1} Punkte: {2}
+9 sütun	9 Spalten
+11 sütun	11 Spalten
+Atış süresi	Schusszeit
+Iska sınırı	Fehlschussgrenze
+Renk sayısı	Anzahl der Farben
+Küreler dizildi.	Die Kugeln hängen bereit.
+Küreler havada	Kugeln in der Luft
+{0}, {1} atış, en uzun seri {2}	{0}, {1} Schüsse, längste Serie {2}
+{0} tek atışta {1} küre kopardı.	{0} hat mit einem Schuss {1} Kugeln abgeräumt.
+Bomba	Bombe
+Çarptığı yerin çevresindeki 7 yuvayı temizler	Räumt die 7 Felder um den Einschlag ab
+Delici Işın	Durchbohrender Strahl
+Yolundaki bütün küreleri deler, tavana kadar gider	Durchbohrt alle Kugeln auf dem Weg bis zur Decke
+Prizma	Prisma
+Her renkle eşleşir, komşularını kendi rengine boyar	Passt zu jeder Farbe und färbt ihre Nachbarn damit
+Alev	Flamme
+Çarptığı yaratığı ya da küreyi yakar, çevresindeki buzu çözer	Verbrennt die getroffene Kreatur oder Kugel und taut das Eis ringsum
+Çift Sekme	Doppelabpraller
+İki duvardan sekene dek her şeyin içinden geçer, sonra çarptığını kırar	Fliegt durch alles, bis sie von zwei Wänden abgeprallt ist, und zerbricht dann, was sie trifft
+Zaman Dondurucu	Zeitstopp
+Sıradaki atışta süre işlemez	Beim nächsten Schuss läuft keine Zeit
+Çift Puan	Doppelte Punkte
+3 atış boyunca puanlar iki kat	3 Schüsse lang doppelte Punkte
+Üçlü Seçim	Dreifachwahl
+3 atış boyunca üç küreden birini seçersin	3 Schüsse lang wählst du eine von drei Kugeln
+Tavan Kancası	Deckenhaken
+Tavanın bir sonraki inişini engeller	Verhindert das nächste Absinken der Decke
+Yapışkan Salyangoz	Klebrige Schnecke
+Yanında patlama olunca düşer	Fällt, wenn daneben etwas platzt
+Köpük Kozası	Schaumkokon
+İçindeki kürenin rengini gizler, vurulunca açılır	Verbirgt die Farbe der Kugel darin, öffnet sich bei einem Treffer
+Tüy Yumağı	Federknäuel
+İlk vuruşta yan yuvaya kayar	Rutscht beim ersten Treffer ein Feld weiter
+Küçük Yengeç	Kleine Krabbe
+Altındaki bir küreyi kilitler	Blockiert eine Kugel unter sich
+Sığ Buz Kabuğu	Dünne Eisschale
+İki vuruşta ya da yanındaki patlamada kırılır	Bricht nach zwei Treffern oder wenn daneben etwas platzt
+Toprak Topağı	Erdklumpen
+Yalnız kökü kesilince düşer	Fällt nur, wenn die Wurzel gekappt wird
+Yosun Çemberi	Moosring
+3 atışta bir yanındaki kürenin rengini değiştirir	Färbt alle 3 Schüsse eine Kugel daneben um
+Kuru Dal	Trockener Ast
+Alttan düşmez, yanından ya da üstünden patlat	Fällt nicht von unten, triff daneben oder darüber
+Minik Örümcek	Winzige Spinne
+Düşünce altındaki iki küreyi de düşürür	Reißt die zwei Kugeln darunter mit
+Cam Boncuk	Glasperle
+Yanında eşleşme olunca kırılır	Zerbricht bei einem Treffer daneben
+Sarı Toz Bulutu	Gelbe Staubwolke
+Patlayınca iki komşusunu sarıya boyar	Färbt beim Platzen zwei Nachbarn gelb
+Mavi Su Damlası	Blauer Wassertropfen
+Patlayınca iki komşusunu maviye boyar	Färbt beim Platzen zwei Nachbarn blau
+Kırmızı Kor Böceği	Roter Glutkäfer
+Patlayınca iki komşusunu kırmızıya boyar	Färbt beim Platzen zwei Nachbarn rot
+Yeşil Yaprak Böceği	Grüner Blattkäfer
+Patlayınca iki komşusunu yeşile boyar	Färbt beim Platzen zwei Nachbarn grün
+Zıplayan Çekirge	Springende Heuschrecke
+İlk vuruşta başka bir yuvaya sıçrar	Springt beim ersten Treffer auf ein anderes Feld
+Kancalı Yengeç	Hakenkrabbe
+Altındaki üç küreyi kilitler, yalnız kökünden kopar	Blockiert drei Kugeln darunter, fällt nur von der Wurzel
+Çift Katlı Taş	Doppelstein
+Yanında iki patlama ister	Braucht zwei Platzer daneben
+Bukalemun	Chamäleon
+Her atıştan sonra renk değiştirir	Wechselt nach jedem Schuss die Farbe
+Dikenli Kirpi	Stacheliger Igel
+Eşleşmeyen küreyi yutar	Verschluckt Kugeln ohne Treffer
+Sisli Midye	Nebelmuschel
+İki atışta bir kapanır, yalnız açıkken vurulur	Schließt sich jeden zweiten Schuss, nur offen zu treffen
+Tuzakçı Akrep	Fallensteller-Skorpion
+Kırılınca bir komşusunu taşa çevirir	Verwandelt beim Zerbrechen einen Nachbarn in Stein
+Yankı Yarasası	Echofledermaus
+Duvardan sekerek vurursan 120 puan daha verir, tavanı iter	Über die Wand getroffen gibt sie 120 Punkte mehr und schiebt die Decke hoch
+Sarmaşık Düğümü	Efeuknoten
+İki yanındaki küreleri kilitler, kökünden kopar ya da yanar	Blockiert die Kugeln auf beiden Seiten, fällt von der Wurzel oder verbrennt
+Kurşun Küre	Bleikugel
+Düşerken altındaki sırayı ezer	Zerquetscht im Fallen die Reihe darunter
+Mıknatıslı Böcek	Magnetkäfer
+Yakınından geçen atışı kendine çeker	Zieht nahe Schüsse an
+Buzul Yengeci	Gletscherkrabbe
+Vurulunca bir komşusunu dondurur	Friert bei einem Treffer einen Nachbarn ein
+Hırsız Saksağan	Diebische Elster
+Sıradaki kürenle aynı renkteyse görünmez olur	Wird unsichtbar, solange sie die Farbe deiner nächsten Kugel hat
+Kör Mürekkep Balığı	Blinder Tintenfisch
+Kırılınca yakındaki üç kürenin rengi bir atış gizlenir	Verbirgt beim Zerbrechen einen Schuss lang die Farbe von drei Kugeln in der Nähe
+Hızlı Karınca	Flinke Ameise
+4 atışta bir aşağı iner	Rückt alle 4 Schüsse nach unten
+Sinyal Ateşböceği	Signalglühwürmchen
+Vurulunca sırasındaki bir rengin puanı ikiye katlanır	Verdoppelt bei einem Treffer die Punkte einer Farbe in seiner Reihe
+Zırhlı Kaplumbağa	Gepanzerte Schildkröte
+Alttan gelen her şeyi sektirir	Lässt alles von unten abprallen
+Zehirli Koza	Giftkokon
+5 atışta kırılmazsa komşusunu zehirler	Vergiftet einen Nachbarn, wenn er nicht in 5 Schüssen zerbricht
+Çift Çekirdekli İstiridye	Doppelkern-Auster
+Yanında iki ayrı renk patlamalı	Braucht daneben zwei Platzer in verschiedenen Farben
+Girdap Ahtapotu	Strudelkrake
+Tuttuğu dört komşu gidince düşer	Fällt, wenn ihre vier gehaltenen Nachbarn weg sind
+Kıvılcım Çıyanı	Funkentausendfüßler
+Yanınca sırasındaki hafif yaratıkları da yakar	Verbrennt er, verbrennen auch leichte Kreaturen seiner Reihe
+Demir Çene Timsah	Eisenkiefer-Krokodil
+Kendisine değen küreyi yutar	Verschluckt jede Kugel, die es berührt
+Üreyen Küf	Wuchernder Schimmel
+5 atışta bir yanında yeni küre çıkarır	Bildet alle 5 Schüsse daneben eine neue Kugel
+Kalkanlı Böcek	Schildkäfer
+Önce kalkanı düşer	Verliert zuerst seinen Schild
+Fırtına Martısı	Sturmmöwe
+Kırılınca ıska sayını 2 azaltır	Zieht beim Zerbrechen 2 Fehlschüsse ab
+Kara Kömür Kayası	Schwarzer Kohlefels
+Yalnız bomba, alev ya da kök koparma işler	Nur Bombe, Flamme oder Kappen der Wurzel wirkt
+Ayna Balığı	Spiegelfisch
+İlk atışı karşı duvara yansıtır	Wirft den ersten Schuss an die Gegenwand zurück
+Zincir Halkası	Kettenglied
+Altındaki küreleri kilitler	Blockiert die Kugeln unter sich
+Titreyen Köstebek	Zitternder Maulwurf
+Her patlamada yana kaçar, sıkışınca kırılır	Weicht bei jedem Platzer zur Seite aus, zerbricht, wenn kein Platz bleibt
+Asit Kurbağası	Säurefrosch
+Patlayınca altındaki iki küreyi eritir	Zersetzt beim Platzen die zwei Kugeln darunter
+Saatli Böcek	Uhrenkäfer
+4 atış içinde vurursan çevresini temizler, yoksa taşlaşır	Triffst du ihn in 4 Schüssen, räumt er die Umgebung ab, sonst versteinert er
+Kaya Golemi	Felsgolem
+Üç patlama ya da iki özel küre ister, düşünce altını da koparır	Braucht drei Platzer oder zwei Spezialkugeln und reißt mit, was darunter ist
+Kızıl Ateş Kuşu	Roter Feuervogel
+Yenilince bütün sırasını yakar	Verbrennt bei der Niederlage seine ganze Reihe
+Buzul Mamutu	Gletschermammut
+4 atışta bir tavanı indirir, alev iki kat işler	Senkt alle 4 Schüsse die Decke, Flamme wirkt doppelt
+Çelik Kafes Örümceği	Stahlkäfigspinne
+Çevresindeki altı küreyi kilitler, kökünden kopar	Blockiert die sechs Kugeln ringsum, fällt von der Wurzel
+Çift Başlı Yılan	Zweiköpfige Schlange
+Bir başı gidince renk değiştirir, ikisini de vur	Wechselt nach dem ersten Kopf die Farbe, triff beide
+Mühürlü Sandık	Versiegelte Truhe
+Açılınca özel küre verir	Gibt geöffnet eine Spezialkugel
+Derin Ahtapot	Tiefseekrake
+3 atışta bir iki komşusunun yerini değiştirir	Vertauscht alle 3 Schüsse zwei Nachbarn
+Altın Böcek Kralı	Goldener Käferkönig
+5 atış kalır, yakalarsan tavan yukarı çıkar	Bleibt 5 Schüsse, fängst du ihn, steigt die Decke
+Lav Yengeci	Lavakrabbe
+İkinci patlamada infilak eder	Explodiert beim zweiten Platzer
+Fırtına Kartalı	Sturmadler
+Yaşadıkça süren 2 saniye kısalır	Solange er lebt, hast du 2 Sekunden weniger
+Mercan Duvarı	Korallenwand
+Üç yuva genişliğinde, özel küre ya da kök koparma ister	Drei Felder breit, braucht eine Spezialkugel oder gekappte Wurzel
+Zehirli Dev Akrep	Riesiger Giftskorpion
+4 atışta bir boş yuvayı kapatır	Versperrt alle 4 Schüsse ein leeres Feld
+Yalnız çift sekme, prizma ve bomba işler	Nur Doppelabpraller, Prisma und Bombe wirken
+Büyük Kök Ağacı	Großer Wurzelbaum
+Kesilince çevresindeki her şeyi düşürür	Reißt gefällt alles ringsum mit
+Takımada Ejderi	Archipeldrache
+Üç patlama ya da iki özel küre ister, yenilince ekranı temizler	Braucht drei Platzer oder zwei Spezialkugeln, räumt besiegt das ganze Feld
+Zehir	Gift

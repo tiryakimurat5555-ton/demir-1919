@@ -10547,3 +10547,244 @@ Takımın tükendi, isabetin çok düştü	Your team is exhausted, your accuracy
 gol	goals
 dengede	balanced
 stoperde	at centre back
+Sol {0}	Left {0}
+Sağ {0}	Right {0}
+Tam orta	Straight up
+Tavana yapışır	Sticks to the ceiling
+{0}. sıra	Row {0}
+{0}, görünmeyen bir şey	{0}, something unseen
+{0}, {1}, kapalı	{0}, {1}, closed
+{0}, rengi gizli, buzlu	{0}, hidden color, frozen
+{0}, rengi gizli	{0}, hidden color
+{0}, {1}, buzlu	{0}, {1}, frozen
+Yutulur	Gets swallowed
+Sınırı geçer, oyun biter	Crosses the line, game ends
+{0} patlar, {1} düşer	Pops {0}, drops {1}
+{0} patlar	Pops {0}
+Boşa gider	Goes to waste
+{0} kilitliyor	{0} is locking it
+İkili olur	Makes a pair
+Eşleşmez	No match
+İki duvardan	Off two walls
+Sağ duvardan	Off the right wall
+Sol duvardan	Off the left wall
+Yosun Çemberi bir küreyi boyadı	Moss Ring recolored an orb
+Hızlı Karınca bir sıra indi	Swift Ant moved down a row
+Zehirli Koza komşusunu zehirledi	Toxic Cocoon poisoned its neighbor
+Üreyen Küf yeni küre çıkardı	Breeding Mold grew a new orb
+Saatli Böcek taşlaştı	Clock Beetle turned to stone
+Buzul Mamutu tavanı itti	Glacier Mammoth pushed the ceiling
+Derin Ahtapot küreleri karıştırdı	Deep Octopus shuffled orbs
+Altın Böcek Kralı kaçtı	Golden Beetle King escaped
+Zehirli Dev Akrep bir yuvayı kapattı	Giant Toxic Scorpion sealed a cell
+Süre doldu	Time is up
+{0} patladı	{0} popped
+{0} yuva temizlendi	{0} cleared
+Boşa gitti	Wasted
+{0} küre düştü	{0} dropped
+{0} yaratık düştü	{0} creatures dropped
+{0} düştü	{0} dropped
+{0} {1} canla kaldı	{0}, lives left: {1}
+{0} etkilenmedi	{0} is unaffected
+{0} küreyi yuttu	{0} swallowed the orb
+{0} yer değiştirdi	{0} moved
+Köpük Kozası açıldı, {0}	Foam Cocoon opened, {0}
+Ayna Balığı atışı yansıttı	Mirror Fish reflected the shot
+Ejder yenildi, ekran temizlendi	Dragon defeated, screen cleared
+{0}. isabet üst üste	Hit streak {0}
+Iska {0}, sınır {1}	Miss {0}, limit {1}
+Özel küre: {0}	Special orb: {0}
+Güçlendirme: {0}	Power-up: {0}
+Tavan bir sıra yukarı çıktı	The ceiling rose one row
+Tavan Kancası inişi engelledi	Ceiling Hook stopped the drop
+Tavan bir sıra indi	The ceiling dropped one row
+{0}. kademe açıldı	Tier {0} unlocked
+Tahta boşaldı, 500 puan	Board cleared, 500 points
+Tavan sınıra çok yakın	The ceiling is very close to the line
+Rakibin sıra yolladı, Tavan Kancası engelledi	Your opponent sent a row, your Ceiling Hook stopped it
+Rakibin sana bir sıra yolladı. Tavan sınıra çok yakın	Your opponent sent you a row. The ceiling is very close to the line
+Rakibin sana bir sıra yolladı	Your opponent sent you a row
+Tavan {0}. sıraya indi, sınır {1}	Ceiling reaches row {0}, limit {1}
+{0} puan, {1}. kademe, seri {2}	{0} points, tier {1}, streak {2}
+{0} puan, {1}. kademe	{0} points, tier {1}
+{0}. Iska {1}, sınır {2}	{0}. Misses {1}, limit {2}
+Küren {0}. Elindekiler: {1}	Your orb {0}. In hand: {1}
+Rakip {0} puan, tavanı {1}. sırada	Opponent {0} points, ceiling at row {1}
+Çift puan {0} atış	Double score, {0} shots
+Üçlü seçim {0} atış	Triple choice, {0} shots
+Tavan kancası hazır	Ceiling hook ready
+{0}. sıra: {1}	Row {0}: {1}
+Başla. Küren {0}, sıradaki {1}	Go. Your orb {0}, next {1}
+Küren {0}	Your orb {0}
+Rakibine bir sıra yolladın	You sent your opponent a row
+Skor ve tavan	Score and ceiling
+Kürelerin	Your orbs
+Tahtayı oku	Read the board
+Küre Avcısı	Orb Hunter
+Nişan alanı	Aiming area
+Küre değiştir	Swap orb
+Ateş	Fire
+Tavan sınıra indi. {0}, {1} atış.	The ceiling reached the line. {0}, {1} shots.
+{0} oyuncusunun tavanı çöktü. {1}.	{0}’s ceiling collapsed. {1}.
+Rakibinin tavanı çöktü. {0}.	Your opponent’s ceiling collapsed. {0}.
+Tavanın çöktü. {0}.	Your ceiling collapsed. {0}.
+Sesle nişan alıp aynı renk küreleri patlat. Tek başına puan için, iki kişi birbirinin tavanını indirmek için oynar.	Aim by sound and pop orbs of the same color. Play alone for points, or two players try to bring down each other’s ceiling.
+Tavandan küreler sarkar, sen altta ortadan küre atarsın. Üç ya da daha çok aynı renk yan yana gelince patlar. Tavanla bağı kopan her şey düşer.	Orbs hang from the ceiling and you fire from the middle at the bottom. When three or more of the same color touch, they pop. Anything cut off from the ceiling falls.
+On üç açı vardır, 60 derece soldan 60 derece sağa. Açıyı değiştirdikçe nereye çarpacağın okunur ve ses o yandan gelir. Küre yan duvardan sekebilir, böylece üst sıralara ulaşırsın.	There are thirteen angles, from 60 degrees left to 60 degrees right. As you change the angle you hear what you will hit, and the sound comes from that side. Orbs can bounce off the side walls, which lets you reach the upper rows.
+Patlayan küre 10, düşen küre 25 puan verir. Düşen yaratık kendi puanının iki katını verir. Arka arkaya ikinci isabette puan 1,5 kat, üçüncüden sonra 2 kat olur.	A popped orb gives 10 points, a falling orb 25. A falling creature gives twice its own points. The second hit in a row scores 1.5 times, from the third on it scores double.
+Eşleşmeyen her atış ıskadır. Iska sınırı dolunca tavan bir sıra iner. Bir atışta 6 küre koparırsan ıska sayın sıfırlanır, 10 küre koparırsan tavan bir sıra yukarı çıkar.	Every shot without a match is a miss. When you reach the miss limit, the ceiling drops one row. Clearing 6 orbs in one shot resets your misses, clearing 10 raises the ceiling one row.
+Her atışın süresi vardır. Süre dolarsa küre durduğun açıyla atılır. Küreler alttaki sınırı geçerse oyun biter.	Every shot has a time limit. When it runs out, the orb is fired at your current angle. The game ends when orbs cross the line at the bottom.
+Dört kademe vardır: 2000, 5000 ve 9000 puanda daha güçlü yaratıklar gelir. Son kademede on atışta bir tavan kendiliğinden iner.	There are four tiers: stronger creatures arrive at 2000, 5000 and 9000 points. In the last tier the ceiling drops by itself every ten shots.
+Üst üste üç isabette ve yeni kademede özel küre kazanırsın. En çok iki tanesi elinde durur. Küre değiştir düğmesi elindeki kürelerin hepsini dolaşır.	You earn a special orb for three hits in a row and at each new tier. You can hold two at most. The Swap orb button cycles through all the orbs in your hand.
+İki kişi oynarken bir atışta 7 küre koparan, rakibinin tavanını bir sıra indirir. On atışta bir ikinizin de tavanı iner. Tavanı önce çöken kaybeder.	With two players, clearing 7 orbs in one shot drops your opponent’s ceiling by one row. Both ceilings also drop every ten shots. The player whose ceiling collapses first loses.
+Özel küreler	Special orbs
+Güçlendirmeler	Power-ups
+{0}. kademenin yaratıkları	Tier {0} creatures
+{0}, {1} puan: {2}	{0}, {1} points: {2}
+9 sütun	9 columns
+11 sütun	11 columns
+Atış süresi	Shot time
+Iska sınırı	Miss limit
+Renk sayısı	Number of colors
+Küreler dizildi.	The orbs are in place.
+Küreler havada	Orbs in the air
+{0}, {1} atış, en uzun seri {2}	{0}, {1} shots, longest streak {2}
+{0} tek atışta {1} küre kopardı.	{0} cleared {1} orbs in one shot.
+Bomba	Bomb
+Çarptığı yerin çevresindeki 7 yuvayı temizler	Clears the 7 cells around where it hits
+Delici Işın	Piercing Beam
+Yolundaki bütün küreleri deler, tavana kadar gider	Pierces every orb in its path, up to the ceiling
+Prizma	Prism
+Her renkle eşleşir, komşularını kendi rengine boyar	Matches any color and paints its neighbors in it
+Alev	Flame
+Çarptığı yaratığı ya da küreyi yakar, çevresindeki buzu çözer	Burns the creature or orb it hits and melts the ice around it
+Çift Sekme	Double Bounce
+İki duvardan sekene dek her şeyin içinden geçer, sonra çarptığını kırar	Passes through everything until it has bounced off two walls, then breaks what it hits
+Zaman Dondurucu	Time Freeze
+Sıradaki atışta süre işlemez	The clock stands still on your next shot
+Çift Puan	Double Score
+3 atış boyunca puanlar iki kat	Points are doubled for 3 shots
+Üçlü Seçim	Triple Choice
+3 atış boyunca üç küreden birini seçersin	For 3 shots you choose one of three orbs
+Tavan Kancası	Ceiling Hook
+Tavanın bir sonraki inişini engeller	Stops the next ceiling drop
+Yapışkan Salyangoz	Sticky Snail
+Yanında patlama olunca düşer	Falls when something pops next to it
+Köpük Kozası	Foam Cocoon
+İçindeki kürenin rengini gizler, vurulunca açılır	Hides the color of the orb inside, opens when hit
+Tüy Yumağı	Feather Ball
+İlk vuruşta yan yuvaya kayar	Slides to the next cell on the first hit
+Küçük Yengeç	Little Crab
+Altındaki bir küreyi kilitler	Locks one orb below it
+Sığ Buz Kabuğu	Thin Ice Shell
+İki vuruşta ya da yanındaki patlamada kırılır	Breaks after two hits or when something pops beside it
+Toprak Topağı	Clod of Earth
+Yalnız kökü kesilince düşer	Falls only when cut off at the root
+Yosun Çemberi	Moss Ring
+3 atışta bir yanındaki kürenin rengini değiştirir	Every 3 shots it recolors an orb next to it
+Kuru Dal	Dry Branch
+Alttan düşmez, yanından ya da üstünden patlat	Does not fall from below, pop it from the side or above
+Minik Örümcek	Tiny Spider
+Düşünce altındaki iki küreyi de düşürür	Takes the two orbs below down with it
+Cam Boncuk	Glass Bead
+Yanında eşleşme olunca kırılır	Breaks when a match is made beside it
+Sarı Toz Bulutu	Yellow Dust Cloud
+Patlayınca iki komşusunu sarıya boyar	Paints two neighbors yellow when it pops
+Mavi Su Damlası	Blue Water Drop
+Patlayınca iki komşusunu maviye boyar	Paints two neighbors blue when it pops
+Kırmızı Kor Böceği	Red Ember Beetle
+Patlayınca iki komşusunu kırmızıya boyar	Paints two neighbors red when it pops
+Yeşil Yaprak Böceği	Green Leaf Beetle
+Patlayınca iki komşusunu yeşile boyar	Paints two neighbors green when it pops
+Zıplayan Çekirge	Jumping Grasshopper
+İlk vuruşta başka bir yuvaya sıçrar	Jumps to another cell on the first hit
+Kancalı Yengeç	Hooked Crab
+Altındaki üç küreyi kilitler, yalnız kökünden kopar	Locks three orbs below, falls only from the root
+Çift Katlı Taş	Double Stone
+Yanında iki patlama ister	Needs two pops beside it
+Bukalemun	Chameleon
+Her atıştan sonra renk değiştirir	Changes color after every shot
+Dikenli Kirpi	Spiky Hedgehog
+Eşleşmeyen küreyi yutar	Swallows orbs that do not match
+Sisli Midye	Misty Clam
+İki atışta bir kapanır, yalnız açıkken vurulur	Closes every other shot, can be hit only while open
+Tuzakçı Akrep	Trapper Scorpion
+Kırılınca bir komşusunu taşa çevirir	Turns a neighbor to stone when it breaks
+Yankı Yarasası	Echo Bat
+Duvardan sekerek vurursan 120 puan daha verir, tavanı iter	Hit it off a wall for 120 extra points and a push to the ceiling
+Sarmaşık Düğümü	Ivy Knot
+İki yanındaki küreleri kilitler, kökünden kopar ya da yanar	Locks the orbs on both sides, falls from the root or burns
+Kurşun Küre	Lead Ball
+Düşerken altındaki sırayı ezer	Crushes the row below as it falls
+Mıknatıslı Böcek	Magnet Beetle
+Yakınından geçen atışı kendine çeker	Pulls in shots that pass close by
+Buzul Yengeci	Glacier Crab
+Vurulunca bir komşusunu dondurur	Freezes a neighbor when hit
+Hırsız Saksağan	Thieving Magpie
+Sıradaki kürenle aynı renkteyse görünmez olur	Turns invisible while it shares the color of your next orb
+Kör Mürekkep Balığı	Blind Squid
+Kırılınca yakındaki üç kürenin rengi bir atış gizlenir	When broken, hides the color of three nearby orbs for one shot
+Hızlı Karınca	Swift Ant
+4 atışta bir aşağı iner	Moves down every 4 shots
+Sinyal Ateşböceği	Signal Firefly
+Vurulunca sırasındaki bir rengin puanı ikiye katlanır	When hit, doubles the points of one color in its row
+Zırhlı Kaplumbağa	Armored Turtle
+Alttan gelen her şeyi sektirir	Deflects everything that comes from below
+Zehirli Koza	Toxic Cocoon
+5 atışta kırılmazsa komşusunu zehirler	Poisons a neighbor if not broken within 5 shots
+Çift Çekirdekli İstiridye	Twin-Core Oyster
+Yanında iki ayrı renk patlamalı	Needs two pops of different colors beside it
+Girdap Ahtapotu	Whirlpool Octopus
+Tuttuğu dört komşu gidince düşer	Falls once the four neighbors it holds are gone
+Kıvılcım Çıyanı	Spark Centipede
+Yanınca sırasındaki hafif yaratıkları da yakar	When it burns, light creatures in its row burn too
+Demir Çene Timsah	Iron-Jaw Crocodile
+Kendisine değen küreyi yutar	Swallows any orb that touches it
+Üreyen Küf	Breeding Mold
+5 atışta bir yanında yeni küre çıkarır	Grows a new orb beside it every 5 shots
+Kalkanlı Böcek	Shield Beetle
+Önce kalkanı düşer	Loses its shield first
+Fırtına Martısı	Storm Gull
+Kırılınca ıska sayını 2 azaltır	Takes 2 off your misses when it breaks
+Kara Kömür Kayası	Black Coal Rock
+Yalnız bomba, alev ya da kök koparma işler	Only bomb, flame or cutting the root works
+Ayna Balığı	Mirror Fish
+İlk atışı karşı duvara yansıtır	Reflects the first shot to the opposite wall
+Zincir Halkası	Chain Link
+Altındaki küreleri kilitler	Locks the orbs below it
+Titreyen Köstebek	Trembling Mole
+Her patlamada yana kaçar, sıkışınca kırılır	Dodges sideways at every pop, breaks when cornered
+Asit Kurbağası	Acid Frog
+Patlayınca altındaki iki küreyi eritir	Melts the two orbs below when it pops
+Saatli Böcek	Clock Beetle
+4 atış içinde vurursan çevresini temizler, yoksa taşlaşır	Hit it within 4 shots to clear the area, otherwise it turns to stone
+Kaya Golemi	Rock Golem
+Üç patlama ya da iki özel küre ister, düşünce altını da koparır	Takes three pops or two special orbs, and tears down what is below it
+Kızıl Ateş Kuşu	Crimson Firebird
+Yenilince bütün sırasını yakar	Burns its whole row when defeated
+Buzul Mamutu	Glacier Mammoth
+4 atışta bir tavanı indirir, alev iki kat işler	Drops the ceiling every 4 shots, flame counts double
+Çelik Kafes Örümceği	Steel Cage Spider
+Çevresindeki altı küreyi kilitler, kökünden kopar	Locks the six orbs around it, falls from the root
+Çift Başlı Yılan	Two-Headed Snake
+Bir başı gidince renk değiştirir, ikisini de vur	Changes color when one head is gone, hit both
+Mühürlü Sandık	Sealed Chest
+Açılınca özel küre verir	Gives a special orb when opened
+Derin Ahtapot	Deep Octopus
+3 atışta bir iki komşusunun yerini değiştirir	Swaps two of its neighbors every 3 shots
+Altın Böcek Kralı	Golden Beetle King
+5 atış kalır, yakalarsan tavan yukarı çıkar	Stays for 5 shots, catch it to raise the ceiling
+Lav Yengeci	Lava Crab
+İkinci patlamada infilak eder	Explodes on the second pop
+Fırtına Kartalı	Storm Eagle
+Yaşadıkça süren 2 saniye kısalır	Your time is 2 seconds shorter while it lives
+Mercan Duvarı	Coral Wall
+Üç yuva genişliğinde, özel küre ya da kök koparma ister	Three cells wide, needs a special orb or a cut root
+Zehirli Dev Akrep	Giant Toxic Scorpion
+4 atışta bir boş yuvayı kapatır	Seals an empty cell every 4 shots
+Yalnız çift sekme, prizma ve bomba işler	Only double bounce, prism and bomb work
+Büyük Kök Ağacı	Great Root Tree
+Kesilince çevresindeki her şeyi düşürür	Drops everything around it when felled
+Takımada Ejderi	Archipelago Dragon
+Üç patlama ya da iki özel küre ister, yenilince ekranı temizler	Takes three pops or two special orbs, clears the screen when defeated
+Zehir	Poison

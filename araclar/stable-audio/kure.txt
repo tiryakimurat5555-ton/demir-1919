@@ -1,0 +1,212 @@
+# Küre Avcısı: ad|kesim saniyesi|tarif. zb yaratık belirirken, zv vurulunca, zd düşünce (sıra kureveri.js YARATIK), za nişan, zo oyun olayı, zk sonuç. Seçme kaossec.py; sağ sol ayrımı ve ortam kureses.py
+zb01|1.4|Snail sliding slowly, wet sticky slime sounds
+zv01|0.9|Squishy wet squelch
+zd01|1.4|Small wet plop of slime on stone
+zb02|1.4|Soap foam bubbles fizzing
+zv02|0.9|Soft foam bubble popping
+zd02|1.4|Foam fizzing away and settling
+zb03|1.4|Feathers rustling softly
+zv03|0.9|Soft pillow bouncing, fluffy thump
+zd03|1.4|Feathers fluttering down, soft rustle
+zb04|1.4|Small crab claws clicking on rock
+zv04|0.9|Tapping on a thin crab shell
+zd04|1.4|Crab falling onto pebbles, small clatter
+zb05|1.4|Ice freezing, thin crackling
+zv05|0.9|Thin ice cracking
+zd05|1.4|Thin sheet of ice shattering like glass
+zb06|1.4|Dry dirt trickling down
+zv06|0.9|Dull thud on packed soil
+zd06|1.4|Clump of dirt falling apart on the ground
+zb07|1.4|Wet leaves rubbing together
+zv07|0.9|Damp moss squelch, small splash
+zd07|1.4|Wet moss torn off and dropped
+zb08|1.4|Thin branch creaking
+zv08|0.9|Knock on a dry wooden stick
+zd08|1.4|Dry twig snapping
+zb09|1.4|Tiny quick insect legs tapping on wood
+zv09|0.9|Stretching thin rubber thread twang
+zd09|1.4|Thread snapping then small tap
+zb10|1.4|Small glass bead clinking
+zv10|0.9|Glass marble tapping glass
+zd10|1.4|Small glass breaking, tinkling
+zb11|1.4|Fly wings buzzing briefly
+zv11|0.9|Tap on a small beetle shell
+zd11|1.4|Puff of fine powder blown into the air
+zb12|1.4|Small insect buzzing, water dripping
+zv12|0.9|Water drop hitting water
+zd12|1.4|Small splash of water droplets
+zb13|1.4|Beetle wings buzzing beside a small fire
+zv13|0.9|Ember popping in a fire
+zd13|1.4|Burst of sparks crackling
+zb14|1.4|Leaf insect wings fluttering
+zv14|0.9|Rustling a dry leaf
+zd14|1.4|Leaves scattering, rustle
+zb15|1.4|Cricket chirping, then a jump
+zv15|0.9|Spring boing, quick jump
+zd15|1.4|Small insect dropping onto a leaf
+zb16|1.4|Metal pincers snapping shut and locking
+zv16|0.9|Hard knock on a locked metal clamp
+zd16|1.4|Heavy metal pincers falling on stone
+zb17|1.4|Heavy stone block being set down
+zv17|0.9|Rock cracking
+zd17|1.4|Stone breaking into pieces
+zb18|1.4|Lizard tongue flicking, wet snap
+zv18|0.9|Shimmering chimes, quick sparkle
+zd18|1.4|Lizard falling into dry leaves, rustle
+zb19|1.4|Hedgehog snuffling and rustling
+zv19|0.9|Quick wet gulp, swallowing
+zd19|1.4|Small animal rolling down dry leaves
+zb20|1.4|Clam shell snapping shut
+zv20|0.9|Hard knock on a closed sea shell
+zd20|1.4|Shell opening and splashing into water
+zb21|1.4|Scorpion hissing, quick rattle
+zv21|0.9|Knock on a hard insect shell
+zd21|1.4|Small stones ticking as they harden and crack
+zb22|1.4|Bats squeaking at high pitch
+zv22|0.9|Bright bell ping with echo in a cave
+zd22|1.4|Bat wings flapping away
+zb23|1.4|Rope tightening and creaking
+zv23|0.9|Plant fibers stretching, creak
+zd23|1.4|Thick vine rope snapping
+zb24|1.4|Heavy lead ball thudding on a metal floor
+zv24|0.9|Dull clank on a solid lead weight
+zd24|1.4|Very heavy metal ball crashing down and crushing stones
+zb25|1.4|Low electric magnetic hum
+zv25|0.9|Magnet snapping onto metal
+zd25|1.4|Metal washer falling and spinning on the floor
+zb26|1.4|Cold wind blowing and ice claws clicking
+zv26|0.9|Knock on ice covered shell, crackle
+zd26|1.4|Frozen object smashing into icy pieces
+zb27|1.4|Magpie calling sharply
+zv27|0.9|Bird wings rustling quickly
+zd27|1.4|Magpie cry flying away
+zb28|1.4|Underwater jet of bubbles
+zv28|0.9|Wet ink squirt
+zd28|1.4|Wet splash of a squid on water
+zb29|1.4|Many quick tiny ant footsteps crunching
+zv29|0.9|Tiny legs climbing and scratching
+zd29|1.4|Small insect crushed underfoot, crunch
+zb30|1.4|Thin electric buzzing of a small light bulb
+zv30|0.9|Small bright bell ringing once
+zd30|1.4|Light bulb fizzling out
+zb31|1.4|Heavy armor plate settling with a clank
+zv31|0.9|Hammer hitting a turtle shell, hard clank
+zd31|1.4|Heavy turtle shell falling on stone
+zb32|1.4|Bubbling toxic liquid
+zv32|0.9|Acid sizzling
+zd32|1.4|Cocoon bursting, wet pop
+zb33|1.4|Two oyster shells clacking
+zv33|0.9|Oyster shell prying open
+zd33|1.4|Pearl dropping and bouncing in a dish
+zb34|1.4|Octopus suction cups popping off glass
+zv34|0.9|Wet rubber stretching
+zd34|1.4|Big wet suction pop and splash
+zb35|1.4|Sparkler crackling
+zv35|0.9|Match igniting, flame flaring
+zd35|1.4|String of small firecrackers exploding
+zb36|1.4|Heavy iron jaws slamming shut
+zv36|0.9|Crocodile jaws snapping and gulping
+zd36|1.4|Heavy crocodile body falling with a thud
+zb37|1.4|Puff of spores, soft dusty burst
+zv37|0.9|Balloon inflating softly
+zd37|1.4|Dry crust crumbling to dust
+zb38|1.4|Shield raised, metal and leather clank
+zv38|0.9|Wooden shield cracking and breaking
+zd38|1.4|Beetle falling on its back, shell rattling
+zb39|1.4|Seagull crying loudly
+zv39|0.9|Gust of wind whooshing past
+zd39|1.4|Seagull wings flapping softly away
+zb40|1.4|Heavy boulder grinding on stone
+zv40|0.9|Dull knock on solid coal
+zd40|1.4|Rock blasted to pieces, rubble falling
+zb41|1.4|Glass shimmering under water, bubbles
+zv41|0.9|Bright metallic glass ping, ricochet
+zd41|1.4|Mirror shattering
+zb42|1.4|Heavy iron chain rattling
+zv42|0.9|Iron chain clink
+zd42|1.4|Chain breaking, links falling on the floor
+zb43|1.4|Fast digging in dirt with claws
+zv43|0.9|Animal scurrying through dirt
+zd43|1.4|Mole squeaking, dropped in soil
+zb44|1.4|Deep bullfrog croaking
+zv44|0.9|Thick liquid gurgling
+zd44|1.4|Acid sizzling and melting, long hiss
+zb45|1.4|Winding up a mechanical clock
+zv45|0.9|Single loud clock tick
+zd45|1.4|Alarm clock ringing, then a small explosion
+zb46|1.9|Giant stone footsteps shaking the ground
+zv46|0.9|Heavy pickaxe striking rock
+zd46|2.3|Huge rockslide, boulders collapsing
+zb47|1.8|Large bird wings flapping with roaring flames
+zv47|0.9|Fire flaring up with a whoosh
+zd47|2.1|Huge wave of fire sweeping past
+zb48|2.0|Deep elephant trumpet and rumble
+zv48|0.9|Ice cracking loudly on a lake
+zd48|2.2|Huge ice block breaking and falling into water
+zb49|1.7|Steel cable tightening and creaking
+zv49|0.9|Plucked steel cable, metallic twang
+zd49|2.1|Large steel cage crashing down
+zb50|1.6|Large snakes hissing
+zv50|0.9|Angry snake hiss, quick strike
+zd50|1.4|Snake hissing out slowly
+zb51|1.7|Heavy stone lid sliding
+zv51|0.9|Rattling an iron padlock
+zd51|2.0|Old treasure chest creaking open, coins glittering
+zb52|1.9|Deep underwater rumble, slow bubbles
+zv52|0.9|Water whirlpool swirling
+zd52|2.1|Huge splash of water
+zb53|1.6|Golden bell ringing brightly
+zv53|0.9|Large beetle wings buzzing away fast
+zd53|2.2|Shower of gold coins pouring on the floor
+zb54|1.8|Bubbling hot lava
+zv54|0.9|Steam hissing from hot rock
+zd54|2.3|Volcanic explosion with falling rocks
+zb55|1.8|Eagle screeching in strong wind
+zv55|0.9|Heavy wing beat, whoosh
+zd55|2.2|Rolling thunder fading away
+zb56|1.7|Huge stone blocks grinding into place
+zv56|0.9|Hammer striking a stone wall
+zd56|2.3|Large stone wall collapsing
+zb57|1.7|Giant scorpion pincers clacking and hissing
+zv57|0.9|Heavy latch snapping locked
+zd57|2.0|Thick shell crushed, heavy crunch
+zb58|1.7|Crystal glasses ringing together
+zv58|0.9|Crystal glass struck, clear ring
+zd58|2.2|Huge crystal chandelier shattering
+zb59|1.8|Huge old tree trunk creaking
+zv59|0.9|Axe striking a thick tree
+zd59|2.4|Large tree cracking and falling to the ground
+zb60|2.6|Huge dragon roaring
+zv60|0.9|Dragon breathing fire, angry growl
+zd60|3.0|Huge explosion with a dying dragon roar
+za0|0.25|Single click of a small mechanical dial
+za1|0.5|Small bright glass bell, one soft ding
+za2|0.35|Rubber ball tapping a wall once
+za3|0.35|Dull single knock on a wooden block
+za4|0.4|Two glass marbles sliding past each other quickly
+zo00|1.2|Winding a slingshot, elastic band stretching tight
+zo01|0.6|Slingshot releasing, quick elastic whoosh
+zo02|0.35|Hard plastic ball bouncing off a wall once
+zo03|0.7|Three balloons popping quickly one after another
+zo04|1.0|Many small balloons popping rapidly
+zo05|1.5|Lots of glass marbles falling and scattering on a floor
+zo06|1.3|Handful of bright bells ringing upward, cheerful
+zo07|0.35|Soft sticky ball sticking to a wall, dull plop
+zo08|1.4|Deep bomb explosion with breaking glass
+zo09|1.1|Electric arc zapping, sharp crackling buzz
+zo10|1.2|Crystal wind chimes swept quickly
+zo11|1.3|Big flame igniting with a whoosh and crackling
+zo12|0.9|Two quick springy boings
+zo13|1.2|Pneumatic lift rising, compressed air hiss
+zo14|1.4|Heavy stone ceiling dropping one step, chains rattling, deep thud
+zo15|1.0|Wine glass ringing, bright sparkle
+zo16|1.2|Clock ticking slows down and freezes in ice crackle
+zo17|0.9|Metal hook clanging onto an iron beam
+zo18|0.9|Small bell tree sweep, bright glitter
+zo19|1.8|Hunting horn blast, one long note
+zo20|2.4|Stone ceiling collapsing, rocks crashing down
+zo21|0.9|Heartbeat, two deep thumps
+zo22|0.3|Single loud clock tick
+zo23|1.0|Strong gust of wind sweeping past, stones thrown
+zkkazan|2.4|Crowd cheering and applauding, bells ringing
+zkkaybet|2.2|Heavy debris falling, then dust settling quietly

@@ -10545,3 +10545,244 @@ Takımın tükendi, isabetin çok düştü	Ton équipe est épuisée, ta précis
 gol	buts
 dengede	équilibrée
 stoperde	chez ton défenseur central
+Sol {0}	Gauche {0}
+Sağ {0}	Droite {0}
+Tam orta	Tout droit
+Tavana yapışır	Colle au plafond
+{0}. sıra	Rangée {0}
+{0}, görünmeyen bir şey	{0}, quelque chose d’invisible
+{0}, {1}, kapalı	{0}, {1}, fermée
+{0}, rengi gizli, buzlu	{0}, couleur cachée, gelée
+{0}, rengi gizli	{0}, couleur cachée
+{0}, {1}, buzlu	{0}, {1}, avec glace
+Yutulur	Sera avalée
+Sınırı geçer, oyun biter	Dépasse la limite, fin de partie
+{0} patlar, {1} düşer	Fait éclater {0}, fait tomber {1}
+{0} patlar	Fait éclater {0}
+Boşa gider	Perdue
+{0} kilitliyor	{0} la bloque
+İkili olur	Forme une paire
+Eşleşmez	Pas d’assortiment
+İki duvardan	Par deux murs
+Sağ duvardan	Par le mur droit
+Sol duvardan	Par le mur gauche
+Yosun Çemberi bir küreyi boyadı	L’Anneau de Mousse a coloré une bulle
+Hızlı Karınca bir sıra indi	La Fourmi Rapide est descendue d’une rangée
+Zehirli Koza komşusunu zehirledi	Le Cocon Toxique a empoisonné sa voisine
+Üreyen Küf yeni küre çıkardı	La Moisissure Fertile a créé une bulle
+Saatli Böcek taşlaştı	Le Scarabée Horloge s’est pétrifié
+Buzul Mamutu tavanı itti	Le Mammouth des Glaces a poussé le plafond
+Derin Ahtapot küreleri karıştırdı	La Pieuvre Abyssale a mélangé des bulles
+Altın Böcek Kralı kaçtı	Le Roi Scarabée d’Or s’est enfui
+Zehirli Dev Akrep bir yuvayı kapattı	Le Scorpion Toxique Géant a bouché une case
+Süre doldu	Temps écoulé
+{0} patladı	Éclatées : {0}
+{0} yuva temizlendi	Cases vidées : {0}
+Boşa gitti	Perdue
+{0} küre düştü	Tombées : {0}
+{0} yaratık düştü	Créatures tombées : {0}
+{0} düştü	{0} : tombé
+{0} {1} canla kaldı	{0}, vies restantes : {1}
+{0} etkilenmedi	{0}, aucun effet
+{0} küreyi yuttu	{0} a avalé la bulle
+{0} yer değiştirdi	{0} a changé de place
+Köpük Kozası açıldı, {0}	Cocon d’Écume ouvert, {0}
+Ayna Balığı atışı yansıttı	Le Poisson Miroir a renvoyé le tir
+Ejder yenildi, ekran temizlendi	Dragon vaincu, écran nettoyé
+{0}. isabet üst üste	Série de réussites {0}
+Iska {0}, sınır {1}	Raté {0}, limite {1}
+Özel küre: {0}	Bulle spéciale : {0}
+Güçlendirme: {0}	Bonus : {0}
+Tavan bir sıra yukarı çıktı	Le plafond est remonté d’une rangée
+Tavan Kancası inişi engelledi	Le Crochet de Plafond a bloqué la descente
+Tavan bir sıra indi	Le plafond est descendu d’une rangée
+{0}. kademe açıldı	Palier {0} atteint
+Tahta boşaldı, 500 puan	Plateau vidé, 500 points
+Tavan sınıra çok yakın	Le plafond est tout près de la limite
+Rakibin sıra yolladı, Tavan Kancası engelledi	Ton adversaire a envoyé une rangée, ton Crochet de Plafond l’a bloquée
+Rakibin sana bir sıra yolladı. Tavan sınıra çok yakın	Ton adversaire t’a envoyé une rangée. Le plafond est tout près de la limite
+Rakibin sana bir sıra yolladı	Ton adversaire t’a envoyé une rangée
+Tavan {0}. sıraya indi, sınır {1}	Le plafond atteint la rangée {0}, limite {1}
+{0} puan, {1}. kademe, seri {2}	{0} points, palier {1}, série {2}
+{0} puan, {1}. kademe	{0} points, palier {1}
+{0}. Iska {1}, sınır {2}	{0}. Ratés {1}, limite {2}
+Küren {0}. Elindekiler: {1}	Ta bulle {0}. En main : {1}
+Rakip {0} puan, tavanı {1}. sırada	Adversaire {0} points, plafond à la rangée {1}
+Çift puan {0} atış	Points doublés, {0} tirs
+Üçlü seçim {0} atış	Triple choix, {0} tirs
+Tavan kancası hazır	Crochet de plafond prêt
+{0}. sıra: {1}	Rangée {0} : {1}
+Başla. Küren {0}, sıradaki {1}	C’est parti. Ta bulle {0}, ensuite {1}
+Küren {0}	Ta bulle {0}
+Rakibine bir sıra yolladın	Tu as envoyé une rangée à ton adversaire
+Skor ve tavan	Score et plafond
+Kürelerin	Tes bulles
+Tahtayı oku	Lire le plateau
+Küre Avcısı	Chasseur de Bulles
+Nişan alanı	Zone de visée
+Küre değiştir	Changer de bulle
+Ateş	Tirer
+Tavan sınıra indi. {0}, {1} atış.	Le plafond a atteint la limite. {0}, {1} tirs.
+{0} oyuncusunun tavanı çöktü. {1}.	Le plafond de {0} s’est effondré. {1}.
+Rakibinin tavanı çöktü. {0}.	Le plafond de ton adversaire s’est effondré. {0}.
+Tavanın çöktü. {0}.	Ton plafond s’est effondré. {0}.
+Sesle nişan alıp aynı renk küreleri patlat. Tek başına puan için, iki kişi birbirinin tavanını indirmek için oynar.	Vise au son et fais éclater les bulles de même couleur. Seul, tu joues pour le score ; à deux, pour faire descendre le plafond de l’autre.
+Tavandan küreler sarkar, sen altta ortadan küre atarsın. Üç ya da daha çok aynı renk yan yana gelince patlar. Tavanla bağı kopan her şey düşer.	Des bulles pendent du plafond et tu tires d’en bas, au centre. Quand trois bulles ou plus de même couleur se touchent, elles éclatent. Tout ce qui n’est plus relié au plafond tombe.
+On üç açı vardır, 60 derece soldan 60 derece sağa. Açıyı değiştirdikçe nereye çarpacağın okunur ve ses o yandan gelir. Küre yan duvardan sekebilir, böylece üst sıralara ulaşırsın.	Il y a treize angles, de 60 degrés à gauche à 60 degrés à droite. En changeant d’angle, tu entends ce que tu vas toucher et le son vient de ce côté. La bulle peut rebondir sur les murs et atteindre les rangées du haut.
+Patlayan küre 10, düşen küre 25 puan verir. Düşen yaratık kendi puanının iki katını verir. Arka arkaya ikinci isabette puan 1,5 kat, üçüncüden sonra 2 kat olur.	Une bulle éclatée donne 10 points, une bulle qui tombe 25. Une créature qui tombe donne le double de ses points. La deuxième réussite de suite compte 1,5 fois, et à partir de la troisième, double.
+Eşleşmeyen her atış ıskadır. Iska sınırı dolunca tavan bir sıra iner. Bir atışta 6 küre koparırsan ıska sayın sıfırlanır, 10 küre koparırsan tavan bir sıra yukarı çıkar.	Chaque tir sans assortiment est un raté. À la limite de ratés, le plafond descend d’une rangée. Enlever 6 bulles d’un tir remet les ratés à zéro, en enlever 10 fait remonter le plafond d’une rangée.
+Her atışın süresi vardır. Süre dolarsa küre durduğun açıyla atılır. Küreler alttaki sınırı geçerse oyun biter.	Chaque tir est limité dans le temps. Quand il s’écoule, la bulle part avec l’angle en cours. La partie se termine quand des bulles dépassent la limite du bas.
+Dört kademe vardır: 2000, 5000 ve 9000 puanda daha güçlü yaratıklar gelir. Son kademede on atışta bir tavan kendiliğinden iner.	Il y a quatre paliers : des créatures plus fortes arrivent à 2000, 5000 et 9000 points. Au dernier palier, le plafond descend tout seul tous les dix tirs.
+Üst üste üç isabette ve yeni kademede özel küre kazanırsın. En çok iki tanesi elinde durur. Küre değiştir düğmesi elindeki kürelerin hepsini dolaşır.	Tu gagnes une bulle spéciale après trois réussites de suite et à chaque nouveau palier. Tu peux en garder deux au plus. Le bouton Changer de bulle passe en revue toutes tes bulles.
+İki kişi oynarken bir atışta 7 küre koparan, rakibinin tavanını bir sıra indirir. On atışta bir ikinizin de tavanı iner. Tavanı önce çöken kaybeder.	À deux, enlever 7 bulles d’un tir fait descendre d’une rangée le plafond de l’adversaire. Les deux plafonds descendent aussi tous les dix tirs. Le premier dont le plafond s’effondre perd.
+Özel küreler	Bulles spéciales
+Güçlendirmeler	Bonus
+{0}. kademenin yaratıkları	Créatures du palier {0}
+{0}, {1} puan: {2}	{0}, {1} points : {2}
+9 sütun	9 colonnes
+11 sütun	11 colonnes
+Atış süresi	Temps de tir
+Iska sınırı	Limite de ratés
+Renk sayısı	Nombre de couleurs
+Küreler dizildi.	Les bulles sont en place.
+Küreler havada	Bulles en l’air
+{0}, {1} atış, en uzun seri {2}	{0}, {1} tirs, plus longue série {2}
+{0} tek atışta {1} küre kopardı.	{0} a enlevé {1} bulles d’un seul tir.
+Bomba	Bombe
+Çarptığı yerin çevresindeki 7 yuvayı temizler	Vide les 7 cases autour de l’impact
+Delici Işın	Rayon Perforant
+Yolundaki bütün küreleri deler, tavana kadar gider	Traverse toutes les bulles sur son chemin jusqu’au plafond
+Prizma	Prisme
+Her renkle eşleşir, komşularını kendi rengine boyar	S’assortit à toute couleur et teint ses voisines
+Alev	Flamme
+Çarptığı yaratığı ya da küreyi yakar, çevresindeki buzu çözer	Brûle la créature ou la bulle touchée et fait fondre la glace autour
+Çift Sekme	Double Rebond
+İki duvardan sekene dek her şeyin içinden geçer, sonra çarptığını kırar	Traverse tout jusqu’à avoir rebondi sur deux murs, puis casse ce qu’elle touche
+Zaman Dondurucu	Gel du Temps
+Sıradaki atışta süre işlemez	Le temps ne court pas au prochain tir
+Çift Puan	Points Doublés
+3 atış boyunca puanlar iki kat	Points doublés pendant 3 tirs
+Üçlü Seçim	Triple Choix
+3 atış boyunca üç küreden birini seçersin	Pendant 3 tirs, tu choisis une bulle parmi trois
+Tavan Kancası	Crochet de Plafond
+Tavanın bir sonraki inişini engeller	Empêche la prochaine descente du plafond
+Yapışkan Salyangoz	Escargot Collant
+Yanında patlama olunca düşer	Tombe quand ça éclate à côté
+Köpük Kozası	Cocon d’Écume
+İçindeki kürenin rengini gizler, vurulunca açılır	Cache la couleur de la bulle qu’il contient, s’ouvre quand on le touche
+Tüy Yumağı	Boule de Plumes
+İlk vuruşta yan yuvaya kayar	Glisse dans la case voisine au premier coup
+Küçük Yengeç	Petit Crabe
+Altındaki bir küreyi kilitler	Bloque une bulle en dessous
+Sığ Buz Kabuğu	Fine Coque de Glace
+İki vuruşta ya da yanındaki patlamada kırılır	Se brise en deux coups ou si ça éclate à côté
+Toprak Topağı	Motte de Terre
+Yalnız kökü kesilince düşer	Ne tombe que si l’on coupe sa racine
+Yosun Çemberi	Anneau de Mousse
+3 atışta bir yanındaki kürenin rengini değiştirir	Tous les 3 tirs, change la couleur d’une bulle voisine
+Kuru Dal	Branche Sèche
+Alttan düşmez, yanından ya da üstünden patlat	Ne tombe pas par en dessous, fais éclater à côté ou au-dessus
+Minik Örümcek	Petite Araignée
+Düşünce altındaki iki küreyi de düşürür	Entraîne les deux bulles du dessous dans sa chute
+Cam Boncuk	Perle de Verre
+Yanında eşleşme olunca kırılır	Se brise si un assortiment se fait à côté
+Sarı Toz Bulutu	Nuage de Poussière Jaune
+Patlayınca iki komşusunu sarıya boyar	En éclatant, teint deux voisines en jaune
+Mavi Su Damlası	Goutte d’Eau Bleue
+Patlayınca iki komşusunu maviye boyar	En éclatant, teint deux voisines en bleu
+Kırmızı Kor Böceği	Scarabée de Braise Rouge
+Patlayınca iki komşusunu kırmızıya boyar	En éclatant, teint deux voisines en rouge
+Yeşil Yaprak Böceği	Scarabée Feuille Vert
+Patlayınca iki komşusunu yeşile boyar	En éclatant, teint deux voisines en vert
+Zıplayan Çekirge	Sauterelle Bondissante
+İlk vuruşta başka bir yuvaya sıçrar	Saute dans une autre case au premier coup
+Kancalı Yengeç	Crabe à Crochets
+Altındaki üç küreyi kilitler, yalnız kökünden kopar	Bloque trois bulles en dessous, ne tombe que par la racine
+Çift Katlı Taş	Double Pierre
+Yanında iki patlama ister	Demande deux éclatements à côté
+Bukalemun	Caméléon
+Her atıştan sonra renk değiştirir	Change de couleur après chaque tir
+Dikenli Kirpi	Hérisson Piquant
+Eşleşmeyen küreyi yutar	Avale les bulles sans assortiment
+Sisli Midye	Palourde Brumeuse
+İki atışta bir kapanır, yalnız açıkken vurulur	Se ferme un tir sur deux, on ne la touche qu’ouverte
+Tuzakçı Akrep	Scorpion Piégeur
+Kırılınca bir komşusunu taşa çevirir	En se brisant, change une voisine en pierre
+Yankı Yarasası	Chauve-souris Écho
+Duvardan sekerek vurursan 120 puan daha verir, tavanı iter	Touchée par rebond, elle donne 120 points de plus et repousse le plafond
+Sarmaşık Düğümü	Nœud de Lierre
+İki yanındaki küreleri kilitler, kökünden kopar ya da yanar	Bloque les bulles des deux côtés, tombe par la racine ou brûle
+Kurşun Küre	Boule de Plomb
+Düşerken altındaki sırayı ezer	Écrase la rangée du dessous en tombant
+Mıknatıslı Böcek	Scarabée Aimant
+Yakınından geçen atışı kendine çeker	Attire les tirs qui passent près de lui
+Buzul Yengeci	Crabe des Glaces
+Vurulunca bir komşusunu dondurur	Gèle une voisine quand on le touche
+Hırsız Saksağan	Pie Voleuse
+Sıradaki kürenle aynı renkteyse görünmez olur	Devient invisible quand elle a la couleur de ta prochaine bulle
+Kör Mürekkep Balığı	Calmar Aveugle
+Kırılınca yakındaki üç kürenin rengi bir atış gizlenir	Une fois brisé, cache la couleur de trois bulles proches pendant un tir
+Hızlı Karınca	Fourmi Rapide
+4 atışta bir aşağı iner	Descend tous les 4 tirs
+Sinyal Ateşböceği	Luciole Signal
+Vurulunca sırasındaki bir rengin puanı ikiye katlanır	Touchée, elle double les points d’une couleur de sa rangée
+Zırhlı Kaplumbağa	Tortue Cuirassée
+Alttan gelen her şeyi sektirir	Renvoie tout ce qui vient d’en dessous
+Zehirli Koza	Cocon Toxique
+5 atışta kırılmazsa komşusunu zehirler	Empoisonne une voisine s’il n’est pas brisé en 5 tirs
+Çift Çekirdekli İstiridye	Huître à Double Cœur
+Yanında iki ayrı renk patlamalı	Demande à côté deux éclatements de couleurs différentes
+Girdap Ahtapotu	Pieuvre Tourbillon
+Tuttuğu dört komşu gidince düşer	Tombe quand les quatre voisines qu’elle tient ont disparu
+Kıvılcım Çıyanı	Mille-pattes à Étincelles
+Yanınca sırasındaki hafif yaratıkları da yakar	Quand il brûle, les créatures légères de sa rangée brûlent aussi
+Demir Çene Timsah	Crocodile Mâchoire de Fer
+Kendisine değen küreyi yutar	Avale toute bulle qui le touche
+Üreyen Küf	Moisissure Fertile
+5 atışta bir yanında yeni küre çıkarır	Crée une bulle à côté tous les 5 tirs
+Kalkanlı Böcek	Scarabée au Bouclier
+Önce kalkanı düşer	Perd d’abord son bouclier
+Fırtına Martısı	Mouette des Tempêtes
+Kırılınca ıska sayını 2 azaltır	En se brisant, retire 2 ratés
+Kara Kömür Kayası	Roche de Charbon Noir
+Yalnız bomba, alev ya da kök koparma işler	Seuls la bombe, la flamme ou la coupe de la racine agissent
+Ayna Balığı	Poisson Miroir
+İlk atışı karşı duvara yansıtır	Renvoie le premier tir vers le mur opposé
+Zincir Halkası	Maillon de Chaîne
+Altındaki küreleri kilitler	Bloque les bulles en dessous
+Titreyen Köstebek	Taupe Tremblante
+Her patlamada yana kaçar, sıkışınca kırılır	S’écarte à chaque éclatement, se brise une fois coincée
+Asit Kurbağası	Grenouille Acide
+Patlayınca altındaki iki küreyi eritir	En éclatant, dissout les deux bulles du dessous
+Saatli Böcek	Scarabée Horloge
+4 atış içinde vurursan çevresini temizler, yoksa taşlaşır	Touché en 4 tirs, il vide ses alentours, sinon il se pétrifie
+Kaya Golemi	Golem de Roche
+Üç patlama ya da iki özel küre ister, düşünce altını da koparır	Demande trois éclatements ou deux bulles spéciales, et emporte ce qui est dessous
+Kızıl Ateş Kuşu	Oiseau de Feu Écarlate
+Yenilince bütün sırasını yakar	Vaincu, il brûle toute sa rangée
+Buzul Mamutu	Mammouth des Glaces
+4 atışta bir tavanı indirir, alev iki kat işler	Fait descendre le plafond tous les 4 tirs, la flamme compte double
+Çelik Kafes Örümceği	Araignée Cage d’Acier
+Çevresindeki altı küreyi kilitler, kökünden kopar	Bloque les six bulles autour d’elle, tombe par la racine
+Çift Başlı Yılan	Serpent à Deux Têtes
+Bir başı gidince renk değiştirir, ikisini de vur	Change de couleur quand une tête tombe, touche les deux
+Mühürlü Sandık	Coffre Scellé
+Açılınca özel küre verir	Donne une bulle spéciale une fois ouvert
+Derin Ahtapot	Pieuvre Abyssale
+3 atışta bir iki komşusunun yerini değiştirir	Échange deux voisines tous les 3 tirs
+Altın Böcek Kralı	Roi Scarabée d’Or
+5 atış kalır, yakalarsan tavan yukarı çıkar	Reste 5 tirs, attrape-le pour faire remonter le plafond
+Lav Yengeci	Crabe de Lave
+İkinci patlamada infilak eder	Explose au deuxième éclatement
+Fırtına Kartalı	Aigle des Tempêtes
+Yaşadıkça süren 2 saniye kısalır	Tant qu’il vit, tu as 2 secondes de moins
+Mercan Duvarı	Mur de Corail
+Üç yuva genişliğinde, özel küre ya da kök koparma ister	Large de trois cases, demande une bulle spéciale ou une racine coupée
+Zehirli Dev Akrep	Scorpion Toxique Géant
+4 atışta bir boş yuvayı kapatır	Bouche une case vide tous les 4 tirs
+Yalnız çift sekme, prizma ve bomba işler	Seuls double rebond, prisme et bombe agissent
+Büyük Kök Ağacı	Grand Arbre à Racines
+Kesilince çevresindeki her şeyi düşürür	Abattu, il fait tomber tout ce qui l’entoure
+Takımada Ejderi	Dragon de l’Archipel
+Üç patlama ya da iki özel küre ister, yenilince ekranı temizler	Demande trois éclatements ou deux bulles spéciales, vide l’écran une fois vaincu
+Zehir	Poison

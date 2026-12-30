@@ -49,7 +49,7 @@ Bir bilgi ekranda bir kez okunur:
 - Oyun ekranı baştan sona doludur, boş yarı kalmaz: durum üstte, masa örtüsü ortada boşluğu doldurur (Bolge `buyur`), elin hep altta, düğmelerin hemen üstündedir. Tahtalar boşluğun ortasında durur.
 - Elin ve yerdeki kartlar ortalanır, sıralar dengeli bölünür (5 kart: 3 + 2). Istakadaki okey taşları sola dayalıdır.
 - Oyuncular eşit sütunlardadır: 2 ve 4 kişi ikişer; 3, 5, 6 kişi üçer ve bilgisi adının altında; 7, 8 kişi dörder.
-- Çok bilgili oyunlar (Olay Ufku, Kaos Düellosu, Son Viraj, Demir Taht, Yılan Boğazı, Sızma Hattı, Kıyı Hakimiyeti) da tek ekrana sığar: ekranda yalnız çizim, elin (ikişerli kart kutusu) ve düğmeler durur. Gemi, bölge, birim, harita gibi listeler altta hep aynı yerde duran düğmelerin
+- Çok bilgili oyunlar (Olay Ufku, Kaos Düellosu, Son Viraj, Demir Taht, Yılan Boğazı, Sızma Hattı, Kıyı Hakimiyeti, Son Düdük) da tek ekrana sığar: ekranda yalnız çizim, elin (ikişerli kart kutusu) ve düğmeler durur. Gemi, bölge, birim, harita gibi listeler altta hep aynı yerde duran düğmelerin
   panelindedir (src/arayuz/derli.js KUTU). Yeni böyle bir oyunda listeyi ekrana dizme, KUTU'ya yaz. Çizim, kartlardan artan yere göre küçülür. Sınama: 390x800, yazı 1.36'da kayma payı 0 olmalı.
 - Böyle bir oyunda soru sorulurken de düğmeler yerinde kalır: seçenekler üstte, çizim altında artan yerde (yer yoksa çekilir), Harita düğmesi hep altta. Vazgeçme düğmesi ("Geç", "Alma", "Bitir") safran olmaz; safran yalnız asıl eylemdir.
 
@@ -92,6 +92,7 @@ Bir bilgi ekranda bir kez okunur:
 - Üstte tek durum kutusu: son duyuru, uzaklık, hız ve can. Dokununca hepsi okunur, rotorunda üç kısa okuma vardır. Ortada yolun kendisi, altta yeri ve adı hiç değişmeyen düğmeler.
 - Yolun çizildiği alan iPhone'da doğrudan dokunma alanıdır: tek parmakla çekmek şerit ve hız değiştirir, iki dokunuş asıl işi yapar. Android'de ayarlanabilir öğedir. Aynı işler düğmelerde de vardır.
 - Dövüş alanı (Arena.js) aynı kurala uyar; kahramanda alan ikiye bölünür: sol yarı kalkan, sağ yarı vuruş, basılı tutmak sürdürür. Uyarının dört yüksekliği dört ayrı ses biçimidir, yalnız renkle ya da yalnız sözle ayrım yapılmaz.
+- Nişan ekranı (Kure.js): açı her değiştiğinde yön, duvar, sıra, renk ve ne olacağı bu sırayla tek solukta okunur; yeni açı öncekini keser. Her rengin kendi şekli vardır. Atıştan sonra ne olduğu, yeni küre ve tam ortadaki hedef okunur.
 - Hazır olmayan düğme soluktur ama basılır; basınca nedeni söylenir. Bekleme süresi yalnız yazıda durur, etikete girmez.
 - Söz en çok birkaç sözcüktür ve önce ne olduğunu, sonra ne yapılacağını söyler ("Barikat, sol açık"). Önemli söz öncekini keser; önemsizi araya girmez. Uyarının sesi engelin bulunduğu yandan gelir.
 

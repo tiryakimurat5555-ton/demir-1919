@@ -60,6 +60,13 @@ Murat'ın tasarımı (27 Aralık). Hiçbir sesi başka oyunla ortak değildir.
 - Gizli hendeğin yeri ve gizli görev sesten anlaşılmaz: görev sesini yalnız sahibi duyar.
 - Kartın sesinden 0,42 saniye sonra sonucu gelir. Tarifler araclar/stable-audio/demirtaht.txt, seçme ve yerleştirme kaossec.py.
 
+## Küre Avcısı
+Oyun kulakla nişan alınarak oynanır, bu yüzden nişan sesleri çok kısadır ve sözün altında kalır: za0 açı, za1 eşleşme zili (solda s, sağda g), za2 duvardan sekme, za3 kilitli ya da iş görmez hedef, za4 küre değiştirme.
+Her yaratığın üç sesi vardır: zb belirme, zv vurulma, zd düşme (sıra kureveri.js YARATIK). zo oyun olayları (atış, patlama, dökülme, tavan, özel küre, güçlendirme), zk mağara ortamı ve sonuç. Bir atışın sesleri src/ses/kuresoz.js `atisSesleri` ile küre yol aldıkça sıraya girer, en çok 13 ses. Tarifler kure.txt; sağ sol ayrımı ve ortam kureses.py.
+
+## Son Düdük
+Sesi yapılan iş verir (dudukveri.js SOZ dördüncü sütun): xh top sendeyken, xs savunmanın kazandığı top, xd hakem, xv gol vuruşu, xk kaçan şut, xt tribün, xz sıra ve sonuç, xa stadyum ortamı (açık, yağmur, rüzgâr). Golde ve kaçan şutta tribün ikinci sestir (tema.js DD_TRIBUN). Tarifler duduk.txt.
+
 ## Kıyı Hakimiyeti
 Mekân oyuncunun adasıdır: on adanın kendi ortam sesi (jx00…jx09) sahneyle (`a0`…`a9`) değişir. 341 kısa ses olayın adıyla sunucudan gelir ve hepsi paketlidir; tarifler araclar/stable-audio/kiyi.txt'te.
 Aileler: jb ortak bina, jo özel bina, ju birim, je eşya, ji imza ekipmanı, js şema, jl lider, jm kıyı savunması, jk keşif katmanı (tehdidin sesi), jy iyi olay, jd dengeli olay, jt kötü olay, jc ada kültürü, jr takımada olayı, jf efsane (uyanış ve yenilgi), jg genel (tur, toplama, ticaret, deniz, baskın, gece).

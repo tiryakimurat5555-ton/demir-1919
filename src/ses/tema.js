@@ -8,6 +8,7 @@ import { KART as OU_KARTLAR } from '../oyunlar/olayufkuveri';
 import { KART as DT_KARTLAR } from '../oyunlar/demirtahtveri';
 const MEKAN = {
   ...Object.fromEntries([['stat', 'xa00'], ['statyagmur', 'xa01'], ['statruzgar', 'xa02']].map(([a, o]) => [a, { ortam: o, sira: 'xzsira', kazandin: 'xzkazan', bitis: 'xzkazan', kaybettin: 'xzkaybet' }])),
+  kuremag: { ortam: 'zk00', sira: 'za0', kazandin: 'zkkazan', bitis: 'zkkaybet', kaybettin: 'zkkaybet' },
   kahve: { ortam: 'ortkahve', sira: 'caykasik', kazandin: 'kahvealkis', bitis: 'kahvealkis', kaybettin: 'kahveoo', pas: 'pas' },
   italya: { ortam: 'ortitalya', sira: 'fincan', kazandin: 'bravo', bitis: 'bravo', kaybettin: 'kahveoo' },
   casino: { ortam: 'ortcasino', sira: 'cipkar', kazandin: 'casinoalkis', bitis: 'casinoalkis', kaybettin: 'cipdok', kart: 'kecekart' },
@@ -136,6 +137,7 @@ const OYUN = {
   sonviraj: svSes('sehir'), 'sonviraj:otoyol': svSes('otoyol'), 'sonviraj:buz': svSes('buzdag'), 'sonviraj:orman': svSes('camurorman'), 'sonviraj:col': svSes('colyol'),
   kaos: ['arena', { kart: 'kxcek', cek: 'kxcek', dagit: 'kxdiz', pas: 'kxpas', yumrukvur: 'kxvur', kalkanvur: 'kxkalkan', zirhgiy: 'kxzirh', sifacan: 'kxsifa', zehirkayna: 'kxzehir', alevparla: 'kxyanma', kesik: 'kxkanama', siyril: 'kxsiyril', kemikdagil: 'kxbirimgit', kurtulu: 'kxbirimgel', kapankapan: 'kxyasak', kapankur: 'kxtuzak', govdedus: 'kxyorgun', buyuruzgar: 'kxtas' }, null, null, KD_EK, kdSes, true], olayufku: ['uzay', {}], 'olayufku:ic': ['cekirdek', {}],
   // Olayların ve kartların sesi oyundan adıyla gelir (yb01…yb65 kartlar, yu ulti, yg komutan, yq cep, yo olay, ys S.O.S., yk iklim, yb+söz)
+  kure: ['kuremag', {}],
   duduk: ['stat', {}, null, null, DD_TRIBUN, null, true], 'duduk:yagmur': ['statyagmur', {}, null, null, DD_TRIBUN, null, true], 'duduk:ruzgar': ['statruzgar', {}, null, null, DD_TRIBUN, null, true],
   kiyi: ['ky0', {}], ...Object.fromEntries(Array.from({ length: 10 }, (_, i) => [`kiyi:a${i}`, [`ky${i}`, {}]])), // olaylar ses adıyla gelir (jb bina, jk katman, jy iyi olay…)
   sizma: ['sz0', { wtur: 'wg14' }], ...Object.fromEntries(Array.from({ length: 14 }, (_, i) => [`sizma:s${i}`, [`sz${i}`, { wtur: 'wg14' }]])),

@@ -1,12 +1,12 @@
 # Son Düdük: ad|saniye|tarif. xh top sendeyken yapılan iş, xs savunmanın kazandığı top, xd hakem ve düdük, xv gol vuruşları, xk kaçan ve kurtarılan şut, xt tribün, xz ortak. Eşleme src/oyunlar/dudukveri.js SOZ. Seçme kaossec.py, ortam duduses.py
 xh00|1.0|Two short soccer passes kicked on grass
-xh01|1.2|Quick one-two soccer passes, two fast kicks
+xh01|1.2|Two quick soccer ball kicks
 xh02|1.4|Long soccer kick, ball flying through the air
 xh03|1.3|Firm soccer pass rolling fast across grass
 xh04|1.2|Quick footsteps dribbling a soccer ball on grass
 xh06|1.5|Fast running footsteps in cleats on grass
 xh07|1.5|Hard long punt of a soccer ball, whoosh
-xh08|1.0|Soft slow soccer pass on grass
+xh08|1.0|Gentle kick of a soccer ball
 xh09|1.4|Soccer ball crossed high, whoosh through the air
 xh10|1.1|Low ground pass, ball rolling on wet grass
 xh11|1.3|Sudden sharp turn of cleats on grass, then running steps
@@ -20,16 +20,16 @@ xh18|1.5|Goalkeeper drop kick, booming punt
 xh19|1.2|Goalkeeper throwing the ball fast, whoosh
 xh20|0.9|Soccer ball caught with both hands
 xh21|1.4|Man grunting while throwing a ball far
-xh22|1.1|Ball bouncing once, then quick running steps
+xh22|1.1|Soccer ball bouncing on grass
 xs00|1.3|Two soccer players colliding, ball knocked away
 xs01|1.1|Soccer ball blocked by a leg near the sideline
-xs02|1.0|Shoulder bump between two running men, cloth thud
+xs02|1.0|Heavy body falling on grass, dull thud
 xs03|1.4|Sliding tackle across wet grass, ball knocked away
 xs04|0.9|Soccer ball stopped dead under a boot
-xs05|1.1|Group of men stepping forward together on grass
+xs05|1.1|Group of people running on grass
 xs06|1.0|Soccer ball headed away hard
 xs07|1.2|Soccer ball cleared high with a powerful kick
-xs08|1.2|Soccer ball rolling off and hitting an advertising board
+xs08|1.2|Ball hitting a hollow wooden board
 xs09|1.2|Soccer ball deflected off a shin, bouncing away
 xs10|1.3|Rushed clumsy kick, ball skidding away
 xs11|1.2|Leather gloves fumbling a ball, ball dropping on grass
@@ -51,7 +51,7 @@ xd12|1.4|Football coach shouting and clapping hands
 xd13|1.3|Stadium crowd rhythmic clapping, short
 xd14|2.0|Two referee whistles, crowd applauding
 xd15|2.6|Three referee whistles ending the match, crowd roaring
-xd16|2.2|Football teams walking out of the tunnel, cleats clicking on concrete
+xd16|2.2|Many people walking in cleats on concrete
 xd17|1.1|Metal coin flipped, ringing and caught in hand
 xv00|1.8|Ball headed hard, then hitting a goal net
 xv01|1.8|Powerful volley kick, then ball hitting a goal net
@@ -65,7 +65,7 @@ xv08|1.7|Heel tap, quick kick, goal net rustling
 xv09|2.2|Booming long distance shot, long whoosh, net shaking
 xv10|2.0|Referee whistle, curling free kick, net swishing
 xv11|1.8|Low shot rolling fast under feet, net rustling
-xv12|1.9|Crowded jump, ball headed, net swishing
+xv12|1.9|Ball hitting a net, net swishing
 xv13|1.7|Single hard penalty kick into the net
 xv14|1.8|Very soft kick, ball gently landing in the net
 xv15|1.8|Scramble of boots, short poke, net rustling
@@ -74,15 +74,15 @@ xv17|1.7|Clumsy deflection off a leg, ball rolling into the net
 xk00|1.3|Soccer ball caught firmly by goalkeeper gloves
 xk01|1.3|Goalkeeper diving, fingertips slapping the ball away
 xk02|1.0|Ball dropping softly into goalkeeper gloves
-xk03|1.3|Goalkeeper rushing out, ball smacking into his chest
-xk04|1.3|Wet ball slapping off gloves and splashing on wet grass
+xk03|1.3|Ball smacking into leather gloves, man grunting
+xk04|1.3|Wet slap and water splash
 xk05|1.5|Hard kick, ball hitting an advertising board far away
 xk06|1.7|Kick, then strong gust of wind
 xk07|1.8|Ball hitting a metal goalpost, loud clang ringing
 xk08|1.0|Soccer ball slamming into a body, dull thud
 xk09|1.2|Shot blocked, ball bouncing away on grass
 xk10|1.1|Two men jumping and bumping, ball glancing off a head
-xk11|0.9|Short pass intercepted, boot stopping the ball
+xk11|0.9|Ball stopped dead by a boot, dull thump
 xk12|1.4|Desperate slide on grass, ball knocked off
 xk13|1.4|Man lunging with a grunt, ball kicked off the goal line
 xk14|1.1|Free kick smacking into a wall of players
@@ -99,7 +99,7 @@ xt02|2.4|Football fans chanting and jumping happily
 xt03|1.8|Stadium crowd whistling at a cheater
 xt04|1.8|Stadium crowd whistling impatiently
 xt05|1.5|Group of football players shouting in protest
-xt06|1.2|Ball slapping against a bare hand, players shouting
+xt06|1.2|Slap of a ball on a bare hand
 xt07|1.8|Crowd rising with excitement, stomping feet on metal stands
 xt08|2.4|Stadium crowd clapping and chanting rhythmically with drums
 xt09|1.5|Exhausted man panting heavily after running

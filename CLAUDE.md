@@ -24,7 +24,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 
 ## Yapı
 - src/cekirdek/masa.js: oyun modülü sözleşmesi (dosya başında), olaylar (b.yap → "Defne attı" / "attın"), hamle denetimi, kişiye özel görünüm.
-- src/oyunlar/*.js: 36 oyun; her biri kur, hamleler, dogrula?, serbest?, oyna, bot(0 kolay 1 orta 2 zor), gorunum. index.js listeler.
+- src/oyunlar/*.js: 37 oyun; her biri kur, hamleler, dogrula?, serbest?, oyna, bot(0 kolay 1 orta 2 zor), gorunum. index.js listeler.
   gorunum → {durum, oyuncular[], bolgeler[], eylemler[], bilgi, duzen}. Bölge türleri src/arayuz/bolgeler.js'te:
   sira (coklu, grup, istaka, masa, el, kolon, buyuk, tekOge), siralar (satirlar), tahta dogrudan (tek adımlık hamle listesi), mangala (benim, rakip, hz), liste, tahta (gidis: kaynak → hedef), tavla, dort, zincir, perler, tombala, yol, kizma, emlak, kelime, harfler, soru.
 - src/cekirdek/sunucu.js: SunucuCekirdegi (hesap, lobi, masa, sohbet, arkadaş, engel, şikâyet, davet, seviye). Telefonda src/sunucu/yerel.js
@@ -235,6 +235,12 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   kupada maçlar aynı anda, her biri kendi hızında (`d.maclar`), maçı süren öbür maçlardan yalnız tur atlayanı duyar. Söz tablosu SOZ: [yapanın, rakibinin, izleyenin duyduğu, ses]. Benim yorumlarım duduk.js başında; savunan ceza sahasında tek dokunuşta savunma + açılan listede kaleci seçer.
   Yüzdeler şartnameninkidir, ayarlananlar: son adamın penaltısı 35 yerine 22, uzun top ve uzaktan şut biraz düşük, hava markajı vuruşa göre 12 ile 26. Botlar yumuşak en iyi cevap (`karisik`) oynar. Botlarla: maç başına 2,2 gol, 35 pozisyon, yüzde 35 beraberlik; dizilişler ve tarzlar yüzde 46 ile 55 arası.
   Golde ve kaçan şutta tribün ikinci sestir (tema.js DD_TRIBUN). Saha çizimi `tur: 'saha'`, hep altı karta göre ölçülür, yeri oynamaz. 113 ses ve 3 stadyum ortamı bizim (duduk.txt, dudukortam.txt, duduses.py), `x` paketinde; ölçümle seçildi, kulakla dinlenmedi. `surum: 27`. TELEFONDA DENENMEDİ. testler/duduk.test.js.
+
+- 27.0 (30 Aralık, Murat kendi tasarımını yazısız gönderdi: kure_avcisi_tasarim.zip; Son Düdük ile aynı sürümde): Küre Avcısı (src/oyunlar/kuresim.js motor, kureveri.js veriler, kure.js masa akışı, src/ekran/Kure.js + Kureler.js çizim, src/ses/kuresoz.js sözler ve ses sırası; şartname belgeler/KURE-AVCISI*.md).
+  Üçüncü gerçek zamanlı oyun, tek kişiyle de başlar (enAz 1). Nişan telefonda hesaplanır, atış sunucuda işler: iki yan aynı motoru kullanır, kuresim.js değişirse SUNUCU DA yenilenmeli, yoksa okunan ile olan ayrılır.
+  Benim eklerim: yarışta ve son kademede on atışta bir tavan iner (yoksa maç bitmiyordu); tek kişilik sonuçta kazandın sesi yok. Yapılmayanlar: zorluk ayarı (9.0 kuralı), anlatım ayrıntısı ayarı. Botlarla: tek kişilik oyun ortalama 185 atış, yarış 6 dakika.
+  Sesler 211 tarif (kure.txt, kureses.py), `z` paketinde; ölçümle seçildi, kulakla dinlenmedi. Paket boyu 20'den 60'a çıktı (listele.py): dosya sayısı 1000 sınırından uzaklaştı, telefonlar eski paketleri bir kez yeniden indirir.
+  Canlı oyun bitince son söz sonuç başlığında okunur (Masa.js `gorulen`), öbür canlı oyunlarda da. TELEFONDA DENENMEDİ. testler/kure.test.js.
 
 ## Ses kuralı
 - Murat (27 Aralık): "bu kuralı mevcut tüm oyunlara uygulayıp yeniden efektler üretmelisin ve bundan sonra da". Bütün oyunlarda ses tarifi kartın, taşın, hamlenin oyunda yaptığı işe göre yazılır (belgeler/SES-TEMALARI.md "Ses tarifi yazma kuralı"). Yeni oyunda sorulmadan uygulanır.
