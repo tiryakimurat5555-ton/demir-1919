@@ -1849,3 +1849,828 @@ Son operasyon
 Henüz operasyon yapılmadı
 P {0} yollayamadı, hedef {1} kare uzakta, menzili {2}
 P {0} yollayamadı, hedef {1} kare uzakta
+Almanya’nın başkenti neresidir?
+Frankfurt
+İtalya’nın başkenti neresidir?
+Avusturya’nın başkenti neresidir?
+Salzburg
+Zürih
+Çin’in başkenti neresidir?
+Şanghay
+Hong Kong
+Hindistan’ın başkenti neresidir?
+Yeni Delhi
+Mumbai
+Kalküta
+Amerika Birleşik Devletleri’nin başkenti neresidir?
+Brezilya’nın başkenti neresidir?
+Brasilia
+Rio de Janeiro
+İsveç’in başkenti neresidir?
+Göteborg
+Finlandiya’nın başkenti neresidir?
+Tallinn
+İrlanda’nın başkenti neresidir?
+Dublin
+Edinburgh
+Yeni Zelanda’nın başkenti neresidir?
+Kenya’nın başkenti neresidir?
+Addis Ababa
+Fas’ın başkenti neresidir?
+Kazablanka
+Marakeş
+Tanca
+Peru’nun başkenti neresidir?
+Cusco
+Bogota
+Tayland’ın başkenti neresidir?
+Hanoi
+Manila
+İsviçre’nin başkenti olarak kabul edilen şehir hangisidir?
+Bern
+Cenevre
+Basel
+Belçika’nın başkenti neresidir?
+Brüksel
+Anvers
+Brugge
+Amsterdam
+Hırvatistan’ın başkenti neresidir?
+İzlanda’nın başkenti neresidir?
+Reykjavik
+Küba’nın başkenti neresidir?
+Havana
+Santo Domingo
+Romanya’nın başkenti neresidir?
+Dünyanın en büyük sıcak çölü hangisidir?
+Sahra
+Dünyanın en büyük adası hangisidir?
+Grönland
+Madagaskar
+Borneo
+Yeni Gine
+Dünyanın en derin gölü hangisidir?
+Baykal Gölü
+Victoria Gölü
+Tanganika Gölü
+Superior Gölü
+Dünyanın en derin okyanus çukuru hangisidir?
+Mariana Çukuru
+Porto Riko Çukuru
+Japonya Çukuru
+Peru Şili Çukuru
+Büyük Kanyon hangi ülkededir?
+Meksika
+Machu Picchu hangi ülkededir?
+Peru
+Bolivya
+Şili
+Tac Mahal hangi ülkededir?
+Hindistan
+Pakistan
+İran
+Nepal
+Kayalara oyulmuş Petra kenti hangi ülkededir?
+Ürdün
+Lübnan
+Suriye
+Irak
+Angkor Wat tapınağı hangi ülkededir?
+Kamboçya
+Kolezyum hangi şehirdedir?
+Eyfel Kulesi hangi şehirdedir?
+Özgürlük Heykeli hangi şehirdedir?
+Sagrada Família kilisesi hangi şehirdedir?
+Big Ben saat kulesi hangi şehirdedir?
+Uluru adlı dev kaya hangi ülkededir?
+Namibya
+Yeni Zelanda
+Güney Afrika
+Fuji Dağı hangi ülkededir?
+Güney Kore
+Endonezya
+Filipinler
+Kilimanjaro Dağı hangi ülkededir?
+Tanzanya
+Uganda
+Etiyopya
+Nijerya
+Avrupa ile Afrika’yı birbirinden ayıran boğaz hangisidir?
+Cebelitarık Boğazı
+Hürmüz Boğazı
+Bering Boğazı
+Malakka Boğazı
+Asya ile Kuzey Amerika’yı birbirinden ayıran boğaz hangisidir?
+Macellan Boğazı
+Süveyş Kanalı hangi iki denizi birleştirir?
+Akdeniz ve Kızıldeniz
+Karadeniz ve Akdeniz
+Kızıldeniz ve Karadeniz
+Akdeniz ve Hazar Denizi
+Panama Kanalı hangi iki okyanusu birleştirir?
+Atlas ve Büyük Okyanus
+Atlas ve Hint Okyanusu
+Hint Okyanusu ve Büyük Okyanus
+Arktik ve Atlas Okyanusu
+Londra’nın içinden geçen nehir hangisidir?
+Thames
+Sen Nehri
+Ren Nehri
+Tuna Nehri
+Paris’in içinden geçen nehir hangisidir?
+Loire
+Tuna Nehri hangi denize dökülür?
+Baltık Denizi
+Kuzey Denizi
+Everest hangi iki ülkenin sınırındadır?
+Nepal ve Çin
+Hindistan ve Pakistan
+Nepal ve Hindistan
+Çin ve Moğolistan
+Kanada’nın iki resmî dili hangileridir?
+İngilizce ve Fransızca
+İngilizce ve İspanyolca
+Fransızca ve Almanca
+İngilizce ve Portekizce
+Meksika’da en çok konuşulan dil hangisidir?
+Avusturya’da en çok konuşulan dil hangisidir?
+Almanca
+Macarca
+Amerika Birleşik Devletleri kaç eyaletten oluşur?
+Kutup ayıları doğada nerede yaşar?
+Kuzey Kutbu’nda
+Güney Kutbu’nda
+Alpler’de
+And Dağları’nda
+Dünyayı kuzey ve güney yarım küreye ayıran çizginin adı nedir?
+Ekvator
+Yengeç Dönencesi
+Oğlak Dönencesi
+Kutup Dairesi
+Başlangıç meridyeni hangi şehirden geçer?
+Karada dünyanın en uzun sıradağları hangisidir?
+And Dağları
+Himalayalar
+Alpler
+Kayalık Dağlar
+Etna Yanardağı hangi adadadır?
+Korsika
+Haritadaki biçimi çizmeye benzetilen ülke hangisidir?
+Norveç
+Madagaskar hangi okyanustadır?
+Himalaya Dağları hangi kıtadadır?
+Titanik hangi yıl battı?
+Titanik neye çarparak battı?
+Buzdağına
+Mayına
+Kayalıklara
+Başka bir gemiye
+Avrupa’da hareketli harflerle baskıyı başlatan mucit kimdir?
+Martin Luther
+Buhar makinesini geliştirerek sanayide yaygınlaşmasını sağlayan mucit kimdir?
+Amerika Birleşik Devletleri Bağımsızlık Bildirgesi hangi yıl kabul edildi?
+Amerika Birleşik Devletleri’nin ilk başkanı kimdir?
+Amerikan İç Savaşı sırasında ülkenin başkanı kimdi?
+Birinci Dünya Savaşı hangi yıl bitti?
+Fransız Devrimi’nin başında halkın bastığı hapishane hangisidir?
+Bastille
+Londra Kulesi
+Robben Adası
+Napolyon son büyük yenilgisini hangi savaşta aldı?
+Jena
+Napolyon hangi adada öldü?
+Saint Helena
+Elba
+Eski Mısır hükümdarlarına ne denirdi?
+Firavun
+Çar
+Sezar
+Samuray
+Giza’daki en büyük piramit hangi firavun için yapıldı?
+Keops
+Tutankamon
+Kleopatra
+Nefertiti
+Roma İmparatorluğu’nun ilk imparatoru kimdir?
+Augustus
+Neron
+Marcus Aurelius
+Trajan
+Vezüv Yanardağı’nın patlamasıyla küller altında kalan kent hangisidir?
+Pompeii
+Kartaca
+Sparta
+Babil
+Ordusuyla Hindistan’a kadar ilerleyen Makedonya kralı kimdir?
+Büyük İskender
+Jül Sezar
+Hannibal
+Perikles
+Moğol İmparatorluğu’nun kurucusu kimdir?
+Cengiz Han
+Kubilay Han
+Attila
+Timur
+Avrupa’ya akınlarıyla tanınan Hun hükümdarı kimdir?
+Afrika’yı dolaşarak deniz yoluyla Hindistan’a ulaşan Portekizli kâşif kimdir?
+Vasco da Gama
+Amerigo Vespucci
+Dünyanın çevresini ilk kez dolaşan seferi başlatan denizci kimdir?
+Macellan
+Kristof Kolomb
+Çin’e yolculuğunu anlatan Venedikli gezgin kimdir?
+Machu Picchu’yu hangi uygarlık kurdu?
+İnkalar
+Aztekler
+Mayalar
+Olmekler
+Kâğıt ilk olarak hangi ülkede yapıldı?
+Antik Olimpiyat Oyunları hangi ülkede doğdu?
+Dinamiti icat eden, adına ödüller verilen bilim insanı kimdir?
+Güney Afrika’nın ilk siyahi cumhurbaşkanı kimdir?
+Hindistan’ın bağımsızlığı için şiddetsiz direnişe önderlik eden kimdir?
+Dalai Lama
+“Bir hayalim var” konuşmasını yapan kimdir?
+Motorlu uçakla ilk denetimli uçuşu kimler yaptı?
+Wright kardeşler
+Montgolfier kardeşler
+Lumière kardeşler
+Grimm kardeşler
+İlk sıcak hava balonunu uçurmalarıyla tanınan kardeşler kimlerdir?
+1895’te Paris’te ilk ücretli film gösterimini yapan kardeşler kimlerdir?
+Uzaya gönderilen ilk yapay uydu hangisidir?
+Sputnik 1
+Uzaya çıkan ilk kadın kimdir?
+İnsanları Ay’a ilk indiren uzay görevi hangisidir?
+Atlas Okyanusu’nu uçakla tek başına geçen ilk kadın kimdir?
+Sovyetler Birliği hangi yıl dağıldı?
+Birleşmiş Milletler hangi yıl kuruldu?
+Normandiya Çıkarması hangi yıl yapıldı?
+Vikingler hangi bölgeden yola çıkmıştır?
+İskandinavya
+Balkanlar
+İber Yarımadası
+Sibirya
+Rönesans hangi ülkede başladı?
+Samuraylar hangi ülkenin savaşçılarıydı?
+Moğolistan
+Potasyumun kimyasal simgesi nedir?
+Sodyumun kimyasal simgesi nedir?
+Bakırın kimyasal simgesi nedir?
+Kurşunun kimyasal simgesi nedir?
+Evrende en çok bulunan element hangisidir?
+Uçan balonları doldurmakta kullanılan, havadan hafif ve yanmayan gaz hangisidir?
+Ozonun kimyasal formülü nedir?
+Kuru buz hangi maddenin katı hâlidir?
+Saf suyun pH değeri yaklaşık kaçtır?
+Limona ekşi tadını veren asit hangisidir?
+Sitrik asit
+Asetik asit
+Sülfürik asit
+Laktik asit
+Demirin paslanması için suyla birlikte hangi gaz gerekir?
+En sert doğal mineral hangisidir?
+Elmas
+Kuvars
+Topaz
+Talk
+Periyodik tablonun ilk biçimlerinden birini hazırlayan Rus kimyacı kimdir?
+Dmitri Mendeleyev
+Ivan Pavlov
+DNA molekülünün biçimi neye benzer?
+Çift sarmal
+Küp
+Halka
+Düz çubuk
+Hücrede enerji üreten yapı hangisidir?
+Mitokondri
+Ribozom
+Hücre zarı
+Koful
+İnsanın vücut hücrelerinde genellikle kaç kromozom vardır?
+İnsan vücudunun en uzun kemiği hangisidir?
+Uyluk kemiği
+Kaval kemiği
+Kaburga
+Köprücük kemiği
+İnsan vücudunun en küçük kemiği nerededir?
+Kulakta
+Burunda
+Ayakta
+El bileğinde
+İnsan kalbinde kaç odacık vardır?
+Kanda oksijen taşıyan hücreler hangileridir?
+Alyuvarlar
+Akyuvarlar
+Trombositler
+Sinir hücreleri
+C vitamini eksikliği hangi hastalığa yol açar?
+İskorbüt
+Raşitizm
+Sıtma
+Grip
+Gözün renkli bölümünün adı nedir?
+İris
+Kornea
+Retina
+Göz merceği
+Yapraklara yeşil rengini veren madde hangisidir?
+Klorofil
+Hemoglobin
+Melanin
+Keratin
+Saç ve tırnakların başlıca proteini hangisidir?
+İnsülin
+Gluten
+Bitkiler suyu topraktan hangi bölümüyle alır?
+Kökleriyle
+Çiçekleriyle
+Meyveleriyle
+Tohumlarıyla
+Tırtıl büyüyünce neye dönüşür?
+Örümcek
+Solucan
+Ahtapotun kaç kolu vardır?
+Ahtapotun kaç kalbi vardır?
+Yetişkin bir böceğin kaç bacağı vardır?
+Gerçek anlamda uçabilen tek memeli hangisidir?
+Yarasa
+Penguen
+Sincap
+Yunus
+Yumurtlayan memeli hangisidir?
+Ornitorenk
+Uçamayan kuş hangisidir?
+Martı
+Köpekbalığının iskeleti neyden oluşur?
+Kıkırdak
+Kemik
+Kabuk
+Boynuz
+Güneş sisteminin en sıcak gezegeni hangisidir?
+Güneş nedir?
+Gezegen
+Uydu
+Kuyruklu yıldız
+İçinde bulunduğumuz gökadanın adı nedir?
+Samanyolu
+Andromeda
+Orion
+Büyük Ayı
+Dünya, Güneş çevresindeki bir turunu yaklaşık kaç günde tamamlar?
+Güneş ışığı Dünya’ya yaklaşık ne kadar sürede ulaşır?
+8 dakika
+8 saniye
+8 saat
+8 gün
+Denizlerdeki gelgitin başlıca nedeni nedir?
+Ay’ın çekimi
+Rüzgâr
+Depremler
+Yağmur
+Halley Kuyruklu Yıldızı Dünya’dan yaklaşık kaç yılda bir görülür?
+Satürn’ün en büyük uydusu hangisidir?
+2006’da gezegen sayılmaktan çıkarılıp cüce gezegen kabul edilen hangisidir?
+Plüton
+Elektrik direncinin birimi nedir?
+Frekansın birimi nedir?
+Hertz
+Gücün birimi nedir?
+Ses düzeyi hangi birimle ölçülür?
+Desibel
+Lümen
+Ses havada saniyede yaklaşık kaç metre yol alır?
+Bir mıknatısın kaç kutbu vardır?
+Einstein’ın E eşittir m c kare denkleminde c neyi gösterir?
+Işık hızını
+Kütleyi
+Enerjiyi
+Sıcaklığı
+Genetik biliminin kurucusu sayılan, bezelyelerle çalışan bilim insanı kimdir?
+Çiçek hastalığına karşı aşıyı geliştiren hekim kimdir?
+Dünya’nın Güneş çevresinde döndüğünü savunan, 1543’te kitabı yayımlanan gök bilimci kimdir?
+Nikolas Kopernik
+Aristoteles
+X ışınlarını bulan bilim insanı kimdir?
+Hamamda suyun kaldırma kuvvetini bulup “Evreka” dediği anlatılan bilgin kimdir?
+Arşimet
+Öklid
+Pisagor
+Depremleri inceleyen bilim dalı hangisidir?
+Sismoloji
+Meteoroloji
+Botanik
+Arkeoloji
+Bitkileri inceleyen bilim dalı hangisidir?
+Zooloji
+Astronomi
+Kuşları inceleyen bilim dalı hangisidir?
+Ornitoloji
+Entomoloji
+Paleontoloji
+Yanardağdan yeryüzüne çıkan erimiş kayaya ne denir?
+Granit
+Mermer
+Kömür
+World Wide Web’i geliştiren bilim insanı kimdir?
+Bilgisayarda bir bayt kaç bittir?
+Frankenstein romanının yazarı kimdir?
+Drakula romanının yazarı kimdir?
+Gurur ve Önyargı romanının yazarı kimdir?
+Bin Dokuz Yüz Seksen Dört romanının yazarı kimdir?
+Yüzüklerin Efendisi’nin yazarı kimdir?
+Harry Potter kitaplarının yazarı kimdir?
+Sherlock Holmes’u yaratan yazar kimdir?
+Dedektif Hercule Poirot’yu yaratan yazar kimdir?
+Oliver Twist’in yazarı kimdir?
+Beyaz balinayı anlatan Moby Dick’in yazarı kimdir?
+Tom Sawyer’ın Maceraları’nın yazarı kimdir?
+Yaşlı Adam ve Deniz’in yazarı kimdir?
+Yüzyıllık Yalnızlık romanının yazarı kimdir?
+Bir sabah böceğe dönüşen adamı anlatan Dönüşüm’ün yazarı kimdir?
+İlahi Komedya’nın yazarı kimdir?
+Boccaccio
+Faust’un yazarı kimdir?
+İlyada destanı kime mal edilir?
+Platon
+Ezop
+Madame Bovary’nin yazarı kimdir?
+Robinson Crusoe’nun yazarı kimdir?
+Alice Harikalar Diyarında’nın yazarı kimdir?
+Küçük Deniz Kızı ve Çirkin Ördek Yavrusu masallarının yazarı kimdir?
+Pinokyo yalan söyleyince neresi uzar?
+Burnu
+Kulakları
+Kolları
+Saçı
+Çığlık tablosu kime aittir?
+Öpücük adlı, altın yapraklarla süslü tablo hangi ressamındır?
+Eriyen saatleriyle tanınan Belleğin Azmi tablosu kime aittir?
+İnci Küpeli Kız tablosu kime aittir?
+Nilüferler tabloları kime aittir?
+Son Akşam Yemeği duvar resmi kime aittir?
+Raffaello
+Sistina Şapeli’nin tavanındaki resimler kime aittir?
+Düşünen Adam heykeli kime aittir?
+Louvre Müzesi hangi şehirdedir?
+Prado Müzesi hangi şehirdedir?
+Sihirli Flüt operasının bestecisi kimdir?
+İşitme yetisini yitirdiği hâlde beste yapmayı sürdüren besteci kimdir?
+Carmen operasının bestecisi kimdir?
+Fındıkkıran balesinin bestecisi kimdir?
+The Beatles hangi şehirde kuruldu?
+Bohemian Rhapsody hangi grubun şarkısıdır?
+Thriller albümü hangi sanatçınındır?
+Flamenko hangi ülkeyle anılır?
+Tango hangi ülkeyle özdeşleşmiştir?
+Arjantin
+Küba
+Nota yazılan portede kaç çizgi vardır?
+Aşağıdaki yaylı çalgılardan sesi en ince olan hangisidir?
+Keman
+Viyola
+Çello
+Kontrbas
+İlk modern Olimpiyat Oyunları hangi yıl yapıldı?
+İlk modern Olimpiyat Oyunları hangi şehirde yapıldı?
+Beyzbolda bir takım sahada kaç oyuncuyla savunma yapar?
+Buz hokeyinde bir takım, kaleciyle birlikte buzda kaç oyuncuyla oynar?
+On beşli ragbide bir takım kaç oyuncuyla oynar?
+Su topunda bir takım, kaleciyle birlikte suda kaç oyuncuyla oynar?
+Standart bir golf sahasında kaç delik vardır?
+Boksta yere düşen boksörün kalkması için kaça kadar sayılır?
+Teniste bir yılda kaç Grand Slam turnuvası oynanır?
+Roland Garros tenis turnuvası hangi zeminde oynanır?
+Toprak kort
+Çim kort
+Sert kort
+Halı kort
+Judo hangi ülkede doğdu?
+Tekvando hangi ülkede doğdu?
+Kore
+Dövüş, dans ve müziği birleştiren capoeira hangi ülkede doğdu?
+Portekiz
+Futbolda ilk Dünya Kupası’na hangi ülke ev sahipliği yaptı?
+Futbolda ilk Dünya Kupası hangi yıl yapıldı?
+Efsane futbolcu Pelé hangi ülkenin millî takımında oynadı?
+Diego Maradona hangi ülkenin millî takımında oynadı?
+Motor yarışlarında damalı bayrak ne anlama gelir?
+Yarış bitti
+Yarış başladı
+Pistte tehlike var
+Yağmur başladı
+Dekatlon kaç yarışmadan oluşur?
+Triatlonda hangisi yoktur?
+Atıcılık
+Koşu
+Bisiklet
+Michael Phelps hangi sporda ünlenmiştir?
+Basketbol
+Muhammed Ali hangi sporda ünlenmiştir?
+Boks
+Güreş
+Michael Jordan hangi sporda ünlenmiştir?
+Buz üzerinde taş kaydırıp önünü süpürerek oynanan spor hangisidir?
+Hokey
+Futbolda penaltı noktası kaleye yaklaşık kaç metre uzaktadır?
+Bir oyuncunun aynı maçta üç gol atmasına ne denir?
+Hat-trick
+Ofsayt
+Smaç
+Röveşata
+Olimpik yüzme havuzu kaç metre uzunluğundadır?
+Dartta tam ortadaki iç daireyi vuran kaç puan alır?
+Bir dakikada kaç saniye vardır?
+Bir yılda 31 gün çeken kaç ay vardır?
+Karenin iç açılarının toplamı kaç derecedir?
+Çemberin çevresinin çapına oranını gösteren sayı hangisidir?
+Altın oran
+Sıfır
+Sonsuz
+7 ile 8’in çarpımı kaçtır?
+200’ün yüzde 10’u kaçtır?
+Bir küpün kaç yüzü vardır?
+Standart bir zarda karşılıklı iki yüzün toplamı kaçtır?
+Roma rakamıyla M kaçtır?
+Roma rakamıyla V kaçtır?
+Kırmızı ile beyaz karışınca hangi renk olur?
+Mavi ile kırmızı boya karışınca hangi renk olur?
+Trafik ışığında dur anlamına gelen renk hangisidir?
+Jokerler sayılmazsa bir iskambil destesinde kaç kart vardır?
+Artık yıl genellikle kaç yılda bir gelir?
+Rusya’nın para birimi nedir?
+Ruble
+Çin’in para birimi nedir?
+Meksika’nın para birimi nedir?
+Peso
+Güney Kore’nin para birimi nedir?
+Paella hangi ülkenin yemeğidir?
+Taco hangi ülkenin yemeğidir?
+Baharatlı lahana turşusu kimchi hangi ülkeyle anılır?
+Gulaş hangi ülkenin yemeği olarak bilinir?
+Macaristan
+Guacamole sosunun ana malzemesi nedir?
+Avokado
+Bezelye
+Salatalık
+Ispanak
+Humusun ana malzemesi nedir?
+Nohut
+Mercimek
+Patates
+Tofu hangi bitkiden yapılır?
+Soya fasulyesi
+Çikolatanın ana maddesi hangi bitkiden gelir?
+Kakao
+Kahve
+Vanilya
+Tarçın
+Ekmek hamurunu kabartan nedir?
+Maya
+Zeytinyağı
+Karabiber
+Limon suyu
+Bir çiçekten elle toplanan, en pahalı baharat olarak bilinen hangisidir?
+Safran
+Kimyon
+Kanada bayrağındaki yaprak hangi ağacın yaprağıdır?
+Akçaağaç
+Meşe
+Çınar
+Söğüt
+Deve hörgücünde ne depolar?
+Suyu
+Kan
+Dev pandanın başlıca besini nedir?
+Bambu
+Bal
+Okaliptüs yaprağı
+Koalanın başlıca besini nedir?
+Karada yaşayan en büyük hayvan hangisidir?
+Afrika fili
+Su aygırı
+Gergedan
+En uzun boylu hayvan hangisidir?
+Dalışta en hızlı olan kuş hangisidir?
+Gökdoğan
+Kırlangıç
+Yunan mitolojisinde tanrıların kralı kimdir?
+Poseidon
+Apollon
+Hermes
+Yunan mitolojisinde denizlerin tanrısı kimdir?
+Ares
+Hades
+Yunan mitolojisinde aşk ve güzellik tanrıçası kimdir?
+Afrodit
+Athena
+Hera
+Artemis
+Medusa’nın saçları neydi?
+Yılan
+Alevler
+Yosun
+Tüy
+İskandinav mitolojisinde Thor’un silahı nedir?
+Çekiç
+Kılıç
+Mızrak
+Yay
+Yunan alfabesinin ilk harfi hangisidir?
+Alfa
+Beta
+Gama
+Omega
+Yunan alfabesinin son harfi hangisidir?
+Kiril alfabesiyle yazılan dil hangisidir?
+Rusça
+Yunanca
+Arapça
+Japonca
+Mors alfabesinde S harfi nasıl yazılır?
+Üç nokta
+Üç çizgi
+Bir nokta
+Bir çizgi
+Dünya Kadınlar Günü hangi tarihtedir?
+8 Mart
+14 Şubat
+1 Mayıs
+Sevgililer Günü hangi tarihtedir?
+Ellinci evlilik yıl dönümü hangi madenle anılır?
+Altınla
+Gümüşle
+Demirle
+Bakırla
+Helen Keller’ın öğretmeni kimdi?
+İlk Paralimpik Oyunlar 1960’ta hangi şehirde yapıldı?
+Görme engelli müzisyen Ray Charles en çok hangi çalgıyla tanınır?
+Piyano
+Gitar
+Davul
+Görme engelli tenor Andrea Bocelli hangi ülkedendir?
+NVDA ekran okuyucusu hangi işletim sisteminde çalışır?
+Braille yazıda l harfi kaç noktadan oluşur?
+Perkins makinesi ne için kullanılır?
+Braille yazmak için
+Ses kaydetmek için
+Para saymak için
+Dikiş dikmek için
+Körler futbolunda bir takım, kaleciyle birlikte sahada kaç oyuncuyla oynar?
+Louis Braille’e esin veren gece yazısını kim geliştirdi?
+İnternet sitelerinin erişilebilirlik kurallarını anlatan kılavuzun kısaltması nedir?
+Satrançta atın gidişi hangi harfe benzetilir?
+Abraham Lincoln
+Agatha Christie
+Alan Turing
+Alcatraz
+Aldous Huxley
+Alfred Nobel
+Amelia Earhart
+Android
+Anne Sullivan
+Antoine Lavoisier
+Apollo 11
+Apollo 13
+Apollo 17
+Apollo 8
+Arthur Conan Doyle
+Atacama
+Auckland
+Austerlitz
+Bangalore
+Bangkok
+Barack Obama
+Belfast
+Benjamin Franklin
+Bill Gates
+Bowling
+Bram Stoker
+CO2
+Ca
+Christchurch
+Co
+Cork
+Cr
+Curling
+Delta
+Desmond Tutu
+Dubrovnik
+Edgar Allan Poe
+Edvard Munch
+Edwin Hubble
+Elvis Presley
+Ernest Hemingway
+Explorer 1
+Florence Nightingale
+Franz Kafka
+Frida Kahlo
+Friedrich Schiller
+George Orwell
+George Washington
+Georges Bizet
+Georges Simenon
+Giacomo Puccini
+Gobi
+Graz
+Gustav Klimt
+Gustave Flaubert
+H2O
+HTML
+Hans Christian Andersen
+Heinrich Heine
+Herman Melville
+Hermann Hesse
+Hubble
+Io
+Isabel Allende
+James Cook
+James Watt
+Jane Austen
+Johannes Gutenberg
+Johannes Vermeer
+John Steinbeck
+Jonathan Swift
+K
+Kalahari
+Kampala
+Kelvin
+Kingston
+Kofi Annan
+Ku
+La Fontaine
+Laos
+Led Zeppelin
+Lewis Carroll
+Mae Jemison
+Mahatma Gandhi
+Marco Polo
+Marengo
+Maria Montessori
+Mark Twain
+Martin Luther King
+Mary Shelley
+Michael Jackson
+Mombasa
+Na
+Nairobi
+Nelson Mandela
+Nuuk
+O2
+O3
+Oscar Wilde
+PDF
+Pablo Neruda
+Phuket
+Pi
+Pink Floyd
+Po
+Prince
+Pt
+Queen
+Quito
+Ra
+Rabat
+Rabindranath Tagore
+Ray Bradbury
+Real
+Rembrandt
+Roald Dahl
+Rowling
+Sally Ride
+Salvador
+San Juan
+Si
+Sigma
+Sigmund Freud
+Sn
+So
+Split
+Steve Jobs
+Stevie Wonder
+São Paulo
+Tampere
+The Beatles
+Theodore Roosevelt
+Thomas Jefferson
+Thomas Mann
+Tim Berners-Lee
+Tolkien
+USB
+Uruguay
+Virginia Woolf
+Voyager 1
+WCAG
+Washington
+Waterloo
+Wellington
+Wilhelm Röntgen
+Windows
+Zagreb
+Zeus
+iOS
+macOS
+300 bin
+30 bin
+3 milyon
+150 bin

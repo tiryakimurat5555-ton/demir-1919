@@ -242,6 +242,9 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   Sesler 211 tarif (kure.txt, kureses.py), `z` paketinde; ölçümle seçildi, kulakla dinlenmedi. Paket boyu 20'den 60'a çıktı (listele.py): dosya sayısı 1000 sınırından uzaklaştı, telefonlar eski paketleri bir kez yeniden indirir.
   Canlı oyun bitince son söz sonuç başlığında okunur (Masa.js `gorulen`), öbür canlı oyunlarda da. TELEFONDA DENENMEDİ. testler/kure.test.js.
 
+- 27.1 (30 Aralık, Murat: "Bilgi yarışması oyunumuza her dile çevrilecek, yani global geçerliliği olan 200/300 soru daha ekler misin. Soruların şıkları hep aynı düzende olmasın"): 288 yeni soru, toplam 572. Yeni soru hep listenin SONUNA eklenir (süren oyun soruyu sırasıyla tutar), her ülkede geçerli ve değişmeyen bilgi olur.
+  Şıklar zaten her soruda karışıyordu (ölçüldü: dört harf de yüzde 25). Benim ekim: aynı masada sorulan soru konu tükenene dek yeniden gelmez (`m.sorulan`). Şıklarda yanlış çeviriler düzeldi (At satranç taşı, Fil "Bishop", Al "Buy", Mısır ülke diye çevriliyordu; `bilgi` satırları <dil>-oyun.tsv'de). testler/bilgi.test.js.
+
 ## Ses kuralı
 - Murat (27 Aralık): "bu kuralı mevcut tüm oyunlara uygulayıp yeniden efektler üretmelisin ve bundan sonra da". Bütün oyunlarda ses tarifi kartın, taşın, hamlenin oyunda yaptığı işe göre yazılır (belgeler/SES-TEMALARI.md "Ses tarifi yazma kuralı"). Yeni oyunda sorulmadan uygulanır.
 
@@ -257,7 +260,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - Murat (26 Aralık): "Dakika yemeyen güncellemeleri bana tekrardan sormadan yayınlayabilirsin… düzelttikten sonra tekrar sormana gerek yok". İstediği düzeltme bitip sınanınca main'e sormadan gönderilir (bu depo herkese açık, dakika gitmez).
   Kapsam yalnız uygulama güncellemesi: sunucu yenilemesi (gizli Deneme deposu, yaklaşık 2 dakika) ve APK derlemesi için yine sorulur.
 - Murat (27 Aralık): "Dakika harcayan güncellemeleri biriktirip toptan göndeririz". Sunucu işi bitince hemen yenileme teklif etme; burada biriktir, o isteyince ya da birkaç iş olunca tek seferde sor.
-  SUNUCUDA BEKLEYEN: yok. 30 Aralık 11.30 dolayında 27.0 ile hepsi yüklendi.
+  SUNUCUDA BEKLEYEN: 27.1 Bilgi Yarışması soruları (sorular sunucudan gelir, yüklenmeden görünmez).
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,
   EXPO_GO_BAGLANTISI satırı. Anahtar yoksa atlar; o zaman Expo iş akışı yayin.yml (mcp workflow_run).
 - runtimeVersion = sürüm 1.0.0. Aethelis APK'sı main kanalı 0.1.0'da; ona güncelleme gitmez.

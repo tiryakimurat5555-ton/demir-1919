@@ -26,7 +26,10 @@ export default {
   ],
   kur(b) {
     const h = SORULAR.map((_, i) => i).filter((i) => b.ayar.konu === 'hepsi' || SORULAR[i][0] === b.ayar.konu);
-    Object.assign(b.d, { liste: b.karistir(h).slice(0, +b.ayar.soru), no: 0, puan: b.m.koltuklar.map(() => 0), seri: b.m.koltuklar.map(() => 0), dogru: b.m.koltuklar.map(() => 0) });
+    // Aynı masada sorulmuş soru, konunun soruları tükenene dek yeniden gelmez
+    const eski = new Set(b.m.sorulan || []), taze = b.karistir(h.filter((i) => !eski.has(i))), n = Math.min(+b.ayar.soru, h.length), liste = [...taze, ...b.karistir(h.filter((i) => eski.has(i)))].slice(0, n);
+    b.m.sorulan = taze.length < n ? [...(b.m.sorulan || []).filter((i) => !h.includes(i)), ...liste] : [...eski, ...liste];
+    Object.assign(b.d, { liste, no: 0, puan: b.m.koltuklar.map(() => 0), seri: b.m.koltuklar.map(() => 0), dogru: b.m.koltuklar.map(() => 0) });
     yeni(b);
   },
   hamleler: (d, k, b) => [0, 1, 2, 3, ...(b.ayar.yanlis === 'eksi' ? [4] : [])].map((i) => ({ k: 'cevap', i })), // 4: pas
