@@ -3,7 +3,7 @@ rhkule0|1.0|Heavy net thrown through the air, whoosh, ropes snapping tight
 rhkule1|0.9|Ballista firing a heavy bolt, wood snap and chain whoosh
 rhkule2|1.0|Lightning striking a metal rod, electric crackle
 rhkule3|1.3|Lava and fire pouring down, sizzling roar
-rhkule4|0.8|Large glass mirror ringing, shot bouncing off
+rhkule4|0.8|Ricochet, projectile bouncing off with a high metallic ring
 rhkule5|1.0|Ice crystals freezing and cracking
 rhkule6|1.2|Armored knight marching out of a wooden gate
 rhkule7|1.2|Lighthouse lamp ignition, gas flame whoosh and bell
@@ -14,9 +14,9 @@ rhevcilyok|1.3|Angry dragon roar breaking a chain
 rhdelik|1.4|Ground cracking open, rocks falling into a deep pit
 rhhavaya|1.4|Huge stone slab lifting from the ground, deep rumble rising
 rhdeprem|1.7|Earthquake rumble, shaking stones
-rhduvar|0.9|Soft glass hum, magical shimmer in a stone hall
-rhduvarcarp|0.9|Body slamming into thick glass wall
-rhates|1.4|Fireballs raining and hitting the ground
+rhduvar|0.9|Wine glass rim humming softly
+rhduvarcarp|0.9|Body thud against glass window
+rhates|1.4|Fireball whoosh and explosion
 rhbuz|1.1|Metal chain freezing, ice cracking
 rhfirtina|1.4|Violent wind gust with thunder crack
 rhtoprak|1.3|Earth and rocks rising, heavy gravel sliding into place
@@ -28,12 +28,12 @@ rhkilitli|0.9|Heavy chain pulled tight and iron lock clunk
 rhcapa|1.3|Huge anchor chain dropping, iron anchor hitting stone
 rhsov0|1.0|Knight in heavy plate armor walking, drawing a sword
 rhsov1|1.2|Horse galloping on stone and neighing
-rhsov2|0.9|Spear butt hitting a marble floor, shield raised
-rhsovol|1.1|Armored knight falling down on stone
+rhsov2|0.9|Wooden staff striking the stone floor
+rhsovol|1.1|Metal armor crashing to the ground
 rhtasi|0.8|Several armored soldiers marching on stone
 rhkilic|0.7|Swords clashing, metal hit
-rhyuzuksiper|1.1|Ring dropping on stone, ringing hum, shields closing
-rhyuzuksiz|1.2|Cloak rustling, silent steps, dagger stab
+rhyuzuksiper|1.1|Metal ring dropped on stone, spinning and ringing
+rhyuzuksiz|1.2|Knife being drawn and stabbing
 rhferman|1.3|Royal trumpet call and crowd of soldiers shouting
 rhkalkan|1.4|Deep temple gong, resonant
 rhbir0|0.9|Viking warriors running and roaring with axes
@@ -74,7 +74,7 @@ rhkule|0.8|Axes chopping a wooden and stone tower
 rhtahtvur|1.0|Battering ram hitting a huge palace door
 rhtahtaz|1.8|Palace bells ringing in alarm, crowd panic
 rhlider0|1.5|King shouting a war cry, soldiers cheering
-rhlider1|1.5|Woman casting, silk robe, wind chimes and thunder
+rhlider1|1.5|Magic spell with wind chimes and thunder rumble
 rhliderol|2.2|Crown falling on stone floor, crowd gasping
 rhbin|1.1|Rider climbing on a leather saddle, beast snorting
 rhin|0.9|Rider jumping down on gravel, boots landing
@@ -83,15 +83,15 @@ rhkiran|1.0|Warhammer smashing a metal shield to pieces
 rhsancak|1.0|War banner planted in the ground, cloth flapping
 rhciglik|1.6|Terrifying dragon scream echoing
 rhhiz|1.2|Fast chanting and heartbeat drum
-rhkorku|1.4|Ghostly whispering wind, horses panicking
+rhkorku|1.4|Horse neighing in fear, eerie wind
 rhcift|1.0|Footsteps running away in two directions on gravel
 rhkopru|1.3|Wooden rope bridge burning and breaking
 rhbaskin|1.3|Dragon wings swooping and wooden camp smashed
 rhsabotaj|1.1|Rope cut with a knife, wood breaking
 rhpakt|1.0|Handshake with leather gloves, swords sheathed
-rhkart0|1.0|Glass wall sliding on stone
+rhkart0|1.0|Heavy stone slab sliding open
 rhkart1|1.4|Two heavy stone wheels grinding fast
-rhkart2|1.2|Mason trowel and bricks laid quickly
+rhkart2|1.2|Bricks stacked on each other, scraping trowel
 rhkart3|1.0|Canvas painted decoration raised, cloth flapping, wood creak
 rhkart4|1.1|Steam engine pressure rising, metal strained
 rhkart5|0.9|Metal ring spinning on a table and ringing
@@ -106,7 +106,7 @@ rhkart13|1.0|Hollow wooden horse hooves clacking left and right
 rhkart14|1.5|Several cannon balls falling and hitting stones
 rhkart15|1.1|Water sucked down a drain, crystal hum fading
 rhkart16|1.4|Dragon growling angrily, chest beating
-rhkart17|1.2|Carpenters hammering planks, rope pulled
+rhkart17|1.2|Hammering nails into wood
 rhkart18|0.8|Crossbow bolt piercing a metal shield
 rhkart19|1.1|Sneaking footsteps on wet stone at night
 rholay0|1.6|Water stream turning a giant wooden water wheel
@@ -123,17 +123,17 @@ rholay10|1.5|Low reversed rumble, stones floating and clicking
 rholay11|1.5|Tower bells echoing one after another
 rholay12|1.4|Snare drum march and soldiers running
 rholay13|1.5|Wooden drawbridge lowering with chains
-rholay14|1.6|Foggy night whispering crowd, low wind
+rholay14|1.6|Many people whispering, low wind
 rholay15|1.4|Very low pressure thud, wood creaking under weight
 rholay16|1.2|Treasure chest opening, coins and jewels
-rholay17|1.6|Horse caravan arriving with bells and wagon wheels
+rholay17|1.6|Horses walking on dirt with jingling sleigh bells
 rhduel|1.6|Throne hall doors closing, two swords drawn, echo
 rhduel0|0.9|Heavy sword swing and hit on armor
 rhduel1|0.8|Sword blocked by a metal shield
 rhduel2|0.9|Quick rapier slash and parry
 rhsec|0.4|Wooden game piece placed on a stone board
-rhgeri|0.5|Parchment paper slid back
-rhrapor|1.5|Two war horns answering each other
+rhgeri|0.5|Paper page turned
+rhrapor|1.5|Medieval war horn blown twice
 rhtur|1.2|Bronze bell ringing once, wind
 rhmana|0.7|Small crystal bells chiming
 rhsira|0.9|Hourglass flipped, soft bell
