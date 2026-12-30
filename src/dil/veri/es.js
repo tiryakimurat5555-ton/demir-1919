@@ -1,5 +1,5 @@
 // araclar/dil/derle.js yazar, elle değiştirme; kaynak araclar/dil/es.tsv
-export const OZEL = {"satranc":[["Kale","Torre"],["Fil","Alfil"],["Vezir","Dama"],["Şah","Rey"],["At","Caballo"],["aldı","ha capturado",1],["{0} aldı","ha capturado {0}"],["mat","jaque mate"]],"tkm":[["taş","piedra"],["Taş","Piedra"]],"yalanci":[["bir","unos"],["iki","doses"],["üç","treses"],["dört","cuatros"],["beş","cincos"],["altı","seises"],["{0} tane {1}","{0} {1}"],["{0} tane {1} dedi","ha dicho {0} {1}",1],["Zarlar açıldı. {0}. Birlerle birlikte {1} tane {2} var.","Dados descubiertos. {0}. Contando los unos hay {1} {2}."],["Zarlar açıldı. {0}. Masada {1} tane {2} var.","Dados descubiertos. {0}. En la mesa hay {1} {2}."],["{0}: {1} tane {2}","{0}: {1} {2}"],["Sen: {0} tane {1}","Tú: {0} {1}"],["{0} tane","{0}"]],"binkm":[["yol {0}","ruta {0}"],["{0} koruma {1}","{0} protecciones {1}"]],"batak":[["kupa","corazones"],["Kupa","Corazones"]],"kelime":[["Kelime {0}. {1} puan.","La palabra era {0:h}. {1} puntos."],["Kelime {0}.","La palabra era {0:h}."],["{0} yanlış, 20 puan kaybettin","{0:h} no es, has perdido 20 puntos"],["{0} dedi, yanlış","ha dicho {0:h}, no es",1]],"bilgi":[["{0}, {1} dedin","{0}, has dicho {1}"],["Yıldız","Una estrella"],["Yağ","Grasa"],["Hava","Aire"],["Balık","Pescado"],["At","Caballo"],["Fil","Elefante"],["Al","Al"],["Mısır","Maíz"],["Beyaz","Blanco"]],"dama":[["{0} taş","{0} fichas"],["Taş","Ficha"],["taş","ficha"],["Dama","Dama"]],"kaos":[["{0} attın","Has descartado {0}"],["{0} attı","ha descartado {0}",1],["{0} el","{0} victorias"]],"mangala":[["{0} el","{0} victorias"]],"olayufku":[["{0} el","{0} victorias"]],"okey":[["{0} attın","Has descartado {0}"],["{0} attı","ha descartado {0}",1],["{0} tane {1}","{0} veces {1}"]],"tombala":[["{0} çektin","Has sacado {0}"]],"barut":[["hedef {0}","objetivo {0}"]],"renk":[["Pas","Salto"]],"demirtaht":[["taş","de piedra"],["{0} taş","{0} de piedra"],["kalkan","de escudo"],["{0} kalkan","{0} de escudo"],["{0} aldı","ha recibido {0}",1]],"bogaz":[["{0} attın.","Has descartado {0}."]],"hirsiz":[["sol","izquierdo"],["orta","central"],["sağ","derecho"]],"sizma":[["{0} geldi.","Has robado {0}."],["{0} attın.","Has descartado {0}."]],"kiyi":[["taş","piedra"],["malzeme","material"],["{0}. tur.","Turno {0}."],["kalkan","escudo"],["Dene","Intentar"],["Geç","Seguir"],["az","escasos"],["orta","moderados"],["{0} tur","{0} turnos"],["{0} ya da {1}","{0} o {1}"],["{0} odun","{0} de madera"],["{0} taş","{0} de piedra"],["{0} erzak","{0} de comida"],["{0} malzeme","{0} de material"],["{0} çelik","{0} de acero"],["{0} kristal","{0} de cristal"],["{0} kara barut","{0} de pólvora negra"],["{0} şifalı reçine","{0} de resina curativa"],["{0} saf cevher","{0} de mineral puro"],["{0} kürk","{0} de piel"],["{0} ipek","{0} de seda"],["{0} zehir özü","{0} de esencia de veneno"],["{0} bakır dişli","{0} engranajes de cobre"],["{0} Kurucu Yazıtı","{0} Inscripciones Fundadoras"],["{0} tane","{0} en total"],["{0}. tur","Turno {0}"],["{0}. tur. {1}","Turno {0}. {1}"]],"kure":[["Taş","Piedra"]],"halka":[["Orta","medio"],["orta","medio"],["dış","exterior"],["iç","interior"],["Ateş","Fuego"]],"patron":[["At","Lanzar"],["Eşya","Objeto"],["Bodrum","Sótano"],["bodrum","sótano"],["Koruma","Guardaespaldas"],["koruma","guardaespaldas"],["patron","jefe"],["ekip","equipo"]]};
+export const OZEL = {"satranc":[["Kale","Torre"],["Fil","Alfil"],["Vezir","Dama"],["Şah","Rey"],["At","Caballo"],["aldı","ha capturado",1],["{0} aldı","ha capturado {0}"],["mat","jaque mate"]],"tkm":[["taş","piedra"],["Taş","Piedra"]],"yalanci":[["bir","unos"],["iki","doses"],["üç","treses"],["dört","cuatros"],["beş","cincos"],["altı","seises"],["{0} tane {1}","{0} {1}"],["{0} tane {1} dedi","ha dicho {0} {1}",1],["Zarlar açıldı. {0}. Birlerle birlikte {1} tane {2} var.","Dados descubiertos. {0}. Contando los unos hay {1} {2}."],["Zarlar açıldı. {0}. Masada {1} tane {2} var.","Dados descubiertos. {0}. En la mesa hay {1} {2}."],["{0}: {1} tane {2}","{0}: {1} {2}"],["Sen: {0} tane {1}","Tú: {0} {1}"],["{0} tane","{0}"]],"binkm":[["yol {0}","ruta {0}"],["{0} koruma {1}","{0} protecciones {1}"]],"batak":[["kupa","corazones"],["Kupa","Corazones"]],"kelime":[["Kelime {0}. {1} puan.","La palabra era {0:h}. {1} puntos."],["Kelime {0}.","La palabra era {0:h}."],["{0} yanlış, 20 puan kaybettin","{0:h} no es, has perdido 20 puntos"],["{0} dedi, yanlış","ha dicho {0:h}, no es",1]],"bilgi":[["{0}, {1} dedin","{0}, has dicho {1}"],["Yıldız","Una estrella"],["Yağ","Grasa"],["Hava","Aire"],["Balık","Pescado"],["At","Caballo"],["Fil","Elefante"],["Al","Al"],["Mısır","Maíz"],["Beyaz","Blanco"]],"dama":[["{0} taş","{0} fichas"],["Taş","Ficha"],["taş","ficha"],["Dama","Dama"]],"kaos":[["{0} attın","Has descartado {0}"],["{0} attı","ha descartado {0}",1],["{0} el","{0} victorias"]],"mangala":[["{0} el","{0} victorias"]],"olayufku":[["{0} el","{0} victorias"]],"okey":[["{0} attın","Has descartado {0}"],["{0} attı","ha descartado {0}",1],["{0} tane {1}","{0} veces {1}"]],"tombala":[["{0} çektin","Has sacado {0}"]],"barut":[["hedef {0}","objetivo {0}"]],"renk":[["Pas","Salto"]],"demirtaht":[["taş","de piedra"],["{0} taş","{0} de piedra"],["kalkan","de escudo"],["{0} kalkan","{0} de escudo"],["{0} aldı","ha recibido {0}",1]],"bogaz":[["{0} attın.","Has descartado {0}."]],"hirsiz":[["sol","izquierdo"],["orta","central"],["sağ","derecho"]],"sizma":[["{0} geldi.","Has robado {0}."],["{0} attın.","Has descartado {0}."]],"kiyi":[["taş","piedra"],["malzeme","material"],["{0}. tur.","Turno {0}."],["kalkan","escudo"],["Dene","Intentar"],["Geç","Seguir"],["az","escasos"],["orta","moderados"],["{0} tur","{0} turnos"],["{0} ya da {1}","{0} o {1}"],["{0} odun","{0} de madera"],["{0} taş","{0} de piedra"],["{0} erzak","{0} de comida"],["{0} malzeme","{0} de material"],["{0} çelik","{0} de acero"],["{0} kristal","{0} de cristal"],["{0} kara barut","{0} de pólvora negra"],["{0} şifalı reçine","{0} de resina curativa"],["{0} saf cevher","{0} de mineral puro"],["{0} kürk","{0} de piel"],["{0} ipek","{0} de seda"],["{0} zehir özü","{0} de esencia de veneno"],["{0} bakır dişli","{0} engranajes de cobre"],["{0} Kurucu Yazıtı","{0} Inscripciones Fundadoras"],["{0} tane","{0} en total"],["{0}. tur","Turno {0}"],["{0}. tur. {1}","Turno {0}. {1}"]],"kure":[["Taş","Piedra"]],"halka":[["Orta","medio"],["orta","medio"],["dış","exterior"],["iç","interior"],["Ateş","Fuego"],["{0}. {1} tur sonra","{0}. Dentro de {1} turnos"]],"patron":[["At","Lanzar"],["Eşya","Objeto"],["Bodrum","Sótano"],["bodrum","sótano"],["Koruma","Guardaespaldas"],["koruma","guardaespaldas"],["patron","jefe"],["ekip","equipo"]]};
 export default [
 "Esperando",
 "Seleccionado, {0}, {1}",
@@ -757,6 +757,7 @@ export default [
 "Dónde está el equipo",
 "El edificio donde estás",
 "Tiempo restante",
+"Alto el fuego",
 "estás aquí",
 "{0} segundos",
 "cerrado",
@@ -771,7 +772,6 @@ export default [
 "Objetivo, {0}",
 "Señal",
 "Señal al equipo",
-"Alto el fuego",
 "recargando",
 "{0} balas",
 "Fuego, {0}",
@@ -3912,9 +3912,9 @@ export default [
 "Llamar: {0}, {1} de maná",
 "{0} de vida, {1} de fuerza. {2}",
 "Decreto real, 2 de maná",
-"Todos los caballeros ganan 8 de fuerza este turno, o se libera un anillo bloqueado{0}",
+"Todos los caballeros ganan 8 de fuerza este turno, o los anillos no se pueden bloquear este turno{0}",
 "Los caballeros ganan 8 de fuerza",
-"Desbloquear el anillo {0}",
+"Los anillos no se pueden bloquear este turno",
 "Amparo del anillo, 2 de maná",
 "El segmento del Guardián del anillo queda a salvo del veneno, la petrificación y el miedo{0}",
 "Poder del anillo, 2 de maná",
@@ -4035,7 +4035,7 @@ export default [
 "{0} se mueve: {1}",
 "El caballero se mueve: {0}",
 "Decreto real, los caballeros ganan 8 de fuerza",
-"Decreto real, cerrojo del anillo {0}",
+"Decreto Real, los anillos no se pueden bloquear este turno",
 "Escudo del trono, trono",
 "Escudo del trono, {0}",
 "Amparo del anillo",
@@ -12355,7 +12355,7 @@ export default [
 "en la calle",
 "con torre",
 "falsa",
-"Todos los caballeros ganan 8 de fuerza este turno, o se libera un anillo bloqueado",
+"Todos los caballeros ganan 8 de fuerza este turno, o los anillos no se pueden bloquear este turno",
 "de camino: {0}, {1} segundos",
 "Tuyo: {0} perdió {1} de vida, quedan {2}: {3}, {4}",
 "El segmento del Guardián del anillo queda a salvo del veneno, la petrificación y el miedo",

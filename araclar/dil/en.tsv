@@ -12549,3 +12549,7 @@ kuzey	north
 {0} dış {1}	{0} at outer {1}
 {0} orta {1}	{0} at middle {1}
 {0} iç {1}	{0} at inner {1}
+Bütün şövalyeler bu tur 8 güçlenir ya da halkalar bu tur kilitlenemez{0}	All knights gain 8 strength this turn, or rings can't be locked this turn{0}
+Halkalar bu tur kilitlenemesin	Rings can't be locked this turn
+Kraliyet Fermanı, halkalar bu tur kilitlenemez	Royal Decree, rings can't be locked this turn
+Bütün şövalyeler bu tur 8 güçlenir ya da halkalar bu tur kilitlenemez	All knights gain 8 strength this turn, or rings can't be locked this turn

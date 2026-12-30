@@ -1,7 +1,7 @@
 # Patron Avı: ad|kesim saniyesi|tarif. Olay → ses eşlemesi patronveri.js DUYURU, silahların sesi SILAH; ortamlar patronortam.txt. Seçme kaossec.py
 pvadimsokak|1.5|Man in boots jogging on asphalt street at night
 pvadimic|1.3|Footsteps on a wooden floor inside a house, door creaking
-pvkanca|1.4|Grappling hook thrown, rope pulled tight, climbing
+pvkanca|1.4|Metal hook clanking on concrete ledge, rope stretching
 pvsiper|0.6|Person sliding quickly on concrete behind cover
 pvsipercik|0.5|Quick clothing rustle, standing up from the ground
 pvkalkan|0.6|Riot shield unfolding, heavy metal click
@@ -13,7 +13,7 @@ pvsusturucu|0.4|Silenced pistol shot
 pvtufek|1.2|Sniper rifle shot with long echo
 pvkisanamlu|1.0|Double barrel shotgun blast, very loud
 pvlmg|1.0|Heavy machine gun burst
-pvtermal|0.7|Semi automatic rifle single shot
+pvtermal|0.7|Loud rifle gunshot with echo
 pvzirhdelici|0.6|Powerful magnum pistol shot
 pvaltin|0.6|Heavy handgun shot, deep bang
 pvmafyatarama|0.9|Tommy gun burst
@@ -36,12 +36,12 @@ pvpredkilit|2.6|Jet aircraft diving from the sky, getting closer
 pvpredvur|2.0|Missile strike, massive explosion
 pvpredbos|1.6|Distant explosion, debris falling
 pvpredol|1.4|Jet engine failing and crashing far away
-pvdronkalk|1.2|Drone taking off, propellers buzzing
+pvdronkalk|1.2|Small quadcopter drone motor buzzing and rising in pitch
 pvdronates|0.9|Drone buzzing while firing a machine gun
-pvdrondus|1.2|Drone crashing on concrete, propellers breaking
-pvtaretkur|1.1|Mounting a heavy gun on a metal tripod
+pvdrondus|1.2|Plastic toy smashing on concrete, pieces scattering
+pvtaretkur|1.1|Heavy metal clank, gun bolt pulled and locked
 pvtaretuyan|0.7|Servo motor turning quickly, mechanical beep
-pvtaretates|0.9|Automatic turret firing rapidly
+pvtaretates|0.9|Heavy machine gun burst, rapid gunfire
 pvtaretdus|1.1|Machine breaking apart, sparks and metal falling
 pvtara|1.0|Scanner sweeping, electronic pulse
 pvbozucu|1.0|Loud radio static interference
@@ -50,7 +50,7 @@ pvmayinkur|0.6|Laser tripwire device armed, small beep
 pvmayin|1.2|Beep then a land mine explosion
 pvgaz|1.3|Gas grenade hissing, man coughing
 pvsahte|0.9|Walkie talkie radio static with garbled voice
-pvtik|0.3|Single clock tick
+pvtik|0.3|Clock ticking
 pvele|1.0|Big electric power switch turned off, machines stopping
 pvgeri|1.0|Electric generator starting up, lights humming
 pvtunel|1.4|Heavy hatch closing, running footsteps echoing in a tunnel
@@ -65,7 +65,7 @@ pvyikil|1.5|Brick wall collapsing
 pvharabe|2.4|Whole building collapsing, steel and concrete
 pvgoruldu|0.8|Police radio alert beep
 pviz|0.7|Sonar ping
-pvikmal|1.0|Opening an ammunition crate, bullets rattling
+pvikmal|1.0|Handful of brass bullets dropped into a metal box
 pvonar|0.9|Hammering metal plates, welding sparks
 pvazcan|1.2|Heavy heartbeat and hard breathing
 pvhazir|0.4|Soft electronic ready beep, two tones

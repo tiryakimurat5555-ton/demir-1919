@@ -248,6 +248,14 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - 27.2 (30 Aralık, Bahtiyar, Murat iletti: "son düdükteki gollerin sesleri çok cılız onları güçlendirsin"): gol sesleri katmanlı (araclar/stable-audio/golses.py, tarifler gol.txt): vuruş + golün kendi sesi + file, 6 desibel yüksek; tribün xt10 iki ayrı kayıttan iki kulaklı, 5 saniye, üç çeşit.
   kaossec.py xv, xt10 ya da xt11'i yeniden yazarsa ardından golses.py çalıştırılmalı (ham seçimler golham/). Paketteki seslerin _2, _3 çeşitleri artık çalar (ses.js secCesit). Yalnız uygulama.
 
+- 28.0 (30 Aralık, Murat iki tasarımını yazısız gönderdi: patron_avi_tasarim.zip, halka_imparatorlugu_tasarim.zip; öncekiler gibi oyuna eklendi).
+  Patron Avı (gerçek zamanlı, 2, 4, 6 kişi; mafya binalarda saklanan patronu korur, ekip arar): src/oyunlar/patron.js (masa akışı), patronsim.js (motor, saf), patronveri.js, src/ekran/Patron.js, Sehir.js (çizim), src/ses/patronsoz.js; şartname belgeler/PATRON-AVI*.md.
+  Benim yorumlarım patronsim.js başında: ön cephe ve çatı hep açık; Ateş açılıp kapanır; sonsuz zayıf yedek tabanca; telsiz izi 20 saniyede bir patronun binasını verir, sahte telsiz yanıltır; iki parmak hareketleri yerine sinyal düğmesi. Botlarla ekip 1'e 1'de yüzde 55, 2'ye 2'de 43, 3'e 3'te 54 kazanır; oyun 3 ile 5 dakika.
+  Teknoloji kimliği `tarayici`dır, `termal` silahtır: karıştırma.
+  Halka İmparatorluğu (`eszaman`, 2 ile 4 kişi; bir kişi tahtı savunur, öbürleri üç halkadan geçip kuşatır): halka.js, halkakural.js, halkaveri.js, çizim `tur: 'halka'` (bolgeler.js); şartname belgeler/HALKA-IMPARATORLUGU*.md. Tur raporu Operasyon.js'te.
+  Benim yorumlarım halkakural.js başında; mana gelirleri, kule hasarları ve 2-3 kişide sur hasarı (PAY) botlarla ayarlandı. Botlarla savunan 2 kişide yüzde 56, 3 kişide 52, 4 kişide 41 kazanır; oyun yaklaşık 18 tur.
+  Yapılmayanlar (ikisinde de): zorluk ayarı (9.0 kuralı), anlatım ayrıntısı ayarı. Sesler patron.txt, halka.txt (paket `pv`, `rh`), ortamlar patronses.py, halkases.py; ölçümle seçildi, kulakla dinlenmedi. `surum: 28`. TELEFONDA DENENMEDİ. testler/patron.test.js, halka.test.js.
+
 ## Ses kuralı
 - Murat (27 Aralık): "bu kuralı mevcut tüm oyunlara uygulayıp yeniden efektler üretmelisin ve bundan sonra da". Bütün oyunlarda ses tarifi kartın, taşın, hamlenin oyunda yaptığı işe göre yazılır (belgeler/SES-TEMALARI.md "Ses tarifi yazma kuralı"). Yeni oyunda sorulmadan uygulanır.
 
@@ -263,7 +271,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - Murat (26 Aralık): "Dakika yemeyen güncellemeleri bana tekrardan sormadan yayınlayabilirsin… düzelttikten sonra tekrar sormana gerek yok". İstediği düzeltme bitip sınanınca main'e sormadan gönderilir (bu depo herkese açık, dakika gitmez).
   Kapsam yalnız uygulama güncellemesi: sunucu yenilemesi (gizli Deneme deposu, yaklaşık 2 dakika) ve APK derlemesi için yine sorulur.
 - Murat (27 Aralık): "Dakika harcayan güncellemeleri biriktirip toptan göndeririz". Sunucu işi bitince hemen yenileme teklif etme; burada biriktir, o isteyince ya da birkaç iş olunca tek seferde sor.
-  SUNUCUDA BEKLEYEN: 27.1 Bilgi Yarışması soruları (sorular sunucudan gelir, yüklenmeden görünmez).
+  SUNUCUDA BEKLEYEN: 27.1 Bilgi Yarışması soruları (sorular sunucudan gelir, yüklenmeden görünmez). 28.0 Patron Avı ve Halka İmparatorluğu.
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,
   EXPO_GO_BAGLANTISI satırı. Anahtar yoksa atlar; o zaman Expo iş akışı yayin.yml (mcp workflow_run).
 - runtimeVersion = sürüm 1.0.0. Aethelis APK'sı main kanalı 0.1.0'da; ona güncelleme gitmez.

@@ -8,7 +8,7 @@ import Kutlama from '../arayuz/kutlama';
 import Bolge, { basilanAl, bolgeOku, satirDuruyor, sessizMi } from '../arayuz/bolgeler';
 import { oyunBul } from '../oyunlar';
 import { cal, ortam } from '../ses/ses';
-import { dilKodu, etk, ham } from '../dil';
+import { cv, dilKodu, etk, ham } from '../dil';
 import { sade } from '../arayuz/sade';
 import { derli } from '../arayuz/derli';
 import { yerinde } from '../arayuz/yerinde';
@@ -42,6 +42,8 @@ function SabitSira({ en, children }) {
   return <View onLayout={olc} style={{ flexDirection: 'row', gap: ARA.s, minHeight: boy }}>{React.Children.map(children, (x) => <View style={{ flex: 1 }}>{React.cloneElement(x, { dolgu: true })}</View>)}</View>;
 }
 // Bir operasyonun olayları topluca gelince anlatılacak rapor (ses/rapor.js). Çizim sırasında bakılır: olaylar aynı anda ayrıca söylenmesin
+// Üç sütunlu bilgi düğmelerinde uzun sözcük ortadan bölünmesin: yazı en uzun sözcüğe göre küçülür
+const kutuYazi = (l, en, olcek) => { if (l.length < 5) return null; const x = (Math.min(en, 760) - ARA.l * 2 - ARA.s * 2) / 3 - 12, n = Math.floor(Math.min(17 * olcek, x / (Math.max(...l.flatMap((k) => cv(k.e).split(' ')).map((q) => q.length)) * 0.61))); return { yaziP: { maxFontSizeMultiplier: 1 }, yaziStil: { fontSize: n, lineHeight: Math.round(n * 1.25) } }; };
 function useRapor(masa) {
   const g = useRef({}).current, [, yenile] = useState(0);
   if (masa && RAPORLU.has(masa.oyun) && !masa.izleyici) {
@@ -283,7 +285,7 @@ function Bekleme({ masa, istek, git, ana, say, hataSoyle, bildir }) {
 }
 
 function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
-  const { r } = useTema();
+  const { r, olcek } = useTema();
   const kenar = useSafeAreaInsets();
   const o = oyunBul(masa.oyun);
   const g = useMemo(() => {
@@ -449,7 +451,7 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
       ) : eylemler.length || g.kutular || yerli || tutulan ? (
         <View onLayout={(x) => { if (benim && eylemler.length) altBoy.current = x.nativeEvent.layout.height; }} style={{ minHeight: tutulan, maxHeight: '38%', borderTopWidth: 1, borderTopColor: r.kenar }}>
           <ScrollView contentContainerStyle={{ gap: ARA.s, paddingVertical: ARA.m, paddingHorizontal: ARA.l, paddingBottom: Math.max(kenar.bottom, ARA.m) }}>
-            {g.kutular && !g.yuzbir ? <Izgara kol={g.kutular.length > 4 ? 3 : 2}>{g.kutular.map((k) => <Tas key={k.e} e={k.e} dar={g.kutular.length > 4} bas={() => setKutu(k.e)} />)}</Izgara> : null}
+            {g.kutular && !g.yuzbir ? <Izgara kol={g.kutular.length > 4 ? 3 : 2}>{g.kutular.map((k) => <Tas key={k.e} e={k.e} dar={g.kutular.length > 4} bas={() => setKutu(k.e)} {...kutuYazi(g.kutular, boyut.width, olcek)} />)}</Izgara> : null}
             {yerli ? <>
               {yerli.ek.length || yerli.ekSira ? <View onLayout={ekOlc} style={{ minHeight: dar && masa.oyun === 'emlak' ? 0 : Math.max(ekBoy, yerli.ekSira * 54 + Math.max(0, yerli.ekSira - 1) * ARA.s), justifyContent: 'flex-end' }}>
                 {yerli.ek.length ? <Izgara kol={g.eylemKol || (Math.max(...yerli.ek.map((x) => x.e.length)) < 9 ? 4 : 2)}>{yerli.ek.map(dugme)}</Izgara> : null}

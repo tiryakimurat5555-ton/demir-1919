@@ -37,9 +37,9 @@ export const ESYA = {
 // bek saniye, n adet
 export const TEKNO = {
   dron: ['Dron', 16, 0, 'Seçtiğin binayı tarar, bulduğuna ateş eder. 65 can. Hangar ister'], predator: ['Predator', 25, 0, 'Ön cepheye ya da çatıya füze, 3,5 saniye uyarı, 130 hasar. Hangar ister'], taret: ['Taret', 10, 0, 'Seçtiğin alana kurulur, 90 can. En çok 4 tane'],
-  termal: ['Termal Tarama', 18, 0, 'Seçtiğin binadaki herkesi gösterir, ekibin nişanını 4 saniye bozar'], kepenk: ['Çelik Kepenk', 2, 3, 'Seçtiğin alanın duvarına 80 ekler, yıkıksa kapatır'], mayin: ['Mayın', 2, 4, 'Seçtiğin alana gizlice kurulur, 75 hasar'],
+  tarayici: ['Termal Tarama', 18, 0, 'Seçtiğin binadaki herkesi gösterir, ekibin nişanını 4 saniye bozar'], kepenk: ['Çelik Kepenk', 2, 3, 'Seçtiğin alanın duvarına 80 ekler, yıkıksa kapatır'], mayin: ['Mayın', 2, 4, 'Seçtiğin alana gizlice kurulur, 75 hasar'],
 };
-export const EKIPSIL = ['tarama', 'pompali', 'susturucu', 'tufek', 'kisanamlu', 'lmg', 'termal', 'zirhdelici'], EKIPESYA = ['molotof', 'c4', 'flas', 'roket', 'emp', 'kanca', 'kit'], MAFTEK = ['dron', 'predator', 'taret', 'termal', 'kepenk', 'mayin'], MAFTAK = ['altin', 'mafyatarama', 'patrontufek', 'gaz', 'yelek', 'sahte'];
+export const EKIPSIL = ['tarama', 'pompali', 'susturucu', 'tufek', 'kisanamlu', 'lmg', 'termal', 'zirhdelici'], EKIPESYA = ['molotof', 'c4', 'flas', 'roket', 'emp', 'kanca', 'kit'], MAFTEK = ['dron', 'predator', 'taret', 'tarayici', 'kepenk', 'mayin'], MAFTAK = ['altin', 'mafyatarama', 'patrontufek', 'gaz', 'yelek', 'sahte'];
 export const yuvaAd = (x) => (SILAH[x] ? SILAH[x].ad : ESYA[x] ? ESYA[x][0] : TEKNO[x][0]);
 export const yuvaSoz = (x) => { const s = SILAH[x], v = (n) => String(n).replace('.', ','); return s ? `${s.h} hasar, ${s.mer} mermi, ${s.sar} şarjör, ${v(s.hiz)} saniyede bir. ${s.soz}` : ESYA[x] ? `${ESYA[x][1] ? `${ESYA[x][1]} tane. ` : ''}${ESYA[x][2]}` : `${TEKNO[x][2] ? `${TEKNO[x][2]} tane` : `${TEKNO[x][1]} saniyede bir`}. ${TEKNO[x][3]}`; };
 export const yerSoz = (b, a) => (b < 0 ? 'Şehir girişi' : a === undefined || a < 0 ? BINA[b].ad : `${BINA[b].ad}, ${ALANK[a]}`);

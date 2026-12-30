@@ -214,7 +214,7 @@ uzakta
 sokakta
 kuleli
 sahte
-Bütün şövalyeler bu tur 8 güçlenir ya da kilitli halkayı açar
+Bütün şövalyeler bu tur 8 güçlenir ya da halkalar bu tur kilitlenemez
 Canın {0}
 Canın {0}, siperde
 Canın {0}, kalkan açık

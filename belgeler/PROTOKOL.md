@@ -72,6 +72,7 @@ Oyun modülünde `canli(d)` doğruysa masa sırayla değil zamanla yürür (sunu
 Oyun `canliAra` verirse adım aralığı odur (Kıyamet Meydanı: 100 ms). Orada `g`: kahraman 'sol', 'sag', 'zipla', 'egil', 'geri', 'yaklas', 'kalkan' (v 0-1; no: saldırının numarası, d: dokunma anında darbeye kalan saniye, telefonun saatiyle), 'vur', 'alan', 'imza' (i 1-2), 'ulti', 'esya' (i 0-1);
 boss 'saldir' (i, s), 'vazgec'. Sunucu d'ye en çok 0,9 saniye güvenir. Darbeden 0,35 saniye sonra karar verir, ağ gecikmesinde kalan kaçış sayılır.
 Küre Avcısı'nda `g`: 'nisan' (a açı 0-12, i eldeki küre; yalnız süre dolunca kullanılır) ve 'at' (a, i, v: durumun numarası; eskiyse atış sayılmaz). Durum tahtanın tamamını sıkıştırılmış taşır (`s`, `p`), telefon nişanı aynı motorla (kuresim.js) kendisi hesaplar.
+Patron Avı'nda `g`: 'git' (b bina 0-9, a alan 0-3), 'siper', 'kalkan', 'silah', 'esya', 'hedef' (y: 1 ya da -1; ya da id), 'ates' (aç kapa), 'at' (sahte telsiz için b), 'tek' (i yuva, b, a; yalnız mafya), 'sinyal'. Durum kişiye özeldir: patronun yeri ekibe, görünmeyen operatörün yeri mafyaya hiç gönderilmez (patronsim.js `goster`). Seçimler eşzamanlıdır, sonra oyun canlıya döner.
 İzleyene 2 saniyede bir olağan `masa` görünümü gider; duyacağı olaylar `b.izle` ile yazılır, oyunculara gitmez. Bağlı olmayan oyuncunun arabasını hemen bot sürer (45 saniye beklenmez, koltuk kuralı aynıdır). Kimse bağlı değilse durur, dönünce üçten sayılıp sürer. Durum 15 saniyede bir saklanır.
 
 ## Eşzamanlı oyun (26.0, Kıyı Hakimiyeti)

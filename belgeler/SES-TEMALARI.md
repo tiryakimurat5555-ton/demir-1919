@@ -60,6 +60,10 @@ Murat'ın tasarımı (27 Aralık). Hiçbir sesi başka oyunla ortak değildir.
 - Gizli hendeğin yeri ve gizli görev sesten anlaşılmaz: görev sesini yalnız sahibi duyar.
 - Kartın sesinden 0,42 saniye sonra sonucu gelir. Tarifler araclar/stable-audio/demirtaht.txt, seçme ve yerleştirme kaossec.py.
 
+## Halka İmparatorluğu
+Mekân: uçurumun üstündeki kale. Her kulenin, büyünün, birimin, ejderin, canavarın, kartın ve olayın kendi sesi vardır: rhkule, rhsov, rhbir, rhejd, rhdev, rhkart, rholay… Halkaların sesi büyüklüğüne göredir (rhcev0 en kalın). Ortam: rüzgâr; ritüel sürerken uğultu, taht 90'ın altına inince kuşatma, Boşluk Fırtınası'nda fırtına. Tarifler araclar/stable-audio/halka.txt.
+## Patron Avı
+Mekân: gece şehir. Her silahın ayrı ateş sesi vardır (pv + silah), kendi ateşin yakından, başka binadaki uzaktan kısık duyulur. Yürürken sokak ve bina adımı ayrıdır. Ortam bulunduğun yere göre değişir: sokak, bina içi, kumarhane, akaryakıt istasyonu, harabe. Tarifler araclar/stable-audio/patron.txt.
 ## Küre Avcısı
 Oyun kulakla nişan alınarak oynanır, bu yüzden nişan sesleri çok kısadır ve sözün altında kalır: za0 açı, za1 eşleşme zili (solda s, sağda g), za2 duvardan sekme, za3 kilitli ya da iş görmez hedef, za4 küre değiştirme.
 Her yaratığın üç sesi vardır: zb belirme, zv vurulma, zd düşme (sıra kureveri.js YARATIK). zo oyun olayları (atış, patlama, dökülme, tavan, özel küre, güçlendirme), zk mağara ortamı ve sonuç. Bir atışın sesleri src/ses/kuresoz.js `atisSesleri` ile küre yol aldıkça sıraya girer, en çok 13 ses. Tarifler kure.txt; sağ sol ayrımı ve ortam kureses.py.

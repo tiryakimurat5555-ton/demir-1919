@@ -58,7 +58,7 @@ export function Bekle({ e = 'Bekleniyor' }) {
 }
 
 // Taş: basılabilen her şey. tur: ana (safran), acik (fildişi), koyu (örtü)
-export const Tas = React.forwardRef(function Tas({ e, etiket, tur = 'koyu', simge, alt, bas, pasif, secili, tehlike, stil, rol = 'button', ses = 'dugme', orta = true, dar, dik, dolgu, durum, eylemler, yaziP, yaziStil, ...p }, ref) {
+export const Tas = React.forwardRef(function Tas({ e, etiket, tur = 'koyu', simge, alt, bas, pasif, secili, tehlike, stil, rol = 'button', ses = 'dugme', orta = true, dar, dik, dolgu, durum, eylemler, yaziP, yaziStil, altP, altStil, ...p }, ref) {
   const { r } = useTema();
   const y = useRef(new Animated.Value(0)).current;
   const git = (v) => { if (!hareketAz()) Animated.timing(y, { toValue: v, duration: 70, useNativeDriver: Platform.OS !== 'web' }).start(); };
@@ -71,7 +71,7 @@ export const Tas = React.forwardRef(function Tas({ e, etiket, tur = 'koyu', simg
         {simge}
         <View style={{ flexShrink: 1 }}>
           <Yazi agirlik="kalin" renk={yazi} {...yaziP} stil={[{ textAlign: orta ? 'center' : 'left' }, yaziStil]}>{e}</Yazi>
-          {alt ? <Yazi boy="kucuk" renk={yazi} stil={{ textAlign: orta ? 'center' : 'left' }}>{alt}</Yazi> : null}
+          {alt ? <Yazi boy="kucuk" renk={yazi} {...altP} stil={[{ textAlign: orta ? 'center' : 'left' }, altStil]}>{alt}</Yazi> : null}
         </View>
       </Pressable>
     </Animated.View>
