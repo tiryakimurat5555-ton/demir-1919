@@ -11613,3 +11613,939 @@ macOS	macOS
 30 bin	30 thousand
 3 milyon	3 million
 150 bin	150 thousand
+Kuleler	Towers
+Şövalyeler	Knights
+Baş Büyücü	Court Wizard
+Canavarlar	Monsters
+Liderin	Your leader
+Planın	Your plan
+Geri al	Undo
+Tur çözülüyor	The turn is resolving
+Yeni tura geç	Go to the new turn
+Çevrendekiler	Around you
+Patronun izi	The boss's trail
+Ekibin yeri	Where the crew is
+Bulunduğun bina	The building you are in
+Kalan süre	Time left
+kapalı	closed
+{0}, {1}, mayınlı	{0}, {1}, mined
+kapalı, duvar {0}	closed, wall {0}
+duvar {0}	wall {0}
+Bina, {0}	Building, {0}
+Hedef, {0}	Target, {0}
+Sinyal	Signal
+Takım sinyali	Team signal
+Ateşi kes	Cease fire
+şarjör	reloading
+{0} mermi	{0} rounds
+Ateş, {0}	Fire, {0}
+Çık	Leave
+Siper	Cover
+açıkta	in the open
+Siperden çık	Leave cover
+Siper al	Take cover
+Silah	Weapon
+{0} şarjör	{0} magazines
+Silah değiştir, {0}	Change weapon, {0}
+Eşya değiştir, {0}	Change item, {0}
+Kullan, {0}	Use, {0}
+Eşyan yok	You have no items
+{0} hak	{0} left
+Tünel, 5,5 saniye	Tunnel, 5.5 seconds
+Araç, 5,5 saniye	Car, 5.5 seconds
+yürüyerek	on foot
+{0}, {1} saniye sonra	{0}, in {1} seconds
+Git	Go
+Git, {0}, {1}	Go, {0}, {1}
+Patron Avı	Boss Hunt
+Çatışma alanı	Combat area
+{0} seçildi	{0} selected
+Sahte iz	Decoy
+ehlileşmiş	tamed
+{0}, {1} can, donmuş	{0}, {1} health, frozen
+{0}, sahte	{0}, fake
+{0}, {1} can, susturulmuş	{0}, {1} health, silenced
+{0} dayanıklılık	{0} strength
+yıkık	in ruins
+Havada, {0} tur	In the air, turns: {0}
+Görünmez duvar var	There is an invisible wall
+Pusu kurulu	An ambush is set
+{0} suru {1}, kuleli	{0} wall {1}, with a tower
+{0} yıkık, kuleli	{0} in ruins, with a tower
+{0} yıkık	{0} in ruins
+Saat {0}: {1}, {2}, {3}	Hour {0}: {1}, {2}, {3}
+Boşluk {0}: {1}	Void {0}: {1}
+ritüel	ritual
+{0} halka, {1} dilim	{0} ring, segments: {1}
+Hangi dilim?	Which segment?
+{0} halka	{0} ring
+Saat yönünde, iki dilim	Clockwise, two segments
+Saat yönünde	Clockwise
+Ters yönde, iki dilim	Counterclockwise, two segments
+Ters yönde	Counterclockwise
+Hangi yöne?	Which way?
+. Bu tur kullanıldı	. Used this turn
+120 can. Üç turda bir en hasarlı suru 15 onarır	120 health. Repairs the most damaged wall by 15 every three turns
+100 can. Baş Büyücü 1 mana az harcar, ehlileştirme yüzde 10 kolaydır	100 health. The Court Wizard costs 1 less mana, taming is 10 percent easier
+{0} can. {1}. Binekte 14 güç, yayayken sura iki kat vurur	{0} health. {1}. 14 power on a mount, hits walls twice as hard on foot
+{0} can. {1}. İki turda bir, sahadayken de her tur 1 mana fazla alır	{0} health. {1}. Gains 1 extra mana every other turn, and every turn while on the field
+Hamleni seç	Choose your move
+Karşı Kesiği yener	Beats Counter Cut
+Ağır Darbeyi yener	Beats Heavy Blow
+Kalkanı yener	Beats Shield
+Plan {0}: {1}	Plan {0}: {1}
+. {0} halka bu tur dönemez	. The {0} ring can't turn this turn
+Halka çevir, {0}	Turn a ring, {0}
+Bir halkayı bir dilim döndürür{0}	Turns a ring by one segment{0}
+Taht Kalkanı, 3 mana	Throne Shield, 3 mana
+Taht ya da bir iç dilim bu tur toptan ve ritüelden korunur, taht yarı hasar alır. {0} hakkın var	The throne or an inner segment is safe from cannons and rituals this turn, the throne takes half damage. Uses left: {0}
+Taht	Throne
+Neresi?	Where?
+{0} can. {1}	{0} health. {1}
+Nereye?	Where to?
+{0} can, {1} güç	{0} health, {1} power
+Nereye gitsin?	Where should it go?
+{0} çağır, {1} mana	Call {0}, {1} mana
+{0} can, {1} güç. {2}	{0} health, {1} power. {2}
+Kraliyet Fermanı, 2 mana	Royal Decree, 2 mana
+Bütün şövalyeler bu tur 8 güçlenir ya da kilitli halkayı açar{0}	All knights gain 8 power this turn, or a locked ring is freed{0}
+Şövalyeler 8 güçlensin	Knights gain 8 power
+{0} halkanın kilidi açılsın	Unlock the {0} ring
+Yüzük Siperi, 2 mana	Ring Ward, 2 mana
+Yüzük Muhafızının dilimi zehirden, taşlaşmadan ve korkudan korunur{0}	The Ring Guard's segment is safe from poison, petrifying and fear{0}
+Yüzük Gücü, 2 mana	Ring Power, 2 mana
+Muhafız görünmeden sızar: ritüele 28 vurup geciktirir ya da köprüyü yakar{0}	The guard slips out unseen: hits a ritual for 28 and delays it, or burns the bridge{0}
+Ritüel, boşluk {0}	Ritual, void {0}
+{0}, köprü	{0}, bridge
+köprü	bridge
+Nereye sızsın?	Where should it sneak?
+{0}. Büyücü bu tur meşgul	{0}. The wizard is busy this turn
+Boşluk {0}, {1} tur kaldı	Void {0}, turns left: {1}
+Ritüel, 3 mana	Ritual, 3 mana
+Üç turda hedef dilimi tek seferde yıkar. Halka son turda dönerse boşa gider	Destroys the target segment at once after three turns. Wasted if the ring turns on the last turn
+{0} halkayı hedefle	Target the {0} ring
+Hangi saat?	Which hour?
+Uçar. {0} can, {1} güç. {2}. Binicisiyle {3}	Flies. {0} health, {1} power. {2}. With a rider: {3}
+Her tur önündeki ilk sura {0} vurur. {1}	Hits the first wall in front of it for {0} each turn. {1}
+{0}, 4 mana	{0}, 4 mana
+Uçar. {0} can, {1} güç. {2}. Binicisiyle {3}. Üç tur kalır{4}	Flies. {0} health, {1} power. {2}. With a rider: {3}. Stays three turns{4}
+Yürür. {0} can, {1} güç. {2}. Binicisiyle {3}	Walks. {0} health, {1} power. {2}. With a rider: {3}
+Yürür. {0} can, {1} güç. {2}. Binicisiyle {3}. Üç tur kalır{4}	Walks. {0} health, {1} power. {2}. With a rider: {3}. Stays three turns{4}
+Hangi halka?	Which ring?
+Birliğinin başına in, 2 mana	Lead your troops, 2 mana
+{0} canla savaşa girersin. Ölürsen kuşatman biter{1}	You join the battle with {0} health. If you die your siege is over{1}
+Binek seç, 2 mana	Choose a mount, 2 mana
+Ejderin ya da canavarın sırtına binersin. Binek ehlileşmez, güçlenir, hedefini sen seçersin{0}	You climb on your dragon or monster. It can't be tamed, grows stronger and you choose its target{0}
+Hangisine?	Which one?
+Bineğin hedefi	Your mount's target
+Nereye saldırsın?	Where should it attack?
+Lider güvenle geri döner, iki tur sonra yeniden inebilir	The leader returns safely and can go out again after two turns
+Rakip kuşatan {0}	Rival besieger {0}
+Pakt {0} tur daha sürer	The pact lasts, turns: {0}
+Pakt üç tur sürer, iki taraf da istemeli. Sabotaj 2 mana	A pact lasts three turns, both sides must want it. Sabotage costs 2 mana
+Pakt öner	Offer a pact
+Ritüelini durdur	Stop their ritual
+Köprüsünü kapat	Close their bridge
+Plan yok	No plan
+Boşluk {0}, ritüel	Void {0}, ritual
+{0} tur kaldı, hedef {1}	Turns left: {0}, target {1}
+Boşluk {0}, {1}	Void {0}, {1}
+{0} can, önünde {1}	{0} health, facing {1}
+{0} can, kralın safında	{0} health, on the king's side
+Boşluk	Void
+Boşlukta kimse yok	Nobody in the void
+İçerisi {0}	Further in: {0}
+Ritüel boşluk {0}, {1} tur	Ritual at void {0}, turns left: {1}
+{0} boşluk {1}	{0} at void {1}
+Liderin düştü	Your leader has fallen
+Öbür oyuncular seçiyor	The others are choosing
+İçeridesin, liderini seç	You are inside, choose your leader
+Dışarıdasın, liderini seç	You are outside, choose your leader
+Son düello, {0}. hamle. Canın {1}, rakibin {2}	Final duel, move {0}. Your health {1}, your rival's {2}
+Son düello sürüyor	The final duel is on
+Turunu bitirdin. Taht {0}	You ended your turn. Throne {0}
+{0} mana. Taht {1}. {2} plan	{0} mana. Throne {1}. Plans: {2}
+{0} mana. Taht {1}. Plan yok	{0} mana. Throne {1}. No plan
+Henüz plan yok.	No plan yet.
+Tehditler	Threats
+Dışarıda kimse yok.	Nobody outside.
+Taht ve halkalar	Throne and rings
+Taht {0}. {1}.	Throne {0}. {1}.
+{0} halkada yıkık: {1}	{0} ring, in ruins: {1}
+{0} halkada yıkık yok	{0} ring, nothing in ruins
+Bu turun olayı	This turn's event
+Olay yok.	No event.
+içeride	inside
+kuşatan	besieger
+{0}. tur, son tur {1}. Taht {2}	Turn {0}, last turn {1}. Throne {2}
+Halka İmparatorluğu	Ring Empire
+Biriniz üç dönen halkanın ortasındaki tahtı korur, öbürleri ejderlerle ve ritüellerle onu almaya çalışır.	One of you guards the throne in the middle of three turning rings, the others try to take it with dragons and rituals.
+Bir oyuncu içeride tahtı korur, bir ile üç oyuncu dışarıdan kuşatır. İçerideki her yeni oyunda değişir. Taht düşerse onu düşüren kazanır. Son tur biterse ya da bütün kuşatan liderler ölürse içerideki kazanır.	One player guards the throne inside, one to three players besiege it from outside. The one inside changes every new game. If the throne falls, whoever brought it down wins. If the last turn ends or all besieging leaders die, the one inside wins.
+Taht üç halkanın ortasındadır: dış halka 12, orta 8, iç halka 4 dilim. Her dilimin bir suru ve bir özelliği vardır, yerleri her oyunda karışır. Dilimler saat gibi numaralanır, boşluktaki 12 saat hiç kıpırdamaz.	The throne is in the middle of three rings: the outer ring has 12 segments, the middle 8, the inner 4. Every segment has a wall and a trait, shuffled each game. Segments are numbered like a clock, the 12 hours of the void never move.
+Halkalar döner: içerideki turda bir halkayı bir dilim çevirebilir. Üstündeki sur, kule, şövalye ve düşman da döner; yaralı sur saldırının önünden çekilir. Aynı halka art arda iki tur dönmez.	The rings turn: the one inside can turn one ring by one segment each turn. The wall, tower, knights and enemies on it turn too; a wounded wall slips away from the attack. The same ring can't turn two turns in a row.
+Herkes aynı anda ve gizlice plan yapar. Yapacaklarını seçer, Geri al ile son planı bozar, Turu bitir ile onaylar. Herkes bitirince tur çözülür ve olanlar sırayla anlatılır.	Everyone plans secretly at the same time. Pick what you will do, take back the last plan with Undo and confirm with End turn. When everyone is done the turn resolves and what happened is told step by step.
+Çözüm sırası: yeni birimler, yetenekler ve Baş Büyücü, halkanın dönmesi, toplar ve ritüel, kuleler, uçanlar, yürüyenler, şövalyeler.	Order: new units, abilities and the Court Wizard, turning the ring, cannons and the ritual, towers, flyers, walkers, knights.
+Mana: içerideki turda 2, üç kişide 3, dört kişide 5 mana alır; ayaktaki her Kristal Tarlası 1 fazla verir. Tek kuşatan 6, birden çoksa her biri 3 alır; kraliçe iki turda bir 1 fazla alır. En çok 10 mana ve 4 kart tutulur, her tur bir kart gelir.	Mana: the one inside gets 2 a turn, 3 with three players, 5 with four; every standing Crystal Field gives 1 more. A single besieger gets 6, with more than one each gets 3; a queen gets 1 extra every other turn. You can hold at most 10 mana and 4 cards, one card comes each turn.
+İki ve üç kişilik oyunda kuşatanın topları ve birimleri surlara üçte bir kadar fazla vurur.	In games with two or three players the besiegers' cannons and units hit walls about a third harder.
+Yürüyenler bulundukları saatten içeri kendiliğinden ilerler: önündeki sura vurur, sur yıkıksa şövalyeyle ve kuleyle dövüşür, yol açıksa bir halka içeri girer. İç halkaya varan tahta vurur.	Walkers move inward on their own from their hour: they hit the wall in front of them, fight the knights and the tower if it is in ruins, and enter the next ring if the way is clear. Those who reach the inner ring hit the throne.
+Uçanlar surun üstünden geçer, ilk inişte orta halkaya kadar gelir, kule ve şövalyeyle dövüşür, sonra içeri uçar. Gök Ağı ve Zıpkın kuleleri onlara karşıdır, Baş Büyücü onları ehlileştirebilir.	Flyers pass over walls, reach the middle ring at most on their first landing, fight towers and knights, then fly further in. The Sky Net and Harpoon towers counter them and the Court Wizard can tame them.
+Kuleler kendi dilimlerine ve iki yanına yaklaşana ateş eder. Üstünde kule olan dilim yıkılsa da kule ayakta kalabilir. En çok 8 kule kurulur, başka halkada aynı hizada iki kule yüzde 15 güçlenir.	Towers fire at whoever comes near their own segment and its two sides. A tower can stay up even if its segment is in ruins. At most 8 towers can be built; two towers lined up on different rings get 15 percent stronger.
+Baş Büyücü turda bir büyü yapar. Yüzük Muhafızı içerinin en güçlü şövalyesidir, ritüele ve köprüye sızabilir.	The Court Wizard casts one spell a turn. The Ring Guard is the strongest knight inside and can sneak out to a ritual or a bridge.
+Ritüel üç turda hedef dilimi yıkar. Halka patlayacağı tur dönerse boşa gider, daha önce dönerse bir tur gecikir.	A ritual destroys its target segment in three turns. It is wasted if the ring turns on the turn it would go off, and delayed by a turn if the ring turns earlier.
+Kuşatan lider savaşa kendisi inebilir ya da bir ejderin veya canavarın sırtına binebilir. Güçlenir ve hedefini sen seçersin, ama ölürse kuşatman biter.	A besieging leader can join the battle or ride a dragon or a monster. They grow stronger and you choose the target, but if they die your siege is over.
+Canavar üç tur kalır, yenisi 7 tur sonra çağrılır. Turda iki şövalye yer değiştirebilir, süvari iki dilim gider.	A monster stays three turns, the next one can be called 7 turns later. Two knights can move each turn, a lancer goes two segments.
+Taht düşünce son düello yapılır: üç gizli hamle. Ağır Darbe Karşı Kesiği, Kalkan Ağır Darbeyi, Karşı Kesik Kalkanı yener. İçerideki kazanırsa taht 45 dayanıklılıkla ayakta kalır, ikinci kez düello olmaz.	When the throne falls there is a final duel: three secret moves. Heavy Blow beats Counter Cut, Shield beats Heavy Blow, Counter Cut beats Shield. If the one inside wins, the throne stands with 45 strength, and there is no second duel.
+Birden çok kuşatan varsa tahtı düşüren tek başına kazanır. Kuşatanlar birbirine sabotaj yapabilir ya da pakt kurabilir.	With more than one besieger, the one who brings down the throne wins alone. Besiegers can sabotage each other or make a pact.
+İki turda bir olay çıkar, o tur geçerlidir.	An event happens every other turn and lasts that turn.
+Dilimler	Segments
+{0}, {1} mana, {2} can: {3}	{0}, {1} mana, {2} health: {3}
+{0}, {1} can, {2} güç: {3}	{0}, {1} health, {2} power: {3}
+{0}, {1} mana: {2}	{0}, {1} mana: {2}
+Kuşatma birimleri	Siege units
+{0}, {1} can, {2} güç, {3} mana: {4}	{0}, {1} health, {2} power, {3} mana: {4}
+Ejderler	Dragons
+{0}, {1} can, {2} güç, {3} mana: {4}. Binicisiyle {5}	{0}, {1} health, {2} power, {3} mana: {4}. With a rider: {5}
+{0}, {1} can, {2} güç: {3}. Binicisiyle {4}	{0}, {1} health, {2} power: {3}. With a rider: {4}
+Liderler	Leaders
+{0}, {1} mana, {2}	{0}, {1} mana, {2}
+İçerinin kartları	Cards of the one inside
+Kuşatanın kartları	Besiegers' cards
+Olaylar	Events
+Kim içeride	Who is inside
+Sıradaki oyuncu	The next player
+Son düello	Final duel
+boşluk {0}	void {0}
+Kral	King
+Kraliçe	Queen
+{0}, sırtında {1}	{0}, ridden by the {1}
+{0} halka, iki dilim saat yönünde	{0} ring, two segments clockwise
+{0} halka, iki dilim ters yönde	{0} ring, two segments counterclockwise
+{0} halka, saat yönünde	{0} ring, clockwise
+{0} halka, ters yönde	{0} ring, counterclockwise
+Halka çevir: {0}	Turn a ring: {0}
+{0} yer değiştirir: {1}	{0} moves: {1}
+Şövalye yer değiştirir: {0}	The knight moves: {0}
+Kraliyet Fermanı, şövalyeler 8 güçlenir	Royal Decree, knights gain 8 power
+Kraliyet Fermanı, {0} halkanın kilidi	Royal Decree, lock of the {0} ring
+Taht Kalkanı, taht	Throne Shield, throne
+Taht Kalkanı, {0}	Throne Shield, {0}
+Yüzük Siperi	Ring Ward
+Yüzük Gücü, ritüele sızar	Ring Power, sneaks to the ritual
+Yüzük Gücü, köprüye sızar	Ring Power, sneaks to the bridge
+saat {0}	hour {0}
+Ritüel, saat {0}, hedef {1} halka	Ritual, hour {0}, target: {1} ring
+saat {0} ve {1}	hours {0} and {1}
+Birliğinin başına in, saat {0}	Lead your troops, hour {0}
+{0} sırtına bin	Mount: {0}
+Binek sırtına bin	Mount up
+Bineğin hedefi {0}	Mount's target: {0}
+{0} oyuncusuna sabotaj, ritüel	Sabotage against {0}, ritual
+{0} oyuncusuna sabotaj, köprü	Sabotage against {0}, bridge
+{0} ile pakt	Pact with {0}
+son planın geri alındı	your last plan was undone
+planlandı: {0}	planned: {0}
+{0} {1} can kaybetti, {2} kaldı: {3}, {4}	{0} lost {1} health, {2} left: {3}, {4}
+sahte kule dağıldı: {0}, {1}	the fake tower crumbled: {0}, {1}
+{0} yıkıldı: {1}, {2}	{0} was destroyed: {1}, {2}
+{0} suru {1} kaybetti, {2} kaldı: {3}	{0} wall lost {1}, {2} left: {3}
+{0} suru yıkıldı, {1}: {2}	{0} wall fell, {1}: {2}
+köprü kapısından 2 mana ve bir kart aldın	you gained 2 mana and a card from the bridge gate
+{0} boşa gitti, {1} yerindeki sahte izmiş	{0} was wasted, the one at {1} was a decoy
+{0} düştü: {1}, {2}	{0} fell: {1}, {2}
+{0} {1} can kaldı	{0} has {1} health left
+{0} bineğinden yere savruldu: {1}	{0} was thrown off the mount: {1}
+Yüzük Muhafızı	Ring Guard
+{0} oyuncusunun lideri düştü, kuşatması bitti	the leader of {0} fell, that siege is over
+Dışarıdaki {0} düştü	the besieging {0} fell
+{0} halka kilitli, dönmedi	the {0} ring is locked, it didn't turn
+{0} halka iki dilim saat yönünde döndü	the {0} ring turned two segments clockwise
+{0} halka iki dilim ters yönde döndü	the {0} ring turned two segments counterclockwise
+{0} halka bir dilim saat yönünde döndü	the {0} ring turned one segment clockwise
+{0} halka bir dilim ters yönde döndü	the {0} ring turned one segment counterclockwise
+{0} oynadın	You played {0}
+{0}. tur çözülüyor	turn {0} resolves
+{0} ile {1} üç turluk pakt yaptı	{0} and {1} made a three turn pact
+{0} sana pakt öneriyor	{0} offers you a pact
+içeride yeni: {0}	new inside: {0}
+dumanın içinde bir şey kımıldıyor	something stirs in the smoke
+{0} getirdi: {1}	{0} brought: {1}
+gelenler: {0}	arrivals: {0}
+{0} kuruldu: {1}	{0} set up: {1}
+{0} başladı: {1}, hedef {2}, {3} tur	{0} began: {1}, target {2}, turns: {3}
+yıkım ritüeli	ritual of ruin
+{0} birliğinin başına indi: {1}	{0} now leads the troops: {1}
+{0} bineğine bindi: {1}	{0} climbed on a mount: {1}
+{0} geri çekildi	{0} withdrew
+{0} sabotaj yaptı: {1}, ritüel bir tur durdu	{0} carried out sabotage: {1}, the ritual stopped for a turn
+{0} sabotaj yaptı: {1}, köprü bir tur kapandı	{0} carried out sabotage: {1}, the bridge is closed for a turn
+{0} kullandı	used {0}
+{0} kullandın	You used {0}
+Kraliyet Fermanı çıkardı	issued a Royal Decree
+Kraliyet Fermanı çıkardın	You issued a Royal Decree
+Taht Kalkanı açıldı: taht	Throne Shield raised: throne
+Taht Kalkanı açıldı: {0}	Throne Shield raised: {0}
+Yüzük Siperi açıldı	Ring Ward raised
+Mana Patlaması	Mana Burst
+Yüzük Muhafızı ritüel büyücüsünü düşürdü	the Ring Guard struck down the ritual wizard
+Yüzük Muhafızı ritüele sızdı, ritüel bir tur gecikti	the Ring Guard sneaked to the ritual, it is delayed by a turn
+gelenler: Demir Akıncı {0}, Demir Akıncı {1}	arrivals: Iron Raider {0}, Iron Raider {1}
+köprü yandı, 2 mana gitti: {0}, {1}	the bridge burned, 2 mana gone: {0}, {1}
+köprü yandı, 2 mana gitti: {0}	the bridge burned, 2 mana gone: {0}
+{0} boşa gitti, hedef artık yok	{0} was wasted, the target is gone
+{0} ehlileştirilemez	{0} can't be tamed
+{0} ehlileşti, iki tur kral için savaşacak	{0} was tamed and will fight two turns for the king
+{0} ehlileşmedi	{0} was not tamed
+Fırtına	Storm
+{0} boşluğa savruldu	{0} was flung into the void
+dev çukur mancınığı da yuttu	the giant pit swallowed the catapult too
+Yere Delik	Open the Ground
+Çukur	Pit
+Deprem	Earthquake
+Ateş Yağmuru	Fire Rain
+Buz Zinciri	Ice Chain
+Buz	Ice
+{0} havaya kalktı, {1} tur yürüyen giremez	{0} rose into the air, walkers can't enter for {1} turns
+görünmez duvar kuruldu: {0}	invisible wall built: {0}
+{0} gediği toprakla kapandı, 50 dayanıklılık	the breach at {0} was closed with earth, 50 strength
+Karşı Büyü {0} baştan başlattı	Counterspell reset {0}
+ritüeli	the ritual
+{0} parçalandı: {1}, {2}	{0} was smashed: {1}, {2}
+Taht Kalkanı {0} atışını durdurdu	the Throne Shield stopped the shot: {0}
+Yansıyan atış	Reflected shot
+Ayna Kalkan {0} atışını geri yansıttı	the Mirror Shield threw the shot back: {0}
+Yansıyan atış ritüel büyücüsünü düşürdü	the reflected shot struck down the ritual wizard
+Büyü Paratoneri {0} atışını yuttu	the Spell Rod swallowed the shot: {0}
+taht {0} kaybetti, {1} kaldı: {2}	the throne lost {0}, {1} left: {2}
+{0} bu tur ilerlemedi: {1}	{0} made no progress this turn: {1}
+halka döndü, {0} boşa patladı	the ring turned, {0} went off for nothing
+halka döndü, {0} bir tur gecikti	the ring turned, {0} is delayed by a turn
+Büyü Paratoneri {0} enerjisini çekti, bir tur gecikti	the Spell Rod drew energy from {0}, delayed by a turn
+{0} sürüyor, {1} tur kaldı: {2}	{0} goes on, turns left: {1}: {2}
+Taht Kalkanı {0} patlamasını durdurdu	the Throne Shield stopped the blast: {0}
+{0} tamamlandı, {1} parçalandı	{0} is complete, {1} was torn apart
+Şövalye Burcu bir zırhlı çıkardı: {0}	the Knight Tower sent out an armored knight: {0}
+Kızıl Ateş Ejderi ağı yaktı	the Red Fire Dragon burned the net
+{0} yandı: {1}, {2}	{0} burned down: {1}, {2}
+Gök Ağı {0} hedefini yere indirdi: {1}	the Sky Net brought down {0}: {1}
+Yıldırım Zıpkını	Lightning Harpoon
+Ateş Burcu	Fire Tower
+Buz Kristal Kulesi	Ice Crystal Tower
+Gözcü Feneri: en çok {0} yönüne yükleniyorlar. {1}	Watch Lantern: they press hardest on the {0} side. {1}
+{0} mana, {1} kart	{0} mana, cards: {1}
+{0} sustu, {1} tur: {2}, {3}	{0} was silenced, turns: {1}: {2}, {3}
+taht düşmek üzere	the throne is about to fall
+ehlileşen {0} ritüel büyücüsünü düşürdü	the tamed {0} struck down the ritual wizard
+ehlileşen {0} ritüele saldırdı	the tamed {0} attacked the ritual
+Ehlileşen {0}	Tamed {0}
+Fırtına Kalkanı {0} inişini durdurdu: {1}	the Storm Shield blocked the landing of {0}: {1}
+{0} kondu: {1}	{0} landed: {1}
+Rüzgar	Wind
+Büyü Paratoneri	Spell Rod
+{0} acil manevrayla yana kaydı: {1}	{0} dodged sideways: {1}
+{0} havadaki dilimi geçemedi: {1}	{0} couldn't cross the floating segment: {1}
+Görünmez duvar	Invisible wall
+Kraliyet Pususu	Royal Ambush
+{0} gedikten girdi: {1}	{0} came in through the breach: {1}
+ehlileşen {0} göğe karıştı	the tamed {0} vanished into the sky
+{0} geldiği yere döndü	{0} went back where it came from
+Kışla bir zırhlı yetiştirdi: {0}	the Barracks trained an armored knight: {0}
+Kral {0} surunu onardı, {1} oldu	the King repaired the {0} wall, now {1}
+{0}. tur, taht {1}	turn {0}, throne {1}
+{0} manan var. Kartın geldi: {1}	You have {0} mana. Your new card: {1}
+{0} taş yağmurunda yıkıldı: {1}	{0} collapsed in the rock rain: {1}
+Kırağı	Frost
+{0} geldi: {1}	{0} arrived: {1}
+Demir Akıncı	Iron Raider
+{0} altında iki Demir Akıncı belirdi: {1}	two Iron Raiders appeared under {0}: {1}
+sancağın	the banner
+taht kapısı kırıldı. Son düello: {0} ile {1}	the throne gate broke. Final duel: {0} against {1}
+{0}. hamle, {1}: {2}. {3}: {4}. İkisi de 10 can kaybetti. {5}: {6} can. {7}: {8} can	Move {0}, {1}: {2}. {3}: {4}. Both lost 10 health. {5}: {6} health. {7}: {8} health
+{0}. hamle, {1}: {2}. {3}: {4}. Hamleyi {5} kazandı. {6}: {7} can. {8}: {9} can	Move {0}, {1}: {2}. {3}: {4}. {5} won the move. {6}: {7} health. {8}: {9} health
+{0} düelloyu kazandı, taht 45 dayanıklılıkla ayakta	{0} won the duel, the throne stands with 45 strength
+{0} tur doldu, taht {1} dayanıklılıkla ayakta. {2} tahtını korudu	{0} turns are over, the throne stands with {1} strength. {2} kept the throne
+Kuşatmanın lideri kalmadı. {0} tahtını korudu	No besieging leader is left. {0} kept the throne
+Taht düştü. {0} imparatorluğu ele geçirdi	The throne fell. {0} seized the empire
+Düelloyu {0} kazandı ve tahta oturdu	{0} won the duel and took the throne
+içerideki	inside
+{0} seçtin	You chose {0}
+{0} içeride, tahtı koruyor.	{0} is inside, guarding the throne.
+İçeridesin, tahtı koruyorsun.	You are inside, guarding the throne.
+Dışarıdasın, tahtı alacaksın.	You are outside, you will take the throne.
+Dış	Outer
+İç	Inner
+doğu	east
+güney	south
+batı	west
+Köprü Kapısı	Bridge Gate
+yıkan 2 mana ve bir kart kazanır	whoever destroys it gains 2 mana and a card
+Kristal Tarlası	Crystal Field
+krala tur başına 1 mana verir	gives the king 1 mana per turn
+Sarp Kaya Suru	Steep Rock Wall
+daha dayanıklıdır	is sturdier
+Çatlak Zemin	Cracked Ground
+Yere Delik ve Deprem 1 mana ucuzdur, ritüel burada 2 turda patlar	Open the Ground and Earthquake cost 1 less mana, a ritual here goes off in 2 turns
+Rüzgarlı Burç	Windy Bastion
+konan uçan 10 can kaybeder	flyers that land lose 10 health
+Açık Sur	Open Wall
+Şövalye Kışlası	Knights' Barracks
+iki turda bir zırhlı verir, yıkılınca dört turda bir	gives an armored knight every two turns, every four once destroyed
+Büyü Atölyesi	Spell Workshop
+üstündeki kule yüzde 15 güçlüdür, yıkılınca Baş Büyücü bir tur geç hazırlanır	the tower on it is 15 percent stronger, once destroyed the Court Wizard needs one more turn
+Büyü Damarı	Magic Vein
+biri ayaktayken Baş Büyücü 1 mana az harcar	while one stands the Court Wizard spends 1 less mana
+Saray Avlusu	Palace Courtyard
+Büyücü Kürsüsü	Wizard's Lectern
+ehlileştirme şansı yüzde 15 artar	taming chance rises by 15 percent
+Muhafız Garnizonu	Guard Garrison
+iç halkadaki şövalyeler 8 güç kazanır	knights on the inner ring gain 8 power
+Taht Kristal Odası	Throne Crystal Room
+Taht Kalkanı gelen topu geri yansıtır	the Throne Shield throws cannon shots back
+İç Geçit Kapısı	Inner Passage Gate
+Gök Ağı Kulesi	Sky Net Tower
+yakındaki bir uçanı ağa düşürür, o tur bir şey yapamaz	nets a nearby flyer, which can do nothing that turn
+Yıldırım Zıpkın Kulesi	Lightning Harpoon Tower
+uçana 28, yürüyene 15 vurur	hits flyers for 28, walkers for 15
+yakınına gelen büyülü topu yutar, ritüeli bir tur geciktirir	swallows magic cannon shots nearby, delays a ritual by a turn
+Ateş ve Lav Burcu	Fire and Lava Tower
+yakınındaki iki yürüyene 15 vurur	hits two nearby walkers for 15
+Ayna Kalkan Kulesi	Mirror Shield Tower
+gelen topu geri yansıtır, üç turda bir	throws a cannon shot back, once every three turns
+bir düşmana 10 vurur, iki turda bir dondurur	hits one enemy for 10, freezes it every other turn
+Şövalye Burcu	Knight Tower
+üç turda bir Kraliyet Zırhlısı çıkarır	sends out a Royal Armored Knight every three turns
+Gözcü Feneri	Watch Lantern
+rakibin manasını, elini ve en çok hangi yöne yüklendiğini söyler	tells the rival's mana, hand and which side they press hardest
+Kraliyet Zırhlısı	Royal Armored Knight
+gediği tutar	holds the breach
+Kargıcı Süvari	Lancer Rider
+bir hamlede iki dilim gider	moves two segments at once
+Kraliyet Muhafızı	Royal Guard
+yalnız iç halkada durur, bir vuruşta devrilmez	stands only on the inner ring, doesn't fall in one blow
+korkudan, zehirden ve ilk vuruşta devrilmekten korunur	immune to fear and poison, doesn't fall at the first blow
+gediklerden hızla yürür	walks quickly through breaches
+Çevik Atlayıcı	Nimble Jumper
+çukura düşmez	doesn't fall into pits
+Siper Taşıyıcı	Shield Bearer
+aynı yerdekilere gelen kule ateşini üstüne alır	takes the tower fire aimed at others in the same place
+Kızıl Ateş Ejderi	Red Fire Dragon
+Gök Ağı Kulesini ve Şövalye Burcunu yakar, buzdan iki kat yaralanır	burns the Sky Net Tower and the Knight Tower, takes double damage from ice
+Buzul Ejderi	Glacier Dragon
+kuleyi bir tur, ateş burcunu iki tur dondurur, ateşten iki kat yaralanır	freezes a tower for a turn, the fire tower for two, takes double damage from fire
+yandaki kuleyi de dondurur	freezes the tower next to it too
+Yıldırım Ejderi	Lightning Dragon
+Taht Kalkanını deler, paratonere takılırsa 28 can kaybeder	pierces the Throne Shield, loses 28 health if a Spell Rod catches it
+Kaya Zırhlı Ejder	Stone Armored Dragon
+zıpkından yarı hasar alır, ağa kolay düşer	takes half damage from harpoons, is easily netted
+bütün kulelerden yarı hasar alır	takes half damage from every tower
+Demir Golem	Iron Golem
+Altın Grifon	Golden Griffin
+şövalyeye 8 fazla vurur	hits knights for 8 more
+şövalyeden karşılık yemez	takes no counterblow from knights
+Çok Başlı Hidra	Many-Headed Hydra
+yandaki dilime de yarı vurur, ateş burcu yoksa turda 15 can yeniler	hits the next segment for half too, heals 15 a turn if there is no fire tower
+Yeleli Savaş Aslanı	Maned War Lion
+şövalyeye iki kat vurur	hits knights twice as hard
+devirdiği her şövalye 1 mana verir	every knight it fells gives 1 mana
+Taş Kanatlı	Stonewing
+zıpkından yarı hasar alır	takes half damage from harpoons
+zıpkından dörtte bir hasar alır	takes a quarter of harpoon damage
+konduğu yerin kulesini susturur	silences the tower where it lands
+yandaki kuleyi de susturur	silences the tower next to it too
+Taşlaştıran Kobra	Petrifying Cobra
+önündeki kuleyi bir tur taşlaştırır	petrifies the tower in front of it for a turn
+kuleyi iki tur taşlaştırır	petrifies the tower for two turns
+Obsidyen Devi	Obsidian Giant
+en dayanıklı dev, havaya kalkan dilimi geçemez	the toughest giant, can't cross a floating segment
+Yüzük Muhafızı ona fazladan vuramaz	the Ring Guard gets no extra damage on it
+Ateş Semenderi	Fire Salamander
+Gök Ağı ve Buz Kristal kulelerini yakar, kapılara 15 fazla vurur	burns Sky Net and Ice Crystal towers, hits gates for 15 more
+Buz Kanatlı	Icewing
+ateş burcunu iki tur dondurur	freezes the fire tower for two turns
+İğneli Kanat	Needlewing
+bulunduğu dilimdeki şövalyeler 6 güç kaybeder	knights on its segment lose 6 power
+güç kaybı 12 olur	the power loss becomes 12
+Kum Solucanı	Sandworm
+görünmez duvarın ve pusunun altından geçer, depremden iki kat yaralanır	passes under invisible walls and ambushes, takes double damage from earthquakes
+yıkık dilimden durmadan geçer	goes through a ruined segment without stopping
+Demir Mancınık	Iron Catapult
+paratonerden etkilenmez	isn't affected by the Spell Rod
+şövalyeleri de yaralar, paratonere takılır	wounds knights too, is caught by the Spell Rod
+Uçanı Ehlileştir	Tame a Flyer
+tutarsa uçan iki tur senin için savaşır. Sağlam uçanda yüzde 25, yarı canlıda 70, ağa düşmüşte 85	if it works the flyer fights two turns for you. 25 percent on a healthy flyer, 70 at half health, 85 if netted
+küçük yürüyenleri yutar, devlere 45 vurup bir tur durdurur	swallows small walkers, hits giants for 45 and stops them for a turn
+Dilimi Havaya Kaldır	Lift a Segment
+iki tur boyunca yürüyen giremez	walkers can't enter for two turns
+oradakiler bir tur donar, ritüel bir tur gecikir	everyone there freezes for a turn, a ritual is delayed by a turn
+Görünmez Duvar	Invisible Wall
+ilk giren 28 can kaybeder ve durur, rakip görmez	the first to enter loses 28 health and stops, the rival can't see it
+oradaki herkese 18, mancınığa 36 vurur	hits everyone there for 18, catapults for 36
+10 vurur, bir tur dondurur. Kızıl Ejdere iki kat	hits for 10, freezes for a turn. Double on the Red Fire Dragon
+Fırtına Patlaması	Storm Blast
+uçana 20 vurur, boşluğa savurur	hits a flyer for 20 and flings it into the void
+Toprak Siperi	Earth Rampart
+yıkık dilimi 50 dayanıklılıkla kapatır	closes a ruined segment with 50 strength
+ritüeli baştan başlatır	restarts a ritual from the beginning
+Demir Emir	Iron Command
+Halka Çapası	Ring Anchor
+seçtiğin halka bu tur dönmez	the ring you choose doesn't turn this turn
+Kalkan Kıran Darbe	Shieldbreaker
+Taht Kalkanı ve ayna kuleleri bu tur işlemez	the Throne Shield and mirror towers don't work this turn
+Sancak Dik	Plant the Banner
+yıkık bir dilimde gelecek tur iki akıncı belirir	two raiders appear next turn on a ruined segment
+Ejderha Çığlığı	Dragon Scream
+uçanların bu tur ağa düşmez ve ehlileşmez	your flyers can't be netted or tamed this turn
+Ritüel Hızlandırma	Hasten Ritual
+ritüelin bir tur öne geçer	your ritual moves one turn ahead
+Zihin Korku Dalgası	Wave of Dread
+seçtiğin dilimdeki şövalyeler bir tur donar	knights on the chosen segment freeze for a turn
+Çift Geçit İzi	False Trails
+iki saatte sahte akıncı görünür, kuleler onlara da ateş eder	decoy raiders appear at two hours, towers fire at them too
+Gizli Sur	Hidden Wall
+seçtiğin dilime görünmez duvar örer	builds an invisible wall on the segment you choose
+Halka Çift Dönüş	Double Turn
+bir halkayı iki dilim döndürür	turns a ring two segments
+Acil Taş Onarımı	Quick Stone Repair
+bir dilime 40 dayanıklılık verir	gives a segment 40 strength
+Sahte Kule	Fake Tower
+boş dilime sahte kule koyar, ilk saldırıyı boşa çeker	puts a fake tower on an empty segment, the first attack is wasted
+Kule Aşırı Yükleme	Tower Overload
+bir kule bu tur iki kat vurur	one tower hits twice as hard this turn
+Yüzük Parlaması	Ring Flash
+Yüzük Muhafızı hemen hazırlanır, 15 can kazanır	the Ring Guard is ready at once and gains 15 health
+bir dilime bu tur uçan konamaz	flyers can't land on a segment this turn
+yıkık dilime ilk giren 28 can kaybeder	the first to enter a ruined segment loses 28 health
+ritüeller ve çağırma bir tur gecikir	rituals and summoning are delayed by a turn
+seçtiğin yerdeki bütün düşmanlara 18 vurur	hits every enemy at the place you choose for 18
+Çark Kilidi	Wheel Lock
+Boz Duman	Grey Smoke
+fenerler iki tur yanılır, yeni birimlerin bu tur görülmez	lanterns are misled for two turns, your new units stay unseen this turn
+Hızlı Ritüel	Quick Ritual
+Çift Yönlü Yanıltma	Two-Way Trick
+iki saatte sahte akıncı görünür	decoy raiders appear at two hours
+Yedek Gülle Yağmuru	Spare Cannonballs
+Mana Emme	Mana Drain
+kraldan 2 mana alır	takes 2 mana from the king
+Ejderha Öfkesi	Dragon Fury
+uçanların bu tur 14 fazla vurur	your flyers hit for 14 more this turn
+Köprü Takviyesi	Bridge Support
+yanan köprünü onarır, 2 mana verir	repairs your burned bridge, gives 2 mana
+Kalkan Delici Ok	Shield-Piercing Bolt
+Gece Sızması	Night Infiltration
+bir yürüyen birimin yıkık dilimden hemen geçer, kuleler onu bu tur görmez	one of your walkers passes a ruined segment at once, towers don't see it this turn
+Büyük Çark Akımı	Great Wheel Current
+halka çevirmek bu tur bedava ve iki dilim dönebilir	turning a ring is free this turn and can go two segments
+Boşluk Fırtınası	Void Storm
+uçanlar 14 can kaybeder	flyers lose 14 health
+Mana Kuruması	Mana Drought
+herkes bu tur 1 mana az alır	everyone gets 1 less mana this turn
+Taş Yağmuru	Rock Rain
+dış halkadaki kuleler 15 can kaybeder	towers on the outer ring lose 15 health
+Kızıl Ay	Red Moon
+ritüeller ve çağırma bir tur hızlanır	rituals and summoning speed up by a turn
+Ejderha Göçü	Dragon Migration
+her Gök Ağı Kulesi bu tur iki uçan yakalar	every Sky Net Tower catches two flyers this turn
+Altın Çağ Kıvılcımı	Golden Age Spark
+herkes 2 mana fazla alır	everyone gets 2 extra mana
+Çatlayan Zemin	Crumbling Ground
+Yere Delik ve Deprem yarı bedelle kullanılır	Open the Ground and Earthquake cost half
+Nemli Barut Gecesi	Damp Powder Night
+Demir Mancınık bu tur yarı hasar verir	the Iron Catapult does half damage this turn
+Kırağı Gecesi	Night of Frost
+dışarıda bekleyen yürüyenler 10 can kaybeder	walkers waiting outside lose 10 health
+Ters Çekim	Reverse Pull
+havaya kaldırılan dilim bir tur daha kalır	a lifted segment stays up one more turn
+Kule Yankısı	Tower Echo
+Şövalye Seferberliği	Knights' Muster
+Kışla ve Şövalye Burcu hemen birer zırhlı verir	the Barracks and the Knight Tower each give an armored knight at once
+Boşluk Geçidi	Void Passage
+bir saatte bedava bir Demir Akıncı belirir	a free Iron Raider appears at one hour
+Zihin Sisi	Mind Fog
+şövalyeler bu tur 5 güç kaybeder, Yüzük Muhafızı etkilenmez	knights lose 5 power this turn, the Ring Guard is not affected
+Ağır Yerçekimi	Heavy Gravity
+uçanlar bu tur orta halkaya inemez	flyers can't land on the middle ring this turn
+Kraliyet Hazinesi	Royal Treasury
+kral bir kart alır	the king gets a card
+Dış Kervan	Outer Caravan
+kuşatanlar birer kart alır	each besieger gets a card
+Karşı Kesik	Counter Cut
+Ekip	Crew
+Patron	Boss
+Baskın başladı	The raid has begun
+Duvar yıkıldı: {0}	Wall destroyed: {0}
+Kapı kırıldı: {0}	Door broken: {0}
+{0} çöktü	{0} collapsed
+Ekip ele geçirdi: {0}	The crew captured: {0}
+Mafya geri aldı: {0}	The mafia took back: {0}
+Bir operatör düştü	An operator is down
+Koruma düştü	A bodyguard is down
+Patron araçla kaçıyor	The boss is escaping by car
+Akaryakıt istasyonu havaya uçtu	The gas station blew up
+Predator vurdu	The Predator hit
+{0} dakika kaldı	{0} minutes left
+Herkes hazır, baskın başlıyor.	Everyone is ready, the raid begins.
+Yıkılan duvar {0}, ele geçirilen bina {1}, düşen operatör {2}.	Walls destroyed {0}, buildings captured {1}, operators down {2}.
+Patron indirildi	The boss was taken down
+Patronu indirdiniz	You took down the boss
+Patron düştü	The boss fell
+Ekibin bütün operatörleri düştü	All the crew's operators are down
+Ekibi durdurdunuz	You stopped the crew
+Süre doldu, patron ayakta	Time is up, the boss is standing
+Süre doldu, patron kaçtı	Time is up, the boss got away
+Patronu indirdin. Baskın {0} sürdü. {1}	You took down the boss. The raid lasted {0}. {1}
+Ekibi durdurdun. Baskın {0} sürdü. {1}	You stopped the crew. The raid lasted {0}. {1}
+Vuruldun. Baskın {0} sürdü. {1}	You were shot. The raid lasted {0}. {1}
+{0}. Baskın {1} sürdü. {2}	{0}. The raid lasted {1}. {2}
+{0}. Ekip kazandı. Baskın {1} sürdü. {2}	{0}. The crew won. The raid lasted {1}. {2}
+{0}. {1} ve mafya kazandı. Baskın {2} sürdü. {3}	{0}. {1} and the mafia won. The raid lasted {2}. {3}
+Gerçek zamanlı kuşatma. Bir taraf on binalı şehirde patronu saklar, öbür taraf duvarları yıkıp onu arar.	Real-time siege. One side hides the boss in a city of ten buildings, the other breaks walls to find him.
+Sıra yoktur, iki taraf aynı anda oynar. Ekip patronu indirirse kazanır. Süre dolduğunda patron ayaktaysa ya da bütün operatörler düştüyse mafya kazanır.	There are no turns, both sides play at the same time. The crew wins by taking down the boss. The mafia wins if the boss is standing when time is up or if all operators are down.
+İki kişide ekibin üç operatör hakkı vardır. Dört ve altı kişide iki takım olur, her ekip oyuncusunun iki hakkı vardır; mafyanın ilk oyuncusu patron, öbürleri korumadır. Taraflar her yeni oyunda değişir.	With two players the crew has three operators. With four or six there are two teams, each crew player has two operators; the mafia's first player is the boss, the others are bodyguards. Sides change every new game.
+Başta herkes dört yuva seçer. Ekip iki silah ve iki eşya, mafya iki teknoloji ve iki silah ya da taktik alır.	At the start everyone picks four slots. The crew takes two weapons and two items, the mafia two technologies and two weapons or tactics.
+Her binanın dört alanı vardır: ön cephe, çatı, iç salon, bodrum. Ön cepheye ve çatıya herkes girer. İç salona kapı, çatı kapağı ya da salon duvarı yıkılınca, bodruma salondan bodrum kapısı kırılınca girilir. Görüş de yıkılan duvarlardan geçer.	Every building has four areas: front, roof, main hall and basement. Anyone can enter the front and the roof. The hall opens when the door, the roof hatch or the hall wall is broken, the basement opens from the hall when its door is broken. You also see through broken walls.
+Bir alana dokununca oraya yürürsün. Bina içi 2,5 saniye, komşu bina 5, orta uzaklık 7,5, uzak bina 10 saniye sürer. Yolda ateş edilmez; siper almak yürüyüşü durdurur.	Tap an area and you walk there. Inside a building it takes 2.5 seconds, to a neighbor 5, a medium distance 7.5, a far building 10. You can't fire on the way; taking cover stops your walk.
+Hedef kendiliğinden seçilir, istersen değiştirirsin. Ateş düğmesi ateşi başlatır, hedef düşene ya da yeniden basana dek sürer. Şarjör kendiliğinden değişir. Mermi biterse zayıf yedek tabanca kalır.	The target is picked for you, you can change it. The fire button starts firing and goes on until the target falls or you press again. Magazines change on their own. When you run out a weak spare pistol remains.
+Siper mermi hasarını yüzde 65 keser. Ateş ve patlama siperdekini açığa çıkarır. Ekibin kalkanı {0} saniyede {1} hasar tutar, {2} saniyede bir açılır, operatör başına {3} haktır; kalkan açıkken ateş edilmez.	Cover cuts bullet damage by 65 percent. Fire and blasts drive you out of cover. The crew's shield absorbs {1} damage in {0} seconds, opens every {2} seconds and {3} times per operator; you can't fire while it is open.
+Mermi duvara dörtte bir, ağır makineli ve zırh delici yarım, C4 ve roket tam hasar verir. Dört duvarı da yıkılan bina harabe olur, işlevi biter.	Bullets do a quarter of their damage to walls, the machine gun and the armor piercer half, C4 and rockets full. A building whose four walls are gone becomes a ruin and stops working.
+İç salonda düşmansız 5 saniye duran ekip binayı ele geçirir: mafyanın o binadan aldığı destek kesilir, ekip bir kerelik ödül alır. Mafya da aynı yolla geri alır.	A crew member who stands in the hall for 5 seconds without enemies captures the building: the mafia loses what it gave them and the crew gets a one-time reward. The mafia takes it back the same way.
+Mafya teknolojisini uzaktan kullanır: önce bina ve alan seçer, sonra teknolojiye basar. Dron ve Predator Drone Hangarı ister. Düşen koruma teknolojisini kullanmayı sürdürür.	The mafia uses its technology from afar: pick a building and an area, then press the technology. The drone and the Predator need the Drone Hangar. A fallen bodyguard keeps using technology.
+Patron başka binaya geçerken önce tüneli, yoksa zırhlı aracı kullanır: 5,5 saniye, 18 saniyede bir. Tünel görünmez, araç görünür. İkisi de yoksa sokaktan yürür.	When moving to another building the boss uses the tunnel first, otherwise the armored car: 5.5 seconds, once every 18 seconds. The tunnel is unseen, the car is seen. Without either he walks through the street.
+Patronun yeri gizlidir. Görülünce ya da 20 saniyede bir gelen telsiz iziyle bulunduğu bina söylenir. Sahte telsiz bu izi yanıltır.	The boss's place is secret. When he is seen, or every 20 seconds through a radio trace, his building is told. A fake radio misleads this trace.
+Düşen her operatör mafyaya yarar: teknoloji 6 saniye erken hazırlanır, patron 40 can toplar, hasarlı bir bina 60 onarılır.	Every operator who falls helps the mafia: technology is ready 6 seconds sooner, the boss regains 40 health and a damaged building is repaired by 60.
+Ekran okuyucuyla ortadaki alanda tek parmak yeter: dokunmak ateş, sola ve sağa çekmek hedef değiştirme, aşağı çekmek siper, yukarı çekmek ekipte kalkan, mafyada silah değiştirmedir. Aynı işler alttaki düğmelerde de vardır.	With a screen reader one finger is enough in the middle area: tap to fire, swipe left or right to change target, down for cover, up for the crew's shield or to change the mafia's weapon. The buttons below do the same things.
+Bağlantısı kopan ya da uygulamadan çıkan oyuncunun yerine dönene kadar bot oynar.	A bot plays for anyone who loses connection or leaves the app until they return.
+{0}. Mafyadayken: {1}. Ekip ele geçirince: {2}.	{0}. While the mafia holds it: {1}. When the crew captures it: {2}.
+Ekip silahı: {0}	Crew weapon: {0}
+Ekip eşyası: {0}	Crew item: {0}
+Teknoloji: {0}	Technology: {0}
+Mafya: {0}	Mafia: {0}
+Kim mafya	Who is the mafia
+Öbür taraf	The other side
+{0} patron.	{0} is the boss.
+Sen ekiptesin.	You are in the crew.
+Sen patronsun.	You are the boss.
+Sen patronun korumasısın.	You are the boss's bodyguard.
+{0}, hazır	{0}, ready
+Baskın sürüyor	The raid is on
+Baskın	Raid
+Patronun canı	Boss's health
+Kalan operatör	Operators left
+İlk silahını seç	Choose your first weapon
+İkinci silahını seç	Choose your second weapon
+İlk teknolojini seç	Choose your first technology
+İkinci teknolojini seç	Choose your second technology
+Silahını ya da taktiğini seç	Choose your weapon or tactic
+İkinci silahını ya da taktiğini seç	Choose your second weapon or tactic
+Ön cephe	Front
+Çatı	Roof
+İç salon	Hall
+ön cephe	front
+çatı	roof
+iç salon	hall
+Zırhlı kapı	Armored door
+Çatı kapağı	Roof hatch
+Salon duvarı	Hall wall
+Bodrum kapısı	Basement door
+Patron Malikanesi	Boss's Mansion
+Ön Bahçe Duvarı	Front Garden Wall
+Teras Çatı	Terrace Roof
+Ana Salon	Great Hall
+Zırhlı Kasa Bodrumu	Armored Vault Basement
+Patron burada başlar, iki taret hazırdır	the boss starts here, two turrets are ready
+patronun yeri bir kez görünür	the boss's place is shown once
+Drone Hangarı	Drone Hangar
+Hangar Kapısı	Hangar Door
+Pist Çatısı	Runway Roof
+Kontrol Odası	Control Room
+Batarya Deposu	Battery Store
+dron ve Predator buradan kalkar	the drone and the Predator take off here
+kalkan hakkı bir artar, patronun yeri bir kez görünür	one more shield use, the boss's place is shown once
+Cephanelik Deposu	Armory Depot
+Demir Kepenk	Iron Shutter
+Çatı Havalandırma	Roof Vent
+Raf Koridoru	Shelf Corridor
+Mühimmat Mahzeni	Ammunition Cellar
+mafyanın mermisi tazelenir, taret çabuk gelir	the mafia's ammunition is refilled, turrets come quickly
+her silaha üç şarjör, her eşyadan bir tane. Yıkılırsa yalnız bir şarjör	three magazines for every weapon, one more of every item. If destroyed only one magazine
+Kamera ve Radar Merkezi	Camera and Radar Center
+Güvenlik Girişi	Security Entrance
+Anten Çatısı	Antenna Roof
+Monitör Salonu	Monitor Room
+Sunucu Bodrumu	Server Basement
+susturucusuz ateş eden operatörün yeri görünür, Predator daha çabuk iner	an operator firing without a silencer is revealed, the Predator comes down faster
+patronun yeri 6 saniye görünür	the boss's place is seen for 6 seconds
+Kumarhane	Casino
+Lobi Kapısı	Lobby Door
+Cam Çatı	Glass Roof
+Oyun Salonu	Gaming Hall
+Para Mahzeni	Money Vault
+teknoloji çabuk hazırlanır	technology is ready sooner
+Akaryakıt İstasyonu	Gas Station
+Pompa Alanı	Pump Area
+Üst Sundurma	Upper Canopy
+Market İçi	Shop Interior
+Yakıt Tankı	Fuel Tank
+molotof ya da roketle bir kez havaya uçar, içindeki herkes 90 hasar alır	a molotov or a rocket blows it up once, everyone inside takes 90 damage
+kalkan hakkı bir artar	one more shield use
+Zırhlı Garaj	Armored Garage
+Garaj Kapısı	Garage Door
+Üst Asma Kat	Upper Mezzanine
+Tamir Salonu	Repair Shop
+Alt Kanal	Lower Channel
+patron zırhlı araçla kaçabilir	the boss can escape by armored car
+40 can, araç kaçışı biter	40 health, no more escape by car
+Otel	Hotel
+Resepsiyon	Reception
+Yüksek Çatı	High Roof
+Kral Katı	King's Floor
+Çamaşırhane	Laundry
+çatısından komşu binaların önü ve çatısı vurulur	from its roof you can hit the front and roof of neighboring buildings
+Liman Antreposu	Harbor Warehouse
+Konteyner Önü	Container Front
+Sac Çatı	Sheet Metal Roof
+Vinç Salonu	Crane Hall
+Kaçakçı Bodrumu	Smugglers' Basement
+içinde EMP ve roket kasası durur	an EMP and a rocket crate is stored inside
+bir roket ve bir EMP	one rocket and one EMP
+Yeraltı Tüneli	Underground Tunnel
+Giriş Kapağı	Entrance Hatch
+Havalandırma Bacası	Air Shaft
+Ana Tünel	Main Tunnel
+Patron Çıkışı	Boss's Exit
+patron görünmeden kaçabilir	the boss can escape unseen
+tünel kaçışı biter	no more escape by tunnel
+Hafif Taramalı	Light Submachine Gun
+Dronları ve açıktaki hedefi çabuk eritir	Quickly melts drones and targets in the open
+Ağır Pompalı	Heavy Shotgun
+Aynı alanda çok güçlü, kapıları iyi kırar	Very strong in the same area, breaks doors well
+Susturuculu Tabanca	Silenced Pistol
+Ateş edince radar yerini göstermez	The radar doesn't show you when you fire
+Uzun Namlulu Tüfek	Long-Barreled Rifle
+Komşu binaların önünü ve çatısını da vurur	Also hits the front and roof of neighboring buildings
+Çift Namlu Kısa Tüfek	Sawed-Off Double Barrel
+Aynı alanda en ağır vuruş, yalnız iki fişek	The heaviest hit in the same area, only two shells
+Ağır Makineli	Heavy Machine Gun
+Duvarı eritir, taşıyan yavaş yürür	Melts walls, whoever carries it walks slowly
+Termal Yarı Otomatik	Thermal Semi-Automatic
+Parazitte ve gözü kamaşmışken de vurur	Hits even through interference and when blinded
+Zırh Delici Tabanca	Armor-Piercing Pistol
+Kapıya, tarete ve patronun zırhına etkili	Effective against doors, turrets and the boss's armor
+Altın İşlemeli Tabanca	Gold-Plated Pistol
+Keskin tekli atış	Sharp single shots
+Mafya Taramalısı	Mafia Submachine Gun
+Açık çatışmada hızlı baskı	Fast pressure in open fights
+Çift Namlu Patron Tüfeği	Boss's Double Barrel
+Aynı alandakini iki atışta devirir	Drops anyone in the same area in two shots
+Yedek Tabanca	Spare Pistol
+Mermisi bitmez, çok zayıftır	Never runs out, very weak
+Molotof	Molotov
+Alanı 6 saniye yakar, siperdekini açığa çıkarır	Burns the area for 6 seconds, drives those in cover into the open
+İki buçuk saniye sonra patlar, duvara 140 vurur	Goes off after two and a half seconds, hits walls for 140
+Flaş Bombası	Flash Bomb
+Tareti ve dronu 4 saniye, insanı 3 saniye kör eder	Blinds turrets and drones for 4 seconds, people for 3
+Omuz Roketi	Shoulder Rocket
+Duvara, tarete ve drona 130, insana 95 vurur	130 to walls, turrets and drones, 95 to people
+EMP Fişeği	EMP Round
+Dronları ve havadaki Predatoru düşürür, mayınları temizler	Brings down drones and a Predator in the air, clears mines
+Çatı Kancası	Roof Hook
+Yürüdüğün ya da bulunduğun binanın çatısına 1,5 saniyede sessizce çıkarır	Lifts you silently in 1.5 seconds to the roof of the building you are walking to or standing at
+Sağlık Kiti	Medical Kit
+Bulunduğun alanı 5 saniye zehirler	Poisons the area you are in for 5 seconds
+Sahte Telsiz	Fake Radio
+Seçtiğin binada 40 saniye sahte patron izi çıkarır	Leaves a false trace of the boss in the building you choose for 40 seconds
+Zırhlı Yelek	Armored Vest
+Canın 80 artar	80 more health
+Dron	Drone
+Seçtiğin binayı tarar, bulduğuna ateş eder. 65 can. Hangar ister	Searches the building you choose and fires at whoever it finds. 65 health. Needs the hangar
+Predator	Predator
+Ön cepheye ya da çatıya füze, 3,5 saniye uyarı, 130 hasar. Hangar ister	A missile on a front or a roof, 3.5 seconds of warning, 130 damage. Needs the hangar
+Taret	Turret
+Seçtiğin alana kurulur, 90 can. En çok 4 tane	Set up in the area you choose, 90 health. At most 4
+Termal Tarama	Thermal Scan
+Seçtiğin binadaki herkesi gösterir, ekibin nişanını 4 saniye bozar	Shows everyone in the building you choose and spoils the crew's aim for 4 seconds
+Çelik Kepenk	Steel Shutter
+Seçtiğin alanın duvarına 80 ekler, yıkıksa kapatır	Adds 80 to the wall of the area you choose, closes it if broken
+Mayın	Mine
+Seçtiğin alana gizlice kurulur, 75 hasar	Hidden in the area you choose, 75 damage
+{0} hasar, {1} mermi, {2} şarjör, {3} saniyede bir. {4}	{0} damage, {1} rounds, {2} magazines, every {3} seconds. {4}
+{0} tane. {1}	You get {0}. {1}
+{0} saniyede bir. {1}	every {0} seconds. {1}
+Şehir girişi	City entrance
+yanında	next to you
+Operatör	Operator
+{0}. operatör	Operator {0}
+Baskın başladı. Patron malikanede	The raid has begun. The boss is in the mansion
+Baskın başladı. Ekip şehre giriyor	The raid has begun. The crew is entering the city
+{0}, {1} saniye	{0}, {1} seconds
+Kanca atıldı. {0}	Hook thrown. {0}
+Önce bodrum kapısını kır	Break the basement door first
+Önce kapıyı, çatı kapağını ya da salon duvarını kır	Break the door, the roof hatch or the hall wall first
+Zaten oradasın	You are already there
+Siperdesin	You are in cover
+Siperden çıktın	You left cover
+Siperin yandı, açıktasın	Your cover burned, you are in the open
+Sokak siperi, yürüyüş durdu	Street cover, you stopped walking
+Yürüyorsun	You are walking
+Kalkan açık	Shield open
+Kalkan kırıldı	The shield broke
+Kalkan indi	Shield down
+{0} saniye sonra	In {0} seconds
+Kalkan hakkın bitti	No shield uses left
+Kalkan açıkken olmaz	Not while the shield is open
+Mermin bitti, yedek tabancaya geçtin	Out of ammunition, you switched to the spare pistol
+Şarjör değişiyor, {0} kaldı	Changing magazine, {0} left
+Dolu, {0} mermi	Loaded, {0} rounds
+{0}, mermisi bitmez	{0}, never runs out
+{0}, {1} mermi, {2} şarjör	{0}, {1} rounds, {2} magazines
+Eşyan kalmadı	You have no items left
+Ateş kesildi	You ceased fire
+Hedef yok	No target
+Yeni hedef: {0}	New target: {0}
+{0} hasar, canın {1}	{0} damage, your health {1}
+Canın azaldı, {0}	Your health is low, {0}
+{0} yıkıldı: {1}	{0} destroyed: {1}
+{0}: {1} yıkıldı	{0}: {1} destroyed
+{0}: kapı kırıldı	{0}: door broken
+{0} tamamen çöktü	{0} collapsed completely
+C4 kuruldu	C4 planted
+Molotof attın	You threw a molotov
+Molotof: {0}	Molotov: {0}
+Yanıyorsun, canın {0}	You are burning, your health {0}
+Flaş patladı	The flash went off
+Gözün kamaştı	You are blinded
+Roket attın	You fired a rocket
+EMP {0} aygıtı düşürdü	EMP, devices brought down: {0}
+EMP patladı	The EMP went off
+Predator geliyor: {0}	Predator incoming: {0}
+Predator üstünde, {0} saniye	Predator above you, {0} seconds
+Predator yolda: {0}	Predator on its way: {0}
+Predator isabet etti, {0} hasar	The Predator hit, {0} damage
+Predator boşa vurdu	The Predator hit nobody
+Predator düşürüldü	The Predator was shot down
+Dron yolda: {0}	Drone on its way: {0}
+Dron sesi: {0}	Drone noise: {0}
+Dron buldu: {0}	The drone found: {0}
+Dron seni buldu	The drone found you
+Dron düştü	The drone went down
+Dronun düştü	Your drone went down
+Dron üsse döndü	The drone returned to base
+Taret kuruldu: {0}	Turret set up: {0}
+Taret seni gördü	The turret saw you
+Taret yok edildi	The turret was destroyed
+Taretin düştü: {0}	Your turret fell: {0}
+En çok dört taret kurulur	At most four turrets can stand
+{0}: {1} kişi, {2}	{0}, people: {1}, {2}
+Parazit, nişanın bozuldu	Interference, your aim is spoiled
+Kepenk indi: {0}	Shutter down: {0}
+Mayın kuruldu: {0}	Mine placed: {0}
+Mayın patladı	A mine went off
+Mayına bastın, canın {0}	You stepped on a mine, your health {0}
+Mayın patladı: {0}	A mine went off: {0}
+Sis bombası attın	You threw a gas bomb
+Zehirli sis	Poison gas
+Zehirleniyorsun, canın {0}	You are poisoned, your health {0}
+Sahte telsiz: {0}	Fake radio: {0}
+Merkez tutuluyor, 5 saniye	Holding the center, 5 seconds
+Merkez bırakıldı	The center was let go
+{0} ele geçti: {1}	{0} captured: {1}
+{0} elinden çıktı	{0} is lost
+{0} geri alındı	{0} was taken back
+Cephane ikmali geldi	Ammunition has arrived
+Mermin tazelendi	Your ammunition was refilled
+Patron burada: {0}	The boss is here: {0}
+Ekip patronu gördü	The crew saw the boss
+{0} görüldü: {1}	{0} was seen: {1}
+Telsiz izi: {0}	Radio trace: {0}
+Patron tünelden kaçtı	The boss escaped through the tunnel
+Patron tünelden kaçıyor: {0}	The boss is escaping through the tunnel: {0}
+Patron zırhlı araçla kaçtı	The boss escaped in the armored car
+Patron araçla kaçıyor: {0}	The boss is escaping by car: {0}
+Patron binadan çıktı	The boss left the building
+{0} düştü, {1} hak kaldı	{0} is down, lives left: {1}
+Düştün, {0} hakkın kaldı	You are down, lives left: {0}
+Düştün, hakkın bitti	You are down, no lives left
+{0} düştü. Patrona 40 can, bekleme 6 saniye kısaldı	{0} is down. The boss gains 40 health, waiting times drop by 6 seconds
+Düştün	You are down
+Yeni operatör şehir girişinde	A new operator is at the city entrance
+Yeni operatör geldi	A new operator arrived
+{0} hazır	{0} is ready
+Kaçış hazır	Escape is ready
+{0}. operatör: {1}, canı {2}	Operator {0}: {1}, health {2}
+{0}: {1}, canı {2}	{0}: {1}, health {2}
+10 saniye kaldı	10 seconds left
+Hangar elinde değil	You don't hold the hangar
+Predator ön cepheye ya da çatıya iner	The Predator only strikes a front or a roof
+Bu bina yıkıldı	This building is destroyed
+Bu yuvan boş	This slot is empty
+Burada zaten var	There is already one here
+Orada düşman var	There is an enemy there
+Bu bina ekipte	The crew holds this building
+Yoldayken olmaz	Not while moving
+Önce bir binaya git	Go to a building first
+sağlam	intact
+komşu	next door
+orta uzaklıkta	at medium distance
+Harabe, her yanı açık	In ruins, open on every side
+ekibin elinde	held by the crew
+yıkık: {0}	broken: {0}
+duvarları sağlam	walls intact
+duvarları hasarlı	walls damaged
+içinde yangın var	fire inside
+{0} yolunda, {1} saniye	on the way to {0}, {1} seconds
+{0}, şarjör değişiyor	{0}, changing magazine
+Çevrende hedef yok	No target around you
+{0} dakika {1} saniye kaldı	{0} minutes {1} seconds left
+Patron {0} saniye önce: {1}	Boss {0} seconds ago: {1}
+Patronun izi yok	No trace of the boss
+{0}. operatör: {1}, {2} can	Operator {0}: {1}, {2} health
+Operatör: {0}, {1} can	Operator: {0}, {1} health
+Görünen operatör yok	No operator in sight
+Yeni operatör {0} saniye sonra	New operator in {0} seconds
+Operatörlerin bitti	You have no operators left
+Düştün, teknolojin açık	You are down, your technology still works
+Canın {0}, {1}, siperde, kalkan açık	Health {0}, {1}, in cover, shield open
+Canın {0}, {1}, siperde	Health {0}, {1}, in cover
+Canın {0}, {1}, kalkan açık	Health {0}, {1}, shield open
+Canın {0}, {1}	Health {0}, {1}
+{0}. Patronun canı {1}	{0}. Boss's health {1}
+{0}. Ekipte {1} hak var	{0}. Crew lives left: {1}
+Şehir girişindesin	You are at the city entrance
+Patron: {0}, {1} can	Boss: {0}, {1} health
+Koruma: {0}, {1} can	Bodyguard: {0}, {1} health
+Henüz tur çözülmedi	No turn has been resolved yet
+dış {0}	outer {0}
+orta {0}	middle {0}
+iç {0}	inner {0}
+Bir halkayı bir dilim döndürür	Turns a ring by one segment
+Halka çevir	Turn a ring
+toplar bu tur sura {0} fazla vurur	cannons hit walls for {0} more this turn
+kuleler bu tur {0} fazla vurur	towers hit for {0} more this turn
+Ölürsen kuşatman biter	If you die your siege is over
+mafyada	held by the mafia
+ekipte	held by the crew
+burada	here
+uzakta	far away
+sokakta	in the street
+Canın {0}, siperde, kalkan açık. Yolda: {1}, {2} saniye	Health {0}, in cover, shield open. On the way: {1}, {2} seconds
+Canın {0}, siperde, kalkan açık	Health {0}, in cover, shield open
+Canın {0}, siperde. Yolda: {1}, {2} saniye	Health {0}, in cover. On the way: {1}, {2} seconds
+Canın {0}, siperde	Health {0}, in cover
+Canın {0}, kalkan açık. Yolda: {1}, {2} saniye	Health {0}, shield open. On the way: {1}, {2} seconds
+Canın {0}, kalkan açık	Health {0}, shield open
+Canın {0}. Yolda: {1}, {2} saniye	Health {0}. On the way: {1}, {2} seconds
+kuleli	with a tower
+sahte	fake
+Bütün şövalyeler bu tur 8 güçlenir ya da kilitli halkayı açar	All knights gain 8 power this turn, or a locked ring is freed
+yolda: {0}, {1} saniye	on the way: {0}, {1} seconds
+Sen: {0} {1} can kaybetti, {2} kaldı: {3}, {4}	Yours: {0} lost {1} health, {2} left: {3}, {4}
+Yüzük Muhafızının dilimi zehirden, taşlaşmadan ve korkudan korunur	The Ring Guard's segment is safe from poison, petrifying and fear
+Muhafız görünmeden sızar: ritüele 28 vurup geciktirir ya da köprüyü yakar	The guard slips out unseen: hits a ritual for 28 and delays it, or burns the bridge
+Binek ehlileşmez, güçlenir, hedefini sen seçersin	It can't be tamed, grows stronger and you choose its target
+Üç tur kalır	Stays three turns
+sura {0} fazla vurur	hits walls for {0} more
+surlara {0} fazla vurur	hits every wall for {0} more
+her dilime {0} fazla vurur	hits any segment for {0} more
+turda {0} can yeniler	heals {0} a turn
+kuzey	north
+{0} dış {1}	{0} at outer {1}
+{0} orta {1}	{0} at middle {1}
+{0} iç {1}	{0} at inner {1}

@@ -11611,3 +11611,939 @@ macOS	macOS
 30 bin	30 mil
 3 milyon	3 millones
 150 bin	150 mil
+Kuleler	Torres
+Şövalyeler	Caballeros
+Baş Büyücü	Mago de la corte
+Canavarlar	Monstruos
+Liderin	Tu líder
+Planın	Tu plan
+Geri al	Deshacer
+Tur çözülüyor	Se resuelve el turno
+Yeni tura geç	Ir al nuevo turno
+Çevrendekiler	A tu alrededor
+Patronun izi	Rastro del jefe
+Ekibin yeri	Dónde está el equipo
+Bulunduğun bina	El edificio donde estás
+Kalan süre	Tiempo restante
+kapalı	cerrado
+{0}, {1}, mayınlı	{0}, {1}, minado
+kapalı, duvar {0}	cerrado, muro {0}
+duvar {0}	muro {0}
+Bina, {0}	Edificio, {0}
+Hedef, {0}	Objetivo, {0}
+Sinyal	Señal
+Takım sinyali	Señal al equipo
+Ateşi kes	Alto el fuego
+şarjör	recargando
+{0} mermi	{0} balas
+Ateş, {0}	Fuego, {0}
+Çık	Salir
+Siper	Cubrirse
+açıkta	al descubierto
+Siperden çık	Salir de la cobertura
+Siper al	Ponerse a cubierto
+Silah	Arma
+{0} şarjör	{0} cargadores
+Silah değiştir, {0}	Cambiar de arma, {0}
+Eşya değiştir, {0}	Cambiar de objeto, {0}
+Kullan, {0}	Usar, {0}
+Eşyan yok	No tienes objetos
+{0} hak	quedan {0}
+Tünel, 5,5 saniye	Túnel, 5,5 segundos
+Araç, 5,5 saniye	Coche, 5,5 segundos
+yürüyerek	a pie
+{0}, {1} saniye sonra	{0}, en {1} segundos
+Git	Ir
+Git, {0}, {1}	Ir, {0}, {1}
+Patron Avı	Caza del jefe
+Çatışma alanı	Zona de combate
+{0} seçildi	{0}, elegido
+Sahte iz	Señuelo
+ehlileşmiş	domado
+{0}, {1} can, donmuş	{0}, {1} de vida, congelado
+{0}, sahte	{0}, falsa
+{0}, {1} can, susturulmuş	{0}, {1} de vida, silenciada
+{0} dayanıklılık	{0} de resistencia
+yıkık	en ruinas
+Havada, {0} tur	En el aire, turnos: {0}
+Görünmez duvar var	Hay un muro invisible
+Pusu kurulu	Hay una emboscada
+{0} suru {1}, kuleli	{0} muralla {1}, con torre
+{0} yıkık, kuleli	{0} en ruinas, con torre
+{0} yıkık	{0} en ruinas
+Saat {0}: {1}, {2}, {3}	Hora {0}: {1}, {2}, {3}
+Boşluk {0}: {1}	Vacío {0}: {1}
+ritüel	ritual
+{0} halka, {1} dilim	Anillo {0}, segmentos: {1}
+Hangi dilim?	¿Qué segmento?
+{0} halka	Anillo {0}
+Saat yönünde, iki dilim	En sentido horario, dos segmentos
+Saat yönünde	En sentido horario
+Ters yönde, iki dilim	En sentido antihorario, dos segmentos
+Ters yönde	En sentido antihorario
+Hangi yöne?	¿Hacia dónde?
+. Bu tur kullanıldı	. Ya usado este turno
+120 can. Üç turda bir en hasarlı suru 15 onarır	120 de vida. Cada tres turnos repara 15 en la muralla más dañada
+100 can. Baş Büyücü 1 mana az harcar, ehlileştirme yüzde 10 kolaydır	100 de vida. El mago de la corte gasta 1 de maná menos y domar es un 10 por ciento más fácil
+{0} can. {1}. Binekte 14 güç, yayayken sura iki kat vurur	{0} de vida. {1}. 14 de fuerza sobre una montura, a pie golpea las murallas el doble
+{0} can. {1}. İki turda bir, sahadayken de her tur 1 mana fazla alır	{0} de vida. {1}. Gana 1 de maná extra cada dos turnos, y cada turno si está en el campo
+Hamleni seç	Elige tu golpe
+Karşı Kesiği yener	Vence al Contragolpe
+Ağır Darbeyi yener	Vence al Golpe pesado
+Kalkanı yener	Vence al Escudo
+Plan {0}: {1}	Plan {0}: {1}
+. {0} halka bu tur dönemez	. El anillo {0} no puede girar este turno
+Halka çevir, {0}	Girar un anillo, {0}
+Bir halkayı bir dilim döndürür{0}	Gira un anillo un segmento{0}
+Taht Kalkanı, 3 mana	Escudo del trono, 3 de maná
+Taht ya da bir iç dilim bu tur toptan ve ritüelden korunur, taht yarı hasar alır. {0} hakkın var	El trono o un segmento interior queda a salvo de cañones y rituales este turno, y el trono recibe la mitad de daño. Usos: {0}
+Taht	Trono
+Neresi?	¿Dónde?
+{0} can. {1}	{0} de vida. {1}
+Nereye?	¿Adónde?
+{0} can, {1} güç	{0} de vida, {1} de fuerza
+Nereye gitsin?	¿Adónde va?
+{0} çağır, {1} mana	Llamar: {0}, {1} de maná
+{0} can, {1} güç. {2}	{0} de vida, {1} de fuerza. {2}
+Kraliyet Fermanı, 2 mana	Decreto real, 2 de maná
+Bütün şövalyeler bu tur 8 güçlenir ya da kilitli halkayı açar{0}	Todos los caballeros ganan 8 de fuerza este turno, o se libera un anillo bloqueado{0}
+Şövalyeler 8 güçlensin	Los caballeros ganan 8 de fuerza
+{0} halkanın kilidi açılsın	Desbloquear el anillo {0}
+Yüzük Siperi, 2 mana	Amparo del anillo, 2 de maná
+Yüzük Muhafızının dilimi zehirden, taşlaşmadan ve korkudan korunur{0}	El segmento del Guardián del anillo queda a salvo del veneno, la petrificación y el miedo{0}
+Yüzük Gücü, 2 mana	Poder del anillo, 2 de maná
+Muhafız görünmeden sızar: ritüele 28 vurup geciktirir ya da köprüyü yakar{0}	El guardián se cuela sin ser visto: golpea un ritual con 28 y lo retrasa, o quema el puente{0}
+Ritüel, boşluk {0}	Ritual, vacío {0}
+{0}, köprü	{0}, puente
+köprü	puente
+Nereye sızsın?	¿Adónde se cuela?
+{0}. Büyücü bu tur meşgul	{0}. El mago está ocupado este turno
+Boşluk {0}, {1} tur kaldı	Vacío {0}, turnos restantes: {1}
+Ritüel, 3 mana	Ritual, 3 de maná
+Üç turda hedef dilimi tek seferde yıkar. Halka son turda dönerse boşa gider	Destruye de golpe el segmento objetivo tras tres turnos. Se pierde si el anillo gira en el último turno
+{0} halkayı hedefle	Apuntar al anillo {0}
+Hangi saat?	¿Qué hora?
+Uçar. {0} can, {1} güç. {2}. Binicisiyle {3}	Vuela. {0} de vida, {1} de fuerza. {2}. Con jinete: {3}
+Her tur önündeki ilk sura {0} vurur. {1}	Golpea cada turno la primera muralla que tiene delante con {0}. {1}
+{0}, 4 mana	{0}, 4 de maná
+Uçar. {0} can, {1} güç. {2}. Binicisiyle {3}. Üç tur kalır{4}	Vuela. {0} de vida, {1} de fuerza. {2}. Con jinete: {3}. Se queda tres turnos{4}
+Yürür. {0} can, {1} güç. {2}. Binicisiyle {3}	Camina. {0} de vida, {1} de fuerza. {2}. Con jinete: {3}
+Yürür. {0} can, {1} güç. {2}. Binicisiyle {3}. Üç tur kalır{4}	Camina. {0} de vida, {1} de fuerza. {2}. Con jinete: {3}. Se queda tres turnos{4}
+Hangi halka?	¿Qué anillo?
+Birliğinin başına in, 2 mana	Encabezar tus tropas, 2 de maná
+{0} canla savaşa girersin. Ölürsen kuşatman biter{1}	Entras en batalla con {0} de vida. Si mueres, tu asedio termina{1}
+Binek seç, 2 mana	Elegir montura, 2 de maná
+Ejderin ya da canavarın sırtına binersin. Binek ehlileşmez, güçlenir, hedefini sen seçersin{0}	Te subes a tu dragón o monstruo. No puede ser domado, gana fuerza y tú eliges su objetivo{0}
+Hangisine?	¿Cuál?
+Bineğin hedefi	Objetivo de tu montura
+Nereye saldırsın?	¿Dónde ataca?
+Lider güvenle geri döner, iki tur sonra yeniden inebilir	El líder vuelve a salvo y puede salir de nuevo tras dos turnos
+Rakip kuşatan {0}	Sitiador rival {0}
+Pakt {0} tur daha sürer	El pacto sigue, turnos: {0}
+Pakt üç tur sürer, iki taraf da istemeli. Sabotaj 2 mana	Un pacto dura tres turnos y ambos deben quererlo. El sabotaje cuesta 2 de maná
+Pakt öner	Proponer un pacto
+Ritüelini durdur	Detener su ritual
+Köprüsünü kapat	Cerrar su puente
+Plan yok	Sin plan
+Boşluk {0}, ritüel	Vacío {0}, ritual
+{0} tur kaldı, hedef {1}	Turnos restantes: {0}, objetivo {1}
+Boşluk {0}, {1}	Vacío {0}, {1}
+{0} can, önünde {1}	{0} de vida, delante {1}
+{0} can, kralın safında	{0} de vida, del lado del rey
+Boşluk	Vacío
+Boşlukta kimse yok	Nadie en el vacío
+İçerisi {0}	Más adentro: {0}
+Ritüel boşluk {0}, {1} tur	Ritual en vacío {0}, turnos restantes: {1}
+{0} boşluk {1}	{0} en vacío {1}
+Liderin düştü	Tu líder ha caído
+Öbür oyuncular seçiyor	Los demás están eligiendo
+İçeridesin, liderini seç	Estás dentro, elige tu líder
+Dışarıdasın, liderini seç	Estás fuera, elige tu líder
+Son düello, {0}. hamle. Canın {1}, rakibin {2}	Duelo final, golpe {0}. Tu vida {1}, la de tu rival {2}
+Son düello sürüyor	El duelo final está en marcha
+Turunu bitirdin. Taht {0}	Terminaste tu turno. Trono {0}
+{0} mana. Taht {1}. {2} plan	{0} de maná. Trono {1}. Planes: {2}
+{0} mana. Taht {1}. Plan yok	{0} de maná. Trono {1}. Sin plan
+Henüz plan yok.	Aún no hay plan.
+Tehditler	Amenazas
+Dışarıda kimse yok.	Nadie fuera.
+Taht ve halkalar	Trono y anillos
+Taht {0}. {1}.	Trono {0}. {1}.
+{0} halkada yıkık: {1}	Anillo {0}, en ruinas: {1}
+{0} halkada yıkık yok	Anillo {0}, nada en ruinas
+Bu turun olayı	Evento de este turno
+Olay yok.	Sin evento.
+içeride	dentro
+kuşatan	sitiador
+{0}. tur, son tur {1}. Taht {2}	Turno {0}, último turno {1}. Trono {2}
+Halka İmparatorluğu	Imperio de anillos
+Biriniz üç dönen halkanın ortasındaki tahtı korur, öbürleri ejderlerle ve ritüellerle onu almaya çalışır.	Uno protege el trono en el centro de tres anillos giratorios, los demás intentan tomarlo con dragones y rituales.
+Bir oyuncu içeride tahtı korur, bir ile üç oyuncu dışarıdan kuşatır. İçerideki her yeni oyunda değişir. Taht düşerse onu düşüren kazanır. Son tur biterse ya da bütün kuşatan liderler ölürse içerideki kazanır.	Un jugador protege el trono desde dentro y de uno a tres jugadores lo asedian desde fuera. Quien está dentro cambia en cada partida. Si cae el trono, gana quien lo derribó. Si termina el último turno o mueren todos los líderes sitiadores, gana quien está dentro.
+Taht üç halkanın ortasındadır: dış halka 12, orta 8, iç halka 4 dilim. Her dilimin bir suru ve bir özelliği vardır, yerleri her oyunda karışır. Dilimler saat gibi numaralanır, boşluktaki 12 saat hiç kıpırdamaz.	El trono está en el centro de tres anillos: el exterior tiene 12 segmentos, el medio 8 y el interior 4. Cada segmento tiene una muralla y un rasgo, mezclados en cada partida. Los segmentos se numeran como un reloj, las 12 horas del vacío nunca se mueven.
+Halkalar döner: içerideki turda bir halkayı bir dilim çevirebilir. Üstündeki sur, kule, şövalye ve düşman da döner; yaralı sur saldırının önünden çekilir. Aynı halka art arda iki tur dönmez.	Los anillos giran: quien está dentro puede girar un anillo un segmento por turno. La muralla, la torre, los caballeros y los enemigos que hay encima también giran; así una muralla dañada se aparta del ataque. El mismo anillo no gira dos turnos seguidos.
+Herkes aynı anda ve gizlice plan yapar. Yapacaklarını seçer, Geri al ile son planı bozar, Turu bitir ile onaylar. Herkes bitirince tur çözülür ve olanlar sırayla anlatılır.	Todos planean a la vez y en secreto. Elige lo que harás, anula el último plan con Deshacer y confirma con Terminar turno. Cuando todos acaban, el turno se resuelve y se cuenta paso a paso.
+Çözüm sırası: yeni birimler, yetenekler ve Baş Büyücü, halkanın dönmesi, toplar ve ritüel, kuleler, uçanlar, yürüyenler, şövalyeler.	Orden: unidades nuevas, habilidades y mago de la corte, giro del anillo, cañones y ritual, torres, voladores, caminantes, caballeros.
+Mana: içerideki turda 2, üç kişide 3, dört kişide 5 mana alır; ayaktaki her Kristal Tarlası 1 fazla verir. Tek kuşatan 6, birden çoksa her biri 3 alır; kraliçe iki turda bir 1 fazla alır. En çok 10 mana ve 4 kart tutulur, her tur bir kart gelir.	Maná: quien está dentro recibe 2 por turno, 3 con tres jugadores y 5 con cuatro; cada Campo de cristal en pie da 1 más. Un solo sitiador recibe 6, y si hay varios, 3 cada uno; una reina recibe 1 extra cada dos turnos. Puedes tener como máximo 10 de maná y 4 cartas, y llega una carta por turno.
+İki ve üç kişilik oyunda kuşatanın topları ve birimleri surlara üçte bir kadar fazla vurur.	Con dos o tres jugadores, los cañones y unidades de los sitiadores golpean las murallas un tercio más fuerte.
+Yürüyenler bulundukları saatten içeri kendiliğinden ilerler: önündeki sura vurur, sur yıkıksa şövalyeyle ve kuleyle dövüşür, yol açıksa bir halka içeri girer. İç halkaya varan tahta vurur.	Los caminantes avanzan solos hacia dentro desde su hora: golpean la muralla que tienen delante, luchan con los caballeros y la torre si está en ruinas y entran en el siguiente anillo si el camino está libre. Quien llega al anillo interior golpea el trono.
+Uçanlar surun üstünden geçer, ilk inişte orta halkaya kadar gelir, kule ve şövalyeyle dövüşür, sonra içeri uçar. Gök Ağı ve Zıpkın kuleleri onlara karşıdır, Baş Büyücü onları ehlileştirebilir.	Los voladores pasan sobre las murallas, en su primer aterrizaje llegan como mucho al anillo medio, luchan con torres y caballeros y luego vuelan más adentro. Las torres Red celeste y Arpón los contrarrestan y el mago de la corte puede domarlos.
+Kuleler kendi dilimlerine ve iki yanına yaklaşana ateş eder. Üstünde kule olan dilim yıkılsa da kule ayakta kalabilir. En çok 8 kule kurulur, başka halkada aynı hizada iki kule yüzde 15 güçlenir.	Las torres disparan a quien se acerca a su segmento y a sus dos lados. Una torre puede seguir en pie aunque su segmento esté en ruinas. Como máximo 8 torres; dos torres alineadas en anillos distintos son un 15 por ciento más fuertes.
+Baş Büyücü turda bir büyü yapar. Yüzük Muhafızı içerinin en güçlü şövalyesidir, ritüele ve köprüye sızabilir.	El mago de la corte lanza un hechizo por turno. El Guardián del anillo es el caballero más fuerte y puede colarse hasta un ritual o un puente.
+Ritüel üç turda hedef dilimi yıkar. Halka patlayacağı tur dönerse boşa gider, daha önce dönerse bir tur gecikir.	Un ritual destruye su segmento objetivo en tres turnos. Se pierde si el anillo gira en el turno en que estallaría, y se retrasa un turno si gira antes.
+Kuşatan lider savaşa kendisi inebilir ya da bir ejderin veya canavarın sırtına binebilir. Güçlenir ve hedefini sen seçersin, ama ölürse kuşatman biter.	Un líder sitiador puede entrar en batalla o montar un dragón o un monstruo. Se hace más fuerte y eliges el objetivo, pero si muere tu asedio termina.
+Canavar üç tur kalır, yenisi 7 tur sonra çağrılır. Turda iki şövalye yer değiştirebilir, süvari iki dilim gider.	Un monstruo se queda tres turnos y el siguiente se puede llamar 7 turnos después. Dos caballeros pueden moverse por turno, un lancero avanza dos segmentos.
+Taht düşünce son düello yapılır: üç gizli hamle. Ağır Darbe Karşı Kesiği, Kalkan Ağır Darbeyi, Karşı Kesik Kalkanı yener. İçerideki kazanırsa taht 45 dayanıklılıkla ayakta kalır, ikinci kez düello olmaz.	Cuando cae el trono hay un duelo final: tres golpes secretos. Golpe pesado vence a Contragolpe, Escudo vence a Golpe pesado, Contragolpe vence a Escudo. Si gana quien está dentro, el trono sigue en pie con 45 de resistencia y no hay segundo duelo.
+Birden çok kuşatan varsa tahtı düşüren tek başına kazanır. Kuşatanlar birbirine sabotaj yapabilir ya da pakt kurabilir.	Si hay varios sitiadores, gana solo quien derriba el trono. Los sitiadores pueden sabotearse o hacer un pacto.
+İki turda bir olay çıkar, o tur geçerlidir.	Cada dos turnos ocurre un evento que dura ese turno.
+Dilimler	Segmentos
+{0}, {1} mana, {2} can: {3}	{0}, {1} de maná, {2} de vida: {3}
+{0}, {1} can, {2} güç: {3}	{0}, {1} de vida, {2} de fuerza: {3}
+{0}, {1} mana: {2}	{0}, {1} de maná: {2}
+Kuşatma birimleri	Unidades de asedio
+{0}, {1} can, {2} güç, {3} mana: {4}	{0}, {1} de vida, {2} de fuerza, {3} de maná: {4}
+Ejderler	Dragones
+{0}, {1} can, {2} güç, {3} mana: {4}. Binicisiyle {5}	{0}, {1} de vida, {2} de fuerza, {3} de maná: {4}. Con jinete: {5}
+{0}, {1} can, {2} güç: {3}. Binicisiyle {4}	{0}, {1} de vida, {2} de fuerza: {3}. Con jinete: {4}
+Liderler	Líderes
+{0}, {1} mana, {2}	{0}, {1} de maná, {2}
+İçerinin kartları	Cartas de quien está dentro
+Kuşatanın kartları	Cartas de los sitiadores
+Olaylar	Eventos
+Kim içeride	Quién está dentro
+Sıradaki oyuncu	El siguiente jugador
+Son düello	Duelo final
+boşluk {0}	vacío {0}
+Kral	Rey
+Kraliçe	Reina
+{0}, sırtında {1}	{0}, montado por: {1}
+{0} halka, iki dilim saat yönünde	anillo {0}, dos segmentos en sentido horario
+{0} halka, iki dilim ters yönde	anillo {0}, dos segmentos en sentido antihorario
+{0} halka, saat yönünde	anillo {0}, en sentido horario
+{0} halka, ters yönde	anillo {0}, en sentido antihorario
+Halka çevir: {0}	Girar un anillo: {0}
+{0} yer değiştirir: {1}	{0} se mueve: {1}
+Şövalye yer değiştirir: {0}	El caballero se mueve: {0}
+Kraliyet Fermanı, şövalyeler 8 güçlenir	Decreto real, los caballeros ganan 8 de fuerza
+Kraliyet Fermanı, {0} halkanın kilidi	Decreto real, cerrojo del anillo {0}
+Taht Kalkanı, taht	Escudo del trono, trono
+Taht Kalkanı, {0}	Escudo del trono, {0}
+Yüzük Siperi	Amparo del anillo
+Yüzük Gücü, ritüele sızar	Poder del anillo, se cuela hasta el ritual
+Yüzük Gücü, köprüye sızar	Poder del anillo, se cuela hasta el puente
+saat {0}	hora {0}
+Ritüel, saat {0}, hedef {1} halka	Ritual, hora {0}, objetivo: anillo {1}
+saat {0} ve {1}	horas {0} y {1}
+Birliğinin başına in, saat {0}	Encabezar tus tropas, hora {0}
+{0} sırtına bin	Montar: {0}
+Binek sırtına bin	Montar
+Bineğin hedefi {0}	Objetivo de la montura: {0}
+{0} oyuncusuna sabotaj, ritüel	Sabotaje contra {0}, ritual
+{0} oyuncusuna sabotaj, köprü	Sabotaje contra {0}, puente
+{0} ile pakt	Pacto con {0}
+son planın geri alındı	se deshizo tu último plan
+planlandı: {0}	planeado: {0}
+{0} {1} can kaybetti, {2} kaldı: {3}, {4}	{0} perdió {1} de vida, quedan {2}: {3}, {4}
+sahte kule dağıldı: {0}, {1}	la torre falsa se deshizo: {0}, {1}
+{0} yıkıldı: {1}, {2}	{0}, destruida: {1}, {2}
+{0} suru {1} kaybetti, {2} kaldı: {3}	{0}, la muralla perdió {1}, quedan {2}: {3}
+{0} suru yıkıldı, {1}: {2}	{0}, cayó la muralla, {1}: {2}
+köprü kapısından 2 mana ve bir kart aldın	ganaste 2 de maná y una carta de la puerta del puente
+{0} boşa gitti, {1} yerindeki sahte izmiş	{0} se perdió, en {1} solo había un señuelo
+{0} düştü: {1}, {2}	{0} cayó: {1}, {2}
+{0} {1} can kaldı	a {0} le quedan {1} de vida
+{0} bineğinden yere savruldu: {1}	{0} cayó de su montura: {1}
+Yüzük Muhafızı	Guardián del anillo
+{0} oyuncusunun lideri düştü, kuşatması bitti	cayó el líder de {0}, su asedio terminó
+Dışarıdaki {0} düştü	cayó fuera: {0}
+{0} halka kilitli, dönmedi	anillo {0} bloqueado, no giró
+{0} halka iki dilim saat yönünde döndü	el anillo {0} giró dos segmentos en sentido horario
+{0} halka iki dilim ters yönde döndü	el anillo {0} giró dos segmentos en sentido antihorario
+{0} halka bir dilim saat yönünde döndü	el anillo {0} giró un segmento en sentido horario
+{0} halka bir dilim ters yönde döndü	el anillo {0} giró un segmento en sentido antihorario
+{0} oynadın	Jugaste {0}
+{0}. tur çözülüyor	se resuelve el turno {0}
+{0} ile {1} üç turluk pakt yaptı	{0} y {1} hicieron un pacto de tres turnos
+{0} sana pakt öneriyor	{0} te propone un pacto
+içeride yeni: {0}	nuevo dentro: {0}
+dumanın içinde bir şey kımıldıyor	algo se mueve en el humo
+{0} getirdi: {1}	{0} trajo: {1}
+gelenler: {0}	llegadas: {0}
+{0} kuruldu: {1}	{0}, colocado: {1}
+{0} başladı: {1}, hedef {2}, {3} tur	{0}, comienzo: {1}, objetivo {2}, turnos: {3}
+yıkım ritüeli	ritual de destrucción
+{0} birliğinin başına indi: {1}	{0} encabeza ahora sus tropas: {1}
+{0} bineğine bindi: {1}	{0} subió a su montura: {1}
+{0} geri çekildi	{0} se retiró
+{0} sabotaj yaptı: {1}, ritüel bir tur durdu	{0} hizo sabotaje: {1}, el ritual se detuvo un turno
+{0} sabotaj yaptı: {1}, köprü bir tur kapandı	{0} hizo sabotaje: {1}, el puente se cierra un turno
+{0} kullandı	usó {0}
+{0} kullandın	Usaste {0}
+Kraliyet Fermanı çıkardı	dictó un Decreto real
+Kraliyet Fermanı çıkardın	Dictaste un Decreto real
+Taht Kalkanı açıldı: taht	Escudo del trono alzado: trono
+Taht Kalkanı açıldı: {0}	Escudo del trono alzado: {0}
+Yüzük Siperi açıldı	Amparo del anillo activado
+Mana Patlaması	Estallido de maná
+Yüzük Muhafızı ritüel büyücüsünü düşürdü	el Guardián del anillo abatió al mago del ritual
+Yüzük Muhafızı ritüele sızdı, ritüel bir tur gecikti	el Guardián del anillo se coló en el ritual, se retrasa un turno
+gelenler: Demir Akıncı {0}, Demir Akıncı {1}	llegadas: Saqueador de hierro {0}, Saqueador de hierro {1}
+köprü yandı, 2 mana gitti: {0}, {1}	ardió el puente, 2 de maná menos: {0}, {1}
+köprü yandı, 2 mana gitti: {0}	ardió el puente, 2 de maná menos: {0}
+{0} boşa gitti, hedef artık yok	{0} se perdió, el objetivo ya no está
+{0} ehlileştirilemez	{0} no se puede domar
+{0} ehlileşti, iki tur kral için savaşacak	{0} fue domado y luchará dos turnos por el rey
+{0} ehlileşmedi	{0} no se dejó domar
+Fırtına	Tormenta
+{0} boşluğa savruldu	{0} salió despedido al vacío
+dev çukur mancınığı da yuttu	el foso gigante también se tragó la catapulta
+Yere Delik	Abrir la tierra
+Çukur	Foso
+Deprem	Terremoto
+Ateş Yağmuru	Lluvia de fuego
+Buz Zinciri	Cadena de hielo
+Buz	Hielo
+{0} havaya kalktı, {1} tur yürüyen giremez	{0} se elevó, los caminantes no entran, turnos: {1}
+görünmez duvar kuruldu: {0}	muro invisible levantado: {0}
+{0} gediği toprakla kapandı, 50 dayanıklılık	la brecha de {0} se cerró con tierra, 50 de resistencia
+Karşı Büyü {0} baştan başlattı	El Contrahechizo reinició {0}
+ritüeli	el ritual
+{0} parçalandı: {1}, {2}	{0}, destrozado: {1}, {2}
+Taht Kalkanı {0} atışını durdurdu	el Escudo del trono paró el disparo: {0}
+Yansıyan atış	Disparo reflejado
+Ayna Kalkan {0} atışını geri yansıttı	el Escudo espejo devolvió el disparo: {0}
+Yansıyan atış ritüel büyücüsünü düşürdü	el disparo reflejado abatió al mago del ritual
+Büyü Paratoneri {0} atışını yuttu	el Pararrayos mágico se tragó el disparo: {0}
+taht {0} kaybetti, {1} kaldı: {2}	el trono perdió {0}, quedan {1}: {2}
+{0} bu tur ilerlemedi: {1}	{0} no avanzó este turno: {1}
+halka döndü, {0} boşa patladı	el anillo giró, {0} estalló en vano
+halka döndü, {0} bir tur gecikti	el anillo giró, {0} se retrasa un turno
+Büyü Paratoneri {0} enerjisini çekti, bir tur gecikti	el Pararrayos mágico absorbió energía: {0}, un turno de retraso
+{0} sürüyor, {1} tur kaldı: {2}	{0} continúa, turnos restantes: {1}: {2}
+Taht Kalkanı {0} patlamasını durdurdu	el Escudo del trono paró la explosión: {0}
+{0} tamamlandı, {1} parçalandı	{0} se completó, {1} quedó destrozado
+Şövalye Burcu bir zırhlı çıkardı: {0}	la Torre de caballeros envió un caballero acorazado: {0}
+Kızıl Ateş Ejderi ağı yaktı	el Dragón de fuego rojo quemó la red
+{0} yandı: {1}, {2}	{0}, quemada: {1}, {2}
+Gök Ağı {0} hedefini yere indirdi: {1}	la Red celeste derribó a {0}: {1}
+Yıldırım Zıpkını	Arpón de rayos
+Ateş Burcu	Torre de fuego
+Buz Kristal Kulesi	Torre de cristal de hielo
+Gözcü Feneri: en çok {0} yönüne yükleniyorlar. {1}	Faro vigía: cargan sobre todo por el lado {0}. {1}
+{0} mana, {1} kart	{0} de maná, cartas: {1}
+{0} sustu, {1} tur: {2}, {3}	{0}, silenciada, turnos: {1}: {2}, {3}
+taht düşmek üzere	el trono está a punto de caer
+ehlileşen {0} ritüel büyücüsünü düşürdü	{0}, ya domado, abatió al mago del ritual
+ehlileşen {0} ritüele saldırdı	{0}, ya domado, atacó el ritual
+Ehlileşen {0}	{0}, domado
+Fırtına Kalkanı {0} inişini durdurdu: {1}	el Escudo de tormenta impidió aterrizar a {0}: {1}
+{0} kondu: {1}	{0} aterrizó: {1}
+Rüzgar	Viento
+Büyü Paratoneri	Pararrayos mágico
+{0} acil manevrayla yana kaydı: {1}	{0} esquivó hacia un lado: {1}
+{0} havadaki dilimi geçemedi: {1}	{0} no pudo cruzar el segmento flotante: {1}
+Görünmez duvar	Muro invisible
+Kraliyet Pususu	Emboscada real
+{0} gedikten girdi: {1}	{0} entró por la brecha: {1}
+ehlileşen {0} göğe karıştı	{0}, ya domado, desapareció en el cielo
+{0} geldiği yere döndü	{0} volvió por donde vino
+Kışla bir zırhlı yetiştirdi: {0}	el Cuartel entrenó a un caballero acorazado: {0}
+Kral {0} surunu onardı, {1} oldu	el Rey reparó la muralla {0}, ahora {1}
+{0}. tur, taht {1}	turno {0}, trono {1}
+{0} manan var. Kartın geldi: {1}	Tienes {0} de maná. Carta nueva: {1}
+{0} taş yağmurunda yıkıldı: {1}	{0}, derribada por la lluvia de piedras: {1}
+Kırağı	Escarcha
+{0} geldi: {1}	{0} llegó: {1}
+Demir Akıncı	Saqueador de hierro
+{0} altında iki Demir Akıncı belirdi: {1}	dos Saqueadores de hierro aparecieron bajo {0}: {1}
+sancağın	el estandarte
+taht kapısı kırıldı. Son düello: {0} ile {1}	se rompió la puerta del trono. Duelo final: {0} contra {1}
+{0}. hamle, {1}: {2}. {3}: {4}. İkisi de 10 can kaybetti. {5}: {6} can. {7}: {8} can	Golpe {0}, {1}: {2}. {3}: {4}. Los dos perdieron 10 de vida. {5}: {6} de vida. {7}: {8} de vida
+{0}. hamle, {1}: {2}. {3}: {4}. Hamleyi {5} kazandı. {6}: {7} can. {8}: {9} can	Golpe {0}, {1}: {2}. {3}: {4}. {5} ganó el golpe. {6}: {7} de vida. {8}: {9} de vida
+{0} düelloyu kazandı, taht 45 dayanıklılıkla ayakta	{0} ganó el duelo, el trono sigue en pie con 45 de resistencia
+{0} tur doldu, taht {1} dayanıklılıkla ayakta. {2} tahtını korudu	Pasaron {0} turnos, el trono sigue en pie con {1} de resistencia. {2} conservó el trono
+Kuşatmanın lideri kalmadı. {0} tahtını korudu	No queda ningún líder sitiador. {0} conservó el trono
+Taht düştü. {0} imparatorluğu ele geçirdi	Cayó el trono. {0} se adueñó del imperio
+Düelloyu {0} kazandı ve tahta oturdu	{0} ganó el duelo y se sentó en el trono
+içerideki	dentro
+{0} seçtin	Elegiste {0}
+{0} içeride, tahtı koruyor.	{0} está dentro y protege el trono.
+İçeridesin, tahtı koruyorsun.	Estás dentro y proteges el trono.
+Dışarıdasın, tahtı alacaksın.	Estás fuera y quieres tomar el trono.
+Dış	exterior
+İç	interior
+doğu	este
+güney	sur
+batı	oeste
+Köprü Kapısı	Puerta del puente
+yıkan 2 mana ve bir kart kazanır	quien la destruye gana 2 de maná y una carta
+Kristal Tarlası	Campo de cristal
+krala tur başına 1 mana verir	da al rey 1 de maná por turno
+Sarp Kaya Suru	Muralla de roca
+daha dayanıklıdır	es más resistente
+Çatlak Zemin	Suelo agrietado
+Yere Delik ve Deprem 1 mana ucuzdur, ritüel burada 2 turda patlar	Abrir la tierra y Terremoto cuestan 1 de maná menos, un ritual aquí estalla en 2 turnos
+Rüzgarlı Burç	Bastión ventoso
+konan uçan 10 can kaybeder	los voladores que aterrizan pierden 10 de vida
+Açık Sur	Muralla abierta
+Şövalye Kışlası	Cuartel de caballeros
+iki turda bir zırhlı verir, yıkılınca dört turda bir	da un caballero acorazado cada dos turnos, cada cuatro si es destruido
+Büyü Atölyesi	Taller de magia
+üstündeki kule yüzde 15 güçlüdür, yıkılınca Baş Büyücü bir tur geç hazırlanır	la torre que tiene encima es un 15 por ciento más fuerte; destruido, el mago de la corte tarda un turno más
+Büyü Damarı	Veta mágica
+biri ayaktayken Baş Büyücü 1 mana az harcar	mientras quede una en pie, el mago de la corte gasta 1 de maná menos
+Saray Avlusu	Patio del palacio
+Büyücü Kürsüsü	Atril del mago
+ehlileştirme şansı yüzde 15 artar	la probabilidad de domar sube un 15 por ciento
+Muhafız Garnizonu	Guarnición
+iç halkadaki şövalyeler 8 güç kazanır	los caballeros del anillo interior ganan 8 de fuerza
+Taht Kristal Odası	Sala del cristal del trono
+Taht Kalkanı gelen topu geri yansıtır	el Escudo del trono devuelve los disparos
+İç Geçit Kapısı	Puerta del pasaje interior
+Gök Ağı Kulesi	Torre de red celeste
+yakındaki bir uçanı ağa düşürür, o tur bir şey yapamaz	atrapa a un volador cercano, que ese turno no puede hacer nada
+Yıldırım Zıpkın Kulesi	Torre de arpón de rayos
+uçana 28, yürüyene 15 vurur	golpea a los voladores con 28 y a los caminantes con 15
+yakınına gelen büyülü topu yutar, ritüeli bir tur geciktirir	se traga los disparos mágicos cercanos y retrasa un ritual un turno
+Ateş ve Lav Burcu	Torre de fuego y lava
+yakınındaki iki yürüyene 15 vurur	golpea a dos caminantes cercanos con 15
+Ayna Kalkan Kulesi	Torre de escudo espejo
+gelen topu geri yansıtır, üç turda bir	devuelve un disparo, una vez cada tres turnos
+bir düşmana 10 vurur, iki turda bir dondurur	golpea a un enemigo con 10 y lo congela cada dos turnos
+Şövalye Burcu	Torre de caballeros
+üç turda bir Kraliyet Zırhlısı çıkarır	envía un Caballero acorazado real cada tres turnos
+Gözcü Feneri	Faro vigía
+rakibin manasını, elini ve en çok hangi yöne yüklendiğini söyler	dice el maná y la mano del rival y por qué lado carga más
+Kraliyet Zırhlısı	Caballero acorazado real
+gediği tutar	defiende la brecha
+Kargıcı Süvari	Lancero a caballo
+bir hamlede iki dilim gider	avanza dos segmentos de una vez
+Kraliyet Muhafızı	Guardia real
+yalnız iç halkada durur, bir vuruşta devrilmez	solo se coloca en el anillo interior, no cae de un golpe
+korkudan, zehirden ve ilk vuruşta devrilmekten korunur	inmune al miedo y al veneno, no cae al primer golpe
+gediklerden hızla yürür	avanza rápido por las brechas
+Çevik Atlayıcı	Saltador ágil
+çukura düşmez	no cae en los fosos
+Siper Taşıyıcı	Portaescudos
+aynı yerdekilere gelen kule ateşini üstüne alır	recibe el fuego de torre dirigido a otros en el mismo lugar
+Kızıl Ateş Ejderi	Dragón de fuego rojo
+Gök Ağı Kulesini ve Şövalye Burcunu yakar, buzdan iki kat yaralanır	quema la Torre de red celeste y la de caballeros, sufre el doble con el hielo
+Buzul Ejderi	Dragón glaciar
+kuleyi bir tur, ateş burcunu iki tur dondurur, ateşten iki kat yaralanır	congela una torre un turno, la de fuego dos, sufre el doble con el fuego
+yandaki kuleyi de dondurur	congela también la torre de al lado
+Yıldırım Ejderi	Dragón de rayos
+Taht Kalkanını deler, paratonere takılırsa 28 can kaybeder	atraviesa el Escudo del trono, pierde 28 de vida si lo atrapa un Pararrayos mágico
+Kaya Zırhlı Ejder	Dragón acorazado de piedra
+zıpkından yarı hasar alır, ağa kolay düşer	recibe la mitad de los arpones, cae fácil en la red
+bütün kulelerden yarı hasar alır	recibe la mitad de daño de todas las torres
+Demir Golem	Gólem de hierro
+Altın Grifon	Grifo dorado
+şövalyeye 8 fazla vurur	golpea a los caballeros con 8 más
+şövalyeden karşılık yemez	los caballeros no le devuelven el golpe
+Çok Başlı Hidra	Hidra de muchas cabezas
+yandaki dilime de yarı vurur, ateş burcu yoksa turda 15 can yeniler	golpea también el segmento vecino a la mitad, cura 15 por turno si no hay torre de fuego
+Yeleli Savaş Aslanı	León de guerra
+şövalyeye iki kat vurur	golpea a los caballeros el doble
+devirdiği her şövalye 1 mana verir	cada caballero que derriba da 1 de maná
+Taş Kanatlı	Ala de piedra
+zıpkından yarı hasar alır	recibe la mitad de los arpones
+zıpkından dörtte bir hasar alır	recibe un cuarto del daño de arpón
+konduğu yerin kulesini susturur	silencia la torre donde aterriza
+yandaki kuleyi de susturur	silencia también la torre de al lado
+Taşlaştıran Kobra	Cobra petrificante
+önündeki kuleyi bir tur taşlaştırır	petrifica un turno la torre que tiene delante
+kuleyi iki tur taşlaştırır	petrifica la torre dos turnos
+Obsidyen Devi	Gigante de obsidiana
+en dayanıklı dev, havaya kalkan dilimi geçemez	el gigante más resistente, no cruza segmentos flotantes
+Yüzük Muhafızı ona fazladan vuramaz	el Guardián del anillo no le hace daño extra
+Ateş Semenderi	Salamandra de fuego
+Gök Ağı ve Buz Kristal kulelerini yakar, kapılara 15 fazla vurur	quema las torres de red celeste y de cristal de hielo, golpea las puertas con 15 más
+Buz Kanatlı	Ala de hielo
+ateş burcunu iki tur dondurur	congela la torre de fuego dos turnos
+İğneli Kanat	Ala de púas
+bulunduğu dilimdeki şövalyeler 6 güç kaybeder	los caballeros de su segmento pierden 6 de fuerza
+güç kaybı 12 olur	la pérdida de fuerza pasa a 12
+Kum Solucanı	Gusano de arena
+görünmez duvarın ve pusunun altından geçer, depremden iki kat yaralanır	pasa por debajo de muros invisibles y emboscadas, sufre el doble con los terremotos
+yıkık dilimden durmadan geçer	cruza sin parar los segmentos en ruinas
+Demir Mancınık	Catapulta de hierro
+paratonerden etkilenmez	no le afecta el Pararrayos mágico
+şövalyeleri de yaralar, paratonere takılır	hiere también a los caballeros, la atrapa el Pararrayos mágico
+Uçanı Ehlileştir	Domar un volador
+tutarsa uçan iki tur senin için savaşır. Sağlam uçanda yüzde 25, yarı canlıda 70, ağa düşmüşte 85	si funciona, el volador lucha dos turnos por ti. 25 por ciento si está sano, 70 a media vida, 85 en la red
+küçük yürüyenleri yutar, devlere 45 vurup bir tur durdurur	se traga a los caminantes pequeños, golpea a los gigantes con 45 y los para un turno
+Dilimi Havaya Kaldır	Elevar un segmento
+iki tur boyunca yürüyen giremez	los caminantes no entran durante dos turnos
+oradakiler bir tur donar, ritüel bir tur gecikir	todos los de allí se congelan un turno, un ritual se retrasa un turno
+Görünmez Duvar	Muro invisible
+ilk giren 28 can kaybeder ve durur, rakip görmez	el primero que entra pierde 28 de vida y se detiene, el rival no lo ve
+oradaki herkese 18, mancınığa 36 vurur	golpea a todos los de allí con 18, a las catapultas con 36
+10 vurur, bir tur dondurur. Kızıl Ejdere iki kat	golpea con 10 y congela un turno. El doble al Dragón de fuego rojo
+Fırtına Patlaması	Ráfaga de tormenta
+uçana 20 vurur, boşluğa savurur	golpea a un volador con 20 y lo lanza al vacío
+Toprak Siperi	Terraplén
+yıkık dilimi 50 dayanıklılıkla kapatır	cierra un segmento en ruinas con 50 de resistencia
+ritüeli baştan başlatır	reinicia un ritual desde el principio
+Demir Emir	Orden de hierro
+Halka Çapası	Ancla del anillo
+seçtiğin halka bu tur dönmez	el anillo que elijas no gira este turno
+Kalkan Kıran Darbe	Rompeescudos
+Taht Kalkanı ve ayna kuleleri bu tur işlemez	el Escudo del trono y las torres espejo no funcionan este turno
+Sancak Dik	Plantar el estandarte
+yıkık bir dilimde gelecek tur iki akıncı belirir	el próximo turno aparecen dos saqueadores en un segmento en ruinas
+Ejderha Çığlığı	Grito de dragón
+uçanların bu tur ağa düşmez ve ehlileşmez	este turno tus voladores no caen en la red ni son domados
+Ritüel Hızlandırma	Acelerar ritual
+ritüelin bir tur öne geçer	tu ritual avanza un turno
+Zihin Korku Dalgası	Ola de miedo
+seçtiğin dilimdeki şövalyeler bir tur donar	los caballeros del segmento elegido se congelan un turno
+Çift Geçit İzi	Rastros falsos
+iki saatte sahte akıncı görünür, kuleler onlara da ateş eder	aparecen saqueadores falsos en dos horas, las torres también les disparan
+Gizli Sur	Muralla oculta
+seçtiğin dilime görünmez duvar örer	levanta un muro invisible en el segmento elegido
+Halka Çift Dönüş	Doble giro
+bir halkayı iki dilim döndürür	gira un anillo dos segmentos
+Acil Taş Onarımı	Reparación urgente
+bir dilime 40 dayanıklılık verir	da 40 de resistencia a un segmento
+Sahte Kule	Torre falsa
+boş dilime sahte kule koyar, ilk saldırıyı boşa çeker	pone una torre falsa en un segmento vacío, el primer ataque se pierde
+Kule Aşırı Yükleme	Sobrecarga de torre
+bir kule bu tur iki kat vurur	una torre golpea el doble este turno
+Yüzük Parlaması	Destello del anillo
+Yüzük Muhafızı hemen hazırlanır, 15 can kazanır	el Guardián del anillo queda listo al instante y gana 15 de vida
+bir dilime bu tur uçan konamaz	este turno los voladores no pueden aterrizar en un segmento
+yıkık dilime ilk giren 28 can kaybeder	el primero que entra en un segmento en ruinas pierde 28 de vida
+ritüeller ve çağırma bir tur gecikir	los rituales y la invocación se retrasan un turno
+seçtiğin yerdeki bütün düşmanlara 18 vurur	golpea con 18 a todos los enemigos del lugar elegido
+Çark Kilidi	Cerrojo de rueda
+Boz Duman	Humo gris
+fenerler iki tur yanılır, yeni birimlerin bu tur görülmez	los faros se equivocan dos turnos, tus unidades nuevas no se ven este turno
+Hızlı Ritüel	Ritual rápido
+Çift Yönlü Yanıltma	Engaño doble
+iki saatte sahte akıncı görünür	aparecen saqueadores falsos en dos horas
+Yedek Gülle Yağmuru	Balas de reserva
+Mana Emme	Drenaje de maná
+kraldan 2 mana alır	quita 2 de maná al rey
+Ejderha Öfkesi	Furia de dragón
+uçanların bu tur 14 fazla vurur	tus voladores golpean con 14 más este turno
+Köprü Takviyesi	Refuerzo del puente
+yanan köprünü onarır, 2 mana verir	repara tu puente quemado, da 2 de maná
+Kalkan Delici Ok	Virote perforaescudos
+Gece Sızması	Infiltración nocturna
+bir yürüyen birimin yıkık dilimden hemen geçer, kuleler onu bu tur görmez	uno de tus caminantes cruza al instante un segmento en ruinas, las torres no lo ven este turno
+Büyük Çark Akımı	Gran corriente de la rueda
+halka çevirmek bu tur bedava ve iki dilim dönebilir	girar un anillo es gratis este turno y puede avanzar dos segmentos
+Boşluk Fırtınası	Tormenta del vacío
+uçanlar 14 can kaybeder	los voladores pierden 14 de vida
+Mana Kuruması	Sequía de maná
+herkes bu tur 1 mana az alır	todos reciben 1 de maná menos este turno
+Taş Yağmuru	Lluvia de piedras
+dış halkadaki kuleler 15 can kaybeder	las torres del anillo exterior pierden 15 de vida
+Kızıl Ay	Luna roja
+ritüeller ve çağırma bir tur hızlanır	los rituales y la invocación se adelantan un turno
+Ejderha Göçü	Migración de dragones
+her Gök Ağı Kulesi bu tur iki uçan yakalar	cada Torre de red celeste atrapa dos voladores este turno
+Altın Çağ Kıvılcımı	Chispa de la edad de oro
+herkes 2 mana fazla alır	todos reciben 2 de maná extra
+Çatlayan Zemin	Suelo que se quiebra
+Yere Delik ve Deprem yarı bedelle kullanılır	Abrir la tierra y Terremoto cuestan la mitad
+Nemli Barut Gecesi	Noche de pólvora húmeda
+Demir Mancınık bu tur yarı hasar verir	la Catapulta de hierro hace la mitad de daño este turno
+Kırağı Gecesi	Noche de escarcha
+dışarıda bekleyen yürüyenler 10 can kaybeder	los caminantes que esperan fuera pierden 10 de vida
+Ters Çekim	Atracción inversa
+havaya kaldırılan dilim bir tur daha kalır	un segmento elevado se queda arriba un turno más
+Kule Yankısı	Eco de torres
+Şövalye Seferberliği	Leva de caballeros
+Kışla ve Şövalye Burcu hemen birer zırhlı verir	el Cuartel y la Torre de caballeros dan al instante un caballero acorazado cada uno
+Boşluk Geçidi	Paso del vacío
+bir saatte bedava bir Demir Akıncı belirir	aparece gratis un Saqueador de hierro en una hora
+Zihin Sisi	Niebla mental
+şövalyeler bu tur 5 güç kaybeder, Yüzük Muhafızı etkilenmez	los caballeros pierden 5 de fuerza este turno, al Guardián del anillo no le afecta
+Ağır Yerçekimi	Gravedad pesada
+uçanlar bu tur orta halkaya inemez	los voladores no pueden aterrizar en el anillo medio este turno
+Kraliyet Hazinesi	Tesoro real
+kral bir kart alır	el rey recibe una carta
+Dış Kervan	Caravana exterior
+kuşatanlar birer kart alır	cada sitiador recibe una carta
+Karşı Kesik	Contragolpe
+Ekip	Equipo
+Patron	Jefe
+Baskın başladı	Empezó el asalto
+Duvar yıkıldı: {0}	Muro destruido: {0}
+Kapı kırıldı: {0}	Puerta rota: {0}
+{0} çöktü	{0} se derrumbó
+Ekip ele geçirdi: {0}	El equipo capturó: {0}
+Mafya geri aldı: {0}	La mafia recuperó: {0}
+Bir operatör düştü	Cayó un operador
+Koruma düştü	Cayó un guardaespaldas
+Patron araçla kaçıyor	El jefe huye en coche
+Akaryakıt istasyonu havaya uçtu	La gasolinera saltó por los aires
+Predator vurdu	El Predator impactó
+{0} dakika kaldı	quedan {0} minutos
+Herkes hazır, baskın başlıyor.	Todos listos, empieza el asalto.
+Yıkılan duvar {0}, ele geçirilen bina {1}, düşen operatör {2}.	Muros destruidos {0}, edificios capturados {1}, operadores caídos {2}.
+Patron indirildi	El jefe fue abatido
+Patronu indirdiniz	Abatisteis al jefe
+Patron düştü	Cayó el jefe
+Ekibin bütün operatörleri düştü	Cayeron todos los operadores del equipo
+Ekibi durdurdunuz	Detuvisteis al equipo
+Süre doldu, patron ayakta	Se acabó el tiempo, el jefe sigue en pie
+Süre doldu, patron kaçtı	Se acabó el tiempo, el jefe escapó
+Patronu indirdin. Baskın {0} sürdü. {1}	Abatiste al jefe. El asalto duró {0}. {1}
+Ekibi durdurdun. Baskın {0} sürdü. {1}	Detuviste al equipo. El asalto duró {0}. {1}
+Vuruldun. Baskın {0} sürdü. {1}	Te abatieron. El asalto duró {0}. {1}
+{0}. Baskın {1} sürdü. {2}	{0}. El asalto duró {1}. {2}
+{0}. Ekip kazandı. Baskın {1} sürdü. {2}	{0}. Ganó el equipo. El asalto duró {1}. {2}
+{0}. {1} ve mafya kazandı. Baskın {2} sürdü. {3}	{0}. Ganaron {1} y la mafia. El asalto duró {2}. {3}
+Gerçek zamanlı kuşatma. Bir taraf on binalı şehirde patronu saklar, öbür taraf duvarları yıkıp onu arar.	Asedio en tiempo real. Un bando esconde al jefe en una ciudad de diez edificios, el otro derriba muros para encontrarlo.
+Sıra yoktur, iki taraf aynı anda oynar. Ekip patronu indirirse kazanır. Süre dolduğunda patron ayaktaysa ya da bütün operatörler düştüyse mafya kazanır.	No hay turnos, los dos bandos juegan a la vez. El equipo gana si abate al jefe. La mafia gana si el jefe sigue en pie al acabar el tiempo o si caen todos los operadores.
+İki kişide ekibin üç operatör hakkı vardır. Dört ve altı kişide iki takım olur, her ekip oyuncusunun iki hakkı vardır; mafyanın ilk oyuncusu patron, öbürleri korumadır. Taraflar her yeni oyunda değişir.	Con dos jugadores el equipo tiene tres operadores. Con cuatro o seis hay dos bandos y cada jugador del equipo tiene dos; el primer jugador de la mafia es el jefe, los demás son guardaespaldas. Los bandos cambian en cada partida.
+Başta herkes dört yuva seçer. Ekip iki silah ve iki eşya, mafya iki teknoloji ve iki silah ya da taktik alır.	Al empezar cada uno elige cuatro huecos. El equipo toma dos armas y dos objetos, la mafia dos tecnologías y dos armas o tácticas.
+Her binanın dört alanı vardır: ön cephe, çatı, iç salon, bodrum. Ön cepheye ve çatıya herkes girer. İç salona kapı, çatı kapağı ya da salon duvarı yıkılınca, bodruma salondan bodrum kapısı kırılınca girilir. Görüş de yıkılan duvarlardan geçer.	Cada edificio tiene cuatro zonas: fachada, azotea, salón y sótano. A la fachada y la azotea entra cualquiera. El salón se abre al romper la puerta, la trampilla o el muro del salón, el sótano se abre desde el salón al romper su puerta. También se ve a través de los muros rotos.
+Bir alana dokununca oraya yürürsün. Bina içi 2,5 saniye, komşu bina 5, orta uzaklık 7,5, uzak bina 10 saniye sürer. Yolda ateş edilmez; siper almak yürüyüşü durdurur.	Toca una zona y caminas hasta ella. Dentro del edificio son 2,5 segundos, al vecino 5, a media distancia 7,5, a un edificio lejano 10. No se dispara por el camino; cubrirse detiene la marcha.
+Hedef kendiliğinden seçilir, istersen değiştirirsin. Ateş düğmesi ateşi başlatır, hedef düşene ya da yeniden basana dek sürer. Şarjör kendiliğinden değişir. Mermi biterse zayıf yedek tabanca kalır.	El objetivo se elige solo, puedes cambiarlo. El botón de fuego dispara hasta que cae el objetivo o vuelves a pulsar. Los cargadores se cambian solos. Si te quedas sin balas te queda una pistola débil.
+Siper mermi hasarını yüzde 65 keser. Ateş ve patlama siperdekini açığa çıkarır. Ekibin kalkanı {0} saniyede {1} hasar tutar, {2} saniyede bir açılır, operatör başına {3} haktır; kalkan açıkken ateş edilmez.	La cobertura reduce el daño de bala un 65 por ciento. El fuego y las explosiones te sacan de ella. El escudo del equipo absorbe {1} de daño en {0} segundos, se abre cada {2} segundos y {3} veces por operador; con el escudo abierto no se dispara.
+Mermi duvara dörtte bir, ağır makineli ve zırh delici yarım, C4 ve roket tam hasar verir. Dört duvarı da yıkılan bina harabe olur, işlevi biter.	Las balas hacen un cuarto de daño a los muros, la ametralladora pesada y la perforante la mitad, el C4 y los cohetes todo. Un edificio sin sus cuatro muros queda en ruinas y deja de funcionar.
+İç salonda düşmansız 5 saniye duran ekip binayı ele geçirir: mafyanın o binadan aldığı destek kesilir, ekip bir kerelik ödül alır. Mafya da aynı yolla geri alır.	Quien del equipo pase 5 segundos en el salón sin enemigos captura el edificio: la mafia pierde su ventaja y el equipo recibe un premio único. La mafia lo recupera igual.
+Mafya teknolojisini uzaktan kullanır: önce bina ve alan seçer, sonra teknolojiye basar. Dron ve Predator Drone Hangarı ister. Düşen koruma teknolojisini kullanmayı sürdürür.	La mafia usa su tecnología a distancia: elige edificio y zona, luego pulsa la tecnología. El dron y el Predator necesitan el Hangar de drones. Un guardaespaldas caído sigue usando su tecnología.
+Patron başka binaya geçerken önce tüneli, yoksa zırhlı aracı kullanır: 5,5 saniye, 18 saniyede bir. Tünel görünmez, araç görünür. İkisi de yoksa sokaktan yürür.	Para cambiar de edificio el jefe usa primero el túnel y si no el coche blindado: 5,5 segundos, una vez cada 18 segundos. El túnel no se ve, el coche sí. Sin ninguno va andando por la calle.
+Patronun yeri gizlidir. Görülünce ya da 20 saniyede bir gelen telsiz iziyle bulunduğu bina söylenir. Sahte telsiz bu izi yanıltır.	El lugar del jefe es secreto. Si lo ven, o cada 20 segundos por un rastro de radio, se dice su edificio. Una radio falsa engaña ese rastro.
+Düşen her operatör mafyaya yarar: teknoloji 6 saniye erken hazırlanır, patron 40 can toplar, hasarlı bir bina 60 onarılır.	Cada operador caído ayuda a la mafia: la tecnología está lista 6 segundos antes, el jefe recupera 40 de vida y un edificio dañado se repara 60.
+Ekran okuyucuyla ortadaki alanda tek parmak yeter: dokunmak ateş, sola ve sağa çekmek hedef değiştirme, aşağı çekmek siper, yukarı çekmek ekipte kalkan, mafyada silah değiştirmedir. Aynı işler alttaki düğmelerde de vardır.	Con lector de pantalla basta un dedo en la zona central: tocar dispara, deslizar a izquierda o derecha cambia de objetivo, abajo cubrirse, arriba el escudo del equipo o cambiar de arma en la mafia. Los botones de abajo hacen lo mismo.
+Bağlantısı kopan ya da uygulamadan çıkan oyuncunun yerine dönene kadar bot oynar.	Un bot juega por quien pierde la conexión o sale de la aplicación hasta que vuelva.
+{0}. Mafyadayken: {1}. Ekip ele geçirince: {2}.	{0}. Mientras lo tiene la mafia: {1}. Cuando lo captura el equipo: {2}.
+Ekip silahı: {0}	Arma del equipo: {0}
+Ekip eşyası: {0}	Objeto del equipo: {0}
+Teknoloji: {0}	Tecnología: {0}
+Mafya: {0}	Mafia: {0}
+Kim mafya	Quién es la mafia
+Öbür taraf	El otro bando
+{0} patron.	{0} es el jefe.
+Sen ekiptesin.	Estás en el equipo.
+Sen patronsun.	Eres el jefe.
+Sen patronun korumasısın.	Eres guardaespaldas del jefe.
+{0}, hazır	{0}, listo
+Baskın sürüyor	El asalto está en marcha
+Baskın	Asalto
+Patronun canı	Vida del jefe
+Kalan operatör	Operadores restantes
+İlk silahını seç	Elige tu primera arma
+İkinci silahını seç	Elige tu segunda arma
+İlk teknolojini seç	Elige tu primera tecnología
+İkinci teknolojini seç	Elige tu segunda tecnología
+Silahını ya da taktiğini seç	Elige tu arma o táctica
+İkinci silahını ya da taktiğini seç	Elige tu segunda arma o táctica
+Ön cephe	Fachada
+Çatı	Azotea
+İç salon	Salón
+ön cephe	fachada
+çatı	azotea
+iç salon	salón
+Zırhlı kapı	Puerta blindada
+Çatı kapağı	Trampilla de la azotea
+Salon duvarı	Muro del salón
+Bodrum kapısı	Puerta del sótano
+Patron Malikanesi	Mansión del jefe
+Ön Bahçe Duvarı	Muro del jardín
+Teras Çatı	Azotea con terraza
+Ana Salon	Gran salón
+Zırhlı Kasa Bodrumu	Sótano de la caja fuerte
+Patron burada başlar, iki taret hazırdır	el jefe empieza aquí, dos torretas están listas
+patronun yeri bir kez görünür	se muestra una vez dónde está el jefe
+Drone Hangarı	Hangar de drones
+Hangar Kapısı	Puerta del hangar
+Pist Çatısı	Azotea con pista
+Kontrol Odası	Sala de control
+Batarya Deposu	Depósito de baterías
+dron ve Predator buradan kalkar	de aquí despegan el dron y el Predator
+kalkan hakkı bir artar, patronun yeri bir kez görünür	un uso más de escudo, se muestra una vez dónde está el jefe
+Cephanelik Deposu	Arsenal
+Demir Kepenk	Persiana de hierro
+Çatı Havalandırma	Ventilación de la azotea
+Raf Koridoru	Pasillo de estantes
+Mühimmat Mahzeni	Bodega de municiones
+mafyanın mermisi tazelenir, taret çabuk gelir	la mafia repone munición, las torretas llegan rápido
+her silaha üç şarjör, her eşyadan bir tane. Yıkılırsa yalnız bir şarjör	tres cargadores por arma, uno más de cada objeto. Si se destruye, solo un cargador
+Kamera ve Radar Merkezi	Centro de cámaras y radar
+Güvenlik Girişi	Entrada de seguridad
+Anten Çatısı	Azotea de antenas
+Monitör Salonu	Sala de monitores
+Sunucu Bodrumu	Sótano de servidores
+susturucusuz ateş eden operatörün yeri görünür, Predator daha çabuk iner	se ve al operador que dispara sin silenciador, el Predator baja más rápido
+patronun yeri 6 saniye görünür	se ve al jefe durante 6 segundos
+Kumarhane	Casino
+Lobi Kapısı	Puerta del vestíbulo
+Cam Çatı	Azotea de cristal
+Oyun Salonu	Sala de juego
+Para Mahzeni	Bóveda del dinero
+teknoloji çabuk hazırlanır	la tecnología está lista antes
+Akaryakıt İstasyonu	Gasolinera
+Pompa Alanı	Zona de surtidores
+Üst Sundurma	Marquesina
+Market İçi	Interior de la tienda
+Yakıt Tankı	Tanque de combustible
+molotof ya da roketle bir kez havaya uçar, içindeki herkes 90 hasar alır	un molotov o un cohete la hace estallar una vez, todos los de dentro reciben 90 de daño
+kalkan hakkı bir artar	un uso más de escudo
+Zırhlı Garaj	Garaje blindado
+Garaj Kapısı	Puerta del garaje
+Üst Asma Kat	Altillo
+Tamir Salonu	Taller
+Alt Kanal	Canal inferior
+patron zırhlı araçla kaçabilir	el jefe puede huir en coche blindado
+40 can, araç kaçışı biter	40 de vida, se acaba la huida en coche
+Otel	Hotel
+Resepsiyon	Recepción
+Yüksek Çatı	Azotea alta
+Kral Katı	Planta real
+Çamaşırhane	Lavandería
+çatısından komşu binaların önü ve çatısı vurulur	desde su azotea se alcanzan la fachada y la azotea de los edificios vecinos
+Liman Antreposu	Almacén del puerto
+Konteyner Önü	Frente de contenedores
+Sac Çatı	Azotea de chapa
+Vinç Salonu	Nave de la grúa
+Kaçakçı Bodrumu	Sótano de contrabandistas
+içinde EMP ve roket kasası durur	dentro hay una caja con un EMP y un cohete
+bir roket ve bir EMP	un cohete y un EMP
+Yeraltı Tüneli	Túnel subterráneo
+Giriş Kapağı	Trampilla de entrada
+Havalandırma Bacası	Conducto de ventilación
+Ana Tünel	Túnel principal
+Patron Çıkışı	Salida del jefe
+patron görünmeden kaçabilir	el jefe puede huir sin ser visto
+tünel kaçışı biter	se acaba la huida por el túnel
+Hafif Taramalı	Subfusil ligero
+Dronları ve açıktaki hedefi çabuk eritir	Acaba rápido con drones y objetivos al descubierto
+Ağır Pompalı	Escopeta pesada
+Aynı alanda çok güçlü, kapıları iyi kırar	Muy fuerte en la misma zona, rompe bien las puertas
+Susturuculu Tabanca	Pistola con silenciador
+Ateş edince radar yerini göstermez	El radar no te muestra al disparar
+Uzun Namlulu Tüfek	Fusil de cañón largo
+Komşu binaların önünü ve çatısını da vurur	Alcanza también la fachada y la azotea de los edificios vecinos
+Çift Namlu Kısa Tüfek	Escopeta recortada de dos cañones
+Aynı alanda en ağır vuruş, yalnız iki fişek	El golpe más fuerte en la misma zona, solo dos cartuchos
+Ağır Makineli	Ametralladora pesada
+Duvarı eritir, taşıyan yavaş yürür	Deshace los muros, quien la lleva camina despacio
+Termal Yarı Otomatik	Semiautomático térmico
+Parazitte ve gözü kamaşmışken de vurur	Acierta incluso con interferencias o cegado
+Zırh Delici Tabanca	Pistola perforante
+Kapıya, tarete ve patronun zırhına etkili	Eficaz contra puertas, torretas y el blindaje del jefe
+Altın İşlemeli Tabanca	Pistola dorada
+Keskin tekli atış	Disparos certeros uno a uno
+Mafya Taramalısı	Subfusil de la mafia
+Açık çatışmada hızlı baskı	Presión rápida en el combate abierto
+Çift Namlu Patron Tüfeği	Escopeta doble del jefe
+Aynı alandakini iki atışta devirir	Derriba en dos disparos a quien esté en la misma zona
+Yedek Tabanca	Pistola de reserva
+Mermisi bitmez, çok zayıftır	Nunca se queda sin balas, muy débil
+Molotof	Molotov
+Alanı 6 saniye yakar, siperdekini açığa çıkarır	Quema la zona 6 segundos y saca de la cobertura
+İki buçuk saniye sonra patlar, duvara 140 vurur	Estalla a los dos segundos y medio, golpea los muros con 140
+Flaş Bombası	Granada cegadora
+Tareti ve dronu 4 saniye, insanı 3 saniye kör eder	Ciega torretas y drones 4 segundos, a las personas 3
+Omuz Roketi	Cohete de hombro
+Duvara, tarete ve drona 130, insana 95 vurur	130 a muros, torretas y drones, 95 a personas
+EMP Fişeği	Proyectil EMP
+Dronları ve havadaki Predatoru düşürür, mayınları temizler	Derriba drones y al Predator en vuelo, limpia minas
+Çatı Kancası	Gancho de azotea
+Yürüdüğün ya da bulunduğun binanın çatısına 1,5 saniyede sessizce çıkarır	Te sube en silencio en 1,5 segundos a la azotea del edificio al que vas o en el que estás
+Sağlık Kiti	Botiquín
+Bulunduğun alanı 5 saniye zehirler	Envenena 5 segundos la zona donde estás
+Sahte Telsiz	Radio falsa
+Seçtiğin binada 40 saniye sahte patron izi çıkarır	Deja 40 segundos un rastro falso del jefe en el edificio elegido
+Zırhlı Yelek	Chaleco blindado
+Canın 80 artar	80 de vida más
+Dron	Dron
+Seçtiğin binayı tarar, bulduğuna ateş eder. 65 can. Hangar ister	Registra el edificio elegido y dispara a quien encuentra. 65 de vida. Necesita el hangar
+Predator	Predator
+Ön cepheye ya da çatıya füze, 3,5 saniye uyarı, 130 hasar. Hangar ister	Un misil a una fachada o azotea, 3,5 segundos de aviso, 130 de daño. Necesita el hangar
+Taret	Torreta
+Seçtiğin alana kurulur, 90 can. En çok 4 tane	Se coloca en la zona elegida, 90 de vida. Como máximo 4
+Termal Tarama	Escáner térmico
+Seçtiğin binadaki herkesi gösterir, ekibin nişanını 4 saniye bozar	Muestra a todos en el edificio elegido y estropea la puntería del equipo 4 segundos
+Çelik Kepenk	Persiana de acero
+Seçtiğin alanın duvarına 80 ekler, yıkıksa kapatır	Suma 80 al muro de la zona elegida y lo cierra si está roto
+Mayın	Mina
+Seçtiğin alana gizlice kurulur, 75 hasar	Oculta en la zona elegida, 75 de daño
+{0} hasar, {1} mermi, {2} şarjör, {3} saniyede bir. {4}	{0} de daño, {1} balas, {2} cargadores, cada {3} segundos. {4}
+{0} tane. {1}	Tienes {0}. {1}
+{0} saniyede bir. {1}	cada {0} segundos. {1}
+Şehir girişi	Entrada de la ciudad
+yanında	a tu lado
+Operatör	Operador
+{0}. operatör	Operador {0}
+Baskın başladı. Patron malikanede	Empezó el asalto. El jefe está en la mansión
+Baskın başladı. Ekip şehre giriyor	Empezó el asalto. El equipo entra en la ciudad
+{0}, {1} saniye	{0}, {1} segundos
+Kanca atıldı. {0}	Gancho lanzado. {0}
+Önce bodrum kapısını kır	Primero rompe la puerta del sótano
+Önce kapıyı, çatı kapağını ya da salon duvarını kır	Primero rompe la puerta, la trampilla o el muro del salón
+Zaten oradasın	Ya estás ahí
+Siperdesin	Estás a cubierto
+Siperden çıktın	Saliste de la cobertura
+Siperin yandı, açıktasın	Tu cobertura ardió, estás al descubierto
+Sokak siperi, yürüyüş durdu	Cobertura en la calle, dejaste de caminar
+Yürüyorsun	Sigues caminando
+Kalkan açık	Escudo abierto
+Kalkan kırıldı	El escudo se rompió
+Kalkan indi	Escudo bajado
+{0} saniye sonra	En {0} segundos
+Kalkan hakkın bitti	No te quedan escudos
+Kalkan açıkken olmaz	No con el escudo abierto
+Mermin bitti, yedek tabancaya geçtin	Sin balas, pasaste a la pistola de reserva
+Şarjör değişiyor, {0} kaldı	Cambiando cargador, quedan {0}
+Dolu, {0} mermi	Cargada, {0} balas
+{0}, mermisi bitmez	{0}, nunca se agota
+{0}, {1} mermi, {2} şarjör	{0}, {1} balas, {2} cargadores
+Eşyan kalmadı	No te quedan objetos
+Ateş kesildi	Dejaste de disparar
+Hedef yok	Sin objetivo
+Yeni hedef: {0}	Nuevo objetivo: {0}
+{0} hasar, canın {1}	{0} de daño, tu vida {1}
+Canın azaldı, {0}	Te queda poca vida, {0}
+{0} yıkıldı: {1}	{0}, destruido: {1}
+{0}: {1} yıkıldı	{0}: {1}, destruido
+{0}: kapı kırıldı	{0}: puerta rota
+{0} tamamen çöktü	{0} se derrumbó por completo
+C4 kuruldu	C4 colocado
+Molotof attın	Lanzaste un molotov
+Molotof: {0}	Molotov: {0}
+Yanıyorsun, canın {0}	Estás ardiendo, tu vida {0}
+Flaş patladı	Estalló la cegadora
+Gözün kamaştı	Estás cegado
+Roket attın	Lanzaste un cohete
+EMP {0} aygıtı düşürdü	EMP, aparatos derribados: {0}
+EMP patladı	Estalló el EMP
+Predator geliyor: {0}	Viene un Predator: {0}
+Predator üstünde, {0} saniye	Predator sobre ti, {0} segundos
+Predator yolda: {0}	Predator en camino: {0}
+Predator isabet etti, {0} hasar	El Predator impactó, {0} de daño
+Predator boşa vurdu	El Predator no alcanzó a nadie
+Predator düşürüldü	El Predator fue derribado
+Dron yolda: {0}	Dron en camino: {0}
+Dron sesi: {0}	Ruido de dron: {0}
+Dron buldu: {0}	El dron encontró: {0}
+Dron seni buldu	El dron te encontró
+Dron düştü	Cayó el dron
+Dronun düştü	Cayó tu dron
+Dron üsse döndü	El dron volvió a la base
+Taret kuruldu: {0}	Torreta colocada: {0}
+Taret seni gördü	La torreta te vio
+Taret yok edildi	La torreta fue destruida
+Taretin düştü: {0}	Cayó tu torreta: {0}
+En çok dört taret kurulur	Como máximo cuatro torretas
+{0}: {1} kişi, {2}	{0}, personas: {1}, {2}
+Parazit, nişanın bozuldu	Interferencias, tu puntería falla
+Kepenk indi: {0}	Persiana bajada: {0}
+Mayın kuruldu: {0}	Mina colocada: {0}
+Mayın patladı	Estalló una mina
+Mayına bastın, canın {0}	Pisaste una mina, tu vida {0}
+Mayın patladı: {0}	Estalló una mina: {0}
+Sis bombası attın	Lanzaste una bomba de gas
+Zehirli sis	Gas venenoso
+Zehirleniyorsun, canın {0}	Estás envenenado, tu vida {0}
+Sahte telsiz: {0}	Radio falsa: {0}
+Merkez tutuluyor, 5 saniye	Controlas el centro, 5 segundos
+Merkez bırakıldı	Se soltó el centro
+{0} ele geçti: {1}	{0}, capturado: {1}
+{0} elinden çıktı	{0}, perdido
+{0} geri alındı	{0}, recuperado
+Cephane ikmali geldi	Llegó munición
+Mermin tazelendi	Repusiste munición
+Patron burada: {0}	El jefe está aquí: {0}
+Ekip patronu gördü	El equipo vio al jefe
+{0} görüldü: {1}	{0}, visto: {1}
+Telsiz izi: {0}	Rastro de radio: {0}
+Patron tünelden kaçtı	El jefe huyó por el túnel
+Patron tünelden kaçıyor: {0}	El jefe huye por el túnel: {0}
+Patron zırhlı araçla kaçtı	El jefe huyó en el coche blindado
+Patron araçla kaçıyor: {0}	El jefe huye en coche: {0}
+Patron binadan çıktı	El jefe salió del edificio
+{0} düştü, {1} hak kaldı	{0} cayó, vidas restantes: {1}
+Düştün, {0} hakkın kaldı	Caíste, vidas restantes: {0}
+Düştün, hakkın bitti	Caíste, no te quedan vidas
+{0} düştü. Patrona 40 can, bekleme 6 saniye kısaldı	{0} cayó. El jefe gana 40 de vida, las esperas bajan 6 segundos
+Düştün	Caíste
+Yeni operatör şehir girişinde	Un operador nuevo está en la entrada de la ciudad
+Yeni operatör geldi	Llegó un operador nuevo
+{0} hazır	{0}, a punto
+Kaçış hazır	La huida está lista
+{0}. operatör: {1}, canı {2}	Operador {0}: {1}, vida {2}
+{0}: {1}, canı {2}	{0}: {1}, vida {2}
+10 saniye kaldı	quedan 10 segundos
+Hangar elinde değil	No tienes el hangar
+Predator ön cepheye ya da çatıya iner	El Predator solo baja a una fachada o azotea
+Bu bina yıkıldı	Este edificio está destruido
+Bu yuvan boş	Este hueco está vacío
+Burada zaten var	Aquí ya hay uno
+Orada düşman var	Ahí hay un enemigo
+Bu bina ekipte	El equipo tiene este edificio
+Yoldayken olmaz	No mientras caminas
+Önce bir binaya git	Primero ve a un edificio
+sağlam	intacto
+komşu	al lado
+orta uzaklıkta	a media distancia
+Harabe, her yanı açık	En ruinas, abierto por todos lados
+ekibin elinde	en manos del equipo
+yıkık: {0}	roto: {0}
+duvarları sağlam	muros intactos
+duvarları hasarlı	muros dañados
+içinde yangın var	fuego dentro
+{0} yolunda, {1} saniye	de camino: {0}, {1} segundos
+{0}, şarjör değişiyor	{0}, cambiando cargador
+Çevrende hedef yok	No hay objetivos cerca
+{0} dakika {1} saniye kaldı	quedan {0} minutos {1} segundos
+Patron {0} saniye önce: {1}	El jefe hace {0} segundos: {1}
+Patronun izi yok	Ni rastro del jefe
+{0}. operatör: {1}, {2} can	Operador {0}: {1}, {2} de vida
+Operatör: {0}, {1} can	Operador: {0}, {1} de vida
+Görünen operatör yok	Ningún operador a la vista
+Yeni operatör {0} saniye sonra	Operador nuevo en {0} segundos
+Operatörlerin bitti	No te quedan operadores
+Düştün, teknolojin açık	Caíste, tu tecnología sigue activa
+Canın {0}, {1}, siperde, kalkan açık	Vida {0}, {1}, a cubierto, escudo abierto
+Canın {0}, {1}, siperde	Vida {0}, {1}, a cubierto
+Canın {0}, {1}, kalkan açık	Vida {0}, {1}, escudo abierto
+Canın {0}, {1}	Vida {0}, {1}
+{0}. Patronun canı {1}	{0}. Vida del jefe {1}
+{0}. Ekipte {1} hak var	{0}. Vidas del equipo: {1}
+Şehir girişindesin	Estás en la entrada de la ciudad
+Patron: {0}, {1} can	Jefe: {0}, {1} de vida
+Koruma: {0}, {1} can	Guardaespaldas: {0}, {1} de vida
+Henüz tur çözülmedi	Aún no se resolvió ningún turno
+dış {0}	exterior {0}
+orta {0}	medio {0}
+iç {0}	interior {0}
+Bir halkayı bir dilim döndürür	Gira un anillo un segmento
+Halka çevir	Girar un anillo
+toplar bu tur sura {0} fazla vurur	los cañones golpean las murallas con {0} más este turno
+kuleler bu tur {0} fazla vurur	las torres golpean con {0} más este turno
+Ölürsen kuşatman biter	Si mueres, tu asedio termina
+mafyada	en manos de la mafia
+ekipte	en manos del equipo
+burada	aquí
+uzakta	lejos
+sokakta	en la calle
+Canın {0}, siperde, kalkan açık. Yolda: {1}, {2} saniye	Vida {0}, a cubierto, escudo abierto. De camino: {1}, {2} segundos
+Canın {0}, siperde, kalkan açık	Vida {0}, a cubierto, escudo abierto
+Canın {0}, siperde. Yolda: {1}, {2} saniye	Vida {0}, a cubierto. De camino: {1}, {2} segundos
+Canın {0}, siperde	Vida {0}, a cubierto
+Canın {0}, kalkan açık. Yolda: {1}, {2} saniye	Vida {0}, escudo abierto. De camino: {1}, {2} segundos
+Canın {0}, kalkan açık	Vida {0}, escudo abierto
+Canın {0}. Yolda: {1}, {2} saniye	Vida {0}. De camino: {1}, {2} segundos
+kuleli	con torre
+sahte	falsa
+Bütün şövalyeler bu tur 8 güçlenir ya da kilitli halkayı açar	Todos los caballeros ganan 8 de fuerza este turno, o se libera un anillo bloqueado
+yolda: {0}, {1} saniye	de camino: {0}, {1} segundos
+Sen: {0} {1} can kaybetti, {2} kaldı: {3}, {4}	Tuyo: {0} perdió {1} de vida, quedan {2}: {3}, {4}
+Yüzük Muhafızının dilimi zehirden, taşlaşmadan ve korkudan korunur	El segmento del Guardián del anillo queda a salvo del veneno, la petrificación y el miedo
+Muhafız görünmeden sızar: ritüele 28 vurup geciktirir ya da köprüyü yakar	El guardián se cuela sin ser visto: golpea un ritual con 28 y lo retrasa, o quema el puente
+Binek ehlileşmez, güçlenir, hedefini sen seçersin	No puede ser domado, gana fuerza y tú eliges su objetivo
+Üç tur kalır	Se queda tres turnos
+sura {0} fazla vurur	golpea la muralla con {0} más
+surlara {0} fazla vurur	golpea las murallas con {0} más
+her dilime {0} fazla vurur	golpea cualquier segmento con {0} más
+turda {0} can yeniler	cura {0} por turno
+kuzey	norte
+{0} dış {1}	{0} en exterior {1}
+{0} orta {1}	{0} en medio {1}
+{0} iç {1}	{0} en interior {1}

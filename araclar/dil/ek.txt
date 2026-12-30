@@ -199,3 +199,37 @@ stoperde
 30 bin
 3 milyon
 150 bin
+dış {0}
+orta {0}
+iç {0}
+Bir halkayı bir dilim döndürür
+Halka çevir
+toplar bu tur sura {0} fazla vurur
+kuleler bu tur {0} fazla vurur
+Ölürsen kuşatman biter
+mafyada
+ekipte
+burada
+uzakta
+sokakta
+kuleli
+sahte
+Bütün şövalyeler bu tur 8 güçlenir ya da kilitli halkayı açar
+Canın {0}
+Canın {0}, siperde
+Canın {0}, kalkan açık
+Canın {0}, siperde, kalkan açık
+yolda: {0}, {1} saniye
+Sen: {0} {1} can kaybetti, {2} kaldı: {3}, {4}
+Yüzük Muhafızının dilimi zehirden, taşlaşmadan ve korkudan korunur
+Muhafız görünmeden sızar: ritüele 28 vurup geciktirir ya da köprüyü yakar
+kuzey
+Binek ehlileşmez, güçlenir, hedefini sen seçersin
+Üç tur kalır
+sura {0} fazla vurur
+surlara {0} fazla vurur
+her dilime {0} fazla vurur
+turda {0} can yeniler
+{0} dış {1}
+{0} orta {1}
+{0} iç {1}

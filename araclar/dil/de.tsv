@@ -11611,3 +11611,939 @@ macOS	macOS
 30 bin	30 Tausend
 3 milyon	3 Millionen
 150 bin	150 Tausend
+Kuleler	Türme
+Şövalyeler	Ritter
+Baş Büyücü	Hofmagier
+Canavarlar	Monster
+Liderin	Dein Anführer
+Planın	Dein Plan
+Geri al	Rückgängig
+Tur çözülüyor	Der Zug wird aufgelöst
+Yeni tura geç	Zum neuen Zug
+Çevrendekiler	Um dich herum
+Patronun izi	Spur des Bosses
+Ekibin yeri	Wo das Team ist
+Bulunduğun bina	Dein Gebäude
+Kalan süre	Restzeit
+kapalı	verschlossen
+{0}, {1}, mayınlı	{0}, {1}, vermint
+kapalı, duvar {0}	verschlossen, Wand {0}
+duvar {0}	Wand {0}
+Bina, {0}	Gebäude, {0}
+Hedef, {0}	Ziel, {0}
+Sinyal	Signal
+Takım sinyali	Teamsignal
+Ateşi kes	Feuer einstellen
+şarjör	lädt nach
+{0} mermi	{0} Schuss
+Ateş, {0}	Feuer, {0}
+Çık	Raus
+Siper	Deckung
+açıkta	ungedeckt
+Siperden çık	Deckung verlassen
+Siper al	In Deckung gehen
+Silah	Waffe
+{0} şarjör	{0} Magazine
+Silah değiştir, {0}	Waffe wechseln, {0}
+Eşya değiştir, {0}	Gegenstand wechseln, {0}
+Kullan, {0}	Benutzen, {0}
+Eşyan yok	Du hast keine Gegenstände
+{0} hak	noch {0}
+Tünel, 5,5 saniye	Tunnel, 5,5 Sekunden
+Araç, 5,5 saniye	Auto, 5,5 Sekunden
+yürüyerek	zu Fuß
+{0}, {1} saniye sonra	{0}, in {1} Sekunden
+Git	Los
+Git, {0}, {1}	Los, {0}, {1}
+Patron Avı	Jagd auf den Boss
+Çatışma alanı	Kampfbereich
+{0} seçildi	{0} ausgewählt
+Sahte iz	Trugbild
+ehlileşmiş	gezähmt
+{0}, {1} can, donmuş	{0}, {1} Leben, eingefroren
+{0}, sahte	{0}, unecht
+{0}, {1} can, susturulmuş	{0}, {1} Leben, verstummt
+{0} dayanıklılık	{0} Haltbarkeit
+yıkık	zerstört
+Havada, {0} tur	In der Luft, Züge: {0}
+Görünmez duvar var	Hier steht eine unsichtbare Mauer
+Pusu kurulu	Ein Hinterhalt ist gelegt
+{0} suru {1}, kuleli	{0} Mauer {1}, mit Turm
+{0} yıkık, kuleli	{0} zerstört, mit Turm
+{0} yıkık	{0} zerstört
+Saat {0}: {1}, {2}, {3}	Stunde {0}: {1}, {2}, {3}
+Boşluk {0}: {1}	Leere {0}: {1}
+ritüel	Ritual
+{0} halka, {1} dilim	{0} Ring, Segmente: {1}
+Hangi dilim?	Welches Segment?
+{0} halka	{0} Ring
+Saat yönünde, iki dilim	Im Uhrzeigersinn, zwei Segmente
+Saat yönünde	Im Uhrzeigersinn
+Ters yönde, iki dilim	Gegen den Uhrzeigersinn, zwei Segmente
+Ters yönde	Gegen den Uhrzeigersinn
+Hangi yöne?	In welche Richtung?
+. Bu tur kullanıldı	. In diesem Zug benutzt
+120 can. Üç turda bir en hasarlı suru 15 onarır	120 Leben. Repariert alle drei Züge die am stärksten beschädigte Mauer um 15
+100 can. Baş Büyücü 1 mana az harcar, ehlileştirme yüzde 10 kolaydır	100 Leben. Der Hofmagier kostet 1 Mana weniger, Zähmen gelingt 10 Prozent leichter
+{0} can. {1}. Binekte 14 güç, yayayken sura iki kat vurur	{0} Leben. {1}. 14 Stärke auf einem Reittier, trifft zu Fuß Mauern doppelt
+{0} can. {1}. İki turda bir, sahadayken de her tur 1 mana fazla alır	{0} Leben. {1}. Erhält jeden zweiten Zug 1 Mana mehr, auf dem Feld in jedem Zug
+Hamleni seç	Wähle deinen Zug
+Karşı Kesiği yener	Schlägt den Konterhieb
+Ağır Darbeyi yener	Schlägt den schweren Hieb
+Kalkanı yener	Schlägt den Schild
+Plan {0}: {1}	Plan {0}: {1}
+. {0} halka bu tur dönemez	. {0} Ring kann sich in diesem Zug nicht drehen
+Halka çevir, {0}	Ring drehen, {0}
+Bir halkayı bir dilim döndürür{0}	Dreht einen Ring um ein Segment{0}
+Taht Kalkanı, 3 mana	Thronschild, 3 Mana
+Taht ya da bir iç dilim bu tur toptan ve ritüelden korunur, taht yarı hasar alır. {0} hakkın var	Der Thron oder ein inneres Segment ist in diesem Zug vor Geschützen und Ritualen sicher, der Thron nimmt halben Schaden. Noch übrig: {0}
+Taht	Thron
+Neresi?	Wo?
+{0} can. {1}	{0} Leben. {1}
+Nereye?	Wohin?
+{0} can, {1} güç	{0} Leben, {1} Stärke
+Nereye gitsin?	Wohin soll er gehen?
+{0} çağır, {1} mana	{0} rufen, {1} Mana
+{0} can, {1} güç. {2}	{0} Leben, {1} Stärke. {2}
+Kraliyet Fermanı, 2 mana	Königliches Dekret, 2 Mana
+Bütün şövalyeler bu tur 8 güçlenir ya da kilitli halkayı açar{0}	Alle Ritter erhalten in diesem Zug 8 Stärke, oder ein verriegelter Ring wird frei{0}
+Şövalyeler 8 güçlensin	Ritter erhalten 8 Stärke
+{0} halkanın kilidi açılsın	Entriegeln: {0} Ring
+Yüzük Siperi, 2 mana	Ringschutz, 2 Mana
+Yüzük Muhafızının dilimi zehirden, taşlaşmadan ve korkudan korunur{0}	Das Segment der Ringwache ist vor Gift, Versteinerung und Furcht sicher{0}
+Yüzük Gücü, 2 mana	Ringmacht, 2 Mana
+Muhafız görünmeden sızar: ritüele 28 vurup geciktirir ya da köprüyü yakar{0}	Die Wache schleicht ungesehen hinaus: trifft ein Ritual mit 28 und verzögert es oder verbrennt die Brücke{0}
+Ritüel, boşluk {0}	Ritual, Leere {0}
+{0}, köprü	{0}, Brücke
+köprü	Brücke
+Nereye sızsın?	Wohin soll sie schleichen?
+{0}. Büyücü bu tur meşgul	{0}. Der Magier ist in diesem Zug beschäftigt
+Boşluk {0}, {1} tur kaldı	Leere {0}, noch Züge: {1}
+Ritüel, 3 mana	Ritual, 3 Mana
+Üç turda hedef dilimi tek seferde yıkar. Halka son turda dönerse boşa gider	Zerstört das Zielsegment nach drei Zügen auf einen Schlag. Verpufft, wenn sich der Ring im letzten Zug dreht
+{0} halkayı hedefle	Ziel: {0} Ring
+Hangi saat?	Welche Stunde?
+Uçar. {0} can, {1} güç. {2}. Binicisiyle {3}	Fliegt. {0} Leben, {1} Stärke. {2}. Mit Reiter: {3}
+Her tur önündeki ilk sura {0} vurur. {1}	Trifft jeden Zug die erste Mauer davor mit {0}. {1}
+{0}, 4 mana	{0}, 4 Mana
+Uçar. {0} can, {1} güç. {2}. Binicisiyle {3}. Üç tur kalır{4}	Fliegt. {0} Leben, {1} Stärke. {2}. Mit Reiter: {3}. Bleibt drei Züge{4}
+Yürür. {0} can, {1} güç. {2}. Binicisiyle {3}	Läuft. {0} Leben, {1} Stärke. {2}. Mit Reiter: {3}
+Yürür. {0} can, {1} güç. {2}. Binicisiyle {3}. Üç tur kalır{4}	Läuft. {0} Leben, {1} Stärke. {2}. Mit Reiter: {3}. Bleibt drei Züge{4}
+Hangi halka?	Welcher Ring?
+Birliğinin başına in, 2 mana	An die Spitze der Truppen, 2 Mana
+{0} canla savaşa girersin. Ölürsen kuşatman biter{1}	Du ziehst mit {0} Leben in die Schlacht. Stirbst du, ist deine Belagerung vorbei{1}
+Binek seç, 2 mana	Reittier wählen, 2 Mana
+Ejderin ya da canavarın sırtına binersin. Binek ehlileşmez, güçlenir, hedefini sen seçersin{0}	Du steigst auf deinen Drachen oder dein Monster. Es kann nicht gezähmt werden, wird stärker und du wählst sein Ziel{0}
+Hangisine?	Auf welches?
+Bineğin hedefi	Ziel deines Reittiers
+Nereye saldırsın?	Wo soll es angreifen?
+Lider güvenle geri döner, iki tur sonra yeniden inebilir	Der Anführer kehrt sicher zurück und kann nach zwei Zügen wieder hinaus
+Rakip kuşatan {0}	Rivalisierender Belagerer {0}
+Pakt {0} tur daha sürer	Der Pakt hält noch, Züge: {0}
+Pakt üç tur sürer, iki taraf da istemeli. Sabotaj 2 mana	Ein Pakt hält drei Züge, beide müssen ihn wollen. Sabotage kostet 2 Mana
+Pakt öner	Pakt anbieten
+Ritüelini durdur	Ritual aufhalten
+Köprüsünü kapat	Brücke sperren
+Plan yok	Kein Plan
+Boşluk {0}, ritüel	Leere {0}, Ritual
+{0} tur kaldı, hedef {1}	Noch Züge: {0}, Ziel {1}
+Boşluk {0}, {1}	Leere {0}, {1}
+{0} can, önünde {1}	{0} Leben, davor {1}
+{0} can, kralın safında	{0} Leben, auf der Seite des Königs
+Boşluk	Leere
+Boşlukta kimse yok	Niemand in der Leere
+İçerisi {0}	Dahinter: {0}
+Ritüel boşluk {0}, {1} tur	Ritual bei Leere {0}, noch Züge: {1}
+{0} boşluk {1}	{0} bei Leere {1}
+Liderin düştü	Dein Anführer ist gefallen
+Öbür oyuncular seçiyor	Die anderen wählen
+İçeridesin, liderini seç	Du bist drinnen, wähle deinen Anführer
+Dışarıdasın, liderini seç	Du bist draußen, wähle deinen Anführer
+Son düello, {0}. hamle. Canın {1}, rakibin {2}	Letztes Duell, {0}. Schlag. Dein Leben {1}, das deines Gegners {2}
+Son düello sürüyor	Das letzte Duell läuft
+Turunu bitirdin. Taht {0}	Du hast deinen Zug beendet. Thron {0}
+{0} mana. Taht {1}. {2} plan	{0} Mana. Thron {1}. Pläne: {2}
+{0} mana. Taht {1}. Plan yok	{0} Mana. Thron {1}. Kein Plan
+Henüz plan yok.	Noch kein Plan.
+Tehditler	Bedrohungen
+Dışarıda kimse yok.	Niemand draußen.
+Taht ve halkalar	Thron und Ringe
+Taht {0}. {1}.	Thron {0}. {1}.
+{0} halkada yıkık: {1}	{0} Ring, zerstört: {1}
+{0} halkada yıkık yok	{0} Ring, nichts zerstört
+Bu turun olayı	Ereignis dieses Zugs
+Olay yok.	Kein Ereignis.
+içeride	drinnen
+kuşatan	Belagerer
+{0}. tur, son tur {1}. Taht {2}	{0}. Zug, letzter Zug {1}. Thron {2}
+Halka İmparatorluğu	Reich der Ringe
+Biriniz üç dönen halkanın ortasındaki tahtı korur, öbürleri ejderlerle ve ritüellerle onu almaya çalışır.	Einer beschützt den Thron in der Mitte dreier drehender Ringe, die anderen wollen ihn mit Drachen und Ritualen erobern.
+Bir oyuncu içeride tahtı korur, bir ile üç oyuncu dışarıdan kuşatır. İçerideki her yeni oyunda değişir. Taht düşerse onu düşüren kazanır. Son tur biterse ya da bütün kuşatan liderler ölürse içerideki kazanır.	Ein Spieler beschützt drinnen den Thron, ein bis drei Spieler belagern ihn von außen. Wer drinnen ist, wechselt mit jedem neuen Spiel. Fällt der Thron, gewinnt, wer ihn gestürzt hat. Endet der letzte Zug oder sterben alle belagernden Anführer, gewinnt der Spieler drinnen.
+Taht üç halkanın ortasındadır: dış halka 12, orta 8, iç halka 4 dilim. Her dilimin bir suru ve bir özelliği vardır, yerleri her oyunda karışır. Dilimler saat gibi numaralanır, boşluktaki 12 saat hiç kıpırdamaz.	Der Thron liegt in der Mitte dreier Ringe: der äußere hat 12 Segmente, der mittlere 8, der innere 4. Jedes Segment hat eine Mauer und eine Eigenschaft, jedes Spiel neu gemischt. Die Segmente sind wie eine Uhr nummeriert, die 12 Stunden der Leere bewegen sich nie.
+Halkalar döner: içerideki turda bir halkayı bir dilim çevirebilir. Üstündeki sur, kule, şövalye ve düşman da döner; yaralı sur saldırının önünden çekilir. Aynı halka art arda iki tur dönmez.	Die Ringe drehen sich: Der Spieler drinnen kann jeden Zug einen Ring um ein Segment drehen. Mauer, Turm, Ritter und Feinde darauf drehen mit; eine beschädigte Mauer weicht so dem Angriff aus. Derselbe Ring dreht sich nicht zweimal hintereinander.
+Herkes aynı anda ve gizlice plan yapar. Yapacaklarını seçer, Geri al ile son planı bozar, Turu bitir ile onaylar. Herkes bitirince tur çözülür ve olanlar sırayla anlatılır.	Alle planen gleichzeitig und geheim. Wähle, was du tust, nimm den letzten Plan mit Rückgängig zurück und bestätige mit Zug beenden. Sind alle fertig, wird der Zug aufgelöst und der Reihe nach erzählt.
+Çözüm sırası: yeni birimler, yetenekler ve Baş Büyücü, halkanın dönmesi, toplar ve ritüel, kuleler, uçanlar, yürüyenler, şövalyeler.	Reihenfolge: neue Einheiten, Fähigkeiten und der Hofmagier, Drehen des Rings, Geschütze und Ritual, Türme, Flieger, Läufer, Ritter.
+Mana: içerideki turda 2, üç kişide 3, dört kişide 5 mana alır; ayaktaki her Kristal Tarlası 1 fazla verir. Tek kuşatan 6, birden çoksa her biri 3 alır; kraliçe iki turda bir 1 fazla alır. En çok 10 mana ve 4 kart tutulur, her tur bir kart gelir.	Mana: Der Spieler drinnen bekommt 2 pro Zug, zu dritt 3, zu viert 5; jedes stehende Kristallfeld gibt 1 mehr. Ein einzelner Belagerer bekommt 6, bei mehreren jeder 3; eine Königin bekommt jeden zweiten Zug 1 mehr. Höchstens 10 Mana und 4 Karten, jeden Zug kommt eine Karte.
+İki ve üç kişilik oyunda kuşatanın topları ve birimleri surlara üçte bir kadar fazla vurur.	Zu zweit und zu dritt treffen Geschütze und Einheiten der Belagerer Mauern etwa um ein Drittel stärker.
+Yürüyenler bulundukları saatten içeri kendiliğinden ilerler: önündeki sura vurur, sur yıkıksa şövalyeyle ve kuleyle dövüşür, yol açıksa bir halka içeri girer. İç halkaya varan tahta vurur.	Läufer rücken von ihrer Stunde aus selbst nach innen vor: Sie treffen die Mauer vor sich, kämpfen bei zerstörter Mauer gegen Ritter und Turm und betreten bei freiem Weg den nächsten Ring. Wer den inneren Ring erreicht, trifft den Thron.
+Uçanlar surun üstünden geçer, ilk inişte orta halkaya kadar gelir, kule ve şövalyeyle dövüşür, sonra içeri uçar. Gök Ağı ve Zıpkın kuleleri onlara karşıdır, Baş Büyücü onları ehlileştirebilir.	Flieger überfliegen Mauern, kommen bei der ersten Landung höchstens bis zum mittleren Ring, kämpfen gegen Türme und Ritter und fliegen dann weiter hinein. Himmelsnetz und Harpunenturm wirken gegen sie, der Hofmagier kann sie zähmen.
+Kuleler kendi dilimlerine ve iki yanına yaklaşana ateş eder. Üstünde kule olan dilim yıkılsa da kule ayakta kalabilir. En çok 8 kule kurulur, başka halkada aynı hizada iki kule yüzde 15 güçlenir.	Türme schießen auf alle, die ihrem Segment und seinen beiden Seiten nahe kommen. Ein Turm kann stehen bleiben, auch wenn sein Segment zerstört ist. Höchstens 8 Türme; zwei Türme in einer Linie auf verschiedenen Ringen werden 15 Prozent stärker.
+Baş Büyücü turda bir büyü yapar. Yüzük Muhafızı içerinin en güçlü şövalyesidir, ritüele ve köprüye sızabilir.	Der Hofmagier wirkt einen Zauber pro Zug. Die Ringwache ist der stärkste Ritter drinnen und kann sich zu einem Ritual oder einer Brücke schleichen.
+Ritüel üç turda hedef dilimi yıkar. Halka patlayacağı tur dönerse boşa gider, daha önce dönerse bir tur gecikir.	Ein Ritual zerstört sein Zielsegment in drei Zügen. Dreht sich der Ring in dem Zug, in dem es losginge, verpufft es; dreht er sich früher, verzögert es sich um einen Zug.
+Kuşatan lider savaşa kendisi inebilir ya da bir ejderin veya canavarın sırtına binebilir. Güçlenir ve hedefini sen seçersin, ama ölürse kuşatman biter.	Ein belagernder Anführer kann selbst in die Schlacht ziehen oder auf einem Drachen oder Monster reiten. Er wird stärker und du wählst das Ziel, doch stirbt er, ist deine Belagerung vorbei.
+Canavar üç tur kalır, yenisi 7 tur sonra çağrılır. Turda iki şövalye yer değiştirebilir, süvari iki dilim gider.	Ein Monster bleibt drei Züge, das nächste kann 7 Züge später gerufen werden. Zwei Ritter können pro Zug umziehen, ein Lanzenreiter geht zwei Segmente.
+Taht düşünce son düello yapılır: üç gizli hamle. Ağır Darbe Karşı Kesiği, Kalkan Ağır Darbeyi, Karşı Kesik Kalkanı yener. İçerideki kazanırsa taht 45 dayanıklılıkla ayakta kalır, ikinci kez düello olmaz.	Fällt der Thron, gibt es ein letztes Duell: drei geheime Schläge. Schwerer Hieb schlägt Konterhieb, Schild schlägt schweren Hieb, Konterhieb schlägt Schild. Gewinnt der Spieler drinnen, steht der Thron mit 45 Haltbarkeit, ein zweites Duell gibt es nicht.
+Birden çok kuşatan varsa tahtı düşüren tek başına kazanır. Kuşatanlar birbirine sabotaj yapabilir ya da pakt kurabilir.	Bei mehreren Belagerern gewinnt allein, wer den Thron stürzt. Belagerer können einander sabotieren oder einen Pakt schließen.
+İki turda bir olay çıkar, o tur geçerlidir.	Jeden zweiten Zug gibt es ein Ereignis, das nur in diesem Zug gilt.
+Dilimler	Segmente
+{0}, {1} mana, {2} can: {3}	{0}, {1} Mana, {2} Leben: {3}
+{0}, {1} can, {2} güç: {3}	{0}, {1} Leben, {2} Stärke: {3}
+{0}, {1} mana: {2}	{0}, {1} Mana: {2}
+Kuşatma birimleri	Belagerungseinheiten
+{0}, {1} can, {2} güç, {3} mana: {4}	{0}, {1} Leben, {2} Stärke, {3} Mana: {4}
+Ejderler	Drachen
+{0}, {1} can, {2} güç, {3} mana: {4}. Binicisiyle {5}	{0}, {1} Leben, {2} Stärke, {3} Mana: {4}. Mit Reiter: {5}
+{0}, {1} can, {2} güç: {3}. Binicisiyle {4}	{0}, {1} Leben, {2} Stärke: {3}. Mit Reiter: {4}
+Liderler	Anführer
+{0}, {1} mana, {2}	{0}, {1} Mana, {2}
+İçerinin kartları	Karten des Spielers drinnen
+Kuşatanın kartları	Karten der Belagerer
+Olaylar	Ereignisse
+Kim içeride	Wer drinnen ist
+Sıradaki oyuncu	Der nächste Spieler
+Son düello	Letztes Duell
+boşluk {0}	Leere {0}
+Kral	König
+Kraliçe	Königin
+{0}, sırtında {1}	{0}, geritten von: {1}
+{0} halka, iki dilim saat yönünde	{0} Ring, zwei Segmente im Uhrzeigersinn
+{0} halka, iki dilim ters yönde	{0} Ring, zwei Segmente gegen den Uhrzeigersinn
+{0} halka, saat yönünde	{0} Ring, im Uhrzeigersinn
+{0} halka, ters yönde	{0} Ring, gegen den Uhrzeigersinn
+Halka çevir: {0}	Ring drehen: {0}
+{0} yer değiştirir: {1}	{0} zieht um: {1}
+Şövalye yer değiştirir: {0}	Der Ritter zieht um: {0}
+Kraliyet Fermanı, şövalyeler 8 güçlenir	Königliches Dekret, Ritter erhalten 8 Stärke
+Kraliyet Fermanı, {0} halkanın kilidi	Königliches Dekret, Riegel: {0} Ring
+Taht Kalkanı, taht	Thronschild, Thron
+Taht Kalkanı, {0}	Thronschild, {0}
+Yüzük Siperi	Ringschutz
+Yüzük Gücü, ritüele sızar	Ringmacht, schleicht zum Ritual
+Yüzük Gücü, köprüye sızar	Ringmacht, schleicht zur Brücke
+saat {0}	Stunde {0}
+Ritüel, saat {0}, hedef {1} halka	Ritual, Stunde {0}, Ziel: {1} Ring
+saat {0} ve {1}	Stunden {0} und {1}
+Birliğinin başına in, saat {0}	An die Spitze der Truppen, Stunde {0}
+{0} sırtına bin	Aufsitzen: {0}
+Binek sırtına bin	Aufsitzen
+Bineğin hedefi {0}	Ziel des Reittiers: {0}
+{0} oyuncusuna sabotaj, ritüel	Sabotage gegen {0}, Ritual
+{0} oyuncusuna sabotaj, köprü	Sabotage gegen {0}, Brücke
+{0} ile pakt	Pakt mit {0}
+son planın geri alındı	dein letzter Plan wurde zurückgenommen
+planlandı: {0}	geplant: {0}
+{0} {1} can kaybetti, {2} kaldı: {3}, {4}	{0}, {1} Leben verloren, noch {2}: {3}, {4}
+sahte kule dağıldı: {0}, {1}	der falsche Turm zerfiel: {0}, {1}
+{0} yıkıldı: {1}, {2}	{0} wurde zerstört: {1}, {2}
+{0} suru {1} kaybetti, {2} kaldı: {3}	{0}, Mauer verlor {1}, noch {2}: {3}
+{0} suru yıkıldı, {1}: {2}	{0}, Mauer gefallen, {1}: {2}
+köprü kapısından 2 mana ve bir kart aldın	du hast vom Brückentor 2 Mana und eine Karte bekommen
+{0} boşa gitti, {1} yerindeki sahte izmiş	{0} verpuffte, bei {1} war nur ein Trugbild
+{0} düştü: {1}, {2}	{0} ist gefallen: {1}, {2}
+{0} {1} can kaldı	{0} hat noch {1} Leben
+{0} bineğinden yere savruldu: {1}	{0} wurde vom Reittier geworfen: {1}
+Yüzük Muhafızı	Ringwache
+{0} oyuncusunun lideri düştü, kuşatması bitti	der Anführer von {0} ist gefallen, diese Belagerung ist vorbei
+Dışarıdaki {0} düştü	außerhalb gefallen: {0}
+{0} halka kilitli, dönmedi	{0} Ring verriegelt, er drehte sich nicht
+{0} halka iki dilim saat yönünde döndü	{0} Ring drehte sich zwei Segmente im Uhrzeigersinn
+{0} halka iki dilim ters yönde döndü	{0} Ring drehte sich zwei Segmente gegen den Uhrzeigersinn
+{0} halka bir dilim saat yönünde döndü	{0} Ring drehte sich ein Segment im Uhrzeigersinn
+{0} halka bir dilim ters yönde döndü	{0} Ring drehte sich ein Segment gegen den Uhrzeigersinn
+{0} oynadın	Du hast {0} gespielt
+{0}. tur çözülüyor	{0}. Zug wird aufgelöst
+{0} ile {1} üç turluk pakt yaptı	{0} und {1} schlossen einen Pakt über drei Züge
+{0} sana pakt öneriyor	{0} bietet dir einen Pakt an
+içeride yeni: {0}	neu drinnen: {0}
+dumanın içinde bir şey kımıldıyor	etwas regt sich im Rauch
+{0} getirdi: {1}	{0} brachte: {1}
+gelenler: {0}	Ankunft: {0}
+{0} kuruldu: {1}	{0} aufgestellt: {1}
+{0} başladı: {1}, hedef {2}, {3} tur	{0} begann: {1}, Ziel {2}, Züge: {3}
+yıkım ritüeli	Ritual der Zerstörung
+{0} birliğinin başına indi: {1}	{0} führt jetzt die Truppen an: {1}
+{0} bineğine bindi: {1}	{0} stieg auf ein Reittier: {1}
+{0} geri çekildi	{0} zog sich zurück
+{0} sabotaj yaptı: {1}, ritüel bir tur durdu	{0} verübte Sabotage: {1}, das Ritual ruhte einen Zug
+{0} sabotaj yaptı: {1}, köprü bir tur kapandı	{0} verübte Sabotage: {1}, die Brücke ist einen Zug gesperrt
+{0} kullandı	hat {0} benutzt
+{0} kullandın	Du hast {0} benutzt
+Kraliyet Fermanı çıkardı	hat ein Königliches Dekret erlassen
+Kraliyet Fermanı çıkardın	Du hast ein Königliches Dekret erlassen
+Taht Kalkanı açıldı: taht	Thronschild errichtet: Thron
+Taht Kalkanı açıldı: {0}	Thronschild errichtet: {0}
+Yüzük Siperi açıldı	Ringschutz errichtet
+Mana Patlaması	Manaausbruch
+Yüzük Muhafızı ritüel büyücüsünü düşürdü	die Ringwache streckte den Ritualmagier nieder
+Yüzük Muhafızı ritüele sızdı, ritüel bir tur gecikti	die Ringwache schlich zum Ritual, es verzögert sich um einen Zug
+gelenler: Demir Akıncı {0}, Demir Akıncı {1}	Ankunft: Eisenplünderer {0}, Eisenplünderer {1}
+köprü yandı, 2 mana gitti: {0}, {1}	die Brücke brannte, 2 Mana weg: {0}, {1}
+köprü yandı, 2 mana gitti: {0}	die Brücke brannte, 2 Mana weg: {0}
+{0} boşa gitti, hedef artık yok	{0} verpuffte, das Ziel ist weg
+{0} ehlileştirilemez	{0} kann nicht gezähmt werden
+{0} ehlileşti, iki tur kral için savaşacak	{0} wurde gezähmt und kämpft zwei Züge für den König
+{0} ehlileşmedi	{0} ließ sich nicht zähmen
+Fırtına	Sturm
+{0} boşluğa savruldu	{0} wurde in die Leere geschleudert
+dev çukur mancınığı da yuttu	die Riesengrube verschluckte auch das Katapult
+Yere Delik	Erdspalt
+Çukur	Grube
+Deprem	Erdbeben
+Ateş Yağmuru	Feuerregen
+Buz Zinciri	Eiskette
+Buz	Eis
+{0} havaya kalktı, {1} tur yürüyen giremez	{0} stieg in die Luft, Läufer kommen nicht hinein, Züge: {1}
+görünmez duvar kuruldu: {0}	unsichtbare Mauer errichtet: {0}
+{0} gediği toprakla kapandı, 50 dayanıklılık	die Bresche bei {0} wurde mit Erde geschlossen, 50 Haltbarkeit
+Karşı Büyü {0} baştan başlattı	Der Gegenzauber setzte zurück: {0}
+ritüeli	das Ritual
+{0} parçalandı: {1}, {2}	{0} wurde zertrümmert: {1}, {2}
+Taht Kalkanı {0} atışını durdurdu	der Thronschild hielt den Schuss auf: {0}
+Yansıyan atış	Zurückgeworfener Schuss
+Ayna Kalkan {0} atışını geri yansıttı	der Spiegelschild warf den Schuss zurück: {0}
+Yansıyan atış ritüel büyücüsünü düşürdü	der zurückgeworfene Schuss streckte den Ritualmagier nieder
+Büyü Paratoneri {0} atışını yuttu	der Zauberableiter verschluckte den Schuss: {0}
+taht {0} kaybetti, {1} kaldı: {2}	der Thron verlor {0}, noch {1}: {2}
+{0} bu tur ilerlemedi: {1}	{0} kam in diesem Zug nicht voran: {1}
+halka döndü, {0} boşa patladı	der Ring drehte sich, {0} verpuffte
+halka döndü, {0} bir tur gecikti	der Ring drehte sich, {0} verzögert sich um einen Zug
+Büyü Paratoneri {0} enerjisini çekti, bir tur gecikti	der Zauberableiter zog Energie ab: {0}, einen Zug Verzögerung
+{0} sürüyor, {1} tur kaldı: {2}	{0} geht weiter, noch Züge: {1}: {2}
+Taht Kalkanı {0} patlamasını durdurdu	der Thronschild hielt die Explosion auf: {0}
+{0} tamamlandı, {1} parçalandı	{0} ist vollendet, {1} wurde zerrissen
+Şövalye Burcu bir zırhlı çıkardı: {0}	der Ritterturm schickte einen Panzerritter: {0}
+Kızıl Ateş Ejderi ağı yaktı	der Rote Feuerdrache verbrannte das Netz
+{0} yandı: {1}, {2}	{0} verbrannte: {1}, {2}
+Gök Ağı {0} hedefini yere indirdi: {1}	das Himmelsnetz holte herunter: {0}: {1}
+Yıldırım Zıpkını	Blitzharpune
+Ateş Burcu	Feuerturm
+Buz Kristal Kulesi	Eiskristallturm
+Gözcü Feneri: en çok {0} yönüne yükleniyorlar. {1}	Wachlaterne: am stärksten drängen sie von: {0}. {1}
+{0} mana, {1} kart	{0} Mana, Karten: {1}
+{0} sustu, {1} tur: {2}, {3}	{0} verstummte, Züge: {1}: {2}, {3}
+taht düşmek üzere	der Thron steht kurz vor dem Fall
+ehlileşen {0} ritüel büyücüsünü düşürdü	gezähmt schlug zu: {0}, der Ritualmagier ist gefallen
+ehlileşen {0} ritüele saldırdı	gezähmt griff an: {0}, Ziel das Ritual
+Ehlileşen {0}	Gezähmt: {0}
+Fırtına Kalkanı {0} inişini durdurdu: {1}	der Sturmschild verhinderte die Landung: {0}: {1}
+{0} kondu: {1}	{0} landete: {1}
+Rüzgar	Wind
+Büyü Paratoneri	Zauberableiter
+{0} acil manevrayla yana kaydı: {1}	{0} wich zur Seite aus: {1}
+{0} havadaki dilimi geçemedi: {1}	{0} kam nicht über das schwebende Segment: {1}
+Görünmez duvar	Unsichtbare Mauer
+Kraliyet Pususu	Königlicher Hinterhalt
+{0} gedikten girdi: {1}	{0} drang durch die Bresche ein: {1}
+ehlileşen {0} göğe karıştı	gezähmt verschwand am Himmel: {0}
+{0} geldiği yere döndü	{0} kehrte dorthin zurück, woher es kam
+Kışla bir zırhlı yetiştirdi: {0}	die Kaserne bildete einen Panzerritter aus: {0}
+Kral {0} surunu onardı, {1} oldu	der König reparierte die Mauer {0}, jetzt {1}
+{0}. tur, taht {1}	{0}. Zug, Thron {1}
+{0} manan var. Kartın geldi: {1}	Du hast {0} Mana. Deine neue Karte: {1}
+{0} taş yağmurunda yıkıldı: {1}	{0} stürzte im Steinregen ein: {1}
+Kırağı	Raureif
+{0} geldi: {1}	{0} ist da: {1}
+Demir Akıncı	Eisenplünderer
+{0} altında iki Demir Akıncı belirdi: {1}	zwei Eisenplünderer erschienen unter: {0}: {1}
+sancağın	das Banner
+taht kapısı kırıldı. Son düello: {0} ile {1}	das Throntor ist gebrochen. Letztes Duell: {0} gegen {1}
+{0}. hamle, {1}: {2}. {3}: {4}. İkisi de 10 can kaybetti. {5}: {6} can. {7}: {8} can	{0}. Schlag, {1}: {2}. {3}: {4}. Beide verloren 10 Leben. {5}: {6} Leben. {7}: {8} Leben
+{0}. hamle, {1}: {2}. {3}: {4}. Hamleyi {5} kazandı. {6}: {7} can. {8}: {9} can	{0}. Schlag, {1}: {2}. {3}: {4}. {5} gewann den Schlag. {6}: {7} Leben. {8}: {9} Leben
+{0} düelloyu kazandı, taht 45 dayanıklılıkla ayakta	{0} hat das Duell gewonnen, der Thron steht mit 45 Haltbarkeit
+{0} tur doldu, taht {1} dayanıklılıkla ayakta. {2} tahtını korudu	{0} Züge sind vorbei, der Thron steht mit {1} Haltbarkeit. {2} hat den Thron behalten
+Kuşatmanın lideri kalmadı. {0} tahtını korudu	Kein belagernder Anführer ist übrig. {0} hat den Thron behalten
+Taht düştü. {0} imparatorluğu ele geçirdi	Der Thron ist gefallen. {0} hat das Reich erobert
+Düelloyu {0} kazandı ve tahta oturdu	{0} hat das Duell gewonnen und den Thron bestiegen
+içerideki	drinnen
+{0} seçtin	Du hast {0} gewählt
+{0} içeride, tahtı koruyor.	{0} ist drinnen und beschützt den Thron.
+İçeridesin, tahtı koruyorsun.	Du bist drinnen und beschützt den Thron.
+Dışarıdasın, tahtı alacaksın.	Du bist draußen und willst den Thron erobern.
+Dış	Äußerer
+İç	Innerer
+doğu	Osten
+güney	Süden
+batı	Westen
+Köprü Kapısı	Brückentor
+yıkan 2 mana ve bir kart kazanır	wer es zerstört, bekommt 2 Mana und eine Karte
+Kristal Tarlası	Kristallfeld
+krala tur başına 1 mana verir	gibt dem König 1 Mana pro Zug
+Sarp Kaya Suru	Steile Felsmauer
+daha dayanıklıdır	ist haltbarer
+Çatlak Zemin	Rissiger Boden
+Yere Delik ve Deprem 1 mana ucuzdur, ritüel burada 2 turda patlar	Erdspalt und Erdbeben kosten 1 Mana weniger, ein Ritual gelingt hier in 2 Zügen
+Rüzgarlı Burç	Windige Bastei
+konan uçan 10 can kaybeder	landende Flieger verlieren 10 Leben
+Açık Sur	Offene Mauer
+Şövalye Kışlası	Ritterkaserne
+iki turda bir zırhlı verir, yıkılınca dört turda bir	gibt alle zwei Züge einen Panzerritter, zerstört nur alle vier
+Büyü Atölyesi	Zauberwerkstatt
+üstündeki kule yüzde 15 güçlüdür, yıkılınca Baş Büyücü bir tur geç hazırlanır	der Turm darauf ist 15 Prozent stärker, zerstört braucht der Hofmagier einen Zug länger
+Büyü Damarı	Magieader
+biri ayaktayken Baş Büyücü 1 mana az harcar	solange eine steht, braucht der Hofmagier 1 Mana weniger
+Saray Avlusu	Palasthof
+Büyücü Kürsüsü	Magierpult
+ehlileştirme şansı yüzde 15 artar	die Chance beim Zähmen steigt um 15 Prozent
+Muhafız Garnizonu	Wachgarnison
+iç halkadaki şövalyeler 8 güç kazanır	Ritter auf dem inneren Ring erhalten 8 Stärke
+Taht Kristal Odası	Thronkristallkammer
+Taht Kalkanı gelen topu geri yansıtır	der Thronschild wirft Geschosse zurück
+İç Geçit Kapısı	Inneres Durchgangstor
+Gök Ağı Kulesi	Himmelsnetzturm
+yakındaki bir uçanı ağa düşürür, o tur bir şey yapamaz	fängt einen Flieger in der Nähe, der in diesem Zug nichts tun kann
+Yıldırım Zıpkın Kulesi	Blitzharpunenturm
+uçana 28, yürüyene 15 vurur	trifft Flieger mit 28, Läufer mit 15
+yakınına gelen büyülü topu yutar, ritüeli bir tur geciktirir	verschluckt magische Schüsse in der Nähe, verzögert ein Ritual um einen Zug
+Ateş ve Lav Burcu	Feuer- und Lavaturm
+yakınındaki iki yürüyene 15 vurur	trifft zwei Läufer in der Nähe mit 15
+Ayna Kalkan Kulesi	Spiegelschildturm
+gelen topu geri yansıtır, üç turda bir	wirft einen Schuss zurück, alle drei Züge einmal
+bir düşmana 10 vurur, iki turda bir dondurur	trifft einen Feind mit 10, friert ihn jeden zweiten Zug ein
+Şövalye Burcu	Ritterturm
+üç turda bir Kraliyet Zırhlısı çıkarır	schickt alle drei Züge einen königlichen Panzerritter
+Gözcü Feneri	Wachlaterne
+rakibin manasını, elini ve en çok hangi yöne yüklendiğini söyler	verrät Mana und Hand des Gegners und von wo er am stärksten drängt
+Kraliyet Zırhlısı	Königlicher Panzerritter
+gediği tutar	hält die Bresche
+Kargıcı Süvari	Lanzenreiter
+bir hamlede iki dilim gider	geht zwei Segmente auf einmal
+Kraliyet Muhafızı	Königliche Wache
+yalnız iç halkada durur, bir vuruşta devrilmez	steht nur auf dem inneren Ring, fällt nicht mit einem Schlag
+korkudan, zehirden ve ilk vuruşta devrilmekten korunur	gegen Furcht und Gift gefeit, fällt nicht beim ersten Schlag
+gediklerden hızla yürür	läuft schnell durch Breschen
+Çevik Atlayıcı	Flinker Springer
+çukura düşmez	fällt nicht in Gruben
+Siper Taşıyıcı	Schildträger
+aynı yerdekilere gelen kule ateşini üstüne alır	zieht das Turmfeuer auf sich, das anderen am selben Ort gilt
+Kızıl Ateş Ejderi	Roter Feuerdrache
+Gök Ağı Kulesini ve Şövalye Burcunu yakar, buzdan iki kat yaralanır	verbrennt Himmelsnetzturm und Ritterturm, nimmt doppelten Eisschaden
+Buzul Ejderi	Gletscherdrache
+kuleyi bir tur, ateş burcunu iki tur dondurur, ateşten iki kat yaralanır	friert einen Turm einen Zug ein, den Feuerturm zwei, nimmt doppelten Feuerschaden
+yandaki kuleyi de dondurur	friert auch den Turm daneben ein
+Yıldırım Ejderi	Blitzdrache
+Taht Kalkanını deler, paratonere takılırsa 28 can kaybeder	durchbricht den Thronschild, verliert 28 Leben an einem Zauberableiter
+Kaya Zırhlı Ejder	Steingepanzerter Drache
+zıpkından yarı hasar alır, ağa kolay düşer	nimmt halben Harpunenschaden, geht leicht ins Netz
+bütün kulelerden yarı hasar alır	nimmt von allen Türmen halben Schaden
+Demir Golem	Eisengolem
+Altın Grifon	Goldener Greif
+şövalyeye 8 fazla vurur	trifft Ritter mit 8 mehr
+şövalyeden karşılık yemez	bekommt von Rittern keinen Gegenschlag
+Çok Başlı Hidra	Vielköpfige Hydra
+yandaki dilime de yarı vurur, ateş burcu yoksa turda 15 can yeniler	trifft auch das Nachbarsegment halb, heilt 15 pro Zug ohne Feuerturm
+Yeleli Savaş Aslanı	Mähnenkriegslöwe
+şövalyeye iki kat vurur	trifft Ritter doppelt
+devirdiği her şövalye 1 mana verir	jeder gefällte Ritter gibt 1 Mana
+Taş Kanatlı	Steinflügel
+zıpkından yarı hasar alır	nimmt halben Harpunenschaden
+zıpkından dörtte bir hasar alır	nimmt ein Viertel des Harpunenschadens
+konduğu yerin kulesini susturur	bringt den Turm am Landeplatz zum Schweigen
+yandaki kuleyi de susturur	bringt auch den Turm daneben zum Schweigen
+Taşlaştıran Kobra	Versteinernde Kobra
+önündeki kuleyi bir tur taşlaştırır	versteinert den Turm davor einen Zug lang
+kuleyi iki tur taşlaştırır	versteinert den Turm zwei Züge lang
+Obsidyen Devi	Obsidianriese
+en dayanıklı dev, havaya kalkan dilimi geçemez	der zäheste Riese, kommt nicht über schwebende Segmente
+Yüzük Muhafızı ona fazladan vuramaz	die Ringwache macht an ihm keinen Zusatzschaden
+Ateş Semenderi	Feuersalamander
+Gök Ağı ve Buz Kristal kulelerini yakar, kapılara 15 fazla vurur	verbrennt Himmelsnetz- und Eiskristalltürme, trifft Tore mit 15 mehr
+Buz Kanatlı	Eisflügel
+ateş burcunu iki tur dondurur	friert den Feuerturm zwei Züge ein
+İğneli Kanat	Nadelflügel
+bulunduğu dilimdeki şövalyeler 6 güç kaybeder	Ritter auf seinem Segment verlieren 6 Stärke
+güç kaybı 12 olur	der Stärkeverlust wird 12
+Kum Solucanı	Sandwurm
+görünmez duvarın ve pusunun altından geçer, depremden iki kat yaralanır	kriecht unter unsichtbaren Mauern und Hinterhalten hindurch, nimmt doppelten Erdbebenschaden
+yıkık dilimden durmadan geçer	zieht ohne Halt durch zerstörte Segmente
+Demir Mancınık	Eisenkatapult
+paratonerden etkilenmez	vom Zauberableiter unbeeindruckt
+şövalyeleri de yaralar, paratonere takılır	verletzt auch Ritter, wird vom Zauberableiter gefangen
+Uçanı Ehlileştir	Flieger zähmen
+tutarsa uçan iki tur senin için savaşır. Sağlam uçanda yüzde 25, yarı canlıda 70, ağa düşmüşte 85	gelingt es, kämpft der Flieger zwei Züge für dich. 25 Prozent bei gesundem Flieger, 70 bei halbem Leben, 85 im Netz
+küçük yürüyenleri yutar, devlere 45 vurup bir tur durdurur	verschluckt kleine Läufer, trifft Riesen mit 45 und hält sie einen Zug auf
+Dilimi Havaya Kaldır	Segment anheben
+iki tur boyunca yürüyen giremez	Läufer kommen zwei Züge lang nicht hinein
+oradakiler bir tur donar, ritüel bir tur gecikir	alle dort erstarren einen Zug, ein Ritual verzögert sich um einen Zug
+Görünmez Duvar	Unsichtbare Mauer
+ilk giren 28 can kaybeder ve durur, rakip görmez	der Erste, der eintritt, verliert 28 Leben und bleibt stehen, der Gegner sieht sie nicht
+oradaki herkese 18, mancınığa 36 vurur	trifft dort alle mit 18, Katapulte mit 36
+10 vurur, bir tur dondurur. Kızıl Ejdere iki kat	trifft mit 10, friert einen Zug ein. Doppelt beim Roten Feuerdrachen
+Fırtına Patlaması	Sturmstoß
+uçana 20 vurur, boşluğa savurur	trifft einen Flieger mit 20 und schleudert ihn in die Leere
+Toprak Siperi	Erdwall
+yıkık dilimi 50 dayanıklılıkla kapatır	schließt ein zerstörtes Segment mit 50 Haltbarkeit
+ritüeli baştan başlatır	setzt ein Ritual auf Anfang zurück
+Demir Emir	Eiserner Befehl
+Halka Çapası	Ringanker
+seçtiğin halka bu tur dönmez	der gewählte Ring dreht sich in diesem Zug nicht
+Kalkan Kıran Darbe	Schildbrecher
+Taht Kalkanı ve ayna kuleleri bu tur işlemez	Thronschild und Spiegeltürme wirken in diesem Zug nicht
+Sancak Dik	Banner aufstellen
+yıkık bir dilimde gelecek tur iki akıncı belirir	nächsten Zug erscheinen zwei Plünderer auf einem zerstörten Segment
+Ejderha Çığlığı	Drachenschrei
+uçanların bu tur ağa düşmez ve ehlileşmez	deine Flieger gehen in diesem Zug nicht ins Netz und werden nicht gezähmt
+Ritüel Hızlandırma	Ritual beschleunigen
+ritüelin bir tur öne geçer	dein Ritual rückt einen Zug vor
+Zihin Korku Dalgası	Welle der Furcht
+seçtiğin dilimdeki şövalyeler bir tur donar	Ritter auf dem gewählten Segment erstarren einen Zug
+Çift Geçit İzi	Falsche Spuren
+iki saatte sahte akıncı görünür, kuleler onlara da ateş eder	an zwei Stunden erscheinen falsche Plünderer, Türme schießen auch auf sie
+Gizli Sur	Verborgene Mauer
+seçtiğin dilime görünmez duvar örer	baut eine unsichtbare Mauer auf dem gewählten Segment
+Halka Çift Dönüş	Doppeldrehung
+bir halkayı iki dilim döndürür	dreht einen Ring um zwei Segmente
+Acil Taş Onarımı	Schnelle Steinreparatur
+bir dilime 40 dayanıklılık verir	gibt einem Segment 40 Haltbarkeit
+Sahte Kule	Falscher Turm
+boş dilime sahte kule koyar, ilk saldırıyı boşa çeker	stellt einen falschen Turm auf ein leeres Segment, der erste Angriff verpufft
+Kule Aşırı Yükleme	Turmüberladung
+bir kule bu tur iki kat vurur	ein Turm trifft in diesem Zug doppelt
+Yüzük Parlaması	Ringblitz
+Yüzük Muhafızı hemen hazırlanır, 15 can kazanır	die Ringwache ist sofort bereit und erhält 15 Leben
+bir dilime bu tur uçan konamaz	auf einem Segment können in diesem Zug keine Flieger landen
+yıkık dilime ilk giren 28 can kaybeder	der Erste in einem zerstörten Segment verliert 28 Leben
+ritüeller ve çağırma bir tur gecikir	Rituale und Beschwörung verzögern sich um einen Zug
+seçtiğin yerdeki bütün düşmanlara 18 vurur	trifft alle Feinde am gewählten Ort mit 18
+Çark Kilidi	Radsperre
+Boz Duman	Grauer Rauch
+fenerler iki tur yanılır, yeni birimlerin bu tur görülmez	Laternen irren zwei Züge lang, deine neuen Einheiten bleiben in diesem Zug ungesehen
+Hızlı Ritüel	Schnelles Ritual
+Çift Yönlü Yanıltma	Zweiseitige Täuschung
+iki saatte sahte akıncı görünür	an zwei Stunden erscheinen falsche Plünderer
+Yedek Gülle Yağmuru	Reservekugeln
+Mana Emme	Manaentzug
+kraldan 2 mana alır	nimmt dem König 2 Mana
+Ejderha Öfkesi	Drachenwut
+uçanların bu tur 14 fazla vurur	deine Flieger treffen in diesem Zug mit 14 mehr
+Köprü Takviyesi	Brückenverstärkung
+yanan köprünü onarır, 2 mana verir	repariert deine verbrannte Brücke, gibt 2 Mana
+Kalkan Delici Ok	Schildbrechender Bolzen
+Gece Sızması	Nächtliches Einsickern
+bir yürüyen birimin yıkık dilimden hemen geçer, kuleler onu bu tur görmez	einer deiner Läufer passiert sofort ein zerstörtes Segment, Türme sehen ihn in diesem Zug nicht
+Büyük Çark Akımı	Große Radströmung
+halka çevirmek bu tur bedava ve iki dilim dönebilir	Ringe drehen ist in diesem Zug kostenlos und geht auch um zwei Segmente
+Boşluk Fırtınası	Leerensturm
+uçanlar 14 can kaybeder	Flieger verlieren 14 Leben
+Mana Kuruması	Manadürre
+herkes bu tur 1 mana az alır	alle bekommen in diesem Zug 1 Mana weniger
+Taş Yağmuru	Steinregen
+dış halkadaki kuleler 15 can kaybeder	Türme auf dem äußeren Ring verlieren 15 Leben
+Kızıl Ay	Roter Mond
+ritüeller ve çağırma bir tur hızlanır	Rituale und Beschwörung werden einen Zug schneller
+Ejderha Göçü	Drachenzug
+her Gök Ağı Kulesi bu tur iki uçan yakalar	jeder Himmelsnetzturm fängt in diesem Zug zwei Flieger
+Altın Çağ Kıvılcımı	Funke des goldenen Zeitalters
+herkes 2 mana fazla alır	alle bekommen 2 Mana mehr
+Çatlayan Zemin	Bröckelnder Boden
+Yere Delik ve Deprem yarı bedelle kullanılır	Erdspalt und Erdbeben kosten die Hälfte
+Nemli Barut Gecesi	Nacht des feuchten Pulvers
+Demir Mancınık bu tur yarı hasar verir	das Eisenkatapult macht in diesem Zug halben Schaden
+Kırağı Gecesi	Frostnacht
+dışarıda bekleyen yürüyenler 10 can kaybeder	draußen wartende Läufer verlieren 10 Leben
+Ters Çekim	Umgekehrte Anziehung
+havaya kaldırılan dilim bir tur daha kalır	ein angehobenes Segment bleibt einen Zug länger oben
+Kule Yankısı	Turmecho
+Şövalye Seferberliği	Aufgebot der Ritter
+Kışla ve Şövalye Burcu hemen birer zırhlı verir	Kaserne und Ritterturm geben sofort je einen Panzerritter
+Boşluk Geçidi	Leerendurchgang
+bir saatte bedava bir Demir Akıncı belirir	an einer Stunde erscheint kostenlos ein Eisenplünderer
+Zihin Sisi	Gedankennebel
+şövalyeler bu tur 5 güç kaybeder, Yüzük Muhafızı etkilenmez	Ritter verlieren in diesem Zug 5 Stärke, die Ringwache nicht
+Ağır Yerçekimi	Schwere Anziehung
+uçanlar bu tur orta halkaya inemez	Flieger können in diesem Zug nicht auf dem mittleren Ring landen
+Kraliyet Hazinesi	Königlicher Schatz
+kral bir kart alır	der König bekommt eine Karte
+Dış Kervan	Karawane von draußen
+kuşatanlar birer kart alır	jeder Belagerer bekommt eine Karte
+Karşı Kesik	Konterhieb
+Ekip	Team
+Patron	Boss
+Baskın başladı	Der Zugriff hat begonnen
+Duvar yıkıldı: {0}	Wand zerstört: {0}
+Kapı kırıldı: {0}	Tür aufgebrochen: {0}
+{0} çöktü	{0} ist eingestürzt
+Ekip ele geçirdi: {0}	Das Team hat eingenommen: {0}
+Mafya geri aldı: {0}	Die Mafia hat zurückerobert: {0}
+Bir operatör düştü	Ein Einsatzkämpfer ist gefallen
+Koruma düştü	Ein Leibwächter ist gefallen
+Patron araçla kaçıyor	Der Boss flieht mit dem Auto
+Akaryakıt istasyonu havaya uçtu	Die Tankstelle ist explodiert
+Predator vurdu	Der Predator hat getroffen
+{0} dakika kaldı	noch {0} Minuten
+Herkes hazır, baskın başlıyor.	Alle sind bereit, der Zugriff beginnt.
+Yıkılan duvar {0}, ele geçirilen bina {1}, düşen operatör {2}.	Zerstörte Wände {0}, eingenommene Gebäude {1}, gefallene Einsatzkämpfer {2}.
+Patron indirildi	Der Boss wurde ausgeschaltet
+Patronu indirdiniz	Ihr habt den Boss ausgeschaltet
+Patron düştü	Der Boss ist gefallen
+Ekibin bütün operatörleri düştü	Alle Einsatzkämpfer des Teams sind gefallen
+Ekibi durdurdunuz	Ihr habt das Team aufgehalten
+Süre doldu, patron ayakta	Die Zeit ist um, der Boss steht noch
+Süre doldu, patron kaçtı	Die Zeit ist um, der Boss ist entkommen
+Patronu indirdin. Baskın {0} sürdü. {1}	Du hast den Boss ausgeschaltet. Der Zugriff dauerte {0}. {1}
+Ekibi durdurdun. Baskın {0} sürdü. {1}	Du hast das Team aufgehalten. Der Zugriff dauerte {0}. {1}
+Vuruldun. Baskın {0} sürdü. {1}	Du wurdest getroffen. Der Zugriff dauerte {0}. {1}
+{0}. Baskın {1} sürdü. {2}	{0}. Der Zugriff dauerte {1}. {2}
+{0}. Ekip kazandı. Baskın {1} sürdü. {2}	{0}. Das Team hat gewonnen. Der Zugriff dauerte {1}. {2}
+{0}. {1} ve mafya kazandı. Baskın {2} sürdü. {3}	{0}. {1} und die Mafia haben gewonnen. Der Zugriff dauerte {2}. {3}
+Gerçek zamanlı kuşatma. Bir taraf on binalı şehirde patronu saklar, öbür taraf duvarları yıkıp onu arar.	Belagerung in Echtzeit. Eine Seite versteckt den Boss in einer Stadt mit zehn Gebäuden, die andere reißt Wände ein, um ihn zu finden.
+Sıra yoktur, iki taraf aynı anda oynar. Ekip patronu indirirse kazanır. Süre dolduğunda patron ayaktaysa ya da bütün operatörler düştüyse mafya kazanır.	Es gibt keine Züge, beide Seiten spielen gleichzeitig. Das Team gewinnt, wenn es den Boss ausschaltet. Die Mafia gewinnt, wenn der Boss am Ende der Zeit noch steht oder alle Einsatzkämpfer gefallen sind.
+İki kişide ekibin üç operatör hakkı vardır. Dört ve altı kişide iki takım olur, her ekip oyuncusunun iki hakkı vardır; mafyanın ilk oyuncusu patron, öbürleri korumadır. Taraflar her yeni oyunda değişir.	Zu zweit hat das Team drei Einsatzkämpfer. Zu viert oder sechst gibt es zwei Teams, jeder Teamspieler hat zwei; der erste Mafiaspieler ist der Boss, die anderen sind Leibwächter. Die Seiten wechseln mit jedem neuen Spiel.
+Başta herkes dört yuva seçer. Ekip iki silah ve iki eşya, mafya iki teknoloji ve iki silah ya da taktik alır.	Zu Beginn wählt jeder vier Plätze. Das Team nimmt zwei Waffen und zwei Gegenstände, die Mafia zwei Technologien und zwei Waffen oder Taktiken.
+Her binanın dört alanı vardır: ön cephe, çatı, iç salon, bodrum. Ön cepheye ve çatıya herkes girer. İç salona kapı, çatı kapağı ya da salon duvarı yıkılınca, bodruma salondan bodrum kapısı kırılınca girilir. Görüş de yıkılan duvarlardan geçer.	Jedes Gebäude hat vier Bereiche: Front, Dach, Halle und Keller. Front und Dach kann jeder betreten. Die Halle öffnet sich, wenn Tür, Dachluke oder Hallenwand zerstört ist, der Keller von der Halle aus, wenn seine Tür zerstört ist. Auch der Blick geht durch zerstörte Wände.
+Bir alana dokununca oraya yürürsün. Bina içi 2,5 saniye, komşu bina 5, orta uzaklık 7,5, uzak bina 10 saniye sürer. Yolda ateş edilmez; siper almak yürüyüşü durdurur.	Tippe einen Bereich an und du gehst dorthin. Im Gebäude dauert es 2,5 Sekunden, zum Nachbarn 5, mittlere Strecke 7,5, weit entfernt 10. Unterwegs kannst du nicht schießen; Deckung hält dich an.
+Hedef kendiliğinden seçilir, istersen değiştirirsin. Ateş düğmesi ateşi başlatır, hedef düşene ya da yeniden basana dek sürer. Şarjör kendiliğinden değişir. Mermi biterse zayıf yedek tabanca kalır.	Das Ziel wird für dich gewählt, du kannst es ändern. Die Feuertaste beginnt zu schießen, bis das Ziel fällt oder du erneut drückst. Magazine wechseln von selbst. Ist die Munition leer, bleibt eine schwache Ersatzpistole.
+Siper mermi hasarını yüzde 65 keser. Ateş ve patlama siperdekini açığa çıkarır. Ekibin kalkanı {0} saniyede {1} hasar tutar, {2} saniyede bir açılır, operatör başına {3} haktır; kalkan açıkken ateş edilmez.	Deckung senkt Kugelschaden um 65 Prozent. Feuer und Explosionen treiben aus der Deckung. Der Schild des Teams fängt in {0} Sekunden {1} Schaden ab, öffnet sich alle {2} Sekunden und {3} Mal pro Einsatzkämpfer; mit offenem Schild kannst du nicht schießen.
+Mermi duvara dörtte bir, ağır makineli ve zırh delici yarım, C4 ve roket tam hasar verir. Dört duvarı da yıkılan bina harabe olur, işlevi biter.	Kugeln machen an Wänden ein Viertel Schaden, Maschinengewehr und Panzerbrecher die Hälfte, C4 und Raketen vollen. Ein Gebäude ohne seine vier Wände wird zur Ruine und verliert seine Funktion.
+İç salonda düşmansız 5 saniye duran ekip binayı ele geçirir: mafyanın o binadan aldığı destek kesilir, ekip bir kerelik ödül alır. Mafya da aynı yolla geri alır.	Wer vom Team 5 Sekunden ohne Feinde in der Halle steht, nimmt das Gebäude ein: Die Mafia verliert dessen Vorteil und das Team bekommt eine einmalige Belohnung. Die Mafia erobert es genauso zurück.
+Mafya teknolojisini uzaktan kullanır: önce bina ve alan seçer, sonra teknolojiye basar. Dron ve Predator Drone Hangarı ister. Düşen koruma teknolojisini kullanmayı sürdürür.	Die Mafia nutzt ihre Technologie aus der Ferne: erst Gebäude und Bereich wählen, dann die Technologie drücken. Drohne und Predator brauchen den Drohnenhangar. Ein gefallener Leibwächter nutzt seine Technologie weiter.
+Patron başka binaya geçerken önce tüneli, yoksa zırhlı aracı kullanır: 5,5 saniye, 18 saniyede bir. Tünel görünmez, araç görünür. İkisi de yoksa sokaktan yürür.	Wechselt der Boss das Gebäude, nimmt er zuerst den Tunnel, sonst den Panzerwagen: 5,5 Sekunden, alle 18 Sekunden einmal. Der Tunnel bleibt ungesehen, der Wagen nicht. Ohne beides geht er über die Straße.
+Patronun yeri gizlidir. Görülünce ya da 20 saniyede bir gelen telsiz iziyle bulunduğu bina söylenir. Sahte telsiz bu izi yanıltır.	Der Ort des Bosses ist geheim. Wird er gesehen oder alle 20 Sekunden durch eine Funkspur, wird sein Gebäude genannt. Ein falsches Funkgerät täuscht diese Spur.
+Düşen her operatör mafyaya yarar: teknoloji 6 saniye erken hazırlanır, patron 40 can toplar, hasarlı bir bina 60 onarılır.	Jeder gefallene Einsatzkämpfer hilft der Mafia: Technologie ist 6 Sekunden früher bereit, der Boss erhält 40 Leben und ein beschädigtes Gebäude wird um 60 repariert.
+Ekran okuyucuyla ortadaki alanda tek parmak yeter: dokunmak ateş, sola ve sağa çekmek hedef değiştirme, aşağı çekmek siper, yukarı çekmek ekipte kalkan, mafyada silah değiştirmedir. Aynı işler alttaki düğmelerde de vardır.	Mit Bildschirmleser genügt im mittleren Bereich ein Finger: tippen feuert, nach links oder rechts wischen wechselt das Ziel, nach unten Deckung, nach oben Schild beim Team oder Waffenwechsel bei der Mafia. Die Tasten darunter tun dasselbe.
+Bağlantısı kopan ya da uygulamadan çıkan oyuncunun yerine dönene kadar bot oynar.	Für alle, die die Verbindung verlieren oder die App verlassen, spielt bis zur Rückkehr ein Bot.
+{0}. Mafyadayken: {1}. Ekip ele geçirince: {2}.	{0}. Solange die Mafia es hält: {1}. Wenn das Team es einnimmt: {2}.
+Ekip silahı: {0}	Waffe des Teams: {0}
+Ekip eşyası: {0}	Gegenstand des Teams: {0}
+Teknoloji: {0}	Technologie: {0}
+Mafya: {0}	Mafia: {0}
+Kim mafya	Wer die Mafia ist
+Öbür taraf	Die andere Seite
+{0} patron.	{0} ist der Boss.
+Sen ekiptesin.	Du bist im Team.
+Sen patronsun.	Du bist der Boss.
+Sen patronun korumasısın.	Du bist Leibwächter des Bosses.
+{0}, hazır	{0}, bereit
+Baskın sürüyor	Der Zugriff läuft
+Baskın	Zugriff
+Patronun canı	Leben des Bosses
+Kalan operatör	Verbleibende Einsatzkämpfer
+İlk silahını seç	Wähle deine erste Waffe
+İkinci silahını seç	Wähle deine zweite Waffe
+İlk teknolojini seç	Wähle deine erste Technologie
+İkinci teknolojini seç	Wähle deine zweite Technologie
+Silahını ya da taktiğini seç	Wähle deine Waffe oder Taktik
+İkinci silahını ya da taktiğini seç	Wähle deine zweite Waffe oder Taktik
+Ön cephe	Front
+Çatı	Dach
+İç salon	Halle
+ön cephe	Front
+çatı	Dach
+iç salon	Halle
+Zırhlı kapı	Panzertür
+Çatı kapağı	Dachluke
+Salon duvarı	Hallenwand
+Bodrum kapısı	Kellertür
+Patron Malikanesi	Villa des Bosses
+Ön Bahçe Duvarı	Vorgartenmauer
+Teras Çatı	Terrassendach
+Ana Salon	Großer Saal
+Zırhlı Kasa Bodrumu	Gepanzerter Tresorkeller
+Patron burada başlar, iki taret hazırdır	der Boss beginnt hier, zwei Geschütze stehen bereit
+patronun yeri bir kez görünür	der Ort des Bosses wird einmal gezeigt
+Drone Hangarı	Drohnenhangar
+Hangar Kapısı	Hangartor
+Pist Çatısı	Startbahndach
+Kontrol Odası	Kontrollraum
+Batarya Deposu	Batterielager
+dron ve Predator buradan kalkar	Drohne und Predator starten von hier
+kalkan hakkı bir artar, patronun yeri bir kez görünür	ein Schild mehr, der Ort des Bosses wird einmal gezeigt
+Cephanelik Deposu	Waffenlager
+Demir Kepenk	Eisenrollladen
+Çatı Havalandırma	Dachlüftung
+Raf Koridoru	Regalgang
+Mühimmat Mahzeni	Munitionskeller
+mafyanın mermisi tazelenir, taret çabuk gelir	die Munition der Mafia wird aufgefüllt, Geschütze kommen schnell
+her silaha üç şarjör, her eşyadan bir tane. Yıkılırsa yalnız bir şarjör	drei Magazine für jede Waffe, von jedem Gegenstand einer mehr. Zerstört nur ein Magazin
+Kamera ve Radar Merkezi	Kamera- und Radarzentrale
+Güvenlik Girişi	Sicherheitseingang
+Anten Çatısı	Antennendach
+Monitör Salonu	Monitorraum
+Sunucu Bodrumu	Serverkeller
+susturucusuz ateş eden operatörün yeri görünür, Predator daha çabuk iner	wer ohne Schalldämpfer schießt, wird entdeckt, der Predator kommt schneller
+patronun yeri 6 saniye görünür	der Ort des Bosses ist 6 Sekunden sichtbar
+Kumarhane	Kasino
+Lobi Kapısı	Lobbytür
+Cam Çatı	Glasdach
+Oyun Salonu	Spielsaal
+Para Mahzeni	Geldtresor
+teknoloji çabuk hazırlanır	Technologie ist schneller bereit
+Akaryakıt İstasyonu	Tankstelle
+Pompa Alanı	Zapfsäulen
+Üst Sundurma	Oberes Vordach
+Market İçi	Ladeninneres
+Yakıt Tankı	Kraftstofftank
+molotof ya da roketle bir kez havaya uçar, içindeki herkes 90 hasar alır	ein Molotow oder eine Rakete sprengt sie einmal, alle darin nehmen 90 Schaden
+kalkan hakkı bir artar	ein Schild mehr
+Zırhlı Garaj	Gepanzerte Garage
+Garaj Kapısı	Garagentor
+Üst Asma Kat	Obere Zwischenetage
+Tamir Salonu	Werkstatt
+Alt Kanal	Unterer Kanal
+patron zırhlı araçla kaçabilir	der Boss kann mit dem Panzerwagen fliehen
+40 can, araç kaçışı biter	40 Leben, keine Flucht mit dem Auto mehr
+Otel	Hotel
+Resepsiyon	Rezeption
+Yüksek Çatı	Hohes Dach
+Kral Katı	Königsetage
+Çamaşırhane	Wäscherei
+çatısından komşu binaların önü ve çatısı vurulur	vom Dach aus triffst du Front und Dach der Nachbargebäude
+Liman Antreposu	Hafenlager
+Konteyner Önü	Containerfront
+Sac Çatı	Blechdach
+Vinç Salonu	Kranhalle
+Kaçakçı Bodrumu	Schmugglerkeller
+içinde EMP ve roket kasası durur	darin steht eine Kiste mit EMP und Rakete
+bir roket ve bir EMP	eine Rakete und ein EMP
+Yeraltı Tüneli	Unterirdischer Tunnel
+Giriş Kapağı	Einstiegsluke
+Havalandırma Bacası	Luftschacht
+Ana Tünel	Haupttunnel
+Patron Çıkışı	Ausgang des Bosses
+patron görünmeden kaçabilir	der Boss kann ungesehen fliehen
+tünel kaçışı biter	keine Flucht durch den Tunnel mehr
+Hafif Taramalı	Leichte Maschinenpistole
+Dronları ve açıktaki hedefi çabuk eritir	Erledigt Drohnen und ungedeckte Ziele schnell
+Ağır Pompalı	Schwere Schrotflinte
+Aynı alanda çok güçlü, kapıları iyi kırar	Sehr stark im selben Bereich, bricht Türen gut auf
+Susturuculu Tabanca	Schallgedämpfte Pistole
+Ateş edince radar yerini göstermez	Das Radar zeigt dich beim Schießen nicht
+Uzun Namlulu Tüfek	Langlaufgewehr
+Komşu binaların önünü ve çatısını da vurur	Trifft auch Front und Dach der Nachbargebäude
+Çift Namlu Kısa Tüfek	Abgesägte Doppelflinte
+Aynı alanda en ağır vuruş, yalnız iki fişek	Der härteste Treffer im selben Bereich, nur zwei Patronen
+Ağır Makineli	Schweres Maschinengewehr
+Duvarı eritir, taşıyan yavaş yürür	Reißt Wände ein, wer es trägt, geht langsam
+Termal Yarı Otomatik	Thermisches Halbautomatikgewehr
+Parazitte ve gözü kamaşmışken de vurur	Trifft auch bei Störsignalen und geblendet
+Zırh Delici Tabanca	Panzerbrechende Pistole
+Kapıya, tarete ve patronun zırhına etkili	Wirkt gut gegen Türen, Geschütze und die Panzerung des Bosses
+Altın İşlemeli Tabanca	Vergoldete Pistole
+Keskin tekli atış	Scharfe Einzelschüsse
+Mafya Taramalısı	Mafia-Maschinenpistole
+Açık çatışmada hızlı baskı	Schneller Druck im offenen Kampf
+Çift Namlu Patron Tüfeği	Doppelflinte des Bosses
+Aynı alandakini iki atışta devirir	Streckt jeden im selben Bereich mit zwei Schüssen nieder
+Yedek Tabanca	Ersatzpistole
+Mermisi bitmez, çok zayıftır	Geht nie leer, sehr schwach
+Molotof	Molotow
+Alanı 6 saniye yakar, siperdekini açığa çıkarır	Setzt den Bereich 6 Sekunden in Brand, treibt alle aus der Deckung
+İki buçuk saniye sonra patlar, duvara 140 vurur	Explodiert nach zweieinhalb Sekunden, trifft Wände mit 140
+Flaş Bombası	Blendgranate
+Tareti ve dronu 4 saniye, insanı 3 saniye kör eder	Blendet Geschütze und Drohnen 4 Sekunden, Menschen 3
+Omuz Roketi	Schulterrakete
+Duvara, tarete ve drona 130, insana 95 vurur	130 gegen Wände, Geschütze und Drohnen, 95 gegen Menschen
+EMP Fişeği	EMP-Geschoss
+Dronları ve havadaki Predatoru düşürür, mayınları temizler	Holt Drohnen und den Predator aus der Luft, räumt Minen
+Çatı Kancası	Dachhaken
+Yürüdüğün ya da bulunduğun binanın çatısına 1,5 saniyede sessizce çıkarır	Bringt dich in 1,5 Sekunden lautlos aufs Dach des Gebäudes, zu dem du gehst oder an dem du stehst
+Sağlık Kiti	Sanitätspaket
+Bulunduğun alanı 5 saniye zehirler	Vergiftet deinen Bereich 5 Sekunden lang
+Sahte Telsiz	Falsches Funkgerät
+Seçtiğin binada 40 saniye sahte patron izi çıkarır	Hinterlässt 40 Sekunden lang eine falsche Spur des Bosses im gewählten Gebäude
+Zırhlı Yelek	Panzerweste
+Canın 80 artar	80 Leben mehr
+Dron	Drohne
+Seçtiğin binayı tarar, bulduğuna ateş eder. 65 can. Hangar ister	Durchsucht das gewählte Gebäude und schießt auf alle, die sie findet. 65 Leben. Braucht den Hangar
+Predator	Predator
+Ön cepheye ya da çatıya füze, 3,5 saniye uyarı, 130 hasar. Hangar ister	Rakete auf Front oder Dach, 3,5 Sekunden Vorwarnung, 130 Schaden. Braucht den Hangar
+Taret	Geschütz
+Seçtiğin alana kurulur, 90 can. En çok 4 tane	Wird im gewählten Bereich aufgestellt, 90 Leben. Höchstens 4
+Termal Tarama	Wärmescan
+Seçtiğin binadaki herkesi gösterir, ekibin nişanını 4 saniye bozar	Zeigt alle im gewählten Gebäude und stört das Zielen des Teams 4 Sekunden
+Çelik Kepenk	Stahlrollladen
+Seçtiğin alanın duvarına 80 ekler, yıkıksa kapatır	Gibt der Wand des gewählten Bereichs 80 mehr, schließt sie, wenn sie zerstört ist
+Mayın	Mine
+Seçtiğin alana gizlice kurulur, 75 hasar	Versteckt im gewählten Bereich, 75 Schaden
+{0} hasar, {1} mermi, {2} şarjör, {3} saniyede bir. {4}	{0} Schaden, {1} Schuss, {2} Magazine, alle {3} Sekunden. {4}
+{0} tane. {1}	Du hast {0}. {1}
+{0} saniyede bir. {1}	alle {0} Sekunden. {1}
+Şehir girişi	Stadteingang
+yanında	neben dir
+Operatör	Einsatzkämpfer
+{0}. operatör	Einsatzkämpfer {0}
+Baskın başladı. Patron malikanede	Der Zugriff hat begonnen. Der Boss ist in der Villa
+Baskın başladı. Ekip şehre giriyor	Der Zugriff hat begonnen. Das Team kommt in die Stadt
+{0}, {1} saniye	{0}, {1} Sekunden
+Kanca atıldı. {0}	Haken geworfen. {0}
+Önce bodrum kapısını kır	Brich zuerst die Kellertür auf
+Önce kapıyı, çatı kapağını ya da salon duvarını kır	Brich zuerst Tür, Dachluke oder Hallenwand auf
+Zaten oradasın	Du bist schon dort
+Siperdesin	Du bist in Deckung
+Siperden çıktın	Du hast die Deckung verlassen
+Siperin yandı, açıktasın	Deine Deckung brennt, du bist ungedeckt
+Sokak siperi, yürüyüş durdu	Deckung auf der Straße, du bleibst stehen
+Yürüyorsun	Du gehst weiter
+Kalkan açık	Schild offen
+Kalkan kırıldı	Der Schild ist zerbrochen
+Kalkan indi	Schild unten
+{0} saniye sonra	In {0} Sekunden
+Kalkan hakkın bitti	Kein Schild mehr übrig
+Kalkan açıkken olmaz	Nicht mit offenem Schild
+Mermin bitti, yedek tabancaya geçtin	Munition leer, du nimmst die Ersatzpistole
+Şarjör değişiyor, {0} kaldı	Magazinwechsel, noch {0}
+Dolu, {0} mermi	Geladen, {0} Schuss
+{0}, mermisi bitmez	{0}, geht nie leer
+{0}, {1} mermi, {2} şarjör	{0}, {1} Schuss, {2} Magazine
+Eşyan kalmadı	Du hast keine Gegenstände mehr
+Ateş kesildi	Feuer eingestellt
+Hedef yok	Kein Ziel
+Yeni hedef: {0}	Neues Ziel: {0}
+{0} hasar, canın {1}	{0} Schaden, dein Leben {1}
+Canın azaldı, {0}	Dein Leben ist niedrig, {0}
+{0} yıkıldı: {1}	{0} zerstört: {1}
+{0}: {1} yıkıldı	{0}: {1} zerstört
+{0}: kapı kırıldı	{0}: Tür aufgebrochen
+{0} tamamen çöktü	{0} ist völlig eingestürzt
+C4 kuruldu	C4 angebracht
+Molotof attın	Du hast einen Molotow geworfen
+Molotof: {0}	Molotow: {0}
+Yanıyorsun, canın {0}	Du brennst, dein Leben {0}
+Flaş patladı	Die Blendgranate ging los
+Gözün kamaştı	Du bist geblendet
+Roket attın	Du hast eine Rakete abgefeuert
+EMP {0} aygıtı düşürdü	EMP, ausgeschaltete Geräte: {0}
+EMP patladı	Der EMP ging los
+Predator geliyor: {0}	Predator im Anflug: {0}
+Predator üstünde, {0} saniye	Predator über dir, {0} Sekunden
+Predator yolda: {0}	Predator unterwegs: {0}
+Predator isabet etti, {0} hasar	Der Predator hat getroffen, {0} Schaden
+Predator boşa vurdu	Der Predator traf niemanden
+Predator düşürüldü	Der Predator wurde abgeschossen
+Dron yolda: {0}	Drohne unterwegs: {0}
+Dron sesi: {0}	Drohnengeräusch: {0}
+Dron buldu: {0}	Die Drohne fand: {0}
+Dron seni buldu	Die Drohne hat dich gefunden
+Dron düştü	Die Drohne ist abgestürzt
+Dronun düştü	Deine Drohne ist abgestürzt
+Dron üsse döndü	Die Drohne kehrte zurück
+Taret kuruldu: {0}	Geschütz aufgestellt: {0}
+Taret seni gördü	Das Geschütz hat dich entdeckt
+Taret yok edildi	Das Geschütz wurde zerstört
+Taretin düştü: {0}	Dein Geschütz fiel: {0}
+En çok dört taret kurulur	Höchstens vier Geschütze sind möglich
+{0}: {1} kişi, {2}	{0}, Personen: {1}, {2}
+Parazit, nişanın bozuldu	Störsignal, dein Zielen ist gestört
+Kepenk indi: {0}	Rollladen unten: {0}
+Mayın kuruldu: {0}	Mine gelegt: {0}
+Mayın patladı	Eine Mine ging hoch
+Mayına bastın, canın {0}	Du bist auf eine Mine getreten, dein Leben {0}
+Mayın patladı: {0}	Eine Mine ging hoch: {0}
+Sis bombası attın	Du hast eine Gasgranate geworfen
+Zehirli sis	Giftgas
+Zehirleniyorsun, canın {0}	Du bist vergiftet, dein Leben {0}
+Sahte telsiz: {0}	Falsches Funkgerät: {0}
+Merkez tutuluyor, 5 saniye	Zentrum wird gehalten, 5 Sekunden
+Merkez bırakıldı	Das Zentrum wurde aufgegeben
+{0} ele geçti: {1}	{0} eingenommen: {1}
+{0} elinden çıktı	{0} ist verloren
+{0} geri alındı	{0} wurde zurückerobert
+Cephane ikmali geldi	Munition ist eingetroffen
+Mermin tazelendi	Deine Munition wurde aufgefüllt
+Patron burada: {0}	Der Boss ist hier: {0}
+Ekip patronu gördü	Das Team hat den Boss gesehen
+{0} görüldü: {1}	{0} gesehen: {1}
+Telsiz izi: {0}	Funkspur: {0}
+Patron tünelden kaçtı	Der Boss floh durch den Tunnel
+Patron tünelden kaçıyor: {0}	Der Boss flieht durch den Tunnel: {0}
+Patron zırhlı araçla kaçtı	Der Boss floh im Panzerwagen
+Patron araçla kaçıyor: {0}	Der Boss flieht mit dem Auto: {0}
+Patron binadan çıktı	Der Boss hat das Gebäude verlassen
+{0} düştü, {1} hak kaldı	{0} gefallen, noch Leben: {1}
+Düştün, {0} hakkın kaldı	Du bist gefallen, noch Leben: {0}
+Düştün, hakkın bitti	Du bist gefallen, kein Leben übrig
+{0} düştü. Patrona 40 can, bekleme 6 saniye kısaldı	{0} gefallen. Der Boss erhält 40 Leben, Wartezeiten sinken um 6 Sekunden
+Düştün	Du bist gefallen
+Yeni operatör şehir girişinde	Ein neuer Einsatzkämpfer steht am Stadteingang
+Yeni operatör geldi	Ein neuer Einsatzkämpfer ist da
+{0} hazır	{0} ist bereit
+Kaçış hazır	Die Flucht ist bereit
+{0}. operatör: {1}, canı {2}	Einsatzkämpfer {0}: {1}, Leben {2}
+{0}: {1}, canı {2}	{0}: {1}, Leben {2}
+10 saniye kaldı	noch 10 Sekunden
+Hangar elinde değil	Der Hangar gehört dir nicht
+Predator ön cepheye ya da çatıya iner	Der Predator trifft nur Front oder Dach
+Bu bina yıkıldı	Dieses Gebäude ist zerstört
+Bu yuvan boş	Dieser Platz ist leer
+Burada zaten var	Hier steht schon einer
+Orada düşman var	Dort ist ein Feind
+Bu bina ekipte	Das Team hält dieses Gebäude
+Yoldayken olmaz	Nicht unterwegs
+Önce bir binaya git	Geh zuerst zu einem Gebäude
+sağlam	intakt
+komşu	nebenan
+orta uzaklıkta	in mittlerer Entfernung
+Harabe, her yanı açık	Ruine, nach allen Seiten offen
+ekibin elinde	vom Team gehalten
+yıkık: {0}	zerstört: {0}
+duvarları sağlam	Wände intakt
+duvarları hasarlı	Wände beschädigt
+içinde yangın var	Feuer darin
+{0} yolunda, {1} saniye	auf dem Weg: {0}, {1} Sekunden
+{0}, şarjör değişiyor	{0}, Magazinwechsel
+Çevrende hedef yok	Kein Ziel in der Nähe
+{0} dakika {1} saniye kaldı	noch {0} Minuten {1} Sekunden
+Patron {0} saniye önce: {1}	Boss vor {0} Sekunden: {1}
+Patronun izi yok	Keine Spur vom Boss
+{0}. operatör: {1}, {2} can	Einsatzkämpfer {0}: {1}, {2} Leben
+Operatör: {0}, {1} can	Einsatzkämpfer: {0}, {1} Leben
+Görünen operatör yok	Kein Einsatzkämpfer zu sehen
+Yeni operatör {0} saniye sonra	Neuer Einsatzkämpfer in {0} Sekunden
+Operatörlerin bitti	Du hast keine Einsatzkämpfer mehr
+Düştün, teknolojin açık	Du bist gefallen, deine Technologie läuft weiter
+Canın {0}, {1}, siperde, kalkan açık	Leben {0}, {1}, in Deckung, Schild offen
+Canın {0}, {1}, siperde	Leben {0}, {1}, in Deckung
+Canın {0}, {1}, kalkan açık	Leben {0}, {1}, Schild offen
+Canın {0}, {1}	Leben {0}, {1}
+{0}. Patronun canı {1}	{0}. Leben des Bosses {1}
+{0}. Ekipte {1} hak var	{0}. Leben des Teams: {1}
+Şehir girişindesin	Du bist am Stadteingang
+Patron: {0}, {1} can	Boss: {0}, {1} Leben
+Koruma: {0}, {1} can	Leibwächter: {0}, {1} Leben
+Henüz tur çözülmedi	Noch kein Zug aufgelöst
+dış {0}	außen {0}
+orta {0}	mitte {0}
+iç {0}	innen {0}
+Bir halkayı bir dilim döndürür	Dreht einen Ring um ein Segment
+Halka çevir	Ring drehen
+toplar bu tur sura {0} fazla vurur	Geschütze treffen Mauern in diesem Zug mit {0} mehr
+kuleler bu tur {0} fazla vurur	Türme treffen in diesem Zug mit {0} mehr
+Ölürsen kuşatman biter	Stirbst du, ist deine Belagerung vorbei
+mafyada	in der Hand der Mafia
+ekipte	vom Team gehalten
+burada	hier
+uzakta	weit weg
+sokakta	auf der Straße
+Canın {0}, siperde, kalkan açık. Yolda: {1}, {2} saniye	Leben {0}, in Deckung, Schild offen. Unterwegs: {1}, {2} Sekunden
+Canın {0}, siperde, kalkan açık	Leben {0}, in Deckung, Schild offen
+Canın {0}, siperde. Yolda: {1}, {2} saniye	Leben {0}, in Deckung. Unterwegs: {1}, {2} Sekunden
+Canın {0}, siperde	Leben {0}, in Deckung
+Canın {0}, kalkan açık. Yolda: {1}, {2} saniye	Leben {0}, Schild offen. Unterwegs: {1}, {2} Sekunden
+Canın {0}, kalkan açık	Leben {0}, Schild offen
+Canın {0}. Yolda: {1}, {2} saniye	Leben {0}. Unterwegs: {1}, {2} Sekunden
+kuleli	mit Turm
+sahte	unecht
+Bütün şövalyeler bu tur 8 güçlenir ya da kilitli halkayı açar	Alle Ritter erhalten in diesem Zug 8 Stärke, oder ein verriegelter Ring wird frei
+yolda: {0}, {1} saniye	unterwegs: {0}, {1} Sekunden
+Sen: {0} {1} can kaybetti, {2} kaldı: {3}, {4}	Deins: {0}, {1} Leben verloren, noch {2}: {3}, {4}
+Yüzük Muhafızının dilimi zehirden, taşlaşmadan ve korkudan korunur	Das Segment der Ringwache ist vor Gift, Versteinerung und Furcht sicher
+Muhafız görünmeden sızar: ritüele 28 vurup geciktirir ya da köprüyü yakar	Die Wache schleicht ungesehen hinaus: trifft ein Ritual mit 28 und verzögert es oder verbrennt die Brücke
+Binek ehlileşmez, güçlenir, hedefini sen seçersin	Es kann nicht gezähmt werden, wird stärker und du wählst sein Ziel
+Üç tur kalır	Bleibt drei Züge
+sura {0} fazla vurur	trifft Mauern mit {0} mehr
+surlara {0} fazla vurur	trifft jede Mauer mit {0} mehr
+her dilime {0} fazla vurur	trifft jedes Segment mit {0} mehr
+turda {0} can yeniler	heilt {0} pro Zug
+kuzey	Norden
+{0} dış {1}	{0} bei außen {1}
+{0} orta {1}	{0} bei mitte {1}
+{0} iç {1}	{0} bei innen {1}

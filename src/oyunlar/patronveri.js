@@ -1,5 +1,5 @@
 // Patron Avı'nın verileri: binalar, silahlar, eşyalar, mafya teknolojisi ve olay sözleri. Şartname belgeler/PATRON-AVI*.md
-export const ALAN = ['Ön cephe', 'Çatı', 'İç salon', 'Bodrum'], ALANK = ['ön cephe', 'çatı', 'iç salon', 'bodrum'], DUVAR = ['Zırhlı kapı', 'Çatı kapağı', 'Salon duvarı', 'Bodrum kapısı'], HAT = ['Ön Sokak', 'Orta Meydan', 'Arka Hat'];
+export const ALAN = ['Ön cephe', 'Çatı', 'İç salon', 'Bodrum'], ALANK = ['ön cephe', 'çatı', 'iç salon', 'bodrum'], DUVAR = ['Zırhlı kapı', 'Çatı kapağı', 'Salon duvarı', 'Bodrum kapısı'];
 // ad, alan adları, dayanıklılık, mafyadayken, ekip ele geçirince
 export const BINA = [
   ['Patron Malikanesi', ['Ön Bahçe Duvarı', 'Teras Çatı', 'Ana Salon', 'Zırhlı Kasa Bodrumu'], [140, 110, 160, 200], 'Patron burada başlar, iki taret hazırdır', 'patronun yeri bir kez görünür'],
@@ -30,7 +30,7 @@ export const SILAH = {
   yedek: { ad: 'Yedek Tabanca', mer: 999, sar: 0, h: 12, hiz: 0.6, dol: 1, yedek: 1, soz: 'Mermisi bitmez, çok zayıftır' },
 };
 export const ESYA = {
-  molotof: ['Molotof', 3, 'Alanı 6 saniye yakar, siperdekini açığa çıkarır'], c4: ['C4', 3, 'İki buçuk saniye sonra patlar, duvara 140 vurur'], flas: ['Flaş Bombası', 3, 'Tareti ve dronu 4 saniye, insanı 3 saniye kör eder'], roket: ['Omuz Roketi', 2, 'Hedefe ve çevresine 130 vurur'],
+  molotof: ['Molotof', 3, 'Alanı 6 saniye yakar, siperdekini açığa çıkarır'], c4: ['C4', 3, 'İki buçuk saniye sonra patlar, duvara 140 vurur'], flas: ['Flaş Bombası', 3, 'Tareti ve dronu 4 saniye, insanı 3 saniye kör eder'], roket: ['Omuz Roketi', 2, 'Duvara, tarete ve drona 130, insana 95 vurur'],
   emp: ['EMP Fişeği', 2, 'Dronları ve havadaki Predatoru düşürür, mayınları temizler'], kanca: ['Çatı Kancası', 3, 'Yürüdüğün ya da bulunduğun binanın çatısına 1,5 saniyede sessizce çıkarır'], kit: ['Sağlık Kiti', 2, '60 can verir'],
   gaz: ['Zehirli Sis', 3, 'Bulunduğun alanı 5 saniye zehirler', 1], sahte: ['Sahte Telsiz', 3, 'Seçtiğin binada 40 saniye sahte patron izi çıkarır', 1], yelek: ['Zırhlı Yelek', 0, 'Canın 80 artar', 1],
 };

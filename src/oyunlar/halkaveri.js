@@ -9,8 +9,8 @@ export const DILIM = {
 export const DAGIT = [['kopru', 'kopru', 'kristal', 'kristal', 'sarp', 'sarp', 'catlak', 'catlak', 'ruzgar', 'ruzgar', 'acik', 'acik'], ['kisla', 'atolye', 'damar', 'damar', 'demir', 'demir', 'avlu', 'avlu'], ['kursu', 'garnizon', 'oda', 'gecit']];
 // ad, can, hasar, mana, söz
 export const KULE = [
-  ['Gök Ağı Kulesi', 70, 0, 3, 'yakındaki bir uçanı ağa düşürür, o tur bir şey yapamaz'], ['Yıldırım Zıpkın Kulesi', 70, 18, 3, 'uçana 35, yürüyene 18 vurur'], ['Büyü Paratoneri', 75, 0, 3, 'yakınına gelen büyülü topu yutar, ritüeli bir tur geciktirir'], ['Ateş ve Lav Burcu', 75, 18, 3, 'yakınındaki iki yürüyene 18 vurur'],
-  ['Ayna Kalkan Kulesi', 70, 0, 4, 'gelen topu geri yansıtır, üç turda bir'], ['Buz Kristal Kulesi', 70, 12, 2, 'bir düşmana 12 vurur, iki turda bir dondurur'], ['Şövalye Burcu', 90, 0, 4, 'üç turda bir Kraliyet Zırhlısı çıkarır'], ['Gözcü Feneri', 65, 0, 2, 'rakibin manasını, elini ve en çok hangi yöne yüklendiğini söyler'],
+  ['Gök Ağı Kulesi', 70, 0, 3, 'yakındaki bir uçanı ağa düşürür, o tur bir şey yapamaz'], ['Yıldırım Zıpkın Kulesi', 70, 15, 3, 'uçana 28, yürüyene 15 vurur'], ['Büyü Paratoneri', 75, 0, 3, 'yakınına gelen büyülü topu yutar, ritüeli bir tur geciktirir'], ['Ateş ve Lav Burcu', 75, 15, 3, 'yakınındaki iki yürüyene 15 vurur'],
+  ['Ayna Kalkan Kulesi', 70, 0, 4, 'gelen topu geri yansıtır, üç turda bir'], ['Buz Kristal Kulesi', 70, 10, 2, 'bir düşmana 10 vurur, iki turda bir dondurur'], ['Şövalye Burcu', 90, 0, 4, 'üç turda bir Kraliyet Zırhlısı çıkarır'], ['Gözcü Feneri', 65, 0, 2, 'rakibin manasını, elini ve en çok hangi yöne yüklendiğini söyler'],
 ];
 // ad, can, güç, mana, söz
 export const SOVALYE = [['Kraliyet Zırhlısı', 50, 18, 2, 'gediği tutar'], ['Kargıcı Süvari', 38, 15, 2, 'bir hamlede iki dilim gider'], ['Kraliyet Muhafızı', 65, 22, 3, 'yalnız iç halkada durur, bir vuruşta devrilmez'], ['Yüzük Muhafızı', 90, 28, 0, 'korkudan, zehirden ve ilk vuruşta devrilmekten korunur']];

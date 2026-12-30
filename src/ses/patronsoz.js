@@ -12,11 +12,11 @@ const UZ = ['burada', 'komşu', 'orta uzaklıkta', 'uzakta'], GIR = [5, 7.5, 10]
 export const uzakSoz = (s, i) => { const b = s.ben.yol ? s.ben.yol[0] : s.ben.b; return b < 0 ? `${v(GIR[s.yer[i][0]])} saniye` : UZ[uzaklik(s, b, i)]; };
 export const binaSoz = (s, i) => { const [d, el, har, ates] = s.B[i], e = s.w === 'e'; if (har) return 'Harabe, her yanı açık'; const yik = d.map((x, a) => (x ? null : ALANK[a])).filter(Boolean); return [el ? (e ? 'ekipte' : 'ekibin elinde') : 'mafyada', yik.length ? `yıkık: ${yik.join(', ')}` : d.every((x) => x === 100) ? 'duvarları sağlam' : 'duvarları hasarlı', ates.some(Boolean) && 'içinde yangın var'].filter(Boolean).join(', '); };
 export function okunus(s) {
-  const b = s.ben, e = s.w === 'e', B = b.b, yer = b.yol ? `${yerSoz(b.yol[0], b.yol[1])} yolunda, ${Math.ceil(b.yol[2])} saniye` : yerSoz(B, B < 0 ? undefined : b.a), S = SILAH[b.sil];
+  const b = s.ben, e = s.w === 'e', B = b.b, yer = b.yol ? '' : yerSoz(B, B < 0 ? undefined : b.a), S = SILAH[b.sil];
   const silah = b.dol ? `${S.ad}, şarjör değişiyor` : S.yedek ? S.ad : `${S.ad}, ${b.mer} mermi, ${b.sar} şarjör`, esya = b.es ? `${ESYA[b.es[0]][0]}, ${b.es[1]} tane` : '';
   const cevre = s.hl.length ? s.hl.map((h) => `${hedefSoz(h.slice(1), B)}`).join('. ') : 'Çevrende hedef yok', dk = `${Math.floor(s.kalan / 60)} dakika ${s.kalan % 60} saniye kaldı`;
   const iz = e ? (s.pt ? `Patron ${s.pt[2]} saniye önce: ${yerSoz(s.pt[0], s.pt[1] < 0 ? undefined : s.pt[1])}` : 'Patronun izi yok') : s.ds.length ? s.ds.map((x) => `${x[5] ? `${x[5]}. operatör` : 'Operatör'}: ${yerSoz(x[3], x[4] < 0 ? undefined : x[4])}, ${x[2]} can`).join('. ') : 'Görünen operatör yok';
-  const kendi = b.can <= 0 ? (e ? (b.hak ? `Yeni operatör ${Math.ceil(b.don)} saniye sonra` : 'Operatörlerin bitti') : 'Düştün, teknolojin açık') : `Canın ${b.can}, ${yer}${b.siper ? ', siperde' : ''}${b.ks ? ', kalkan açık' : ''}`;
+  const kendi = b.can <= 0 ? (e ? (b.hak ? `Yeni operatör ${Math.ceil(b.don)} saniye sonra` : 'Operatörlerin bitti') : 'Düştün, teknolojin açık') : `Canın ${b.can}${yer && `, ${yer}`}${b.siper ? ', siperde' : ''}${b.ks ? ', kalkan açık' : ''}${b.yol ? `. Yolda: ${yerSoz(b.yol[0], b.yol[1])}, ${Math.ceil(b.yol[2])} saniye` : ''}`;
   return { kendi, silah: [silah, esya].filter(Boolean).join('. '), cevre, iz, sure: `${dk}. ${e ? `Patronun canı ${s.pc}` : `Ekipte ${s.hak} hak var`}`, bina: B < 0 ? 'Şehir girişindesin' : `${BINA[B].ad}: ${binaSoz(s, B)}`, takim: s.es.map((x) => `${s.w === 'e' ? `${x[0]}. operatör` : x[1] ? 'Patron' : 'Koruma'}: ${yerSoz(x[3], x[4] < 0 ? undefined : x[4])}, ${x[2]} can`).join('. ') };
 }
 export const alanAd = (a) => ALAN[a];
