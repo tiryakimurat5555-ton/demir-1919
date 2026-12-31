@@ -233,3 +233,12 @@ turda {0} can yeniler
 {0} dış {1}
 {0} orta {1}
 {0} iç {1}
+ekibinden
+hedefin
+baş katil
+adli tabip
+kasa hırsızı
+kesik
+kar
+dolu
+5 saniye buzda ve kaygan rayda freni tam tutturur

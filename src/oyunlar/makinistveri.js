@@ -1,0 +1,67 @@
+// Makinist'in verileri: 10 tren, 10 kabin sistemi, 50 olay ve bütün sözler. Şartname: belgeler/MAKINIST*.md
+export const RAY = ['Sol', 'Orta', 'Sağ'], RAYK = ['sol', 'orta', 'sağ'];
+const v = (n) => String(Math.round(n * 10) / 10).replace('.', ',');
+// ad, sağlık, başlangıç hızı, makas saniyesi, vagon, motor sesi, özelliği. koz: motorun baktığı bayraklar
+export const TREN = [
+  { id: 'yolcu', ad: 'Yolcu Ekspresi', can: 140, hiz: 105, makas: 0.4, vagon: 5, motor: 'dizel', m: 'Makasa çok çabuk girer, çarpışma hasarı yüzde 20 fazladır' },
+  { id: 'komur', ad: 'Ağır Kömür Devi', can: 240, hiz: 95, makas: 0.8, vagon: 7, motor: 'buhar', m: 'Ağaç, vagon ve kamyonu yarı hasarla ezer, frenleri yüzde 15 zayıftır' },
+  { id: 'kimya', ad: 'Kimyasal Tanker', can: 160, hiz: 100, makas: 0.7, vagon: 6, motor: 'dizel', m: 'Yan rüzgârda 110 üstü hızda iki kat hasar alır, kazanı yüzde 85 üstündeyken çarparsa patlar' },
+  { id: 'askeri', ad: 'Askeri Mühimmat Treni', can: 220, hiz: 105, makas: 0.7, vagon: 6, motor: 'dizel', m: 'Doğa hasarını yarı alır, vagon yangını 6 saniyede söndürülmezse patlar' },
+  { id: 'buzkiran', ad: 'Buzkıran Lokomotif', can: 210, hiz: 95, makas: 0.6, vagon: 6, motor: 'buhar', m: 'Buzda freni yarı tutar, donmuş makas yarı sürede çözülür, tünelde ve sıcak vadide kazanı çabuk ısınır' },
+  { id: 'altin', ad: 'Altın Zırhlısı', can: 260, hiz: 90, makas: 0.9, vagon: 6, motor: 'buhar', m: 'En dayanıklı tren, dolu işlemez, makası en yavaşı' },
+  { id: 'manyetik', ad: 'Manyetik Hızlı Ekspres', can: 150, hiz: 125, makas: 0.4, vagon: 5, motor: 'maglev', m: 'En hızlı tren, freni ve çapası yüzde 25 güçlüdür, buhar tahliyesi yavaşlatmaz' },
+  { id: 'posta', ad: 'Eski Buharlı Posta Treni', can: 170, hiz: 92, makas: 0.6, vagon: 5, motor: 'buhar', m: 'Tahliye basıncı 25 düşürür, valfi sık tıkanır' },
+  { id: 'nukleer', ad: 'Nükleer Atık Konvoyu', can: 200, hiz: 100, makas: 0.7, vagon: 6, motor: 'dizel', m: 'Koparılan her vagon puanı 150 düşürür' },
+  { id: 'celik', ad: 'Çelik Döküm Yük Treni', can: 230, hiz: 98, makas: 0.8, vagon: 7, motor: 'buhar', m: 'Sıcak ve yokuş yarı etkiler, koparılan vagon freni yüzde 16 güçlendirir' },
+];
+// ad, bekleme saniyesi, stok (0: sınırsız), ne yaptığı, görevlisi (0 makinist, 1 teknisyen, 2 vagon sorumlusu)
+export const SISTEM = {
+  fren: ['Fren', 10, 0, 'Hızı 18 düşürür', 1], tahliye: ['Tahliye', 8, 0, 'Basıncı 22, hızı 10 düşürür', 1], vagon: ['Vagon kopar', 3, 4, 'Treni hafifletir, frenleri kalıcı yüzde 12 güçlendirir', 2],
+  kum: ['Kum', 1, 4, '5 saniye buzda ve kaygan rayda freni tam tutturur', 1], isitici: ['Isıtıcı', 12, 0, 'Donmuş makası 1,2 saniyede çözer', 1], sogutma: ['Soğutma', 1, 3, 'Basıncı 35 düşürür', 1],
+  kocbasi: ['Koçbaşı', 16, 0, '5 saniye açık kalır, bir engeli 15 hasarla yarar', 0], kanca: ['Kanca', 1, 2, 'Yardım lokomotifinin yanındaki raydayken hızı 35 düşürür', 2], kopuk: ['Köpük', 1, 3, 'Yangını söndürür', 2], capa: ['Çapa', 1, 2, 'Hızı 30 düşürür', 0],
+};
+export const TEMEL = ['fren', 'tahliye', 'vagon'], EK = ['kum', 'isitici', 'sogutma', 'kocbasi', 'kanca', 'kopuk', 'capa'], HAZIR = ['kum', 'sogutma', 'kocbasi', 'capa'];
+export const ROL = ['Makinist', 'Teknisyen', 'Vagon sorumlusu'];
+// Görev paylaşımı: tek kişi hepsini, iki kişide vagon işleri ikisinin de elindedir
+export const gorev = (n, k, x) => { const g = x === 'makas' || x === 'duduk' ? 0 : SISTEM[x][4]; return n === 1 || g === k || (n === 2 && g === 2); };
+// 50 olay. t: engel, hava, ariza, firsat. ser: kapattığı ray sayısı, has: hasar, koc: koçbaşı hasarı (yoksa işlemez), sn: süre, r: yalnız belli rayda, h: en çok bu hızda işe yarar
+export const OLAY = [
+  { id: 'karsi', t: 'engel', ad: 'Karşıdan gelen tren', k: 'tren', ser: 1, has: 60 }, { id: 'kaya', t: 'engel', ad: 'Kaya çöküntüsü', k: 'kaya', ser: 1, has: 45, koc: 15 }, { id: 'donuk', t: 'hava', ad: 'Donmuş makas', sn: 9 },
+  { id: 'kopru', t: 'engel', ad: 'Kırık köprü', k: 'kırık köprü', ser: 1, has: 55 }, { id: 'bosvagon', t: 'engel', ad: 'Terk edilmiş vagon', k: 'boş vagon', ser: 1, has: 40, koc: 15, hafif: 1 }, { id: 'tuzak', t: 'engel', ad: 'Açık makas tuzağı', k: 'çıkmaz ray', ser: 1, has: 40 },
+  { id: 'yanankopru', t: 'engel', ad: 'Yanan ahşap köprü', k: 'yanan köprü', ser: 1, has: 35 }, { id: 'agac', t: 'engel', ad: 'Devrilmiş çam ağacı', k: 'ağaç', ser: 1, has: 30, koc: 0, hafif: 1 }, { id: 'serseri', t: 'engel', ad: 'Serseri vagon', k: 'serseri vagon', ser: 2, has: 40, koc: 15, hafif: 1 },
+  { id: 'ekyeri', t: 'engel', ad: 'Kırık ray ek yeri', k: 'kırık ray', ser: 1, has: 12 },
+  { id: 'yokus', t: 'hava', ad: 'Dik yokuş inişi', sn: 6 }, { id: 'buz', t: 'hava', ad: 'Ray buzlanması', sn: 6 }, { id: 'sis', t: 'hava', ad: 'Kör sis', sn: 8 }, { id: 'cig', t: 'engel', ad: 'Çığ', k: 'çığ', ser: 2, has: 45 }, { id: 'ruzgar', t: 'hava', ad: 'Şiddetli yan rüzgâr', sn: 5 },
+  { id: 'kumfirtina', t: 'hava', ad: 'Kum fırtınası', sn: 6 }, { id: 'dolu', t: 'hava', ad: 'Dolu fırtınası', sn: 3 }, { id: 'kar', t: 'hava', ad: 'Kar savrulması', sn: 6 }, { id: 'simsek', t: 'hava', ad: 'Şimşekli fırtına', sn: 4 }, { id: 'col', t: 'hava', ad: 'Sıcak kuru vadi', sn: 8 },
+  { id: 'basincz', t: 'ariza', ad: 'Kazan basıncı zirvesi' }, { id: 'balata', t: 'ariza', ad: 'Balata yangını' }, { id: 'gevsek', t: 'ariza', ad: 'Gevşeyen vagon kancası' }, { id: 'valf', t: 'ariza', ad: 'Tıkalı buhar valfi' }, { id: 'hortum', t: 'ariza', ad: 'Fren hortumu patlaması' },
+  { id: 'rulman', t: 'ariza', ad: 'Rulman ısınması', sn: 10 }, { id: 'far', t: 'ariza', ad: 'Far sönmesi', sn: 6 }, { id: 'telsiz', t: 'ariza', ad: 'Telsiz cızırtısı', sn: 5 }, { id: 'sinyal', t: 'ariza', ad: 'Sinyal lambası bozulması', sn: 7 }, { id: 'kaynak', t: 'ariza', ad: 'Ray kaynak bozukluğu' },
+  { id: 'yardim', t: 'firsat', ad: 'Yardım lokomotifi', r: 1, sn: 5 }, { id: 'istasyon', t: 'firsat', ad: 'Tehlike altındaki istasyon', h: 75 }, { id: 'ikmal', t: 'firsat', ad: 'Kum ve su istasyonu', r: 1 }, { id: 'kule', t: 'firsat', ad: 'Su kulesi', h: 85 }, { id: 'heli', t: 'firsat', ad: 'Helikopter ikmali', r: 1 },
+  { id: 'tirmanis', t: 'hava', ad: 'Ters eğim tırmanışı', sn: 5 }, { id: 'tirtik', t: 'firsat', ad: 'Yavaşlatma şeridi', r: 1 }, { id: 'tamir', t: 'firsat', ad: 'Köprü tamir ekibi', h: 80 }, { id: 'komurdepo', t: 'firsat', ad: 'Terk edilmiş kömür deposu', h: 90 }, { id: 'tabela', t: 'firsat', ad: 'Hız limiti tabelası', h: 80 },
+  { id: 'tunel', t: 'hava', ad: 'Karanlık tünel', sn: 6 }, { id: 'ciftmakas', t: 'engel', ad: 'Çift makas kavşağı', k: 'engel', ser: 1, has: 35, koc: 15 }, { id: 'kamyon', t: 'engel', ad: 'Geçitte sıkışmış kamyon', k: 'kamyon', ser: 1, has: 40, koc: 15, hafif: 1, dud: 1 }, { id: 'tel', t: 'engel', ad: 'Yüksek gerilim hattı', k: 'elektrikli tel', ser: 1, has: 25 },
+  { id: 'suru', t: 'engel', ad: 'Hayvan sürüsü', k: 'sürü', ser: 1, has: 20, dud: 1 }, { id: 'yonlendirme', t: 'firsat', ad: 'Yönlendirme makası', r: 1 }, { id: 'koy', t: 'firsat', ad: 'Köy hemzemin geçidi', h: 90, dud: 1 }, { id: 'ciftkaya', t: 'engel', ad: 'Çifte kaya çöküntüsü', k: 'kaya', ser: 2, has: 45, koc: 15 },
+  { id: 'kumyatagi', t: 'firsat', ad: 'Acil kum yatağı', r: 1 }, { id: 'rampa', t: 'son', ad: 'Güvenli durdurma rampası' },
+];
+export const OL = Object.fromEntries(OLAY.map((x) => [x.id, x]));
+const acik = (l) => (l.length === 1 ? `açık ray ${RAYK[l[0]]}` : `${l.map((x) => RAYK[x]).join(' ve ')} açık`), B = (x) => x[0].toLocaleUpperCase('tr') + x.slice(1);
+// Olay sözleri. ses: adın kökü, on: öbür sözü keser, yan: sesi rayın bulunduğu yandan gelir. Uyarıda önce ne yapılacağı söylenir
+export const DUYURU = {
+  basla: { ses: 'duduk', on: 1, m: 'Frenler boşaldı, tren kaçıyor' },
+  engel: { on: 1, m: (p) => `${p.sen ? `Önün kapalı, ${acik(p.a)}` : `${B(acik(p.a))}, yolun açık`}: ${OL[p.id].k}` }, far_engel: { on: 1, m: (p) => (p.sen ? 'Önün kapalı' : '') },
+  serseri2: { on: 1, m: (p) => `Serseri vagon durdu, ${acik(p.a)}` }, tuzak: { on: 1, m: (p) => `Makas seni ${RAYK[p.r]} raya çekiyor, orası çıkmaz` },
+  gecti: { ses: 'gecti', yan: 1, m: '' }, teget: { ses: 'teget', yan: 1, m: 'Karşı tren teğet geçti' },
+  carpti: { on: 1, m: (p) => `Çarptın: ${OL[p.id].k}. ${p.v} hasar` }, yardi: { ses: 'kocbasi', on: 1, m: (p) => `Koçbaşı yardı: ${OL[p.id].k}${p.v ? `. ${p.v} hasar` : ''}` }, hizligecti: { ses: 'alev', on: 1, m: 'Yanan köprüden hasarsız geçtin' }, kacisti: { ses: 'suru', on: 1, m: 'Sürü dağıldı' }, cekildi: { ses: 'kamyon', on: 1, m: 'Kamyon raydan çekildi' },
+  makas: { ses: 'kol', m: '' }, ray: { ses: 'makas', yan: 1, m: (p) => `${RAY[p.r]} ray` }, kenar: { ses: 'bos', m: (p) => `${p.r ? 'Sağda' : 'Solda'} ray yok` }, kilitli: { ses: 'donuk', on: 1, m: 'Makas donmuş, zorlanıyor' }, cozuldu: { ses: 'cozuldu', on: 1, m: 'Makas çözüldü' },
+  duduk: { ses: 'duduk', m: '' },
+  fren: { ses: 'fren', m: (p) => `Hız ${p.h}` }, frenkay: { ses: 'frenkay', on: 1, m: 'Buzda fren tutmadı' }, frentik: { ses: 'bos', on: 1, m: 'Fren kumla tıkalı, tahliye açar' }, tahliye: { ses: 'tahliye', m: (p) => `Basınç ${p.b}${p.a ? ', fren açıldı' : ''}` }, valfacildi: { ses: 'valf', on: 1, m: 'Valf tıkalıydı, açıldı. 3 saniye sonra yeniden bas' },
+  vagon: { ses: 'kopar', on: 1, m: (p) => `Vagon koptu, ${p.k} kaldı. Fren güçlendi` }, kum: { ses: 'kum', m: 'Kum döküldü' }, isitici: { ses: 'isitici', m: 'Isıtıcı çalışıyor' }, sogutma: { ses: 'sogutma', m: (p) => `Basınç ${p.b}` }, kocbasi: { ses: 'kocac', m: 'Koçbaşı açık' }, kanca: { ses: 'kanca', on: 1, m: (p) => `Kanca takıldı, hız ${p.h}` }, kancabos: { ses: 'kancabos', on: 1, m: 'Kanca boşa gitti' }, kopuk: { ses: 'kopuk', on: 1, m: 'Yangın söndü' }, capa: { ses: 'capa', on: 1, m: (p) => `Çapa atıldı, hız ${p.h}` },
+  donuk: { ses: 'donukhaber', on: 1, m: 'Makas dondu' }, yokus: { ses: 'yokus', on: 1, m: 'Dik yokuş, hız artıyor' }, buz: { ses: 'buz', on: 1, m: 'Ray buzlu, fren kumsuz tutmaz' }, sis: { ses: 'sis', on: 1, m: 'Sis bastı, uyarılar geç gelir' }, ruzgar: { ses: 'ruzgar', on: 1, m: 'Yan rüzgâr, 110 altına in' }, sarsildi: { ses: 'sarsinti', on: 1, m: (p) => `Rüzgâr sarstı, ${p.v} hasar` },
+  kumfirtina: { ses: 'kumfirtina', on: 1, m: 'Kum fırtınası, fren tıkandı' }, dolu: { ses: 'dolu', on: 1, m: (p) => (p.v ? `Dolu yağdı, ${p.v} hasar` : 'Dolu yağdı, zırh tuttu') }, kar: { ses: 'kar', on: 1, m: 'Kar savruluyor, makas ağırlaştı' }, simsek: { ses: 'simsek', on: 1, m: 'Şimşek çaktı, çapa 4 saniye çalışmaz' }, col: { ses: 'col', on: 1, m: 'Sıcak vadi, kazan çabuk ısınır' }, tirmanis: { ses: 'tirmanis', on: 1, m: 'Tırmanış, tren yavaşlıyor' }, tunel: { ses: 'tunel', on: 1, m: 'Tünel' },
+  basincz: { ses: 'basinc', on: 1, m: (p) => `Basınç fırladı, ${p.b}` }, balata: { ses: 'balata', on: 1, m: 'Balata alev aldı' }, vagonyan: { ses: 'vagonyan', on: 1, m: (p) => `Vagon ${p.i} yanıyor` }, sondu: { ses: 'sondu', m: 'Yangın kendi söndü' }, gevsek: { ses: 'gevsek', on: 1, m: 'Son vagon gevşedi, 7 saniyede kopar' }, devrildi: { ses: 'devrildi', on: 1, m: (p) => `Son vagon devrildi, ${p.v} hasar` },
+  valf: { ses: 'valftik', on: 1, m: 'Buhar valfi tıkandı' }, hortum: { ses: 'hortum', on: 1, m: 'Fren hortumu patladı, fren gecikecek' }, rulman: { ses: 'rulman', on: 1, m: 'Rulman ısındı, 120 altına in' }, rulhasar: { ses: 'surtme', m: '' }, far: { ses: 'far', on: 1, m: 'Far söndü, engelleri sesinden bul' }, telsiz: { ses: 'telsiz', on: 1, m: 'Telsiz kesildi' }, sinyal: { ses: 'sinyal', on: 1, m: 'Sinyal bozuk, uyarılar gecikir' }, kaynak: { ses: 'sarsinti', on: 1, m: (p) => `Bozuk ray, ${p.v} hasar` },
+  yardim: { ses: 'yardim', yan: 1, on: 1, m: (p) => `Yardım lokomotifi geliyor, ${RAYK[p.r]} raya geç` }, yardimyan: { ses: 'yardimyan', yan: 1, on: 1, m: 'Yardım lokomotifi yanında, kancayı at' }, yardimgitti: { ses: 'yardimgitti', m: 'Yardım lokomotifi geride kaldı' },
+  hizfirsat: { ses: 'can', m: (p) => `${OL[p.id].ad}, ${OL[p.id].h} altına in${p.id === 'koy' ? ' ve düdük çal' : ''}` }, rayfirsat: { ses: 'haber', yan: 1, m: (p) => `${OL[p.id].ad}, ${RAYK[p.r]} rayda` }, kacti: { ses: 'kacti', m: (p) => `Kaçtı: ${OL[p.id].ad}` },
+  istasyon: { ses: 'ikmal', on: 1, m: 'İstasyondan 1 kum ve 1 soğutma aldın' }, ikmal: { ses: 'ikmal', on: 1, m: '1 kum aldın, kazan soğudu' }, kule: { ses: 'kule', on: 1, m: (p) => `Su kulesi kazanı soğuttu, basınç ${p.b}` }, heli: { ses: 'heli', on: 1, m: (p) => `Helikopter bıraktı: ${SISTEM[p.x][0]}` }, tirtik: { ses: 'tirtik', on: 1, m: (p) => `Tırtıklı ray, hız ${p.h}` }, tamir: { ses: 'tamir', on: 1, m: 'Tamir ekibi 20 sağlık verdi' }, komurdepo: { ses: 'hurda', on: 1, m: 'Hurdayla 15 sağlık onardın' }, tabela: { ses: 'puan', m: '100 puan' }, koy: { ses: 'koy', on: 1, m: 'Köylüler el salladı, 150 puan' },
+  kisa: { ses: 'makas', on: 1, m: 'Doğru makas, yol 1 kilometre kısaldı' }, uzun: { ses: 'uzadi', on: 1, m: 'Yanlış makas, yol 1 kilometre uzadı' }, kumyatagi: { ses: 'kumyatagi', on: 1, m: (p) => `Kum yatağı, hız ${p.h}` },
+  b85: { ses: 'alarm', on: 1, m: 'Kazan basıncı yüksek' }, b100: { ses: 'alarm2', on: 1, m: 'Kazan patlayacak, 4 saniye' }, az: { ses: 'azcan', on: 1, m: 'Sağlık yüzde 30 altında' }, km: { ses: 'km', m: (p) => `${v(p.k)} kilometre kaldı, hız ${p.h}` }, kmson: { ses: 'km', on: 1, m: (p) => `Son ${p.k} kilometre, hız ${p.h}` }, kontrol: { ses: 'kontrol', on: 1, m: (p) => `${p.k} kilometre. 20 sağlık ve 1 ${SISTEM[p.x][0].toLocaleLowerCase('tr')}` },
+  olmaz: { ses: 'bos', m: (p) => `${SISTEM[p.x][0]} ${p.n ? 'bitti' : `${p.s} saniye sonra`}` },
+  yapti: { m: (p) => `${ROL[p.g]}: ${p.x === 'makas' ? `${RAYK[p.r]} ray` : SISTEM[p.x][0]}` },
+};

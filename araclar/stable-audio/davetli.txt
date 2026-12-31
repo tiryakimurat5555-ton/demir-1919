@@ -1,0 +1,87 @@
+# Son Davetli: ad|kesim saniyesi|tarif. snis… odadaki iş, snadim… adım, snsal… saldırı. Yan odadan duyulan boğuk hâlleri (snu…) ve ortamları davetlises.py yapar (davetliortam.txt)
+sniskapi|1.6|Lockpick forcing an old iron door lock, metal scratching and clicking
+snismuhurle|1.4|Heavy iron bolt slid across a big wooden door and slammed shut
+snispaspas|0.9|Coarse doormat brushed and lifted, dry scraping
+sniskasa|1.7|Old safe dial turning with clicks, then handle cranked
+snisgecit|1.7|Heavy bookcase sliding aside on stone, secret passage opening
+snismucevher|1.4|Jewelry and gold chains taken into a velvet pouch, delicate jingling
+snisdefter|1.1|Old thick book pages turning slowly
+snisyak|1.6|Paper sheets catching fire and burning, crackling
+snistelefon|1.6|Vintage rotary telephone being repaired, dial spinning, wires clicking
+sniskes|1.2|Heavy electrical breaker lever pulled down, loud clunk and power dying
+snisac|1.2|Heavy electrical switch thrown up, clunk and electric hum starting
+snisfici|1.1|Wooden barrel dragged on stone floor, creaking wood
+snisdok|1.6|Liquid poured out of glass bottles into a sink, glugging
+sniszehir|1.7|Thick liquid bubbling in a small cauldron, glass clinking
+sniscorba|1.3|Ladle in soup pot, spoon against a porcelain bowl
+sniszemin|1.0|Fingers searching through wet soil and gravel
+sniscam|1.6|Large greenhouse glass pane shattering, shards falling on stone
+snisbitki|1.2|Plant leaves rustling, stem snapped
+sniscan|1.1|Thick rope pulled on a bell tower wheel, creaking
+snisdisli|1.6|Large clockwork gears grinding and turning, heavy ratchet
+snisgozetle|0.9|Old wooden window shutter creaking open
+snissomine|1.6|Fireplace fire stirred with an iron poker, burning crackle
+snissamdan|1.2|Match struck and candles lit, small flames
+snismasaalti|1.0|Wooden chair pushed aside, tablecloth lifted
+sniszincir|1.5|Heavy iron chain being pulled and hooked
+snismum|1.0|Match strike, candle flame, wax drip
+sniseldiven|0.9|Leather glove dropped behind books, soft leather rustle
+sniscanboz|1.4|Metal cable cut and iron bell mechanism dropped
+snisayakizi|1.0|Boots pressed into wet mud, squelching
+snisgumus|1.4|Silver cutlery gathered quickly into a cloth bag
+snismuhurcal|1.3|Opening a wooden desk drawer
+snadimahsap|2.6|One person walking on creaky old wooden floor, clear separate footsteps
+snadimtas|2.6|One person walking on stone floor in a hall, clear separate footsteps with echo
+snadimcamur|2.6|One person walking on wet mud and gravel, clear separate squelching footsteps
+snkapi|1.0|Heavy old oak door creaking open
+sncikis|0.9|Old wooden door closing softly, latch click
+snkilitli|0.8|Locked door handle rattled, door does not open
+snsurgu|0.9|Metal door bolt sliding shut
+snsalbicak|1.4|Knife stab, fabric tear, body falling on the floor
+snsalbarut|1.5|Silenced pistol shot muffled, shell casing falling, body dropping
+snsalzehir|1.6|Person choking and gasping, glass dropped, body collapses
+snzehirver|0.9|Small drops falling into a drink, glass vial closed
+snsilahuzak|1.5|Muffled gunshot heard through walls in an old mansion, echo
+snboguzak|1.5|Muffled struggle heard through a wall, furniture bumped over
+snbogusma|1.6|Two men fighting, furniture falling
+snnefes|1.6|Person gasping for breath and coughing, stumbling
+sngong|2.0|Grandfather clock striking one deep chime in a dark hall
+sngorev|1.1|Brass latch clicks open, small mechanical success chime
+snyenigorev|0.8|Folded paper note slid under a door
+snhazir|0.7|Pocket watch lid clicks open, tiny ticking
+snsalter|1.8|Big electrical switch turned off, electric hum dying
+snisik|1.3|Electric lights flickering back on, buzzing and hum
+sncamkir|2.0|Window glass breaking
+sntelkesik|1.0|Telephone wire cut with pliers, line dead crackle
+sntelzil|1.7|Old rotary telephone ringing, mechanical bell
+snmuhur|1.6|Massive wooden gate barred with iron, deep thud echo
+snkapiacik|1.7|Massive wooden gate unlocked and creaking open, wind outside
+snmucalarm|1.0|Glass display case opened, gold jingling, someone running off
+snipucu|1.0|Magnifying glass laid on wooden table, small paper rustle
+snsayfa|0.9|Single old book page turned
+snkasaac|1.3|Heavy steel safe door opening with a creak
+snbitki|0.8|Branch of a plant snapped and leaves put in a basket
+sncorba|1.0|Person slurping hot soup from a spoon
+sndok|1.0|Last drops falling into sink, empty bottle put down
+snzehir|1.2|Potion bubbling, cork pushed into a bottle
+snsomine|1.2|Cloth thrown into a fireplace, fire flares up
+snfici|0.9|Person crouching behind barrels, wood creak, held breath
+snsamdan|1.2|Several candles lit one after another with a match
+snyetenek|0.9|Leather notebook opened and pencil writing quickly
+snadli|1.1|Metal medical instruments on a steel tray, latex glove snap
+snsifa|1.2|Glass medicine bottle opened, liquid poured, relieved breath
+snsustur|0.8|Cloth pulled tight, muffled voice
+sngurultu|1.1|Vase knocked over and rolling on wooden floor
+snkahkaha|2.0|Crazy man laughing loudly in an empty hall
+snizbulas|0.8|Muddy boot stepping, wet squelch
+sncankule|2.8|Huge bronze tower bell ringing once, deep long echo
+sntoplanti|2.4|Woman screams in a mansion, then hurried footsteps gathering
+snsoz|0.7|Wooden cane tapped once on the floor, murmurs around a table
+snoy|0.6|Paper ballot dropped into a wooden box
+snoyzil|1.1|Small hand bell rung quickly by a butler
+snmahzen|2.2|Heavy iron cellar door slammed and locked, deep echo
+snberabere|1.2|Crowd of people murmuring in a room
+snolmaz|0.4|Dull wooden knock, single
+snkazank|3.0|Police car siren approaching
+snkazanc|3.0|Deep dark gong strike, thunder and sinister low laugh
+snkazanu|2.8|Single man slow clapping and laughing, footsteps walking away in rain

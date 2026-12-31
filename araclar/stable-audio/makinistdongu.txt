@@ -1,0 +1,12 @@
+mkdbuhar|Real recording of a steam locomotive running, steady rhythmic chugging, close, constant speed, no music
+mkddizel|Real recording inside a diesel electric locomotive cabin, steady powerful engine drone, constant, no music
+mkdmaglev|Steady deep electric maglev train hum, smooth magnetic whine, constant, no music
+mkdray|Real recording of train wheels on rails, regular clickety clack rhythm, constant speed, no music
+mkdyangin|Real recording of a strong fire crackling and roaring, steady, close, no music
+mkdalarm|Real recording of a mechanical alarm bell ringing continuously, steady, no music
+mkohat|Real recording from a train window in open countryside, wind rushing, steady ambience, no music
+mkotunel|Real recording inside a dark railway tunnel, boomy resonant rumble and wind, steady ambience, no music
+mkoruzgar|Real recording of strong wind howling around a train wagon in fog, steady ambience, no music
+mkokum|Real recording of a sandstorm, sand hitting glass, harsh wind, steady ambience, no music
+mkobuz|Real recording of an icy mountain pass, freezing wind, ice creaking softly, steady ambience, no music
+mkocol|Real recording of a hot desert valley, dry wind, faint metal ticking, steady ambience, no music

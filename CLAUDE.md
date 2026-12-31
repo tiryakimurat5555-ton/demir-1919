@@ -24,7 +24,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 
 ## Yapı
 - src/cekirdek/masa.js: oyun modülü sözleşmesi (dosya başında), olaylar (b.yap → "Defne attı" / "attın"), hamle denetimi, kişiye özel görünüm.
-- src/oyunlar/*.js: 37 oyun; her biri kur, hamleler, dogrula?, serbest?, oyna, bot(0 kolay 1 orta 2 zor), gorunum. index.js listeler.
+- src/oyunlar/*.js: oyunlar; her biri kur, hamleler, dogrula?, serbest?, oyna, bot(0 kolay 1 orta 2 zor), gorunum. index.js listeler.
   gorunum → {durum, oyuncular[], bolgeler[], eylemler[], bilgi, duzen}. Bölge türleri src/arayuz/bolgeler.js'te:
   sira (coklu, grup, istaka, masa, el, kolon, buyuk, tekOge), siralar (satirlar), tahta dogrudan (tek adımlık hamle listesi), mangala (benim, rakip, hz), liste, tahta (gidis: kaynak → hedef), tavla, dort, zincir, perler, tombala, yol, kizma, emlak, kelime, harfler, soru.
 - src/cekirdek/sunucu.js: SunucuCekirdegi (hesap, lobi, masa, sohbet, arkadaş, engel, şikâyet, davet, seviye). Telefonda src/sunucu/yerel.js
@@ -265,6 +265,15 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   dokuz zemin (pvad…; patronsoz.js ZEMIN bina ve alana göre, sokakta asfalt, varmaya 1,6 saniye kala o yerin zemini, harabede enkaz, tünelde su), her döngüde 12 ayrı adım, sol tok sağ parlak. adimses.py + adim.json. Adım döngüleri WAV kalmalı (m4a başta boşluk bırakır, tempo aksar).
   Roket ve Predator vuruşu roketses.py ile katmanlı. Tarifler araclar/stable-audio/adimroket.txt (71-74 ilk, 81-84 ikinci üretim). Yalnız uygulama; kulakla dinlenmedi, telefonda denenmedi.
 
+- 29.0 (31 Aralık, Murat iki tasarımını yazısız gönderdi: makinist_tasarim.zip, son_davetli_tasarim.zip; öncekiler gibi oyuna eklendi). İkisi de gerçek zamanlı.
+  Makinist (1 ile 3 kişi, aynı trende birlikte): src/oyunlar/makinist.js (masa akışı), makinistsim.js (motor, saf), makinistveri.js, src/ekran/Makinist.js, Hat.js (çizim), src/ses/makinistsoz.js; şartname belgeler/MAKINIST*.md.
+  İLK ORTAK OYUN: modülde `ortak: true`, b.bitir'de `ortak: 'evet' | 'hayir' | 'puan'` (herkes kazanır, kaybeder ya da yalnız puan toplar); turnuvada yoktur. Benim yorumlarım makinistsim.js başında. Botlarla: 20 kilometreyi zor bot yüzde 55, orta 45, kolay 24 bitirir, 6, 7 dakika.
+  Son Davetli (4 ile 8 kişi, gizli rol): davetli.js, davetlisim.js, davetliveri.js, src/ekran/SonDavetli.js, Konak.js (çizim), src/ses/davetlisoz.js; şartname belgeler/SON-DAVETLI*.md. Kişiye giden durum `goster`dedir: başkasının rolü, başka odadakiler, karanlıkta kimlik ve bildirilmemiş ölüm gitmez (test denetler).
+  Benim yorumlarım davetlisim.js başında: ilerleme yüzdeleri yerine ortak görev sayısı, 7 ve 8 kişide iki katil, intikamcıya ilk 125 saniye saldırı yok, 13. dakikada gün ağarır, toplantıda hazır sözler (en çok üç). Öldürme beklemesi kişi sayısına göre botlarla ayarlandı (PAY.OLDUR).
+  Botlarla: konuk yüzde 36 ile 60, katil 25 ile 46, bağımsız 7 ile 30 kazanır; oyun 3, 4 dakika. Kışkırtıcı 8 kişide güçlü.
+  Yapılmayanlar (ikisinde de): zorluk ayarı (9.0 kuralı), anlatım ayrıntısı ayarı, iki parmak kısayolları (yerine durum kutusunun rotoru). Canlı ekranların ortak düğme sırası src/ekran/DugmeSirasi.js.
+  Zip'lerdeki ses klasörlerinin kaynağı yazmıyordu, KULLANILMADI; sesler makinist.txt, makinistdongu.txt (makinistses.py) ve davetli.txt, davetliortam.txt (davetlises.py: yan odadan boğuk hâller), trenkonak.py (dolgunlaştırır; sırası dosyanın başında), paket `mk`, `sn`. Ölçümle seçildi, kulakla dinlenmedi. `surum: 29`. TELEFONDA DENENMEDİ. testler/makinist.test.js, davetli.test.js.
+
 ## Ses kuralı
 - Murat (27 Aralık): "bu kuralı mevcut tüm oyunlara uygulayıp yeniden efektler üretmelisin ve bundan sonra da". Bütün oyunlarda ses tarifi kartın, taşın, hamlenin oyunda yaptığı işe göre yazılır (belgeler/SES-TEMALARI.md "Ses tarifi yazma kuralı"). Yeni oyunda sorulmadan uygulanır.
 
@@ -280,7 +289,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - Murat (26 Aralık): "Dakika yemeyen güncellemeleri bana tekrardan sormadan yayınlayabilirsin… düzelttikten sonra tekrar sormana gerek yok". İstediği düzeltme bitip sınanınca main'e sormadan gönderilir (bu depo herkese açık, dakika gitmez).
   Kapsam yalnız uygulama güncellemesi: sunucu yenilemesi (gizli Deneme deposu, yaklaşık 2 dakika) ve APK derlemesi için yine sorulur.
 - Murat (27 Aralık): "Dakika harcayan güncellemeleri biriktirip toptan göndeririz". Sunucu işi bitince hemen yenileme teklif etme; burada biriktir, o isteyince ya da birkaç iş olunca tek seferde sor.
-  SUNUCUDA BEKLEYEN: yok (28.0, 30 Aralık akşamı yüklendi).
+  SUNUCUDA BEKLEYEN: 29.0 (Makinist, Son Davetli, `ortak` sonuç). Yayındaki sunucu 28.0.
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,
   EXPO_GO_BAGLANTISI satırı. Anahtar yoksa atlar; o zaman Expo iş akışı yayin.yml (mcp workflow_run).
 - runtimeVersion = sürüm 1.0.0. Aethelis APK'sı main kanalı 0.1.0'da; ona güncelleme gitmez.

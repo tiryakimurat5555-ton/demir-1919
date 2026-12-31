@@ -18,7 +18,7 @@ import Canli from './Canli';
 import Arena from './Arena';
 import Operasyon from './Operasyon';
 import Kure from './Kure';
-import Patron from './Patron';
+import Patron from './Patron'; import Makinist from './Makinist'; import SonDavetli from './SonDavetli';
 import { adimlar, operasyonAl, raporKutusu, RAPORLU } from '../ses/rapor';
 import { ayarMetni, Kurallar, Secenekler } from './OyunSayfasi';
 import { MenuDugmesi, UygulamaMenusu } from './Menu';
@@ -84,7 +84,7 @@ function useOlaylar(masa, dur, atla) {
     const basladi = !ilk && masa.durum === 'oynaniyor' && durumSon.current !== 'oynaniyor';
     siraSon.current = benim;
     durumSon.current = masa.durum;
-    if (bitti && masa.sonuc) { const s = masa.sonuc.siralama.find((x) => x.k === masa.ben); sesler.push({ ad: masa.sonuc.berabere || !s || masa.koltuklar.length < 2 ? 'bitis' : s.yer === 1 ? 'kazandin' : 'kaybettin' }); }
+    if (bitti && masa.sonuc) { const s = masa.sonuc.siralama.find((x) => x.k === masa.ben); sesler.push({ ad: masa.sonuc.berabere || masa.sonuc.ortak === 'puan' || !s || (masa.koltuklar.length < 2 && !masa.sonuc.ortak) ? 'bitis' : s.yer === 1 ? 'kazandin' : 'kaybettin' }); }
     const aralik = masa.oyun === 'duduk' ? 650 : ['kaos', 'sonviraj', 'demirtaht', 'bogaz', 'sizma', 'kiyi', 'halka'].includes(masa.oyun) ? 420 : 230; // kartın kendi sesi vuruştan önce duyulsun
     sesler.forEach((a, i) => setTimeout(() => cal(a.ad, 1, anahtar, a.m), i * aralik));
     if (siraGeldi && masa.koltuklar.length > 1) { setTimeout(() => cal('sira', 1, sesAnahtari(masa.oyun, masa.ayar, masa.g)), sesler.length * aralik); { const k = yeni.length && masa.g.kisa !== undefined ? masa.g.kisa : masa.g.durum; if (!okunan) parca.push(k ? `Sıra sende. ${k}.` : 'Sıra sende.'); } } else if (ilk && masa.g) parca.push(`${masa.g.durum}.`);
@@ -103,7 +103,7 @@ export default function Masa({ masa, istek, git, geri, ana, say, hataSoyle, bild
   if (!masa) return <Sayfa ad="Masa" geri={ana}><Yazi>Şu anda bir masada değilsin.</Yazi><Tas tur="ana" stil={{ marginTop: ARA.l }} e="Oyunlara dön" bas={ana} /></Sayfa>;
   const p = { masa, istek, git, geri, ana, say, hataSoyle, bildir };
   if (masa.izleyici) return <Izleme {...p} />;
-  if (surus) { const Ekran = masa.g.surus === 'arena' ? Arena : masa.g.surus === 'kure' ? Kure : masa.g.surus === 'patron' ? Patron : Canli; return <Ekran {...p} Dugmeler={Dugmeler} MasaSecenekleri={MasaSecenekleri} />; }
+  if (surus) { const Ekran = masa.g.surus === 'arena' ? Arena : masa.g.surus === 'kure' ? Kure : masa.g.surus === 'patron' ? Patron : masa.g.surus === 'makinist' ? Makinist : masa.g.surus === 'davetli' ? SonDavetli : Canli; return <Ekran {...p} Dugmeler={Dugmeler} MasaSecenekleri={MasaSecenekleri} />; }
   if (rapor) return <Operasyon key={rapor.adimlar[0].no} {...p} rapor={rapor} bitir={bitir} Dugmeler={Dugmeler} MasaSecenekleri={MasaSecenekleri} />;
   return masa.durum === 'bekliyor' ? <Bekleme {...p} /> : <Oynanis {...p} />;
 }
@@ -353,7 +353,7 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
   const tekBolge = g.bolgeler.filter((b) => b.ad && !b.kapali && !b.gizleBos && !sessizMi(b) && !['yol', 'kizma', 'emlak', 'pist'].includes(b.tur)).length < 2;
   const sonuc = bitti && masa.sonuc;
   const benimSonuc = sonuc && sonuc.siralama.find((s) => s.k === masa.ben);
-  const sonucAdi = !sonuc ? '' : tek ? 'Tamamladın' : sonuc.berabere ? 'Berabere' : benimSonuc.yer === 1 ? 'Kazandın' : masa.koltuklar.length === 2 ? 'Kaybettin' : `${benimSonuc.yer}. oldun`;
+  const ortak = sonuc && sonuc.ortak, sonucAdi = !sonuc ? '' : ortak ? (ortak === 'evet' ? (tek ? 'Kazandın' : 'Kazandınız') : ortak === 'hayir' ? (tek ? 'Kaybettin' : 'Kaybettiniz') : tek ? 'Tamamladın' : 'Tamamladınız') : tek ? 'Tamamladın' : sonuc.berabere ? 'Berabere' : benimSonuc.yer === 1 ? 'Kazandın' : masa.koltuklar.length === 2 || sonuc.takim ? 'Kaybettin' : `${benimSonuc.yer}. oldun`;
   const tumu = bitti ? [] : g.eylemler || [];
   // Ana eylem hep en altta, en sonda durur
   const eylemler = tumu.filter((x) => !x.menude).sort((x, y) => !!x.ana - !!y.ana);
@@ -432,8 +432,8 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
       <ScrollView ref={kay} onLayout={(x) => setAlan(Math.round(x.nativeEvent.layout.height))} keyboardShouldPersistTaps="handled" contentContainerStyle={{ flexGrow: 1, paddingHorizontal: ARA.l, paddingBottom: ARA.m, width: '100%', maxWidth: 760, alignSelf: 'center' }}>
         {sonuc ? (
           <View>
-            {benimSonuc && benimSonuc.yer === 1 && !sonuc.berabere ? <Kutlama /> : null}
-            {sonuc.siralama.map((s, i) => <Satir key={i} simge={<KisiSimge n={masa.koltuklar[s.k].simge} />} e={`${s.yer}. ${s.k === masa.ben ? 'Sen' : masa.koltuklar[s.k].ad}`} deger={o.id === 'satranc' || o.id === 'dama' || (sonuc.birim === 'oyun' && Math.max(...sonuc.siralama.map((x) => x.p)) < 2) ? undefined : s.not || `${s.p < 0 ? 'eksi ' + -s.p : s.p} ${sonuc.birim}`} son={i === sonuc.siralama.length - 1} />)}
+            {benimSonuc && benimSonuc.yer === 1 && !sonuc.berabere && ortak !== 'puan' ? <Kutlama /> : null}
+            {sonuc.siralama.map((s, i) => <Satir key={i} simge={<KisiSimge n={masa.koltuklar[s.k].simge} />} e={`${ortak ? '' : `${s.yer}. `}${s.k === masa.ben ? 'Sen' : masa.koltuklar[s.k].ad}`} deger={o.id === 'satranc' || o.id === 'dama' || (sonuc.birim === 'oyun' && Math.max(...sonuc.siralama.map((x) => x.p)) < 2) ? undefined : s.not || `${s.p < 0 ? 'eksi ' + -s.p : s.p} ${sonuc.birim}`} son={i === sonuc.siralama.length - 1} />)}
             {olan ? <Yazi {...GIZLI} stil={{ marginTop: ARA.m }}>{olan}</Yazi> : null}
             {masa.kazanc ? <Yazi agirlik="kalin" renk={r.safran} stil={{ marginTop: ARA.m }}>{`Sıralamada ${masa.kazanc} puan aldın`}</Yazi> : null}
           </View>

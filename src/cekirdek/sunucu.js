@@ -15,7 +15,7 @@ const AD_KURALI = /^(?=.*[^_-])[A-Za-z0-9_çğıöşüÇĞİÖŞÜâîûÂÎÛ-]
 const kucuk = (s) => kucukHarf(String(s || '').trim());
 const o_canli = (m) => { const o = oyunBul(m.oyun); return !!(o.canli && o.canli(m.d)); };
 export const TURLAR = ['Çeyrek final', 'Yarı final', 'Final'];
-export const turnuvaOyunlari = () => OYUNLAR.filter((o) => o.enAz <= 2 && o.enCok >= 2 && (!o.sayilar || o.sayilar.includes(2)));
+export const turnuvaOyunlari = () => OYUNLAR.filter((o) => !o.ortak && o.enAz <= 2 && o.enCok >= 2 && (!o.sayilar || o.sayilar.includes(2)));
 export const seviye = (p) => Math.floor(Math.sqrt((p || 0) / 40)) + 1;
 export const seviyePuani = (s) => 40 * (s - 1) ** 2;
 
@@ -305,7 +305,7 @@ export class SunucuCekirdegi {
       if (!k.h || k.ayrildi || !this.hesaplar[k.h]) return;
       const x = this.hesaplar[k.h];
       const s = m.sonuc.siralama.find((q) => q.k === i);
-      const kazandi = s.yer === 1 && !m.sonuc.berabere && m.koltuklar.length > 1;
+      const kazandi = s.yer === 1 && !m.sonuc.berabere && m.koltuklar.length > 1 && m.sonuc.ortak !== 'puan';
       const p = (kazandi ? 30 : m.sonuc.berabere ? 15 : 10) * (insan > 1 ? 2 : 1);
       const once = x.puan;
       x.puan += p;

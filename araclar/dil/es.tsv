@@ -12551,3 +12551,766 @@ Bütün şövalyeler bu tur 8 güçlenir ya da halkalar bu tur kilitlenemez{0}	T
 Halkalar bu tur kilitlenemesin	Los anillos no se pueden bloquear este turno
 Kraliyet Fermanı, halkalar bu tur kilitlenemez	Decreto Real, los anillos no se pueden bloquear este turno
 Bütün şövalyeler bu tur 8 güçlenir ya da halkalar bu tur kilitlenemez	Todos los caballeros ganan 8 de fuerza este turno, o los anillos no se pueden bloquear este turno
+Oyun bitti. Kazandınız!	Fin de la partida. ¡Habéis ganado!
+Oyun bitti. Kaybettiniz.	Fin de la partida. Habéis perdido.
+Oyun bitti.	Fin de la partida.
+Önündekiler	Lo que viene
+Kabin donanımı	Equipo de la cabina
+Arızalar ve hava	Averías y clima
+Vagonlar	Vagones
+{0} ray	vía {0}
+ray yok	sin vía
+Makas sola, {0} ray	Aguja a la izquierda, vía {0}
+Makas sola, ray yok	Aguja a la izquierda, sin vía
+Düdük	Silbato
+Makas sağa, {0} ray	Aguja a la derecha, vía {0}
+Makas sağa, ray yok	Aguja a la derecha, sin vía
+Makinist	Maquinista
+Kumanda alanı	Zona de mando
+Kazandınız	Habéis ganado
+Kaybettiniz	Habéis perdido
+Tamamladınız	Habéis terminado
+Biri	Alguien
+Toplantı, {0}	Reunión, {0}
+{0}. {1}. Görev: {2}	{0}. {1}. Tarea: {2}
+Odadakiler	En la sala
+Görevin	Tu tarea
+Üstündeki izler	Rastros en ti
+Konağın durumu	Estado de la mansión
+Rolün	Tu papel
+yoldasın	de camino
+görev	tarea
+oy verdi	ha votado
+Sen, oyun	Tú, tu voto
+Sen, oy verdi	Tú, has votado
+{0}, oyun	{0}, tu voto
+{0}, oy verdi	{0}, ha votado
+Yolda	De camino
+sürüyor	en curso
+yapamazsın	no puedes
+başlat	empezar
+Görev	Tarea
+Neredeydim	Dónde estaba
+{0} söz	{0} frases
+Neredeydim, {0} söz hakkın var	Dónde estaba, te quedan {0} frases
+Atmayalım	A nadie
+Kimseyi atmayalım de	Di: no echemos a nadie
+Boş oy	Voto en blanco
+Boş oy, oyun	Voto en blanco, tu voto
+Boş oy ver	Votar en blanco
+Konuşulanlar	Lo dicho
+Konuşulanlar, {0} söz	Lo dicho, {0} frases
+Defterin	Tu cuaderno
+{0} not	{0} notas
+Defterin, {0} not	Tu cuaderno, {0} notas
+Görev: {0}, sürüyor	Tarea: {0}, en curso
+Görev: {0}	Tarea: {0}
+{0}, {1} hak	{0}, {1} usos
+{0}, {1}, {2} hakkın var	{0}, {1}, te quedan {2} usos
+Yetenek	Habilidad
+Yeteneğin yok	No tienes habilidad
+Bildir	Avisar
+ceset var	hay cadáver
+ceset yok	sin cadáver
+Cesedi bildir	Avisar del cadáver
+Bildir, ceset yok	Avisar, sin cadáver
+Kişiler	Personas
+karanlık	a oscuras
+{0} kişi burada	{0} personas aquí
+Kişiler, karanlık	Personas, a oscuras
+Kişiler, {0} kişi burada	Personas, {0} personas aquí
+Son Davetli	El último invitado
+Susturuldun	Estás silenciado
+Hayaletsin	Eres un fantasma
+{0} söz hakkın var	Te quedan {0} frases
+Zehirlendin, {0} saniye	Envenenado, {0} segundos
+Görevlerin bitti	Has terminado tus tareas
+bu odada	en esta sala
+{0} saniye önce	hace {0} segundos
+Karanlıktaki kişi	Persona en la oscuridad
+Bu odada kimse yok	No hay nadie en esta sala
+{0}, hangi odada?	{0}, ¿en qué sala?
+{0}, hangi iz?	{0}, ¿qué rastro?
+Oyunu ver	Votar a esta persona
+Şüphelim bu	Sospecho de esta persona
+Katil bu, gözümle gördüm	Es el asesino, lo vi yo
+Temiz	Inocente
+Bir odada gördüm	Le vi en una sala
+Üstünde iz vardı	Tenía un rastro
+Neredeydin?	¿Dónde estabas?
+Daha kimse konuşmadı	Nadie ha hablado todavía
+Katil ekibi konaktan temizlendi	El equipo asesino está fuera de la mansión
+Görevler bitti, çıkış açıldı, polis yolda	Tareas hechas, la salida está abierta, la policía viene
+Gün ağardı, polis konağa ulaştı	Amaneció, la policía llegó a la mansión
+Konak katillerin eline geçti	La mansión cayó en manos de los asesinos
+Elektrik, telefon ve kapı aynı anda kesildi, konak katillerin oldu	Luz, teléfono y puerta cortados a la vez, la mansión es de los asesinos
+Kışkırtıcı kendini attırdı	El Provocador logró que lo echaran
+Kasa Hırsızı mücevherlerle kaçtı	El Ladrón de cajas huyó con las joyas
+İntikamcı hedefine ulaştı	El Vengador alcanzó su objetivo
+{0}. {1} sürdü, {2} toplantı, {3} ölü.	{0}. Duró {1}, {2} reuniones, {3} muertos.
+Gerçek zamanlı gizli rol oyunu. Fırtınalı konakta görevlerini yap, sesleri ve izleri topla, katili oylamayla bul. Katil sensen yakalanma.	Juego de roles ocultos en tiempo real. Haz tus tareas en la mansión bajo la tormenta, reúne sonidos y rastros y vota al asesino. Si eres tú, que no te pillen.
+Herkese gizli bir rol gelir: konuk, katil ekibi ya da bağımsız. Dört ile altı kişide bir katil, yedi ve sekiz kişide bir katil ve bir suç ortağı vardır. Katil ekibi birbirini bilir.	Cada cual recibe un papel secreto: invitado, equipo asesino o independiente. De cuatro a seis personas hay un asesino; con siete u ocho, un asesino y un cómplice. El equipo asesino se conoce.
+Konuklar ortak görevleri bitirince ya da katil ekibini oylamayla atınca kazanır. Katiller sayıca konaktakilerin yarısına ulaşınca ya da elektrik, telefon ve kapı aynı anda kesikken kazanır. Bağımsızın kendi hedefi vardır, tek başına kazanır.	Los invitados ganan al terminar las tareas comunes o al echar al equipo asesino. Los asesinos ganan cuando son la mitad de los que quedan o cuando luz, teléfono y puerta están cortados a la vez. El independiente tiene su propio objetivo y gana solo.
+Konakta 8 oda var. Odalar arası yürümek 3 ile 4 saniye sürer. Her odada üç işlev, üstünde de sırayla gelen gizli görevlerin var. Görev düğmesi seni görevin odasına götürür, oradaysan işi başlatır.	La mansión tiene 8 salas. Ir de una a otra lleva de 3 a 4 segundos. Cada sala tiene tres acciones y tú tienes tareas secretas que llegan una a una. El botón de tarea te lleva a su sala; si ya estás allí, empieza el trabajo.
+Bir odadakiler birbirini, üstlerindeki izleri ve ne yaptıklarını görür. Girene ve çıkana dikkat et: yan odadan gelen ses hangi işin yapıldığını söyler ama kimin yaptığını söylemez.	Quienes están en la misma sala se ven, ven los rastros y lo que hace cada uno. Fíjate en quién entra y sale: un sonido de la sala de al lado dice qué se hizo, pero no quién.
+Karanlıkta kimse tanınmaz, yalnız kaç kişi olduğu bilinir. Elektrik Mahzen'den kesilir ve oradan açılır, kendiliğinden 20 saniyede gelir.	A oscuras no se reconoce a nadie, solo se sabe cuántos hay. La luz se corta y se da en la Bodega y vuelve sola a los 20 segundos.
+İzler: {0} Kış Bahçesi'nden geçende, {1} şömineyi ya da yanan defteri kullananda, {2} zehir hazırlayanda, {3} tabanca kullananda 40 saniye kalır.	Rastros: {0} en quien pasa por el Invernadero, {1} en quien usa la chimenea o quema el libro, {2} en quien prepara veneno, {3} en quien dispara. Duran 40 segundos.
+Baş Katil aynı odadaki kişiyi bıçakla, tabancayla ya da zehirle öldürür. Bıçak sessizdir, tabanca yan odalardan duyulur, zehir 12 saniye sonra öldürür. Odadaki öbür kişiler katili görür.	El Asesino jefe mata a alguien de su misma sala con cuchillo, pistola o veneno. El cuchillo es silencioso, la pistola se oye al lado y el veneno mata a los 12 segundos. Los demás de la sala ven al asesino.
+Cesedi bulan bildirirse toplantı başlar. Saat Kulesi'nin çanı da oyunda bir kez herkesi toplar. Toplantı en çok 45 saniyedir, herkes oy verince biter.	Cuando alguien avisa de un cadáver empieza una reunión. La campana de la Torre del Reloj también reúne a todos una vez por partida. La reunión dura 45 segundos como mucho y acaba cuando todos han votado.
+Toplantıda en çok üç söz söyleyebilirsin: nerede olduğun, kimi nerede gördüğün, kimde iz gördüğün, kimden şüphelendiğin. Boş oy en çoksa ya da oylar eşitse kimse atılmaz. Atılanın rolü açıklanır.	En la reunión puedes decir hasta tres cosas: dónde estabas, a quién viste y dónde, en quién viste un rastro y de quién sospechas. Si ganan los votos en blanco o hay empate, no se echa a nadie. Se revela el papel de quien sale.
+Ölen ve atılan konuk hayalet olur, bir görevini daha bitirebilir ama konuşamaz ve oy veremez.	El invitado que muere o es echado se vuelve fantasma y puede terminar una tarea más, pero no hablar ni votar.
+Baş Katil atılırsa suç ortağı onun yerine geçer. İntikamcının hedefi başkasının elinden ölürse intikamcı Kışkırtıcı olur.	Si echan al Asesino jefe, el cómplice ocupa su lugar. Si otro mata al objetivo del Vengador, el Vengador se convierte en Provocador.
+{0}: {1}. {2} saniyede bir.	{0}: {1}. Cada {2} segundos.
+{0}. {1} saniyede bir.	{0}. Cada {1} segundos.
+Konuk görevleri	Tareas de invitados
+Katil ve bağımsız görevleri	Tareas de asesinos e independientes
+Kasa Hırsızı görevleri	Tareas del Ladrón de cajas
+Bağımsız roller	Papeles independientes
+Fırtına kapıları kapattı. Roller dağıtıldı.	La tormenta cerró las puertas. Se repartieron los papeles.
+Toplantı sürüyor	Hay reunión
+Konakta keşif sürüyor	Todos exploran la mansión
+öldü	ha muerto
+atıldı, {0}	fuera, {0}
+Konak	Mansión
+{0}, hedef {1}	{0}, meta {1}
+Işıklar	Luces
+açık	encendido
+Telefon	Teléfono
+çalışıyor	funciona
+Çıkış kapısı	Puerta de salida
+Giriş Holü	Vestíbulo
+Giriş Holü'nde	en el Vestíbulo
+Giriş Holü'nden	del Vestíbulo
+Kütüphane	Biblioteca
+Kütüphane'de	en la Biblioteca
+Kütüphane'den	de la Biblioteca
+Çalışma Odası	Estudio
+Çalışma Odası'nda	en el Estudio
+Çalışma Odası'ndan	del Estudio
+Mahzen	Bodega
+Mahzen'de	en la Bodega
+Mahzen'den	de la Bodega
+Mutfak	Cocina
+Mutfak'ta	en la Cocina
+Mutfak'tan	de la Cocina
+Kış Bahçesi	Invernadero
+Kış Bahçesi'nde	en el Invernadero
+Kış Bahçesi'nden	del Invernadero
+Saat Kulesi'nde	en la Torre del Reloj
+Saat Kulesi'nden	de la Torre del Reloj
+Yemek Salonu	Comedor
+Yemek Salonu'nda	en el Comedor
+Yemek Salonu'ndan	del Comedor
+Hol	Hall
+Çalışma	Estudio
+Bahçe	Jardín
+Kule	Torre
+Yemek	Comedor
+Kilidi zorla	Forzar la cerradura
+Mühürlenen çıkış kapısını açar	Abre la salida sellada
+kilit zorlama sesi	ruido de cerradura forzada
+kapının kilidini zorluyor	está forzando la cerradura
+Kapıyı mühürle	Sellar la puerta
+Konukların ilerlemesini bir görev geriletir, çıkışı kapatır	Hace retroceder una tarea a los invitados y cierra la salida
+sürgü sesi	ruido de cerrojo
+kapıyla uğraşıyor	está con la puerta
+Paspasa bak	Mirar el felpudo
+Bahçeden çamurla geçenleri gösterir	Muestra quién pasó por el jardín con barro
+paspasa bakıyor	está mirando el felpudo
+Kasayı aç	Abrir la caja fuerte
+Son cinayetin gerçek izini söyler	Dice la pista real del último asesinato
+kasa sesi	ruido de caja fuerte
+kasayla uğraşıyor	está con la caja fuerte
+Gizli geçit	Pasadizo
+Çalışma Odası'na sessizce geçirir	Te lleva en silencio al Estudio
+kitaplığın arkasına geçti	se metió tras la estantería
+Mücevher çal	Robar una joya
+Kasa Hırsızı'nın ilk mücevheri	La primera joya del Ladrón de cajas
+Defteri oku	Leer el libro
+Son 20 saniyede bu odaya kaç kişinin girdiğini ve izlerini söyler	Dice cuántos entraron aquí en los últimos 20 segundos y sus rastros
+defteri okuyor	está leyendo el libro
+Defteri yak	Quemar el libro
+Telefonu keser, defteri siler, üstüne kül bulaşır	Corta el teléfono, borra el libro y te deja ceniza
+kâğıt sesi	ruido de papel
+defterle uğraşıyor	está con el libro
+Telefonu onar	Reparar el teléfono
+Kesilen telefonu bağlar	Vuelve a conectar la línea
+telefon sesi	ruido de teléfono
+telefonla uğraşıyor	está con el teléfono
+Şalteri kes	Cortar la luz
+20 saniye karanlık yapar	Deja todo a oscuras 20 segundos
+şalter sesi	ruido de interruptor
+şalterin başında	está en el interruptor
+Şalteri aç	Dar la luz
+Karanlığı bitirir	Acaba con la oscuridad
+Fıçıya gizlen	Esconderse tras un barril
+8 saniye saldırıdan saklar	Te oculta de ataques 8 segundos
+fıçıların arkasına gitti	se fue tras los barriles
+Zehri dök	Tirar el veneno
+Zehri 20 saniye kapatır	Impide preparar veneno 20 segundos
+şişe sesi	ruido de botellas
+şişeleri boşaltıyor	está vaciando las botellas
+Zehir hazırla	Preparar veneno
+Zehirli saldırı hazırlar, üstünde acı badem kokusu kalır	Prepara un ataque con veneno y te deja olor a almendra amarga
+şişelerle uğraşıyor	está con las botellas
+Çorba iç	Tomar sopa
+Zehri temizler	Cura el veneno
+tabak sesi	ruido de platos
+çorba içiyor	está tomando sopa
+Zemini incele	Examinar el suelo
+Son 30 saniyede bahçeden geçenleri sayar	Cuenta quién pasó por el jardín en los últimos 30 segundos
+yere bakıyor	está mirando el suelo
+Camı kır	Romper el cristal
+Bütün konakta duyulur, herkesi buraya çeker	Se oye en toda la mansión y atrae a todos aquí
+cam kırılma sesi	ruido de cristal roto
+camı kırdı	rompió el cristal
+Bitki topla	Recoger hierbas
+Şifacıya bir şifa hakkı verir	Da al Curandero una cura más
+yaprak sesi	ruido de hojas
+bitki topluyor	está recogiendo hierbas
+Çanı çal	Tocar la campana
+Oyunda bir kez herkesi toplantıya çağırır	Llama a todos a una reunión, una vez por partida
+çan sesi	sonido de campana
+çanı çalıyor	está tocando la campana
+Dişliyi onar	Reparar el engranaje
+Işıkları 35 saniye güçlendirir, şalter kesilemez	Refuerza las luces 35 segundos, no se puede cortar la luz
+dişli sesi	ruido de engranajes
+dişliyi onarıyor	está reparando el engranaje
+Gözetle	Vigilar
+Holden ve bahçeden son 15 saniyede geçenleri sayar	Cuenta quién pasó por el hall y el jardín en los últimos 15 segundos
+pencereden bakıyor	está mirando por la ventana
+Şöminede temizlen	Limpiarse en la chimenea
+Üstündeki izleri siler, kül bulaşır	Borra tus rastros, deja ceniza
+şömine sesi	ruido de chimenea
+şöminenin başında	está en la chimenea
+Şamdanları yak	Encender las velas
+Bu odada 30 saniye saldırı olmaz	Sin ataques en esta sala 30 segundos
+kibrit sesi	ruido de cerilla
+şamdanları yakıyor	está encendiendo las velas
+Masa altına bak	Mirar bajo la mesa
+Düşmüş bir iz arar	Busca una pista caída
+masanın altına bakıyor	está mirando bajo la mesa
+Dedektif	Detective
+Seçtiğin kişinin hangi odada olduğunu söyler	Dice en qué sala está la persona elegida
+Adli Tabip	Forense
+Cesedi incele	Examinar el cadáver
+Bulunduğun odadaki cesedin gerçek ölüm izini ve sahte izi ayırır	Distingue la pista real y la falsa del cadáver de tu sala
+Gözcü	Vigía
+Kapı dinle	Escuchar tras la puerta
+Seçtiğin odaya son 20 saniyede kaç kişinin girdiğini ve izlerini söyler	Dice cuántos entraron en la sala elegida en los últimos 20 segundos y sus rastros
+Seçtiğin kişiyi 15 saniye saldırıdan korur	Protege de ataques a la persona elegida 15 segundos
+Çilingir	Cerrajero
+Kilitle	Cerrar
+Seçtiğin odayı 12 saniye kilitler, giren çıkan olmaz	Cierra la sala elegida 12 segundos, nadie entra ni sale
+İyileştir	Curar
+Zehirlenen kişiyi kurtarır, 2 hakkın var	Salva a una persona envenenada, tienes 2 usos
+Mirasçı	Heredero
+Görevlerini yarı sürede yapar, oyu iki sayılır	Hace las tareas en la mitad de tiempo, su voto vale doble
+Baş Katil	Asesino jefe
+Öldür	Matar
+Aynı odadaki kişiyi öldürür. Bıçak sessizdir, tabanca yan odadan duyulur ve üstünde barut bırakır, zehir önce mutfakta hazırlanır	Mata a alguien de la misma sala. El cuchillo es silencioso, la pistola se oye al lado y te deja pólvora, el veneno se prepara antes en la cocina
+Sahtekâr	Impostor
+İzini aktar	Pasar tu rastro
+Üstündeki izi seçtiğin kişiye geçirir, Dedektif'i yanıltır, cesede sahte iz bırakır	Pasa tu rastro a la persona elegida, engaña al Detective y deja pistas falsas en los cadáveres
+Sabotajcı	Saboteador
+Uzaktan kes	Corte a distancia
+Bulunduğun yerden elektriği keser. Sabotajları yarı sürede yaparsın	Corta la luz desde donde estés. Haces los sabotajes en la mitad de tiempo
+Susturucu	Silenciador
+Sustur	Silenciar
+Seçtiğin kişi sıradaki toplantıda konuşamaz ve oy veremez, 2 hakkın var	La persona elegida no podrá hablar ni votar en la próxima reunión, tienes 2 usos
+Kasa Hırsızı	Ladrón de cajas
+Kaç	Huir
+Üç mücevheri çalınca Giriş Holü'nden kaçarsan tek başına kazanırsın	Roba tres joyas y huye por el Vestíbulo: ganas solo
+Kışkırtıcı	Provocador
+Gürültü çıkar	Hacer ruido
+Bulunduğun odadan şüpheli ses çıkarır. Oylamayla atılırsan tek başına kazanırsın	Hace un ruido sospechoso en tu sala. Si te echan por votación, ganas solo
+İntikamcı	Vengador
+Gizli hedefini öldürürsen tek başına kazanırsın, bir hakkın var. Hedefin başkasının elinden ölürse Kışkırtıcı olursun	Mata a tu objetivo secreto y ganas solo, tienes un intento. Si lo mata otro, te conviertes en Provocador
+Konuk	Invitado
+Katil ekibi	Equipo asesino
+Bağımsız	Independiente
+Kule dişlisini onar	Reparar el engranaje de la torre
+Zehirli şişeleri dök	Tirar las botellas de veneno
+Çıkış kilidini zorla	Forzar la cerradura de salida
+Sigortayı onar	Reparar el fusible
+Nadir bitki topla	Recoger una planta rara
+İmzaları karşılaştır	Comparar firmas
+Paspas çamurunu incele	Examinar el barro del felpudo
+Çan zincirini onar	Reparar la cadena de la campana
+Kör noktaya mum dik	Poner una vela en el punto ciego
+Ana şalteri kes	Cortar el interruptor general
+Şöminede iz sil	Borrar rastros en la chimenea
+Zehir kaynat	Cocer veneno
+Sahte eldiven bırak	Dejar un guante falso
+Çanı boz	Estropear la campana
+Sahte ayak izi çiz	Dejar huellas falsas
+Kasadaki mücevheri çal	Robar la joya de la caja fuerte
+Gümüş takımı çal	Robar la cubertería de plata
+Altın mührü çal	Robar el sello de oro
+zincir sesi	ruido de cadena
+çan zincirini onarıyor	está reparando la cadena de la campana
+mum dikiyor	está poniendo una vela
+kitapları karıştırıyor	está revolviendo los libros
+çanla uğraşıyor	está con la campana
+yere eğilmiş	está agachado en el suelo
+gümüşlerle uğraşıyor	está con la plata
+çekmece sesi	ruido de cajones
+çekmeceleri karıştırıyor	está revolviendo los cajones
+çamur	barro
+kül	ceniza
+acı badem kokusu	olor a almendra amarga
+barut kokusu	olor a pólvora
+kanlı eldiven	guante ensangrentado
+barut izi	marcas de pólvora
+zehir şişesi	frasco de veneno
+yırtık kumaş parçası	trozo de tela rasgada
+parmak izi	huella dactilar
+mürekkep lekesi	una mancha de tinta
+yağlı dişli izi	una marca de engranaje con aceite
+mum damlası	una gota de cera
+yanmış kibrit	una cerilla quemada
+çilingir maymuncuğu	una ganzúa
+kırık saat camı	un cristal de reloj roto
+ıslak paspas izi	una marca de felpudo mojado
+metal kasa çiziği	un arañazo de la caja fuerte
+Bıçak	Cuchillo
+Tabanca	Pistola
+kimse yok	nadie
+, izler: {0}	, rastros: {0}
+gürültü	ruido
+Rolün {0}	Tu papel: {0}
+Gizli hedefin {0}	Tu objetivo secreto es {0}
+{0}. Burada: {1}. Yerde ceset var: {2}	{0}. Aquí: {1}. Hay un cadáver en el suelo: {2}
+{0}. Burada: {1}	{0}. Aquí: {1}
+{0}. Karanlık, {1}. Yerde ceset var: {2}	{0}. A oscuras, {1}. Hay un cadáver en el suelo: {2}
+{0}. Karanlık, {1}	{0}. A oscuras, {1}
+{0}. Kimse yok. Yerde ceset var: {1}	{0}. No hay nadie. Hay un cadáver en el suelo: {1}
+{0}. Kimse yok	{0}. No hay nadie
+{0}, üstünde {1}	{0}, rastros: {1}
+{0} girdi, üstünde {1}	{0} entró, rastros: {1}
+{0} girdi	{0} entró
+{0} çıktı, {1} yönüne	{0} salió hacia {1}
+{0} çıktı	{0} salió
+{0} {1} geldi	Se oyó {1} {0}
+{0} boğuk bir silah sesi geldi	Un disparo ahogado {0}
+{0} boğuşma sesi geldi	Ruido de pelea {0}
+{0} kilitli	{0}: cerrado con llave
+Oda kilitlendi, 12 saniye çıkılmaz	La sala está cerrada, nadie sale en 12 segundos
+Görev bitti: {0}. Kalan {1}	Tarea hecha: {0}. Quedan {1}
+Görev bitti: {0}. Görevlerin bitti	Tarea hecha: {0}. Has terminado tus tareas
+Yeni görev: {0}, {1}	Nueva tarea: {0}, {1}
+Elektrik kesildi, konak karanlık	Se cortó la luz, la mansión está a oscuras
+Işıklar geldi	Volvió la luz
+Kule dişlisi onarıldı, ışıklar 35 saniye kesilemez	El engranaje de la torre está reparado, la luz no se puede cortar en 35 segundos
+Kış Bahçesi'nde cam kırıldı	Se rompió un cristal en el Invernadero
+Telefon hattı kesildi	Cortaron la línea de teléfono
+Telefon yeniden çalışıyor	El teléfono vuelve a funcionar
+Çıkış kapısı mühürlendi	La puerta de salida está sellada
+Çıkış kapısı açıldı	La puerta de salida está abierta
+{0} bir mücevher eksik	Falta una joya {0}
+Paspasta çamur: {0}	Barro en el felpudo: {0}
+Paspas temiz	El felpudo está limpio
+Karanlıkta defter okunmaz	A oscuras no se puede leer el libro
+Defter yakılmış	El libro está quemado
+Son 20 saniyede {0}	En los últimos 20 segundos: {0}
+Son 30 saniyede bahçeden geçen: {0}	Por el jardín en los últimos 30 segundos: {0}
+Son 15 saniyede holden {0}, bahçeden {1}	En los últimos 15 segundos, hall {0}, jardín {1}
+Kasadaki not: son cinayetin izi {0}	Nota en la caja, pista del último asesinato: {0}
+Kasa boş, daha cinayet yok	La caja está vacía, aún no hay asesinatos
+Masanın altında {0} buldun	Bajo la mesa encontraste {0}
+Masanın altı boş	No hay nada bajo la mesa
+Bitki topladın, üstüne çamur bulaştı	Recogiste hierbas y te manchaste de barro
+Zehir temizlendi	El veneno está curado
+Çorba içini ısıttı	La sopa te hizo entrar en calor
+Zehirli şişeler boşaldı	Las botellas de veneno están vacías
+Zehir hazır	El veneno está listo
+İzlerin silindi, üstüne kül bulaştı	Tus rastros se borraron, tienes ceniza
+Fıçının arkasındasın, 8 saniye güvendesin	Estás tras el barril, a salvo 8 segundos
+Şamdanlar yandı, bu oda 30 saniye güvenli	Las velas arden, esta sala es segura 30 segundos
+{0} şu an {1}	{0} está ahora {1}
+{0}, son 20 saniyede {1}	{0}, en los últimos 20 segundos {1}
+Gerçek iz: {0}. {1} sahte	Pista real: {0}. {1}, falsa
+Gerçek iz: {0}	Pista real: {0}
+{0} 15 saniye korunuyor	{0} tiene protección 15 segundos
+{0} 12 saniye kilitli	{0}: cerrado 12 segundos
+{0} iyileşti	{0} está a salvo
+Zehirden kurtuldun	Te libraste del veneno
+İzin {0} üstüne geçti	Tu rastro pasó a {0}
+{0} sıradaki toplantıda susacak	{0} callará en la próxima reunión
+Gürültü çıkardın	Hiciste ruido
+Hedefin öldü. Artık Kışkırtıcısın, kendini oylamayla attır	Tu objetivo murió. Ahora eres el Provocador, haz que te echen
+Baş Katil sensin artık	Ahora eres el Asesino jefe
+Ayakkabına çamur bulaştı	Te manchaste los zapatos de barro
+{0} öldü	{0} ha muerto
+{0} zehirlendi, birazdan düşer	{0} tiene veneno y caerá pronto
+{0} korunuyordu, saldırı tutmadı	{0} tenía protección, el ataque falló
+Sana saldırdılar, koruma seni kurtardı	Te atacaron, la protección te salvó
+Zehirlendin. 12 saniyede çorba iç ya da Şifacı'yı bul	Estás envenenado. Toma sopa en 12 segundos o busca al Curandero
+Öldün. Hayaletsin, bir görevini daha yapabilirsin	Has muerto. Eres un fantasma, puedes terminar una tarea más
+Karanlıkta biri {0} oyuncusunu öldürdü	A oscuras alguien mató a {0}
+{0}, {1} oyuncusunu öldürdü	{0} mató a {1}
+{0} yere yığıldı	{0} se desplomó
+Çanı çaldın. Toplantı başladı	Tocaste la campana. Empieza la reunión
+{0} çanı çaldı. Toplantı başladı	{0} tocó la campana. Empieza la reunión
+Ceset buldun: {0}, {1}, {2} ölmüş. Yanında {3} var. O sırada odaya giren: {4}. Başka ölü: {5}	Encontraste un cadáver: {0}, {1}, murió {2}. Al lado: {3}. Entraron en ese momento: {4}. También muertos: {5}
+Ceset buldun: {0}, {1}, {2} ölmüş. Yanında {3} var. O sırada odaya giren: {4}	Encontraste un cadáver: {0}, {1}, murió {2}. Al lado: {3}. Entraron en ese momento: {4}
+{0} ceset buldu: {1}, {2}, {3} ölmüş. Yanında {4} var. O sırada odaya giren: {5}. Başka ölü: {6}	{0} encontró un cadáver: {1}, {2}, murió {3}. Al lado: {4}. Entraron en ese momento: {5}. También muertos: {6}
+{0} ceset buldu: {1}, {2}, {3} ölmüş. Yanında {4} var. O sırada odaya giren: {5}	{0} encontró un cadáver: {1}, {2}, murió {3}. Al lado: {4}. Entraron en ese momento: {5}
+Şuradaydım: {0}	Yo estaba aquí: {0}
+{0} oyuncusunu {1} gördüm	Vi a {0} {1}
+Şüphelim {0}	Sospecho de {0}
+{0} temiz	{0} es inocente
+{0} üstünde {1} vardı	En {0} había {1}
+Katil {0}, gözümle gördüm	El asesino es {0}, lo vi yo
+Kimseyi atmayalım	No echemos a nadie
+Oy verdin	Has votado
+{0} oy verdi	{0} ha votado
+Susturuldun, bu toplantıda konuşamaz ve oy veremezsin	Estás silenciado, no puedes hablar ni votar en esta reunión
+Oylamaya 10 saniye	10 segundos para votar
+{0} oyla mahzene kilitlendin	Te encerraron en la bodega con {0} votos
+{0} {1} oyla mahzene kilitlendi. Rolü: {2}	{0} acabó en la bodega con {1} votos. Papel: {2}
+Kimse atılmadı	No echaron a nadie
+Oylar eşit, kimse atılmadı	Empate de votos, no echaron a nadie
+Keşif sürüyor	Sigue la exploración
+Önce kişi seç	Primero elige a alguien
+Seçtiğin kişi bu odada değil	La persona elegida no está en esta sala
+Burada ceset yok	Aquí no hay cadáver
+Şamdanlar yanıyor, burada saldırı olmaz	Las velas arden, aquí no se puede atacar
+Önce Mutfak'ta zehir hazırla	Primero prepara veneno en la Cocina
+Zehir döküldü, biraz bekle	Tiraron el veneno, espera un poco
+Kule ışıkları güçlü, şalter kesilmez	Las luces de la torre son fuertes, no se puede cortar la luz
+Üstünde iz yok	No tienes ningún rastro
+Kaçmak için üç mücevher ve Giriş Holü gerekir	Para huir necesitas tres joyas y estar en el Vestíbulo
+Çıkış mühürlü, önce kilidi zorla	La salida está sellada, primero fuerza la cerradura
+Bu odada zehirlenen yok	En esta sala no hay nadie envenenado
+Hakkın kalmadı	No te quedan usos
+Hedefin bu odada değil	Tu objetivo no está en esta sala
+Çan bir kez çalınır	La campana solo se toca una vez
+Şu an işe yaramaz	Ahora no sirve de nada
+Tren kaçıyor	El tren está desbocado
+Tren çarptı: {0}	El tren chocó: {0}
+Koçbaşı yardı: {0}	El ariete atravesó: {0}
+Vagon koptu, {0} kaldı	Vagón desenganchado, quedan {0}
+Yardım lokomotifine kanca takıldı	El gancho agarró la locomotora de ayuda
+Kazan patlamak üzere	La caldera está a punto de explotar
+{0} kilometre kaldı, hız {1}	quedan {0} kilómetros, velocidad {1}
+Son {0} kilometre, hız {1}	Últimos {0} kilómetros, velocidad {1}
+{0} kilometre geçildi	{0} kilómetros recorridos
+Tren rampada durdu	El tren se detuvo en la rampa
+Rampaya çok hızlı girildi, tren istasyona çakıldı	Entró muy rápido en la rampa y el tren se estrelló en la estación
+Tren dağıldı ve raydan çıktı	El tren se deshizo y descarriló
+Kazan patladı	La caldera explotó
+Yük patladı	La carga explotó
+{0}. {1} kilometre gidildi. {2} sürdü, {3} çarpışma.	{0}. {1} kilómetros recorridos. Duró {2}, {3} choques.
+{0}. Hız {1}, sağlık {2}. {3} sürdü, {4} çarpışma.	{0}. Velocidad {1}, salud {2}. Duró {3}, {4} choques.
+{0}. Hız {1}, sınır 25. {2} sürdü, {3} çarpışma.	{0}. Velocidad {1}, límite 25. Duró {2}, {3} choques.
+{0}. {1} kilometre kalmıştı. {2} sürdü, {3} çarpışma.	{0}. Faltaban {1} kilómetros. Duró {2}, {3} choques.
+{0} sağlık, hız {1}, {2} vagon, makas {3} saniye. {4}	{0} de salud, velocidad {1}, {2} vagones, aguja {3} segundos. {4}
+{0}. {1} tane	{0}. {1} unidades
+{0}. {1} saniyede bir	{0}. Cada {1} segundos
+Gerçek zamanlı kaçak tren. Tek başına ya da aynı trende üç kişiye kadar, engellerden kaç, kazanı soğut ve treni durdur.	Tren desbocado en tiempo real. En solitario o hasta tres en el mismo tren: esquiva obstáculos, enfría la caldera y detén el tren.
+Frenleri boşalmış tren üç rayda gidiyor. 20 kilometre sonundaki rampaya en çok 25 hızla girersen tren durur ve kazanırsın. Birden çok kişiyseniz aynı trendesiniz, birlikte kazanır ya da kaybedersiniz.	Un tren sin frenos corre por tres vías. Si entras en la rampa tras 20 kilómetros a 25 o menos, el tren para y ganas. Si sois varios, vais en el mismo tren y ganáis o perdéis juntos.
+Sağlık bitince, kazan basıncı 100 olup 4 saniye düşmeyince ya da rampaya 25 üstü hızla girilince oyun biter. Sonsuz kaçakta rampa yoktur, en uzağa giden puan toplar.	La partida acaba si se agota la salud, si la presión sigue en 100 durante 4 segundos o si entras en la rampa a más de 25. La huida sin fin no tiene rampa, la distancia da puntos.
+İlerideki engel birkaç saniye önce söylenir: önün kapalıysa hangi rayın açık olduğu da okunur. Sesi engelin bulunduğu yandan gelir. Makasla açık raya geç.	El obstáculo se anuncia unos segundos antes: si tu vía está cortada, también oyes cuál está libre. Su sonido viene del lado donde está. Cambia a una vía libre.
+Treni kazan basıncı iter. Basınç kendiliğinden yükselir, yükseldikçe tren hızlanır. Tahliye ve soğutma basıncı, fren ve çapa hızı düşürür. Rampaya düşük basınçla girmek gerekir.	La presión de la caldera empuja el tren. Sube sola y, cuanto más alta, más rápido va el tren. La purga y el enfriado bajan la presión; el freno y el ancla, la velocidad. Entra en la rampa con poca presión.
+Fren, tahliye ve vagon koparma her trende vardır. Öbür yedi donanımdan dördünü seçersin.	Todos los trenes tienen freno, purga y desenganche. De los otros siete eliges cuatro.
+Raylar buzluyken fren kumsuz tutmaz. Kum fırtınası freni tıkar, tahliye açar. Donmuş makası ısıtıcı çözer, ısıtıcı yoksa makas 1,5 saniye zorlanarak döner.	Con hielo el freno no agarra sin arena. La tormenta de arena atasca el freno, la purga lo libera. El calentador descongela la aguja; sin él, la aguja tarda 1,5 segundos.
+Yanan vagon koparılır ya da köpükle söndürülür. Gevşeyen vagon 7 saniye içinde koparılmazsa devrilir ve hasar verir.	Un vagón en llamas se desengancha o se apaga con espuma. Un vagón suelto vuelca y hace daño si no se desengancha en 7 segundos.
+İstasyon, su kulesi, tamir ekibi gibi yerlerden söylenen hızın altında geçersen yardım alırsın. Rayı söylenen yardımlar için o raya geç.	Pasa por la estación, la torre de agua o el equipo de reparación por debajo de la velocidad anunciada y recibirás ayuda. Si se nombra una vía, cambia a ella.
+Düdük hayvan sürüsünü dağıtır, geçitte sıkışan kamyonu uyarır ve köyde puan kazandırır.	El silbato dispersa el ganado, avisa al camión atascado en el paso y da puntos en el pueblo.
+Üç kişide makinist makası, düdüğü, koçbaşını ve çapayı; teknisyen freni, tahliyeyi, soğutmayı, kumu ve ısıtıcıyı; vagon sorumlusu vagonları, kancayı ve köpüğü yönetir. İki kişide vagon işleri ikinizindir.	Con tres personas, el maquinista lleva aguja, silbato, ariete y ancla; el técnico, freno, purga, enfriado, arena y calentador; el encargado de vagones, vagones, gancho y espuma. Con dos, compartís lo de los vagones.
+Ekran okuyucuyla ortadaki alanda tek parmak yeter: sola ve sağa çekmek makas, aşağı çekmek fren ya da tahliye, yukarı çekmek o an işe yarayan donanım, dokunmak düdüktür. Aynı işler alttaki düğmelerde de vardır.	Con lector de pantalla basta un dedo en el centro: deslizar a los lados es la aguja; abajo, freno o purga; arriba, lo que ayude en ese momento; tocar, el silbato. Los botones de abajo hacen lo mismo.
+Tren: {0}	Tren: {0}
+Engeller	Obstáculos
+Yol ve hava	Vía y clima
+Arızalar	Averías
+Fırsatlar	Oportunidades
+Hat	Línea
+Sonsuz kaçak	Huida sin fin
+Uyarı süresi	Tiempo de aviso
+Trenin frenleri boşaldı.	El tren perdió los frenos.
+Tren: {0}.	Tren: {0}.
+Donanım: {0}.	Equipo: {0}.
+{0} donanımını seçti	eligió {0}
+Tren yola çıkıyor.	El tren arranca.
+Tren yola çıkıyor. Görevin: {0}.	El tren arranca. Tu puesto: {0}.
+Kazan basıncı	Presión de la caldera
+Sağlık	Salud
+Gidilen yol	Distancia recorrida
+Kalan yol	Distancia restante
+Trenini seç	Elige tu tren
+{0} donanımı seç	Elige el {0} equipo
+İlk	Primer
+Son	Último
+Rastgele tren	Tren al azar
+e{0}hazir	e{0}hazir
+Hazır donanım	Equipo preparado
+Yolcu Ekspresi	Expreso de pasajeros
+Makasa çok çabuk girer, çarpışma hasarı yüzde 20 fazladır	Cambia de vía muy rápido, los choques hacen un 20 por ciento más de daño
+Ağır Kömür Devi	Gigante del carbón
+Ağaç, vagon ve kamyonu yarı hasarla ezer, frenleri yüzde 15 zayıftır	Aplasta árboles, vagones y camiones con la mitad de daño, frenos un 15 por ciento más débiles
+Kimyasal Tanker	Cisterna química
+Yan rüzgârda 110 üstü hızda iki kat hasar alır, kazanı yüzde 85 üstündeyken çarparsa patlar	Con viento lateral a más de 110 recibe el doble de daño; explota si choca con la caldera por encima del 85 por ciento
+Askeri Mühimmat Treni	Tren de municiones
+Doğa hasarını yarı alır, vagon yangını 6 saniyede söndürülmezse patlar	Recibe la mitad de daño de la naturaleza, explota si un vagón arde más de 6 segundos
+Buzkıran Lokomotif	Locomotora rompehielos
+Buzda freni yarı tutar, donmuş makas yarı sürede çözülür, tünelde ve sıcak vadide kazanı çabuk ısınır	En hielo el freno agarra a medias, la aguja se descongela en la mitad de tiempo, la caldera se calienta rápido en túneles y valles cálidos
+Altın Zırhlısı	Blindado del oro
+En dayanıklı tren, dolu işlemez, makası en yavaşı	El tren más resistente, el granizo no le afecta, la aguja más lenta
+Manyetik Hızlı Ekspres	Expreso magnético
+En hızlı tren, freni ve çapası yüzde 25 güçlüdür, buhar tahliyesi yavaşlatmaz	El tren más rápido, freno y ancla un 25 por ciento más fuertes, la purga no lo frena
+Eski Buharlı Posta Treni	Viejo correo de vapor
+Tahliye basıncı 25 düşürür, valfi sık tıkanır	La purga baja la presión 25, la válvula se atasca a menudo
+Nükleer Atık Konvoyu	Convoy de residuos nucleares
+Koparılan her vagon puanı 150 düşürür	Cada vagón desenganchado quita 150 puntos
+Çelik Döküm Yük Treni	Carguero de acería
+Sıcak ve yokuş yarı etkiler, koparılan vagon freni yüzde 16 güçlendirir	El calor y las pendientes afectan la mitad, cada vagón suelto refuerza el freno un 16 por ciento
+Hızı 18 düşürür	Baja la velocidad 18
+Tahliye	Purga
+Basıncı 22, hızı 10 düşürür	Baja la presión 22 y la velocidad 10
+Vagon kopar	Soltar vagón
+Treni hafifletir, frenleri kalıcı yüzde 12 güçlendirir	Aligera el tren, refuerza los frenos un 12 por ciento para siempre
+Kum	Arena
+Isıtıcı	Calentador
+Donmuş makası 1,2 saniyede çözer	Descongela la aguja en 1,2 segundos
+Soğutma	Enfriado
+Basıncı 35 düşürür	Baja la presión 35
+Koçbaşı	Ariete
+5 saniye açık kalır, bir engeli 15 hasarla yarar	Dura 5 segundos, atraviesa un obstáculo con 15 de daño
+Kanca	Gancho
+Yardım lokomotifinin yanındaki raydayken hızı 35 düşürür	Junto a la locomotora de ayuda baja la velocidad 35
+Köpük	Espuma
+Yangını söndürür	Apaga el fuego
+Çapa	Ancla
+Hızı 30 düşürür	Baja la velocidad 30
+Teknisyen	Técnico
+Vagon sorumlusu	Encargado de vagones
+Karşıdan gelen tren	Tren de frente
+Kaya çöküntüsü	Desprendimiento
+Donmuş makas	Aguja congelada
+Kırık köprü	Puente roto
+Terk edilmiş vagon	Vagón abandonado
+Açık makas tuzağı	Trampa de aguja
+çıkmaz ray	vía muerta
+Yanan ahşap köprü	Puente de madera en llamas
+yanan köprü	puente en llamas
+Devrilmiş çam ağacı	Pino caído
+ağaç	árbol
+Serseri vagon	Vagón descontrolado
+serseri vagon	vagón descontrolado
+Kırık ray ek yeri	Junta de raíl rota
+kırık ray	raíl roto
+Dik yokuş inişi	Bajada empinada
+Ray buzlanması	Raíles helados
+Kör sis	Niebla cerrada
+Çığ	Alud
+çığ	alud
+Şiddetli yan rüzgâr	Fuerte viento lateral
+Dolu fırtınası	Granizada
+Kar savrulması	Ventisca
+Şimşekli fırtına	Tormenta eléctrica
+Sıcak kuru vadi	Valle cálido y seco
+Kazan basıncı zirvesi	Pico de presión
+Balata yangını	Fuego en las pastillas
+Gevşeyen vagon kancası	Enganche suelto
+Tıkalı buhar valfi	Válvula atascada
+Fren hortumu patlaması	Manguera de freno rota
+Rulman ısınması	Rodamiento caliente
+Far sönmesi	Faro fundido
+Telsiz cızırtısı	Ruido en la radio
+Sinyal lambası bozulması	Semáforo averiado
+Ray kaynak bozukluğu	Mala soldadura del raíl
+Yardım lokomotifi	Locomotora de ayuda
+Tehlike altındaki istasyon	Estación en peligro
+Kum ve su istasyonu	Estación de arena y agua
+Su kulesi	Torre de agua
+Helikopter ikmali	Suministro en helicóptero
+Ters eğim tırmanışı	Subida
+Yavaşlatma şeridi	Banda rugosa
+Köprü tamir ekibi	Equipo de reparación del puente
+Terk edilmiş kömür deposu	Depósito de carbón abandonado
+Hız limiti tabelası	Señal de velocidad
+Karanlık tünel	Túnel oscuro
+Çift makas kavşağı	Cruce de doble aguja
+Geçitte sıkışmış kamyon	Camión atascado en el paso
+Yüksek gerilim hattı	Línea de alta tensión
+elektrikli tel	cable eléctrico
+Hayvan sürüsü	Rebaño
+sürü	rebaño
+Yönlendirme makası	Aguja de desvío
+Köy hemzemin geçidi	Paso a nivel del pueblo
+Çifte kaya çöküntüsü	Doble desprendimiento
+Acil kum yatağı	Lecho de arena
+Güvenli durdurma rampası	Rampa de frenado segura
+açık ray {0}	vía libre {0}
+Frenler boşaldı, tren kaçıyor	Sin frenos, el tren está desbocado
+Önün kapalı, {0}: {1}	Vía cortada, {0}: {1}
+{0}, yolun açık: {1}	{0}, tu vía está libre: {1}
+Önün kapalı	Vía cortada
+Vagon oturdu, {0}	El vagón se paró, {0}
+Makas seni {0} raya çekiyor, orası çıkmaz	La aguja te lleva a la vía {0}, no tiene salida
+Karşı tren teğet geçti	El tren de frente te pasó rozando
+Çarptın: {0}. {1} hasar	Chocaste: {0}. {1} de daño
+Koçbaşı yardı: {0}. {1} hasar	El ariete atravesó: {0}. {1} de daño
+Yanan köprüden hasarsız geçtin	Cruzaste el puente en llamas sin daños
+Sürü dağıldı	El rebaño se dispersó
+Kamyon raydan çekildi	El camión dejó la vía
+Sağda ray yok	No hay vía a la derecha
+Solda ray yok	No hay vía a la izquierda
+Makas donmuş, zorlanıyor	La aguja está helada, cuesta moverla
+Makas çözüldü	La aguja se descongeló
+Hız {0}	Velocidad {0}
+Buzda fren tutmadı	El freno no agarró en el hielo
+Fren kumla tıkalı, tahliye açar	El freno está lleno de arena, la purga lo libera
+Basınç {0}, fren açıldı	Presión {0}, el freno está libre
+Basınç {0}	Presión {0}
+Valf tıkalıydı, açıldı. 3 saniye sonra yeniden bas	La válvula estaba atascada y ya se abrió. Pulsa otra vez en 3 segundos
+Vagon koptu, {0} kaldı. Fren güçlendi	Vagón suelto, quedan {0}. El freno es más fuerte
+Kum döküldü	Arena echada
+Isıtıcı çalışıyor	El calentador funciona
+Koçbaşı açık	El ariete está fuera
+Kanca takıldı, hız {0}	Gancho agarrado, velocidad {0}
+Kanca boşa gitti	El gancho falló
+Yangın söndü	El fuego se apagó
+Çapa atıldı, hız {0}	Ancla echada, velocidad {0}
+Makas dondu	La aguja se congeló
+Dik yokuş, hız artıyor	Pendiente, la velocidad sube
+Ray buzlu, fren kumsuz tutmaz	Raíles helados, el freno no agarra sin arena
+Sis bastı, uyarılar geç gelir	Entró la niebla, los avisos llegan tarde
+Yan rüzgâr, 110 altına in	Viento lateral, baja de 110
+Rüzgâr sarstı, {0} hasar	El viento sacudió el tren, {0} de daño
+Kum fırtınası, fren tıkandı	Tormenta de arena, freno atascado
+Dolu yağdı, {0} hasar	Granizo, {0} de daño
+Dolu yağdı, zırh tuttu	Granizo, el blindaje aguantó
+Kar savruluyor, makas ağırlaştı	Ventisca, la aguja va pesada
+Şimşek çaktı, çapa 4 saniye çalışmaz	Cayó un rayo, el ancla no funciona 4 segundos
+Sıcak vadi, kazan çabuk ısınır	Valle cálido, la caldera se calienta rápido
+Tırmanış, tren yavaşlıyor	Subida, el tren frena
+Basınç fırladı, {0}	La presión se disparó, {0}
+Balata alev aldı	Las pastillas arden
+Vagon {0} yanıyor	El vagón {0} está en llamas
+Yangın kendi söndü	El fuego se apagó solo
+Son vagon gevşedi, 7 saniyede kopar	El último vagón está suelto, se soltará en 7 segundos
+Son vagon devrildi, {0} hasar	El último vagón volcó, {0} de daño
+Buhar valfi tıkandı	La válvula de vapor está atascada
+Fren hortumu patladı, fren gecikecek	La manguera del freno reventó, el freno tardará
+Rulman ısındı, 120 altına in	El rodamiento está caliente, baja de 120
+Far söndü, engelleri sesinden bul	El faro se apagó, localiza los obstáculos por el sonido
+Telsiz kesildi	La radio se cortó
+Sinyal bozuk, uyarılar gecikir	El semáforo falla, los avisos se retrasan
+Bozuk ray, {0} hasar	Raíl en mal estado, {0} de daño
+Yardım lokomotifi geliyor, {0} raya geç	Viene una locomotora de ayuda, pasa a la vía {0}
+Yardım lokomotifi yanında, kancayı at	La locomotora de ayuda está a tu lado, lanza el gancho
+Yardım lokomotifi geride kaldı	La locomotora de ayuda quedó atrás
+{0}, {1} altına in ve düdük çal	{0}, baja de {1} y toca el silbato
+{0}, {1} altına in	{0}, baja de {1}
+{0}, {1} rayda	{0}, vía {1}
+Kaçtı: {0}	Se escapó: {0}
+İstasyondan 1 kum ve 1 soğutma aldın	La estación te dio 1 arena y 1 enfriado
+1 kum aldın, kazan soğudu	Recibiste 1 arena, la caldera se enfrió
+Su kulesi kazanı soğuttu, basınç {0}	La torre de agua enfrió la caldera, presión {0}
+Helikopter bıraktı: {0}	El helicóptero soltó: {0}
+Tırtıklı ray, hız {0}	Banda rugosa, velocidad {0}
+Tamir ekibi 20 sağlık verdi	El equipo de reparación dio 20 de salud
+Hurdayla 15 sağlık onardın	Reparaste 15 de salud con chatarra
+Köylüler el salladı, 150 puan	Los vecinos saludaron, 150 puntos
+Doğru makas, yol 1 kilometre kısaldı	Aguja correcta, el trayecto es 1 kilómetro más corto
+Yanlış makas, yol 1 kilometre uzadı	Aguja equivocada, el trayecto es 1 kilómetro más largo
+Kum yatağı, hız {0}	Lecho de arena, velocidad {0}
+Kazan basıncı yüksek	La presión de la caldera es alta
+Kazan patlayacak, 4 saniye	La caldera va a explotar, 4 segundos
+Sağlık yüzde 30 altında	Salud por debajo del 30 por ciento
+{0} kilometre. 20 sağlık ve 1 {1}	{0} kilómetros. 20 de salud y 1 {1}
+{0} {1} saniye sonra	{0} en {1} segundos
+{0}: {1} ray	{0}: vía {1}
+{0}, üstünde {1}, {2}	{0}, rastros: {1}, {2}
+hakkın bitti	sin usos
+{0} yolundasın	De camino a {0}
+Yoldasın	Estás de camino
+Karanlık, burada {0} kişi daha var	A oscuras, hay {0} personas más
+Karanlık, kimse yok	A oscuras, no hay nadie
+Odada yalnızsın	No hay nadie más en la sala
+{0}. Yerde ceset var: {1}. Şamdanlar {2} saniye yanacak. Oda {3} saniye kilitli	{0}. Hay un cadáver en el suelo: {1}. Las velas arden {2} segundos. Sala cerrada {3} segundos
+{0}. Yerde ceset var: {1}. Şamdanlar {2} saniye yanacak	{0}. Hay un cadáver en el suelo: {1}. Las velas arden {2} segundos
+{0}. Yerde ceset var: {1}. Oda {2} saniye kilitli	{0}. Hay un cadáver en el suelo: {1}. Sala cerrada {2} segundos
+{0}. Yerde ceset var: {1}	{0}. Hay un cadáver en el suelo: {1}
+{0}. Şamdanlar {1} saniye yanacak. Oda {2} saniye kilitli	{0}. Las velas arden {1} segundos. Sala cerrada {2} segundos
+{0}. Şamdanlar {1} saniye yanacak	{0}. Las velas arden {1} segundos
+{0}. Oda {1} saniye kilitli	{0}. Sala cerrada {1} segundos
+Yeni görev {0} saniye sonra	Nueva tarea en {0} segundos
+Görevler {0}, hedef {1}. Karanlık, {2} saniye. Telefon çalışıyor. Çıkış kapısı açık. {3}	Tareas {0}, meta {1}. A oscuras, {2} segundos. El teléfono funciona. La salida está abierta. {3}
+Görevler {0}, hedef {1}. Karanlık, {2} saniye. Telefon çalışıyor. Çıkış kapısı mühürlü. {3}	Tareas {0}, meta {1}. A oscuras, {2} segundos. El teléfono funciona. La salida está sellada. {3}
+Görevler {0}, hedef {1}. Karanlık, {2} saniye. Telefon kesik. Çıkış kapısı açık. {3}	Tareas {0}, meta {1}. A oscuras, {2} segundos. El teléfono está cortado. La salida está abierta. {3}
+Görevler {0}, hedef {1}. Karanlık, {2} saniye. Telefon kesik. Çıkış kapısı mühürlü. {3}	Tareas {0}, meta {1}. A oscuras, {2} segundos. El teléfono está cortado. La salida está sellada. {3}
+Görevler {0}, hedef {1}. Işıklar açık. Telefon çalışıyor. Çıkış kapısı açık. {2}	Tareas {0}, meta {1}. Hay luz. El teléfono funciona. La salida está abierta. {2}
+Görevler {0}, hedef {1}. Işıklar açık. Telefon çalışıyor. Çıkış kapısı mühürlü. {2}	Tareas {0}, meta {1}. Hay luz. El teléfono funciona. La salida está sellada. {2}
+Görevler {0}, hedef {1}. Işıklar açık. Telefon kesik. Çıkış kapısı açık. {2}	Tareas {0}, meta {1}. Hay luz. El teléfono está cortado. La salida está abierta. {2}
+Görevler {0}, hedef {1}. Işıklar açık. Telefon kesik. Çıkış kapısı mühürlü. {2}	Tareas {0}, meta {1}. Hay luz. El teléfono está cortado. La salida está sellada. {2}
+Çan daha çalınmadı	La campana aún no ha sonado
+Çan çalındı	La campana ya sonó
+{0}, {1}. {2}. {3}, {4}. Hedefin {5}. Ekibin: {6}	{0}, {1}. {2}. {3}, {4}. Tu objetivo es {5}. Tu equipo: {6}
+{0}, {1}. {2}. {3}, {4}. Hedefin {5}	{0}, {1}. {2}. {3}, {4}. Tu objetivo es {5}
+{0}, {1}. {2}. {3}, {4}. Ekibin: {5}	{0}, {1}. {2}. {3}, {4}. Tu equipo: {5}
+{0}, {1}. {2}. Hedefin {3}. Ekibin: {4}	{0}, {1}. {2}. Tu objetivo es {3}. Tu equipo: {4}
+{0}, {1}. {2}. Hedefin {3}	{0}, {1}. {2}. Tu objetivo es {3}
+{0}, {1}. {2}. Ekibin: {3}	{0}, {1}. {2}. Tu equipo: {3}
+. Mücevher {0}	. Joyas {0}
+{0} saniye, {1} kişi oy verdi	{0} segundos, {1} personas han votado
+makas donmuş	aguja helada
+dik yokuş	pendiente
+buzlu ray	raíles helados
+yan rüzgâr	viento lateral
+kum fırtınası	tormenta de arena
+şimşek	rayos
+sıcak vadi	valle cálido
+tırmanış	subida
+rulman sıcak	rodamiento caliente
+far sönük	faro apagado
+telsiz kesik	radio cortada
+sinyal bozuk	semáforo averiado
+tünel	túnel
+{0} kilometre kaldı	quedan {0} kilómetros
+{0} kilometre gittin	{0} kilómetros recorridos
+{0} rayda {1}, {2} saniye	{1} en la vía {0}, {2} segundos
+{0} raylarda {1}, {2} saniye	{1} en las vías {0}, {2} segundos
+{0}, {1} ray, {2} saniye	{0}, vía {1}, {2} segundos
+{0}, {1} altı hız, {2} saniye	{0}, velocidad por debajo de {1}, {2} segundos
+{0} ray, hız {1}, basınç {2}	vía {0}, velocidad {1}, presión {2}
+Sağlık {0}. {1}	Salud {0}. {1}
+Önün açık	Vía libre
+{0} bitti, {1} tane	{0} agotado, quedan {1}
+{0} {1} saniye, {2} tane	{0} {1} segundos, quedan {2}
+{0} {1} saniye	{0} {1} segundos
+{0} hazır, {1} tane	{0} listo, quedan {1}
+balata yanıyor	pastillas en llamas
+vagon {0} yanıyor	vagón {0} en llamas
+son vagon gevşek	último vagón suelto
+valf tıkalı	válvula atascada
+koçbaşı açık	ariete fuera
+Arıza yok	Sin averías
+{0} vagon var, {1} vagon koptu	{0} vagones, {1} sueltos
+{0} vagon var	{0} vagones
+. İzler: {0}	. Rastros: {0}
+{0} tarafındaydım	Yo estaba aquí, {0}
+ekibinden	de tu equipo
+hedefin	tu objetivo
+{0}, hız sınırı {1}, {2} saniye	{0}, límite {1}, {2} segundos
+{0}: bitti	{0}: agotado
+{0}: {1} saniye, {2} tane	{0}: {1} segundos, quedan {2}
+{0}: {1} saniye	{0}: {1} segundos
+{0}: hazır, {1} tane	{0}: listo, quedan {1}
+{0}: hazır	{0}: listo
+pvad{0}	asesino jefe
+baş katil	forense
+adli tabip	ladrón de cajas
+kasa hırsızı	cortado
+kesik	nieve
+kar	granizo
+dolu	vagón
+boş vagon	vagón vacío
+5 saniye buzda ve kaygan rayda freni tam tutturur	Durante 5 segundos el freno agarra del todo en hielo y raíles resbaladizos
+Serseri vagon durdu, {0}	El vagón descontrolado se paró, {0}
+{0}, bekliyor	{0}, en espera
+Görev: bekliyor, sürüyor	Tarea: en espera, en curso
+Görev: bekliyor	Tarea: en espera
+{0}, bekliyor, {1} hakkın var	{0}, en espera, te quedan {1} usos

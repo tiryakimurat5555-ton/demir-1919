@@ -3,7 +3,7 @@
 # Ortak ve sık sesler tek dosyadır: paket açılamazsa onlar çalar. Yeni oyunun kart sesleri de PAKETLI'ye eklenmeli.
 import os, glob, re, hashlib, json
 B = os.path.dirname(os.path.abspath(__file__)); KOK = os.path.dirname(os.path.dirname(B)); C = os.path.join(KOK, 'assets', 'ses'); H = os.path.join(KOK, 'assets', 'paket')
-PAKETLI = re.compile(r'(kd\d|kg\d|v[ksorhp]\d|vc|d[agkzem]\d|u[kdongxl]\d|y[bugqosk]\d|yt\d|hp|q[a-z]|w[a-z]\d|j[a-z]\d|x[hsdvkta]\d|z[bvdaok]\d|pv[a-z]|rh[a-z])')
+PAKETLI = re.compile(r'(kd\d|kg\d|v[ksorhp]\d|vc|d[agkzem]\d|u[kdongxl]\d|y[bugqosk]\d|yt\d|hp|q[a-z]|w[a-z]\d|j[a-z]\d|x[hsdvkta]\d|z[bvdaok]\d|pv[a-z]|rh[a-z]|mk[a-z]|sn[a-z])')
 def listele():
     A = {os.path.basename(f)[:-4]: os.path.basename(f) for f in sorted(glob.glob(C + '/*.*'))}; G = {}
     for a in A:

@@ -12553,3 +12553,766 @@ Bütün şövalyeler bu tur 8 güçlenir ya da halkalar bu tur kilitlenemez{0}	A
 Halkalar bu tur kilitlenemesin	Rings can't be locked this turn
 Kraliyet Fermanı, halkalar bu tur kilitlenemez	Royal Decree, rings can't be locked this turn
 Bütün şövalyeler bu tur 8 güçlenir ya da halkalar bu tur kilitlenemez	All knights gain 8 strength this turn, or rings can't be locked this turn
+Oyun bitti. Kazandınız!	Game over. You won!
+Oyun bitti. Kaybettiniz.	Game over. You lost.
+Oyun bitti.	Game over.
+Önündekiler	Ahead of you
+Kabin donanımı	Cab equipment
+Arızalar ve hava	Faults and weather
+Vagonlar	Wagons
+{0} ray	{0} track
+ray yok	no track
+Makas sola, {0} ray	Switch left, {0} track
+Makas sola, ray yok	Switch left, no track
+Düdük	Whistle
+Makas sağa, {0} ray	Switch right, {0} track
+Makas sağa, ray yok	Switch right, no track
+Makinist	Train Driver
+Kumanda alanı	Control area
+Kazandınız	You won
+Kaybettiniz	You lost
+Tamamladınız	You finished
+Biri	Someone
+Toplantı, {0}	Meeting, {0}
+{0}. {1}. Görev: {2}	{0}. {1}. Task: {2}
+Odadakiler	In the room
+Görevin	Your task
+Üstündeki izler	Traces on you
+Konağın durumu	State of the mansion
+Rolün	Your role
+yoldasın	on your way
+görev	task
+oy verdi	voted
+Sen, oyun	You, your vote
+Sen, oy verdi	You, voted
+{0}, oyun	{0}, your vote
+{0}, oy verdi	{0}, voted
+Yolda	On the way
+sürüyor	in progress
+yapamazsın	you can't
+başlat	start
+Görev	Task
+Neredeydim	Where I was
+{0} söz	{0} statements
+Neredeydim, {0} söz hakkın var	Where I was, you have {0} statements left
+Atmayalım	Skip it
+Kimseyi atmayalım de	Say: let's not eject anyone
+Boş oy	Blank vote
+Boş oy, oyun	Blank vote, your vote
+Boş oy ver	Cast a blank vote
+Konuşulanlar	What was said
+Konuşulanlar, {0} söz	What was said, {0} statements
+Defterin	Your notebook
+{0} not	{0} notes
+Defterin, {0} not	Your notebook, {0} notes
+Görev: {0}, sürüyor	Task: {0}, in progress
+Görev: {0}	Task: {0}
+{0}, {1} hak	{0}, {1} uses
+{0}, {1}, {2} hakkın var	{0}, {1}, {2} uses left
+Yetenek	Ability
+Yeteneğin yok	You have no ability
+Bildir	Report
+ceset var	body here
+ceset yok	no body
+Cesedi bildir	Report the body
+Bildir, ceset yok	Report, no body
+Kişiler	People
+karanlık	dark
+{0} kişi burada	{0} people here
+Kişiler, karanlık	People, dark
+Kişiler, {0} kişi burada	People, {0} people here
+Son Davetli	Last Guest
+Susturuldun	You've been silenced
+Hayaletsin	You're a ghost
+{0} söz hakkın var	You have {0} statements left
+Zehirlendin, {0} saniye	Poisoned, {0} seconds
+Görevlerin bitti	Your tasks are done
+bu odada	in this room
+{0} saniye önce	{0} seconds ago
+Karanlıktaki kişi	Person in the dark
+Bu odada kimse yok	Nobody is in this room
+{0}, hangi odada?	{0}, in which room?
+{0}, hangi iz?	{0}, which trace?
+Oyunu ver	Vote for them
+Şüphelim bu	This is my suspect
+Katil bu, gözümle gördüm	This is the killer, I saw it
+Temiz	Clean
+Bir odada gördüm	I saw them in a room
+Üstünde iz vardı	They had a trace on them
+Neredeydin?	Where were you?
+Daha kimse konuşmadı	Nobody has spoken yet
+Katil ekibi konaktan temizlendi	The killer team is gone from the mansion
+Görevler bitti, çıkış açıldı, polis yolda	Tasks done, the exit is open, police on the way
+Gün ağardı, polis konağa ulaştı	Day broke, the police reached the mansion
+Konak katillerin eline geçti	The mansion fell to the killers
+Elektrik, telefon ve kapı aynı anda kesildi, konak katillerin oldu	Power, phone and door were cut at once, the mansion belongs to the killers
+Kışkırtıcı kendini attırdı	The Provoker got themselves ejected
+Kasa Hırsızı mücevherlerle kaçtı	The Safecracker escaped with the jewels
+İntikamcı hedefine ulaştı	The Avenger reached their target
+{0}. {1} sürdü, {2} toplantı, {3} ölü.	{0}. It took {1}, {2} meetings, {3} dead.
+Gerçek zamanlı gizli rol oyunu. Fırtınalı konakta görevlerini yap, sesleri ve izleri topla, katili oylamayla bul. Katil sensen yakalanma.	Real-time hidden role game. Do your tasks in a stormy mansion, gather sounds and traces, vote out the killer. If the killer is you, don't get caught.
+Herkese gizli bir rol gelir: konuk, katil ekibi ya da bağımsız. Dört ile altı kişide bir katil, yedi ve sekiz kişide bir katil ve bir suç ortağı vardır. Katil ekibi birbirini bilir.	Everyone gets a secret role: guest, killer team or independent. With four to six people there is one killer, with seven or eight one killer and one accomplice. The killer team know each other.
+Konuklar ortak görevleri bitirince ya da katil ekibini oylamayla atınca kazanır. Katiller sayıca konaktakilerin yarısına ulaşınca ya da elektrik, telefon ve kapı aynı anda kesikken kazanır. Bağımsızın kendi hedefi vardır, tek başına kazanır.	Guests win by finishing the shared tasks or voting out the killer team. Killers win when they are half of those left, or when power, phone and door are cut at the same time. An independent has their own goal and wins alone.
+Konakta 8 oda var. Odalar arası yürümek 3 ile 4 saniye sürer. Her odada üç işlev, üstünde de sırayla gelen gizli görevlerin var. Görev düğmesi seni görevin odasına götürür, oradaysan işi başlatır.	The mansion has 8 rooms. Walking between rooms takes 3 to 4 seconds. Each room has three actions, and you have secret tasks that arrive one by one. The task button takes you to the room of the task; if you are there, it starts the work.
+Bir odadakiler birbirini, üstlerindeki izleri ve ne yaptıklarını görür. Girene ve çıkana dikkat et: yan odadan gelen ses hangi işin yapıldığını söyler ama kimin yaptığını söylemez.	People in a room see each other, the traces on them and what they do. Watch who comes and goes: a sound from the next room tells you which work was done, not who did it.
+Karanlıkta kimse tanınmaz, yalnız kaç kişi olduğu bilinir. Elektrik Mahzen'den kesilir ve oradan açılır, kendiliğinden 20 saniyede gelir.	Nobody can be recognized in the dark, you only know how many there are. Power is cut and restored in the Cellar and comes back by itself after 20 seconds.
+İzler: {0} Kış Bahçesi'nden geçende, {1} şömineyi ya da yanan defteri kullananda, {2} zehir hazırlayanda, {3} tabanca kullananda 40 saniye kalır.	Traces: {0} on those who pass the Winter Garden, {1} on those who use the fireplace or burn the ledger, {2} on those who brew poison, {3} on those who fire a gun. They last 40 seconds.
+Baş Katil aynı odadaki kişiyi bıçakla, tabancayla ya da zehirle öldürür. Bıçak sessizdir, tabanca yan odalardan duyulur, zehir 12 saniye sonra öldürür. Odadaki öbür kişiler katili görür.	The Head Killer kills someone in the same room with a knife, a gun or poison. The knife is silent, the gun is heard next door, poison kills after 12 seconds. Anyone else in the room sees the killer.
+Cesedi bulan bildirirse toplantı başlar. Saat Kulesi'nin çanı da oyunda bir kez herkesi toplar. Toplantı en çok 45 saniyedir, herkes oy verince biter.	When someone reports a body, a meeting starts. The bell in the Clock Tower also gathers everyone once per game. A meeting lasts 45 seconds at most and ends when all have voted.
+Toplantıda en çok üç söz söyleyebilirsin: nerede olduğun, kimi nerede gördüğün, kimde iz gördüğün, kimden şüphelendiğin. Boş oy en çoksa ya da oylar eşitse kimse atılmaz. Atılanın rolü açıklanır.	In a meeting you can say up to three things: where you were, whom you saw where, on whom you saw a trace, whom you suspect. If blank votes lead or the vote is tied, nobody is ejected. The role of the ejected person is revealed.
+Ölen ve atılan konuk hayalet olur, bir görevini daha bitirebilir ama konuşamaz ve oy veremez.	A guest who dies or is ejected becomes a ghost and can finish one more task, but cannot speak or vote.
+Baş Katil atılırsa suç ortağı onun yerine geçer. İntikamcının hedefi başkasının elinden ölürse intikamcı Kışkırtıcı olur.	If the Head Killer is ejected, the accomplice takes over. If someone else kills the Avenger's target, the Avenger becomes the Provoker.
+{0}: {1}. {2} saniyede bir.	{0}: {1}. Every {2} seconds.
+{0}. {1} saniyede bir.	{0}. Every {1} seconds.
+Konuk görevleri	Guest tasks
+Katil ve bağımsız görevleri	Killer and independent tasks
+Kasa Hırsızı görevleri	Safecracker tasks
+Bağımsız roller	Independent roles
+Fırtına kapıları kapattı. Roller dağıtıldı.	The storm shut the doors. Roles were dealt.
+Toplantı sürüyor	A meeting is on
+Konakta keşif sürüyor	Everyone is exploring the mansion
+öldü	dead
+atıldı, {0}	ejected, {0}
+Konak	Mansion
+{0}, hedef {1}	{0}, goal {1}
+Işıklar	Lights
+açık	on
+Telefon	Phone
+çalışıyor	working
+Çıkış kapısı	Exit door
+Giriş Holü	Entrance Hall
+Giriş Holü'nde	in the Entrance Hall
+Giriş Holü'nden	from the Entrance Hall
+Kütüphane	Library
+Kütüphane'de	in the Library
+Kütüphane'den	from the Library
+Çalışma Odası	Study
+Çalışma Odası'nda	in the Study
+Çalışma Odası'ndan	from the Study
+Mahzen	Cellar
+Mahzen'de	in the Cellar
+Mahzen'den	from the Cellar
+Mutfak	Kitchen
+Mutfak'ta	in the Kitchen
+Mutfak'tan	from the Kitchen
+Kış Bahçesi	Winter Garden
+Kış Bahçesi'nde	in the Winter Garden
+Kış Bahçesi'nden	from the Winter Garden
+Saat Kulesi'nde	in the Clock Tower
+Saat Kulesi'nden	from the Clock Tower
+Yemek Salonu	Dining Room
+Yemek Salonu'nda	in the Dining Room
+Yemek Salonu'ndan	from the Dining Room
+Hol	Hall
+Çalışma	Study
+Bahçe	Garden
+Kule	Tower
+Yemek	Dining
+Kilidi zorla	Force the lock
+Mühürlenen çıkış kapısını açar	Opens the sealed exit door
+kilit zorlama sesi	the sound of a lock being forced
+kapının kilidini zorluyor	is forcing the lock of the door
+Kapıyı mühürle	Seal the door
+Konukların ilerlemesini bir görev geriletir, çıkışı kapatır	Sets the guests back one task and closes the exit
+sürgü sesi	the sound of a bolt
+kapıyla uğraşıyor	is busy with the door
+Paspasa bak	Check the doormat
+Bahçeden çamurla geçenleri gösterir	Shows who passed the garden and has mud
+paspasa bakıyor	is looking at the doormat
+Kasayı aç	Open the safe
+Son cinayetin gerçek izini söyler	Tells the real clue of the last murder
+kasa sesi	the sound of a safe
+kasayla uğraşıyor	is busy with the safe
+Gizli geçit	Secret passage
+Çalışma Odası'na sessizce geçirir	Takes you silently to the Study
+kitaplığın arkasına geçti	slipped behind the bookcase
+Mücevher çal	Steal a jewel
+Kasa Hırsızı'nın ilk mücevheri	The Safecracker's first jewel
+Defteri oku	Read the ledger
+Son 20 saniyede bu odaya kaç kişinin girdiğini ve izlerini söyler	Tells how many entered this room in the last 20 seconds and their traces
+defteri okuyor	is reading the ledger
+Defteri yak	Burn the ledger
+Telefonu keser, defteri siler, üstüne kül bulaşır	Cuts the phone, wipes the ledger, leaves ash on you
+kâğıt sesi	the sound of paper
+defterle uğraşıyor	is busy with the ledger
+Telefonu onar	Repair the phone
+Kesilen telefonu bağlar	Reconnects the phone line
+telefon sesi	the sound of a telephone
+telefonla uğraşıyor	is busy with the phone
+Şalteri kes	Cut the power
+20 saniye karanlık yapar	Makes it dark for 20 seconds
+şalter sesi	the sound of a power switch
+şalterin başında	is at the power switch
+Şalteri aç	Restore the power
+Karanlığı bitirir	Ends the darkness
+Fıçıya gizlen	Hide behind a barrel
+8 saniye saldırıdan saklar	Hides you from attacks for 8 seconds
+fıçıların arkasına gitti	went behind the barrels
+Zehri dök	Pour out the poison
+Zehri 20 saniye kapatır	Shuts poison off for 20 seconds
+şişe sesi	the sound of bottles
+şişeleri boşaltıyor	is emptying the bottles
+Zehir hazırla	Brew poison
+Zehirli saldırı hazırlar, üstünde acı badem kokusu kalır	Prepares a poison attack, leaves a bitter almond smell on you
+şişelerle uğraşıyor	is busy with the bottles
+Çorba iç	Eat soup
+Zehri temizler	Cures poison
+tabak sesi	the sound of dishes
+çorba içiyor	is eating soup
+Zemini incele	Examine the ground
+Son 30 saniyede bahçeden geçenleri sayar	Counts who passed the garden in the last 30 seconds
+yere bakıyor	is looking at the ground
+Camı kır	Break the glass
+Bütün konakta duyulur, herkesi buraya çeker	Heard in the whole mansion, draws everyone here
+cam kırılma sesi	the sound of breaking glass
+camı kırdı	broke the glass
+Bitki topla	Pick herbs
+Şifacıya bir şifa hakkı verir	Gives the Healer one more cure
+yaprak sesi	the rustle of leaves
+bitki topluyor	is picking herbs
+Çanı çal	Ring the bell
+Oyunda bir kez herkesi toplantıya çağırır	Calls everyone to a meeting, once per game
+çan sesi	the sound of a bell
+çanı çalıyor	is ringing the bell
+Dişliyi onar	Repair the gear
+Işıkları 35 saniye güçlendirir, şalter kesilemez	Strengthens the lights for 35 seconds, power cannot be cut
+dişli sesi	the sound of gears
+dişliyi onarıyor	is repairing the gear
+Gözetle	Keep watch
+Holden ve bahçeden son 15 saniyede geçenleri sayar	Counts who passed the hall and the garden in the last 15 seconds
+pencereden bakıyor	is looking out of the window
+Şöminede temizlen	Clean up at the fireplace
+Üstündeki izleri siler, kül bulaşır	Wipes the traces on you, leaves ash
+şömine sesi	the sound of the fireplace
+şöminenin başında	is at the fireplace
+Şamdanları yak	Light the candles
+Bu odada 30 saniye saldırı olmaz	No attacks in this room for 30 seconds
+kibrit sesi	the strike of a match
+şamdanları yakıyor	is lighting the candles
+Masa altına bak	Look under the table
+Düşmüş bir iz arar	Searches for a dropped clue
+masanın altına bakıyor	is looking under the table
+Dedektif	Detective
+Seçtiğin kişinin hangi odada olduğunu söyler	Tells which room the chosen person is in
+Adli Tabip	Coroner
+Cesedi incele	Examine the body
+Bulunduğun odadaki cesedin gerçek ölüm izini ve sahte izi ayırır	Tells the real clue of the body in your room from the fake one
+Gözcü	Lookout
+Kapı dinle	Listen at the door
+Seçtiğin odaya son 20 saniyede kaç kişinin girdiğini ve izlerini söyler	Tells how many entered the chosen room in the last 20 seconds and their traces
+Seçtiğin kişiyi 15 saniye saldırıdan korur	Protects the chosen person from attacks for 15 seconds
+Çilingir	Locksmith
+Kilitle	Lock
+Seçtiğin odayı 12 saniye kilitler, giren çıkan olmaz	Locks the chosen room for 12 seconds, nobody gets in or out
+İyileştir	Heal
+Zehirlenen kişiyi kurtarır, 2 hakkın var	Saves a poisoned person, you have 2 uses
+Mirasçı	Heir
+Görevlerini yarı sürede yapar, oyu iki sayılır	Does tasks in half the time, their vote counts twice
+Baş Katil	Head Killer
+Öldür	Kill
+Aynı odadaki kişiyi öldürür. Bıçak sessizdir, tabanca yan odadan duyulur ve üstünde barut bırakır, zehir önce mutfakta hazırlanır	Kills someone in the same room. The knife is silent, the gun is heard next door and leaves gunpowder on you, poison must first be brewed in the kitchen
+Sahtekâr	Impostor
+İzini aktar	Pass on your trace
+Üstündeki izi seçtiğin kişiye geçirir, Dedektif'i yanıltır, cesede sahte iz bırakır	Moves the trace on you to the chosen person, misleads the Detective, leaves a fake clue on bodies
+Sabotajcı	Saboteur
+Uzaktan kes	Cut from afar
+Bulunduğun yerden elektriği keser. Sabotajları yarı sürede yaparsın	Cuts the power from where you are. You do sabotage in half the time
+Susturucu	Silencer
+Sustur	Silence
+Seçtiğin kişi sıradaki toplantıda konuşamaz ve oy veremez, 2 hakkın var	The chosen person cannot speak or vote in the next meeting, you have 2 uses
+Kasa Hırsızı	Safecracker
+Kaç	Escape
+Üç mücevheri çalınca Giriş Holü'nden kaçarsan tek başına kazanırsın	Steal three jewels, then escape through the Entrance Hall and you win alone
+Kışkırtıcı	Provoker
+Gürültü çıkar	Make noise
+Bulunduğun odadan şüpheli ses çıkarır. Oylamayla atılırsan tek başına kazanırsın	Makes a suspicious sound in your room. If you are voted out, you win alone
+İntikamcı	Avenger
+Gizli hedefini öldürürsen tek başına kazanırsın, bir hakkın var. Hedefin başkasının elinden ölürse Kışkırtıcı olursun	Kill your secret target and you win alone, you have one try. If someone else kills your target, you become the Provoker
+Konuk	Guest
+Katil ekibi	Killer team
+Bağımsız	Independent
+Kule dişlisini onar	Repair the tower gear
+Zehirli şişeleri dök	Pour out the poison bottles
+Çıkış kilidini zorla	Force the exit lock
+Sigortayı onar	Repair the fuse
+Nadir bitki topla	Pick a rare plant
+İmzaları karşılaştır	Compare signatures
+Paspas çamurunu incele	Examine the mud on the mat
+Çan zincirini onar	Repair the bell chain
+Kör noktaya mum dik	Put a candle in the blind spot
+Ana şalteri kes	Cut the main power
+Şöminede iz sil	Burn traces in the fireplace
+Zehir kaynat	Boil poison
+Sahte eldiven bırak	Leave a fake glove
+Çanı boz	Break the bell
+Sahte ayak izi çiz	Make fake footprints
+Kasadaki mücevheri çal	Steal the jewel in the safe
+Gümüş takımı çal	Steal the silverware
+Altın mührü çal	Steal the gold seal
+zincir sesi	the rattle of a chain
+çan zincirini onarıyor	is repairing the bell chain
+mum dikiyor	is placing a candle
+kitapları karıştırıyor	is rummaging through the books
+çanla uğraşıyor	is busy with the bell
+yere eğilmiş	is bent down to the ground
+gümüşlerle uğraşıyor	is busy with the silver
+çekmece sesi	the sound of drawers
+çekmeceleri karıştırıyor	is rummaging through the drawers
+çamur	mud
+kül	ash
+acı badem kokusu	bitter almond smell
+barut kokusu	gunpowder smell
+kanlı eldiven	bloody glove
+barut izi	gunpowder marks
+zehir şişesi	poison bottle
+yırtık kumaş parçası	torn piece of cloth
+parmak izi	fingerprint
+mürekkep lekesi	an ink stain
+yağlı dişli izi	an oily gear mark
+mum damlası	a drop of wax
+yanmış kibrit	a burnt match
+çilingir maymuncuğu	a locksmith's pick
+kırık saat camı	broken watch glass
+ıslak paspas izi	a wet doormat mark
+metal kasa çiziği	a scratch from the safe
+Bıçak	Knife
+Tabanca	Gun
+kimse yok	nobody
+, izler: {0}	, traces: {0}
+gürültü	noise
+Rolün {0}	You are the {0}
+Gizli hedefin {0}	Your secret target is {0}
+{0}. Burada: {1}. Yerde ceset var: {2}	{0}. Here: {1}. A body on the floor: {2}
+{0}. Burada: {1}	{0}. Here: {1}
+{0}. Karanlık, {1}. Yerde ceset var: {2}	{0}. Dark, {1}. A body on the floor: {2}
+{0}. Karanlık, {1}	{0}. Dark, {1}
+{0}. Kimse yok. Yerde ceset var: {1}	{0}. Nobody here. A body on the floor: {1}
+{0}. Kimse yok	{0}. Nobody here
+{0}, üstünde {1}	{0}, traces: {1}
+{0} girdi, üstünde {1}	{0} came in, traces: {1}
+{0} girdi	{0} came in
+{0} çıktı, {1} yönüne	{0} left towards the {1}
+{0} çıktı	{0} left
+{0} {1} geldi	You heard {1} {0}
+{0} boğuk bir silah sesi geldi	A muffled gunshot {0}
+{0} boğuşma sesi geldi	The sound of a struggle {0}
+{0} kilitli	{0} is locked
+Oda kilitlendi, 12 saniye çıkılmaz	The room is locked, nobody leaves for 12 seconds
+Görev bitti: {0}. Kalan {1}	Task done: {0}. {1} left
+Görev bitti: {0}. Görevlerin bitti	Task done: {0}. Your tasks are finished
+Yeni görev: {0}, {1}	New task: {0}, {1}
+Elektrik kesildi, konak karanlık	Power is cut, the mansion is dark
+Işıklar geldi	The lights are back
+Kule dişlisi onarıldı, ışıklar 35 saniye kesilemez	The tower gear is repaired, the lights can't be cut for 35 seconds
+Kış Bahçesi'nde cam kırıldı	Glass broke in the Winter Garden
+Telefon hattı kesildi	The phone line is cut
+Telefon yeniden çalışıyor	The phone works again
+Çıkış kapısı mühürlendi	The exit door is sealed
+Çıkış kapısı açıldı	The exit door is open
+{0} bir mücevher eksik	A jewel is missing {0}
+Paspasta çamur: {0}	Mud on the mat: {0}
+Paspas temiz	The mat is clean
+Karanlıkta defter okunmaz	The ledger can't be read in the dark
+Defter yakılmış	The ledger was burned
+Son 20 saniyede {0}	In the last 20 seconds: {0}
+Son 30 saniyede bahçeden geçen: {0}	Passed the garden in the last 30 seconds: {0}
+Son 15 saniyede holden {0}, bahçeden {1}	In the last 15 seconds, hall {0}, garden {1}
+Kasadaki not: son cinayetin izi {0}	A note in the safe: the clue of the last murder is {0}
+Kasa boş, daha cinayet yok	The safe is empty, no murder yet
+Masanın altında {0} buldun	Under the table you found {0}
+Masanın altı boş	Nothing under the table
+Bitki topladın, üstüne çamur bulaştı	You picked herbs and got mud on you
+Zehir temizlendi	The poison is cured
+Çorba içini ısıttı	The soup warmed you up
+Zehirli şişeler boşaldı	The poison bottles are empty
+Zehir hazır	The poison is ready
+İzlerin silindi, üstüne kül bulaştı	Your traces are gone, you have ash on you
+Fıçının arkasındasın, 8 saniye güvendesin	You're behind the barrel, safe for 8 seconds
+Şamdanlar yandı, bu oda 30 saniye güvenli	The candles are lit, this room is safe for 30 seconds
+{0} şu an {1}	{0} is {1} right now
+{0}, son 20 saniyede {1}	{0}, in the last 20 seconds {1}
+Gerçek iz: {0}. {1} sahte	Real clue: {0}. {1} is fake
+Gerçek iz: {0}	Real clue: {0}
+{0} 15 saniye korunuyor	{0} is protected for 15 seconds
+{0} 12 saniye kilitli	{0} is locked for 12 seconds
+{0} iyileşti	{0} is healed
+Zehirden kurtuldun	You're cured of the poison
+İzin {0} üstüne geçti	Your trace moved to {0}
+{0} sıradaki toplantıda susacak	{0} will be silent in the next meeting
+Gürültü çıkardın	You made noise
+Hedefin öldü. Artık Kışkırtıcısın, kendini oylamayla attır	Your target is dead. You're the Provoker now, get yourself voted out
+Baş Katil sensin artık	You're the Head Killer now
+Ayakkabına çamur bulaştı	You got mud on your shoes
+{0} öldü	{0} is dead
+{0} zehirlendi, birazdan düşer	{0} is poisoned and will drop soon
+{0} korunuyordu, saldırı tutmadı	{0} was protected, the attack failed
+Sana saldırdılar, koruma seni kurtardı	You were attacked, the protection saved you
+Zehirlendin. 12 saniyede çorba iç ya da Şifacı'yı bul	You're poisoned. Eat soup within 12 seconds or find the Healer
+Öldün. Hayaletsin, bir görevini daha yapabilirsin	You died. You're a ghost, you can finish one more task
+Karanlıkta biri {0} oyuncusunu öldürdü	In the dark someone killed {0}
+{0}, {1} oyuncusunu öldürdü	{0} killed {1}
+{0} yere yığıldı	{0} collapsed
+Çanı çaldın. Toplantı başladı	You rang the bell. The meeting begins
+{0} çanı çaldı. Toplantı başladı	{0} rang the bell. The meeting begins
+Ceset buldun: {0}, {1}, {2} ölmüş. Yanında {3} var. O sırada odaya giren: {4}. Başka ölü: {5}	You found a body: {0}, {1}, died {2}. Next to it: {3}. Entered the room at that time: {4}. Also dead: {5}
+Ceset buldun: {0}, {1}, {2} ölmüş. Yanında {3} var. O sırada odaya giren: {4}	You found a body: {0}, {1}, died {2}. Next to it: {3}. Entered the room at that time: {4}
+{0} ceset buldu: {1}, {2}, {3} ölmüş. Yanında {4} var. O sırada odaya giren: {5}. Başka ölü: {6}	{0} found a body: {1}, {2}, died {3}. Next to it: {4}. Entered the room at that time: {5}. Also dead: {6}
+{0} ceset buldu: {1}, {2}, {3} ölmüş. Yanında {4} var. O sırada odaya giren: {5}	{0} found a body: {1}, {2}, died {3}. Next to it: {4}. Entered the room at that time: {5}
+Şuradaydım: {0}	I was here: {0}
+{0} oyuncusunu {1} gördüm	I saw {0} {1}
+Şüphelim {0}	My suspect is {0}
+{0} temiz	{0} is innocent
+{0} üstünde {1} vardı	On {0} there was {1}
+Katil {0}, gözümle gördüm	The killer is {0}, I saw it myself
+Kimseyi atmayalım	Let's not eject anyone
+Oy verdin	You voted
+{0} oy verdi	{0} voted
+Susturuldun, bu toplantıda konuşamaz ve oy veremezsin	You've been silenced, you can't speak or vote in this meeting
+Oylamaya 10 saniye	10 seconds to vote
+{0} oyla mahzene kilitlendin	{0} votes locked you in the cellar
+{0} {1} oyla mahzene kilitlendi. Rolü: {2}	{0} was locked in the cellar with {1} votes. Role: {2}
+Kimse atılmadı	Nobody was ejected
+Oylar eşit, kimse atılmadı	The votes are tied, nobody was ejected
+Keşif sürüyor	Exploring goes on
+Önce kişi seç	Choose a person first
+Seçtiğin kişi bu odada değil	The person you chose is not in this room
+Burada ceset yok	There's no body here
+Şamdanlar yanıyor, burada saldırı olmaz	The candles are burning, no attacks here
+Önce Mutfak'ta zehir hazırla	Brew poison in the Kitchen first
+Zehir döküldü, biraz bekle	The poison was poured out, wait a little
+Kule ışıkları güçlü, şalter kesilmez	The tower lights are strong, power can't be cut
+Üstünde iz yok	There's no trace on you
+Kaçmak için üç mücevher ve Giriş Holü gerekir	To escape you need three jewels and the Entrance Hall
+Çıkış mühürlü, önce kilidi zorla	The exit is sealed, force the lock first
+Bu odada zehirlenen yok	Nobody in this room is poisoned
+Hakkın kalmadı	You have no uses left
+Hedefin bu odada değil	Your target is not in this room
+Çan bir kez çalınır	The bell rings only once
+Şu an işe yaramaz	That's no use right now
+Tren kaçıyor	The train is running away
+Tren çarptı: {0}	The train hit: {0}
+Koçbaşı yardı: {0}	The plow broke through: {0}
+Vagon koptu, {0} kaldı	Wagon uncoupled, {0} left
+Yardım lokomotifine kanca takıldı	The hook caught the helper engine
+Kazan patlamak üzere	The boiler is about to explode
+{0} kilometre kaldı, hız {1}	{0} kilometers left, speed {1}
+Son {0} kilometre, hız {1}	Last {0} kilometers, speed {1}
+{0} kilometre geçildi	{0} kilometers passed
+Tren rampada durdu	The train stopped on the ramp
+Rampaya çok hızlı girildi, tren istasyona çakıldı	The ramp was taken too fast, the train crashed into the station
+Tren dağıldı ve raydan çıktı	The train fell apart and left the rails
+Kazan patladı	The boiler exploded
+Yük patladı	The cargo exploded
+{0}. {1} kilometre gidildi. {2} sürdü, {3} çarpışma.	{0}. {1} kilometers covered. It took {2}, {3} crashes.
+{0}. Hız {1}, sağlık {2}. {3} sürdü, {4} çarpışma.	{0}. Speed {1}, health {2}. It took {3}, {4} crashes.
+{0}. Hız {1}, sınır 25. {2} sürdü, {3} çarpışma.	{0}. Speed {1}, limit 25. It took {2}, {3} crashes.
+{0}. {1} kilometre kalmıştı. {2} sürdü, {3} çarpışma.	{0}. {1} kilometers were left. It took {2}, {3} crashes.
+{0} sağlık, hız {1}, {2} vagon, makas {3} saniye. {4}	{0} health, speed {1}, {2} wagons, switch {3} seconds. {4}
+{0}. {1} tane	{0}. {1} pieces
+{0}. {1} saniyede bir	{0}. Every {1} seconds
+Gerçek zamanlı kaçak tren. Tek başına ya da aynı trende üç kişiye kadar, engellerden kaç, kazanı soğut ve treni durdur.	Real-time runaway train. Alone or up to three on the same train, dodge obstacles, cool the boiler and stop the train.
+Frenleri boşalmış tren üç rayda gidiyor. 20 kilometre sonundaki rampaya en çok 25 hızla girersen tren durur ve kazanırsın. Birden çok kişiyseniz aynı trendesiniz, birlikte kazanır ya da kaybedersiniz.	A train without brakes runs on three tracks. Enter the ramp after 20 kilometers at speed 25 or less and the train stops, you win. If there are several of you, you're on the same train and win or lose together.
+Sağlık bitince, kazan basıncı 100 olup 4 saniye düşmeyince ya da rampaya 25 üstü hızla girilince oyun biter. Sonsuz kaçakta rampa yoktur, en uzağa giden puan toplar.	The game ends when health runs out, when boiler pressure stays at 100 for 4 seconds, or when you enter the ramp faster than 25. The endless run has no ramp, distance earns points.
+İlerideki engel birkaç saniye önce söylenir: önün kapalıysa hangi rayın açık olduğu da okunur. Sesi engelin bulunduğu yandan gelir. Makasla açık raya geç.	An obstacle ahead is announced a few seconds early: if your way is blocked, you also hear which track is open. Its sound comes from the side where it is. Switch to an open track.
+Treni kazan basıncı iter. Basınç kendiliğinden yükselir, yükseldikçe tren hızlanır. Tahliye ve soğutma basıncı, fren ve çapa hızı düşürür. Rampaya düşük basınçla girmek gerekir.	Boiler pressure drives the train. Pressure rises by itself, and the higher it is, the faster the train. Venting and cooling lower pressure, the brake and anchor lower speed. Enter the ramp with low pressure.
+Fren, tahliye ve vagon koparma her trende vardır. Öbür yedi donanımdan dördünü seçersin.	Every train has the brake, venting and wagon release. You pick four of the other seven.
+Raylar buzluyken fren kumsuz tutmaz. Kum fırtınası freni tıkar, tahliye açar. Donmuş makası ısıtıcı çözer, ısıtıcı yoksa makas 1,5 saniye zorlanarak döner.	On icy rails the brake won't grip without sand. A sandstorm clogs the brake, venting clears it. The heater thaws a frozen switch; without it the switch takes 1.5 seconds to force.
+Yanan vagon koparılır ya da köpükle söndürülür. Gevşeyen vagon 7 saniye içinde koparılmazsa devrilir ve hasar verir.	A burning wagon is released or put out with foam. A loose wagon tips over and does damage if not released within 7 seconds.
+İstasyon, su kulesi, tamir ekibi gibi yerlerden söylenen hızın altında geçersen yardım alırsın. Rayı söylenen yardımlar için o raya geç.	Pass places like the station, water tower or repair crew below the announced speed to get help. For help on a named track, switch to that track.
+Düdük hayvan sürüsünü dağıtır, geçitte sıkışan kamyonu uyarır ve köyde puan kazandırır.	The whistle scatters a herd, warns the truck stuck on the crossing and earns points in the village.
+Üç kişide makinist makası, düdüğü, koçbaşını ve çapayı; teknisyen freni, tahliyeyi, soğutmayı, kumu ve ısıtıcıyı; vagon sorumlusu vagonları, kancayı ve köpüğü yönetir. İki kişide vagon işleri ikinizindir.	With three people the driver runs the switch, whistle, plow and anchor; the technician the brake, venting, cooling, sand and heater; the wagon master the wagons, hook and foam. With two, you share the wagon jobs.
+Ekran okuyucuyla ortadaki alanda tek parmak yeter: sola ve sağa çekmek makas, aşağı çekmek fren ya da tahliye, yukarı çekmek o an işe yarayan donanım, dokunmak düdüktür. Aynı işler alttaki düğmelerde de vardır.	With a screen reader one finger is enough in the middle area: swipe left or right to switch, down for brake or venting, up for whatever helps now, tap for the whistle. The buttons below do the same.
+Tren: {0}	Train: {0}
+Engeller	Obstacles
+Yol ve hava	Track and weather
+Arızalar	Faults
+Fırsatlar	Chances
+Hat	Line
+Sonsuz kaçak	Endless run
+Uyarı süresi	Warning time
+Trenin frenleri boşaldı.	The train lost its brakes.
+Tren: {0}.	Train: {0}.
+Donanım: {0}.	Equipment: {0}.
+{0} donanımını seçti	picked the {0}
+Tren yola çıkıyor.	The train sets off.
+Tren yola çıkıyor. Görevin: {0}.	The train sets off. Your job: {0}.
+Kazan basıncı	Boiler pressure
+Sağlık	Health
+Gidilen yol	Distance covered
+Kalan yol	Distance left
+Trenini seç	Choose your train
+{0} donanımı seç	Choose the {0} piece of equipment
+İlk	First
+Son	Last
+Rastgele tren	Random train
+e{0}hazir	e{0}hazir
+Hazır donanım	Ready-made equipment
+Yolcu Ekspresi	Passenger Express
+Makasa çok çabuk girer, çarpışma hasarı yüzde 20 fazladır	Switches very fast, crash damage is 20 percent higher
+Ağır Kömür Devi	Heavy Coal Giant
+Ağaç, vagon ve kamyonu yarı hasarla ezer, frenleri yüzde 15 zayıftır	Crushes trees, wagons and trucks at half damage, brakes are 15 percent weaker
+Kimyasal Tanker	Chemical Tanker
+Yan rüzgârda 110 üstü hızda iki kat hasar alır, kazanı yüzde 85 üstündeyken çarparsa patlar	Takes double damage in side wind above speed 110, explodes if it crashes with the boiler above 85 percent
+Askeri Mühimmat Treni	Military Munitions Train
+Doğa hasarını yarı alır, vagon yangını 6 saniyede söndürülmezse patlar	Takes half damage from nature, explodes if a wagon fire isn't put out in 6 seconds
+Buzkıran Lokomotif	Icebreaker Locomotive
+Buzda freni yarı tutar, donmuş makas yarı sürede çözülür, tünelde ve sıcak vadide kazanı çabuk ısınır	Brakes half grip on ice, a frozen switch thaws in half the time, the boiler heats fast in tunnels and hot valleys
+Altın Zırhlısı	Gold Armored Train
+En dayanıklı tren, dolu işlemez, makası en yavaşı	The toughest train, hail can't hurt it, the slowest switch
+Manyetik Hızlı Ekspres	Magnetic High-Speed Express
+En hızlı tren, freni ve çapası yüzde 25 güçlüdür, buhar tahliyesi yavaşlatmaz	The fastest train, brake and anchor are 25 percent stronger, venting doesn't slow it
+Eski Buharlı Posta Treni	Old Steam Mail Train
+Tahliye basıncı 25 düşürür, valfi sık tıkanır	Venting lowers pressure by 25, its valve clogs often
+Nükleer Atık Konvoyu	Nuclear Waste Convoy
+Koparılan her vagon puanı 150 düşürür	Every released wagon costs 150 points
+Çelik Döküm Yük Treni	Steelworks Freight Train
+Sıcak ve yokuş yarı etkiler, koparılan vagon freni yüzde 16 güçlendirir	Heat and slopes have half effect, a released wagon strengthens the brake by 16 percent
+Hızı 18 düşürür	Lowers speed by 18
+Tahliye	Vent
+Basıncı 22, hızı 10 düşürür	Lowers pressure by 22 and speed by 10
+Vagon kopar	Release wagon
+Treni hafifletir, frenleri kalıcı yüzde 12 güçlendirir	Makes the train lighter, permanently strengthens the brakes by 12 percent
+Kum	Sand
+Isıtıcı	Heater
+Donmuş makası 1,2 saniyede çözer	Thaws a frozen switch in 1.2 seconds
+Soğutma	Cooling
+Basıncı 35 düşürür	Lowers pressure by 35
+Koçbaşı	Plow
+5 saniye açık kalır, bir engeli 15 hasarla yarar	Stays open for 5 seconds, breaks through one obstacle for 15 damage
+Kanca	Hook
+Yardım lokomotifinin yanındaki raydayken hızı 35 düşürür	Next to the helper engine, lowers speed by 35
+Köpük	Foam
+Yangını söndürür	Puts out fire
+Çapa	Anchor
+Hızı 30 düşürür	Lowers speed by 30
+Teknisyen	Technician
+Vagon sorumlusu	Wagon master
+Karşıdan gelen tren	Oncoming train
+Kaya çöküntüsü	Rockslide
+Donmuş makas	Frozen switch
+Kırık köprü	Broken bridge
+Terk edilmiş vagon	Abandoned wagon
+Açık makas tuzağı	Open switch trap
+çıkmaz ray	dead-end track
+Yanan ahşap köprü	Burning wooden bridge
+yanan köprü	burning bridge
+Devrilmiş çam ağacı	Fallen pine tree
+ağaç	tree
+Serseri vagon	Runaway wagon
+serseri vagon	runaway wagon
+Kırık ray ek yeri	Broken rail joint
+kırık ray	broken rail
+Dik yokuş inişi	Steep descent
+Ray buzlanması	Icy rails
+Kör sis	Blinding fog
+Çığ	Avalanche
+çığ	avalanche
+Şiddetli yan rüzgâr	Strong side wind
+Dolu fırtınası	Hailstorm
+Kar savrulması	Snow drift
+Şimşekli fırtına	Lightning storm
+Sıcak kuru vadi	Hot dry valley
+Kazan basıncı zirvesi	Boiler pressure spike
+Balata yangını	Brake pad fire
+Gevşeyen vagon kancası	Loose wagon coupling
+Tıkalı buhar valfi	Clogged steam valve
+Fren hortumu patlaması	Burst brake hose
+Rulman ısınması	Overheated bearing
+Far sönmesi	Headlight failure
+Telsiz cızırtısı	Radio static
+Sinyal lambası bozulması	Broken signal lamp
+Ray kaynak bozukluğu	Bad rail weld
+Yardım lokomotifi	Helper engine
+Tehlike altındaki istasyon	Station in danger
+Kum ve su istasyonu	Sand and water station
+Su kulesi	Water tower
+Helikopter ikmali	Helicopter supply
+Ters eğim tırmanışı	Uphill climb
+Yavaşlatma şeridi	Rumble strip
+Köprü tamir ekibi	Bridge repair crew
+Terk edilmiş kömür deposu	Abandoned coal depot
+Hız limiti tabelası	Speed limit sign
+Karanlık tünel	Dark tunnel
+Çift makas kavşağı	Double switch junction
+Geçitte sıkışmış kamyon	Truck stuck on the crossing
+Yüksek gerilim hattı	High voltage line
+elektrikli tel	live wire
+Hayvan sürüsü	Herd of animals
+sürü	herd
+Yönlendirme makası	Route switch
+Köy hemzemin geçidi	Village level crossing
+Çifte kaya çöküntüsü	Double rockslide
+Acil kum yatağı	Emergency sand bed
+Güvenli durdurma rampası	Safe stopping ramp
+açık ray {0}	open track {0}
+Frenler boşaldı, tren kaçıyor	Brakes gone, the train is running away
+Önün kapalı, {0}: {1}	Blocked ahead, {0}: {1}
+{0}, yolun açık: {1}	{0}, your way is clear: {1}
+Önün kapalı	Blocked ahead
+Vagon oturdu, {0}	The wagon settled, {0}
+Makas seni {0} raya çekiyor, orası çıkmaz	The switch pulls you to the {0} track, it's a dead end
+Karşı tren teğet geçti	The oncoming train just missed you
+Çarptın: {0}. {1} hasar	You crashed: {0}. {1} damage
+Koçbaşı yardı: {0}. {1} hasar	The plow broke through: {0}. {1} damage
+Yanan köprüden hasarsız geçtin	You crossed the burning bridge unharmed
+Sürü dağıldı	The herd scattered
+Kamyon raydan çekildi	The truck cleared the track
+Sağda ray yok	No track on the right
+Solda ray yok	No track on the left
+Makas donmuş, zorlanıyor	The switch is frozen, forcing it
+Makas çözüldü	The switch is thawed
+Hız {0}	Speed {0}
+Buzda fren tutmadı	The brake didn't grip on the ice
+Fren kumla tıkalı, tahliye açar	The brake is clogged with sand, venting clears it
+Basınç {0}, fren açıldı	Pressure {0}, the brake is clear
+Basınç {0}	Pressure {0}
+Valf tıkalıydı, açıldı. 3 saniye sonra yeniden bas	The valve was clogged and is open now. Press again in 3 seconds
+Vagon koptu, {0} kaldı. Fren güçlendi	Wagon released, {0} left. The brake got stronger
+Kum döküldü	Sand poured
+Isıtıcı çalışıyor	The heater is running
+Koçbaşı açık	The plow is out
+Kanca takıldı, hız {0}	Hook caught, speed {0}
+Kanca boşa gitti	The hook missed
+Yangın söndü	The fire is out
+Çapa atıldı, hız {0}	Anchor dropped, speed {0}
+Makas dondu	The switch froze
+Dik yokuş, hız artıyor	Steep slope, speed is rising
+Ray buzlu, fren kumsuz tutmaz	Icy rails, the brake won't grip without sand
+Sis bastı, uyarılar geç gelir	Fog came in, warnings come late
+Yan rüzgâr, 110 altına in	Side wind, go below 110
+Rüzgâr sarstı, {0} hasar	The wind shook the train, {0} damage
+Kum fırtınası, fren tıkandı	Sandstorm, the brake is clogged
+Dolu yağdı, {0} hasar	Hail, {0} damage
+Dolu yağdı, zırh tuttu	Hail, the armor held
+Kar savruluyor, makas ağırlaştı	Snow is drifting, the switch is heavy
+Şimşek çaktı, çapa 4 saniye çalışmaz	Lightning struck, the anchor is out for 4 seconds
+Sıcak vadi, kazan çabuk ısınır	Hot valley, the boiler heats fast
+Tırmanış, tren yavaşlıyor	Climb, the train slows down
+Basınç fırladı, {0}	Pressure spiked, {0}
+Balata alev aldı	The brake pads caught fire
+Vagon {0} yanıyor	Wagon {0} is on fire
+Yangın kendi söndü	The fire went out by itself
+Son vagon gevşedi, 7 saniyede kopar	The last wagon is loose, it breaks off in 7 seconds
+Son vagon devrildi, {0} hasar	The last wagon tipped over, {0} damage
+Buhar valfi tıkandı	The steam valve is clogged
+Fren hortumu patladı, fren gecikecek	The brake hose burst, the brake will lag
+Rulman ısındı, 120 altına in	The bearing overheated, go below 120
+Far söndü, engelleri sesinden bul	The headlight is out, find obstacles by sound
+Telsiz kesildi	The radio is dead
+Sinyal bozuk, uyarılar gecikir	The signal is broken, warnings are late
+Bozuk ray, {0} hasar	Bad rail, {0} damage
+Yardım lokomotifi geliyor, {0} raya geç	A helper engine is coming, switch to the {0} track
+Yardım lokomotifi yanında, kancayı at	The helper engine is beside you, throw the hook
+Yardım lokomotifi geride kaldı	The helper engine fell behind
+{0}, {1} altına in ve düdük çal	{0}, go below {1} and blow the whistle
+{0}, {1} altına in	{0}, go below {1}
+{0}, {1} rayda	{0}, {1} track
+Kaçtı: {0}	Missed: {0}
+İstasyondan 1 kum ve 1 soğutma aldın	You got 1 sand and 1 cooling from the station
+1 kum aldın, kazan soğudu	You got 1 sand, the boiler cooled
+Su kulesi kazanı soğuttu, basınç {0}	The water tower cooled the boiler, pressure {0}
+Helikopter bıraktı: {0}	The helicopter dropped: {0}
+Tırtıklı ray, hız {0}	Rumble strip, speed {0}
+Tamir ekibi 20 sağlık verdi	The repair crew gave 20 health
+Hurdayla 15 sağlık onardın	You repaired 15 health with scrap
+Köylüler el salladı, 150 puan	The villagers waved, 150 points
+Doğru makas, yol 1 kilometre kısaldı	Right switch, the route is 1 kilometer shorter
+Yanlış makas, yol 1 kilometre uzadı	Wrong switch, the route is 1 kilometer longer
+Kum yatağı, hız {0}	Sand bed, speed {0}
+Kazan basıncı yüksek	Boiler pressure is high
+Kazan patlayacak, 4 saniye	The boiler will explode, 4 seconds
+Sağlık yüzde 30 altında	Health below 30 percent
+{0} kilometre. 20 sağlık ve 1 {1}	{0} kilometers. 20 health and 1 {1}
+{0} {1} saniye sonra	{0} in {1} seconds
+{0}: {1} ray	{0}: {1} track
+{0}, üstünde {1}, {2}	{0}, traces: {1}, {2}
+hakkın bitti	no uses left
+{0} yolundasın	On the way to the {0}
+Yoldasın	You're on the way
+Karanlık, burada {0} kişi daha var	Dark, {0} more people here
+Karanlık, kimse yok	Dark, nobody here
+Odada yalnızsın	You're alone in the room
+{0}. Yerde ceset var: {1}. Şamdanlar {2} saniye yanacak. Oda {3} saniye kilitli	{0}. A body on the floor: {1}. The candles burn for {2} seconds. The room is locked for {3} seconds
+{0}. Yerde ceset var: {1}. Şamdanlar {2} saniye yanacak	{0}. A body on the floor: {1}. The candles burn for {2} seconds
+{0}. Yerde ceset var: {1}. Oda {2} saniye kilitli	{0}. A body on the floor: {1}. The room is locked for {2} seconds
+{0}. Yerde ceset var: {1}	{0}. A body on the floor: {1}
+{0}. Şamdanlar {1} saniye yanacak. Oda {2} saniye kilitli	{0}. The candles burn for {1} seconds. The room is locked for {2} seconds
+{0}. Şamdanlar {1} saniye yanacak	{0}. The candles burn for {1} seconds
+{0}. Oda {1} saniye kilitli	{0}. The room is locked for {1} seconds
+Yeni görev {0} saniye sonra	New task in {0} seconds
+Görevler {0}, hedef {1}. Karanlık, {2} saniye. Telefon çalışıyor. Çıkış kapısı açık. {3}	Tasks {0}, goal {1}. Dark, {2} seconds. The phone works. The exit is open. {3}
+Görevler {0}, hedef {1}. Karanlık, {2} saniye. Telefon çalışıyor. Çıkış kapısı mühürlü. {3}	Tasks {0}, goal {1}. Dark, {2} seconds. The phone works. The exit is sealed. {3}
+Görevler {0}, hedef {1}. Karanlık, {2} saniye. Telefon kesik. Çıkış kapısı açık. {3}	Tasks {0}, goal {1}. Dark, {2} seconds. The phone is cut. The exit is open. {3}
+Görevler {0}, hedef {1}. Karanlık, {2} saniye. Telefon kesik. Çıkış kapısı mühürlü. {3}	Tasks {0}, goal {1}. Dark, {2} seconds. The phone is cut. The exit is sealed. {3}
+Görevler {0}, hedef {1}. Işıklar açık. Telefon çalışıyor. Çıkış kapısı açık. {2}	Tasks {0}, goal {1}. The lights are on. The phone works. The exit is open. {2}
+Görevler {0}, hedef {1}. Işıklar açık. Telefon çalışıyor. Çıkış kapısı mühürlü. {2}	Tasks {0}, goal {1}. The lights are on. The phone works. The exit is sealed. {2}
+Görevler {0}, hedef {1}. Işıklar açık. Telefon kesik. Çıkış kapısı açık. {2}	Tasks {0}, goal {1}. The lights are on. The phone is cut. The exit is open. {2}
+Görevler {0}, hedef {1}. Işıklar açık. Telefon kesik. Çıkış kapısı mühürlü. {2}	Tasks {0}, goal {1}. The lights are on. The phone is cut. The exit is sealed. {2}
+Çan daha çalınmadı	The bell hasn't rung yet
+Çan çalındı	The bell has rung
+{0}, {1}. {2}. {3}, {4}. Hedefin {5}. Ekibin: {6}	{0}, {1}. {2}. {3}, {4}. Your target is {5}. Your team: {6}
+{0}, {1}. {2}. {3}, {4}. Hedefin {5}	{0}, {1}. {2}. {3}, {4}. Your target is {5}
+{0}, {1}. {2}. {3}, {4}. Ekibin: {5}	{0}, {1}. {2}. {3}, {4}. Your team: {5}
+{0}, {1}. {2}. Hedefin {3}. Ekibin: {4}	{0}, {1}. {2}. Your target is {3}. Your team: {4}
+{0}, {1}. {2}. Hedefin {3}	{0}, {1}. {2}. Your target is {3}
+{0}, {1}. {2}. Ekibin: {3}	{0}, {1}. {2}. Your team: {3}
+. Mücevher {0}	. Jewels {0}
+{0} saniye, {1} kişi oy verdi	{0} seconds, {1} people voted
+makas donmuş	switch frozen
+dik yokuş	steep slope
+buzlu ray	icy rails
+yan rüzgâr	side wind
+kum fırtınası	sandstorm
+şimşek	lightning
+sıcak vadi	hot valley
+tırmanış	climb
+rulman sıcak	bearing hot
+far sönük	headlight out
+telsiz kesik	radio dead
+sinyal bozuk	signal broken
+tünel	tunnel
+{0} kilometre kaldı	{0} kilometers left
+{0} kilometre gittin	{0} kilometers covered
+{0} rayda {1}, {2} saniye	{1} on the {0} track, {2} seconds
+{0} raylarda {1}, {2} saniye	{1} on the {0} tracks, {2} seconds
+{0}, {1} ray, {2} saniye	{0}, {1} track, {2} seconds
+{0}, {1} altı hız, {2} saniye	{0}, speed below {1}, {2} seconds
+{0} ray, hız {1}, basınç {2}	{0} track, speed {1}, pressure {2}
+Sağlık {0}. {1}	Health {0}. {1}
+Önün açık	Clear ahead
+{0} bitti, {1} tane	{0} used up, {1} left
+{0} {1} saniye, {2} tane	{0} {1} seconds, {2} left
+{0} {1} saniye	{0} {1} seconds
+{0} hazır, {1} tane	{0} ready, {1} left
+balata yanıyor	brake pads burning
+vagon {0} yanıyor	wagon {0} on fire
+son vagon gevşek	last wagon loose
+valf tıkalı	valve clogged
+koçbaşı açık	plow out
+Arıza yok	No faults
+{0} vagon var, {1} vagon koptu	{0} wagons, {1} released
+{0} vagon var	{0} wagons
+. İzler: {0}	. Traces: {0}
+{0} tarafındaydım	I was here, {0}
+ekibinden	on your team
+hedefin	your target
+{0}, hız sınırı {1}, {2} saniye	{0}, speed limit {1}, {2} seconds
+{0}: bitti	{0}: used up
+{0}: {1} saniye, {2} tane	{0}: {1} seconds, {2} left
+{0}: {1} saniye	{0}: {1} seconds
+{0}: hazır, {1} tane	{0}: ready, {1} left
+{0}: hazır	{0}: ready
+pvad{0}	head killer
+baş katil	coroner
+adli tabip	safecracker
+kasa hırsızı	cut
+kesik	snow
+kar	hail
+dolu	wagon
+boş vagon	empty wagon
+5 saniye buzda ve kaygan rayda freni tam tutturur	For 5 seconds the brake grips fully on ice and slippery rails
+Serseri vagon durdu, {0}	The runaway wagon stopped, {0}
+{0}, bekliyor	{0}, waiting
+Görev: bekliyor, sürüyor	Task: waiting, in progress
+Görev: bekliyor	Task: waiting
+{0}, bekliyor, {1} hakkın var	{0}, waiting, {1} uses left

@@ -1,0 +1,98 @@
+# Makinist: ad|kesim saniyesi|tarif. Olay → ses eşlemesi src/oyunlar/makinistveri.js DUYURU ve src/ses/makinistsoz.js; mky… yaklaşan engeller. Yandan gelenlerin sol (s) ve sağ (g) hâlini, döngüleri ve ortamları makinistses.py yapar (makinistdongu.txt)
+mkduduk|1.8|Steam locomotive whistle blowing two long tones, echo in the valley
+mkgecti|0.9|Heavy object whooshing past a speeding train window
+mkteget|1.8|Two trains passing each other at high speed, loud horn doppler and roaring
+mkcarptren|2.4|Two trains colliding head on, huge metal crash and crumpling steel
+mkcarpkaya|1.8|Train smashing into rocks, heavy impact, stones and metal
+mkcarpkopru|1.9|Wooden bridge collapsing under a train, timber breaking, metal groaning
+mkcarpvagon|1.7|Train ramming a railway wagon, loud metal crash
+mkcarpagac|1.3|Train hitting a fallen tree, wood snapping, metal bang
+mkcarptel|1.3|High voltage power line hitting a metal train, electric arc explosion
+mkcarpsuru|1.1|Cow moo, loud, startled
+mkkocbasi|1.5|Massive steel plow smashing through a barricade, debris flying
+mkalev|1.3|Fire whoosh, large flame
+mksuru|1.5|Cattle herd scattering, hooves galloping, mooing
+mkkamyon|1.2|Truck engine revving and tires screeching away
+mkkol|0.45|Heavy iron lever pulled, mechanical click
+mkmakas|0.8|Railway switch clunk, train wheels rattling over rail points
+mkbos|0.35|Dull metal knock, locked handle
+mkdonuk|0.9|Frozen metal lever straining and creaking, ice cracking
+mkcozuldu|0.8|Ice shattering and iron switch released with a clank
+mkfren|1.6|Train brakes screeching, steel wheels grinding on rails
+mkfrenkay|1.2|Train brakes squealing
+mktahliye|1.4|High pressure steam release blast from a boiler valve
+mkvalf|1.0|Clogged steam valve sputtering, short bursts of steam
+mkkopar|1.5|Train coupling clanking, heavy metal chain
+mkkum|1.1|Sand sprayed with compressed air onto rails, gritty hiss
+mkisitici|1.2|Hot steam jet sizzling on frozen metal
+mksogutma|1.3|Cold water poured into a red hot boiler, intense sizzling steam
+mkkocac|0.8|Hydraulic press moving, heavy metal clank
+mkkanca|1.1|Steel grappling hook clanging onto metal, cable tightening
+mkkancabos|0.9|Metal hook dropped on gravel
+mkkopuk|1.2|Foam fire extinguisher blasting, flames smothered
+mkcapa|1.5|Heavy electromagnet dropping on rails, deep buzzing hum, metal grinding
+mkdonukhaber|0.9|Ice freezing and crackling quickly over metal
+mkyokus|1.4|Train accelerating downhill, wheels rattling faster and faster
+mkbuz|1.0|Ice cracking
+mksis|1.3|Low distant foghorn in thick fog
+mkruzgar|1.4|Strong side wind gust howling against a train wagon
+mksarsinti|0.9|Train wagon shaking violently, loose metal rattling
+mkkumfirtina|1.4|Sandstorm hitting a windshield, sand grains and howling wind
+mkdolu|1.4|Hail falling on a tin roof
+mkkar|1.2|Blizzard wind and snow brushing against window
+mksimsek|1.5|Lightning strike very close, sharp crack and thunder
+mkcol|1.2|Hot dry desert wind, metal ticking in the heat
+mktirmanis|1.4|Steam locomotive struggling uphill, slow heavy chugs
+mktunel|1.3|Train entering a tunnel, sudden boomy echo
+mkbasinc|1.2|Boiler pressure rising, metal pipes groaning and whistling
+mkbalata|1.3|Brake pads catching fire, whoosh and crackle
+mkvagonyan|1.4|Fire bursting out in a train wagon, flames roaring
+mksondu|0.9|Fire dying out, last hiss and smoke
+mkgevsek|1.1|Loose train coupler chain rattling dangerously
+mkdevrildi|2.0|Train crash, metal wagon falling over
+mkvalftik|0.8|Steam pipe clogging, choked hiss stopping
+mkhortum|1.0|Air brake hose bursting, sudden loud air hiss
+mkrulman|1.1|Overheated wheel bearing squealing
+mksurtme|0.5|Short metal grinding scrape with sparks
+mkfar|0.6|Light bulb popping and electric fizzle
+mktelsiz|0.8|Radio static burst and click
+mksinyal|0.7|Electric buzzing and relay clicking
+mkyardim|1.5|Friendly locomotive horn, short double honk, engine approaching
+mkyardimyan|1.2|Diesel locomotive engine idling close
+mkyardimgitti|1.3|Train passing by into the distance
+mkcan|1.1|Railway crossing bell ringing
+mkhaber|0.6|Brass telegraph bell, single clear ding
+mkkacti|0.8|Railway station passing by quickly, whoosh
+mkikmal|1.0|Wooden crate dropped on the floor
+mkkule|1.4|Water tower pouring a stream of water onto a hot boiler
+mkheli|1.7|Helicopter flying overhead
+mktirtik|1.1|Train wheels running over rumble strip, fast vibration
+mktamir|1.2|Workers hammering rivets and wrench tightening
+mkhurda|1.0|Scrap metal pieces thrown into a steel box
+mkpuan|0.4|Small brass counter bell ding
+mkkoy|1.6|Village crowd cheering and waving, children shouting happily
+mkuzadi|1.0|Train horn, long low tone
+mkkumyatagi|1.6|Truck sliding in gravel, crunching stones
+mkalarm|0.9|Mechanical brass alarm bell ringing in a train cabin
+mkalarm2|1.4|Boiler about to explode, frantic alarm bell and screaming steam
+mkazcan|1.0|Metal structure creaking and bolts snapping
+mkkm|0.5|Railway milestone marker passing, short wooden clack
+mkkontrol|1.3|Train station bell ringing, steam engine
+mkdurdu|3.0|Train coming to a complete stop, long final steam sigh, crowd cheering
+mkkaza|3.0|Train derailing at high speed, wagons crashing, huge metal wreck collapsing
+mkpatlama|2.8|Boiler explosion, deep boom, shrapnel and debris falling
+mkykarsi|1.6|Oncoming freight train horn blaring loudly, approaching fast
+mkykaya|1.5|Rocks tumbling down a mountain slope, rumbling
+mkykopru|1.4|Broken bridge steel cables snapping and beams creaking
+mkybosvagon|1.2|Freight train car wheels squeaking on rails
+mkytuzak|1.0|Rail switch forced over with a loud metal clang
+mkyyanankopru|1.4|Wooden bridge burning, timber cracking in flames
+mkyagac|1.4|Tall tree cracking and falling to the ground
+mkyserseri|1.4|Runaway wagon bouncing and clattering on rails
+mkyekyeri|0.9|Loose rail joint banging loudly
+mkycig|1.8|Snow avalanche roaring down a mountain
+mkyciftmakas|1.1|Two railway switches clanking one after another
+mkykamyon|1.2|Truck horn honking in panic at a railway crossing
+mkytel|1.3|Power line snapped, electric buzzing and sparks
+mkysuru|1.4|Herd of cows mooing with cow bells
+mkyciftkaya|1.7|Double rockslide, boulders crashing down on both sides

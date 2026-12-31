@@ -80,7 +80,8 @@ export function baglam(m) {
     ara: (ad, oy) => { m.ara = { ad, bas: m.hamleBas || 0, no: m.no, hazir: [], ...(oy ? { oy } : {}) }; }, // oy: arada oyuncu satırında yazacaklar
     sonraki: (k, adim = 1) => (((k + adim) % b.n) + b.n) % b.n,
     // puanlar: koltuk başına sayı; buyukIyi=false ise düşük puan kazanır
-    bitir: (puanlar, { buyukIyi = true, birim = 'puan', takim, guc, notlar } = {}) => {
+    bitir: (puanlar, { buyukIyi = true, birim = 'puan', takim, guc, notlar, ortak } = {}) => {
+      // ortak: herkes aynı taraftadır (Makinist); 'evet' birlikte kazandılar, 'hayir' kaybettiler, 'puan' yalnız puan topladılar
       // guc: sıralama puanlardan başka bir ölçüye göreyse (elenme sırası gibi), büyük olan önde
       const g = (x) => (guc ? guc[x.k] : buyukIyi ? x.p : -x.p);
       const sirali = puanlar.map((p, k) => ({ k, p })).sort((x, y) => g(y) - g(x));
@@ -88,11 +89,13 @@ export function baglam(m) {
       if (notlar) sirali.forEach((s) => { s.not = notlar[s.k]; });
       let yer = 0;
       sirali.forEach((s, i) => { if (i === 0 || g(s) !== g(sirali[i - 1])) yer = i + 1; s.yer = yer; });
-      m.sonuc = { siralama: sirali, birim, takim: !!takim, berabere: sirali.every((s) => s.yer === 1) };
+      m.sonuc = { siralama: sirali, birim, takim: !!takim, berabere: !ortak && sirali.every((s) => s.yer === 1), ...(ortak ? { ortak } : {}) };
+      if (ortak === 'hayir') sirali.forEach((s) => { s.yer = 2; });
       m.durum = 'bitti';
       m.d.sira = -1;
       const kazanan = sirali.filter((s) => s.yer === 1);
-      if (m.sonuc.berabere) olay('Oyun berabere bitti.', 'bitis');
+      if (ortak) olay(ortak === 'evet' ? 'Oyun bitti. Kazandınız!' : ortak === 'hayir' ? 'Oyun bitti. Kaybettiniz.' : 'Oyun bitti.', 'bitis');
+      else if (m.sonuc.berabere) olay('Oyun berabere bitti.', 'bitis');
       else {
         const adlar = kazanan.map((s) => m.koltuklar[s.k].ad).join(' ve ');
         const ozel = {};
