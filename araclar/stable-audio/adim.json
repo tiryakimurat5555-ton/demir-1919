@@ -1,0 +1,70 @@
+{
+"asfalt": {
+"tohum": 1,
+"ic": 0.45,
+"dosya": [
+73,
+74
+]
+},
+"beton": {
+"tohum": 2,
+"ic": 0.7,
+"dosya": [
+81,
+83
+]
+},
+"mermer": {
+"tohum": 1,
+"ic": 0.45,
+"dosya": [
+83,
+84
+]
+},
+"ahsap": {
+"tohum": 1,
+"ic": 0.7,
+"dosya": [
+81,
+82
+]
+},
+"hali": {
+"tohum": 1,
+"ic": 0.7,
+"dosya": null
+},
+"metal": {
+"tohum": 2,
+"ic": 0.45,
+"dosya": [
+81,
+83
+]
+},
+"cakil": {
+"tohum": 2,
+"ic": 0.45,
+"dosya": [
+72
+]
+},
+"enkaz": {
+"tohum": 1,
+"ic": 0.7,
+"dosya": [
+72,
+74
+]
+},
+"su": {
+"tohum": 2,
+"ic": 0.45,
+"dosya": [
+73,
+74
+]
+}
+}

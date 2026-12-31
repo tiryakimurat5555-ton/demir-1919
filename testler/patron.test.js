@@ -1,3 +1,4 @@
+import { readdirSync } from 'fs';
 // Patron Avı: canlı kuşatma, giriş ve görüş kuralları, gizli bilgi, sunucu döngüsü, taraf değişimi
 import { test, expect } from 'bun:test';
 import { SunucuCekirdegi } from '../src/cekirdek/sunucu';
@@ -45,6 +46,11 @@ test('patronun yeri ekibe, görünmeyen operatörün yeri mafyaya gitmez', () =>
 });
 test('bilinmeyen istek hiçbir şeyi bozmaz', () => {
   const c = yeni(); ilerlet(c, 5); for (const k of [0, 1, 7]) for (const g of [null, {}, { k: 'git' }, { k: 'git', b: 99, a: 0 }, { k: 'git', b: 1.5, a: 0 }, { k: 'tek', i: 9, b: 0, a: 0 }, { k: 'tek', i: 'constructor', b: 0, a: 0 }, { k: 'hedef', id: 'x' }, { k: 'at', b: -1 }, { k: 'toString' }]) expect(!!S.girdi(c, k, g)).toBe(false); ilerlet(c, 1); expect(c.bitti).toBe(null);
+});
+test('adım sesi mekânın zeminine göredir, sokakta asfalttır', async () => {
+  const { adimSesi, ZEMIN } = await import('../src/ses/patronsoz'); const c = yeni(); ilerlet(c, 5); const s = S.goster(c, 0), ses = readdirSync(new URL('../assets/ses', import.meta.url));
+  Object.assign(s.ben, { siper: 0, can: 100, yol: [4, 2, 5, 6, 0] }); expect(adimSesi(s)[0]).toBe('pvadasfalt'); s.ben.yol = [4, 2, 1.2, 6, 0]; expect(adimSesi(s)[0]).toBe('pvadhali'); s.ben.yol = [4, 0, 3, 4, 4]; expect(adimSesi(s)[0]).toBe('pvadmermer'); expect(adimSesi(s, true)).toBe(null); s.ben.yol = [9, 3, 5, 6, 0]; expect(adimSesi(s, false, true)[0]).toBe('pvadsu'); s.ben.siper = 1; expect(adimSesi(s)).toBe(null);
+  expect(ZEMIN.length).toBe(BINA.length); [...ZEMIN.flat(), 'asfalt', 'enkaz'].forEach((z) => expect(ses.includes(`pvad${z}.wav`)).toBe(true));
 });
 test('her olayın sesi ses tarifinde vardır', async () => {
   const l = new Set((await Bun.file(new URL('../araclar/stable-audio/patron.txt', import.meta.url)).text()).split('\n').map((x) => x.replace('#gerçek ', '')).filter((x) => x && x[0] !== '#').map((x) => x.split('|')[0])); Object.keys(DUYURU).forEach((kod) => { if (kod === 'ates') return; const a = olaySesi({ kod, p: {} }); if (a) expect(l.has(a)).toBe(true); }); Object.keys(SILAH).forEach((s) => expect(l.has(`pv${s}`)).toBe(true)); expect(l.has('pvsarjoruzun')).toBe(true); expect(Object.keys(ESYA).length).toBe(10);

@@ -1,0 +1,17 @@
+rA|_|5|Shoulder fired rocket launcher shot, loud ignition blast then fierce roaring whoosh flying away, realistic war recording, powerful, high quality, no music, no speech
+rB|_|6|Massive close explosion, deep heavy bass boom, debris and rubble falling, long rumbling tail, realistic war recording, high quality, no music, no speech
+rC|_|6|Rocket hits a building, huge explosion with shockwave, concrete collapsing, deep rumble echoing through the city, realistic, high quality, no music, no speech
+aasfalt|_|8|Real recording of one person in heavy boots taking single slow footsteps on asphalt street, solid dry thump, one step at a time with a long silent pause between steps, close microphone, dry, no music, no speech
+abeton|_|8|Real recording of one person in heavy boots taking single slow footsteps on bare concrete floor in an empty warehouse, hard clear knock, one step at a time with a long silent pause between steps, close microphone, dry, no music, no speech
+amermer|_|8|Real recording of one person in heavy boots taking single slow footsteps on polished marble floor in a large lobby, sharp heel click, one step at a time with a long silent pause between steps, close microphone, dry, no music, no speech
+aahsap|_|8|Real recording of one person in heavy boots taking single slow footsteps on an old wooden parquet floor, hollow wooden knock, one step at a time with a long silent pause between steps, close microphone, dry, no music, no speech
+ahali|_|8|Real recording of one person in heavy boots taking single slow footsteps on thick carpet, soft dull thud, one step at a time with a long silent pause between steps, close microphone, dry, no music, no speech
+ametal|_|8|Real recording of one person in heavy boots taking single slow footsteps on a metal grating walkway, ringing metallic clank, one step at a time with a long silent pause between steps, close microphone, dry, no music, no speech
+acakil|_|8|Real recording of one person in heavy boots taking single slow footsteps on gravel, short crunch, one step at a time with a long silent pause between steps, close microphone, dry, no music, no speech
+aenkaz|_|8|Real recording of one person in heavy boots taking single slow footsteps on broken bricks and shattered glass, short gritty crunch, one step at a time with a long silent pause between steps, close microphone, dry, no music, no speech
+asu|_|8|Real recording of one person in heavy boots taking single slow footsteps in a shallow puddle inside a sewer tunnel, wet splash, one step at a time with a long silent pause between steps, close microphone, dry, no music, no speech
+abeton|_|8|Real recording of a person walking in leather boots through an empty concrete parking garage, clear footsteps with heel and toe, close microphone, no music, no speech
+ametal|_|8|Real recording of a person walking in boots on a metal catwalk, clear footsteps with rattling steel, close microphone, no music, no speech
+aahsap|_|8|Real recording of a person walking in shoes across an old wooden floor, clear footsteps with creaking boards, close microphone, no music, no speech
+amermer|_|8|Real recording of a person walking in dress shoes across a marble hotel lobby, clear footsteps with heel and toe, no music, no speech
+asu|_|8|Real recording of a person walking in boots through shallow water in a tunnel, clear splashing footsteps, close microphone, no music, no speech

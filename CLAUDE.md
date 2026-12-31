@@ -261,6 +261,10 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   Drive'daki öbür dosyaların bir kısmının kaynağı belli değil: kullanmadan önce dosyanın içindeki kayıt bilgisine ve Sonniss listesine bak. Drive bağlantısı 10 MB'tan büyük dosyayı indirmez.
   Adımlar yol boyunca süren döngü (adimses.py, patronsoz.js `adimSesi`). Halka: halkazengin.py (uzun, dolgun, yankılı; kaossec.py'den sonra çalışmalı), halkaların dönüşü ve plandaki çark cark.json'dan. Yalnız uygulama. Kulakla dinlenmedi, telefonda denenmedi.
 
+- 28.2 (31 Aralık, Bahtiyar, Murat iletti: "koşma sesleri… tak tak tak tak şeklinde mekana göre adım sesleri gelirse daha iyi olur", "roket sesini daha doygun güzel bişeyle değiştirsin"; Murat: "Adım sesi hep aynı tonda demek istemiş"):
+  dokuz zemin (pvad…; patronsoz.js ZEMIN bina ve alana göre, sokakta asfalt, varmaya 1,6 saniye kala o yerin zemini, harabede enkaz, tünelde su), her döngüde 12 ayrı adım, sol tok sağ parlak. adimses.py + adim.json. Adım döngüleri WAV kalmalı (m4a başta boşluk bırakır, tempo aksar).
+  Roket ve Predator vuruşu roketses.py ile katmanlı. Tarifler araclar/stable-audio/adimroket.txt (71-74 ilk, 81-84 ikinci üretim). Yalnız uygulama; kulakla dinlenmedi, telefonda denenmedi.
+
 ## Ses kuralı
 - Murat (27 Aralık): "bu kuralı mevcut tüm oyunlara uygulayıp yeniden efektler üretmelisin ve bundan sonra da". Bütün oyunlarda ses tarifi kartın, taşın, hamlenin oyunda yaptığı işe göre yazılır (belgeler/SES-TEMALARI.md "Ses tarifi yazma kuralı"). Yeni oyunda sorulmadan uygulanır.
 
