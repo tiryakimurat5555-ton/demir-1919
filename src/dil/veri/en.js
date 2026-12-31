@@ -2113,6 +2113,7 @@ export default [
 "The Safecracker escaped with the jewels",
 "The Avenger reached their target",
 "{0}. It took {1}, {2} meetings, {3} dead.",
+"{0}, then {1}",
 "Real-time hidden role game. Do your tasks in a stormy mansion, gather sounds and traces, vote out the killer. If the killer is you, don't get caught.",
 "Everyone gets a secret role: guest, killer team or independent. With four to six people there is one killer, with seven or eight one killer and one accomplice. The killer team know each other.",
 "Guests win by finishing the shared tasks or voting out the killer team. Killers win when they are half of those left, or when power, phone and door are cut at the same time. An independent has their own goal and wins alone.",

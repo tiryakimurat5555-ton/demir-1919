@@ -8,7 +8,7 @@ const IZLE = new Set(['toplanti', 'soz', 'atildi', 'berabere', 'devam', 'elektri
 function bitti(b) {
   const d = b.d, c = d.c, { w, neden, kim } = c.bitti, ka = c.O.map((o, k) => (w === 'u' ? k === kim : taraf(o) === w));
   b.yaz(`${SON[neden]}. ${sure(c.t)} sürdü, ${c.ist.top} toplantı, ${c.ist.olu} ölü.`, w === 'k' ? 'snkazank' : w === 'c' ? 'snkazanc' : 'snkazanu'); d.asama = 'bitti'; delete d.c;
-  b.bitir(ka.map((x) => (x ? 1 : 0)), { takim: true, notlar: c.O.map((o) => ROL[o.r][0].toLocaleLowerCase('tr')) });
+  b.bitir(ka.map((x) => (x ? 1 : 0)), { takim: true, notlar: c.O.map((o) => { const a = ROL[o.ilkRol][0].toLocaleLowerCase('tr'), z = ROL[o.r][0].toLocaleLowerCase('tr'); return a === z ? z : `${a}, sonra ${z}`; }) });
 }
 const isler = (l) => l.map((g) => `${GOREV[g][1]}, ${ODA[GOREV[g][0]].ad}`).join('. ');
 export default {

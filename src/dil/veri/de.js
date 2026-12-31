@@ -2113,6 +2113,7 @@ export default [
 "Der Tresorknacker entkam mit den Juwelen",
 "Der Rächer hat sein Ziel erreicht",
 "{0}. Dauer {1}, {2} Versammlungen, {3} Tote.",
+"{0}, dann {1}",
 "Echtzeitspiel mit geheimen Rollen. Erledige Aufgaben im sturmumtosten Haus, sammle Geräusche und Spuren, wählt den Mörder raus. Bist du es, lass dich nicht erwischen.",
 "Jeder bekommt eine geheime Rolle: Gast, Mörderbande oder Einzelgänger. Zu viert bis sechst gibt es einen Mörder, zu siebt und acht einen Mörder und einen Komplizen. Die Bande kennt sich.",
 "Gäste gewinnen, wenn die gemeinsamen Aufgaben erledigt sind oder die Mörderbande rausgewählt ist. Mörder gewinnen, wenn sie die Hälfte der Verbliebenen sind oder Strom, Telefon und Tür zugleich gekappt sind. Ein Einzelgänger hat ein eigenes Ziel und gewinnt allein.",

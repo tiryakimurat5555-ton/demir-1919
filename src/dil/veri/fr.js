@@ -2113,6 +2113,7 @@ export default [
 "Le Perceur de coffre s'est enfui avec les bijoux",
 "Le Vengeur a atteint sa cible",
 "{0}. Durée {1}, {2} réunions, {3} morts.",
+"{0}, puis {1}",
 "Jeu de rôles cachés en temps réel. Fais tes tâches dans le manoir sous l'orage, relève sons et traces, vote contre le tueur. Si c'est toi, ne te fais pas prendre.",
 "Chacun reçoit un rôle secret : invité, équipe des tueurs ou indépendant. De quatre à six, il y a un tueur ; à sept ou huit, un tueur et un complice. Les tueurs se connaissent.",
 "Les invités gagnent en finissant les tâches communes ou en éliminant les tueurs par vote. Les tueurs gagnent quand ils sont la moitié des présents ou quand courant, téléphone et porte sont coupés en même temps. L'indépendant a son propre but et gagne seul.",

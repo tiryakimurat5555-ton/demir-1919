@@ -2113,6 +2113,7 @@ export default [
 "El Ladrón de cajas huyó con las joyas",
 "El Vengador alcanzó su objetivo",
 "{0}. Duró {1}, {2} reuniones, {3} muertos.",
+"{0}, luego {1}",
 "Juego de roles ocultos en tiempo real. Haz tus tareas en la mansión bajo la tormenta, reúne sonidos y rastros y vota al asesino. Si eres tú, que no te pillen.",
 "Cada cual recibe un papel secreto: invitado, equipo asesino o independiente. De cuatro a seis personas hay un asesino; con siete u ocho, un asesino y un cómplice. El equipo asesino se conoce.",
 "Los invitados ganan al terminar las tareas comunes o al echar al equipo asesino. Los asesinos ganan cuando son la mitad de los que quedan o cuando luz, teléfono y puerta están cortados a la vez. El independiente tiene su propio objetivo y gana solo.",
