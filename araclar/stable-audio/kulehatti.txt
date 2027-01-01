@@ -1,0 +1,137 @@
+# Kule Hattı: ad|kesim saniyesi|tarif. khc kartın sahaya inişi, khv vuruş, khy yürüyüş, kho yıkılış (bunların sol s ve sağ g hâlini kulehattises.py yapar), ötekiler oyun olayı. Eşleme src/ses/kulehattisoz.js
+khcpiyade|1.3|Foot soldier stepping forward, wooden shield and sword clanking
+khcokcu|1.2|Two archers drawing longbows, arrows pulled from quivers
+khcizci|0.9|Two daggers drawn quickly from sheaths, light quick footsteps
+khcmizrakli|1.1|Wooden stick hitting stone floor, metal armor jingling
+khcsuvari|1.6|Horse neighing, hooves galloping
+khcarbaletci|1.2|Heavy crossbow being cranked and loaded, ratchet clicks
+khctufekci|1.2|Old musket loaded with ramrod and cocked
+khckocbasi|1.6|Heavy log hitting a wooden door, loud bang
+khcsifaci|1.1|Glass medicine bottles and leather bag, gentle water pour
+khcsancaktar|1.4|Flag flapping loudly in strong wind
+khcsovalye|1.5|Knight in full plate armor stepping heavily, sword unsheathed
+khcbalyoz|1.8|Giant growling, huge iron hammer dropped on the ground
+khckusatma|2.2|Large old wood creaking loudly, heavy wooden wheels rolling
+khctank|2.2|Steam engine tank starting, pistons and hissing steam, metal tracks
+khcgolem|2.2|Stone golem rising, boulders grinding and heavy stone steps
+khccelik|1.8|Giant steel armor plates clanking, heavy metal footsteps
+khcalevkoc|1.6|Angry ram snorting and a burst of flames roaring
+khckalkanaraba|1.6|Old wooden cart rolling on cobblestones
+khcsahin|1.3|Hawk screeching
+khcyarasa|1.3|Swarm of bats screeching and fluttering out of a cave
+khcejderha|2.0|Dragon roaring loudly, huge wings flapping
+khcanka|1.6|Large bird cry and ice crackling, cold wind
+khcbalon|1.9|Hot air balloon burner roaring, ropes and basket creaking
+khckartal|1.1|Eagle screaming high in the sky, wing whoosh
+khcmelek|1.6|Soft wind gust, large feathered wings opening, distant thunder
+khcgargoyle|1.4|Stone statue cracking open, stone wings flapping
+khcatesbuyu|1.3|Fireball igniting in hands, crackling flames
+khcbuzbuyu|1.3|Ice shards forming and a cold blast hitting the ground
+khcelektrik|1.3|Electric arcs buzzing and crackling
+khczehir|1.2|Thick liquid bubbling in a flask, glass cork popped
+khcrahip|1.6|Bones rattling out of the ground, low wind
+khcklon|1.3|Glass breaking, large mirror shattering
+khcisinla|1.0|Quick air suction whoosh and a cloth cape snap
+khcruzgar|1.4|Strong sudden wind gust blowing leaves
+khckurt|1.6|Pack of wolves growling and howling
+khciskelet|1.6|Many skeleton bones rattling and clattering together
+khcminotor|1.7|Huge bull bellowing and stomping hooves
+khchydra|1.7|Two big reptiles hissing and growling
+khcsentor|1.4|Horse galloping and a bow being drawn
+khckiklop|1.9|Giant monster groaning and lifting a huge boulder
+khctrol|1.8|Ugly troll grunting, heavy footsteps on gravel
+khcsiren|1.8|Ocean wave crashing on the shore
+khctopcu|1.5|Iron cannon rolled and set on stone base, heavy thud
+khczipkin|1.3|Heavy metal chain rattling through a winch
+khchavan|1.5|Cannon firing a heavy shell, deep boom
+khcisin|1.6|Large fire furnace roaring, deep hum
+khckisla|1.6|Hammering nails into wooden planks
+khcocak|1.6|Stone well pump built, liquid gurgling through pipes
+khcok|1.8|Hundreds of arrows raining down and hitting the ground
+khcalev|2.0|Fireballs falling from the sky, explosions and burning
+khcbuzul|1.9|Sudden freezing blast, ice spreading and cracking everywhere
+khcyildirim|2.0|Three violent lightning strikes, sharp cracks and thunder
+khcofke|1.3|Glass bottle smashing on the ground
+khccember|1.6|Water splashing gently, small waterfall
+khvkilic|0.6|Single sword slash hitting armor
+khvpiyade|0.7|Sword blow on a wooden shield
+khvmizrak|0.6|Spear thrust piercing leather armor
+khvhancer|0.5|Two quick dagger stabs
+khvyay|0.7|Arrow shot from a bow, swoosh
+khvarbalet|0.7|Crossbow shot, mechanical snap and thud
+khvtufek|0.9|Single old musket gunshot
+khvbalyoz|0.9|Giant hammer smashing the ground
+khvcarpma|1.1|Battering ram smashing into a wooden gate
+khvkaya|1.1|Huge boulder crashing and breaking on the ground
+khvates|0.9|Fireball explosion, whoosh and burst
+khvbuz|0.8|Ice shards smashing on stone
+khvsimsek|0.8|Electric spark zap
+khvzehir|0.8|Acid sizzling, bubbling hiss
+khvsifa|0.9|Soft water shimmer and gentle air breath
+khvruzgar|0.8|Sharp blast of wind
+khvbomba|1.3|Heavy bomb explosion with debris
+khvejder|1.2|Dragon breathing a burst of fire
+khvkocalev|0.9|Flamethrower short burst
+khvanka|1.0|Ice cracking and breaking
+khvboynuz|1.0|Charging bull ramming hard, body impact
+khvgolem|1.0|Massive stone fist hitting stone
+khvhydra|0.9|Big reptile biting twice and hissing
+khvzirhli|0.8|Heavy greatsword swing hitting metal armor
+khvsentor|0.7|Arrow shot from a galloping horse
+khvisinla|0.7|Fast air whoosh and blade slash
+khvkurt|0.8|Wolf snarling and biting
+khvat|0.9|Lance charge hit from a galloping horse
+khvtop|1.2|Steam tank cannon firing, deep boom
+khvsiren|1.0|Big water wave splash
+khvyarasa|0.6|Bats squeaking, wings fluttering
+khvkartal|0.7|Eagle cry, short screech
+khvgargoyle|0.8|Stone claws scraping on metal
+khvkemik|0.7|Bones clattering and hitting a shield
+khvtopcu|1.1|Single cannon shot, heavy boom
+khvzipkin|0.8|Harpoon launched with steel cable whizzing
+khvhavan|1.4|Mortar launched, hollow thump, then distant explosion
+khvisin|0.8|Intense welding torch beam burning metal
+khvkisla|0.9|Heavy wooden gate creaking open
+khvocak|0.8|Liquid drop pumped from a pipe into a full barrel
+khvkuleok|0.7|Arrow whoosh and thud into wood
+khvkalkan|0.8|Heavy blow blocked by a big wooden shield
+khyizci|0.8|Person sprinting on dirt, fast light footsteps
+khybuyucu|0.9|Long robe dragging and soft footsteps on dirt
+khyasker|0.9|Soldiers marching in step on dirt
+khyiskelet|0.9|Bones rattling, dry wooden clicks
+khyhayvan|0.9|Large animal paws trotting on dirt, panting
+khytank|1.2|Steam tank tracks rolling, engine chugging
+khyhafif|0.9|Light footsteps on gravel, walking
+khyzirh|0.9|Heavy plate armor walking steps
+khydev|1.0|Giant monster footsteps, heavy thuds
+khynal|0.9|Horse hooves galloping on dirt
+khykanat|1.0|Huge wings flapping slowly in the air
+khybalon|1.2|Hot air balloon burner burst and basket creak
+khyyarasa|0.9|Bat swarm wings fluttering
+khyteker|1.0|Wooden cart wheels creaking and rolling
+khoinsan|0.9|Man grunting in pain and falling down in armor
+khoiskelet|0.9|Skeleton collapsing into a pile of bones
+khohayvan|0.9|Beast yelping and falling down
+khobuyu|0.9|Glass crystal shattering and air fading away
+khozirh|1.1|Full plate armor crashing to the ground
+khodev|1.3|Giant groaning and collapsing with a heavy thud
+khoejder|1.5|Dragon dying roar and heavy body fall
+khoparca|1.2|Wooden and iron machine breaking apart
+khoyapi|1.3|Small stone building collapsing into rubble
+khsun|0.8|Three stiff cards laid on a wooden table one after another
+khsec|0.5|Single card slapped down on wood
+khboru|1.8|Medieval war horn blown, echo in valley, crowd shouting
+khboru2|1.6|Taiko drum, loud deep drum hits
+khalarm|1.8|Metal bell clanging loudly, fire alarm bell
+khtik|0.8|Knocking on a wooden door, three knocks
+khiksir10|0.8|Full glass goblet filled to the brim, crystal ring
+khiksir1|0.5|Single water drop, drip
+khkulevur|0.9|Boulder hitting a castle stone wall, stones falling
+khyikil|2.4|Tall stone castle tower collapsing completely, huge rubble
+khkaleuyan|1.5|Castle gate portcullis raised, chains and armor
+khbol|0.9|Wooden structure cracking open, several men jump out
+khcek|1.3|Ocean wave pulling back strongly, rope dragging on sand
+khklonla|0.8|Glass cracking
+kholmaz|0.35|Dull knock on hollow wood
+khkazan|3.0|Huge crowd of soldiers cheering victory, war horns
+khkayip|2.8|Slow deep war drums and a castle wall crumbling, men groaning

@@ -25,7 +25,7 @@ SV = {'vxsira': 1.0, 'vxkazan': 3.2, 'vxkaybet': 2.6, 'vxzar': 1.1, 'vxkisa': 1.
 YB = {'ybal': .8, 'ybcek': .6, 'ybat': .6, 'ybsil': .5, 'ybhareket': 1.0, 'ybkilit': 1.1, 'ybseviye': 1.3, 'ybop': 1.8, 'ybmayin': 1.9, 'ybborda': 2.0, 'ybada': 2.0, 'ybbat': 3.0, 'ybkazan': 3.2, 'ybuzul': 2.8, 'ybgorevson': 1.6, 'ybsira': .8, 'ybtur': 1.4, 'ybhasar': 1.0, 'ybkalkan': .9, 'ybyol': 1.4}
 HP = {l.split('|')[0]: float(l.split('|')[1]) for l in open(os.path.join(B, 'hirsiz.txt'), encoding='utf-8') if l[0] != '#' and l.strip()}
 KM = {l.split('|')[0]: float(l.split('|')[1]) for l in open(os.path.join(B, 'kiyamet.txt'), encoding='utf-8') if l[0] != '#' and l.strip()}
-SZ = {l.split('|')[0]: float(l.split('|')[1]) for d in ('sizma.txt', 'kiyi.txt', 'duduk.txt', 'kure.txt', 'patron.txt', 'halka.txt', 'makinist.txt', 'davetli.txt') for l in open(os.path.join(B, d), encoding='utf-8') if l[0] != '#' and l.strip()}
+SZ = {l.split('|')[0]: float(l.split('|')[1]) for d in ('sizma.txt', 'kiyi.txt', 'duduk.txt', 'kure.txt', 'patron.txt', 'halka.txt', 'makinist.txt', 'davetli.txt', 'kulehatti.txt') for l in open(os.path.join(B, d), encoding='utf-8') if l[0] != '#' and l.strip()}
 def sure(ad):
     if ad in SZ: return SZ[ad]
     if ad in HP: return HP[ad]
@@ -55,7 +55,7 @@ S = {}; yol = os.path.join(B, 'kaossecim.json'); K = json.load(open(yol)) if os.
 L = [l.strip().split('|') for l in open(sys.argv[1]) if l.strip()]; G = {}
 for ad, _, _, pr in L:
     if yalniz and ad not in yalniz: continue
-    te = metin(pr.split(', cinematic')[0].split(', mystery mansion')[0].split(', car racing')[0].split(', close microphone')[0]); V = []
+    te = metin(pr.split(', cinematic')[0].split(', mystery mansion')[0].split(', medieval fantasy')[0].split(', car racing')[0].split(', close microphone')[0]); V = []
     for f in sorted(glob.glob(f'{sys.argv[2]}/{ad}_[0-9]*.wav')):
         no = f[len(sys.argv[2]) + len(ad) + 2:-4]
         if not no.isdigit(): continue

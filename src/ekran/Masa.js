@@ -19,6 +19,7 @@ import Arena from './Arena';
 import Operasyon from './Operasyon';
 import Kure from './Kure';
 import Patron from './Patron'; import Makinist from './Makinist'; import SonDavetli from './SonDavetli';
+import KuleHatti from './KuleHatti';
 import { adimlar, operasyonAl, raporKutusu, RAPORLU } from '../ses/rapor';
 import { ayarMetni, Kurallar, Secenekler } from './OyunSayfasi';
 import { MenuDugmesi, UygulamaMenusu } from './Menu';
@@ -103,7 +104,7 @@ export default function Masa({ masa, istek, git, geri, ana, say, hataSoyle, bild
   if (!masa) return <Sayfa ad="Masa" geri={ana}><Yazi>Şu anda bir masada değilsin.</Yazi><Tas tur="ana" stil={{ marginTop: ARA.l }} e="Oyunlara dön" bas={ana} /></Sayfa>;
   const p = { masa, istek, git, geri, ana, say, hataSoyle, bildir };
   if (masa.izleyici) return <Izleme {...p} />;
-  if (surus) { const Ekran = masa.g.surus === 'arena' ? Arena : masa.g.surus === 'kure' ? Kure : masa.g.surus === 'patron' ? Patron : masa.g.surus === 'makinist' ? Makinist : masa.g.surus === 'davetli' ? SonDavetli : Canli; return <Ekran {...p} Dugmeler={Dugmeler} MasaSecenekleri={MasaSecenekleri} />; }
+  if (surus) { const Ekran = masa.g.surus === 'arena' ? Arena : masa.g.surus === 'kure' ? Kure : masa.g.surus === 'patron' ? Patron : masa.g.surus === 'makinist' ? Makinist : masa.g.surus === 'davetli' ? SonDavetli : masa.g.surus === 'kulehatti' ? KuleHatti : Canli; return <Ekran {...p} Dugmeler={Dugmeler} MasaSecenekleri={MasaSecenekleri} />; }
   if (rapor) return <Operasyon key={rapor.adimlar[0].no} {...p} rapor={rapor} bitir={bitir} Dugmeler={Dugmeler} MasaSecenekleri={MasaSecenekleri} />;
   return masa.durum === 'bekliyor' ? <Bekleme {...p} /> : <Oynanis {...p} />;
 }

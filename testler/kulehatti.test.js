@@ -1,0 +1,57 @@
+import { expect, test } from 'bun:test';
+import { readdirSync } from 'fs';
+import * as S from '../src/oyunlar/kulehattisim';
+import { DUYURU, HAZIR, KART, KURAL, NO, SAYI, SINIF } from '../src/oyunlar/kulehattiveri';
+import { okunus, olaySesi, olaySozu, sahne } from '../src/ses/kulehattisoz';
+import { MEKANLAR, OYUN_SESLERI } from '../src/ses/tema';
+import { baglam, baslat, yeniMasa } from '../src/cekirdek/masa';
+import { oyunBul } from '../src/oyunlar';
+const sakin = KURAL.findIndex((k) => k[0] === 'uckat'), yeni = () => { const c = S.kur({ tohum: 5, mod: 'rastgele' }); c.kural = sakin; c.K.forEach((K) => K.forEach((q, j) => { q.h = q.m = j === 2 ? 1800 : 1000; })); c.t = 0; c.ol = []; return c; }, sar = (c, sn) => { for (let i = 0; i < sn * 10 && !c.bitti; i++) S.adim(c); };
+const ver = (c, k, id) => { const D = c.D[k]; D.el[0] = NO[id]; D.ix = 10; return NO[id]; }, oyna = (c, k, id, l = 0) => { ver(c, k, id); return S.girdi(c, k, { k: 'oyna', i: 0, c: NO[id], l }); }, bir = (c, k, id) => c.U.filter((u) => u.k === k && u.c === NO[id]), say = (c, kod, k) => c.ol.filter((o) => o.kod === kod && (k === undefined || o.k === k)).length;
+const sus = (c) => c.K.forEach((K) => K.forEach((q) => { q.d = 999; })); // kuleler ok atmasın
+
+test('kartlar: 54 kart, şartnamenin iksirleri, sınıf sayıları ve hazır desteler', () => {
+  expect(SAYI).toBe(54); expect(Object.fromEntries(Object.keys(SINIF).map((s) => [s, KART.slice(0, 54).filter((q) => q.sinif === s).length]))).toEqual({ a: 10, g: 8, u: 8, b: 8, m: 8, y: 6, s: 6 }); expect(new Set(KART.map((q) => q.id)).size).toBe(55); expect(KURAL.length).toBe(10);
+  expect(['golem', 'piyade', 'ocak', 'yildirim', 'ofke', 'kusatma'].map((x) => KART[NO[x]].iksir)).toEqual([8, 2, 6, 6, 2, 7]); HAZIR.forEach(([, l]) => { expect(new Set(l).size).toBe(8); l.forEach((x) => expect(NO[x]).toBeDefined()); });
+});
+test('deste kurma: seçim, rastgele ve kendi desten hep 8 farklı karttır', () => {
+  for (let t = 0; t < 60; t++) for (const mod of ['secim', 'rastgele', 'ozel']) { const c = S.kur({ tohum: t, mod, sure: 8 }); let i = 0; while (c.faz !== 'savas' && i++ < 1200) S.adim(c); expect(c.faz).toBe('savas'); c.S.forEach((s) => { expect(s.d.length).toBe(8); expect(new Set(s.d).size).toBe(8); expect(s.d.every((x) => x >= 0 && x < 54)).toBe(true); }); if (mod !== 'ozel') c.S.forEach((s) => expect(s.d.some((x) => KART[x].hedef === 'h')).toBe(true)); }
+  const c = S.kur({ tohum: 1, mod: 'ozel' }), l = HAZIR[0][1].map((x) => NO[x]); for (const k of [l.slice(0, 7), [...l.slice(0, 7), l[0]], [...l.slice(0, 7), 54], [...l.slice(0, 7), 'a'], null]) expect(S.girdi(c, 0, { k: 'deste', l: k })).toBe(false); expect(S.girdi(c, 0, { k: 'deste', l })).toBe(true); expect(S.girdi(c, 0, { k: 'deste', l })).toBe(false); expect(S.girdi(c, 1, { k: 'deste', l })).toBe(true); expect(c.faz).toBe('savas');
+});
+test('kart oynama: iksir düşer, eksikse oynanmaz, el döner', () => {
+  const c = yeni(), son = c.D[0].kuyruk[0]; ver(c, 0, 'piyade'); expect(S.girdi(c, 0, { k: 'oyna', i: 0, c: NO.golem, l: 0 })).toBe(false); expect(S.girdi(c, 0, { k: 'oyna', i: 0, c: NO.piyade, l: 2 })).toBe(false); expect(S.girdi(c, 0, { k: 'oyna', i: 0, c: NO.piyade, l: 1 })).toBe(true); expect(c.D[0].ix).toBe(8); expect(c.D[0].el[0]).toBe(son); expect(c.D[0].kuyruk.length).toBe(4);
+  ver(c, 0, 'golem'); c.D[0].ix = 7.2; expect(S.girdi(c, 0, { k: 'oyna', i: 0, c: NO.golem, l: 1 })).toBe(false); expect(c.ol.find((o) => o.kod === 'az').p.n).toBe(1); expect(oyna(c, 0, 'ok', 0)).toBe(false); expect(say(c, 'bos', 0)).toBe(1); expect(c.D[0].ix).toBe(10);
+});
+test('yerdeki uçana vuramaz, uçan avcısı ve büyü vurur', () => {
+  const c = yeni(); sus(c); oyna(c, 0, 'sovalye'); oyna(c, 1, 'gargoyle'); const s = bir(c, 0, 'sovalye')[0]; bir(c, 1, 'gargoyle').forEach((u) => { u.x = 1; }); s.x = 1; sar(c, 4); expect(bir(c, 1, 'gargoyle').every((u) => u.h === 165)).toBe(true); expect(s.h).toBeLessThan(680);
+  oyna(c, 0, 'kartal'); bir(c, 0, 'kartal')[0].x = bir(c, 1, 'gargoyle')[0].x; sar(c, 2.5); expect(bir(c, 1, 'gargoyle').length).toBeLessThan(2);
+});
+test('kule avcısı askere aldırmaz, yapıya gider; koçbaşı çarpınca 2 piyade çıkar', () => {
+  const c = yeni(); sus(c); oyna(c, 0, 'celik'); oyna(c, 1, 'piyade'); bir(c, 1, 'piyade')[0].x = 1.2; sar(c, 9); expect(bir(c, 1, 'piyade')[0].h).toBe(240); expect(bir(c, 0, 'celik')[0].x).toBeGreaterThan(1.8);
+  const e = yeni(); sus(e); oyna(e, 0, 'kocbasi'); for (let i = 0; i < 90 && bir(e, 0, 'kocbasi').length; i++) S.adim(e); expect(e.K[1][0].h).toBe(780); expect(bir(e, 0, 'kocbasi').length).toBe(0); expect(bir(e, 0, 'piyade').length).toBe(2);
+});
+test('özellikler: kalkan, hücum ve mızrak, şifa, klon, siren, buz, golem, ocak', () => {
+  let c = yeni(); sus(c); oyna(c, 1, 'piyade'); bir(c, 1, 'piyade')[0].x = 2; oyna(c, 0, 'yildirim'); expect(bir(c, 1, 'piyade')[0].h).toBe(240 - 136);
+  c = yeni(); sus(c); oyna(c, 0, 'suvari'); oyna(c, 1, 'balyoz'); bir(c, 1, 'balyoz')[0].x = 2.6; bir(c, 1, 'balyoz')[0].d = 99; sar(c, 5); expect(bir(c, 1, 'balyoz')[0].h).toBeLessThanOrEqual(950 - 170); c = yeni(); sus(c); oyna(c, 0, 'mizrakli'); oyna(c, 1, 'minotor'); bir(c, 1, 'minotor')[0].hu = 3; bir(c, 1, 'minotor')[0].x = 0.75; sar(c, 1.4); expect(bir(c, 1, 'minotor')[0].h).toBe(540 - 104);
+  c = yeni(); sus(c); oyna(c, 0, 'balyoz'); oyna(c, 0, 'klon'); expect(bir(c, 0, 'balyoz').map((u) => u.h)).toEqual([950, 475]); oyna(c, 0, 'topcu', 1); oyna(c, 0, 'klon', 1); expect(bir(c, 0, 'topcu').length).toBe(1);
+  c = yeni(); sus(c); oyna(c, 1, 'balyoz', 1); oyna(c, 0, 'siren', 0); sar(c, 3); expect(bir(c, 1, 'balyoz')[0].l).toBe(0); c = yeni(); oyna(c, 1, 'yarasa'); bir(c, 1, 'yarasa').forEach((u) => { u.x = 0.6; }); oyna(c, 0, 'buzbuyu'); expect(c.U.filter((u) => u.k === 1 && u.h > 0).length).toBe(0);
+  c = yeni(); sus(c); oyna(c, 0, 'golem'); const g = bir(c, 0, 'golem')[0]; g.h = 1; g.x = 2; oyna(c, 1, 'yildirim'); expect(bir(c, 0, 'kaya').length).toBe(2); c = yeni(); oyna(c, 0, 'ocak'); expect(c.D[0].ix).toBe(5); sar(c, 46); expect(bir(c, 0, 'ocak').length).toBe(0);
+});
+test('kule kuralları: ana kale ön kule düşmeden açılmaz, ana kale düşünce biter', () => {
+  const c = yeni(); sus(c); c.K[1][0].h = 10; oyna(c, 0, 'celik'); bir(c, 0, 'celik')[0].x = 3.9; expect(c.K[1][2].uyan).toBe(false); sar(c, 2); expect(c.K[1][0].h).toBe(0); expect(c.K[1][2].uyan).toBe(true); expect(say(c, 'dustu')).toBe(2); c.K[1][2].h = 50; sar(c, 8); expect(c.bitti).toEqual({ w: 0, neden: 'kale' });
+});
+test('süre: çok kule yıkan kazanır, eşitlikte ani ölüm, sonra toplam can', () => {
+  let c = yeni(); c.t = 179.95; c.ist[1].kule = 1; sar(c, 1); expect(c.bitti).toEqual({ w: 1, neden: 'sure' }); c = yeni(); c.t = 179.95; sar(c, 1); expect(c.ani).toBe(true); expect(c.bitti).toBeUndefined(); c.K[0][1].h = 900; sar(c, 61); expect(c.bitti).toEqual({ w: 1, neden: 'can' });
+  c = yeni(); c.t = 179.95; sar(c, 61.5); expect(c.bitti.w).toBe(-1); c = yeni(); c.t = 119; const a = S.hizi(c); sar(c, 2); expect(S.hizi(c)).toBeCloseTo(a * 3);
+});
+test('gizli bilgi sızmaz, sözler ve okunuşlar temizdir', () => {
+  for (let t = 0; t < 36; t++) { const c = S.kur({ tohum: t * 13, mod: ['secim', 'rastgele', 'ozel'][t % 3] }); let i = 0; while (!c.bitti && i++ < 5000) { S.bot(c, 0, 1); S.bot(c, 1, t % 3); S.adim(c); for (const o of c.ol) { if (['sun', 'sectin', 'oynadin', 'az', 'dolu', 'bereket'].includes(o.kod)) expect(o.k).toBeDefined(); expect(/undefined|null|NaN|\//.test(olaySozu(o))).toBe(false); } c.ol = []; if (i % 40 === 0) for (const k of [0, 1]) { const g = S.goster(c, k); expect(Object.keys(g).some((x) => ['D', 'S', 'iz'].includes(x))).toBe(false); if (c.D[0]) expect(g.el.map((q) => q[0])).toEqual(c.D[k].el); expect(g.deste).toEqual(c.S[k].d); Object.values(okunus(g)).forEach((x) => expect(/undefined|null|NaN|\/|\.\.|, ,/.test(String(x))).toBe(false)); c.U.forEach((u) => { expect(u.x).toBeGreaterThan(-1.01); expect(u.x).toBeLessThan(5.01); }); } } expect(c.bitti).toBeTruthy(); }
+});
+test('her sesin dosyası ve her sahnenin ortamı vardır', () => {
+  const l = new Set(readdirSync(new URL('../assets/ses', import.meta.url)).map((x) => x.split('.')[0])), bak = (o) => [0, 1].forEach((y) => { const a = olaySesi({ ...o, p: { l: y, x: 2, ...o.p } }, 0); if (a) expect([a[0], l.has(a[0])]).toEqual([a[0], true]); });
+  KART.forEach((q, c) => { if (c < SAYI) bak({ kod: 'kart', p: { c, k: 0 } }); if (q.vur) bak({ kod: 'vur', p: { v: q.vur } }); if (q.yuru) bak({ kod: 'yuru', p: { y: q.yuru } }); if (q.olum) bak({ kod: 'ol', p: { o: q.olum } }); }); ['kuleok', 'kalkan', 'kisla', 'ocak', 'kemik', 'isinla', 'bomba', 'anka', 'boynuz'].forEach((v) => bak({ kod: 'vur', p: { v } })); for (const kod in DUYURU) { bak({ kod }); bak({ kod, p: { l: 2 } }); }
+  for (const s of [{ faz: 'secim' }, { faz: 'savas' }, { faz: 'savas', ani: true }]) { const a = OYUN_SESLERI[sahne(s)]; expect(a).toBeTruthy(); const m = MEKANLAR[a[0]]; ['ortam', 'sira', 'kazandin', 'kaybettin'].forEach((x) => expect([m[x], l.has(m[x])]).toEqual([m[x], true])); }
+});
+test('masa: botlar üç kipte de oynar, sonuç yazılır', () => {
+  for (const mod of ['secim', 'rastgele', 'ozel']) for (const tempo of ['normal', 'sakin']) { const m = yeniMasa({ id: 'x', oyun: 'kulehatti', kuran: 'A', ayar: { mod, tempo }, tohum: 9 }); m.koltuklar.push({ ad: 'A', bot: true, zorluk: 2 }, { ad: 'B', bot: true, zorluk: 0 }); baslat(m); const o = oyunBul('kulehatti'); let i = 0; while (m.durum === 'oynaniyor' && i++ < 4000) { o.canliAdim(baglam(m), 0.2, () => true); if (m.durum === 'oynaniyor') { o.gorunum(baglam(m), 0); JSON.stringify(o.canliGoster(m.d, 1)); } } expect(m.durum).toBe('bitti'); expect(m.sonuc.siralama.length).toBe(2); expect(m.sonuc.siralama.every((s) => s.not)).toBe(true); }
+});

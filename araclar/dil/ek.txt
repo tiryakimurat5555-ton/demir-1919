@@ -242,3 +242,4 @@ kesik
 kar
 dolu
 5 saniye buzda ve kaygan rayda freni tam tutturur
+8 saniyede bir piyade yollar

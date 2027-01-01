@@ -274,6 +274,12 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   Yapılmayanlar (ikisinde de): zorluk ayarı (9.0 kuralı), anlatım ayrıntısı ayarı, iki parmak kısayolları (yerine durum kutusunun rotoru). Canlı ekranların ortak düğme sırası src/ekran/DugmeSirasi.js.
   Zip'lerdeki ses klasörlerinin kaynağı yazmıyordu, KULLANILMADI; sesler makinist.txt, makinistdongu.txt (makinistses.py) ve davetli.txt, davetliortam.txt (davetlises.py: yan odadan boğuk hâller), trenkonak.py (dolgunlaştırır; sırası dosyanın başında), paket `mk`, `sn`. Ölçümle seçildi, kulakla dinlenmedi. `surum: 29`. TELEFONDA DENENMEDİ. testler/makinist.test.js, davetli.test.js.
 
+- 30.0 (1 Ocak 2027, Murat kendi tasarımını yazısız gönderdi: kule_hatti_tasarim.zip; öncekiler gibi oyuna eklendi): Kule Hattı (gerçek zamanlı, 2 kişi, iki köprülü kart düellosu): src/oyunlar/kulehatti.js (masa akışı), kulehattisim.js (motor, saf), kulehattiveri.js (54 kart, 10 arena kuralı, sözler),
+  src/ekran/KuleHatti.js, Kopruler.js (çizim), src/ses/kulehattisoz.js; şartname belgeler/KULE-HATTI*.md. Zip'teki 09* dosyaları Kıyı Hakimiyeti'nin belgeleriydi, 26.0'dakilerle aynı: bir şey değişmedi.
+  Benim yorumlarım kulehattisim.js başında: yürüyüş 1,6 kat yavaş, kule okunun hasarı 55 (şartnamede yoktu), rüzgar yarım bölge iter, kışla bir piyade yollar, yıldırım ve havan kuleye az işler, büyü yerini kendi seçer, ani ölümden sonra toplam can. Seçim süresi 4 saniye yerine ayarda 8, 12, 20; benim ekim: Tempo (Sakin yüzde 75).
+  Botlarla: iki yan eşit kazanır, maç 3 dakika, kart kazanma oranları yüzde 37 ile 68 arası (Havan, Arbaletçi, Ejderha iyi; Rüzgar, Buzul, Yıldırım zayıf). Son deste telefonda (`kuleDeste`).
+  Yapılmayanlar: zorluk ayarı (9.0 kuralı). Zip'teki 131 ses KULLANILMADI: kaynağı yazmıyor, aynı zip'teki 09g başka oyunların ses arşivlerinden söz ediyor. Sesler kulehatti.txt, kulehattiortam.txt (kulehattises.py), paket `kh`; ölçümle seçildi, kulakla dinlenmedi. `surum: 30`. TELEFONDA DENENMEDİ. testler/kulehatti.test.js.
+
 ## Ses kuralı
 - Murat (27 Aralık): "bu kuralı mevcut tüm oyunlara uygulayıp yeniden efektler üretmelisin ve bundan sonra da". Bütün oyunlarda ses tarifi kartın, taşın, hamlenin oyunda yaptığı işe göre yazılır (belgeler/SES-TEMALARI.md "Ses tarifi yazma kuralı"). Yeni oyunda sorulmadan uygulanır.
 
@@ -289,7 +295,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - Murat (26 Aralık): "Dakika yemeyen güncellemeleri bana tekrardan sormadan yayınlayabilirsin… düzelttikten sonra tekrar sormana gerek yok". İstediği düzeltme bitip sınanınca main'e sormadan gönderilir (bu depo herkese açık, dakika gitmez).
   Kapsam yalnız uygulama güncellemesi: sunucu yenilemesi (gizli Deneme deposu, yaklaşık 2 dakika) ve APK derlemesi için yine sorulur.
 - Murat (27 Aralık): "Dakika harcayan güncellemeleri biriktirip toptan göndeririz". Sunucu işi bitince hemen yenileme teklif etme; burada biriktir, o isteyince ya da birkaç iş olunca tek seferde sor.
-  SUNUCUDA BEKLEYEN: yok (29.0, 31 Aralık gecesi yüklendi).
+  SUNUCUDA BEKLEYEN: 30.0 (Kule Hattı). Yayındaki sunucu 29.0.
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,
   EXPO_GO_BAGLANTISI satırı. Anahtar yoksa atlar; o zaman Expo iş akışı yayin.yml (mcp workflow_run).
 - runtimeVersion = sürüm 1.0.0. Aethelis APK'sı main kanalı 0.1.0'da; ona güncelleme gitmez.

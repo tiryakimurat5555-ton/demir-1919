@@ -16,7 +16,7 @@ function kalip(n) {
   if (n.type === 'ParenthesizedExpression') return kalip(n.expression);
   return [H];
 }
-const COP = /^(mk[a-z]*\{0\}$|sn[a-z]*\{0\}$|pv[a-z]*\{0\}$|davetli:|makinist:|e\{0\}hazir$|sec\{0\}$|rh[a-z]*\{0\}$|pv\{0\}$|M-\d|z[ab]\d?\{0\}$|hp[a-z]?\{0\}$|hirsiz:|kiyamet:|q[a-z]*\{0\}$|faz\{0\}$|vahsi\{0\}$|soru\{0\}$|[Bso][BCFGsuiokg]{30,}$|i2 \[|translate|rotate|rgba|@expo|data:|aıou|fstkç|tr-TR|ExpoPush|ExpoClip|AbortError|ses-|el\{0\}$|son\{0\}$|p\{0\}$|DeviceNot)|\.m4a$/, BOTLAR = new Set('Defne Kerem Nehir Aras Zeynep Toprak Leyla Ozan İpek Deniz Selim Yaman'.split(' '));
+const COP = /^(kh[a-z]*\{0\}(\{1\})?$|kulehatti:?[a-z]*$|grup:|mk[a-z]*\{0\}$|sn[a-z]*\{0\}$|pv[a-z]*\{0\}$|davetli:|makinist:|e\{0\}hazir$|sec\{0\}$|rh[a-z]*\{0\}$|pv\{0\}$|M-\d|z[ab]\d?\{0\}$|hp[a-z]?\{0\}$|hirsiz:|kiyamet:|q[a-z]*\{0\}$|faz\{0\}$|vahsi\{0\}$|soru\{0\}$|[Bso][BCFGsuiokg]{30,}$|i2 \[|translate|rotate|rgba|@expo|data:|aıou|fstkç|tr-TR|ExpoPush|ExpoClip|AbortError|ses-|el\{0\}$|son\{0\}$|p\{0\}$|DeviceNot)|\.m4a$/, BOTLAR = new Set('Defne Kerem Nehir Aras Zeynep Toprak Leyla Ozan İpek Deniz Selim Yaman'.split(' '));
 const M = new Map(), aday = new Set(); // aday: tek sözcük; kimlik de olabilir, ancak ekranda görülürse (araclar/dil/sozcuk.txt) alınır
 const gorulen = new Set(fs.existsSync(__dirname + '/sozcuk.txt') ? fs.readFileSync(__dirname + '/sozcuk.txt', 'utf8').split('\n').filter(Boolean) : []);
 const metinMi = (m) => !/\|\d?.*\n|^[a-z]+[A-Z][A-Za-z]*$|^[*a-z0-9?:=>, ]*\d[*a-zA-Z0-9?:=>, ]*$|^\*/.test(m) && HARF.test(m.split(H).join(' ')) && !/^[a-z0-9_:.#/-]+$/.test(m) && !/^(#|https?:|\.\/|M\d|wss?:)/.test(m) && !/^[A-Z][A-Z0-9_]+$/.test(m);

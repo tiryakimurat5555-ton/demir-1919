@@ -13317,3 +13317,332 @@ Görev: bekliyor, sürüyor	Task: waiting, in progress
 Görev: bekliyor	Task: waiting
 {0}, bekliyor, {1} hakkın var	{0}, waiting, {1} uses left
 {0}, sonra {1}	{0}, then {1}
+Savaş sürüyor	The battle is on
+Kulelerin	Your towers
+Rakibin kuleleri	Rival's towers
+Sol köprü	Left bridge
+Sağ köprü	Right bridge
+Arena kuralı	Arena rule
+Desten	Your deck
+{0} köprü	{0} bridge
+rakip {0}, sen {1}	rival {0}, you {1}
+{0} iksir	{0} elixir
+{0}, {1} iksir	{0}, {1} elixir
+Sola sür	Send left
+Sağa sür	Send right
+Ne yapar	What it does
+Rakibin seçiyor	Your rival is choosing
+Desten hazır, rakip bekleniyor	Your deck is ready, waiting for the rival
+Son desten	Your last deck
+Kendin kur	Build your own
+{0} kart seçili	{0} cards selected
+Destede 8 kart var, önce birini çıkar	The deck has 8 cards, remove one first
+Kule Hattı	Tower Line
+Kulelerin {0}, {1}, {2}	Your towers {0}, {1}, {2}
+Deste, {0} kart	Deck, {0} cards
+Bu desteyle başla	Start with this deck
+{0} kart daha seç	Choose {0} more cards
+{0} seçili	{0} selected
+Hepsini çıkar	Remove all
+Seçili, {0}. {1}	Selected, {0}. {1}
+Seçili. {0}	Selected. {0}
+Yere vurur	Hits ground units
+Yere ve havaya vurur	Hits ground and air
+Yalnız yapılara ve kulelere gider	Goes only for buildings and towers
+Uçanlara vurur	Hits flyers
+Orta hızlı	Medium speed
+{0} saniye durur	Lasts {0} seconds
+Kuleler eşit kaldı. {0} sürdü.	The towers ended level. It took {0}.
+ana kaleyi yıktı	destroyed the main castle
+Ana kaleyi yıktın	You destroyed the main castle
+Ana kalen yıkıldı	Your main castle was destroyed
+daha çok kule yıktı	destroyed more towers
+Daha çok kule yıktın	You destroyed more towers
+Rakibin daha çok kule yıktı	Your rival destroyed more towers
+ani ölümde kuleyi yıktı	destroyed the tower in sudden death
+Ani ölümde kuleyi sen yıktın	You destroyed the tower in sudden death
+Ani ölümde kulen yıkıldı	Your tower fell in sudden death
+kulelerini daha sağlam tuttu	kept stronger towers
+Kulelerin daha sağlam kaldı	Your towers stayed stronger
+Rakibin kuleleri daha sağlam kaldı	Your rival's towers stayed stronger
+{0} {1}. {2} sürdü.	{0} {1}. It took {2}.
+{0}. {1} sürdü.	{0}. It took {1}.
+{0} kule yıktı	destroyed {0} towers
+kule yıkamadı	destroyed no tower
+Gerçek zamanlı kart düellosu. İki köprüden birine asker, canavar, yapı ya da büyü sür, kulelerini koru, rakibin ana kalesini yık.	Real-time card duel. Send soldiers, monsters, buildings or spells to one of two bridges, guard your towers, destroy the rival's main castle.
+İki oyuncu arasında iki köprü vardır: sol ve sağ. Herkesin sol kulesi, sağ kulesi ve ana kalesi vardır. Ana kaleyi yıkan hemen kazanır.	Two bridges lie between the two players: left and right. Each has a left tower, a right tower and a main castle. Whoever destroys the main castle wins at once.
+Elinde 4 kart durur. Kartın iksirini ödeyip bir köprüye sürersin: önce karta, sonra köprüye dokun. Kartın rotorunda da Sola sür ve Sağa sür vardır. Oynanan kartın yerine sıradaki gelir.	You hold 4 cards. Pay a card's elixir and send it to a bridge: touch the card first, then the bridge. The card's rotor also has Send left and Send right. The next card replaces the one you played.
+İksir 2,6 saniyede 1 dolar, en çok 10 olur. Maç 3 dakikadır, son dakikada iksir 2 kat hızlı dolar.	You gain 1 elixir every 2.6 seconds, up to 10. A match lasts 3 minutes; in the last minute elixir fills twice as fast.
+Birimler kendiliğinden rakip kuleye yürür, menziline giren düşmanla dövüşür. Yerdekiler uçanlara vuramaz; uçanı okçu, büyücü, savunma yapısı, kule ya da büyü düşürür.	Units walk to the rival's tower by themselves and fight enemies in their range. Ground units can't hit flyers; archers, mages, defensive buildings, towers and spells can.
+Kule avcıları askerlere aldırmaz, yapıya ya da kuleye gider. Yapılar kulenin önüne kurulur, onları üstüne çeker ve 30 ile 45 saniye durur.	Tower hunters ignore soldiers and go for a building or tower. Buildings stand in front of your tower, draw them in and last 30 to 45 seconds.
+Büyü köprüde en çok işe yarayacağı yere kendisi düşer. Orada hedef yoksa oynanmaz.	A spell lands by itself where it does most on the bridge. It can't be played if there's no target.
+Ön kule yıkılınca o köprüden ana kaleye yol açılır ve ana kale de ok atmaya başlar.	When a front tower falls, that bridge opens the way to the main castle, and the main castle starts shooting too.
+Süre bitince çok kule yıkan kazanır. Eşitse 1 dakikalık ani ölüm başlar: ilk kuleyi yıkan kazanır. O da bitmezse kulelerinin toplam canı çok olan kazanır.	When time is up, more destroyed towers win. If level, 1 minute of sudden death begins: the first to destroy a tower wins. If that doesn't decide it, more total tower health wins.
+Boş köprüye dokunmak o köprüde olanları okur. Durum kutusunun rotorunda kuleler, köprüler, elin ve arena kuralı vardır.	Touching a bridge with no card selected reads what's on it. The rotor of the status box has the towers, bridges, your hand and the arena rule.
+Her maçta rastgele bir arena kuralı açılır.	Each match opens with a random arena rule.
+Kart seçimi	Card draft
+Dört kez sana özel 3 karttan birini seçersin, kalan 4 kart rastgele tamamlanır.	Four times you pick one of 3 cards offered to you, the other 4 are added at random.
+Rastgele deste	Random deck
+Herkese dengeli ve sürpriz 8 kart gelir.	Everyone gets a balanced surprise deck of 8 cards.
+Kendi desten	Your own deck
+Hazır destelerden birini alırsın ya da 54 karttan 8 kart seçersin. Son desten telefonunda kalır.	Take a ready-made deck or choose 8 of the 54 cards. Your last deck stays on your phone.
+Desteler	Decks
+Seçim süresi	Choosing time
+Tempo	Tempo
+Sakin	Calm
+Desteni seç.	Choose your deck.
+Desteler dağıtıldı.	Decks were dealt.
+Kart seçimi başladı.	The card draft has begun.
+Desteler hazırlanıyor	Decks are being prepared
+{0}, kuleler	{0}, towers
+Sol kule	Left tower
+Ana kale	Main castle
+Sağ kule	Right tower
+yıkıldı	destroyed
+{0}, sağ kulesi yıkıldı.	{0}'s right tower was destroyed.
+{0}, sol kulesi yıkıldı.	{0}'s left tower was destroyed.
+Kalkanlı Piyade	Shielded Infantry
+Piyade	Infantry
+Kalkanı ilk ağır darbenin yüzde 60'ını emer	Its shield absorbs 60 percent of the first heavy blow
+Uzun Yaylı Okçu	Longbow Archers
+Okçu	Archers
+İki okçu arkadan ok atar	Two archers shoot from behind
+Çift Hançerli İzci	Twin Dagger Scout
+İzci	Scout
+Çok hızlı koşar, büyücülere 2 kat vurur	Runs very fast, hits mages twice as hard
+Mızraklı Muhafız	Spear Guard
+Mızraklı	Spearman
+Hücumu durdurur, hücum eden birime 2 kat vurur	Stops a charge, hits charging units twice as hard
+Süvari Akıncısı	Cavalry Raider
+Süvari	Cavalry
+2 saniye koşunca ilk vuruşu 2 kat	After running 2 seconds, its first hit is doubled
+Tatar Arbaletçisi	Tatar Crossbowman
+Arbaletçi	Crossbow
+Uzun menzilli ağır ok atar	Shoots heavy bolts from long range
+Barut Tüfekçisi	Musketeer
+Tüfekçi	Musketeer
+Orta menzilden tek hedefe vurur	Hits a single target from medium range
+Kuşatma Koçbaşısı	Siege Ram
+Kuleye koşar, çarpınca içinden 2 piyade çıkar	Runs to the tower, on impact 2 infantry jump out
+Sıhhiye Şifacısı	Field Medic
+Yanındaki birimlerin canını tazeler	Heals the units beside it
+Sancaktar	Standard Bearer
+Yanındaki birimler yüzde 20 hızlanır	Units beside it are 20 percent faster
+Demir Zırhlı Şövalye	Iron Knight
+Şövalye	Knight
+Ağır zırhlı, kılıcı yakındakilerin hepsine vurur	Heavy armor, its sword hits everyone nearby
+Balyozlu Dev	Hammer Giant
+Balyoz Dev	Hammer Giant
+Canı çok, tek vuruşta küçükleri savurur	Lots of health, sweeps small units with one blow
+Yürüyen Kuşatma Kulesi	Walking Siege Tower
+Kuleye yürür, yıkılınca 3 piyade iner	Walks to the tower, when destroyed 3 infantry get out
+Buharlı Zırhlı Tank	Armored Steam Tank
+Tank	Tank
+Uzaktan top atar, yerdekilerin hepsine vurur	Fires from afar, hits all ground units there
+Golem	Golem
+En sağlam birim, yıkılınca patlar ve 2 kaya parçası kalır	The toughest unit, explodes when destroyed and leaves 2 rocks
+Çelik Dev	Steel Giant
+Askerlere aldırmaz, yapılara yürür	Ignores soldiers, walks to buildings
+Ateş Püskürten Koç	Fire-Breathing Ram
+Alev Koçu	Fire Ram
+Önüne sürekli alev püskürtür	Keeps breathing flames ahead
+Kalkan Duvarı Arabası	Shield Wall Cart
+Kalkan Araba	Shield Cart
+Arkasındakileri oklardan yüzde 70 korur	Shields those behind it from 70 percent of arrow damage
+Şahin Binicisi	Falcon Rider
+Şahin	Falcon
+Havadan doğru kuleye gider	Flies straight to the tower
+Yarasa Sürüsü	Bat Swarm
+Yarasalar	Bats
+5 zayıf yarasa, tek vuran devleri eritir	5 weak bats, melt giants that hit one at a time
+Alev Ejderhası	Fire Dragon
+Ejderha	Dragon
+Havadan geniş alana alev atar	Throws fire over a wide area from the air
+Buz Ankası	Ice Phoenix
+Ölünce patlar ve çevresini 2,5 saniye dondurur	When it dies it explodes and freezes those around for 2.5 seconds
+Zırhlı Balon	Armored Balloon
+Balon	Balloon
+Kuleye ağır bomba bırakır, düşerken bir bomba daha atar	Drops a heavy bomb on the tower, and one more as it falls
+Gök Kartalı	Sky Eagle
+Uçan birimleri avlar, onlara 2 kat vurur	Hunts flyers, hits them twice as hard
+Fırtına Meleği	Storm Angel
+Melek	Angel
+Havadan vurur, altındaki birimlere can verir	Attacks from the air, heals units below
+Taş Gargoyle	Stone Gargoyles
+Gargoyle	Gargoyles
+2 kanatlı heykel, yere ve havaya vurur	2 winged statues, hit ground and air
+Ateş Büyücüsü	Fire Mage
+Ateş Büyücü	Fire Mage
+Ateş küresi kalabalığa tek atışta vurur	Its fireball hits a whole crowd at once
+Buz Büyücüsü	Ice Mage
+Buz Büyücü	Ice Mage
+İnişte 45 vurur, vurdukları yüzde 35 yavaşlar	Deals 45 on landing, those it hits are 35 percent slower
+Elektrik Üstadı	Lightning Master
+Elektrik	Lightning
+2 hedefe birden vurur, yarım saniye sersemletir, hücumu ve ışını keser	Hits 2 targets, stuns for half a second, breaks charges and beams
+Zehir Simyacısı	Poison Alchemist
+Simyacı	Alchemist
+Şişesi yerde 3 saniye zehir bırakır	Its bottle leaves poison on the ground for 3 seconds
+Çağırıcı Rahip	Summoning Priest
+Rahip	Priest
+5 saniyede bir önüne 3 iskelet çıkarır	Summons 3 skeletons ahead every 5 seconds
+Klon Aynacısı	Mirror Cloner
+Klon Ayna	Cloner
+Aynı köprüdeki en yakın birimin yarı canlı kopyasını çıkarır	Makes a half-health copy of the nearest unit on the same bridge
+Işınlanma Ustası	Teleport Master
+Işınlanan	Teleporter
+İlk karşılaşmada rakibin arkasına atlar	Jumps behind the rival at first contact
+Rüzgar Büyücüsü	Wind Mage
+İnişte 45 vurur, vurduğunu geri iter	Deals 45 on landing, pushes back whoever it hits
+Kurt Sürüsü	Wolf Pack
+Kurtlar	Wolves
+4 hızlı kurt birden koşar	4 fast wolves run together
+İskelet Ordusu	Skeleton Army
+İskeletler	Skeletons
+10 zayıf iskelet, devleri eritir	10 weak skeletons, melt giants
+Minotor	Minotaur
+Hydra Yavrusu	Young Hydra
+Hydra	Hydra
+İki başıyla 2 hedefe birden vurur	Hits 2 targets at once with its two heads
+Sentor Okçusu	Centaur Archer
+Sentor	Centaur
+Koşarken ok atar	Shoots arrows while running
+Tek Gözlü Kiklop	One-Eyed Cyclops
+Kiklop	Cyclops
+Uzaktan dev kaya atar, yerdekileri ezer	Throws a giant rock from afar, crushes those on the ground
+Kaya Trolü	Rock Troll
+Trol	Troll
+Vurulmadığı her 2 saniyede 60 can yeniler	Regains 60 health every 2 seconds it isn't hit
+Siren	Siren
+12 saniyede bir öbür köprüden bir rakibi kendi köprüsüne çeker	Every 12 seconds pulls a rival from the other bridge to hers
+Topçu Kulesi	Cannon Tower
+Topçu	Cannon
+Köprüye gelen yer birimlerini topa tutar	Shells ground units that come to the bridge
+Zıpkın Kulesi	Harpoon Tower
+Zıpkın	Harpoon
+Yere ve havaya zıpkın atar	Fires harpoons at ground and air
+Havan Topu	Mortar
+Havan	Mortar
+Kendi alanından rakip kuleyi döver, yakına vuramaz	Shells the rival's tower from your side, can't hit close up
+Ateş Işını Kulesi	Fire Beam Tower
+Ateş Işını	Fire Beam
+Aynı hedefe vurdukça hasarı 35'ten 210'a çıkar	Damage grows from 35 to 210 on the same target
+Piyade Kışlası	Infantry Barracks
+İksir Ocağı	Elixir Well
+Kurulurken 1, ömrü boyunca 6, biterken 1 iksir verir	Gives 1 elixir when built, 6 during its life and 1 at the end
+Ok Sağanağı	Arrow Storm
+Ok Yağmuru	Arrows
+Geniş alanda 110 hasar, sürüleri siler	110 damage over a wide area, wipes out swarms
+Alev Yağmuru	Rain of Fire
+Orta alanda 260 hasar, sonra 2 saniye yakar	260 damage in a medium area, then burns for 2 seconds
+Buzul Dondurma	Glacial Freeze
+Dondurma	Freeze
+Düşmanları ve kuleyi 3,5 saniye dondurur	Freezes enemies and the tower for 3.5 seconds
+Yıldırım Çarpması	Lightning Strike
+Yıldırım	Lightning Strike
+En canlı 3 hedefe 340 hasar, yarım saniye sersemletir	340 damage to the 3 healthiest targets, stuns for half a second
+Öfke İksiri	Rage Elixir
+Birimlerin 6 saniye yüzde 35 hızlanır	Your units are 35 percent faster for 6 seconds
+Şifa Çemberi	Healing Circle
+Şifa	Healing
+Birimlerin 4 saniyede 220 can yeniler	Your units regain 220 health in 4 seconds
+Kaya Parçası	Rock Fragment
+Askerler	Soldiers
+Ağır zırhlılar	Heavy armor
+Uçanlar	Flyers
+Büyücüler	Mages
+Yaratıklar	Creatures
+Yapılar	Buildings
+Büyüler	Spells
+Ağır yarma	Heavy push
+Çift köprü baskını	Two-bridge raid
+Hava üstünlüğü	Air superiority
+Sürü baskını	Swarm attack
+Uzaktan kuşatma	Long-range siege
+İksir ekonomisi	Elixir economy
+Hızlı akın	Fast rush
+Büyü ve kontrol	Spells and control
+Hızlı iksir	Fast elixir
+İksir yüzde 25 hızlı dolar	Elixir fills 25 percent faster
+Rüzgarlı köprüler	Windy bridges
+Uçanlar yüzde 20 hızlı uçar	Flyers fly 20 percent faster
+Taş ustası	Stone mason
+Yapılar yüzde 25 uzun yaşar	Buildings last 25 percent longer
+Kanlı hücum	Bloody charge
+Hücum vuruşları yüzde 25 güçlü	Charge hits are 25 percent stronger
+Buzul zemin	Icy ground
+Yer birimleri köprünün ortasında yüzde 15 yavaş yürür	Ground units walk 15 percent slower in the middle of the bridge
+Ekonomik bereket	Plentiful economy
+Kulen her yüzde 25 hasarda sana 1 iksir verir	Your tower gives you 1 elixir for every 25 percent damage
+Kısa büyü	Cheap magic
+Büyüler 1 iksir ucuz	Spells cost 1 elixir less
+Kalabalık çağı	Age of crowds
+Sürü kartlarından 1 birim fazla çıkar	Swarm cards bring 1 extra unit
+Ağır kule zırhı	Heavy tower armor
+Ön kuleler 300 can fazla başlar	Front towers start with 300 extra health
+Üç kat iksir	Triple elixir
+Son dakikada iksir 3 kat hızlı dolar	In the last minute elixir fills 3 times as fast
+sağa	to the right
+ana kale	main castle
+{0} kule	{0} tower
+{0}. seçim: {1}	Pick {0}: {1}
+{0} destende	{0} is in your deck
+Savaş başladı. Arena kuralı: {0}. {1}	The battle has begun. Arena rule: {0}. {1}
+{0} {1} köprüye. Eline {2} geldi	{0} on the {1} bridge. You drew {2}
+{0} {1} köprüye	{0} on the {1} bridge
+{0} {1}. Eline {2} geldi	{0} {1}. You drew {2}
+Rakip {0} köprüye {1}	Rival plays {1} on the {0} bridge
+{0} iksir eksik	{0} elixir short
+Büyü boşa gider, orada hedef yok	The spell would be wasted, no target there
+İksir 10	Elixir 10
+Son dakika, iksir {0} kat hızlı	Last minute, elixir is {0} times faster
+Ani ölüm. İlk kuleyi yıkan kazanır	Sudden death. The first to destroy a tower wins
+{0} yüzde {1}	{0} at {1} percent
+Rakip {0} yüzde {1}	Rival's {0} at {1} percent
+{0} kulen yıkıldı	Your {0} tower was destroyed
+Rakibin {0} kulesi yıkıldı	The rival's {0} tower was destroyed
+Ana kalen savunmaya geçti	Your main castle joins the defense
+Rakibin ana kalesi savunmaya geçti	The rival's main castle joins the defense
+Ana kalen saldırı altında, {0} köprüden	Your main castle is under attack from the {0} bridge
+{0} kulen saldırı altında	Your {0} tower is under attack
+{0} köprü temizlendi	{0} bridge cleared
+{0} yıkıldı	{0} was destroyed
+{0} {1} dağıldı, {2} {3} kaldı	{0} {1} broke apart, {2} {3} left
+{0} rakip {1} dağıldı, {2} {3} kaldı	{0} the rival's {1} broke apart, {2} {3} left
+Siren {0} birimini {1} köprüye çekti	Your siren pulled {0} to the {1} bridge
+Rakip siren {0} birimini {1} köprüye çekti	The rival's siren pulled {0} to the {1} bridge
+{0} {1} kopyalandı	{0} {1} was copied
+{0} rakip {1} kopyalandı	{0} the rival's {1} was copied
+Kulen 1 iksir verdi	Your tower gave you 1 elixir
+{0} birimlerin dondu	{0} your units froze
+{0} rakip birimler dondu	{0} the rival's units froze
+kulenin dibinde	at the foot of your tower
+senin yanında	on your side
+rakip yanında	on the rival's side
+rakip kulede	at the rival's tower
+{0} {1}, {2}, yüzde {3}, donmuş	{0} {1}, {2}, {3} percent, frozen
+{0} {1}, {2}, yüzde {3}	{0} {1}, {2}, {3} percent
+{0}, {1}, yüzde {2}, donmuş	{0}, {1}, {2} percent, frozen
+{0}, {1}, yüzde {2}	{0}, {1}, {2} percent
+{0}. Rakip: {1}. Seninkiler: {2}	{0}. Rival: {1}. Yours: {2}
+{0}. Rakip: {1}. Birimin yok	{0}. Rival: {1}. You have no units
+{0}. Rakip yok. Seninkiler: {1}	{0}. No rivals. Yours: {1}
+{0}. Rakip yok. Birimin yok	{0}. No rivals. You have no units
+{0}. seçim, {1} saniye	Pick {0}, {1} seconds
+Desteni seç, {0} saniye	Choose your deck, {0} seconds
+Desten: {0}	Your deck: {0}
+Desten boş	Your deck is empty
+İksir {0}, başlamasına {1} saniye	Elixir {0}, {1} seconds to start
+İksir {0}, {1}, ani ölüm	Elixir {0}, {1}, sudden death
+İksir {0}, {1}	Elixir {0}, {1}
+Sol kulen	Your left tower
+ana kalen	your main castle
+sağ kulen	your right tower
+Rakip sol kule	Rival's left tower
+sağ kule	right tower
+Elin: {0}. Sıradaki {1}	Your hand: {0}. Next {1}
+Kurt	Wolf
+{0} tane {1}, {2}, yüzde {3}, donmuş	{0} times {1}, {2}, {3} percent, frozen
+{0} tane {1}, {2}, yüzde {3}	{0} times {1}, {2}, {3} percent
+{0} köprü boş	{0} bridge is empty
+8 saniyede bir piyade yollar	Sends infantry every 8 seconds

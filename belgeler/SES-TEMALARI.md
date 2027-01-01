@@ -62,6 +62,9 @@ Murat'ın tasarımı (27 Aralık). Hiçbir sesi başka oyunla ortak değildir.
 
 ## Halka İmparatorluğu
 Mekân: uçurumun üstündeki kale. Her kulenin, büyünün, birimin, ejderin, canavarın, kartın ve olayın kendi sesi vardır: rhkule, rhsov, rhbir, rhejd, rhdev, rhkart, rholay… Halkaların sesi büyüklüğüne göredir (rhcev0 en kalın); plana halka çevirme konunca çark kurulur (rhcark). Rapor sesleri uzun ve kale yankılıdır (halkazengin.py). Ortam: rüzgâr; ritüel sürerken uğultu, taht 90'ın altına inince kuşatma, Boşluk Fırtınası'nda fırtına. Tarifler araclar/stable-audio/halka.txt.
+## Kule Hattı
+Mekân: orta çağ savaş alanı. 54 kartın her biri sahaya kendi sesiyle iner (khc + kart); vuruş, yürüyüş ve yıkılış sesleri malzemeye göre ortaktır (khv, khy, kho). Köprü sesi kendi yanından gelir (s sol, g sağ), kulene yakın olan gürdür: yürüyüş sesi 1,7 saniyede bir, köprüdeki en yakın düşmanı bildirir. Ortam: ordu kampı, savaş alanı, ani ölüm. Tarifler kulehatti.txt, kulehattiortam.txt.
+
 ## Makinist
 Mekân: gece kaçan tren. Motor (buhar, dizel, maglev) ve ray sesi süren döngüdür, hız arttıkça hızlanır; kazan 90'ı geçince alarm çanı sürer. Yaklaşan engel kendi sesiyle ve kendi rayından gelir (mky + engel, s sol, g sağ). Ortam yol durumuna göre değişir (tünel, sis ve rüzgâr, kum, buz, çöl). Tarifler makinist.txt, makinistdongu.txt.
 

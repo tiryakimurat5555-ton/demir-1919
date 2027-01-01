@@ -95,6 +95,7 @@ Bir bilgi ekranda bir kez okunur:
 - Nişan ekranı (Kure.js): açı her değiştiğinde yön, duvar, sıra, renk ve ne olacağı bu sırayla tek solukta okunur; yeni açı öncekini keser. Her rengin kendi şekli vardır. Atıştan sonra ne olduğu, yeni küre ve tam ortadaki hedef okunur.
 - Hazır olmayan düğme soluktur ama basılır; basınca nedeni söylenir. Bekleme süresi yalnız yazıda durur, etikete girmez.
 - Son Davetli'de sekiz oda düğmesi iki sırada durur; toplantıda aynı iki sırada kişiler vardır, sıra sayısı değişmez. Kimlik gerektiren her seçim (kime, hangi oda, hangi iz) panelde satırla yapılır.
+- Kule Hattı'nda eldeki kart düğmesi `yuva`dır (DugmeSirasi.js): kart değişince VoiceOver eski adı okumasın diye her ad kendi görünümünde durur. Kart seçiliyken köprü düğmesi oraya sürer, seçili değilken köprüyü okur; kartın rotorunda da Sola sür, Sağa sür vardır.
 - Söz en çok birkaç sözcüktür ve önce ne olduğunu, sonra ne yapılacağını söyler ("Barikat, sol açık"). Önemli söz öncekini keser; önemsizi araya girmez. Uyarının sesi engelin bulunduğu yandan gelir.
 
 ## Hareket

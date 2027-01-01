@@ -13315,3 +13315,332 @@ Görev: bekliyor, sürüyor	Tarea: en espera, en curso
 Görev: bekliyor	Tarea: en espera
 {0}, bekliyor, {1} hakkın var	{0}, en espera, te quedan {1} usos
 {0}, sonra {1}	{0}, luego {1}
+Savaş sürüyor	La batalla sigue
+Kulelerin	Tus torres
+Rakibin kuleleri	Torres del rival
+Sol köprü	Puente izquierdo
+Sağ köprü	Puente derecho
+Arena kuralı	Regla de la arena
+Desten	Tu mazo
+{0} köprü	Puente {0}
+rakip {0}, sen {1}	rival {0}, tú {1}
+{0} iksir	{0} de elixir
+{0}, {1} iksir	{0}, {1} de elixir
+Sola sür	Enviar a la izquierda
+Sağa sür	Enviar a la derecha
+Ne yapar	Qué hace
+Rakibin seçiyor	Tu rival está eligiendo
+Desten hazır, rakip bekleniyor	Tu mazo está listo, esperando al rival
+Son desten	Tu último mazo
+Kendin kur	Crear el tuyo
+{0} kart seçili	{0} cartas elegidas
+Destede 8 kart var, önce birini çıkar	El mazo tiene 8 cartas, quita una primero
+Kule Hattı	Línea de Torres
+Kulelerin {0}, {1}, {2}	Tus torres {0}, {1}, {2}
+Deste, {0} kart	Mazo, {0} cartas
+Bu desteyle başla	Empezar con este mazo
+{0} kart daha seç	Elige {0} cartas más
+{0} seçili	{0} elegidas
+Hepsini çıkar	Quitar todas
+Seçili, {0}. {1}	Elegida, {0}. {1}
+Seçili. {0}	Elegida. {0}
+Yere vurur	Golpea a tierra
+Yere ve havaya vurur	Golpea tierra y aire
+Yalnız yapılara ve kulelere gider	Solo va a edificios y torres
+Uçanlara vurur	Golpea a voladores
+Orta hızlı	Velocidad media
+{0} saniye durur	Dura {0} segundos
+Kuleler eşit kaldı. {0} sürdü.	Las torres quedaron igualadas. Duró {0}.
+ana kaleyi yıktı	destruyó el castillo principal
+Ana kaleyi yıktın	Destruiste el castillo principal
+Ana kalen yıkıldı	Destruyeron tu castillo principal
+daha çok kule yıktı	destruyó más torres
+Daha çok kule yıktın	Destruiste más torres
+Rakibin daha çok kule yıktı	Tu rival destruyó más torres
+ani ölümde kuleyi yıktı	destruyó la torre en muerte súbita
+Ani ölümde kuleyi sen yıktın	Destruiste la torre en muerte súbita
+Ani ölümde kulen yıkıldı	Tu torre cayó en muerte súbita
+kulelerini daha sağlam tuttu	mantuvo torres más fuertes
+Kulelerin daha sağlam kaldı	Tus torres quedaron más fuertes
+Rakibin kuleleri daha sağlam kaldı	Las torres de tu rival quedaron más fuertes
+{0} {1}. {2} sürdü.	{0} {1}. Duró {2}.
+{0}. {1} sürdü.	{0}. Duró {1}.
+{0} kule yıktı	destruyó {0} torres
+kule yıkamadı	no destruyó torres
+Gerçek zamanlı kart düellosu. İki köprüden birine asker, canavar, yapı ya da büyü sür, kulelerini koru, rakibin ana kalesini yık.	Duelo de cartas en tiempo real. Envía soldados, monstruos, edificios o hechizos a uno de los dos puentes, protege tus torres y destruye el castillo principal del rival.
+İki oyuncu arasında iki köprü vardır: sol ve sağ. Herkesin sol kulesi, sağ kulesi ve ana kalesi vardır. Ana kaleyi yıkan hemen kazanır.	Entre los dos jugadores hay dos puentes: izquierdo y derecho. Cada uno tiene torre izquierda, torre derecha y castillo principal. Quien destruye el castillo principal gana al momento.
+Elinde 4 kart durur. Kartın iksirini ödeyip bir köprüye sürersin: önce karta, sonra köprüye dokun. Kartın rotorunda da Sola sür ve Sağa sür vardır. Oynanan kartın yerine sıradaki gelir.	Tienes 4 cartas. Pagas el elixir de la carta y la envías a un puente: toca primero la carta y luego el puente. El rotor de la carta también tiene Enviar a la izquierda y Enviar a la derecha. La siguiente ocupa su sitio.
+İksir 2,6 saniyede 1 dolar, en çok 10 olur. Maç 3 dakikadır, son dakikada iksir 2 kat hızlı dolar.	Ganas 1 de elixir cada 2,6 segundos, hasta 10. La partida dura 3 minutos; en el último minuto el elixir se llena el doble de rápido.
+Birimler kendiliğinden rakip kuleye yürür, menziline giren düşmanla dövüşür. Yerdekiler uçanlara vuramaz; uçanı okçu, büyücü, savunma yapısı, kule ya da büyü düşürür.	Las unidades caminan solas hacia la torre rival y luchan con quien entra en su alcance. Las de tierra no alcanzan a los voladores; arqueros, magos, defensas, torres y hechizos sí.
+Kule avcıları askerlere aldırmaz, yapıya ya da kuleye gider. Yapılar kulenin önüne kurulur, onları üstüne çeker ve 30 ile 45 saniye durur.	Los cazatorres ignoran a los soldados y van a un edificio o torre. Los edificios se ponen ante tu torre, los atraen y duran de 30 a 45 segundos.
+Büyü köprüde en çok işe yarayacağı yere kendisi düşer. Orada hedef yoksa oynanmaz.	El hechizo cae solo donde más efecto hace en el puente. Sin objetivo no se puede jugar.
+Ön kule yıkılınca o köprüden ana kaleye yol açılır ve ana kale de ok atmaya başlar.	Cuando cae una torre delantera, ese puente abre el camino al castillo principal, que también empieza a disparar.
+Süre bitince çok kule yıkan kazanır. Eşitse 1 dakikalık ani ölüm başlar: ilk kuleyi yıkan kazanır. O da bitmezse kulelerinin toplam canı çok olan kazanır.	Al acabar el tiempo gana quien destruyó más torres. Si hay empate empieza 1 minuto de muerte súbita: gana quien destruya antes una torre. Si no se decide, gana la mayor vida total de torres.
+Boş köprüye dokunmak o köprüde olanları okur. Durum kutusunun rotorunda kuleler, köprüler, elin ve arena kuralı vardır.	Tocar un puente sin carta elegida lee lo que hay en él. El rotor del cuadro de estado tiene torres, puentes, tu mano y la regla de la arena.
+Her maçta rastgele bir arena kuralı açılır.	En cada partida sale una regla de arena al azar.
+Kart seçimi	Elección de cartas
+Dört kez sana özel 3 karttan birini seçersin, kalan 4 kart rastgele tamamlanır.	Cuatro veces eliges una de 3 cartas y las otras 4 se añaden al azar.
+Rastgele deste	Mazo al azar
+Herkese dengeli ve sürpriz 8 kart gelir.	Cada cual recibe un mazo sorpresa equilibrado de 8 cartas.
+Kendi desten	Tu propio mazo
+Hazır destelerden birini alırsın ya da 54 karttan 8 kart seçersin. Son desten telefonunda kalır.	Toma un mazo preparado o elige 8 de las 54 cartas. Tu último mazo queda en tu teléfono.
+Desteler	Mazos
+Seçim süresi	Tiempo de elección
+Tempo	Ritmo
+Sakin	Tranquilo
+Desteni seç.	Elige tu mazo.
+Desteler dağıtıldı.	Se repartieron los mazos.
+Kart seçimi başladı.	Empezó la elección de cartas.
+Desteler hazırlanıyor	Se preparan los mazos
+{0}, kuleler	{0}, torres
+Sol kule	Torre izquierda
+Ana kale	Castillo principal
+Sağ kule	Torre derecha
+yıkıldı	destruida
+{0}, sağ kulesi yıkıldı.	{0}: torre derecha destruida.
+{0}, sol kulesi yıkıldı.	{0}: torre izquierda destruida.
+Kalkanlı Piyade	Infantería con escudo
+Piyade	Infantería
+Kalkanı ilk ağır darbenin yüzde 60'ını emer	Su escudo absorbe el 60 por ciento del primer golpe fuerte
+Uzun Yaylı Okçu	Arqueros de arco largo
+Okçu	Arqueros
+İki okçu arkadan ok atar	Dos arqueros disparan desde atrás
+Çift Hançerli İzci	Explorador de dagas
+İzci	Explorador
+Çok hızlı koşar, büyücülere 2 kat vurur	Corre muy rápido, golpea el doble a magos
+Mızraklı Muhafız	Guardia con lanza
+Mızraklı	Lancero
+Hücumu durdurur, hücum eden birime 2 kat vurur	Frena la carga, golpea el doble a quien carga
+Süvari Akıncısı	Jinete saqueador
+Süvari	Jinete
+2 saniye koşunca ilk vuruşu 2 kat	Tras correr 2 segundos, su primer golpe es doble
+Tatar Arbaletçisi	Ballestero tártaro
+Arbaletçi	Ballestero
+Uzun menzilli ağır ok atar	Dispara virotes pesados desde lejos
+Barut Tüfekçisi	Mosquetero
+Tüfekçi	Mosquetero
+Orta menzilden tek hedefe vurur	Golpea a un objetivo a media distancia
+Kuşatma Koçbaşısı	Ariete de asedio
+Kuleye koşar, çarpınca içinden 2 piyade çıkar	Corre a la torre y al chocar salen 2 infantes
+Sıhhiye Şifacısı	Médico de campaña
+Yanındaki birimlerin canını tazeler	Cura a las unidades cercanas
+Sancaktar	Abanderado
+Yanındaki birimler yüzde 20 hızlanır	Las unidades cercanas van un 20 por ciento más rápido
+Demir Zırhlı Şövalye	Caballero de hierro
+Şövalye	Caballero
+Ağır zırhlı, kılıcı yakındakilerin hepsine vurur	Armadura pesada, su espada golpea a todos los cercanos
+Balyozlu Dev	Gigante del mazo
+Balyoz Dev	Gigante
+Canı çok, tek vuruşta küçükleri savurur	Mucha vida, barre a los pequeños de un golpe
+Yürüyen Kuşatma Kulesi	Torre de asedio andante
+Kuleye yürür, yıkılınca 3 piyade iner	Camina a la torre y al caer bajan 3 infantes
+Buharlı Zırhlı Tank	Tanque de vapor
+Tank	Tanque
+Uzaktan top atar, yerdekilerin hepsine vurur	Dispara de lejos y golpea a todos los de tierra
+Golem	Gólem
+En sağlam birim, yıkılınca patlar ve 2 kaya parçası kalır	La unidad más dura, explota al caer y deja 2 rocas
+Çelik Dev	Gigante de acero
+Askerlere aldırmaz, yapılara yürür	Ignora a los soldados, va a los edificios
+Ateş Püskürten Koç	Carnero de fuego
+Alev Koçu	Carnero
+Önüne sürekli alev püskürtür	Lanza llamas sin parar hacia delante
+Kalkan Duvarı Arabası	Carro de escudos
+Kalkan Araba	Carro escudo
+Arkasındakileri oklardan yüzde 70 korur	Protege a los de atrás del 70 por ciento de las flechas
+Şahin Binicisi	Jinete de halcón
+Şahin	Halcón
+Havadan doğru kuleye gider	Vuela directo a la torre
+Yarasa Sürüsü	Nube de murciélagos
+Yarasalar	Murciélagos
+5 zayıf yarasa, tek vuran devleri eritir	5 murciélagos débiles, desgastan a los gigantes de un solo golpe
+Alev Ejderhası	Dragón de fuego
+Ejderha	Dragón
+Havadan geniş alana alev atar	Lanza fuego desde el aire en un área amplia
+Buz Ankası	Fénix de hielo
+Ölünce patlar ve çevresini 2,5 saniye dondurur	Al morir explota y congela alrededor 2,5 segundos
+Zırhlı Balon	Globo blindado
+Balon	Globo
+Kuleye ağır bomba bırakır, düşerken bir bomba daha atar	Suelta una bomba pesada en la torre y otra al caer
+Gök Kartalı	Águila celeste
+Uçan birimleri avlar, onlara 2 kat vurur	Caza voladores, les golpea el doble
+Fırtına Meleği	Ángel de la tormenta
+Melek	Ángel
+Havadan vurur, altındaki birimlere can verir	Ataca desde el aire y cura a los de abajo
+Taş Gargoyle	Gárgolas de piedra
+Gargoyle	Gárgolas
+2 kanatlı heykel, yere ve havaya vurur	2 estatuas aladas, golpean tierra y aire
+Ateş Büyücüsü	Mago de fuego
+Ateş Büyücü	Mago de fuego
+Ateş küresi kalabalığa tek atışta vurur	Su bola de fuego golpea a una multitud a la vez
+Buz Büyücüsü	Mago de hielo
+Buz Büyücü	Mago de hielo
+İnişte 45 vurur, vurdukları yüzde 35 yavaşlar	Golpea 45 al llegar, los golpeados van un 35 por ciento más lentos
+Elektrik Üstadı	Maestro eléctrico
+Elektrik	Eléctrico
+2 hedefe birden vurur, yarım saniye sersemletir, hücumu ve ışını keser	Golpea 2 objetivos, aturde medio segundo, corta cargas y rayos
+Zehir Simyacısı	Alquimista venenoso
+Simyacı	Alquimista
+Şişesi yerde 3 saniye zehir bırakır	Su frasco deja veneno en el suelo 3 segundos
+Çağırıcı Rahip	Sacerdote invocador
+Rahip	Sacerdote
+5 saniyede bir önüne 3 iskelet çıkarır	Invoca 3 esqueletos delante cada 5 segundos
+Klon Aynacısı	Clonador de espejo
+Klon Ayna	Clonador
+Aynı köprüdeki en yakın birimin yarı canlı kopyasını çıkarır	Hace una copia con media vida de la unidad más cercana del puente
+Işınlanma Ustası	Maestro del teletransporte
+Işınlanan	Teletransporte
+İlk karşılaşmada rakibin arkasına atlar	Salta detrás del rival al primer contacto
+Rüzgar Büyücüsü	Mago del viento
+İnişte 45 vurur, vurduğunu geri iter	Golpea 45 al llegar, empuja atrás a quien golpea
+Kurt Sürüsü	Manada de lobos
+Kurtlar	Lobos
+4 hızlı kurt birden koşar	4 lobos rápidos corren juntos
+İskelet Ordusu	Ejército de esqueletos
+İskeletler	Esqueletos
+10 zayıf iskelet, devleri eritir	10 esqueletos débiles, desgastan a los gigantes
+Minotor	Minotauro
+Hydra Yavrusu	Hidra joven
+Hydra	Hidra
+İki başıyla 2 hedefe birden vurur	Golpea a 2 objetivos con sus dos cabezas
+Sentor Okçusu	Centauro arquero
+Sentor	Centauro
+Koşarken ok atar	Dispara flechas mientras corre
+Tek Gözlü Kiklop	Cíclope
+Kiklop	Cíclope
+Uzaktan dev kaya atar, yerdekileri ezer	Lanza una roca enorme de lejos y aplasta a los de tierra
+Kaya Trolü	Trol de roca
+Trol	Trol
+Vurulmadığı her 2 saniyede 60 can yeniler	Recupera 60 de vida cada 2 segundos sin golpes
+Siren	Sirena
+12 saniyede bir öbür köprüden bir rakibi kendi köprüsüne çeker	Cada 12 segundos atrae a un rival del otro puente al suyo
+Topçu Kulesi	Torre de cañón
+Topçu	Cañón
+Köprüye gelen yer birimlerini topa tutar	Cañonea a las unidades de tierra del puente
+Zıpkın Kulesi	Torre de arpón
+Zıpkın	Arpón
+Yere ve havaya zıpkın atar	Lanza arpones a tierra y aire
+Havan Topu	Mortero
+Havan	Mortero
+Kendi alanından rakip kuleyi döver, yakına vuramaz	Bombardea la torre rival desde tu lado, no alcanza de cerca
+Ateş Işını Kulesi	Torre de rayo de fuego
+Ateş Işını	Rayo de fuego
+Aynı hedefe vurdukça hasarı 35'ten 210'a çıkar	El daño sube de 35 a 210 con el mismo objetivo
+Piyade Kışlası	Cuartel de infantería
+İksir Ocağı	Pozo de elixir
+Kurulurken 1, ömrü boyunca 6, biterken 1 iksir verir	Da 1 de elixir al construirse, 6 durante su vida y 1 al final
+Ok Sağanağı	Tormenta de flechas
+Ok Yağmuru	Flechas
+Geniş alanda 110 hasar, sürüleri siler	110 de daño en un área amplia, borra enjambres
+Alev Yağmuru	Lluvia de fuego
+Orta alanda 260 hasar, sonra 2 saniye yakar	260 de daño en un área media, luego quema 2 segundos
+Buzul Dondurma	Congelación glacial
+Dondurma	Congelar
+Düşmanları ve kuleyi 3,5 saniye dondurur	Congela a los enemigos y la torre 3,5 segundos
+Yıldırım Çarpması	Rayo
+Yıldırım	Rayo
+En canlı 3 hedefe 340 hasar, yarım saniye sersemletir	340 de daño a los 3 objetivos con más vida, aturde medio segundo
+Öfke İksiri	Elixir de furia
+Birimlerin 6 saniye yüzde 35 hızlanır	Tus unidades van un 35 por ciento más rápido 6 segundos
+Şifa Çemberi	Círculo curativo
+Şifa	Curación
+Birimlerin 4 saniyede 220 can yeniler	Tus unidades recuperan 220 de vida en 4 segundos
+Kaya Parçası	Trozo de roca
+Askerler	Soldados
+Ağır zırhlılar	Blindados pesados
+Uçanlar	Voladores
+Büyücüler	Magos
+Yaratıklar	Criaturas
+Yapılar	Edificios
+Büyüler	Hechizos
+Ağır yarma	Empuje pesado
+Çift köprü baskını	Asalto por dos puentes
+Hava üstünlüğü	Dominio aéreo
+Sürü baskını	Ataque en enjambre
+Uzaktan kuşatma	Asedio a distancia
+İksir ekonomisi	Economía de elixir
+Hızlı akın	Ataque rápido
+Büyü ve kontrol	Hechizos y control
+Hızlı iksir	Elixir rápido
+İksir yüzde 25 hızlı dolar	El elixir se llena un 25 por ciento más rápido
+Rüzgarlı köprüler	Puentes ventosos
+Uçanlar yüzde 20 hızlı uçar	Los voladores van un 20 por ciento más rápido
+Taş ustası	Maestro cantero
+Yapılar yüzde 25 uzun yaşar	Los edificios duran un 25 por ciento más
+Kanlı hücum	Carga sangrienta
+Hücum vuruşları yüzde 25 güçlü	Los golpes de carga son un 25 por ciento más fuertes
+Buzul zemin	Suelo helado
+Yer birimleri köprünün ortasında yüzde 15 yavaş yürür	Las unidades de tierra van un 15 por ciento más lentas en el centro del puente
+Ekonomik bereket	Economía próspera
+Kulen her yüzde 25 hasarda sana 1 iksir verir	Tu torre te da 1 de elixir por cada 25 por ciento de daño
+Kısa büyü	Magia barata
+Büyüler 1 iksir ucuz	Los hechizos cuestan 1 de elixir menos
+Kalabalık çağı	Era de multitudes
+Sürü kartlarından 1 birim fazla çıkar	Las cartas de enjambre traen 1 unidad más
+Ağır kule zırhı	Blindaje de torres
+Ön kuleler 300 can fazla başlar	Las torres delanteras empiezan con 300 de vida extra
+Üç kat iksir	Elixir triple
+Son dakikada iksir 3 kat hızlı dolar	En el último minuto el elixir se llena 3 veces más rápido
+sağa	a la derecha
+ana kale	castillo principal
+{0} kule	torre {0}
+{0}. seçim: {1}	Elección {0}: {1}
+{0} destende	{0} está en tu mazo
+Savaş başladı. Arena kuralı: {0}. {1}	Empezó la batalla. Regla de la arena: {0}. {1}
+{0} {1} köprüye. Eline {2} geldi	{0}, puente {1}. Te llegó {2}
+{0} {1} köprüye	{0}, puente {1}
+{0} {1}. Eline {2} geldi	{0} {1}. Te llegó {2}
+Rakip {0} köprüye {1}	El rival lanza {1}, puente {0}
+{0} iksir eksik	Faltan {0} de elixir
+Büyü boşa gider, orada hedef yok	El hechizo se perdería, allí no hay objetivo
+İksir 10	Elixir 10
+Son dakika, iksir {0} kat hızlı	Último minuto, elixir {0} veces más rápido
+Ani ölüm. İlk kuleyi yıkan kazanır	Muerte súbita. Gana quien destruya antes una torre
+{0} yüzde {1}	{0} al {1} por ciento
+Rakip {0} yüzde {1}	Rival, {0} al {1} por ciento
+{0} kulen yıkıldı	Destruyeron tu torre {0}
+Rakibin {0} kulesi yıkıldı	La torre {0} del rival está destruida
+Ana kalen savunmaya geçti	Tu castillo principal se une a la defensa
+Rakibin ana kalesi savunmaya geçti	El castillo principal del rival se une a la defensa
+Ana kalen saldırı altında, {0} köprüden	Atacan tu castillo principal, puente {0}
+{0} kulen saldırı altında	Atacan tu torre {0}
+{0} köprü temizlendi	Puente {0} despejado
+{0} yıkıldı	{0}: destruido
+{0} {1} dağıldı, {2} {3} kaldı	{0} se deshizo: {1}. Quedan {2} {3}
+{0} rakip {1} dağıldı, {2} {3} kaldı	{0} se deshizo del rival: {1}. Quedan {2} {3}
+Siren {0} birimini {1} köprüye çekti	Tu sirena atrajo a {0}, puente {1}
+Rakip siren {0} birimini {1} köprüye çekti	La sirena rival atrajo a {0}, puente {1}
+{0} {1} kopyalandı	{0} copiado: {1}
+{0} rakip {1} kopyalandı	{0} copiado del rival: {1}
+Kulen 1 iksir verdi	Tu torre te dio 1 de elixir
+{0} birimlerin dondu	{0} tus unidades están congeladas
+{0} rakip birimler dondu	{0} las unidades rivales están congeladas
+kulenin dibinde	al pie de tu torre
+senin yanında	de tu lado
+rakip yanında	del lado rival
+rakip kulede	en la torre rival
+{0} {1}, {2}, yüzde {3}, donmuş	{0} {1}, {2}, {3} por ciento, congelado
+{0} {1}, {2}, yüzde {3}	{0} {1}, {2}, {3} por ciento
+{0}, {1}, yüzde {2}, donmuş	{0}, {1}, {2} por ciento, congelado
+{0}, {1}, yüzde {2}	{0}, {1}, {2} por ciento
+{0}. Rakip: {1}. Seninkiler: {2}	{0}. Rival: {1}. Tuyos: {2}
+{0}. Rakip: {1}. Birimin yok	{0}. Rival: {1}. No tienes unidades
+{0}. Rakip yok. Seninkiler: {1}	{0}. Sin rivales. Tuyos: {1}
+{0}. Rakip yok. Birimin yok	{0}. Sin rivales. No tienes unidades
+{0}. seçim, {1} saniye	Elección {0}, {1} segundos
+Desteni seç, {0} saniye	Elige tu mazo, {0} segundos
+Desten: {0}	Tu mazo: {0}
+Desten boş	Tu mazo está vacío
+İksir {0}, başlamasına {1} saniye	Elixir {0}, empieza en {1} segundos
+İksir {0}, {1}, ani ölüm	Elixir {0}, {1}, muerte súbita
+İksir {0}, {1}	Elixir {0}, {1}
+Sol kulen	Tu torre izquierda
+ana kalen	tu castillo principal
+sağ kulen	tu torre derecha
+Rakip sol kule	Torre izquierda rival
+sağ kule	torre derecha
+Elin: {0}. Sıradaki {1}	Tu mano: {0}. Siguiente {1}
+Kurt	Lobo
+{0} tane {1}, {2}, yüzde {3}, donmuş	{0} veces {1}, {2}, {3} por ciento, congelado
+{0} tane {1}, {2}, yüzde {3}	{0} veces {1}, {2}, {3} por ciento
+{0} köprü boş	Puente {0} vacío
+8 saniyede bir piyade yollar	Envía infantería cada 8 segundos

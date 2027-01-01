@@ -12,6 +12,7 @@ const MEKAN = {
   ...Object.fromEntries([['pvic', 'pvoic'], ['pvkumar', 'pvokumar'], ['pvyakit', 'pvoyakit'], ['pvharabe', 'pvoharabe']].map(([a, o]) => [a, { ortam: o, sira: 'pvsinyal', kazandin: 'pvkazan', bitis: 'pvkaybet', kaybettin: 'pvkaybet' }])),
   ...Object.fromEntries(['hat', 'tunel', 'ruzgar', 'kum', 'buz', 'col'].map((x) => [`mk${x}`, { ortam: `mko${x}`, sira: 'mkhaber', kazandin: 'mkdurdu', bitis: 'mkkaza', kaybettin: 'mkkaza' }])),
   ...Object.fromEntries(['hol', 'kitap', 'calisma', 'mahzen', 'mutfak', 'bahce', 'kule', 'yemek', 'karanlik', 'toplanti'].map((x) => [`sn${x}`, { ortam: `sno${x}`, sira: 'snhazir', kazandin: 'sngong', bitis: 'sngong', kaybettin: 'sngong' }])),
+  ...Object.fromEntries(['kamp', 'savas', 'ani'].map((x) => [`kh${x}`, { ortam: `khz${x}`, sira: 'khsec', kazandin: 'khkazan', bitis: 'khkayip', kaybettin: 'khkayip' }])),
   pvsokak: { ortam: 'pvosokak', sira: 'pvsinyal', kazandin: 'pvkazan', bitis: 'pvkaybet', kaybettin: 'pvkaybet' },
   kuremag: { ortam: 'zk00', sira: 'za0', kazandin: 'zkkazan', bitis: 'zkkaybet', kaybettin: 'zkkaybet' },
   kahve: { ortam: 'ortkahve', sira: 'caykasik', kazandin: 'kahvealkis', bitis: 'kahvealkis', kaybettin: 'kahveoo', pas: 'pas' },
@@ -129,7 +130,7 @@ export const kahramanli = (soz, masa) => {
 const DT_NO = new Map(Object.entries(DT_KARTLAR).map(([c, k]) => [k[0], `da${iki((c[0] === 'i' ? 40 : 0) + +c.slice(1), 2)}`]));
 const dtSes = (soz) => { const k = oynananKart(soz); return (k && DT_NO.get(k)) || null; };
 const PV = { dagit: 'pvesya', pkazan: 'pvkazan', pmafya: 'pvmafya' };
-const MK = { dagit: 'mkkol' }, SN = { dagit: 'snipucu' };
+const KH = { dagit: 'khsun' }, MK = { dagit: 'mkkol' }, SN = { dagit: 'snipucu' };
 const RH = {}, rhSes = (soz, ad) => (ad === 'rhsec' && /Halka çevir: /.test(soz) ? 'rhcark' : null); // halka çevirme planlanınca çark kurulur, tur çözülürken bütün halka döner (rhcev0-2)
 const KM = { dagit: 'qgsec', bossoldu: 'qgsersem', yenildi: 'qgisabet' };
 const HP = { dagit: 'hpekip', kacti: 'hpkacti', yakalandi: 'hpyakalandi', dagildi: 'hpdagildi' };
@@ -147,6 +148,7 @@ const OYUN = {
   // Olayların ve kartların sesi oyundan adıyla gelir (yb01…yb65 kartlar, yu ulti, yg komutan, yq cep, yo olay, ys S.O.S., yk iklim, yb+söz)
   kure: ['kuremag', {}],
   halka: ['rhbosluk', RH, null, null, null, rhSes], ...Object.fromEntries(['rituel', 'taht', 'firtina'].map((x) => [`halka:${x}`, [`rh${x}`, RH, null, null, null, rhSes]])),
+  kulehatti: ['khkamp', KH], 'kulehatti:savas': ['khsavas', KH], 'kulehatti:ani': ['khani', KH],
   makinist: ['mkhat', MK], ...Object.fromEntries(['tunel', 'ruzgar', 'kum', 'buz', 'col'].map((x) => [`makinist:${x}`, [`mk${x}`, MK]])),
   davetli: ['snhol', SN], ...Object.fromEntries(['hol', 'kitap', 'calisma', 'mahzen', 'mutfak', 'bahce', 'kule', 'yemek', 'karanlik', 'toplanti'].map((x) => [`davetli:${x}`, [`sn${x}`, SN]])),
   patron: ['pvsokak', PV], ...Object.fromEntries(['ic', 'kumar', 'yakit', 'harabe'].map((x) => [`patron:${x}`, [`pv${x}`, PV]])),

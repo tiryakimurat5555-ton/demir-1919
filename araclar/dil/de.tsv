@@ -13315,3 +13315,332 @@ Görev: bekliyor, sürüyor	Aufgabe: wartet, läuft
 Görev: bekliyor	Aufgabe: wartet
 {0}, bekliyor, {1} hakkın var	{0}, wartet, noch {1} Mal
 {0}, sonra {1}	{0}, dann {1}
+Savaş sürüyor	Die Schlacht läuft
+Kulelerin	Deine Türme
+Rakibin kuleleri	Türme des Gegners
+Sol köprü	Linke Brücke
+Sağ köprü	Rechte Brücke
+Arena kuralı	Arenaregel
+Desten	Dein Deck
+{0} köprü	Brücke {0}
+rakip {0}, sen {1}	Gegner {0}, du {1}
+{0} iksir	{0} Elixier
+{0}, {1} iksir	{0}, {1} Elixier
+Sola sür	Nach links schicken
+Sağa sür	Nach rechts schicken
+Ne yapar	Was sie tut
+Rakibin seçiyor	Dein Gegner wählt
+Desten hazır, rakip bekleniyor	Dein Deck ist fertig, warte auf den Gegner
+Son desten	Dein letztes Deck
+Kendin kur	Selbst bauen
+{0} kart seçili	{0} Karten gewählt
+Destede 8 kart var, önce birini çıkar	Das Deck hat 8 Karten, nimm zuerst eine raus
+Kule Hattı	Turmlinie
+Kulelerin {0}, {1}, {2}	Deine Türme {0}, {1}, {2}
+Deste, {0} kart	Deck, {0} Karten
+Bu desteyle başla	Mit diesem Deck starten
+{0} kart daha seç	Wähle noch {0} Karten
+{0} seçili	{0} gewählt
+Hepsini çıkar	Alle entfernen
+Seçili, {0}. {1}	Gewählt, {0}. {1}
+Seçili. {0}	Gewählt. {0}
+Yere vurur	Trifft Bodeneinheiten
+Yere ve havaya vurur	Trifft Boden und Luft
+Yalnız yapılara ve kulelere gider	Geht nur auf Gebäude und Türme
+Uçanlara vurur	Trifft Flieger
+Orta hızlı	Mittelschnell
+{0} saniye durur	Steht {0} Sekunden
+Kuleler eşit kaldı. {0} sürdü.	Die Türme blieben gleichauf. Dauer {0}.
+ana kaleyi yıktı	hat die Hauptburg zerstört
+Ana kaleyi yıktın	Du hast die Hauptburg zerstört
+Ana kalen yıkıldı	Deine Hauptburg wurde zerstört
+daha çok kule yıktı	hat mehr Türme zerstört
+Daha çok kule yıktın	Du hast mehr Türme zerstört
+Rakibin daha çok kule yıktı	Dein Gegner hat mehr Türme zerstört
+ani ölümde kuleyi yıktı	hat im Sudden Death den Turm zerstört
+Ani ölümde kuleyi sen yıktın	Du hast im Sudden Death den Turm zerstört
+Ani ölümde kulen yıkıldı	Dein Turm fiel im Sudden Death
+kulelerini daha sağlam tuttu	hatte die stärkeren Türme
+Kulelerin daha sağlam kaldı	Deine Türme blieben stärker
+Rakibin kuleleri daha sağlam kaldı	Die Türme deines Gegners blieben stärker
+{0} {1}. {2} sürdü.	{0} {1}. Dauer {2}.
+{0}. {1} sürdü.	{0}. Dauer {1}.
+{0} kule yıktı	zerstörte {0} Türme
+kule yıkamadı	zerstörte keinen Turm
+Gerçek zamanlı kart düellosu. İki köprüden birine asker, canavar, yapı ya da büyü sür, kulelerini koru, rakibin ana kalesini yık.	Kartenduell in Echtzeit. Schicke Soldaten, Monster, Gebäude oder Zauber auf eine von zwei Brücken, schütze deine Türme, zerstöre die Hauptburg des Gegners.
+İki oyuncu arasında iki köprü vardır: sol ve sağ. Herkesin sol kulesi, sağ kulesi ve ana kalesi vardır. Ana kaleyi yıkan hemen kazanır.	Zwischen den zwei Spielern liegen zwei Brücken: links und rechts. Jeder hat einen linken Turm, einen rechten Turm und eine Hauptburg. Wer die Hauptburg zerstört, gewinnt sofort.
+Elinde 4 kart durur. Kartın iksirini ödeyip bir köprüye sürersin: önce karta, sonra köprüye dokun. Kartın rotorunda da Sola sür ve Sağa sür vardır. Oynanan kartın yerine sıradaki gelir.	Du hast 4 Karten. Bezahle das Elixier der Karte und schicke sie auf eine Brücke: erst die Karte, dann die Brücke antippen. Im Rotor der Karte gibt es auch Nach links schicken und Nach rechts schicken. Die nächste Karte rückt nach.
+İksir 2,6 saniyede 1 dolar, en çok 10 olur. Maç 3 dakikadır, son dakikada iksir 2 kat hızlı dolar.	Alle 2,6 Sekunden bekommst du 1 Elixier, höchstens 10. Ein Spiel dauert 3 Minuten; in der letzten Minute füllt sich das Elixier doppelt so schnell.
+Birimler kendiliğinden rakip kuleye yürür, menziline giren düşmanla dövüşür. Yerdekiler uçanlara vuramaz; uçanı okçu, büyücü, savunma yapısı, kule ya da büyü düşürür.	Einheiten laufen von selbst zum gegnerischen Turm und kämpfen mit Feinden in Reichweite. Bodeneinheiten treffen keine Flieger; Schützen, Magier, Abwehrgebäude, Türme und Zauber schon.
+Kule avcıları askerlere aldırmaz, yapıya ya da kuleye gider. Yapılar kulenin önüne kurulur, onları üstüne çeker ve 30 ile 45 saniye durur.	Turmjäger beachten Soldaten nicht und gehen auf Gebäude oder Türme. Gebäude stehen vor deinem Turm, ziehen sie an und halten 30 bis 45 Sekunden.
+Büyü köprüde en çok işe yarayacağı yere kendisi düşer. Orada hedef yoksa oynanmaz.	Ein Zauber landet von selbst dort, wo er auf der Brücke am meisten bringt. Ohne Ziel lässt er sich nicht spielen.
+Ön kule yıkılınca o köprüden ana kaleye yol açılır ve ana kale de ok atmaya başlar.	Fällt ein vorderer Turm, führt diese Brücke zur Hauptburg, und auch die Hauptburg schießt dann.
+Süre bitince çok kule yıkan kazanır. Eşitse 1 dakikalık ani ölüm başlar: ilk kuleyi yıkan kazanır. O da bitmezse kulelerinin toplam canı çok olan kazanır.	Nach Ablauf der Zeit gewinnen mehr zerstörte Türme. Bei Gleichstand beginnt 1 Minute Sudden Death: Wer zuerst einen Turm zerstört, gewinnt. Danach entscheidet die Gesamtgesundheit der Türme.
+Boş köprüye dokunmak o köprüde olanları okur. Durum kutusunun rotorunda kuleler, köprüler, elin ve arena kuralı vardır.	Ohne gewählte Karte liest ein Tipp auf die Brücke vor, was dort ist. Im Rotor des Statusfelds sind Türme, Brücken, deine Hand und die Arenaregel.
+Her maçta rastgele bir arena kuralı açılır.	In jedem Spiel gilt eine zufällige Arenaregel.
+Kart seçimi	Kartenwahl
+Dört kez sana özel 3 karttan birini seçersin, kalan 4 kart rastgele tamamlanır.	Viermal wählst du eine von 3 Karten, die übrigen 4 kommen zufällig dazu.
+Rastgele deste	Zufallsdeck
+Herkese dengeli ve sürpriz 8 kart gelir.	Jeder bekommt ein ausgewogenes Überraschungsdeck mit 8 Karten.
+Kendi desten	Eigenes Deck
+Hazır destelerden birini alırsın ya da 54 karttan 8 kart seçersin. Son desten telefonunda kalır.	Nimm ein fertiges Deck oder wähle 8 von 54 Karten. Dein letztes Deck bleibt auf deinem Telefon.
+Desteler	Decks
+Seçim süresi	Wahlzeit
+Tempo	Tempo
+Sakin	Ruhig
+Desteni seç.	Wähle dein Deck.
+Desteler dağıtıldı.	Die Decks sind verteilt.
+Kart seçimi başladı.	Die Kartenwahl hat begonnen.
+Desteler hazırlanıyor	Decks werden vorbereitet
+{0}, kuleler	{0}, Türme
+Sol kule	Linker Turm
+Ana kale	Hauptburg
+Sağ kule	Rechter Turm
+yıkıldı	zerstört
+{0}, sağ kulesi yıkıldı.	{0}: rechter Turm zerstört.
+{0}, sol kulesi yıkıldı.	{0}: linker Turm zerstört.
+Kalkanlı Piyade	Schildinfanterie
+Piyade	Infanterie
+Kalkanı ilk ağır darbenin yüzde 60'ını emer	Der Schild fängt 60 Prozent des ersten schweren Schlags ab
+Uzun Yaylı Okçu	Langbogenschützen
+Okçu	Schützen
+İki okçu arkadan ok atar	Zwei Schützen schießen von hinten
+Çift Hançerli İzci	Späher mit Doppeldolch
+İzci	Späher
+Çok hızlı koşar, büyücülere 2 kat vurur	Rennt sehr schnell, trifft Magier doppelt
+Mızraklı Muhafız	Speerwache
+Mızraklı	Speer
+Hücumu durdurur, hücum eden birime 2 kat vurur	Stoppt Sturmangriffe, trifft Stürmende doppelt
+Süvari Akıncısı	Reiter
+Süvari	Kavallerie
+2 saniye koşunca ilk vuruşu 2 kat	Nach 2 Sekunden Lauf ist der erste Schlag doppelt
+Tatar Arbaletçisi	Tataren-Armbrust
+Arbaletçi	Armbrust
+Uzun menzilli ağır ok atar	Schießt schwere Bolzen auf weite Distanz
+Barut Tüfekçisi	Musketier
+Tüfekçi	Musketier
+Orta menzilden tek hedefe vurur	Trifft ein Ziel aus mittlerer Distanz
+Kuşatma Koçbaşısı	Belagerungsramme
+Kuleye koşar, çarpınca içinden 2 piyade çıkar	Rennt zum Turm, beim Aufprall steigen 2 Infanteristen aus
+Sıhhiye Şifacısı	Feldsanitäter
+Yanındaki birimlerin canını tazeler	Heilt Einheiten in der Nähe
+Sancaktar	Bannerträger
+Yanındaki birimler yüzde 20 hızlanır	Einheiten in der Nähe sind 20 Prozent schneller
+Demir Zırhlı Şövalye	Eisenritter
+Şövalye	Ritter
+Ağır zırhlı, kılıcı yakındakilerin hepsine vurur	Schwere Rüstung, das Schwert trifft alle in der Nähe
+Balyozlu Dev	Hammerriese
+Balyoz Dev	Hammerriese
+Canı çok, tek vuruşta küçükleri savurur	Viel Gesundheit, fegt Kleine mit einem Schlag weg
+Yürüyen Kuşatma Kulesi	Wandelnder Belagerungsturm
+Kuleye yürür, yıkılınca 3 piyade iner	Läuft zum Turm, bei Zerstörung steigen 3 Infanteristen aus
+Buharlı Zırhlı Tank	Dampfpanzer
+Tank	Panzer
+Uzaktan top atar, yerdekilerin hepsine vurur	Schießt aus der Ferne, trifft alle am Boden dort
+Golem	Golem
+En sağlam birim, yıkılınca patlar ve 2 kaya parçası kalır	Die zäheste Einheit, explodiert bei Zerstörung und lässt 2 Felsen zurück
+Çelik Dev	Stahlriese
+Askerlere aldırmaz, yapılara yürür	Beachtet Soldaten nicht, geht auf Gebäude
+Ateş Püskürten Koç	Feuerspeiender Widder
+Alev Koçu	Feuerwidder
+Önüne sürekli alev püskürtür	Speit ständig Flammen nach vorn
+Kalkan Duvarı Arabası	Schildwagen
+Kalkan Araba	Schildwagen
+Arkasındakileri oklardan yüzde 70 korur	Schützt alle dahinter vor 70 Prozent des Pfeilschadens
+Şahin Binicisi	Falkenreiter
+Şahin	Falke
+Havadan doğru kuleye gider	Fliegt direkt zum Turm
+Yarasa Sürüsü	Fledermausschwarm
+Yarasalar	Fledermäuse
+5 zayıf yarasa, tek vuran devleri eritir	5 schwache Fledermäuse, zermürben Riesen mit Einzelschlag
+Alev Ejderhası	Feuerdrache
+Ejderha	Drache
+Havadan geniş alana alev atar	Wirft aus der Luft Feuer auf große Fläche
+Buz Ankası	Eisphönix
+Ölünce patlar ve çevresini 2,5 saniye dondurur	Explodiert beim Tod und friert alles ringsum 2,5 Sekunden ein
+Zırhlı Balon	Panzerballon
+Balon	Ballon
+Kuleye ağır bomba bırakır, düşerken bir bomba daha atar	Wirft eine schwere Bombe auf den Turm und beim Absturz noch eine
+Gök Kartalı	Himmelsadler
+Uçan birimleri avlar, onlara 2 kat vurur	Jagt Flieger, trifft sie doppelt
+Fırtına Meleği	Sturmengel
+Melek	Engel
+Havadan vurur, altındaki birimlere can verir	Greift aus der Luft an, heilt Einheiten darunter
+Taş Gargoyle	Steinerne Gargoyles
+Gargoyle	Gargoyles
+2 kanatlı heykel, yere ve havaya vurur	2 geflügelte Statuen, treffen Boden und Luft
+Ateş Büyücüsü	Feuermagier
+Ateş Büyücü	Feuermagier
+Ateş küresi kalabalığa tek atışta vurur	Der Feuerball trifft eine ganze Menge auf einmal
+Buz Büyücüsü	Eismagier
+Buz Büyücü	Eismagier
+İnişte 45 vurur, vurdukları yüzde 35 yavaşlar	Trifft bei Ankunft mit 45, Getroffene sind 35 Prozent langsamer
+Elektrik Üstadı	Blitzmeister
+Elektrik	Blitzer
+2 hedefe birden vurur, yarım saniye sersemletir, hücumu ve ışını keser	Trifft 2 Ziele, betäubt eine halbe Sekunde, unterbricht Sturm und Strahl
+Zehir Simyacısı	Giftalchemist
+Simyacı	Alchemist
+Şişesi yerde 3 saniye zehir bırakır	Die Flasche hinterlässt 3 Sekunden Gift am Boden
+Çağırıcı Rahip	Beschwörer
+Rahip	Priester
+5 saniyede bir önüne 3 iskelet çıkarır	Ruft alle 5 Sekunden 3 Skelette vor sich
+Klon Aynacısı	Spiegelkloner
+Klon Ayna	Kloner
+Aynı köprüdeki en yakın birimin yarı canlı kopyasını çıkarır	Macht eine Kopie der nächsten Einheit auf der Brücke mit halber Gesundheit
+Işınlanma Ustası	Teleportmeister
+Işınlanan	Teleporter
+İlk karşılaşmada rakibin arkasına atlar	Springt beim ersten Kontakt hinter den Gegner
+Rüzgar Büyücüsü	Windmagier
+İnişte 45 vurur, vurduğunu geri iter	Trifft bei Ankunft mit 45, stößt Getroffene zurück
+Kurt Sürüsü	Wolfsrudel
+Kurtlar	Wölfe
+4 hızlı kurt birden koşar	4 schnelle Wölfe rennen zusammen
+İskelet Ordusu	Skelettarmee
+İskeletler	Skelette
+10 zayıf iskelet, devleri eritir	10 schwache Skelette, zermürben Riesen
+Minotor	Minotaurus
+Hydra Yavrusu	Junge Hydra
+Hydra	Hydra
+İki başıyla 2 hedefe birden vurur	Trifft mit zwei Köpfen 2 Ziele zugleich
+Sentor Okçusu	Zentaurenschütze
+Sentor	Zentaur
+Koşarken ok atar	Schießt im Laufen
+Tek Gözlü Kiklop	Einäugiger Zyklop
+Kiklop	Zyklop
+Uzaktan dev kaya atar, yerdekileri ezer	Wirft aus der Ferne einen Riesenfelsen, zermalmt alle am Boden
+Kaya Trolü	Felstroll
+Trol	Troll
+Vurulmadığı her 2 saniyede 60 can yeniler	Erhält alle 2 Sekunden ohne Treffer 60 Gesundheit
+Siren	Sirene
+12 saniyede bir öbür köprüden bir rakibi kendi köprüsüne çeker	Zieht alle 12 Sekunden einen Gegner von der anderen Brücke auf ihre
+Topçu Kulesi	Kanonenturm
+Topçu	Kanone
+Köprüye gelen yer birimlerini topa tutar	Beschießt Bodeneinheiten an der Brücke
+Zıpkın Kulesi	Harpunenturm
+Zıpkın	Harpune
+Yere ve havaya zıpkın atar	Schießt Harpunen auf Boden und Luft
+Havan Topu	Mörser
+Havan	Mörser
+Kendi alanından rakip kuleyi döver, yakına vuramaz	Beschießt den gegnerischen Turm von deiner Seite, trifft nichts Nahes
+Ateş Işını Kulesi	Feuerstrahlturm
+Ateş Işını	Feuerstrahl
+Aynı hedefe vurdukça hasarı 35'ten 210'a çıkar	Der Schaden steigt am selben Ziel von 35 auf 210
+Piyade Kışlası	Infanteriekaserne
+İksir Ocağı	Elixierbrunnen
+Kurulurken 1, ömrü boyunca 6, biterken 1 iksir verir	Gibt beim Bau 1 Elixier, während der Lebenszeit 6 und am Ende 1
+Ok Sağanağı	Pfeilhagel
+Ok Yağmuru	Pfeile
+Geniş alanda 110 hasar, sürüleri siler	110 Schaden auf großer Fläche, löscht Schwärme aus
+Alev Yağmuru	Feuerregen
+Orta alanda 260 hasar, sonra 2 saniye yakar	260 Schaden auf mittlerer Fläche, brennt dann 2 Sekunden
+Buzul Dondurma	Gletscherfrost
+Dondurma	Frost
+Düşmanları ve kuleyi 3,5 saniye dondurur	Friert Feinde und Turm 3,5 Sekunden ein
+Yıldırım Çarpması	Blitzschlag
+Yıldırım	Blitzschlag
+En canlı 3 hedefe 340 hasar, yarım saniye sersemletir	340 Schaden an den 3 gesündesten Zielen, betäubt eine halbe Sekunde
+Öfke İksiri	Wutelixier
+Birimlerin 6 saniye yüzde 35 hızlanır	Deine Einheiten sind 6 Sekunden 35 Prozent schneller
+Şifa Çemberi	Heilkreis
+Şifa	Heilung
+Birimlerin 4 saniyede 220 can yeniler	Deine Einheiten erhalten in 4 Sekunden 220 Gesundheit
+Kaya Parçası	Felsbrocken
+Askerler	Soldaten
+Ağır zırhlılar	Schwer gepanzerte
+Uçanlar	Flieger
+Büyücüler	Magier
+Yaratıklar	Kreaturen
+Yapılar	Gebäude
+Büyüler	Zauber
+Ağır yarma	Schwerer Vorstoß
+Çift köprü baskını	Angriff auf beide Brücken
+Hava üstünlüğü	Lufthoheit
+Sürü baskını	Schwarmangriff
+Uzaktan kuşatma	Belagerung aus der Ferne
+İksir ekonomisi	Elixierwirtschaft
+Hızlı akın	Schneller Ansturm
+Büyü ve kontrol	Zauber und Kontrolle
+Hızlı iksir	Schnelles Elixier
+İksir yüzde 25 hızlı dolar	Elixier füllt sich 25 Prozent schneller
+Rüzgarlı köprüler	Windige Brücken
+Uçanlar yüzde 20 hızlı uçar	Flieger fliegen 20 Prozent schneller
+Taş ustası	Steinmetz
+Yapılar yüzde 25 uzun yaşar	Gebäude halten 25 Prozent länger
+Kanlı hücum	Blutiger Sturm
+Hücum vuruşları yüzde 25 güçlü	Sturmschläge sind 25 Prozent stärker
+Buzul zemin	Eisiger Boden
+Yer birimleri köprünün ortasında yüzde 15 yavaş yürür	Bodeneinheiten laufen in der Brückenmitte 15 Prozent langsamer
+Ekonomik bereket	Reiche Wirtschaft
+Kulen her yüzde 25 hasarda sana 1 iksir verir	Dein Turm gibt dir je 25 Prozent Schaden 1 Elixier
+Kısa büyü	Billige Magie
+Büyüler 1 iksir ucuz	Zauber kosten 1 Elixier weniger
+Kalabalık çağı	Zeit der Massen
+Sürü kartlarından 1 birim fazla çıkar	Schwarmkarten bringen 1 Einheit mehr
+Ağır kule zırhı	Schwere Turmpanzerung
+Ön kuleler 300 can fazla başlar	Vordere Türme starten mit 300 Gesundheit mehr
+Üç kat iksir	Dreifaches Elixier
+Son dakikada iksir 3 kat hızlı dolar	In der letzten Minute füllt sich Elixier 3-mal so schnell
+sağa	nach rechts
+ana kale	Hauptburg
+{0} kule	Turm {0}
+{0}. seçim: {1}	Wahl {0}: {1}
+{0} destende	{0} ist in deinem Deck
+Savaş başladı. Arena kuralı: {0}. {1}	Die Schlacht beginnt. Arenaregel: {0}. {1}
+{0} {1} köprüye. Eline {2} geldi	{0}, Brücke {1}. Neu auf der Hand: {2}
+{0} {1} köprüye	{0}, Brücke {1}
+{0} {1}. Eline {2} geldi	{0} {1}. Neu auf der Hand: {2}
+Rakip {0} köprüye {1}	Gegner spielt {1}, Brücke {0}
+{0} iksir eksik	{0} Elixier fehlen
+Büyü boşa gider, orada hedef yok	Der Zauber wäre verschwendet, dort ist kein Ziel
+İksir 10	Elixier 10
+Son dakika, iksir {0} kat hızlı	Letzte Minute, Elixier {0}-mal so schnell
+Ani ölüm. İlk kuleyi yıkan kazanır	Sudden Death. Wer zuerst einen Turm zerstört, gewinnt
+{0} yüzde {1}	{0} bei {1} Prozent
+Rakip {0} yüzde {1}	Gegner, {0} bei {1} Prozent
+{0} kulen yıkıldı	Dein Turm {0} ist zerstört
+Rakibin {0} kulesi yıkıldı	Der Turm {0} des Gegners ist zerstört
+Ana kalen savunmaya geçti	Deine Hauptburg verteidigt jetzt mit
+Rakibin ana kalesi savunmaya geçti	Die Hauptburg des Gegners verteidigt jetzt mit
+Ana kalen saldırı altında, {0} köprüden	Deine Hauptburg wird angegriffen, Brücke {0}
+{0} kulen saldırı altında	Dein Turm {0} wird angegriffen
+{0} köprü temizlendi	Brücke {0} ist frei
+{0} yıkıldı	{0}: zerstört
+{0} {1} dağıldı, {2} {3} kaldı	{0} zerfiel: {1}. Übrig: {2} {3}
+{0} rakip {1} dağıldı, {2} {3} kaldı	{0} zerfiel beim Gegner: {1}. Übrig: {2} {3}
+Siren {0} birimini {1} köprüye çekti	Deine Sirene zog {0} herüber, Brücke {1}
+Rakip siren {0} birimini {1} köprüye çekti	Die Sirene des Gegners zog {0} herüber, Brücke {1}
+{0} {1} kopyalandı	{0} kopiert: {1}
+{0} rakip {1} kopyalandı	{0} beim Gegner kopiert: {1}
+Kulen 1 iksir verdi	Dein Turm gab dir 1 Elixier
+{0} birimlerin dondu	{0} sind deine Einheiten eingefroren
+{0} rakip birimler dondu	{0} sind die Einheiten des Gegners eingefroren
+kulenin dibinde	direkt an deinem Turm
+senin yanında	auf deiner Seite
+rakip yanında	auf der Seite des Gegners
+rakip kulede	am Turm des Gegners
+{0} {1}, {2}, yüzde {3}, donmuş	{0} {1}, {2}, {3} Prozent, eingefroren
+{0} {1}, {2}, yüzde {3}	{0} {1}, {2}, {3} Prozent
+{0}, {1}, yüzde {2}, donmuş	{0}, {1}, {2} Prozent, eingefroren
+{0}, {1}, yüzde {2}	{0}, {1}, {2} Prozent
+{0}. Rakip: {1}. Seninkiler: {2}	{0}. Gegner: {1}. Deine: {2}
+{0}. Rakip: {1}. Birimin yok	{0}. Gegner: {1}. Du hast keine Einheit
+{0}. Rakip yok. Seninkiler: {1}	{0}. Kein Gegner. Deine: {1}
+{0}. Rakip yok. Birimin yok	{0}. Kein Gegner. Du hast keine Einheit
+{0}. seçim, {1} saniye	Wahl {0}, {1} Sekunden
+Desteni seç, {0} saniye	Wähle dein Deck, {0} Sekunden
+Desten: {0}	Dein Deck: {0}
+Desten boş	Dein Deck ist leer
+İksir {0}, başlamasına {1} saniye	Elixier {0}, noch {1} Sekunden bis zum Start
+İksir {0}, {1}, ani ölüm	Elixier {0}, {1}, Sudden Death
+İksir {0}, {1}	Elixier {0}, {1}
+Sol kulen	Dein linker Turm
+ana kalen	deine Hauptburg
+sağ kulen	dein rechter Turm
+Rakip sol kule	Linker Turm des Gegners
+sağ kule	rechter Turm
+Elin: {0}. Sıradaki {1}	Deine Hand: {0}. Als Nächstes {1}
+Kurt	Wolf
+{0} tane {1}, {2}, yüzde {3}, donmuş	{0} Mal {1}, {2}, {3} Prozent, eingefroren
+{0} tane {1}, {2}, yüzde {3}	{0} Mal {1}, {2}, {3} Prozent
+{0} köprü boş	Brücke {0} ist leer
+8 saniyede bir piyade yollar	Schickt alle 8 Sekunden Infanterie
