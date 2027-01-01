@@ -15,7 +15,7 @@ function bitti(b) {
   d.asama = 'bitti'; const kule = c.ist.map((x, k) => x.kule + (w === k && neden === 'kale' ? 1 : 0)); delete d.c; b.bitir([0, 1].map((k) => (w < 0 || w === k ? 1 : 0)), { notlar: kule.map((x) => (x ? `${x} kule yıktı` : 'kule yıkamadı')) });
 }
 export default {
-  id: 'kulehatti', ad: 'Kule Hattı', surum: 30, tur: 'kart', ipucuYok: true, enAz: 2, enCok: 2, kisi: 2, sure: '4 dakika', canliAra: 200,
+  id: 'kulehatti', ad: 'Kule Hattı', surum: 31, tur: 'kart', ipucuYok: true, enAz: 2, enCok: 2, kisi: 2, sure: '4 dakika', canliAra: 200,
   ozet: 'Gerçek zamanlı kart düellosu. İki köprüden birine asker, canavar, yapı ya da büyü sür, kulelerini koru, rakibin ana kalesini yık.',
   kurallar: [
     'İki oyuncu arasında iki köprü vardır: sol ve sağ. Herkesin sol kulesi, sağ kulesi ve ana kalesi vardır. Ana kaleyi yıkan hemen kazanır.',
@@ -29,7 +29,7 @@ export default {
     'Boş köprüye dokunmak o köprüde olanları okur. Durum kutusunun rotorunda kuleler, köprüler, elin ve arena kuralı vardır.',
     'Her maçta rastgele bir arena kuralı açılır.',
   ],
-  cesitler: [['Kart seçimi', 'Dört kez sana özel 3 karttan birini seçersin, kalan 4 kart rastgele tamamlanır.'], ['Rastgele deste', 'Herkese dengeli ve sürpriz 8 kart gelir.'], ['Kendi desten', 'Hazır destelerden birini alırsın ya da 54 karttan 8 kart seçersin. Son desten telefonunda kalır.'], ...KURAL.map((x) => [x[1], `${x[2]}.`]), ...KART.slice(0, SAYI).map((q) => [`${q.ad}, ${SINIF[q.sinif].toLocaleLowerCase('tr')}`, kartSoz(q)])],
+  cesitler: [['Kart seçimi', 'Dört kez sana özel 3 karttan birini seçersin, kalan 4 kart rastgele tamamlanır.'], ['Rastgele deste', 'Herkese dengeli ve sürpriz 8 kart gelir.'], ['Kendi desten', 'Hazır destelerden birini alırsın ya da 68 karttan 8 kart seçersin. Son desten telefonunda kalır.'], ...KURAL.map((x) => [x[1], `${x[2]}.`]), ...KART.slice(0, SAYI).map((q) => [`${q.ad}, ${SINIF[q.sinif].toLocaleLowerCase('tr')}`, kartSoz(q)])],
   ayarlar: [
     { id: 'mod', ad: 'Desteler', v: 'secim', secenekler: [['secim', 'Kart seçimi'], ['rastgele', 'Rastgele deste'], ['ozel', 'Kendi desten']] },
     { id: 'sure', ad: 'Seçim süresi', v: '12', secenekler: [['8', '8 saniye'], ['12', '12 saniye'], ['20', '20 saniye']], goster: (a) => (a.mod || 'secim') === 'secim' },

@@ -74,7 +74,7 @@ boss 'saldir' (i, s), 'vazgec'. Sunucu d'ye en çok 0,9 saniye güvenir. Darbede
 Küre Avcısı'nda `g`: 'nisan' (a açı 0-12, i eldeki küre; yalnız süre dolunca kullanılır) ve 'at' (a, i, v: durumun numarası; eskiyse atış sayılmaz). Durum tahtanın tamamını sıkıştırılmış taşır (`s`, `p`), telefon nişanı aynı motorla (kuresim.js) kendisi hesaplar.
 Patron Avı'nda `g`: 'git' (b bina 0-9, a alan 0-3), 'siper', 'kalkan', 'silah', 'esya', 'hedef' (y: 1 ya da -1; ya da id), 'ates' (aç kapa), 'at' (sahte telsiz için b), 'tek' (i yuva, b, a; yalnız mafya), 'sinyal'. Durum kişiye özeldir: patronun yeri ekibe, görünmeyen operatörün yeri mafyaya hiç gönderilmez (patronsim.js `goster`). Seçimler eşzamanlıdır, sonra oyun canlıya döner.
 
-Kule Hattı'nda `g`: 'sec' (i 0-2, kart seçimi), 'deste' (l sekiz kart numarası), 'oyna' (i eldeki sıra, c kart numarası, l köprü 0 sol 1 sağ). Rakibin eli, destesi ve iksiri gönderilmez (kulehattisim.js `goster`). Köprüler iki oyuncu için de aynı yandadır.
+Kule Hattı'nda `g`: 'sec' (i 0-2, kart seçimi), 'deste' (l sekiz kart numarası), 'oyna' (i eldeki sıra, c kart numarası, l köprü 0 sol 1 sağ). Birim satırı U: [senin mi, kart, köprü, yer, can yüzdesi, donmuş, kimlik, yürüyor, 1 yere inmiş 2 ağda]. Sahte kopya ayırt edilmez; yer altındaki kazıcı satırda yoktur. Rakibin eli, destesi ve iksiri gönderilmez (kulehattisim.js `goster`). Köprüler iki oyuncu için de aynı yandadır.
 
 Makinist'te `g`: 'sol', 'sag', 'duduk', 'acil' (o an işe yarayan donanım) ya da donanımın kimliği (makinistveri.js SISTEM). Sonuç `sonuc.ortak` taşır: 'evet' (herkes kazandı), 'hayir' (herkes kaybetti), 'puan' (sonsuz kaçak, kazanan yok).
 

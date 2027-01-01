@@ -10,6 +10,7 @@ import { etk } from '../dil';
 import { HAZIR, KART, NO, SAYI, SINIF, YON } from '../oyunlar/kulehattiveri';
 import { kartSoz } from '../oyunlar/kulehatti';
 import { kopru, okunus, olaySesi, olaySozu, onemli, sahne, sayi } from '../ses/kulehattisoz';
+import { yuruyusSesi } from '../ses/kuleyuru';
 import { cal, ortam } from '../ses/ses';
 import { soyle } from '../ses/anlatici';
 import { sunucu } from '../sunucu';
@@ -21,18 +22,18 @@ const gecerliDeste = (l) => Array.isArray(l) && l.length === 8 && new Set(l).siz
 export default function KuleHatti({ masa, istek, git, ana, say, hataSoyle, bildir, Dugmeler, MasaSecenekleri }) {
   const { r, olcek } = useTema(), kenar = useSafeAreaInsets(), ayar = useAyar(), boyut = useWindowDimensions(), kucuk = boyut.height < 700, ben = masa.ben;
   const [s, setS] = useState(null), [panel, setPanel] = useState(null), [soz, setSoz] = useState('Hazırlan'), [sec, setSec] = useState(null), [kurulan, setKurulan] = useState(() => (gecerliDeste(ayarOku().kuleDeste) ? ayarOku().kuleDeste : []));
-  const d = useRef({ no: 0, onemli: 0, s: null, sec: null }).current, kutu = useRef(null), yolla = useCallback((g) => istek('canli', { g }), [istek]); d.sec = sec;
+  const d = useRef({ no: 0, onemli: 0, s: null, sec: null, yuru: null }).current, kutu = useRef(null), yolla = useCallback((g) => istek('canli', { g }), [istek]); d.sec = sec;
 
   useEffect(() => {
-    const kapat = sunucu().dinle((tur, v) => {
-      if (tur !== 'canli' || !v || v.id !== masa.id) return; const x = v.s, once = d.s; d.s = x; setS(x); if (!once && x.faz === 'savas' && !x.bas) setSoz('Savaş sürüyor'); if (d.sec !== null && x.el && !x.el.some((q) => q[0] === d.sec)) setSec(null);
+    d.yuru = yuruyusSesi(); const kapat = sunucu().dinle((tur, v) => {
+      if (tur !== 'canli' || !v || v.id !== masa.id) return; const x = v.s, once = d.s; d.s = x; setS(x); d.yuru.durum(x); if (!once && x.faz === 'savas' && !x.bas) setSoz('Savaş sürüyor'); if (d.sec !== null && x.el && !x.el.some((q) => q[0] === d.sec)) setSec(null);
       const yeni = v.o.filter((o) => o.no > d.no); if (!yeni.length) return; d.no = yeni[yeni.length - 1].no;
       const calan = new Set(); yeni.forEach((o) => { const a = olaySesi(o, ben); if (a && !calan.has(a[0]) && calan.size < 5) { calan.add(a[0]); cal(a[0], a[1]); } });
       const l = yeni.map((o) => ({ m: olaySozu(o), on: onemli(o) })).filter((q) => q.m); if (!l.length) return; const m = [...new Set(l.map((q) => q.m))].join('. '), on = l.some((q) => q.on), simdi = Date.now();
       // Önemli söz öbürünü keser; art arda gelen iki önemli söz de okunur
       if (on) { const ard = simdi - d.onemli < 1400; d.onemli = simdi; setSoz(m); soyle(m, { kes: !ard }); } else { if (simdi - d.onemli > 1400) setSoz(m); soyle(m); }
     });
-    odakla(kutu, 700); return kapat;
+    odakla(kutu, 700); return () => { kapat(); d.yuru.kapat(); };
   }, [masa.id]);
   const yer = s ? sahne(s) : 'kulehatti'; useEffect(() => { ortam(yer); }, [yer, ayar.ortam]);
 

@@ -1,4 +1,4 @@
-// Kule Hattı'nın verileri: 54 kart, 10 arena kuralı ve bütün sözler. Şartname: belgeler/KULE-HATTI*.md
+// Kule Hattı'nın verileri: 68 kart (54 ve ek paketteki 14), 10 arena kuralı ve bütün sözler. Şartname: belgeler/KULE-HATTI*.md
 // Kart: [id, ad, kısa ad, iksir, sınıf, hedef, hız (bölge başına sn, 0 yapı), adet, can, hasar, vuruş arası sn, menzil (bölge), alan (bölge), özellik, anlatım, vuruş sesi, yürüyüş sesi, ölüm sesi]
 // Hedef: y yer, h yer ve hava, b yalnız yapı ve kule, u yalnız uçan (ve kule). Sınıf: a asker, g ağır, u uçan, b büyücü, m yaratık, y yapı, s büyü
 const H = 0.9, O = 1.5, Y = 2.5, OH = 1.2, YAKIN = 0.2, UZAK = 1;
@@ -57,16 +57,34 @@ const L = [
   ['yildirim', 'Yıldırım Çarpması', 'Yıldırım', 6, 's', 'h', 0, 0, 0, 340, 0, 0, 0.8, { uc3: 1 }, 'En canlı 3 hedefe 340 hasar, yarım saniye sersemletir'],
   ['ofke', 'Öfke İksiri', 'Öfke', 2, 's', 'd', 0, 0, 0, 0, 0, 0, 0.9, { hizlan: 6 }, 'Birimlerin 6 saniye yüzde 35 hızlanır'],
   ['cember', 'Şifa Çemberi', 'Şifa', 3, 's', 'd', 0, 0, 0, 0, 0, 0, 0.9, { iyi: 55 }, 'Birimlerin 4 saniyede 220 can yeniler'],
+  // Ek paket 1 (belgeler/KULE-HATTI-EK-1.md)
+  ['kement', 'Kementli Avcı', 'Kementçi', 3, 'a', 'h', O, 1, 220, 60, 1.3, UZAK, 0, { kement: 2 }, 'Uçanı 2 saniye yere indirir ve yarı hızda yürütür', 'kement', 'kement', 'insan'],
+  ['lagim', 'Lağım Kazıcı', 'Kazıcı', 3, 'a', 'y', H, 1, 310, 65, 1.1, YAKIN, 0, { kazar: 2.2 }, 'Yer altından gider, 2 saniye sonra rakip kulenin önünde yüzeye çıkar', 'lagim', 'lagim', 'insan'],
+  ['kizak', 'Ağır Topçu Kızağı', 'Topçu Kızağı', 5, 'g', 'h', Y, 1, 410, 135, 2.4, 2, 0.25, { gulle: 1 }, 'İki bölge öteden gülle atar, gülle az sonra düşer, hızlı birim altından kaçabilir', 'kizak', 'kizak', 'kizak'],
+  ['silindir', 'Çivili Silindir', 'Silindir', 4, 'g', 'y', O, 1, 520, 75, 1, YAKIN, 0.3, { ezer: 1, dongu: 1 }, 'Durmadan yuvarlanır, önündeki küçük birimleri ezip geçer', 'silindir', 'silindir', 'silindir'],
+  ['albatros', 'Fırtına Albatrosu', 'Albatros', 4, 'u', 'h', O, 1, 330, 70, 1.4, 0.8, 0, { uc: 1, zincir: 0.7, hazir: 0.5 }, 'Şimşeği hedeften yanındakine de sıçrar', 'albatros', 'albatros', 'albatros'],
+  ['zeplin', 'Barut Zeplini', 'Zeplin', 6, 'u', 'b', Y, 1, 780, 140, 1.9, YAKIN, 0, { uc: 1, patla: 160, dongu: 1 }, 'Doğrudan kuleye süzülür, düşerse altında patlar', 'zeplin', 'zeplin', 'zeplin'],
+  ['ayna', 'Ayna Yanılsamacısı', 'Yanılsama', 3, 'b', 'h', O, 1, 200, 48, 1.2, UZAK, 0, { sahte: 1 }, 'Yanında 1 canlı sahte kopyayla iner, kopya hasar vermez ama ilk vuruşu üstüne çeker', 'ayna', 'ayna', 'ayna'],
+  ['miknatis', 'Mıknatıs Ustası', 'Mıknatıs', 4, 'b', 'y', O, 1, 340, 45, 1.4, UZAK, 0, { miknatis: 3 }, '3 saniyede bir zırhlı ya da makine bir düşmanı geri iter ve yavaşlatır', 'miknatis', 'miknatis', 'miknatis'],
+  ['akrep', 'Kristal Akrep', 'Akrep', 4, 'm', 'y', H, 1, 350, 75, 1.1, YAKIN, 0, { agu: 25, dongu: 1 }, 'Soktuğunu 3 saniye zehirler', 'akrep', 'akrep', 'akrep'],
+  ['semender', 'Lav Semenderi', 'Semender', 5, 'm', 'y', O, 1, 560, 90, 1.4, YAKIN, 0, { lav: 40, dongu: 1 }, 'Ölünce yerde 3 saniye yakan lav bırakır', 'semender', 'semender', 'semender'],
+  ['davul', 'Sismik Davul Kulesi', 'Davul Kulesi', 4, 'y', 'y', 0, 1, 480, 55, 1.8, 1.2, 1.2, { omur: 35, sarsar: 0.4 }, 'Her vuruşu çevresindeki bütün yer birimlerini sarsar ve yavaşlatır', 'davul', null, 'davul'],
+  ['ag', 'Ağ Tuzak Atölyesi', 'Ağ Tuzağı', 3, 'y', 'h', 0, 1, 320, 25, 2.5, 1.2, 0, { omur: 30, ag: 2.5 }, 'Yaklaşan her düşmanı bir kez 2,5 saniye ağla yerine bağlar', 'ag', null, 'ag'],
+  ['ters', 'Ters Rüzgar', 'Ters Rüzgar', 2, 's', 'h', 0, 0, 0, 35, 0, 0, 0.7, { ters: 1 }, 'Düşmanlara 35 hasar verir ve 1 bölge geri iter'],
+  ['gecit', 'Çift Yönlü Geçit', 'Geçit', 4, 's', 'd', 0, 0, 0, 0, 0, 0, 0, { gecit: 1 }, 'Dokunduğun köprüdeki en güçlü yer birimini öbür köprünün aynı yerine geçirir'],
   // Kart değil: golemden kalan parça
   ['kaya', 'Kaya Parçası', 'Kaya', 0, 'g', 'b', Y, 1, 260, 50, 1.5, YAKIN, 0, {}, '', 'golem', 'dev', 'dev'],
 ];
 const AD = ['id', 'ad', 'kisa', 'iksir', 'sinif', 'hedef', 'hiz', 'n', 'can', 'hasar', 'ara', 'menzil', 'alan', 'oz', 'anlat', 'vur', 'yuru', 'olum'];
-export const KART = L.map((x) => Object.fromEntries(AD.map((a, i) => [a, x[i]]))), NO = Object.fromEntries(KART.map((x, i) => [x.id, i])), SAYI = 54;
+export const KART = L.map((x) => Object.fromEntries(AD.map((a, i) => [a, x[i]]))), NO = Object.fromEntries(KART.map((x, i) => [x.id, i])), SAYI = 68;
+// Mıknatısın çektiği zırhlı ve makine birimler
+export const MADEN = new Set(['sovalye', 'celik', 'tank', 'kusatma', 'kalkanaraba', 'alevkoc', 'kocbasi', 'kizak', 'silindir']);
 export const SINIF = { a: 'Askerler', g: 'Ağır zırhlılar', u: 'Uçanlar', b: 'Büyücüler', m: 'Yaratıklar', y: 'Yapılar', s: 'Büyüler' };
 // Hazır desteler (stratejiler): rastgele kipte değil, özel destede öneri olarak durur
 export const HAZIR = [
   ['Ağır yarma', ['golem', 'atesbuyu', 'melek', 'piyade', 'buzbuyu', 'topcu', 'ok', 'alev']], ['Çift köprü baskını', ['kusatma', 'kocbasi', 'ofke', 'suvari', 'okcu', 'zipkin', 'yarasa', 'ok']], ['Hava üstünlüğü', ['balon', 'ejderha', 'anka', 'gargoyle', 'yarasa', 'zipkin', 'buzul', 'ok']], ['Sürü baskını', ['iskelet', 'yarasa', 'rahip', 'klon', 'kurt', 'gargoyle', 'ofke', 'cember']],
   ['Uzaktan kuşatma', ['havan', 'topcu', 'piyade', 'okcu', 'ruzgar', 'kartal', 'ok', 'alev']], ['İksir ekonomisi', ['ocak', 'kisla', 'golem', 'balyoz', 'atesbuyu', 'buzbuyu', 'zipkin', 'yildirim']], ['Hızlı akın', ['izci', 'yarasa', 'kurt', 'ruzgar', 'kocbasi', 'okcu', 'zipkin', 'ok']], ['Büyü ve kontrol', ['siren', 'zehir', 'buzul', 'alev', 'sovalye', 'elektrik', 'zipkin', 'ruzgar']],
+  ['Makine akını', ['kizak', 'silindir', 'zeplin', 'kement', 'okcu', 'davul', 'ok', 'piyade']], ['Tuzak ve pusu', ['ag', 'akrep', 'semender', 'kement', 'albatros', 'atesbuyu', 'yarasa', 'kizak']],
 ];
 // Arena kuralları
 export const KURAL = [
@@ -87,5 +105,6 @@ export const DUYURU = {
   kulecan: { on: 1, sesF: () => 'kulevur', m: (p) => `${p.ben ? '' : 'Rakip '}${p.ben ? kuleAd(p)[0].toLocaleUpperCase('tr') + kuleAd(p).slice(1) : kuleAd(p)} yüzde ${p.y}` }, dustu: { ses: 'yikil', on: 1, m: (p) => (p.ben ? `${Y_[p.l]} kulen yıkıldı` : `Rakibin ${y_[p.l]} kulesi yıkıldı`) }, uyandi: { ses: 'kaleuyan', m: (p) => (p.ben ? 'Ana kalen savunmaya geçti' : 'Rakibin ana kalesi savunmaya geçti') },
   saldiri: { m: (p) => (p.l2 === 2 ? `Ana kalen saldırı altında, ${y_[p.l]} köprüden` : `${Y_[p.l]} kulen saldırı altında`) }, temiz: { m: (p) => `${Y_[p.l]} köprü temizlendi` }, yikildi: { m: (p) => `${KART[p.c].ad} yıkıldı` }, bolundu: { ses: 'bol', m: (p) => `${DA[p.l]} ${p.ben ? '' : 'rakip '}${KART[p.c].ad} dağıldı, ${p.n} ${KART[p.y].kisa.toLocaleLowerCase('tr')} kaldı` },
   cekildi: { ses: 'cek', on: 1, m: (p) => (p.ben ? `Siren ${KART[p.c].ad} birimini ${y_[p.l]} köprüye çekti` : `Rakip siren ${KART[p.c].ad} birimini ${y_[p.l]} köprüye çekti`) }, kopya: { ses: 'klonla', m: (p) => `${DA[p.l]} ${p.ben ? '' : 'rakip '}${KART[p.c].ad} kopyalandı` }, bereket: { ses: 'iksir1', m: 'Kulen 1 iksir verdi' }, don: { m: (p) => (p.ben ? `${DA[p.l]} birimlerin dondu` : `${DA[p.l]} rakip birimler dondu`) },
+  indi: { m: (p) => `${DA[p.l]} ${p.ben ? '' : 'rakip '}${KART[p.c].ad} yere indi` }, cikti: { on: 1, m: (p) => (p.ben ? `${DA[p.l]} Lağım Kazıcı rakip kulenin önüne çıktı` : `${DA[p.l]} Lağım Kazıcı kulenin önüne çıktı`) }, sahte: { m: (p) => `${DA[p.l]} ${p.ben ? '' : 'rakip '}sahte kopya kırıldı` }, gecti: { on: 1, m: (p) => `${DA[p.l]} ${p.ben ? '' : 'rakip '}${KART[p.c].ad} belirdi` },
   destehazir: { ses: 'sec', on: 1, m: 'Desten hazır, rakip bekleniyor' },
 };

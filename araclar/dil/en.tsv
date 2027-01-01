@@ -13646,3 +13646,58 @@ Kurt	Wolf
 {0} tane {1}, {2}, yüzde {3}	{0} times {1}, {2}, {3} percent
 {0} köprü boş	{0} bridge is empty
 8 saniyede bir piyade yollar	Sends infantry every 8 seconds
+Hazır destelerden birini alırsın ya da 68 karttan 8 kart seçersin. Son desten telefonunda kalır.	You take a ready-made deck or pick 8 cards out of 68. Your last deck stays on your phone.
+Kementli Avcı	Lasso Hunter
+Kementçi	Lasso Hunter
+Uçanı 2 saniye yere indirir ve yarı hızda yürütür	Pulls a flyer to the ground for 2 seconds and halves its speed
+Lağım Kazıcı	Tunnel Digger
+Kazıcı	Digger
+Yer altından gider, 2 saniye sonra rakip kulenin önünde yüzeye çıkar	Travels underground and surfaces in front of the rival tower after 2 seconds
+Ağır Topçu Kızağı	Heavy Cannon Sled
+Topçu Kızağı	Cannon Sled
+İki bölge öteden gülle atar, gülle az sonra düşer, hızlı birim altından kaçabilir	Fires a shell from two zones away. The shell lands a moment later and fast units can slip out from under it
+Çivili Silindir	Spiked Roller
+Silindir	Roller
+Durmadan yuvarlanır, önündeki küçük birimleri ezip geçer	Rolls without stopping and crushes small units in its way
+Fırtına Albatrosu	Storm Albatross
+Albatros	Albatross
+Şimşeği hedeften yanındakine de sıçrar	Its lightning also jumps to a unit next to the target
+Barut Zeplini	Powder Zeppelin
+Zeplin	Zeppelin
+Doğrudan kuleye süzülür, düşerse altında patlar	Glides straight to the tower and explodes below itself when shot down
+Ayna Yanılsamacısı	Mirror Illusionist
+Yanılsama	Illusionist
+Yanında 1 canlı sahte kopyayla iner, kopya hasar vermez ama ilk vuruşu üstüne çeker	Arrives with a fake copy that has 1 health. The copy deals no damage but draws the first hit
+Mıknatıs Ustası	Magnet Master
+3 saniyede bir zırhlı ya da makine bir düşmanı geri iter ve yavaşlatır	Every 3 seconds pushes back and slows one armored or mechanical enemy
+Kristal Akrep	Crystal Scorpion
+Akrep	Scorpion
+Soktuğunu 3 saniye zehirler	Poisons whatever it stings for 3 seconds
+Lav Semenderi	Lava Salamander
+Semender	Salamander
+Ölünce yerde 3 saniye yakan lav bırakır	Leaves burning lava on the ground for 3 seconds when it dies
+Sismik Davul Kulesi	Seismic Drum Tower
+Davul Kulesi	Drum Tower
+Her vuruşu çevresindeki bütün yer birimlerini sarsar ve yavaşlatır	Every beat shakes and slows all ground units around it
+Ağ Tuzak Atölyesi	Net Trap Workshop
+Ağ Tuzağı	Net Trap
+Yaklaşan her düşmanı bir kez 2,5 saniye ağla yerine bağlar	Holds every approaching enemy in place once for 2.5 seconds with a net
+Ters Rüzgar	Headwind
+Düşmanlara 35 hasar verir ve 1 bölge geri iter	Deals 35 damage to enemies and pushes them back 1 zone
+Çift Yönlü Geçit	Two-Way Gate
+Geçit	Gate
+Dokunduğun köprüdeki en güçlü yer birimini öbür köprünün aynı yerine geçirir	Moves your strongest ground unit on the bridge you tap to the same spot on the other bridge
+Makine akını	Machine rush
+Tuzak ve pusu	Trap and ambush
+{0} {1} yere indi	{0} {1} is grounded
+{0} rakip {1} yere indi	{0} rival {1} is grounded
+{0} Lağım Kazıcı rakip kulenin önüne çıktı	{0} Tunnel Digger surfaced in front of the rival tower
+{0} Lağım Kazıcı kulenin önüne çıktı	{0} Tunnel Digger surfaced in front of your tower
+{0} sahte kopya kırıldı	{0} the fake copy broke
+{0} rakip sahte kopya kırıldı	{0} the rival's fake copy broke
+{0} {1} belirdi	{0} {1} appeared
+{0} rakip {1} belirdi	{0} rival {1} appeared
+{0} tane {1}, {2}, yüzde {3}, yere indi	{0} times {1}, {2}, {3} percent, grounded
+{0} tane {1}, {2}, yüzde {3}, ağda	{0} times {1}, {2}, {3} percent, in a net
+{0}, {1}, yüzde {2}, yere indi	{0}, {1}, {2} percent, grounded
+{0}, {1}, yüzde {2}, ağda	{0}, {1}, {2} percent, in a net

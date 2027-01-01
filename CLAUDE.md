@@ -281,6 +281,11 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   Yapılmayanlar: zorluk ayarı (9.0 kuralı). Sesler Murat'ın zip'inden (1 Ocak: "Zipteki sesleri yükle lisanslı değil onlar"), yerleştiren kulehattizip.py; kaynakları dosyalarda yazmıyor, mağazaya göndermeden önce Murat'a sor.
   Zip'te karşılığı olmayan altı ses (khtik, khcek, khklonla, kholmaz, khzkamp, khzani) Stable Audio'dur. Bütünüyle bizim olan yedek: kulehatti.txt, kulehattiortam.txt (kulehattises.py), işlenmiş hâli 54376d7'de. Paket `kh`; kulakla dinlenmedi. `surum: 30`. TELEFONDA DENENMEDİ. testler/kulehatti.test.js.
 
+- 31.0 (1 Ocak 2027, Murat ek paketi yazısız gönderdi: kule_hatti_ek_paket.zip): Kule Hattı'na 14 kart (toplam 68) ve onun 66 sesi. Şartname belgeler/KULE-HATTI-EK-1.md, sesler kulehattiek.py. `surum: 31`. KART'ta yeni kart 'kaya'dan ÖNCE, eskilerin sonuna eklenir (sıra numarası masada ve telefondaki destede durur).
+  Benim yorumlarım: kazıcı seçtirmeden 3. bölgeye çıkar; mıknatıs yarım bölge iter, listesi MADEN; gülle 1 saniyede düşer, kuleye yüzde 25 işler (PAY.kizak; yoksa kızak maçların yüzde 78'ini kazanıyordu); ağ her düşmanı bir kez bağlar; akrebin zehri saniyede 25; geçit birimi kendi seçer; sahte kopya hasar vermez, rakibe söylenmez.
+  İki hazır deste benim ekim: Makine akını, Tuzak ve pusu. Botlarla: kızak hâlâ iyi (yüzde 63), ağ ve mıknatıs biraz zayıf.
+  Paketteki silindir ve zeplin `_loop` dosyaları tam sessizdi: yerlerine ilk paketin tekerlek ve balon sesi kondu; dolusu gelirse kulehattiek.py DON'dan sil. Kesintisiz yürüyüş src/ses/kuleyuru.js. TELEFONDA DENENMEDİ.
+
 ## Ses kuralı
 - Murat (27 Aralık): "bu kuralı mevcut tüm oyunlara uygulayıp yeniden efektler üretmelisin ve bundan sonra da". Bütün oyunlarda ses tarifi kartın, taşın, hamlenin oyunda yaptığı işe göre yazılır (belgeler/SES-TEMALARI.md "Ses tarifi yazma kuralı"). Yeni oyunda sorulmadan uygulanır.
 
@@ -296,7 +301,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - Murat (26 Aralık): "Dakika yemeyen güncellemeleri bana tekrardan sormadan yayınlayabilirsin… düzelttikten sonra tekrar sormana gerek yok". İstediği düzeltme bitip sınanınca main'e sormadan gönderilir (bu depo herkese açık, dakika gitmez).
   Kapsam yalnız uygulama güncellemesi: sunucu yenilemesi (gizli Deneme deposu, yaklaşık 2 dakika) ve APK derlemesi için yine sorulur.
 - Murat (27 Aralık): "Dakika harcayan güncellemeleri biriktirip toptan göndeririz". Sunucu işi bitince hemen yenileme teklif etme; burada biriktir, o isteyince ya da birkaç iş olunca tek seferde sor.
-  SUNUCUDA BEKLEYEN: yok (30.0, 1 Ocak 2027'de yüklendi).
+  SUNUCUDA BEKLEYEN: 31.0 (Kule Hattı ek kartları). Yayındaki sunucu 30.0.
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,
   EXPO_GO_BAGLANTISI satırı. Anahtar yoksa atlar; o zaman Expo iş akışı yayin.yml (mcp workflow_run).
 - runtimeVersion = sürüm 1.0.0. Aethelis APK'sı main kanalı 0.1.0'da; ona güncelleme gitmez.
