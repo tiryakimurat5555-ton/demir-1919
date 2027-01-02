@@ -13,7 +13,7 @@ import { sade } from '../arayuz/sade';
 import { derli } from '../arayuz/derli';
 import { yerinde } from '../arayuz/yerinde';
 import { sesAnahtari, sesBul, sessizSes, ekSes, kahramanli } from '../ses/tema';
-import { okuyucuAcik, olaySoyle, soyle } from '../ses/anlatici';
+import { hemenSoyle, okuyucuAcik, olaySoyle, soyle } from '../ses/anlatici';
 import Canli from './Canli';
 import Arena from './Arena';
 import Operasyon from './Operasyon';
@@ -31,6 +31,9 @@ const HAZIR = ['Merhaba', 'Bol şans', 'Güzel hamle', 'Bir dakika', 'Tebrikler'
 
 // Basılan düğme hamleden sonra kaybolduysa odak durum satırına taşınır; ekran okuyucunun orada okuyacağı metin
 let tasinan = null;
+// Son hamlemizin anı: sonucu beklemeden okunur (ses/anlatici.js hemenSoyle)
+let hamleAn = 0;
+const hamlemden = () => Date.now() - hamleAn < 3000;
 
 // Yüksekliği içindeki yazıya göre değişen yer yalnız büyür, küçülmez: altındakiler oyun boyunca kaymasın. Ekran dönerse yeniden ölçülür
 function useEnBuyuk(en) {
@@ -89,7 +92,9 @@ function useOlaylar(masa, dur, atla) {
     const aralik = masa.oyun === 'duduk' ? 650 : ['kaos', 'sonviraj', 'demirtaht', 'bogaz', 'sizma', 'kiyi', 'halka'].includes(masa.oyun) ? 420 : 230; // kartın kendi sesi vuruştan önce duyulsun
     sesler.forEach((a, i) => setTimeout(() => cal(a.ad, 1, anahtar, a.m), i * aralik));
     if (siraGeldi && masa.koltuklar.length > 1) { setTimeout(() => cal('sira', 1, sesAnahtari(masa.oyun, masa.ayar, masa.g)), sesler.length * aralik); { const k = yeni.length && masa.g.kisa !== undefined ? masa.g.kisa : masa.g.durum; if (!okunan) parca.push(k ? `Sıra sende. ${k}.` : 'Sıra sende.'); } } else if (ilk && masa.g) parca.push(`${masa.g.durum}.`);
-    if (parca.length) olaySoyle(parca.join(' ').replace(/\.\./g, '.'), basladi || ilk || rapordan ? 1000 : okunan ? 700 : 300);
+    if (parca.length && yeni.length && !okunan && !basladi && !rapordan && hamlemden()) { const l = yeni.filter((o) => !o.sus).map((o) => o.m); let n = 0; while (n < l.length && l.slice(0, n + 1).join(' ').length <= 90) n++; if (n && hemenSoyle(l.slice(0, n).join(' '))) parca.splice(0, n); }
+    const hamlemdi = hamlemden(); if (yeni.length) hamleAn = 0;
+    if (parca.length) olaySoyle(parca.join(' ').replace(/\.\./g, '.'), basladi || ilk || rapordan ? 1000 : okunan ? 700 : siraGeldi || hamlemdi ? 300 : 0, siraGeldi && !basladi && !ilk && !rapordan && !okunan); // rakibin hamlesinde ekranda okunacak bir şey değişmez, beklemeye gerek yok
   }, [masa, !!dur]);
 }
 
@@ -320,7 +325,7 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
   const bitis = useMemo(() => (ara ? Date.now() + ara.kalan : masa.sonAn), [masa]);
   useEffect(() => { if (!bitis) { setKalan(0); return; } const f = () => setKalan(Math.max(0, Math.ceil((bitis - Date.now()) / 1000))); f(); const t = setInterval(f, 1000); return () => clearInterval(t); }, [bitis]);
 
-  const yap = useCallback(async (h) => { const y = await istek('hamle', { h, no: masa.hamleNo }); if (!y.tamam) { basilan.current = null; basilanAl(); hataSoyle(y.hata); } }, [masa.hamleNo]);
+  const yap = useCallback(async (h) => { hamleAn = Date.now(); const y = await istek('hamle', { h, no: masa.hamleNo }); if (!y.tamam) { basilan.current = null; basilanAl(); hataSoyle(y.hata); } }, [masa.hamleNo]);
   // Bölgelere giden işlevler hiç değişmez, en son hâli çağırır: böylece elin her olayda yeniden çizilmez
   const son = useRef({}); son.current = { yap, secDegis: (id) => secDegis(id) };
   const bYap = useCallback((h) => { basilan.current = null; son.current.yap(h); }, []), bSor = useCallback((x) => { basilan.current = null; setSoru(x); }, []), bSec = useCallback((id) => son.current.secDegis(id), []);
@@ -373,14 +378,17 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
   // Hamlenin sonucu ayrı duyuru olursa taşınan odağın okunuşu onu yutuyor (18.3 kaydı): sonuç, odağın gideceği durum satırının başına yazılır, kesin okunur
   const [olan, setOlan] = useState(''), gorulen = useRef(bitti && o.canli && masa.olaylar.length > 1 ? masa.olaylar[masa.olaylar.length - 2].no - 1 : masa.no); // canlı oyunun ekranı ayrıdır: bu ekran sonuçla açılır, son söz burada okunur
   const olanAl = () => { const l = masa.olaylar.filter((q) => q.no > gorulen.current && !q.sus).map((q) => q.m); return { l, m: l.filter((q) => !/^Oyun bitti/.test(q)).join(' ') }; };
-  const satirda = olan && !bitti ? `${olan} ${benim ? durumMetni : siraMetni}` : durumMetni;
+  // Sonuç az önce hemen okunduysa (hemenSoyle) odak satıra gelince yinelenmez; birkaç saniye sonra yine satırın başındadır
+  const [okundu, setOkundu] = useState(false), okunduZ = useRef(null), hemen = (m) => { const v = hamlemden() && hemenSoyle(m); clearTimeout(okunduZ.current); setOkundu(!!v); if (v) okunduZ.current = setTimeout(() => setOkundu(false), 3500); };
+  useEffect(() => () => clearTimeout(okunduZ.current), []);
+  const satirda = olan && !bitti && !okundu ? `${olan} ${benim ? durumMetni : siraMetni}` : durumMetni;
   const araNo = !ara ? 0 : ara.hazir ? 2 : 1, onceAra = useRef(araNo);
-  const tasi = (panel) => { const { m } = olanAl(); setOlan(m); tasinan = `${m} ${durumMetni}`; odakla(durumRef, panel ? 450 : 80); };
+  const tasi = (panel) => { const { m } = olanAl(); hemen(m); setOlan(m); tasinan = `${m} ${durumMetni}`; odakla(durumRef, panel ? 450 : 80); };
   // Basılan düğme artık yoksa VoiceOver "Geri"ye sıçrayıp o anki sözü keserdi: odağı durum satırına biz taşırız
   useEffect(() => {
     setOlan('');
     // Oyun bitince son hamlede olanlar sonuç ekranında yazar ve başlıkla birlikte okunur
-    if (bitti) { const { l, m } = olanAl(); basilanAl(); basilan.current = null; if (l.length) { setOlan(m); tasinan = l.join(' '); } return; }
+    if (bitti) { const { l, m } = olanAl(); basilanAl(); basilan.current = null; if (l.length) { hemen(m); setOlan(m); tasinan = l.join(' '); } return; }
     // Tur bitti: sonuç durum satırının başında okunur. Ara bitince yeni turun açılışı aynı yerde okunur
     const araDegisti = onceAra.current !== araNo; onceAra.current = araNo;
     if (araDegisti) { basilanAl(); basilan.current = null; setKutu(null); return tasi(); }
@@ -415,7 +423,7 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
       {sonuc ? <Sabit en={760} stil={{ paddingBottom: ARA.s }}>
             <View style={{ flexDirection: 'row', alignItems: 'center', gap: ARA.l, marginVertical: ARA.s }}>
               <View style={{ width: 56, height: 64, borderRadius: 9, backgroundColor: r.fildisi, borderBottomWidth: 5, borderBottomColor: r.safranKoyu, alignItems: 'center', justifyContent: 'center' }}><AltiNokta boy={9} /></View>
-              <View ref={bas} accessible accessibilityRole="header" {...etk(`${sonucAdi}${olan ? `. ${olan}` : ''}`)} style={{ flex: 1 }}><Yazi {...GIZLI} boy="dev" agirlik="agir">{sonucAdi}</Yazi></View>
+              <View ref={bas} accessible accessibilityRole="header" {...etk(`${sonucAdi}${olan && !okundu ? `. ${olan}` : ''}`)} style={{ flex: 1 }}><Yazi {...GIZLI} boy="dev" agirlik="agir">{sonucAdi}</Yazi></View>
             </View>
       </Sabit> : bitti ? null : <Sabit en={760} stil={{ paddingBottom: ARA.s }}>
         {/* Oyuncular tek satır ve tek duraktır; dokununca ayrıntılarıyla okunur */}

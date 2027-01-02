@@ -8,6 +8,9 @@ import { yeniMasa, baslat, hamleYap, botHamlesi, masaGorunumu, hamleNosu, izleyi
 
 export const BOT_ADLARI = ['Defne', 'Kerem', 'Nehir', 'Aras', 'Zeynep', 'Toprak', 'Leyla', 'Ozan', 'İpek', 'Deniz', 'Selim', 'Yaman'];
 export const HIZLAR = { yavas: 3200, normal: 1900, hizli: 900 };
+// Ekran okuyucu son olanları bitirmeden bot oynarsa sözler kuyrukta birikir, hamleler gitgide geç duyulur: bot uzun sözün harf sayısı kadar da bekler
+const HARF = { yavas: 75, normal: 60, hizli: 45 };
+export const sozBekle = (m) => { const n = m.olaylar.filter((x) => x.no > (m.sozNo || 0) && x.sus !== true && !x.izle).reduce((t, x) => t + (x.m || '').length, 0); m.sozNo = m.no; return Math.min(9000, n * (HARF[m.hiz] || HARF.normal)); };
 export const BILDIRIM_TURLERI = ['mesaj', 'davet', 'istek', 'kayit'];
 const KISA_ARKA = 3000; // arka plana geçişten sonra bu kadar çabuk kopan bağlantı: uygulama kapatıldı
 const KAPANMA = 600; // saniye: bağlantısı kopup dönmeyen oyuncu masadan kalkar, boş kalan masa kapanır
@@ -266,7 +269,7 @@ export class SunucuCekirdegi {
     if (!s) return;
     const bot = botMu(s);
     if (!bot && !m.sure) return;
-    const bekle = bot ? HIZLAR[m.hiz] || HIZLAR.normal : es ? Math.max(0, m.esSon[m.d.sira].son - this.simdi()) : m.sure * 1000;
+    const bekle = bot ? Math.max(HIZLAR[m.hiz] || HIZLAR.normal, es || !m.koltuklar.some((q) => !botMu(q)) ? 0 : sozBekle(m)) : es ? Math.max(0, m.esSon[m.d.sira].son - this.simdi()) : m.sure * 1000;
     if (!bot) m.sonAn = this.simdi() + bekle;
     this.saat[m.id] = this.sonra(() => {
       if (!this.masalar[m.id] || m.durum !== 'oynaniyor') return;

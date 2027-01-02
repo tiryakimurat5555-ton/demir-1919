@@ -286,6 +286,10 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   İki hazır deste benim ekim: Makine akını, Tuzak ve pusu. Botlarla: kızak hâlâ iyi (yüzde 63), ağ ve mıknatıs biraz zayıf.
   Paketteki silindir ve zeplin `_loop` dosyaları tam sessizdi: yerlerine ilk paketin tekerlek ve balon sesi kondu; dolusu gelirse kulehattiek.py DON'dan sil. Kesintisiz yürüyüş src/ses/kuleyuru.js. TELEFONDA DENENMEDİ.
 
+- 31.1 (2 Ocak, Murat ekran kaydıyla: "kart çektiğimde ne çektiğimi çok geç okuyor", Exploding Kittens, 31.0). Kayıtta ölçülen: kart ele girdikten 0,7 saniye, patlayan kedide (odak taşınırken) 1,1 saniye, sonuç ekranında 2 saniye sonra okunuyor. Nedeni 18.4 ve `olaySoyle` beklemeleri.
+  Aynı gün: "bülöf oynuyorum, bunun hamlelerini de çok geç okuyor". Blöf'te bot 1,9 saniyede bir oynuyor, blöf deyince okunan söz 5 saniye sürüyor: sözler birikiyordu. Bot artık son olanların harf sayısına göre bekler (sunucu.js `sozBekle`, SUNUCU İŞİ); rakibin hamlesi beklemeden kuyruğa girer, "Sıra sende" yüksek önceliklidir.
+  Kendi hamlenin sonucu artık `hemenSoyle` ile yüksek öncelikli ve beklemesiz (bütün oyunlar, yalnız iOS 17+; Android eski yolda). Yalnız uygulama. iPhone'da doğrulanmadı: sonuç hiç duyulmazsa ya da iki kez okunursa önce buraya bak. Sınama: window.__hemen.
+
 ## Ses kuralı
 - Murat (27 Aralık): "bu kuralı mevcut tüm oyunlara uygulayıp yeniden efektler üretmelisin ve bundan sonra da". Bütün oyunlarda ses tarifi kartın, taşın, hamlenin oyunda yaptığı işe göre yazılır (belgeler/SES-TEMALARI.md "Ses tarifi yazma kuralı"). Yeni oyunda sorulmadan uygulanır.
 
@@ -301,7 +305,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - Murat (26 Aralık): "Dakika yemeyen güncellemeleri bana tekrardan sormadan yayınlayabilirsin… düzelttikten sonra tekrar sormana gerek yok". İstediği düzeltme bitip sınanınca main'e sormadan gönderilir (bu depo herkese açık, dakika gitmez).
   Kapsam yalnız uygulama güncellemesi: sunucu yenilemesi (gizli Deneme deposu, yaklaşık 2 dakika) ve APK derlemesi için yine sorulur.
 - Murat (27 Aralık): "Dakika harcayan güncellemeleri biriktirip toptan göndeririz". Sunucu işi bitince hemen yenileme teklif etme; burada biriktir, o isteyince ya da birkaç iş olunca tek seferde sor.
-  SUNUCUDA BEKLEYEN: yok (31.0, 1 Ocak 2027'de yüklendi).
+  SUNUCUDA BEKLEYEN: 31.1 (bot, sözün okunmasını bekler). Yayındaki sunucu 31.0.
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,
   EXPO_GO_BAGLANTISI satırı. Anahtar yoksa atlar; o zaman Expo iş akışı yayin.yml (mcp workflow_run).
 - runtimeVersion = sürüm 1.0.0. Aethelis APK'sı main kanalı 0.1.0'da; ona güncelleme gitmez.

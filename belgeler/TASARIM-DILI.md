@@ -62,7 +62,8 @@ Bir bilgi ekranda bir kez okunur:
 - Bir öğe sıra değişince silinip yeniden kurulmaz: aynı anahtar, aynı bileşen (Pressable) kalır; yalnız etiketi ve rolü değişir. Yoksa VoiceOver odağı yeni öğeye düşürür, onu baştan okur ve o anki sözü keser.
 - Basılan düğme hamleden sonra kayboluyorsa odak hemen durum satırına taşınır (Masa.js `basilan`); yoksa VoiceOver "Geri"ye sıçrar ve sözü keser. Durum satırında okunan söz duyuruda yinelenmez.
 - Aynı iş hep aynı yerdedir: Farkle'de "puanı al" sol altta, "zar at" sağ altta durur (`yan`), puanlı zarlar üstünde alt alta listedir (`eylemKol: 1`).
-- Oyun olayları `olaySoyle` ile söylenir (300 ms bekler, yeni oyunda 1000 ms). Oyun başlarken odak elle taşınmaz.
+- Oyuncunun kendi hamlesinin sonucu (çektiği kart, attığı zar) hiç bekletilmez: `hemenSoyle`, 90 harfe kadar; iOS 17 ve sonrasında kesilmez. Odak durum satırına ya da sonuç başlığına taşınırsa orada yinelenmez.
+- Öbür oyun olayları `olaySoyle` ile söylenir (300 ms bekler, yeni oyunda 1000 ms). Oyun başlarken odak elle taşınmaz.
 
 ## Derli toplu ekran
 - Yan yana düğmeler hep eş genişliktedir (`Izgara`): kısa adlar dörder, uzunlar ikişer, tek kalan sırayı doldurur. Ana eylem (safran) hep en altta ve en sondadır; oyun içinde, masada ve sonuçta aynı yerdedir.
