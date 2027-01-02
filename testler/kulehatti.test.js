@@ -2,7 +2,7 @@ import { expect, test } from 'bun:test';
 import { readdirSync } from 'fs';
 import * as S from '../src/oyunlar/kulehattisim';
 import { DUYURU, HAZIR, KART, KURAL, NO, SAYI, SINIF } from '../src/oyunlar/kulehattiveri';
-import { okunus, olaySesi, olaySozu, sahne, yuruyen } from '../src/ses/kulehattisoz';
+import { okunus, olaySesi, olaySozu, sahne, yuruyen, yuruyusDuzeni } from '../src/ses/kulehattisoz';
 import { MEKANLAR, OYUN_SESLERI } from '../src/ses/tema';
 import { baglam, baslat, yeniMasa } from '../src/cekirdek/masa';
 import { oyunBul } from '../src/oyunlar';
@@ -52,6 +52,14 @@ test('ek paket: kement, kazıcı, gülle, zincir, sahte kopya, mıknatıs, zehir
   c = yeni(); sus(c); e = koy(c, 1, 'balyoz', 1); expect(oyna(c, 0, 'ters')).toBe(true); expect([e.x, e.h]).toEqual([2, 915]);
   c = yeni(); sus(c); expect(oyna(c, 0, 'gecit')).toBe(false); koy(c, 0, 'ejderha', 2); expect(oyna(c, 0, 'gecit')).toBe(false); u = koy(c, 0, 'golem', 2.5); koy(c, 0, 'piyade', 1); expect(oyna(c, 0, 'gecit')).toBe(true); expect([u.l, u.x]).toEqual([1, 2.5]); expect(say(c, 'gecti')).toBe(2);
 });
+test('kesintisiz yürüyüş durunca aynı anda susar ve vuruş gelir; yürürken hiç kesilmez', () => {
+  for (const id of ['silindir', 'zeplin', 'akrep', 'semender']) {
+    const c = yeni(); sus(c); oyna(c, 1, id); const u = bir(c, 1, id)[0]; c.ol = []; if (id !== 'zeplin') { oyna(c, 0, id === 'silindir' ? 'golem' : 'balyoz'); const e = c.U[1]; e.x = 2; e.b = 0; e.d = 99; }
+    const y = []; let an = 0, dur = null, vur = null; const Y = yuruyusDuzeni((ad) => { y.push([an, 'çal', ad]); return { ses() {}, kapat() { y.push([an, 'sus', ad]); } }; });
+    for (; an < 400 && vur === null; an++) { const n = c.ol.length; S.adim(c); if (an % 2 === 0) Y.durum(S.goster(c, 0)); if (dur === null && an > 10 && !u.yu && y.length) dur = an; if (c.ol.slice(n).some((o) => o.kod === 'vur' && o.p && o.p.v === KART[NO[id]].vur)) vur = an; }
+    Y.durum(S.goster(c, 0)); expect(y.map((q) => [q[1], q[2]])).toEqual([['çal', `khb${id}s`], ['sus', `khb${id}s`]]); expect(y[1][0] - dur).toBeLessThanOrEqual(2); expect([id, Math.abs(vur - dur) <= 4]).toEqual([id, true]);
+  }
+});
 test('kesintisiz yürüyüş: yalnız en yakın düşman yürürken', () => {
   const g = (U) => ({ faz: 'savas', U }), A = NO.akrep; expect(yuruyen(g([[0, A, 0, 2, 100, 0, 7, 1, 0]]), 0)).toMatchObject({ i: 7, id: 'akrep' }); expect(yuruyen(g([[0, A, 0, 2, 100, 0, 7, 0, 0]]), 0)).toBe(null); expect(yuruyen(g([[1, A, 0, 2, 100, 0, 7, 1, 0]]), 0)).toBe(null); expect(yuruyen(g([[0, A, 0, 2, 100, 0, 7, 1, 0], [0, NO.piyade, 0, 1, 100, 0, 8, 1, 0]]), 0)).toBe(null);
 });
@@ -67,7 +75,7 @@ test('gizli bilgi sızmaz, sözler ve okunuşlar temizdir', () => {
 });
 test('her sesin dosyası ve her sahnenin ortamı vardır', () => {
   const l = new Set(readdirSync(new URL('../assets/ses', import.meta.url)).map((x) => x.split('.')[0])), bak = (o) => [0, 1].forEach((y) => { const a = olaySesi({ ...o, p: { l: y, x: 2, ...o.p } }, 0); if (a) expect([a[0], l.has(a[0])]).toEqual([a[0], true]); });
-  KART.forEach((q, c) => { if (c < SAYI) bak({ kod: 'kart', p: { c, k: 0 } }); if (q.vur) bak({ kod: 'vur', p: { v: q.vur } }); if (q.oz.dongu) ['khb', 'khd'].forEach((o) => ['s', 'g'].forEach((y) => expect([o, q.id, l.has(`${o}${q.id}${y}`)]).toEqual([o, q.id, true]))); else if (q.yuru) bak({ kod: 'yuru', p: { y: q.yuru } }); if (q.olum) bak({ kod: 'ol', p: { o: q.olum } }); }); ['kuleok', 'kalkan', 'kisla', 'ocak', 'kemik', 'isinla', 'bomba', 'anka', 'boynuz', 'kizakvar', 'albahazir', 'aynasahte', 'kementcek', 'miknatiscek', 'lagimcik'].forEach((v) => bak({ kod: 'vur', p: { v } })); for (const kod in DUYURU) { bak({ kod }); bak({ kod, p: { l: 2 } }); }
+  KART.forEach((q, c) => { if (c < SAYI) bak({ kod: 'kart', p: { c, k: 0 } }); if (q.vur) bak({ kod: 'vur', p: { v: q.vur } }); if (q.oz.dongu) ['khb'].forEach((o) => ['s', 'g'].forEach((y) => expect([o, q.id, l.has(`${o}${q.id}${y}`)]).toEqual([o, q.id, true]))); else if (q.yuru) bak({ kod: 'yuru', p: { y: q.yuru } }); if (q.olum) bak({ kod: 'ol', p: { o: q.olum } }); }); ['kuleok', 'kalkan', 'kisla', 'ocak', 'kemik', 'isinla', 'bomba', 'anka', 'boynuz', 'kizakvar', 'albahazir', 'aynasahte', 'kementcek', 'miknatiscek', 'lagimcik'].forEach((v) => bak({ kod: 'vur', p: { v } })); for (const kod in DUYURU) { bak({ kod }); bak({ kod, p: { l: 2 } }); }
   for (const s of [{ faz: 'secim' }, { faz: 'savas' }, { faz: 'savas', ani: true }]) { const a = OYUN_SESLERI[sahne(s)]; expect(a).toBeTruthy(); const m = MEKANLAR[a[0]]; ['ortam', 'sira', 'kazandin', 'kaybettin'].forEach((x) => expect([m[x], l.has(m[x])]).toEqual([m[x], true])); }
 });
 test('masa: botlar üç kipte de oynar, sonuç yazılır', () => {

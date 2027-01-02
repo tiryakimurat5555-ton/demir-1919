@@ -10,6 +10,13 @@ export function olaySesi(o, ben) {
 }
 // Kesintisiz yürüyen birim (ses/kuleyuru.js): köprüde sana en yakın düşman yürüyorsa ve sesi döngüyse
 export function yuruyen(s, l) { if (s.faz !== 'savas' || !s.U) return null; let e = null; for (const u of s.U) if (!u[0] && u[2] === l && KART[u[1]].yuru && (!e || u[3] < e[3])) e = u; return e && e[7] && KART[e[1]].oz.dongu ? { i: e[6], id: KART[e[1]].id, ses: 0.6 * (1 - 0.17 * Math.max(0, Math.min(4, e[3]))) ** 1.5 } : null; }
+export function yuruyusDuzeni(calan) {
+  const A = [null, null], kes = (l) => { if (A[l]) { A[l].o.kapat(); A[l] = null; } };
+  return {
+    durum(s) { for (const l of [0, 1]) { const q = yuruyen(s, l), a = A[l]; if (q && a && a.i === q.i) a.o.ses(q.ses); else { kes(l); if (q) A[l] = { i: q.i, o: calan(`khb${q.id}${'sg'[l]}`, q.ses) }; } } },
+    kapat() { kes(0); kes(1); },
+  };
+}
 export const olaySozu = (o) => { const d = DUYURU[o.kod], x = d && d.m; return (typeof x === 'function' ? x(o.p || {}) : x) || ''; };
 export const onemli = (o) => !!(DUYURU[o.kod] && DUYURU[o.kod].on);
 export const sahne = (s) => (s.faz !== 'savas' ? 'kulehatti' : s.ani ? 'kulehatti:ani' : 'kulehatti:savas');

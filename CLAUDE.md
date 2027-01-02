@@ -284,11 +284,14 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - 31.0 (1 Ocak 2027, Murat ek paketi yazısız gönderdi: kule_hatti_ek_paket.zip): Kule Hattı'na 14 kart (toplam 68) ve onun 66 sesi. Şartname belgeler/KULE-HATTI-EK-1.md, sesler kulehattiek.py. `surum: 31`. KART'ta yeni kart 'kaya'dan ÖNCE, eskilerin sonuna eklenir (sıra numarası masada ve telefondaki destede durur).
   Benim yorumlarım: kazıcı seçtirmeden 3. bölgeye çıkar; mıknatıs yarım bölge iter, listesi MADEN; gülle 1 saniyede düşer, kuleye yüzde 25 işler (PAY.kizak; yoksa kızak maçların yüzde 78'ini kazanıyordu); ağ her düşmanı bir kez bağlar; akrebin zehri saniyede 25; geçit birimi kendi seçer; sahte kopya hasar vermez, rakibe söylenmez.
   İki hazır deste benim ekim: Makine akını, Tuzak ve pusu. Botlarla: kızak hâlâ iyi (yüzde 63), ağ ve mıknatıs biraz zayıf.
-  Paketteki silindir ve zeplin `_loop` dosyaları tam sessizdi: yerlerine ilk paketin tekerlek ve balon sesi kondu; dolusu gelirse kulehattiek.py DON'dan sil. Kesintisiz yürüyüş src/ses/kuleyuru.js. TELEFONDA DENENMEDİ.
+  Silindir ve zeplin `_loop` dosyaları sessiz gelmişti, dolusu 31.2'de kondu. Kesintisiz yürüyüş src/ses/kuleyuru.js. TELEFONDA DENENMEDİ.
 
 - 31.1 (2 Ocak, Murat ekran kaydıyla: "kart çektiğimde ne çektiğimi çok geç okuyor", Exploding Kittens, 31.0). Kayıtta ölçülen: kart ele girdikten 0,7 saniye, patlayan kedide (odak taşınırken) 1,1 saniye, sonuç ekranında 2 saniye sonra okunuyor. Nedeni 18.4 ve `olaySoyle` beklemeleri.
   Aynı gün: "bülöf oynuyorum, bunun hamlelerini de çok geç okuyor". Blöf'te bot 1,9 saniyede bir oynuyor, blöf deyince okunan söz 5 saniye sürüyor: sözler birikiyordu. Bot artık son olanların harf sayısına göre bekler (sunucu.js `sozBekle`, SUNUCU İŞİ); rakibin hamlesi beklemeden kuyruğa girer, "Sıra sende" yüksek önceliklidir.
   Kendi hamlenin sonucu artık `hemenSoyle` ile yüksek öncelikli ve beklemesiz (bütün oyunlar, yalnız iOS 17+; Android eski yolda). Yalnız uygulama. iPhone'da doğrulanmadı: sonuç hiç duyulmazsa ya da iki kez okunursa önce buraya bak. Sınama: window.__hemen.
+
+- 31.2 (2 Ocak, Bahtiyar, Murat iletti: "move ile looplar milimetrik olarak birleştirilecek hareket ettiklerinde, durduklarında da atak devreye girecek"; düzeltilmiş kule_hatti_ek_paket.zip). Başlangıç + döngü artık TEK dosya (khb…, 32 saniye, kulehattiek.py `ekle`), khd… kalktı; zamanlayıcıyla birleştirme geri gelmesin.
+  Birim durduğu an ses kesilir, 250 ms bekleme yok. Yalnız uygulama. Ek yerleri ölçüldü, kulakla dinlenmedi, telefonda denenmedi.
 
 ## Ses kuralı
 - Murat (27 Aralık): "bu kuralı mevcut tüm oyunlara uygulayıp yeniden efektler üretmelisin ve bundan sonra da". Bütün oyunlarda ses tarifi kartın, taşın, hamlenin oyunda yaptığı işe göre yazılır (belgeler/SES-TEMALARI.md "Ses tarifi yazma kuralı"). Yeni oyunda sorulmadan uygulanır.
