@@ -2674,3 +2674,7 @@ macOS
 30 bin
 3 milyon
 150 bin
+Soruların zorluğu
+Kolay
+Zor
+Önceki sorunun açıklaması

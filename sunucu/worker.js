@@ -2,6 +2,10 @@
 // Bütün kurallar uygulamayla aynı dosyada: src/cekirdek/sunucu.js. Burada yalnız bağlantı, kayıt ve parola özeti var.
 import { DurableObject } from 'cloudflare:workers';
 import { SunucuCekirdegi } from '../src/cekirdek/sunucu';
+import { bankaKoy } from '../src/oyunlar/bilgi';
+import BANKA from './sorularTr';
+
+bankaKoy(BANKA);
 
 const onalti = (a) => [...new Uint8Array(a)].map((x) => x.toString(16).padStart(2, '0')).join('');
 const rasgeleMetin = () => onalti(crypto.getRandomValues(new Uint8Array(16)));

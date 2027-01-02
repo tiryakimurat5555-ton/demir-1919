@@ -122,6 +122,7 @@ function Uygulama() {
 
   useEffect(() => { if (profil) istek('sayilar').then((y) => y.tamam && setSay(y.veri)); }, [tik, yigin, !profil]);
 
+  useEffect(() => { if (profil) istek('dil', { v: dil }); }, [profil && profil.ad, dil]);
   // Giriş yapılınca: cihaz bildirime bağlanır; izin hiç sorulmadıysa bir kez sorulur
   useEffect(() => { if (!profil || !cevrimici) return; bildirimBagla(istek, false); bildirimIzni().then((i) => { if (i === 'sor' && !ayarOku().bildirimSoruldu) setBildirimSor(true); }); }, [profil && profil.ad]);
   useEffect(() => {

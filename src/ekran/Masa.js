@@ -412,7 +412,7 @@ function Oynanis({ masa, istek, git, ana, say, hataSoyle, bildir }) {
   const geriAl = async () => { const y = await istek('geriAl'); if (!y.tamam) hataSoyle(y.hata); };
   const yardim = [masa.geriVar && { e: 'Hamleni geri al', bas: geriAl }].filter(Boolean);
   const okumalar = bitti ? [] : (g.okumalar || []).map(([e, m]) => ({ e, bas: () => rotorOku(m) }));
-  const durumda = [...oynar, ...yardim, ...okumalar, elMetni ? { e: 'Elini oku', bas: () => rotorOku(elMetni) } : null, masaMetni && !okumalar.length ? { e: 'Masayı oku', bas: () => rotorOku(masaMetni) } : null,
+  const durumda = [...oynar, ...yardim, ...okumalar, elMetni ? { e: 'Elini oku', bas: () => rotorOku(elMetni) } : null, masaMetni && (!okumalar.length || g.masaOku) ? { e: 'Masayı oku', bas: () => rotorOku(masaMetni) } : null,
     ...(g.duzen && !bitti ? g.duzen.secenekler.filter((x) => x[0] !== g.duzen.v).map(([v, a]) => ({ e: `Diziliş: ${a}`, bas: () => yap({ k: 'duzen', v }) })) : [])];
 
   const birakma = insan && tumu.find((x) => x.menude), birak = birakma ? { e: birakma.e, bas: () => yap(birakma.h) } : null;

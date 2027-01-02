@@ -209,6 +209,7 @@ export class SunucuCekirdegi {
   masasi(h) { return Object.values(this.masalar).find((m) => m.koltuklar.some((k) => k.h === h && !k.ayrildi)); }
   masaZorunlu(h) { return this.masasi(h) || olmaz('Şu anda bir masada değilsin.'); }
   koltugu(m, h) { return m.koltuklar.findIndex((k) => k.h === h && !k.ayrildi); }
+  basla(m) { const l = m.koltuklar.filter((k) => k.h && !k.ayrildi); m.turkce = l.length > 0 && l.every((k) => (this.hesaplar[k.h] || {}).dil === 'tr'); return baslat(m); }
   masaGoster(m, h) {
     const k = this.koltugu(m, h);
     const g = k < 0 ? izleyiciGorunumu(m) : masaGorunumu(m, k);
@@ -604,7 +605,7 @@ const ISTEK = {
     this.izlemeBirak(ben);
     this.masalar[id] = m;
     for (let i = 0; i < (bot || 0) && m.koltuklar.length < o.enCok; i++) this.botKoy(m);
-    if (bot !== undefined && (m.koltuklar.length >= o.enAz) && bot >= 0) { const e = baslat(m); if (e) { delete this.masalar[id]; olmaz(e); } this.zamanla(m); }
+    if (bot !== undefined && (m.koltuklar.length >= o.enAz) && bot >= 0) { const e = this.basla(m); if (e) { delete this.masalar[id]; olmaz(e); } this.zamanla(m); }
     this.lobiHaber();
     this.yaz();
     return this.masaGoster(m, ben);
@@ -686,7 +687,7 @@ const ISTEK = {
     if (doldur) { const o = oyunBul(m.oyun); while (m.koltuklar.length < Math.max(2, o.kisi || o.enAz) || (o.sayilar && !o.sayilar.includes(m.koltuklar.length))) this.botKoy(m); }
     // Biten oyundan kalkanlar oldu: masa yeniden oyuncu bekler
     if (bitti && !this.sayiUygun(m)) return this.masaDegisti(m, 'Yeni oyun için masada yeterli oyuncu yok.', 'ayrildi');
-    const e = baslat(m);
+    const e = this.basla(m);
     if (e) olmaz(e);
     m.geri = []; m.islendi = false;
     this.lobiHaber();
@@ -750,7 +751,7 @@ const ISTEK = {
     m.turnuva = { tur: t.tur, ad: TURLAR[t.tur] };
     m.koltuklar.push({ ad: t.rakipler[t.tur], bot: true, zorluk: t.tur, simge: BOT_ADLARI.indexOf(t.rakipler[t.tur]) % 12 });
     m.hiz = 'normal';
-    baslat(m); m.islendi = false; this.hamleSonrasi(m);
+    this.basla(m); m.islendi = false; this.hamleSonrasi(m);
     return this.masaGoster(m, ben);
   },
   sohbet({ m: metin }, ben) {
@@ -885,6 +886,8 @@ const ISTEK = {
     this.jetonSil(jeton); x.jeton = [...(x.jeton || []), jeton].slice(-5); this.yaz();
   },
   bildirimAyar({ tur, acik }, ben) { if (!BILDIRIM_TURLERI.includes(tur)) olmaz('Böyle bir seçenek yok.'); const x = this.hesaplar[ben]; x.bildirimKapali = (x.bildirimKapali || []).filter((q) => q !== tur); if (!acik) x.bildirimKapali.push(tur); this.yaz(); return this.profil(ben); },
+  // Uygulamanın dili: Bilgi Yarışması'nın yalnız Türkçe soruları masadaki herkes Türkçe kullanıyorsa sorulur
+  dil({ v }, ben) { if (!/^[a-z]{2}$/.test(v)) olmaz('Böyle bir seçenek yok.'); const x = this.hesaplar[ben]; if (x.dil !== v) { x.dil = v; this.yaz(); } },
   arkaplan({ v, p }, ben, oturum) { if (v) this.arka.set(oturum, { an: this.simdi(), p }); else this.arka.delete(oturum); this.arkadasaHaber(ben); },
   kimden({ kimden }, ben) { if (!['herkes', 'arkadas', 'kimse'].includes(kimden)) olmaz('Böyle bir seçenek yok.'); this.hesaplar[ben].kimden = kimden; this.yaz(); return this.profil(ben); },
   oyuncu({ ad }, ben) {

@@ -1,0 +1,1620 @@
+Bilgi Yarışması soru bankası: ekleme sonucu
+
+Pakette 3300 soru vardı. 2776 soru eklendi, 480 soru çakıştığı için atlandı, 44 soru hatalı ya da eskimiş olduğu için alınmadı, 42 soru düzeltilip eklendi.
+
+Hatalı olduğu için alınmayanlar
+
+COG_061. Kuzey ve Güney Kutbu dışında yıl boyunca kalıcı buzullarla kaplı tek kıta hangisidir?
+COG_083. Dünyanın en büyük yağmur ormanı olan Amazon hangi nehir havzasında yer alır?
+COG_204. Güney Kore ile kuzeydeki komşusu Kuzey Kore hangi yarımadada yer alır?
+ERI_031. Microsoft Windows işletim sisteminde yerleşik olarak bulunan ekran okuyucu aracının adı nedir?
+ERI_047. Türk İşaret Dili'nin (TİD) Türkiye'deki resmi kısaltması nedir?
+ERI_134. Türkiye'de kamu kurum ve kuruluşlarının web siteleri ve mobil uygulamalarının erişilebilirlik standartlarına uygun hale getirilmesine yönelik 2025 yılı için yayımlanan Cumhurbaşkanlığı Genelgesi hangi yıl adını taşımaktadır?
+BIL_104. Biyolojide etçil hayvanlara ne ad verilir?
+BIL_112. Güneş Sistemi'nin merkezinde yer alan gök cismi nedir?
+GK_151. Osmanlı Devleti'nin kurucusu kimdir?
+GK_496. Denizcilikte gemilerin hızını ölçmek için kullanılan '1 Knot' yaklaşık saatte kaç deniz miline eşittir?
+GK_544. Türk mitolojisinde gökyüzünü ve dünyayı taşıdığına veya Gök Tanrı'nın simgelerinden biri olduğuna inanılan kutsal hayvan hangisidir?
+GK_606. 'Tosun Paşa' filminde 'Şaban' ile birlikte sahte Tosun Paşa kılığına girerek Tellioğulları ve Seferoğulları arasındaki rekabette rol alan 'Lütfü' ve 'Dilaver'in yanındaki unutulmaz kahya/komutan rolleriyle bilinen, 'Züğürt Ağa' ve 'Kibar Feyzo'da Maho Ağa'yı oynayan usta aktör kimdir?
+GK_607. 2004 yılında vizyona giren Cem Yılmaz imzalı 'G.O.R.A.' filminde Arif Işık uzaylılar tarafından kaçırıldığında hangi gezegene götürülür?
+GK_715. Anadolu ve Yunan mitolojisinde Pamukkale (Hierapolis) yakınlarında veya Karadeniz'de yaşadığı anlatılan, göğsü ve başı insan, gövdesi aslan/keçi ve kuyruğu yılan olan ateş püskürten yaratık hangisidir?
+GK_781. 1994 yapımı 'Forrest Gump' filminde Tom Hanks'in canlandırdığı Forrest'ın hayatı boyunca neredeyse hiç ayrılmadığı ve koşmaya başladığı replikle anılan durum nedir?
+GK_815. Ubisoft'un ikonik serisi 'Assassin's Creed'de suikastçıların gizli bilek silahının adı nedir?
+GK_820. 2020'de Yılın Oyunu ödülünü kazanan ve Yunan yeraltı tanrısı Hades'in oğlu Zagreus'un yeraltından kaçışını anlatan roguelike oyun hangisidir?
+GK_926. Kore geleneksel kıyafeti 'Hanbok' hangi ülkenin ulusal ve törensel giysisidir?
+GK_960. Dünyada tüm kıtalarda doğal olarak bulunmayan tek sürüngen veya arı/karınca/sinek hangisi değil — tüm kıtalarda (Antarktika hariç) doğal olarak bulunabilen memeli olmayan tek kara bölgesi olan Antarktika'da hiç yaşamayan büyük kara hayvanı grubu nedir?
+GK_962. Dünyanın en kalabalık şehri (metropol alanı olarak ~37 milyon nüfusla) hangisidir?
+GK_965. Dünyada 7 kıtaya yayılmış Olimpiyat Oyunları tarihinde sadece yaz oyunlarına değil, 1924'te Fransa Chamonix'de ilki düzenlenen organizasyon hangisidir?
+GK_1032. Dünyaca ünlü İspanyol ressam Pablo Picasso'nun soyadı olan veya ünlü çizgi film 'Tom ve Jerry'de kovalamacanın sürekli yaşandığı karakterlerden farenin adı nedir?
+GK_1126. Türkiye'de 2023 yılında yürürlüğe giren ve e-devlet üzerinden de kullanılabilen 'Karekodlu Çek' veya yeni nesil ödeme kaydedici cihazların ötesinde, tüm fatura ve belgelerin dijitalleşmesini sağlayan sistem nedir?
+GK_1217. Dünyanın en büyük petrol ve doğalgaz ihracatçısı olmayan ancak güneş, rüzgar ve hidroelektrik gibi doğada sürekli yenilenen kaynaklara ne ad verilir?
+GK_1300. Dünyada kıtalar arasında hem üzerinde yerleşim olan hem de yılın hiçbir döneminde kalıcı yerel nüfusu bulunmayan tek kıta hangisidir?
+GK_1335. İspanya'nın başkenti Madrid ile birlikte İspanya denince akla gelen boğa güreşleri/flamenko değil, Endülüs bölgesinin tutkulu dans ve müzik kültürü hangisidir?
+GK_1408. Osmanlı döneminde İstanbul'da yaşayan ve Boğaz'ın, kahvehanelerin ve eski İstanbul'un gündelik yaşamını anlatan eserleriyle tanınan ünlü 'İstanbul Yazarı' kimdir?
+GK_1411. Türkçede 'Nazar değmesin' veya iyi dilek anlamında tahtaya vurma adetinin yanı sıra, kapıların veya duvarların üstüne bereket/koruma amacıyla asılan geleneksel üçgen bez veya bitki demeti neyle ilgilidir?
+SAN_047. Türk halk müziğinde uzun ince gövdeli, kemençe gibi yayla çalınan Karadeniz çalgısı hangisidir?
+SAN_100. Sinema filmlerinde gerçekçi görünmesi için tehlikeli aksiyon sahnelerinde oyuncuların yerine geçen profesyonel dublörlere ne ad verilir?
+SAN_125. İstanbul'un fethinden sonra yapılan ve günümüzde de dünyanın en büyük ve en eski kapalı çarşılarından biri olan yapı hangisidir?
+SAN_184. Eskişehir Odunpazarı'nda kendi adını taşıyan çağdaş sanat müzesi (OMM) bulunmayan, ancak 'Mavi' temalı eserleri ünlü İtalyan-Fransız sanatçı kimdir?
+SAN_213. 1977 yılında Voyager 1 ve 2 uzay araçlarına yerleştirilen Altın Plak'ta 'Dark Was the Night, Cold Was the Ground' gibi eserlerin yanında Beethoven ve Bach'ın yanı sıra hangi Türk sanatçının icrası veya eseri yoktur, ancak Azerbaycan muğamı ve hangi enstrüman yer alır?
+SPO_112. 2024 yılında kadınlar ve erkekler tekler dahil teniste toprak kort sezonunu takiben oynanan sert kort Grand Slam'i ABD Açık nerede düzenlenir?
+SPO_163. Türkiye Süper Lig tarihinde bir maçta 5 gol atan ve 'Tanju Çolak' ile birlikte en bilinen rekorlardan birine sahip olan; ayrıca 1992-93'te Fenerbahçe formasıyla bir maçta 5 gol atan golcü kimdir?
+SPO_177. Real Madrid'in tarihi boyunca en çok maça çıkan ve 2023'te Suudi Arabistan değil, Real Madrid'de 6 Şampiyonlar Ligi kupası kazanan isimlerden Luka Modrić ile birlikte en ikonik kaptanlarından olan '4 numaralı' stoper kimdir?
+SPO_194. Aynı futbol maçında hem gol atıp hem asist yapıp hem de kırmızı kart gören veya bir futbolcunun tüm zamanlarda en çok resmi gol atan (900+ gol) oyuncusu olan Portekizli yıldız kimdir?
+SPO_276. Dünyanın en zorlu arazi ve dayanıklılık rallisi olarak bilinen, eski adı Paris-Dakar olan yarış hangisidir?
+SPO_299. Geleneksel Türk okçuluğu ve atlı savaş sporu olup at sırtında sopa (cirit) atılarak oynanan Anadolu kökenli ata sporu hangisidir?
+TAR_027. Tarihte bilinen ilk yazılı hukuk kurallarını (Urukagina Kanunları) oluşturan Sümer kralı kimdir?
+TAR_223. Osmanlı Devleti'nde 'Şeyhülislam' kimin başkanlığındaki İlmiye sınıfının en yetkili din ve hukuk otoritesiydi?
+TAR_230. II. Abdülhamit döneminde İstanbul'u Hicaz (Medine) topraklarına bağlamak amacıyla yapılan ünlü demiryolu projesi hangisidir?
+TAR_274. 1994 yılında Ruanda'da yaşanan büyük insanlık trajedisinden sonra kurulan ve uluslararası hukukta soykırım suçlarını yargılayan süreçler hangi küresel bilinci güçlendirmiştir?
+TAR_275. Türkiye'de 1961 Anayasası ile ilk kez kurulan ve yasaların anayasaya uygunluğunu denetleyen yüksek mahkeme hangisidir?
+
+Düzeltilip eklenenler
+
+COG_287. Eski: Kuzey Afrika'da Libya, Mısır, Cezayir ve Fas boyunca kuzeyde uzanan ünlü dağ silsilesi hangisidir?
+Yeni: Kuzeybatı Afrika'da Fas, Cezayir ve Tunus boyunca uzanan ünlü dağ silsilesi hangisidir?
+
+ERI_247. Eski: Alışveriş merkezlerinde ve havalimanlarında yürümekte zorlanan yaşlı ve engelli ziyaretçiler için danışmadan ücretsiz ödünç alınabilen araçlar nelerdir?
+Yeni: Alışveriş merkezlerinde ve havalimanlarında yürümekte zorlanan yaşlı ve engelli ziyaretçiler için danışmadan ücretsiz ödünç alınabilen araçlar nelerdir? Doğru yanıt düzeltildi: Scooter (elektrikli veya manuel tekerlekli sandalye)
+
+GK_1037. Eski: 2022 yılında 'Her Şey Her Yerde Aynı Anda' (Everything Everywhere All at Once) filmiyle En İyi Kadın Oyuncu Oscar'ını kazanan ilk Asyalı kadın aktris kimdir?
+Yeni: 2023'teki törende 'Her Şey Her Yerde Aynı Anda' filmiyle En İyi Kadın Oyuncu Oscar'ını kazanan ilk Asyalı oyuncu kimdir?
+
+GK_1052. Eski: 'Kiss' (Öpücük) veya 'The Kiss' değil, 1997'de 'Şımarık' şarkısıyla Avrupa'da ve dünyada listelere giren 'Megastar' lakaplı Türk pop sanatçısı kimdir?
+Yeni: 1997'de 'Şımarık' şarkısıyla Avrupa'da listelere giren 'Megastar' lakaplı Türk pop sanatçısı kimdir?
+
+GK_1163. Eski: 2023 yılında düzenlenen 95. Oscar Ödülleri'nde 'Oppenheimer' filmindeki performansıyla En İyi Erkek Oyuncu Oscar'ını (2024 töreninde) kazanan İrlandalı aktör kimdir?
+Yeni: 2024'teki törende 'Oppenheimer' filmindeki performansıyla En İyi Erkek Oyuncu Oscar'ını kazanan İrlandalı aktör kimdir?
+
+GK_1196. Eski: Dünyanın en bilinen animasyon film ödüllerinden sadece Oscar değil, yalnızca animasyon yapımlarına özel verilen prestijli ABD ödülünün adı nedir?
+Yeni: Yalnızca animasyon yapımlarına verilen prestijli ABD ödülünün adı nedir?
+
+GK_1279. Eski: Muz meyvesi botanik açıdan aslında bir ağaç değil nedir?
+Yeni: Muz bitkisi sanıldığı gibi ağaç değildir; botanik açıdan nedir?
+
+GK_1402. Eski: Türkiye'nin ilk kadın rektörü, ilk kadın bakanı ve ilk kadın yüksek yargı mensubu değil — Türkiye Cumhuriyeti'nin ilk kadın bakanı (1971, Sağlık ve Sosyal Yardım Bakanı) kimdir?
+Yeni: Türkiye Cumhuriyeti'nin 1971'de göreve gelen ilk kadın bakanı kimdir?
+
+GK_1450. Eski: 2020 yılında çıkan ve Yunan mitolojisi yerine Antik Mısır'a değil, Viking Çağı İngiltere'sine odaklanan Assassin's Creed oyunu hangisidir?
+Yeni: 2020'de çıkan ve Viking Çağı İngiltere'sinde geçen Assassin's Creed oyunu hangisidir?
+
+GK_1462. Eski: Fransız mutfağında ördek/kaz ciğeri veya mantar değil; sadece yumurta akı, pudra şekeri ve badem unundan yapılan renkli, dolgulu küçük sandviç kurabiye hangisidir?
+Yeni: Fransız mutfağında yumurta akı, pudra şekeri ve badem unundan yapılan renkli, dolgulu küçük kurabiye hangisidir?
+
+GK_214. Eski: 2019 yılında En İyi Film Oscar'ını kazanan ilk İngilizce dışı yapım olan Güney Kore filmi hangisidir?
+Yeni: 2020'deki törende En İyi Film Oscar'ını kazanan ve bunu başaran ilk İngilizce dışı yapım olan Güney Kore filmi hangisidir?
+
+GK_317. Eski: Hangi meyve aslında bir bitkinin toprak altındaki kökü/yumrusudur?
+Yeni: Hangi yiyecek aslında bir bitkinin toprak altındaki yumrusudur?
+
+GK_440. Eski: Bilgisayarda açık olan tüm pencereleri veya son işlemi bir adım geri almak için kullanılan yaygın kısayol hangisidir?
+Yeni: Bilgisayarda yapılan son işlemi bir adım geri almak için kullanılan yaygın kısayol hangisidir?
+
+GK_474. Eski: Beş müzik notasının yan yana veya aynı anda uyumlu tınlamasından oluşan ses kümesine (en az üç farklı ses) ne denir?
+Yeni: En az üç farklı notanın aynı anda uyumlu biçimde tınlamasından oluşan ses kümesine ne denir?
+
+GK_484. Eski: Yunan mitolojisinde başı insan, gövdesi boğa veya yarı insan yarı at (Sentor) gibi figürlerden oluşan Labirent'teki boğa başlı yaratığın adı nedir?
+Yeni: Yunan mitolojisinde Girit'teki labirentte yaşayan, boğa başlı ve insan gövdeli yaratığın adı nedir?
+
+GK_699. Eski: Ünlü İsviçre çakısının (Victorinox) rengi olan parlak kırmızının seçilmesindeki pratik amaç nedir?
+Yeni: Ünlü İsviçre çakısının (Victorinox) rengi olan parlak kırmızının seçilmesindeki pratik amaç nedir? Doğru yanıt düzeltildi: İsviçre bayrağına uyum ve karda düşürüldüğünde kolayca fark edilmesi
+
+GK_706. Eski: Yunan mitolojisinde elinde kanatlı bir kılıç/çelenkle zaferi simgeleyen tanrıça kimdir?
+Yeni: Yunan mitolojisinde zaferi simgeleyen kanatlı tanrıça kimdir?
+
+GK_855. Eski: Dünyada zehirli olmayan yılanların aksine avını boğarak öldüren dev yılanlardan 'Yeşil Anakonda' doğal olarak hangi kıtada yaşar?
+Yeni: Avını zehirle değil sarılıp sıkarak öldüren dev yılanlardan 'Yeşil Anakonda' doğal olarak hangi kıtada yaşar?
+
+GK_870. Eski: Türkçede 'Güneş', 'Ateş', 'Baba', 'Çocuk' gibi kelimeler yazıldığı gibi okunurken tersten de okunduğunda aynı olan kelime veya cümlelere (örneğin 'Kabak', 'Ana', 'Ey Edip Adana'da pide ye') ne ad verilir?
+Yeni: Baştan da sondan da aynı okunan kelime veya cümlelere (örneğin 'Kabak' ya da 'Ey Edip Adana'da pide ye') ne ad verilir?
+
+GK_887. Eski: Bir şirketin toplam hisse senedi değerinin borsada çok yüksek (genellikle 1 milyar dolar ve üzeri) değerlemeye ulaşan halka açılmamış girişimlerine (startup) ne ad verilir?
+Yeni: Değeri 1 milyar doları aşan, henüz halka açılmamış girişim şirketlerine ne ad verilir?
+
+GK_945. Eski: Türkiye'de bilinen ilk kadın pilot ve dünyanın ilk kadın savaş pilotu kimdir?
+Yeni: Dünyanın ilk kadın savaş pilotu olarak kabul edilen Türk pilot kimdir?
+
+GK_959. Eski: Dünyada en yüksek gelir getiren ve dünyanın en uzun süre kesintisiz yanan ampulü (1901'den beri yanmakta olan 'Centennial Light') hangi ülkedeki bir itfaiye istasyonundadır?
+Yeni: 1901'den beri neredeyse hiç sönmeden yanan ünlü ampul 'Centennial Light' hangi ülkedeki bir itfaiye istasyonundadır?
+
+SAN_032. Eski: Yunan mitolojisindeki deniz tanrıçası Nike'yi betimleyen ve Louvre Müzesi'nin merdiven başında sergilenen kanatlı heykel hangisidir?
+Yeni: Zafer tanrıçası Nike'yi betimleyen ve Louvre Müzesi'nin merdiven başında sergilenen kanatlı heykel hangisidir?
+
+SAN_077. Eski: Türk sinema tarihinin ilk sesli ve renkli değil, 1914 yılında Fuat Uzkınay tarafından çekilen ilk Türk belgesel filmi hangisidir?
+Yeni: 1914'te Fuat Uzkınay'ın çektiği, ilk Türk filmi kabul edilen belgesel hangisidir?
+
+SAN_211. Eski: 'Bir Başkadır Benim Memleketim' ve 'Seninle Bir Dakika' gibi eserlerin ardından 2010'larda 'İstanbul Senfonisi' ve 'Nazım Oratoryosu'nu besteleyen dünyaca ünlü Türk piyanist kimdir?
+Yeni: 'İstanbul Senfonisi' ve 'Nazım Oratoryosu'nun bestecisi olan dünyaca ünlü Türk piyanist kimdir?
+
+SAN_212. Eski: 1952'de Türkiye'nin 'Harika Çocuk Yasası' kapsamında Paris'e gönderilen ve 16 yaşında dünyaca ünlü orkestralarla çalan Türk piyanist kimdir?
+Yeni: 'Harika Çocuk Yasası' kapsamında Paris'e gönderilen ve genç yaşta dünyaca ünlü orkestralarla çalan Türk piyanist kimdir?
+
+SAN_242. Eski: Yeşilçam'ın unutulmaz 'Hababam Sınıfı', 'Tosun Paşa' ve 'Süt Kardeşler' komedilerinin yönetmeni kimdir?
+Yeni: Yeşilçam'ın unutulmaz 'Hababam Sınıfı' ve 'Süt Kardeşler' komedilerinin yönetmeni kimdir?
+
+SPO_016. Eski: Bir kalecinin topu elinden çıkarmadan önce ceza sahası içinde tutabileceği maksimum resmi süre kural olarak kaç saniyedir?
+Yeni: Güncel futbol kurallarına göre kaleci topu elinde en fazla kaç saniye tutabilir?
+
+SPO_037. Eski: 2020-2021 sezonunda Fenerbahçe'nin veya Galatasaray'ın değil, Süper Lig tarihinde şampiyon olan altıncı farklı kulüp hangisidir?
+Yeni: 2019-2020 sezonunda şampiyon olarak Süper Lig'i kazanan altıncı farklı kulüp hangisidir?
+
+SPO_084. Eski: Erkekler sırıkla atlamada dünya rekorunu 6.20 metrenin üzerine (6.26 m) taşıyan İsveçli atlet kimdir?
+Yeni: Erkekler sırıkla atlamada dünya rekorunu defalarca geliştiren İsveçli atlet kimdir?
+
+SPO_150. Eski: Dünyanın en prestijli kadın ve erkek dağcılarının oksijen tüpsüz veya ekstrem rotalarla tırmandığı spor dalı olarak 2020 Tokyo'da ilk kez Olimpiyat programına eklenen branş hangisidir?
+Yeni: 2020 Tokyo'da ilk kez Olimpiyat programına eklenen, yapay duvarlarda yapılan branş hangisidir?
+
+SPO_157. Eski: FIFA Dünya Kupaları tarihinde toplam 16 golle tüm zamanların en golcü oyuncusu unvanını elinde bulunduran Alman forvet kimdir?
+Yeni: FIFA Dünya Kupalarında attığı 16 golle 2014'ten 2026'ya kadar gol rekorunu elinde tutan Alman forvet kimdir?
+
+SPO_182. Eski: Brezilya'nın efsanevi sol beki olup 2006-2009 yılları arasında değil, 2007'de Fenerbahçe'ye transfer olarak büyük ses getiren Dünya Kupası şampiyonu futbolcu kimdir?
+Yeni: 2007'de Fenerbahçe'ye transfer olan, Dünya Kupası şampiyonu efsanevi Brezilyalı sol bek kimdir?
+
+SPO_208. Eski: 2024 Paris Olimpiyatları erkekler basketbol finalinde ABD'nin Fransa'yı yenerek üst üste kaçıncı kez Olimpiyat altın madalyası kazandığını biliyor musunuz?
+Yeni: ABD erkek basketbol takımı 2024 Paris'te üst üste kaçıncı Olimpiyat altınını kazanmıştır?
+
+SPO_223. Eski: Atletizmde 400 metre engelli ve 400 metre dünya rekorlarından 400 metre düz koşu dünya rekorunu (43.03 sn) 2016 Rio Olimpiyatları'nda kıran Güney Afrikalı atlet kimdir?
+Yeni: 400 metre dünya rekorunu (43.03 saniye) 2016 Rio Olimpiyatları'nda kıran Güney Afrikalı atlet kimdir?
+
+SPO_225. Eski: Kadınlar 1500 metre ve 5000 metre Avrupa şampiyonlukları ile 2008 Pekin Olimpiyatları'nda dereceler elde eden (ancak sonradan madalyaları tartışmalı süreçlere giren değil) Türkiye'ye 2004 yılında dünya rekoru (5000m) getiren kadın atlet kimdir?
+Yeni: 2004'te kadınlar 5000 metrede dünya rekoru kırarak Türkiye'ye bu alandaki ilk rekoru getiren atlet kimdir?
+
+SPO_237. Eski: 2024 Paris Olimpiyatları'nda hem 100 metre hem de 200 metre sırtüstü / serbest değil, erkekler 100 metreyi foto-finişle (0.005 saniye farkla) kazanarak Olimpiyat şampiyonu olan Amerikalı sprinter kimdir?
+Yeni: 2024 Paris Olimpiyatları'nda erkekler 100 metreyi 0,005 saniye farkla kazanan Amerikalı sprinter kimdir?
+
+SPO_244. Eski: 1960 Roma Olimpiyatları'nda maratonu yalınayak koşarak kazanan ve Afrika'ya ilk Olimpiyat altınını getiren Etiyopyalı atlet kimdir?
+Yeni: 1960 Roma Olimpiyatları'nda maratonu yalınayak koşarak kazanan Etiyopyalı atlet kimdir?
+
+SPO_245. Eski: Maraton koşusunda resmi yarışta 2 saatin altına inen (özel INEOS 1:59 denemesinde 1:59:40 koşan) Kenyalı efsanevi maratoncu kimdir?
+Yeni: 2019'daki özel denemede maratonu 1:59:40 koşarak 2 saatin altına ilk inen Kenyalı atlet kimdir?
+
+SPO_277. Eski: MotoGP'de 8 kez dünya şampiyonluğu (6'sı MotoGP) bulunan ve 93 numarasıyla bilinen İspanyol sürücü kimdir?
+Yeni: MotoGP'de 93 numarasıyla bilinen, çok sayıda dünya şampiyonluğu olan İspanyol sürücü kimdir?
+
+SPO_278. Eski: Formula 1'de arka kanadı açarak hava direncini azaltan ve geçiş yapmayı kolaylaştıran sisteme ne ad verilir?
+Yeni: Formula 1'de 2011-2025 arasında arka kanadı açarak geçişi kolaylaştıran sisteme ne ad verilir?
+
+TAR_232. Eski: 16. yüzyılda Kanuni döneminde Hint Denizi'ne 4 sefer düzenleyen ve 'Kitab-ı Bahriye'nin değil 'Mir'atü'l-Memalik' (Ülkelerin Aynası) eserinin yazarı olan denizci kimdir?
+Yeni: 16. yüzyılda Kanuni döneminde Hint seferine çıkan ve 'Mir'atü'l-Memalik' (Ülkelerin Aynası) eserini yazan denizci kimdir?
+
+Çakıştığı için atlananlar
+
+COG_124. Finlandiya'nın başkenti neresidir?
+Benzeri, oyunda vardı: Finlandiya’nın başkenti neresidir?
+
+COG_108. Bulgaristan'ın başkenti neresidir?
+Benzeri, oyunda vardı: Bulgaristan’ın başkenti neresidir?
+
+GK_115. Bir düzine kaç adettir?
+Benzeri, oyunda vardı: Bir düzine kaç adettir?
+
+GK_068. 'Çalıkuşu' romanının yazarı kimdir?
+Benzeri, oyunda vardı: Çalıkuşu romanının yazarı kimdir?
+
+GK_062. Güneş'e en yakın gezegen hangisidir?
+Benzeri, oyunda vardı: Güneşe en yakın gezegen hangisidir?
+
+GK_047. Suyun kimyasal formülü nedir?
+Benzeri, oyunda vardı: Suyun kimyasal formülü nedir?
+
+COG_066. Tuna Nehri hangi denize dökülür?
+Benzeri, oyunda vardı: Tuna Nehri hangi denize dökülür?
+
+COG_118. Kenya'nın başkenti neresidir?
+Benzeri, oyunda vardı: Kenya’nın başkenti neresidir?
+
+COG_102. İtalya'nın başkenti neresidir?
+Benzeri, oyunda vardı: İtalya’nın başkenti neresidir?
+
+GK_269. Polonya'nın başkenti neresidir?
+Benzeri, oyunda vardı: Polonya’nın başkenti neresidir?
+
+COG_110. Gürcistan'ın başkenti neresidir?
+Benzeri, oyunda vardı: Gürcistan’ın başkenti neresidir?
+
+GK_272. Yunanistan'ın başkenti neresidir?
+Benzeri, oyunda vardı: Yunanistan’ın başkenti neresidir?
+
+GK_074. 'Sefiller' romanının yazarı kimdir?
+Benzeri, oyunda vardı: Sefiller romanının yazarı kimdir?
+
+GK_254. Norveç'in başkenti neresidir?
+Benzeri, oyunda vardı: Norveç’in başkenti neresidir?
+
+GK_002. Türkiye'nin en yüksek dağı hangisidir?
+Benzeri, oyunda vardı: Türkiye’nin en yüksek dağı hangisidir?
+
+SAN_223. '2001: Bir Uzay Destanı', 'Otomatik Portakal' ve 'Cinnet' (The Shining) filmlerinin yönetmeni kimdir?
+Benzeri, pakette ikinci kez: '2001: Bir Uzay Destanı', 'Otomatik Portakal' ve 'Cinnet' (The Shining) filmlerinin ünlü yönetmeni kimdir?
+
+GK_1097. Türkiye'nin uluslararası telefon alan kodu nedir?
+Benzeri, pakette ikinci kez: Türkiye'nin telefon uluslararası alan kodu nedir?
+
+GK_483. Yunan mitolojisinde aşk ve güzellik tanrıçası kimdir?
+Benzeri, oyunda vardı: Yunan mitolojisinde aşk ve güzellik tanrıçası kimdir?
+
+GK_111. Yunan mitolojisinde denizlerin tanrısı kimdir?
+Benzeri, oyunda vardı: Yunan mitolojisinde denizlerin tanrısı kimdir?
+
+COG_122. Amerika Birleşik Devletleri'nin başkenti neresidir?
+Benzeri, oyunda vardı: Amerika Birleşik Devletleri’nin başkenti neresidir?
+
+GK_019. Nil Nehri hangi denize dökülür?
+Benzeri, oyunda vardı: Nil Nehri hangi denize dökülür?
+
+GK_142. Güney Kore'nin başkenti neresidir?
+Benzeri, oyunda vardı: Güney Kore’nin başkenti neresidir?
+
+GK_425. Amerika Birleşik Devletleri'nin ilk başkanı kimdir?
+Benzeri, oyunda vardı: Amerika Birleşik Devletleri’nin ilk başkanı kimdir?
+
+GK_247. Bir saatte kaç saniye vardır?
+Benzeri, oyunda vardı: Bir saatte kaç saniye vardır?
+
+TAR_126. Türkiye Cumhuriyeti'nin ikinci cumhurbaşkanı kimdir?
+Benzeri, oyunda vardı: Türkiye Cumhuriyeti’nin ikinci cumhurbaşkanı kimdir?
+
+GK_260. Portekiz'in başkenti neresidir?
+Benzeri, oyunda vardı: Portekiz’in başkenti neresidir?
+
+GK_021. Sümela Manastırı hangi ilimizdedir?
+Benzeri, oyunda vardı: Sümela Manastırı hangi ilimizdedir?
+
+GK_577. Bir mikroçip üzerindeki transistör sayısının yaklaşık her iki yılda bir iki katına çıkacağını öngören gözleme ne ad verilir?
+Benzeri, pakette ikinci kez: Bir mikroçip üzerindeki transistör sayısının yaklaşık her iki yılda bir iki katına çıkacağını öngören teknoloji gözlemi nedir?
+
+GK_377. Big Ben saat kulesi hangi şehirde bulunur?
+Benzeri, oyunda vardı: Big Ben saat kulesi hangi şehirdedir?
+
+SPO_015. Futbolda bir oyuncunun aynı maçta üç gol atmasına ne ad verilir?
+Benzeri, oyunda vardı: Bir oyuncunun aynı maçta üç gol atmasına ne denir?
+
+GK_1070. Karıncalar kendi vücut ağırlıklarının yaklaşık kaç katını taşıyabilirler?
+Benzeri, pakette ikinci kez: Karıncalar vücut ağırlıklarının yaklaşık kaç katını taşıyabilir?
+
+GK_1021. 2003 yılında 'Everyway That I Can' şarkısıyla Türkiye'ye tarihindeki ilk ve tek Eurovision Şarkı Yarışması birinciliğini getiren sanatçı kimdir?
+Benzeri, pakette ikinci kez: 2003 yılında Eurovision Şarkı Yarışması'nda Türkiye'ye 'Everyway That I Can' şarkısıyla birincilik getiren sanatçı kimdir?
+
+GK_531. Yunan mitolojisinde kanatlı beyaz atın adı nedir?
+Benzeri, pakette ikinci kez: Antik Yunan mitolojisinde kanatlı beyaz atın adı nedir?
+
+GK_122. Bir satranç tahtasında toplam kaç kare vardır?
+Benzeri, oyunda vardı: Satrançta tahtada kaç kare vardır?
+
+GK_076. 'Kürk Mantolu Madonna' romanının yazarı kimdir?
+Benzeri, oyunda vardı: Kürk Mantolu Madonna’nın yazarı kimdir?
+
+GK_075. 'Tutunamayanlar' romanı hangi yazarımıza aittir?
+Benzeri, oyunda vardı: Tutunamayanlar romanının yazarı kimdir?
+
+GK_055. Hangi gezegen halkalarıyla en çok tanınır?
+Benzeri, oyunda vardı: Halkalarıyla tanınan gezegen hangisidir?
+
+GK_081. 'İnce Memed' roman serisinin yazarı kimdir?
+Benzeri, oyunda vardı: İnce Memed romanının yazarı kimdir?
+
+GK_249. Türkiye'nin telefon uluslararası alan kodu nedir?
+Benzeri, oyunda vardı: Türkiye’nin uluslararası telefon kodu nedir?
+
+GK_023. Kanada'nın başkenti hangisidir?
+Benzeri, oyunda vardı: Kanada’nın başkenti neresidir?
+
+GK_262. Rusya'nın resmi para birimi nedir?
+Benzeri, oyunda vardı: Rusya’nın para birimi nedir?
+
+SAN_221. 1941 yapımı 'Yurttaş Kane' (Citizen Kane) filminin hem yönetmeni hem de başrol oyuncusu kimdir?
+Benzeri, pakette ikinci kez: 1941 yapımı 'Yurttaş Kane' (Citizen Kane) filminin yönetmeni ve başrol oyuncusu olan Amerikalı sinemacı kimdir?
+
+GK_253. Japonya'nın resmi para birimi hangisidir?
+Benzeri, oyunda vardı: Japonya’nın para birimi nedir?
+
+SAN_132. 'Dokuzuncu Hariciye Koğuşu' romanının yazarı kimdir?
+Benzeri, oyunda vardı: Dokuzuncu Hariciye Koğuşu’nun yazarı kimdir?
+
+GK_196. İnsan vücudunda kanı tüm vücuda pompalayan organ hangisidir?
+Benzeri, oyunda vardı: Kanı vücuda pompalayan organ hangisidir?
+
+GK_456. 'Robinson Crusoe' romanının yazarı kimdir?
+Benzeri, oyunda vardı: Robinson Crusoe’nun yazarı kimdir?
+
+GK_476. Futbolda bir oyuncunun aynı maçta 3 gol atmasına ne ad verilir?
+Benzeri, oyunda vardı: Bir oyuncunun aynı maçta üç gol atmasına ne denir?
+
+SAN_151. 'İnci Küpeli Kız' tablosu hangi 17. yüzyıl Hollandalı ressama aittir?
+Benzeri, pakette ikinci kez: 'İnci Küpeli Kız' tablosu hangi Hollandalı ressama aittir?
+
+SAN_156. Eriyen saatlerin yer aldığı 'Belleğin Azmi' tablosu hangi Sürrealist ressama aittir?
+Benzeri, pakette ikinci kez: Eriyen saatlerin yer aldığı 'Belleğin Azmi' tablosu hangi akımın ve ressamın eseridir?
+
+GK_088. 'Hababam Sınıfı' eserinin yazarı kimdir?
+Benzeri, oyunda vardı: Hababam Sınıfı’nın yazarı kimdir?
+
+GK_257. Arjantin'in başkenti hangi şehirdir?
+Benzeri, oyunda vardı: Arjantin’in başkenti neresidir?
+
+GK_968. Dünyanın en büyük adası (Avustralya kıta sayıldığı için) hangisidir?
+Benzeri, pakette ikinci kez: Dünyanın en büyük adası (kıta sayılmayan) hangisidir?
+
+BIL_151. Bir üçgenin iç açılarının toplamı her zaman kaç derecedir?
+Benzeri, oyunda vardı: Üçgenin iç açılarının toplamı kaç derecedir?
+
+GK_014. Dünyanın en uzun sıradağları hangisidir?
+Benzeri, oyunda vardı: Karada dünyanın en uzun sıradağları hangisidir?
+
+GK_239. Bir kilometrede kaç metre vardır?
+Benzeri, oyunda vardı: Bir kilometre kaç metredir?
+
+GK_261. Yeni Zelanda'nın başkenti hangi şehirdir?
+Benzeri, oyunda vardı: Yeni Zelanda’nın başkenti neresidir?
+
+GK_069. 'Küçük Prens' kitabının yazarı kimdir?
+Benzeri, oyunda vardı: Küçük Prens’in yazarı kimdir?
+
+SPO_082. Atletizmde maraton koşusunun resmi mesafesi kaç kilometre kaç metredir?
+Benzeri, pakette ikinci kez: Maraton koşusunun resmi mesafesi yaklaşık kaç kilometredir?
+
+COG_266. İngiltere'nin başkenti Londra'nın içinden geçen ünlü nehir hangisidir?
+Benzeri, oyunda vardı: Londra’nın içinden geçen nehir hangisidir?
+
+GK_071. 'Mona Lisa' tablosu hangi ünlü ressama aittir?
+Benzeri, oyunda vardı: Mona Lisa tablosu kime aittir?
+
+COG_197. Peru'nun başkenti hangi şehirdir?
+Benzeri, oyunda vardı: Peru’nun başkenti neresidir?
+
+GK_259. Azerbaycan'ın başkenti hangi şehirdir?
+Benzeri, oyunda vardı: Azerbaycan’ın başkenti neresidir?
+
+SPO_097. Çim kortta oynanan ve dünyanın en eski tenis turnuvası olan Grand Slam hangisidir?
+Benzeri, pakette ikinci kez: Tenis sporunda 4 büyük turnuvadan (Grand Slam) hangisi çim kortta oynanır?
+
+COG_127. Hırvatistan'ın başkenti hangi şehirdir?
+Benzeri, oyunda vardı: Hırvatistan’ın başkenti neresidir?
+
+GK_163. Berlin Duvarı hangi yılda yıkılmıştır?
+Benzeri, oyunda vardı: Berlin Duvarı hangi yıl yıkıldı?
+
+COG_113. Tayland'ın başkenti hangi şehirdir?
+Benzeri, oyunda vardı: Tayland’ın başkenti neresidir?
+
+GK_853. Uçamayan ancak çok iyi yüzebilen ve Güney Yarımküre'de (özellikle Antarktika çevresinde) yaşayan kuş türü hangisidir?
+Benzeri, pakette ikinci kez: Uçamayan ancak çok iyi yüzebilen ve Güney Yarımküre'de yaşayan kuş türü hangisidir?
+
+COG_117. Fas'ın başkenti hangi şehirdir?
+Benzeri, oyunda vardı: Fas’ın başkenti neresidir?
+
+GK_131. Efes Antik Kenti hangi ilimizin sınırları içindedir?
+Benzeri, oyunda vardı: Efes Antik Kenti hangi ilimizdedir?
+
+GK_203. 'Saatleri Ayarlama Enstitüsü' romanının yazarı kimdir?
+Benzeri, oyunda vardı: Saatleri Ayarlama Enstitüsü’nün yazarı kimdir?
+
+COG_105. Macaristan'ın başkenti hangi şehirdir?
+Benzeri, oyunda vardı: Macaristan’ın başkenti neresidir?
+
+GK_001. Türkiye'nin yüzölçümü bakımından en büyük ili hangisidir?
+Benzeri, oyunda vardı: Türkiye’nin yüzölçümü en büyük ili hangisidir?
+
+COG_119. Küba'nın başkenti hangi şehirdir?
+Benzeri, oyunda vardı: Küba’nın başkenti neresidir?
+
+GK_073. 'Kaplumbağa Terbiyecisi' tablosu hangi Türk ressama aittir?
+Benzeri, oyunda vardı: Kaplumbağa Terbiyecisi tablosu kime aittir?
+
+SAN_289. Türk edebiyatında ilk yerli roman kabul edilen 'Taaşşuk-ı Talat ve Fitnat'ı kim yazmıştır?
+Benzeri, pakette ikinci kez: Türk edebiyatının ilk yerli romanı kabul edilen 'Taaşşuk-ı Talat ve Fitnat' kimin eseridir?
+
+GK_145. Eyfel Kulesi hangi şehirde yer alır?
+Benzeri, oyunda vardı: Eyfel Kulesi hangi şehirdedir?
+
+SAN_272. El yazması kitapların ve levhaların altın varak ve boyalarla süslenmesi sanatına ne ad verilir?
+Benzeri, pakette ikinci kez: El yazması kitapların ve hat levhalarının kenarlarını altın varak ve ince boyalarla süsleme sanatına ne ad verilir?
+
+GK_413. Sovyetler Birliği hangi yılda dağılmıştır?
+Benzeri, oyunda vardı: Sovyetler Birliği hangi yıl dağıldı?
+
+GK_442. Elektrik direncinin SI birimi nedir?
+Benzeri, oyunda vardı: Elektrik direncinin birimi nedir?
+
+GK_378. Louvre Müzesi hangi şehirde yer alır?
+Benzeri, oyunda vardı: Louvre Müzesi hangi şehirdedir?
+
+GK_255. İsveç'in başkenti hangi şehirdir?
+Benzeri, oyunda vardı: İsveç’in başkenti neresidir?
+
+GK_453. 'Leyla ile Mecnun' mesnevisiyle tanınan 16. yüzyıl Divan edebiyatı şairi kimdir?
+Benzeri, oyunda vardı: Leyla ile Mecnun mesnevisiyle ünlü divan şairi kimdir?
+
+SAN_283. Büyülü gerçekçilik akımının başyapıtı 'Yüzyıllık Yalnızlık' romanının Nobel ödüllü Kolombiyalı yazarı kimdir?
+Benzeri, pakette ikinci kez: 'Yüzyıllık Yalnızlık' romanının Nobel ödüllü Kolombiyalı yazarı (büyülü gerçekçilik ustası) kimdir?
+
+GK_136. Mısır'ın başkenti hangi şehirdir?
+Benzeri, oyunda vardı: Mısır’ın başkenti neresidir?
+
+SAN_059. Klasik müzikte 'Carmen' operasının ünlü Fransız bestecisi kimdir?
+Benzeri, oyunda vardı: Carmen operasının bestecisi kimdir?
+
+GK_1497. Standart bir akustik klasik gitarda kaç adet tel bulunur?
+Benzeri, pakette ikinci kez: Standart bir akustik gitarda kaç tel bulunur?
+
+GK_034. Dünyanın bilinen en eski tapınak yerleşimlerinden Göbeklitepe hangi ilimizdedir?
+Benzeri, oyunda vardı: Dünyanın bilinen en eski tapınak alanlarından Göbeklitepe hangi ilimizdedir?
+
+GK_263. Çin'in başkenti hangi şehirdir?
+Benzeri, oyunda vardı: Çin’in başkenti neresidir?
+
+COG_107. Romanya'nın başkenti hangi şehirdir?
+Benzeri, oyunda vardı: Romanya’nın başkenti neresidir?
+
+GK_605. Türk sinemasının unutulmaz 'Hababam Sınıfı' film serisinde 'İnek Şaban' karakterini canlandıran usta oyuncu kimdir?
+Benzeri, pakette ikinci kez: Türk sinemasının unutulmaz 'İnek Şaban' karakterini canlandıran usta oyuncu kimdir?
+
+SAN_295. 2006 yılında Nobel Edebiyat Ödülü'nü kazanan ilk Türk yazar kimdir?
+Benzeri, pakette ikinci kez: Nobel Edebiyat Ödülü'nü kazanan ilk ve tek Türk yazar kimdir?
+
+GK_133. Uludağ hangi ilimizde yer alır?
+Benzeri, oyunda vardı: Uludağ hangi ilimizdedir?
+
+SPO_273. Formula 1'de bir yarışın son turunun tamamlandığını ve yarışın bittiğini gösteren bayrak hangisidir?
+Benzeri, pakette ikinci kez: Formula 1 yarışlarında yarışın bittiğini gösteren bayrak hangisidir?
+
+GK_382. Asya ile Kuzey Amerika kıtalarını birbirinden ayıran boğaz hangisidir?
+Benzeri, oyunda vardı: Asya ile Kuzey Amerika’yı birbirinden ayıran boğaz hangisidir?
+
+GK_695. Türkiye'de araç plakalarının solundaki mavi şeritte yer alan uluslararası ülke kodu nedir?
+Benzeri, pakette ikinci kez: Türkiye'de trafikte araç plakalarının solundaki mavi şeritte hangi ülke kodu yazar?
+
+SAN_152. 'Çığlık' (The Scream) adlı ünlü dışavurumcu tablo hangi Norveçli ressama aittir?
+Benzeri, pakette ikinci kez: 'Çığlık' (The Scream) tablosunun Norveçli ressamı kimdir?
+
+GK_266. Avusturya'nın başkenti hangi şehirdir?
+Benzeri, oyunda vardı: Avusturya’nın başkenti neresidir?
+
+GK_170. Tarihin ilk harita örneklerinden sayılan dünya haritasını 1513 yılında çizen Osmanlı denizcisi kimdir?
+Benzeri, oyunda vardı: 1513 tarihli ünlü dünya haritasını çizen denizci kimdir?
+
+SAN_238. 1982'de Cannes Film Festivali'nde 'Yol' filmiyle Türkiye'ye ilk Altın Palmiye'yi kazandıran senarist/yönetmen ikilisi kimdir?
+Benzeri, pakette ikinci kez: 1982 Cannes Film Festivali'nde 'Yol' filmiyle Altın Palmiye ödülünü kazanan Türk sinemacı (senarist/yönetmen) kimdir?
+
+GK_361. 'İnci Küpeli Kız' tablosu hangi Hollandalı ressama aittir?
+Benzeri, oyunda vardı: İnci Küpeli Kız tablosu kime aittir?
+
+GK_1295. Güneş ışığının Güneş'in yüzeyinden çıkıp Dünya'ya ulaşması yaklaşık ne kadar sürer?
+Benzeri, pakette ikinci kez: Güneş ışığının Dünya'ya ulaşması yaklaşık ne kadar sürer?
+
+COG_013. Türkiye'nin en büyük yüzölçümlü gölü hangisidir?
+Benzeri, oyunda vardı: Türkiye’nin en büyük gölü hangisidir?
+
+SAN_139. 'Sherlock Holmes' dedektif karakterinin yaratıcısı olan İskoç yazar kimdir?
+Benzeri, pakette ikinci kez: 'Sherlock Holmes' karakterinin yaratıcısı olan İskoç yazar kimdir?
+
+SAN_147. 'Otuz Beş Yaş' şiiriyle ('Yaş otuz beş! Yolun yarısı eder') tanınan şairimiz kimdir?
+Benzeri, oyunda vardı: Otuz Beş Yaş şiirinin şairi kimdir?
+
+GK_251. Almanya'nın başkenti hangi şehirdir?
+Benzeri, oyunda vardı: Almanya’nın başkenti neresidir?
+
+COG_103. İspanya'nın başkenti hangi şehirdir?
+Benzeri, oyunda vardı: İspanya’nın başkenti neresidir?
+
+SAN_297. 'Kürk Mantolu Madonna' ve 'Kuyucaklı Yusuf' romanlarının yazarı kimdir?
+Benzeri, pakette ikinci kez: 'Kürk Mantolu Madonna' romanının yazarı kimdir?
+
+GK_596. 1994 yapımı 'Esaretin Bedeli' (The Shawshank Redemption) filmi hangi ünlü korku ve gerilim yazarının bir novellasından uyarlanmıştır?
+Benzeri, pakette ikinci kez: 1994 yapımı 'Esaretin Bedeli' (The Shawshank Redemption) filmi hangi yazarın hikayesinden uyarlanmıştır?
+
+GK_784. 'Sherlock Holmes' karakterinin yaratıcısı olan İskoç yazar kimdir?
+Benzeri, oyunda vardı: Sherlock Holmes’u yaratan yazar kimdir?
+
+GK_134. Çanakkale Boğazı hangi iki denizi birbirine bağlar?
+Benzeri, oyunda vardı: Çanakkale Boğazı hangi iki denizi birleştirir?
+
+GK_046. Güneş Sistemi'ndeki en büyük gezegen hangisidir?
+Benzeri, oyunda vardı: Güneş sisteminin en büyük gezegeni hangisidir?
+
+SAN_292. 'Saatleri Ayarlama Enstitüsü' ve 'Huzur' romanlarının yazarı olan Türk edebiyatı ustası kimdir?
+Benzeri, pakette ikinci kez: 'Saatleri Ayarlama Enstitüsü' romanının yazarı kimdir?
+
+GK_150. Özgürlük Heykeli hangi ABD şehrindedir?
+Benzeri, oyunda vardı: Özgürlük Heykeli hangi şehirdedir?
+
+GK_680. Bir ülkede mal ve hizmetlerin genel fiyat düzeyinin sürekli ve belirgin şekilde artmasına ne ad verilir?
+Benzeri, pakette ikinci kez: Mal ve hizmetlerin genel fiyat düzeyinin sürekli olarak artması durumuna ekonomide ne ad verilir?
+
+GK_018. Japonya'nın başkenti hangi şehirdir?
+Benzeri, oyunda vardı: Japonya’nın başkenti neresidir?
+
+GK_854. Kutup ayılarının derisinin rengi kalın beyaz tüylerinin altında aslında hangi renktedir?
+Benzeri, pakette ikinci kez: Kutup ayılarının derisinin rengi tüylerinin altında aslında nasıldır?
+
+SPO_285. Satranç tahtasında toplam kaç adet kare bulunur?
+Benzeri, pakette ikinci kez: Bir satranç tahtasında toplam kaç kare vardır?
+
+GK_1391. 'İstiklal Marşı'mızın şairi ve 'Safahat' kitabının yazarı olan milli şairimiz kimdir?
+Benzeri, pakette ikinci kez: İstiklal Marşı'mızın şairi kimdir?
+
+GK_168. Türk kadınına milletvekili seçme ve seçilme hakkı hangi yılda verilmiştir?
+Benzeri, oyunda vardı: Türkiye’de kadınlar milletvekili seçme ve seçilme hakkını hangi yıl kazandı?
+
+COG_125. İzlanda'nın başkenti hangi şehirdir (dünyanın en kuzeyindeki başkent)?
+Benzeri, oyunda vardı: İzlanda’nın başkenti neresidir?
+
+GK_084. 'Simyacı' kitabının Brezilyalı yazarı kimdir?
+Benzeri, oyunda vardı: Simyacı romanının yazarı kimdir?
+
+SAN_281. 'Suç ve Ceza' ile 'Karamazov Kardeşler' romanlarının Rus yazarı kimdir?
+Benzeri, pakette ikinci kez: 'Suç ve Ceza' romanının yazarı kimdir?
+
+GK_158. Rönesans akımı Avrupa'da ilk olarak hangi ülkede başlamıştır?
+Benzeri, oyunda vardı: Rönesans hangi ülkede başladı?
+
+SAN_291. 'Aşk-ı Memnu' ve 'Mai ve Siyah' romanlarıyla Servet-i Fünun döneminin en önemli romancısı kimdir?
+Benzeri, pakette ikinci kez: 'Mai ve Siyah' ile 'Aşk-ı Memnu' romanlarının yazarı kimdir?
+
+GK_162. Lozan Barış Antlaşması hangi yılda imzalanmıştır?
+Benzeri, oyunda vardı: Lozan Antlaşması hangi yıl imzalandı?
+
+SPO_210. Basketbolda 3 sayı çizgisinin dışından atılan başarılı bir şut kaç puan değerindedir?
+Benzeri, pakette ikinci kez: Basketbolda üç sayı çizgisinin dışından atılan isabetli şut kaç puan değerindedir?
+
+GK_208. 'Yaban' ve 'Kiralık Konak' romanlarının yazarı kimdir?
+Benzeri, oyunda vardı: Yaban romanının yazarı kimdir?
+
+GK_191. Kuduz aşısını geliştiren ve pastörizasyon yöntemini bulan bilim insanı kimdir?
+Benzeri, oyunda vardı: Kuduz aşısını geliştiren bilim insanı kimdir?
+
+BIL_038. Sofra tuzunun kimyasal adı ve formülü nedir?
+Benzeri, oyunda vardı: Sofra tuzunun kimyasal formülü nedir?
+
+TAR_097. Osmanlı Devleti'nde ilk Türk gazetesi olarak 1831'de çıkarılan resmi gazetenin adı nedir?
+Benzeri, pakette ikinci kez: Osmanlı'da ilk resmi gazete olan ve 1831'de II. Mahmud döneminde çıkarılan gazetenin adı nedir?
+
+SAN_222. 'Sapık' (Psycho), 'Arka Pencere' ve 'Vertigo' filmlerinin 'Gerilimin Ustası' lakaplı yönetmeni kimdir?
+Benzeri, pakette ikinci kez: Dünya sinemasında 'Gerilim Ustası' olarak bilinen ve 'Sapık' (Psycho), 'Kuşlar' ve 'Vertigo' filmlerinin yönetmeni kimdir?
+
+GK_009. İstanbul Boğazı hangi iki denizi birbirine bağlar?
+Benzeri, oyunda vardı: İstanbul Boğazı Marmara’yı hangi denize bağlar?
+
+SAN_136. 'Oliver Twist' ve 'İki Şehrin Hikayesi' romanlarının İngiliz yazarı kimdir?
+Benzeri, oyunda vardı: Oliver Twist’in yazarı kimdir?
+
+BIL_108. İnsan vücudundaki en büyük duyu organı hangisidir?
+Benzeri, oyunda vardı: İnsan vücudunun en büyük organı hangisidir?
+
+SPO_135. Satranç oyununda başlangıçta her oyuncunun toplam kaç taşı bulunur?
+Benzeri, pakette ikinci kez: Satrançta oyunun başında her iki oyuncunun toplam kaç taşı vardır?
+
+GK_1489. 1, 1, 2, 3, 5, 8, 13, 21... şeklinde her sayının kendisinden önceki iki sayının toplamı olduğu ünlü sayı dizisine ne ad verilir?
+Benzeri, pakette ikinci kez: Her sayının kendisinden önceki iki sayının toplamı olduğu (1, 1, 2, 3, 5, 8, 13...) ünlü sayı dizisi kimin adıyla anılır?
+
+GK_970. Dünyada aynı anda 12 zaman dilimine yayılan (denizaşırı topraklarıyla birlikte en fazla saat dilimine sahip) ülke hangisidir?
+Benzeri, pakette ikinci kez: Dünyada resmi olarak en fazla saat dilimine (denizaşırı topraklarıyla birlikte 12 saat dilimi) sahip ülke hangisidir?
+
+GK_067. 'Suç ve Ceza' romanının yazarı kimdir?
+Benzeri, oyunda vardı: Suç ve Ceza’nın yazarı kimdir?
+
+SPO_104. Voleybolda sadece savunma ve manşet karşılamada görev yapan, diğer oyunculardan farklı renkte forma giyen oyuncuya ne ad verilir?
+Benzeri, pakette ikinci kez: Voleybolda sadece savunma oyuncusu olarak oynayan ve diğer oyunculardan farklı renkte forma giyen oyuncuya ne ad verilir?
+
+GK_078. 'Don Kişot' romanının yazarı kimdir?
+Benzeri, oyunda vardı: Don Kişot’un yazarı kimdir?
+
+GK_552. Bilgisayarlarda geçici olarak çalışan verilerin tutulduğu, elektrik kesildiğinde içeriği silinen bellek birimi hangisidir?
+Benzeri, pakette ikinci kez: Bir bilgisayarda verilerin kalıcı olarak değil, elektrik kesildiğinde silinecek şekilde geçici tutulduğu hızlı bellek hangisidir?
+
+GK_252. İngiltere'nin (Birleşik Krallık) resmi para birimi nedir?
+Benzeri, oyunda vardı: İngiltere’nin para birimi nedir?
+
+GK_298. Tarihi 'İshak Paşa Sarayı' hangi ilimizin Doğubayazıt ilçesindedir?
+Benzeri, oyunda vardı: İshak Paşa Sarayı hangi ilimizdedir?
+
+GK_026. Türkiye Cumhuriyeti hangi yıl ilan edilmiştir?
+Benzeri, oyunda vardı: Türkiye Cumhuriyeti hangi yıl ilan edildi?
+
+GK_025. Nemrut Dağı heykelleri hangi ilimizin sınırları içindedir?
+Benzeri, oyunda vardı: Nemrut Dağı’ndaki dev heykeller hangi ilimizdedir?
+
+GK_956. Uzaya çıkan ilk insan (12 Nisan 1961) kimdir?
+Benzeri, oyunda vardı: Uzaya çıkan ilk insan kimdir?
+
+GK_501. Yunan mitolojisinde tanrıların kralı ve gökyüzü ile şimşeklerin tanrısı kimdir?
+Benzeri, oyunda vardı: Yunan mitolojisinde tanrıların kralı kimdir?
+
+SPO_079. 2004 Atina Olimpiyatları'nda altın madalya kazanarak Olimpiyat şampiyonu olan ilk Türk kadın sporcu kimdir?
+Benzeri, pakette ikinci kez: Olimpiyat Oyunları tarihinde altın madalya kazanan ilk Türk kadın sporcu kimdir?
+
+GK_070. Nobel Edebiyat Ödülü'nü kazanan ilk ve tek Türk yazar kimdir?
+Benzeri, oyunda vardı: Nobel Edebiyat Ödülü alan yazarımız kimdir?
+
+GK_192. Elektrik akımının şiddetini ölçen birim nedir?
+Benzeri, oyunda vardı: Elektrik akımının birimi nedir?
+
+GK_302. Dünyadaki en büyük canlı hayvan (denizlerde yaşayan memeli) hangisidir?
+Benzeri, oyunda vardı: Yaşayan en büyük hayvan hangisidir?
+
+GK_205. 'Guernica' adlı ünlü savaş karşıtı tablo hangi ressama aittir?
+Benzeri, oyunda vardı: Guernica tablosu kime aittir?
+
+GK_139. Dünyanın en büyük adası (kıta sayılmayan) hangisidir?
+Benzeri, oyunda vardı: Dünyanın en büyük adası hangisidir?
+
+GK_230. Basketbol maçında bir takım sahada aynı anda kaç oyuncuyla oynar?
+Benzeri, oyunda vardı: Basketbolda bir takım sahada kaç oyuncuyla oynar?
+
+GK_1046. Klasik masa oyunu 'Tavla'da her oyuncunun toplam kaç adet pulu vardır?
+Benzeri, oyunda vardı: Tavlada her oyuncunun kaç pulu vardır?
+
+GK_525. Roma mitolojisinde aşk ve güzellik tanrıçası Venüs'ün Yunan mitolojisindeki karşılığı kimdir?
+Benzeri, pakette ikinci kez: Yunan mitolojisinde aşk ve güzellik tanrıçası kimdir?
+
+BIL_111. Dünya'nın tek doğal uydusu nedir?
+Benzeri, oyunda vardı: Dünyanın uydusu hangisidir?
+
+GK_283. Ani Harabeleri (Orta Çağ kenti) hangi ilimizin sınırları içindedir?
+Benzeri, oyunda vardı: Ani harabeleri hangi ilimizdedir?
+
+BIL_081. Modern genetiğin kurucusu sayılan ve bezelyelerle yaptığı çalışmalarla kalıtım yasalarını bulan bilim insanı kimdir?
+Benzeri, oyunda vardı: Genetik biliminin kurucusu sayılan, bezelyelerle çalışan bilim insanı kimdir?
+
+GK_504. Yunan mitolojisinde bilgelik ve savaş stratejisi tanrıçası olup Atina şehrine adını veren tanrıça kimdir?
+Benzeri, pakette ikinci kez: Yunan mitolojisinde bilgelik ve stratejik savaş tanrıçası kimdir?
+
+ERI_013. Android işletim sistemli akıllı telefonlarda yerleşik olarak bulunan ekran okuyucunun adı nedir?
+Benzeri, oyunda vardı: Android telefonların ekran okuyucusunun adı nedir?
+
+GK_457. 'Tom Sawyer'ın Maceraları' ve 'Huckleberry Finn' kitaplarının Amerikalı yazarı kimdir?
+Benzeri, oyunda vardı: Tom Sawyer’ın Maceraları’nın yazarı kimdir?
+
+BIL_196. Gözün renkli kısmına ne ad verilir?
+Benzeri, oyunda vardı: Gözün renkli bölümünün adı nedir?
+
+SAN_290. Türk edebiyatında Batılı anlamda ilk realist roman sayılan 'Araba Sevdası'nın yazarı kimdir?
+Benzeri, pakette ikinci kez: 'Araba Sevdası' romanının yazarı kimdir?
+
+GK_210. Heykel sanatında 'Düşünen Adam' heykeli hangi Fransız heykeltıraşa aittir?
+Benzeri, oyunda vardı: Düşünen Adam heykeli kime aittir?
+
+GK_080. 'Hamlet', 'Romeo ve Juliet' ve 'Macbeth' oyunlarının yazarı kimdir?
+Benzeri, oyunda vardı: Romeo ve Juliet’in yazarı kimdir?
+
+GK_057. World Wide Web (WWW) sisteminin mucidi kimdir?
+Benzeri, oyunda vardı: World Wide Web’i geliştiren bilim insanı kimdir?
+
+GK_106. Maraton koşusunun resmi mesafesi yaklaşık kaç kilometredir?
+Benzeri, oyunda vardı: Maraton koşusu yaklaşık kaç kilometredir?
+
+GK_455. 'Seksen Günde Devri Alem' ve 'Denizler Altında Yirmi Bin Fersah' romanlarının yazarı kimdir?
+Benzeri, oyunda vardı: Denizler Altında Yirmi Bin Fersah’ın yazarı kimdir?
+
+GK_1499. Üçgenin iç açılarının toplamı Öklid geometrisinde daima kaç derecedir?
+Benzeri, oyunda vardı: Üçgenin iç açılarının toplamı kaç derecedir?
+
+GK_284. Lületaşı işçiliği ile ünlü ilimiz hangisidir?
+Benzeri, oyunda vardı: Lületaşı hangi ilimizle anılır?
+
+SAN_266. Edirne'de bulunan ve Mimar Sinan'ın 'ustalık eserim' dediği anıtsal yapı hangisidir?
+Benzeri, pakette ikinci kez: Mimar Sinan'ın 'ustalık eserim' dediği cami hangisidir?
+
+SAN_244. 'Selvi Boylum Al Yazmalım' ve 'Aaahh Belinda' gibi filmlerin yönetmeni kimdir?
+Benzeri, oyunda vardı: Selvi Boylum Al Yazmalım filminin yönetmeni kimdir?
+
+GK_065. Kuvvetin Uluslararası Birim Sistemindeki (SI) birimi nedir?
+Benzeri, oyunda vardı: Kuvvetin birimi nedir?
+
+GK_275. İrlanda Cumhuriyeti'nin başkenti hangi şehirdir?
+Benzeri, oyunda vardı: İrlanda’nın başkenti neresidir?
+
+GK_886. Türkiye'nin ilk astronotu olarak Ocak 2024'te Ax-3 göreviyle Uluslararası Uzay İstasyonu'na (ISS) giden Türk pilot ve uzay yolcusu kimdir?
+Benzeri, pakette ikinci kez: Türkiye'nin ilk astronotu olarak 2024 yılında Uluslararası Uzay İstasyonu'na (ISS) giden isim kimdir?
+
+GK_063. Telefonu icat eden mucit olarak kim bilinir?
+Benzeri, oyunda vardı: Telefonun patentini alan mucit kimdir?
+
+SPO_036. Türkiye Süper Lig'de 2009-2010 sezonunda şampiyon olarak İstanbul takımları ve Trabzonspor dışında şampiyonluk yaşayan ikinci Anadolu takımı hangisidir?
+Benzeri, pakette ikinci kez: Türkiye Süper Lig'de en çok şampiyonluk yaşayan dört büyük kulüp dışında 2009-2010 sezonunda şampiyon olan takım hangisidir?
+
+TAR_098. 17. yüzyılda yazdığı 10 ciltlik 'Seyahatname' eseriyle Osmanlı ve çevre coğrafyaları anlatan ünlü gezgin kimdir?
+Benzeri, pakette ikinci kez: 17. yüzyılda kaleme aldığı 10 ciltlik 'Seyahatname' eseriyle Osmanlı coğrafyasından Avrupa'ya kadar gezdiği yerleri anlatan ünlü Türk gezgini kimdir?
+
+SAN_137. 'Gurur ve Önyargı' (Pride and Prejudice) romanının ünlü İngiliz kadın yazarı kimdir?
+Benzeri, oyunda vardı: Gurur ve Önyargı romanının yazarı kimdir?
+
+GK_1395. 'Dokuzuncu Hariciye Koğuşu' ve 'Fatih-Harbiye' romanlarının yazarı olan Türk edebiyatı ustası kimdir?
+Benzeri, oyunda vardı: Dokuzuncu Hariciye Koğuşu’nun yazarı kimdir?
+
+GK_092. '9. Senfoni' ve 'Ay Işığı Sonatı'nın bestecisi kimdir?
+Benzeri, oyunda vardı: Ay Işığı Sonatı hangi bestecinindir?
+
+BIL_197. Yetişkin bir insanın iskeletinde toplam kaç adet kemik bulunur?
+Benzeri, oyunda vardı: Yetişkin bir insanda yaklaşık kaç kemik bulunur?
+
+GK_149. Kolezyum (Colosseum) hangi şehirde bulunur?
+Benzeri, oyunda vardı: Kolezyum hangi şehirdedir?
+
+SAN_187. 'Brandenburg Konçertoları' ve 'Toccata ve Füg Re Minör' eserlerinin Alman Barok bestecisi kimdir?
+Benzeri, pakette ikinci kez: Klasik müzikte 'Barok Dönem'in en büyük bestecisi sayılan ve 'Brandenburg Konçertoları' ile 'Toccata ve Füg'ün yaratıcısı Alman besteci kimdir?
+
+GK_1405. 'Hababam Sınıfı' roman serisinin asıl yazarı olan Türk edebiyatçısı kimdir?
+Benzeri, oyunda vardı: Hababam Sınıfı’nın yazarı kimdir?
+
+GK_445. Ses dalgalarının frekansını ölçen birim hangisidir?
+Benzeri, oyunda vardı: Frekansın birimi nedir?
+
+GK_446. İnsan vücudundaki en uzun ve en güçlü kemik hangisidir?
+Benzeri, oyunda vardı: İnsan vücudunun en uzun kemiği hangisidir?
+
+BIL_084. Saç, tırnak ve derinin üst tabakasının temel yapısal proteini hangisidir?
+Benzeri, oyunda vardı: Saç ve tırnakların başlıca proteini hangisidir?
+
+GK_1399. 'Bozkırın Tezenesi' lakabıyla anılan, Kırşehirli büyük Türk halk ozanı ve bağlama ustası kimdir?
+Benzeri, pakette ikinci kez: 'Bozkırın Tezenesi' lakabıyla tanınan ünlü halk ozanımız ve bağlama ustamız kimdir?
+
+GK_1392. İstiklal Marşı'mızın günümüzde okunan bestesini kim yapmıştır?
+Benzeri, pakette ikinci kez: İstiklal Marşı'nın bestecisi kimdir?
+
+GK_043. Ay'a ilk ayak basan astronot kimdir?
+Benzeri, oyunda vardı: Aya ilk ayak basan insan kimdir?
+
+SAN_288. Batı edebiyatının ilk modern romanı sayılan 'Don Kişot'un (Don Quixote) İspanyol yazarı kimdir?
+Benzeri, pakette ikinci kez: 'Don Kişot' romanının yazarı kimdir?
+
+SAN_133. 'Ateşten Gömlek' ve 'Sinekli Bakkal' romanlarının yazarı olan ünlü kadın edebiyatçımız kimdir?
+Benzeri, pakette ikinci kez: Anadolu'nun zengin kültür mirasını dünyaya tanıtan 'Sinekli Bakkal' ve 'Ateşten Gömlek' romanlarının yazarı, aynı zamanda Kurtuluş Savaşı'nın simge kadınlarından olan yazar kimdir?
+
+GK_1113. Bilgisayar çiplerinde ve kuantum hesaplamada klasik bitlerin (0 veya 1) aksine süperpozisyon sayesinde aynı anda hem 0 hem 1 olabilen temel kuantum bilgi birimine ne ad verilir?
+Benzeri, pakette ikinci kez: Kuantum bilgisayarlarda klasik bitlerin (0 veya 1) yerine aynı anda hem 0 hem 1 süperpozisyonunda bulunabilen bilgi birimine ne denir?
+
+GK_005. Kızılırmak Nehri hangi denize dökülür?
+Benzeri, pakette ikinci kez: Sakarya Nehri hangi denize dökülür?
+
+BIL_075. Kan şekerini düşüren insülin hormonu vücuttaki hangi organdan salgılanır?
+Benzeri, oyunda vardı: Vücutta insülin salgılayan organ hangisidir?
+
+GK_181. Normal deniz seviyesinde saf su kaç santigrat derecede kaynar?
+Benzeri, oyunda vardı: Deniz seviyesinde su kaç derecede kaynar?
+
+GK_944. Dünyanın karadaki en uzun kesintisiz sıradağları (yaklaşık 7.000 km) hangisidir?
+Benzeri, oyunda vardı: Karada dünyanın en uzun sıradağları hangisidir?
+
+SAN_299. Melih Cevdet Anday ve Oktay Rifat ile birlikte 1941'de 'Garip' akımını başlatan şair kimdir?
+Benzeri, pakette ikinci kez: Cumhuriyet dönemi Türk şiirinde 'Garip' akımının (Birinci Yeni) üç kurucu şairi kimlerdir?
+
+GK_079. 'Davut' (David) heykeli ve Sistine Şapeli tavan resimleri hangi sanatçıya aittir?
+Benzeri, oyunda vardı: Sistina Şapeli’nin tavanındaki resimler kime aittir?
+
+SAN_142. 'Yüzyıllık Yalnızlık' romanının Nobel ödüllü Kolombiyalı yazarı (büyülü gerçekçilik ustası) kimdir?
+Benzeri, oyunda vardı: Yüzyıllık Yalnızlık romanının yazarı kimdir?
+
+TAR_255. Türkiye'de ilk nüfus sayımı Cumhuriyet döneminde hangi yıl yapılmıştır?
+Benzeri, pakette ikinci kez: Türkiye'de Cumhuriyet döneminin ilk nüfus sayımı hangi yılda yapılmış ve nüfus yaklaşık 13.6 milyon çıkmıştır?
+
+SPO_062. Basketbolda bir hücum takımının topu potaya atması için sahip olduğu maksimum hücum süresi (şut saati) FIBA ve NBA'de kaç saniyedir?
+Benzeri, pakette ikinci kez: Basketbolda hücum eden takımın şut atmak için sahip olduğu hücum süresi (şut saati) NBA ve FIBA'da kaç saniyedir?
+
+SPO_287. Satrançta diğer taşların üzerinden atlayabilen tek taş hangisidir?
+Benzeri, pakette ikinci kez: Satrançta tahtadaki tüm taşlar arasında 'L' harfi şeklinde hareket eden ve diğer taşların üzerinden atlayabilen taş hangisidir?
+
+SPO_173. UEFA Şampiyonlar Ligi tarihinde bir sezonda en fazla gol atan oyuncu rekorunu (17 gol, 2013-14) kim elinde bulundurmaktadır?
+Benzeri, pakette ikinci kez: UEFA Şampiyonlar Ligi tarihinde en fazla gol atan futbolcu kimdir?
+
+GK_082. Eriyen saatlerin yer aldığı 'Belleğin Azmi' tablosu hangi akımın ve ressamın eseridir?
+Benzeri, oyunda vardı: Eriyen saatleriyle tanınan Belleğin Azmi tablosu kime aittir?
+
+GK_030. Matbaayı Avrupa'da hareketli metal harflerle yaygınlaştıran mucit kimdir?
+Benzeri, oyunda vardı: Avrupa’da hareketli harflerle baskıyı başlatan mucit kimdir?
+
+GK_008. Pamukkale Travertenleri hangi ilimizdedir?
+Benzeri, oyunda vardı: Pamukkale hangi ilimizdedir?
+
+BIL_185. Çiçek hastalığına karşı tarihte ilk modern aşı yöntemini geliştiren İngiliz hekim kimdir?
+Benzeri, oyunda vardı: Çiçek hastalığına karşı aşıyı geliştiren hekim kimdir?
+
+TAR_144. Türkiye Cumhuriyeti'nde 1926 yılında kabul edilen Medeni Kanun hangi ülkenin medeni kanunu örnek alınarak hazırlanmıştır?
+Benzeri, pakette ikinci kez: 1926 yılında Türk Medeni Kanunu kabul edilirken örnek alınan Avrupa ülkesinin medeni kanunu hangisidir?
+
+SPO_261. Olimpiyatlarda standart tam boy yüzme havuzunun (uzun kulvar) uzunluğu kaç metredir?
+Benzeri, oyunda vardı: Olimpik yüzme havuzu kaç metre uzunluğundadır?
+
+GK_883. 2021 yılında fırlatılan ve kızılötesi gözlemleriyle evrenin en erken galaksilerini görüntüleyen NASA/ESA/CSA uzay teleskobu hangisidir?
+Benzeri, pakette ikinci kez: 2021 sonunda fırlatılan ve kızılötesi gözlemleriyle evrenin en erken dönemlerini inceleyen dev uzay teleskobu hangisidir?
+
+GK_287. Hattuşa Antik Kenti hangi uygarlığın başkentiydi ve hangi ilimizdedir?
+Benzeri, oyunda vardı: Hattuşa hangi uygarlığın başkentiydi?
+
+SPO_216. Türkiye Kadınlar Basketbolunda EuroCup Women şampiyonluğunu kazanan ilk Türk kulübü hangisidir?
+Benzeri, pakette ikinci kez: Kadın basketbolunda EuroLeague Women şampiyonluğunu kazanan ilk Türk kulübü hangisidir?
+
+GK_875. Japonya'da kâğıt katlama sanatına verilen uluslararası ad nedir?
+Benzeri, pakette ikinci kez: Japonların kağıt katlama sanatına ne ad verilir?
+
+GK_344. Sinematograf cihazını geliştirip 1895'te ilk halka açık film gösterimlerinden birini yapan kardeşler kimlerdir?
+Benzeri, oyunda vardı: 1895’te Paris’te ilk ücretli film gösterimini yapan kardeşler kimlerdir?
+
+GK_355. Cumhuriyet ilan edildikten sonra Türkiye'nin ilk cumhurbaşkanı kim seçilmiştir?
+Benzeri, oyunda vardı: Türkiye Cumhuriyeti’nin ilk cumhurbaşkanı kimdir?
+
+GK_155. Çanakkale Deniz Zaferi her yıl hangi tarihte anılır?
+Benzeri, oyunda vardı: Çanakkale Deniz Zaferi hangi gün kutlanır?
+
+BIL_154. Yaklaşık değeri 3,14159... olan ve bir çemberin çevresinin çapına oranını veren sabit sayı hangisidir?
+Benzeri, oyunda vardı: Çemberin çevresinin çapına oranını gösteren sayı hangisidir?
+
+GK_1469. Dünyada sadece Afrika'da değil, genel olarak karada yaşayan en büyük memeli hayvan hangisidir?
+Benzeri, oyunda vardı: Karada yaşayan en büyük hayvan hangisidir?
+
+BIL_157. Bir dörtgenin iç açılarının toplamı kaç derecedir?
+Benzeri, oyunda vardı: Karenin iç açılarının toplamı kaç derecedir?
+
+SAN_162. 'Düşünen Adam' ve 'Cehennemin Kapıları' heykelleriyle modern heykel sanatının öncüsü sayılan Fransız heykeltıraş kimdir?
+Benzeri, pakette ikinci kez: Heykel sanatında 'Düşünen Adam' heykeli hangi Fransız heykeltıraşa aittir?
+
+GK_869. Dünyada ana dili olarak en fazla kişi tarafından konuşulan dil hangisidir?
+Benzeri, pakette ikinci kez: Dünyada en çok konuşulan ana dil (konuşur sayısına göre) hangisidir?
+
+GK_796. 1977 yılında çekilen ve Türk sinemasının en duygusal aşk filmlerinden biri sayılan 'Selvi Boylum Al Yazmalım'ın başrol oyuncuları (Asya ve İlyas) kimlerdir?
+Benzeri, pakette ikinci kez: 'Selvi Boylum Al Yazmalım' filminin başrollerinde yer alan iki ünlü Türk sinema oyuncusu kimlerdir?
+
+GK_015. Dünyanın yüzölçümü bakımından en küçük ülkesi hangisidir?
+Benzeri, oyunda vardı: Yüzölçümü en küçük ülke hangisidir?
+
+SAN_001. 'Son Akşam Yemeği' (The Last Supper) duvar resmi hangi Rönesans ustasına aittir?
+Benzeri, oyunda vardı: Son Akşam Yemeği duvar resmi kime aittir?
+
+SPO_140. Her yıl Temmuz ayında Fransa'da düzenlenen dünyanın en prestijli yol bisikleti yarışı hangisidir?
+Benzeri, pakette ikinci kez: Dünyanın en prestijli bisiklet yarışı olan 'Tour de France' hangi ülkede düzenlenir?
+
+BIL_043. Evrendeki kütlesel olarak en bol bulunan element hangisidir?
+Benzeri, oyunda vardı: Evrende en çok bulunan element hangisidir?
+
+TAR_132. Hindistan'ın bağımsızlık mücadelesini şiddetsiz direniş (pasif direniş) felsefesiyle yöneten lideri kimdir?
+Benzeri, oyunda vardı: Hindistan’ın bağımsızlığı için şiddetsiz direnişe önderlik eden kimdir?
+
+GK_040. Osmanlı Devleti'nde ilk Türkçe matbaayı kuran ve ilk kitapları basan kişi kimdir?
+Benzeri, oyunda vardı: İlk Türk matbaasını kuran kimdir?
+
+GK_364. Anadolu rock müziğinin öncülerinden olan ve 'Gülpembe', 'Dağlar Dağlar' şarkılarıyla bilinen sanatçı kimdir?
+Benzeri, oyunda vardı: Gülpembe şarkısıyla tanınan sanatçı kimdir?
+
+BIL_152. En küçük asal sayı kaçtır (ve aynı zamanda tek çift asal sayıdır)?
+Benzeri, oyunda vardı: En küçük asal sayı kaçtır?
+
+SAN_224. 'Yedi Samuray', 'Rashomon' ve 'Ran' filmleriyle Batı sinemasını da derinden etkileyen Japon yönetmen kimdir?
+Benzeri, pakette ikinci kez: Japon sinemasının 'Yedi Samuray' ve 'Rashomon' gibi başyapıtlarını yöneten efsanevi ustası kimdir?
+
+GK_1394. 'Çalıkuşu' romanında Feride öğretmenin Anadolu'daki idealist mücadelesini anlatan ünlü Türk yazarı kimdir?
+Benzeri, pakette ikinci kez: 'Çalıkuşu' romanının yazarı kimdir?
+
+GK_011. Dünyanın en büyük okyanusu hangisidir?
+Benzeri, oyunda vardı: Dünyanın en büyük okyanusu hangisidir?
+
+SAN_285. 'Küçük Prens' (Le Petit Prince) kitabının yazarı ve aynı zamanda pilot olan Fransız sanatçı kimdir?
+Benzeri, pakette ikinci kez: 'Küçük Prens' kitabının yazarı kimdir?
+
+GK_072. 'Yıldızlı Gece' (The Starry Night) tablosunun ressamı kimdir?
+Benzeri, oyunda vardı: Yıldızlı Gece tablosu kime aittir?
+
+GK_1016. 'Thriller' albümü tüm zamanların en çok satan müzik albümü olan ve 'Popun Kralı' olarak anılan sanatçı kimdir?
+Benzeri, oyunda vardı: Thriller albümü hangi sanatçınındır?
+
+GK_1350. 1895 yılında X-ışınlarını (Röntgen ışınlarını) keşfederek tıpta ameliyatsız kemik görüntülemesini başlatan ve ilk Nobel Fizik Ödülü'nü kazanan bilim insanı kimdir?
+Benzeri, pakette ikinci kez: X-ışınlarını (Röntgen ışınlarını) 1895'te keşfeden fizikçi kimdir?
+
+COG_136. Bayrağında antik bir tapınak (Angkor Wat) silueti bulunan Güneydoğu Asya ülkesi hangisidir?
+Benzeri, oyunda vardı: Angkor Wat tapınağı hangi ülkededir?
+
+BIL_053. Uçan balonları doldurmak için yanıcı olmaması ve havadan hafif olması nedeniyle tercih edilen gaz hangisidir?
+Benzeri, oyunda vardı: Uçan balonları doldurmakta kullanılan, havadan hafif ve yanmayan gaz hangisidir?
+
+TAR_296. Lozan Barış Antlaşması hangi tarihte imzalanmıştır (tam gün ve ay olarak)?
+Benzeri, pakette ikinci kez: Lozan Barış Antlaşması hangi yılda imzalanmıştır?
+
+SPO_186. Türkiye Kupası'nı tarihinde en fazla kazanan futbol kulübü hangisidir?
+Benzeri, pakette ikinci kez: 2000 yılında UEFA Kupası'nı kazanan ilk ve tek Türk futbol kulübü hangisidir?
+
+GK_221. 'Yaşlı Adam ve Deniz' (The Old Man and the Sea) romanının yazarı kimdir?
+Benzeri, oyunda vardı: Yaşlı Adam ve Deniz’in yazarı kimdir?
+
+COG_163. Sakarya Nehri hangi denize dökülür?
+Benzeri, pakette ikinci kez: Tuna Nehri hangi denize dökülür?
+
+SAN_141. 'Frankenstein' romanını henüz 19-20 yaşlarındayken yazan İngiliz yazar kimdir?
+Benzeri, oyunda vardı: Frankenstein romanının yazarı kimdir?
+
+GK_327. Dinamiti icat eden ve servetini bilimsel ödüllere bırakan İsveçli kimyager kimdir?
+Benzeri, oyunda vardı: Dinamiti icat eden, adına ödüller verilen bilim insanı kimdir?
+
+SAN_194. İspanya'da geçen, içinde ünlü 'Habanera' aryasının yer aldığı 'Carmen' operasını kim bestelemiştir?
+Benzeri, oyunda vardı: Carmen operasının bestecisi kimdir?
+
+GK_206. 'Çığlık' (The Scream) tablosunun Norveçli ressamı kimdir?
+Benzeri, oyunda vardı: Çığlık tablosu kime aittir?
+
+SAN_293. 'Tutunamayanlar' ve 'Tehlikeli Oyunlar' romanlarıyla Türk edebiyatında postmodernizmin öncüsü sayılan yazar kimdir?
+Benzeri, oyunda vardı: Tutunamayanlar romanının yazarı kimdir?
+
+GK_165. Ankara hangi yılda Türkiye'nin başkenti ilan edilmiştir?
+Benzeri, pakette ikinci kez: Türkiye Cumhuriyeti hangi yıl ilan edilmiştir?
+
+BIL_039. Oda sıcaklığında (25 °C) sıvı halde bulunan tek metal element hangisidir?
+Benzeri, oyunda vardı: Oda sıcaklığında sıvı hâlde bulunan metal hangisidir?
+
+TAR_253. Dünyanın ilk kadın savaş pilotu olarak tarihe geçen Atatürk'ün manevi kızı kimdir?
+Benzeri, pakette ikinci kez: Türkiye'de bilinen ilk kadın pilot ve dünyanın ilk kadın savaş pilotu kimdir?
+
+COG_156. Türkiye'nin en fazla ile komşu olan ili hangisidir?
+Benzeri, oyunda vardı: Türkiye’nin yüzölçümü en büyük ili hangisidir?
+
+SAN_274. Çivi veya tutkal kullanmadan, küçük geometrik ahşap parçaların birbirine geçmeli (zıvanalı) birleştirilmesiyle yapılan geleneksel ahşap işçiliği nedir?
+Benzeri, pakette ikinci kez: Ahşap parçaların çivi ve tutkal kullanılmadan birbirine geçirilerek geometrik desenler oluşturulmasıyla yapılan geleneksel Osmanlı ahşap sanatı hangisidir?
+
+SAN_229. 'Ruhların Kaçışı' (Spirited Away) ve 'Komşum Totoro' filmlerinin kurucusu olduğu Studio Ghibli'nin ünlü Japon animasyon yönetmeni kimdir?
+Benzeri, pakette ikinci kez: Japon animasyon (anime) sinemasının efsanevi stüdyosu 'Studio Ghibli'nin kurucusu ve 'Ruhların Kaçışı' filminin yönetmeni kimdir?
+
+GK_757. Bilgisayarlarda son yapılan işlemi geri almak için kullanılan evrensel klavye kısayolu hangisidir?
+Benzeri, pakette ikinci kez: Bilgisayarda açık olan tüm pencereleri veya son işlemi bir adım geri almak için kullanılan yaygın kısayol hangisidir?
+
+SAN_148. 'Hababam Sınıfı' dışında 'Karartma Geceleri' ve 'Sarı Yazma' eserlerinin de yazarı olan edebiyatçımız kimdir?
+Benzeri, oyunda vardı: Hababam Sınıfı’nın yazarı kimdir?
+
+GK_304. Yumurtlayarak çoğalan çok nadir memeli hayvanlardan biri hangisidir?
+Benzeri, oyunda vardı: Yumurtlayan memeli hangisidir?
+
+GK_893. Uçakların düşmesi halinde kazanın nedenini aydınlatmak için uçuş verilerini ve kokpit seslerini kaydeden, aslında parlak turuncu renkte olan cihazın halk arasındaki adı nedir?
+Benzeri, pakette ikinci kez: Uçakların uçuş verilerini ve kokpit seslerini kaydeden, kazalara dayanıklı turuncu renkli cihaza halk arasında ne ad verilir?
+
+GK_508. İskandinav mitolojisinde savaşta ölen cesur savaşçıların Valkürler tarafından götürüldüğü Odin'in büyük salonuna ne ad verilir?
+Benzeri, pakette ikinci kez: İskandinav mitolojisinde savaşta ölen cesur savaşçıların gittiğine inanılan büyük salonun adı nedir?
+
+SAN_188. 'Sihirli Flüt', 'Figaro'nun Düğünü' ve 'Türk Marşı' eserlerinin Avusturyalı bestecisi kimdir?
+Benzeri, pakette ikinci kez: 'Sihirli Flüt' ve 'Türk Marşı' (Rondo Alla Turca) eserlerinin bestecisi kimdir?
+
+COG_135. Kanada bayrağının ortasında hangi yaprak sembolü yer alır?
+Benzeri, oyunda vardı: Kanada bayrağındaki yaprak hangi ağacın yaprağıdır?
+
+TAR_123. Soyadı Kanunu hangi yıl kabul edilmiş ve Mustafa Kemal'e 'Atatürk' soyadı verilmiştir?
+Benzeri, oyunda vardı: Soyadı Kanunu hangi yıl kabul edildi?
+
+BIL_117. Satürn'ün yoğun bir atmosfere ve sıvı metan göllerine sahip en büyük uydusu hangisidir?
+Benzeri, oyunda vardı: Satürn’ün en büyük uydusu hangisidir?
+
+GK_308. Dünyadaki tüm memeliler içinde aktif olarak uçabilen tek grup hangisidir?
+Benzeri, oyunda vardı: Gerçek anlamda uçabilen tek memeli hangisidir?
+
+GK_1342. Modern elektrik şebekelerinde uzun mesafelere enerji iletiminde kullanılan Alternatif Akım (AC) sisteminin öncüsü Sırp asıllı mucit kimdir?
+Benzeri, pakette ikinci kez: Alternatif akımı (AC) savunup geliştirmesiyle bilinen ve modern elektrik şebekesinin öncüsü sayılan mucit kimdir?
+
+GK_1224. Küresel deniz ticaretinin yaklaşık %12'sinin geçtiği ve Akdeniz ile Kızıldeniz'i birbirine bağlayan stratejik su yolu hangisidir?
+Benzeri, pakette ikinci kez: Akdeniz ile Kızıldeniz'i birbirine bağlayan insan yapımı su yolu hangisidir?
+
+GK_1347. 1440'larda Avrupa'da hareketli metal harfli matbaayı geliştirerek kitapların hızla çoğalmasını ve bilginin yayılmasını sağlayan Alman mucit kimdir?
+Benzeri, pakette ikinci kez: Matbaayı Avrupa'da hareketli metal harflerle yaygınlaştıran mucit kimdir?
+
+GK_204. 'Savaş ve Barış' ile 'Anna Karenina' romanlarının yazarı kimdir?
+Benzeri, oyunda vardı: Savaş ve Barış romanının yazarı kimdir?
+
+SAN_230. 'Baba' (The Godfather) üçlemesinin ve 'Kıyamet' (Apocalypse Now) filminin Amerikalı yönetmeni kimdir?
+Benzeri, pakette ikinci kez: 1972 yapımı 'Baba' (The Godfather) filminin yönetmeni kimdir?
+
+SAN_199. Tekrarlanan ritmik bir tema üzerine enstrümanların giderek çoğaldığı ünlü 'Boléro' eserini kim bestelemiştir?
+Benzeri, pakette ikinci kez: 'Boléro' adlı sürekli tekrarlanan ritmi ve yükselen orkestrasyonuyla ünlü eserin Fransız bestecisi kimdir?
+
+SAN_219. 'Bohemian Rhapsody' şarkısıyla klasik opera yapısını rock müzikle birleştiren efsanevi grup hangisidir?
+Benzeri, oyunda vardı: Bohemian Rhapsody hangi grubun şarkısıdır?
+
+TAR_110. Sultanahmet Camii'ni (Mavi Cami) 17. yüzyılda inşa eden Mimar Sinan'ın öğrencisi kimdir?
+Benzeri, oyunda vardı: Sultanahmet Camii’nin mimarı kimdir?
+
+GK_270. Machu Picchu antik İnka şehri hangi Güney Amerika ülkesindedir?
+Benzeri, oyunda vardı: Machu Picchu hangi ülkededir?
+
+SAN_247. Darülbedayi'nin (İstanbul Şehir Tiyatroları) kurumsallaşmasında başrol oynayan ve 'Türk Tiyatrosunun Kurucusu' sayılan sanatçı kimdir?
+Benzeri, pakette ikinci kez: Türk tiyatrosunun modernleşmesinde büyük emeği geçen ve İstanbul Şehir Tiyatroları'nın (Darülbedayi) kurucu öncülerinden olan sanatçı kimdir?
+
+SAN_175. 'Kaplumbağa Terbiyecisi' ve 'Silah Taciri' tablolarının yanı sıra Arkeoloji Müzesi'nin kurucusu olan Osmanlı ressamı kimdir?
+Benzeri, pakette ikinci kez: 'Kaplumbağa Terbiyecisi' tablosu hangi Türk ressama aittir?
+
+GK_982. Akıllı telefonlarımızdaki konum bulma sistemi 'GPS'in açılımı nedir ve kaç uydu ağıyla çalışır?
+Benzeri, pakette ikinci kez: Akıllı cihazlarda konum belirlemek için uydulardan yararlanan 'GPS' sisteminin açılımı nedir?
+
+GK_357. Nasreddin Hoca fıkralarıyla bilinen ve türbesi Konya'nın hangi ilçesinde bulunan tarihi bilgindir?
+Benzeri, oyunda vardı: Nasreddin Hoca’nın türbesi hangi ilçededir?
+
+GK_343. Sıcak hava balonunu 1783 yılında ilk kez uçuran Fransız kardeşler kimlerdir?
+Benzeri, oyunda vardı: İlk sıcak hava balonunu uçurmalarıyla tanınan kardeşler kimlerdir?
+
+GK_977. Dünyanın en yüksek noktası Everest Dağı (8.848 m) hangi iki ülkenin sınırında yer almaktadır?
+Benzeri, oyunda vardı: Everest hangi iki ülkenin sınırındadır?
+
+GK_031. İlk Çağ'da parayı icat eden Anadolu uygarlığı hangisidir?
+Benzeri, oyunda vardı: Madeni parayı ilk kullanan uygarlık olarak bilinen hangisidir?
+
+GK_689. Uluslararası saat dilimlerinin başlangıç meridyeni olan Başlangıç Meridyeni (0°) Londra'nın hangi bölgesinden geçer?
+Benzeri, pakette ikinci kez: Dünya genelinde saat dilimlerinin başlangıç meridyeni (0 derece boylam) İngiltere'nin hangi gözlemevinden geçer?
+
+GK_530. Kendi küllerinden yeniden doğduğuna inanılan mitolojik efsanevi kuş hangisidir?
+Benzeri, pakette ikinci kez: Küllerinden yeniden doğmasıyla bilinen efsanevi ateş kuşu hangisidir?
+
+GK_213. 'Dört Mevsim' (The Four Seasons) konçertosunun İtalyan barok bestecisi kimdir?
+Benzeri, oyunda vardı: Dört Mevsim konçertoları hangi bestecinindir?
+
+GK_140. İsviçre'nin başkenti (fiili federal merkezi) hangi şehirdir?
+Benzeri, oyunda vardı: İsviçre’nin başkenti olarak kabul edilen şehir hangisidir?
+
+SPO_094. Olimpiyat meşalesi geleneksel olarak her Olimpiyat öncesinde nerede güneş ışınlarıyla yakılır?
+Benzeri, pakette ikinci kez: Olimpiyat meşalesi geleneksel olarak hangi ülkedeki antik Olimpia kentinde güneş ışığıyla yakılır?
+
+GK_329. Periyodik tabloyu elementlerin atom kütlelerine göre düzenleyerek oluşturan Rus kimyager kimdir?
+Benzeri, oyunda vardı: Periyodik tablonun ilk biçimlerinden birini hazırlayan Rus kimyacı kimdir?
+
+GK_579. Dijital fotoğraflarda ve ekranlarda görüntüyü oluşturan en küçük adreslenebilir renk noktasına ne ad verilir?
+Benzeri, pakette ikinci kez: Bir görüntüyü oluşturan en küçük dijital nokta birimine ne ad verilir?
+
+GK_894. Deniz seviyesinde gemilerin ve uçakların hızını ölçmek için kullanılan '1 Knot' saatte yaklaşık kaç kilometre hıza karşılık gelir?
+Benzeri, pakette ikinci kez: Denizcilikte gemilerin hızını ölçmek için kullanılan '1 Knot' yaklaşık saatte kaç deniz miline eşittir?
+
+GK_303. Uçamayan ancak çok iyi yüzebilen ve Güney Yarımküre'de yaşayan kuş türü hangisidir?
+Benzeri, oyunda vardı: Uçamayan kuş hangisidir?
+
+GK_1343. 1876 yılında ilk pratik telefonu icat ederek insanlık tarihinde sesli uzaktan iletişimi başlatan mucit kimdir?
+Benzeri, pakette ikinci kez: Telefonu icat eden mucit olarak kim bilinir?
+
+SPO_077. 'Cep Herkülü' lakabıyla tanınan ve üç farklı Olimpiyatta (1988, 1992, 1996) altın madalya kazanan Türk halterci kimdir?
+Benzeri, oyunda vardı: Cep Herkülü lakaplı haltercimiz kimdir?
+
+GK_1471. Kutup bölgesindeki tüm kutup ayıları doğal olarak nerede yaşar ve penguenlerle aynı doğal ortamda karşılaşırlar mı?
+Benzeri, oyunda vardı: Kutup ayıları doğada nerede yaşar?
+
+GK_184. Yetişkin bir insanda normalde kaç adet kalıcı diş bulunur (20 yaş dişleri dahil)?
+Benzeri, oyunda vardı: Yetişkin bir insanın ağzında yirmi yaş dişleriyle birlikte kaç diş bulunur?
+
+TAR_081. 46 yıl ile Osmanlı tarihinde en uzun süre tahtta kalan padişah kimdir?
+Benzeri, oyunda vardı: Osmanlı tahtında en uzun kalan padişah kimdir?
+
+GK_027. İstanbul hangi yıl fethedilmiştir?
+Benzeri, oyunda vardı: İstanbul hangi yıl Osmanlılar tarafından alındı?
+
+GK_900. Bir yıl içinde Güneş ışınlarının Ekvator'a dik düştüğü ve tüm dünyada gece ile gündüzün eşit (12'şer saat) olduğu iki tarihe ne ad verilir?
+Benzeri, pakette ikinci kez: Gece ile gündüz sürelerinin tüm dünyada eşitlendiği (12 saat gece - 12 saat gündüz) ekinoks tarihleri hangileridir?
+
+TAR_128. Türkiye NATO'ya hangi yılda üye olmuştur?
+Benzeri, pakette ikinci kez: Merkezi Brüksel'de bulunan Kuzey Atlantik Antlaşması Örgütü (NATO) hangi yılda kurulmuştur ve Türkiye hangi yılda üye olmuştur?
+
+SPO_071. Modern Olimpiyat Oyunları'nın ilki 1896 yılında hangi şehirde düzenlenmiştir?
+Benzeri, oyunda vardı: İlk modern Olimpiyat Oyunları hangi şehirde yapıldı?
+
+GK_1353. 1783 yılında Fransa'da sıcak havayla yükselen ilk insanlı balonu icat eden kardeşler kimlerdir?
+Benzeri, pakette ikinci kez: Sıcak hava balonunu 1783 yılında ilk kez uçuran Fransız kardeşler kimlerdir?
+
+GK_892. Bir pusulanın kırmızı ucu normal şartlarda daima hangi coğrafi yönü gösterir?
+Benzeri, pakette ikinci kez: Pusulanın ibresi normal şartlarda hangi yönü gösterir?
+
+GK_621. 'Yedinci Sanat' olarak da anılan sinemanın ilk gösterimini 1895'te Paris'te gerçekleştiren kardeşler kimlerdir?
+Benzeri, oyunda vardı: 1895’te Paris’te ilk ücretli film gösterimini yapan kardeşler kimlerdir?
+
+SAN_161. İtalyan Rönesansı'nın ünlü mermer 'Davut' (David) heykeli hangi sanatçıya aittir?
+Benzeri, oyunda vardı: Davut heykeli kime aittir?
+
+GK_1470. Dünyadaki tüm memeliler arasında uçabilen (süzülme değil, gerçek kanat çırparak uçabilen) tek memeli grubu hangisidir?
+Benzeri, oyunda vardı: Gerçek anlamda uçabilen tek memeli hangisidir?
+
+GK_523. Olimpos tanrılarının kanatlı sandaletler giyen habercisi, ayrıca ticaret ve yolcuların koruyucu tanrısı kimdir?
+Benzeri, pakette ikinci kez: Yunan mitolojisinde kanatlı sandaletleriyle tanınan tanrıların habercisi kimdir?
+
+GK_1198. Venedik Film Festivali'nde verilen en büyük ödül 'Altın Aslan', Berlin'de 'Altın Ayı' iken Cannes Film Festivali'nin en büyük ödülü hangisidir?
+Benzeri, pakette ikinci kez: Cannes Film Festivali'nde verilen en büyük ödülün adı nedir?
+
+GK_1401. Türkiye'de ilk kadın tiyatro oyuncusu olarak 1919 yılında 'Yamalar' oyununda sahneye çıkan cesur sanatçı kimdir?
+Benzeri, pakette ikinci kez: İlk Türk kadın tiyatro oyuncusu olarak kabul edilen sanatçı kimdir?
+
+GK_035. Fransız İhtilali hangi yılda başlamıştır?
+Benzeri, oyunda vardı: Fransız Devrimi hangi yıl başladı?
+
+GK_176. Güneş Sistemi'nde Kızıl Gezegen olarak bilinen gezegen hangisidir?
+Benzeri, oyunda vardı: Kızıl gezegen diye anılan hangisidir?
+
+GK_029. Malazgirt Meydan Muharebesi hangi yılda gerçekleşmiştir?
+Benzeri, oyunda vardı: Malazgirt Savaşı hangi yıl yapıldı?
+
+GK_197. Depremlerin büyüklüğünü ölçmek için kullanılan klasik ölçeklerden biri hangisidir?
+Benzeri, oyunda vardı: Depremlerin büyüklüğü hangi adla anılan ölçekle bilinir?
+
+GK_301. Karada yaşayan en hızlı hayvan hangisidir?
+Benzeri, oyunda vardı: Dünyanın en hızlı koşan kara hayvanı hangisidir?
+
+BIL_184. DNA hasar onarımı üzerine yaptığı çalışmalarla 2015 Nobel Kimya Ödülü'nü kazanan Türk bilim insanı kimdir?
+Benzeri, oyunda vardı: Kimya alanında 2015’te Nobel alan bilim insanımız kimdir?
+
+GK_462. 'Bozkırın Tezenesi' lakabıyla tanınan ünlü halk ozanımız ve bağlama ustamız kimdir?
+Benzeri, oyunda vardı: Bozkırın Tezenesi diye anılan sanatçı kimdir?
+
+GK_190. Hücrenin enerji santrali olarak bilinen organel hangisidir?
+Benzeri, oyunda vardı: Hücrede enerji üreten yapı hangisidir?
+
+GK_1496. Geleneksel olarak beyaz ve siyah tuşlardan oluşan bir standart konser piyanosunda toplam kaç adet tuş bulunur?
+Benzeri, oyunda vardı: Piyanonun beyaz ve siyah tuşlarının toplam sayısı standart olarak kaçtır?
+
+GK_1311. Mısır'da firavunların mezar anıtı olarak inşa edilen ve Antik Dünyanın Yedi Harikası'ndan günümüze ayakta kalan tek yapı hangisidir?
+Benzeri, pakette ikinci kez: Dünyanın yedi harikasından günümüze kadar ayakta kalmayı başaran tek yapı hangisidir?
+
+ERI_065. Görme engelliler sporlarından olup içinde zil bulunan topla oynanan ve Paralimpik Oyunları'nda yer alan takım sporu hangisidir?
+Benzeri, oyunda vardı: İçinde zil bulunan topla oynanan, görme engellilere özgü paralimpik spor hangisidir?
+
+GK_849. Dünyanın karada yaşayan en hızlı hayvanı (saatte 110-120 km hıza ulaşabilen) hangisidir?
+Benzeri, pakette ikinci kez: Karada yaşayan en hızlı hayvan hangisidir?
+
+GK_164. Dünyanın çevresini dolaşmak üzere yola çıkan ilk seferin lideri (Filipinler'de ölse de seferi başlatan) denizci kimdir?
+Benzeri, oyunda vardı: Dünyanın çevresini ilk kez dolaşan seferi başlatan denizci kimdir?
+
+GK_498. Türkiye'de acil durumlarda tek numara olarak hangi telefon numarası aranır?
+Benzeri, oyunda vardı: Türkiye’de acil çağrı numarası kaçtır?
+
+SAN_143. 'Dönüşüm' (Die Verwandlung) eserinde Gregor Samsa'nın bir sabah dev bir böceğe dönüşmesini anlatan yazar kimdir?
+Benzeri, oyunda vardı: Bir sabah böceğe dönüşen adamı anlatan Dönüşüm’ün yazarı kimdir?
+
+SPO_014. Bir futbol maçında normal sürede her bir takım sahaya en fazla kaç oyuncuyla çıkabilir?
+Benzeri, oyunda vardı: Bir futbol takımı sahaya kaç oyuncuyla çıkar?
+
+GK_1276. İnsan vücudundaki en büyük organ (alan ve ağırlık bakımından dış kaplama olarak) hangisidir?
+Benzeri, oyunda vardı: İnsan vücudunun en büyük organı hangisidir?
+
+BIL_061. Doğadaki en sert doğal mineral (Mohs sertlik ölçeğinde 10 değerine sahip) hangisidir?
+Benzeri, oyunda vardı: En sert doğal mineral hangisidir?
+
+TAR_006. Antik Mısır'da hükümdarlara verilen unvan nedir?
+Benzeri, oyunda vardı: Eski Mısır hükümdarlarına ne denirdi?
+
+GK_110. Yunan mitolojisinde şimşeklerin ve göklerin tanrısı kimdir?
+Benzeri, oyunda vardı: Yunan mitolojisinde tanrıların kralı kimdir?
+
+ERI_012. Apple cihazlarında (iPhone, iPad, Mac) yerleşik olarak bulunan ekran okuyucunun adı nedir?
+Benzeri, oyunda vardı: iPhone’un ekran okuyucusunun adı nedir?
+
+GK_879. Türkiye'de 'Öğretmenler Günü' her yıl hangi tarihte ve hangi olayın anısına kutlanır?
+Benzeri, pakette ikinci kez: Türkiye'de 'Öğretmenler Günü' her yıl hangi tarihte kutlanır?
+
+GK_949. Dünyanın en küçük bağımsız ülkesi (0.49 km² yüzölçümüyle) hangisidir?
+Benzeri, pakette ikinci kez: Dünyanın yüzölçümü bakımından en küçük ülkesi hangisidir?
+
+TAR_155. Ümit Burnu'nu dolaşarak 1498'de deniz yoluyla Hindistan'a ulaşan ilk Avrupalı denizci kimdir?
+Benzeri, oyunda vardı: Afrika’yı dolaşarak deniz yoluyla Hindistan’a ulaşan Portekizli kâşif kimdir?
+
+COG_194. Türkiye'nin toplam kaç ili vardır?
+Benzeri, oyunda vardı: Türkiye’de kaç il vardır?
+
+SAN_012. Altın varak kullanımıyla bilinen 'Öpücük' (The Kiss) tablosu hangi Avusturyalı ressama aittir?
+Benzeri, oyunda vardı: Öpücük adlı, altın yapraklarla süslü tablo hangi ressamındır?
+
+GK_175. Türkiye'de Harf İnkılabı (Yeni Türk Alfabesi'nin kabulü) hangi yıl yapılmıştır?
+Benzeri, oyunda vardı: Harf Devrimi hangi yıl yapıldı?
+
+GK_961. Dünyanın en yüksek şelalesi olan 'Angel Şelalesi' (979 metre) hangi Güney Amerika ülkesindedir?
+Benzeri, pakette ikinci kez: Dünyanın en büyük şelalesi olan Angel Şelalesi (en yüksek düşüşlü) hangi ülkededir?
+
+COG_236. Afrika kıtası ile Avrupa kıtasının birbirine en çok yaklaştığı (yaklaşık 14 km) yer neresidir?
+Benzeri, oyunda vardı: Avrupa ile Afrika’yı birbirinden ayıran boğaz hangisidir?
+
+SAN_186. 'Dört Mevsim' (Le quattro stagioni) keman konçertoları hangi Barok dönem İtalyan bestecisine aittir?
+Benzeri, pakette ikinci kez: 'Dört Mevsim' (The Four Seasons) konçertosunun İtalyan barok bestecisi kimdir?
+
+GK_061. Ses dalgaları hangi ortamda yayılamaz?
+Benzeri, oyunda vardı: Ses aşağıdakilerin hangisinde yayılmaz?
+
+GK_431. Sağlıklı bir insan hücresinde (üreme hücreleri hariç) toplam kaç kromozom bulunur?
+Benzeri, oyunda vardı: İnsanın vücut hücrelerinde genellikle kaç kromozom vardır?
+
+TAR_134. ABD'de insan hakları hareketinin lideri olup 1963'teki 'Bir Hayalim Var' (I Have a Dream) konuşmasıyla bilinen isim kimdir?
+Benzeri, oyunda vardı: “Bir hayalim var” konuşmasını yapan kimdir?
+
+GK_686. Dünyanın en yaygın uluslararası acil durum telefon numaralarından biri olup Avrupa Birliği ve Türkiye'de tüm acil servisleri tek çatı altında toplayan numara hangisidir?
+Benzeri, pakette ikinci kez: Türkiye'de acil durumlarda tek numara olarak hangi telefon numarası aranır?
+
+COG_062. Dünyanın en büyük çölü (soğuk çöller dahil edilirse Antarktika hariç en büyük sıcak çöl) hangisidir?
+Benzeri, oyunda vardı: Dünyanın en büyük sıcak çölü hangisidir?
+
+SAN_296. 'İnce Memed' dörtlemesiyle Çukurova insanını ve doğasını destansı bir dille anlatan yazar kimdir?
+Benzeri, oyunda vardı: İnce Memed romanının yazarı kimdir?
+
+GK_385. Kaya oyma mimarisiyle ünlü 'Petra Antik Kenti' hangi ülkededir?
+Benzeri, oyunda vardı: Kayalara oyulmuş Petra kenti hangi ülkededir?
+
+GK_064. Atmosferde en yüksek oranda bulunan gaz hangisidir?
+Benzeri, oyunda vardı: Havada en çok bulunan gaz hangisidir?
+
+SAN_191. 'Nocturne'leri, 'Polonez'leri ve neredeyse tüm eserlerini piyano için yazmış olan Polonyalı Romantik besteci kimdir?
+Benzeri, pakette ikinci kez: 19. yüzyılda 'Piyanonun Şairi' olarak anılan Polonyalı romantik dönem bestecisi kimdir?
+
+GK_1133. Tıpta kanser ve genetik hastalıkların tedavisinde devrim yaratan ve DNA'yı hassas biçimde kesip düzenleyebilen 'moleküler makas' teknolojisi hangisidir?
+Benzeri, pakette ikinci kez: Biyoteknolojide DNA'yı belirli noktalardan hassas şekilde kesip düzenlemeye yarayan ünlü 'gen makası' teknolojisinin adı nedir?
+
+SAN_134. Dünya edebiyatında 'İlahi Komedya' (Divina Commedia) eserinin yazarı İtalyan şair kimdir?
+Benzeri, oyunda vardı: İlahi Komedya’nın yazarı kimdir?
+
+GK_215. Geleneksel Türk tiyatrosunda 'Karagöz' oyununda başkarakterler kimlerdir?
+Benzeri, oyunda vardı: Karagöz’ün gölge oyunundaki arkadaşı kimdir?
+
+GK_038. TBMM (Türkiye Büyük Millet Meclisi) hangi tarihte açılmıştır?
+Benzeri, oyunda vardı: Türkiye Büyük Millet Meclisi hangi yıl açıldı?
+
+GK_1473. Tırtılın kozaya girip kelebeğe dönüşmesi gibi canlıların yaşam döngüsünde geçirdiği köklü biçim değişikliğine biyolojide ne ad verilir?
+Benzeri, pakette ikinci kez: Kelebeklerin hayat döngüsünde tırtıldan kelebeğe dönüşüm sürecine ne ad verilir?
+
+GK_052. Penisilini keşfederek tıp tarihinde devrim yaratan bilim insanı kimdir?
+Benzeri, oyunda vardı: Penisilini kim buldu?
+
+GK_1407. Türk kültüründe Nasreddin Hoca fıkralarıyla ünlenen ve her yıl Uluslararası Nasreddin Hoca Şenliği düzenlenen ilçe hangi ilimizdedir?
+Benzeri, pakette ikinci kez: Nasreddin Hoca fıkralarıyla bilinen ve türbesi Konya'nın hangi ilçesinde bulunan tarihi bilgindir?
+
+SPO_252. Voleybol sahasında her takımda aynı anda kaç oyuncu sahada yer alır?
+Benzeri, oyunda vardı: Voleybolda bir takım sahada kaç oyuncuyla oynar?
+
+SAN_135. Dünya edebiyatında 'Faust' eserinin yazarı olan ünlü Alman yazar ve düşünür kimdir?
+Benzeri, oyunda vardı: Faust’un yazarı kimdir?
+
+GK_328. X-ışınlarını (Röntgen ışınlarını) 1895'te keşfeden fizikçi kimdir?
+Benzeri, oyunda vardı: X ışınlarını bulan bilim insanı kimdir?
+
+GK_418. 1957'de uzaya fırlatılan ilk yapay uydunun adı nedir?
+Benzeri, oyunda vardı: Uzaya gönderilen ilk yapay uydu hangisidir?
+
+GK_180. Yer çekimi yasasını formüle eden ünlü bilim insanı kimdir?
+Benzeri, oyunda vardı: Yerçekimi yasasını ortaya koyan bilim insanı kimdir?
+
+GK_1390. 1513 yılında çizdiği dünya haritasıyla Amerika kıtasını ve Güney Yarımküre kıyılarını şaşırtıcı doğrulukla gösteren ünlü Osmanlı denizcisi ve haritacısı kimdir?
+Benzeri, oyunda vardı: 1513 tarihli ünlü dünya haritasını çizen denizci kimdir?
+
+GK_761. Web sitelerinde adresin başında bulunan ve bağlantının şifreli olduğunu gösteren kilit simgesinin karşılığı olan protokol hangisidir?
+Benzeri, pakette ikinci kez: İnternet sitelerinin güvenliğini ve veri şifrelemesini gösteren adres başlangıcı hangisidir?
+
+GK_053. Nobel Ödülü'nü iki farklı bilim dalında (Fizik ve Kimya) kazanan ilk kişi kimdir?
+Benzeri, oyunda vardı: Radyoaktivite çalışmalarıyla iki Nobel alan bilim insanı kimdir?
+
+BIL_062. Ozon tabakasını oluşturan ozon molekülünün kimyasal formülü nedir?
+Benzeri, oyunda vardı: Ozonun kimyasal formülü nedir?
+
+TAR_077. İstanbul'un fethi sırasında gemilerin karadan yürütülmesini sağlayan Osmanlı padişahı kimdir?
+Benzeri, oyunda vardı: İstanbul’u fetheden padişah kimdir?
+
+TAR_060. Türk edebiyatının ilk yazılı örneği olarak kabul edilen ve Yusuf Has Hacib tarafından yazılan eser hangisidir?
+Benzeri, pakette ikinci kez: 11. yüzyılda Yusuf Has Hacib tarafından Karahanlı hükümdarı Tabgaç Buğra Han'a sunulan ve 'Mutluluk Veren Bilgi' anlamına gelen siyasetname türündeki ünlü eser hangisidir?
+
+GK_881. Güneş sistemimizde Dünya'ya en yakın yıldız hangisidir?
+Benzeri, pakette ikinci kez: Dünya'ya en yakın yıldız hangisidir?
+
+SAN_129. Cumhuriyet dönemi Türk şiirinde 'Garip' akımının (Birinci Yeni) üç kurucu şairi kimlerdir?
+Benzeri, oyunda vardı: Garip akımının öncü şairi kimdir?
+
+GK_198. Elmas ve grafit hangi elementin farklı kristal yapılarıdır (allotroplarıdır)?
+Benzeri, oyunda vardı: Elmas hangi elementten oluşur?
+
+GK_392. Türkiye'nin en uzun nehri (tamamı ülke sınırları içinde akan) hangisidir?
+Benzeri, oyunda vardı: Tamamı Türkiye sınırları içinde kalan en uzun akarsu hangisidir?
+
+GK_1386. Anadolu'da 'Sevelim, sevilelim, dünya kimseye kalmaz' ve 'Yaratılanı severim Yaratandan ötürü' dizeleriyle tanınan 13. yüzyıl Türk halk şairi ve mutasavvıfı kimdir?
+Benzeri, pakette ikinci kez: 'Sevgi, hoşgörü ve insanlık' temalı dizeleriyle tanınan 13. yüzyıl Anadolu mutasavvıfı ve şairi kimdir?
+
+TAR_040. İlk Türk devletlerinde devlet işlerinin görüşülüp karara bağlandığı meclise ne ad verilirdi?
+Benzeri, pakette ikinci kez: Eski Türk devletlerinde devlet işlerinin görüşüldüğü, boy beylerinin katıldığı meclise ve aynı zamanda şölenli toplantılara verilen ad nedir?
+
+GK_1389. 17. yüzyılda kaleme aldığı 10 ciltlik 'Seyahatname' eseriyle Osmanlı coğrafyasından Avrupa'ya kadar gezdiği yerleri anlatan ünlü Türk gezgini kimdir?
+Benzeri, oyunda vardı: Seyahatname adlı eseriyle tanınan gezgin kimdir?
+
+SPO_149. Buz hokeyinde oyuncuların sopalarıyla vurup kaleye sokmaya çalıştıkları sert kauçuk diske ne ad verilir?
+Benzeri, pakette ikinci kez: Buz hokeyi maçlarında oyuncuların disk yerine vurduğu sert kauçuk nesneye ne ad verilir?
+
+GK_121. Mors alfabesinde 'SOS' acil yardım sinyali nasıl kodlanır?
+Benzeri, oyunda vardı: Mors alfabesinde S harfi nasıl yazılır?
+
+TAR_166. Napolyon Bonapart'ın 1815 yılında kesin olarak yenildiği ve sürgüne gönderildiği son büyük savaş hangisidir?
+Benzeri, oyunda vardı: Napolyon son büyük yenilgisini hangi savaşta aldı?
+
+BIL_115. 2006 yılında Uluslararası Astronomi Birliği (IAU) tarafından 'cüce gezegen' sınıfına alınan gök cismi hangisidir?
+Benzeri, oyunda vardı: 2006’da gezegen sayılmaktan çıkarılıp cüce gezegen kabul edilen hangisidir?
+
+GK_502. Yunan mitolojisinde elinde üç dişli yabası (trident) bulunan denizler ve depremler tanrısı kimdir?
+Benzeri, pakette ikinci kez: Yunan mitolojisinde denizlerin tanrısı kimdir?
+
+SPO_134. Geleneksel Türk yağlı güreşlerinin 14. yüzyıldan beri kesintisiz düzenlenen en büyük organizasyonu Kırkpınar Yağlı Güreşleri hangi ilimizde yapılır?
+Benzeri, oyunda vardı: Kırkpınar hangi ilimizdedir?
+
+TAR_039. Avrupa Hun Devleti'nin en güçlü hükümdarı olan ve Avrupalıların 'Tanrının Kırbacı' dediği lider kimdir?
+Benzeri, oyunda vardı: Avrupa’ya akınlarıyla tanınan Hun hükümdarı kimdir?
+
+BIL_098. Doğal seçilim yoluyla evrim kuramını 'Türlerin Kökeni' kitabıyla ortaya koyan doğa bilimci kimdir?
+Benzeri, oyunda vardı: Evrim kuramı kiminle anılır?
+
+COG_232. Dünyanın en büyük kara ülkesi (yüzölçümü bakımından 1. sırada) hangisidir?
+Benzeri, oyunda vardı: Yüzölçümü en büyük ülke hangisidir?
+
+GK_885. Ay'a ilk kez ayak basan insan olan Neil Armstrong, 20 Temmuz 1969'da hangi uzay göreviyle Ay'a inmiştir?
+Benzeri, oyunda vardı: İnsanları Ay’a ilk indiren uzay görevi hangisidir?
+
+SAN_153. 1937'de İspanya İç Savaşı'ndaki bombardımanı anlatan siyah-beyaz 'Guernica' tablosunu kim yapmıştır?
+Benzeri, oyunda vardı: Guernica tablosu kime aittir?
+
+GK_1326. İtalya'nın güneyindeki Vezüv Yanardağı'nın MS 79 yılındaki patlamasıyla küller altında kalarak adeta zaman kapsülü gibi korunan antik Roma şehri hangisidir?
+Benzeri, oyunda vardı: Vezüv Yanardağı’nın patlamasıyla küller altında kalan kent hangisidir?
+
+BIL_170. Bir dik açının ölçüsü kaç derecedir?
+Benzeri, oyunda vardı: Dik açı kaç derecedir?
+
+GK_118. Truva (Troya) Savaşı'nın anlatıldığı 'İlyada' destanının ozanı kimdir?
+Benzeri, oyunda vardı: İlyada destanı kime mal edilir?
+
+GK_1020. '7'den 77'ye' televizyon programı ve 'Dağlar Dağlar', 'Gülpembe', 'Arkadaşım Eşek' şarkılarıyla hafızalara kazınan Türk rock ve pop müzik sanatçısı kimdir?
+Benzeri, pakette ikinci kez: Anadolu rock müziğinin öncülerinden olan ve 'Gülpembe', 'Dağlar Dağlar' şarkılarıyla bilinen sanatçı kimdir?
+
+GK_161. Osmanlı Devleti'nde 'Kanuni' unvanıyla bilinen padişah kimdir?
+Benzeri, oyunda vardı: Osmanlı tahtında en uzun kalan padişah kimdir?
+
+SAN_239. 2014 yılında 'Kış Uykusu' filmiyle Cannes'da Altın Palmiye kazanan Türk yönetmen kimdir?
+Benzeri, pakette ikinci kez: Nuri Bilge Ceylan'ın 2014'te Altın Palmiye kazandığı filmi hangisidir?
+
+GK_505. İskandinav mitolojisinde elinde Mjölnir adlı çekici taşıyan gök gürültüsü tanrısı kimdir?
+Benzeri, pakette ikinci kez: İskandinav mitolojisinde gök gürültüsü tanrısı Thor'un çekicinin adı nedir?
+
+TAR_059. Selçuklularda esnaf ve zanaatkarların mesleki ahlak, kalite ve dayanışma teşkilatı (Anadolu'da Ahi Evran tarafından kurulan) nedir?
+Benzeri, pakette ikinci kez: Anadolu'da esnaf dayanışmasını, meslek ahlakını ve kalite standartlarını düzenleyen 'Ahilik' teşkilatının kurucusu kimdir?
+
+GK_305. Ahtapotların normalde kaç kalbi vardır?
+Benzeri, oyunda vardı: Ahtapotun kaç kalbi vardır?
+
+GK_246. Sismoloji bilimi neyi inceler?
+Benzeri, oyunda vardı: Depremleri inceleyen bilim dalı hangisidir?
+
+GK_381. Atlas Okyanusu ile Büyük Okyanus'u birbirine bağlayan kanal hangisidir?
+Benzeri, oyunda vardı: Panama Kanalı hangi iki okyanusu birleştirir?
+
+SAN_237. Türk sinemasının ilk Altın Ayı ödülünü 1964'te 'Susuz Yaz' filmiyle kazanan yönetmen kimdir?
+Benzeri, pakette ikinci kez: 1964 Berlin Film Festivali'nde 'Altın Ayı' ödülünü kazanarak Türk sinemasına ilk büyük uluslararası ödülü getiren Metin Erksan filmi hangisidir?
+
+GK_160. Türkiye'de 30 Ağustos hangi adla resmi bayram olarak kutlanır?
+Benzeri, oyunda vardı: Zafer Bayramı hangi gün kutlanır?
+
+GK_109. Gökkuşağında geleneksel olarak kaç renk sayılır?
+Benzeri, oyunda vardı: Gökkuşağında kaç renk sayılır?
+
+GK_698. Mors alfabesinde uluslararası yardım çağrısı olan 'SOS' sinyali nasıl kodlanır?
+Benzeri, pakette ikinci kez: Mors alfabesinde 'SOS' acil yardım sinyali nasıl kodlanır?
+
+GK_107. 2000 yılında UEFA Kupası'nı kazanan ilk ve tek Türk futbol kulübü hangisidir?
+Benzeri, oyunda vardı: Galatasaray UEFA Kupası’nı hangi yıl kazandı?
+
+GK_550. Kablosuz kısa mesafe veri aktarımı standardı olan 'Bluetooth' adını tarihteki hangi 10. yüzyıl Danimarka ve Norveç kralından almıştır?
+Benzeri, pakette ikinci kez: Kablosuz kısa mesafe veri aktarımı sağlayan 'Bluetooth' teknolojisi adını kimden almıştır?
+
+SAN_246. 1914'te 'Ayastefanos'taki Rus Abidesinin Yıkılışı' adlı belgeseli çekerek Türk sinemasının ilk filmini yaptığı kabul edilen isim kimdir?
+Benzeri, pakette ikinci kez: Türk sinema tarihinin ilk sesli ve renkli değil, 1914 yılında Fuat Uzkınay tarafından çekilen ilk Türk belgesel filmi hangisidir?
+
+COG_265. Fransa'nın başkenti Paris'in içinden geçen ünlü nehir hangisidir?
+Benzeri, oyunda vardı: Paris’in içinden geçen nehir hangisidir?
+
+GK_468. 'Vatan Şairi' olarak bilinen Namık Kemal'in ilk sahnelenen tiyatro eseri hangisidir?
+Benzeri, pakette ikinci kez: 'Vatan Yahut Silistre' oyununun yazarı olan Tanzimat dönemi şairi ve yazarı kimdir?
+
+BIL_128. Yaklaşık her 75-76 yılda bir Dünya yakınlarından geçen ünlü kuyruklu yıldız hangisidir?
+Benzeri, oyunda vardı: Halley Kuyruklu Yıldızı Dünya’dan yaklaşık kaç yılda bir görülür?
+
+GK_060. İnsan kalbi normalde kaç odacıktan oluşur?
+Benzeri, oyunda vardı: İnsan kalbinde kaç odacık vardır?
+
+COG_091. İtalya'nın şekli haritada neye benzetilir?
+Benzeri, oyunda vardı: Haritadaki biçimi çizmeye benzetilen ülke hangisidir?
+
+GK_1069. Kuşlar dünyasında gece görüşü ve sessiz uçuşuyla bilinen, başını yaklaşık 270 derece döndürebilen yırtıcı kuş hangisidir?
+Benzeri, pakette ikinci kez: Baykuşlar en çok hangi özelliğe sahip yırtıcı kuşlardandır?
+
+GK_1210. Merkezi Paris'te olan ve dünya kültür mirası ile eğitim/bilim alanlarında çalışan BM kuruluşu hangisidir?
+Benzeri, pakette ikinci kez: UNESCO kuruluşunun temel çalışma alanları nelerdir?
+
+GK_582. İnternet ağında alan adlarını (örneğin google.com) bilgisayarların anladığı sayısal IP adreslerine çeviren sistemin adı nedir?
+Benzeri, pakette ikinci kez: Alan adlarını (örneğin google.com) bilgisayarların anlayacağı IP adreslerine çeviren internet rehber sistemi nedir?
+
+GK_066. İstiklal Marşı'mızın şairi kimdir?
+Benzeri, oyunda vardı: İstiklal Marşı’nın şairi kimdir?
+
+GK_036. Mimar Sinan'ın 'ustalık eserim' dediği cami hangisidir?
+Benzeri, oyunda vardı: Selimiye Camii’nin mimarı kimdir?
+
+GK_859. Boynu çok uzun olmasına rağmen bir zürafanın boynundaki omur sayısı (7 adet) hangi memelinin boyun omuru sayısıyla aynıdır?
+Benzeri, pakette ikinci kez: Zürafaların boyunlarında kaç adet boyun omuru bulunur (insandakiyle aynıdır)?
+
+SAN_043. Bir orkestrayı elindeki bagetle yöneten kişiye ne ad verilir?
+Benzeri, pakette ikinci kez: Klasik Batı müziğinde bir orkestrayı elindeki küçük bagetle yöneten kişiye ne ad verilir?
+
+GK_380. Akdeniz ile Kızıldeniz'i birbirine bağlayan insan yapımı su yolu hangisidir?
+Benzeri, oyunda vardı: Süveyş Kanalı hangi iki denizi birleştirir?
+
+GK_276. Kayısı üretimiyle dünyaca ünlü ilimiz hangisidir?
+Benzeri, oyunda vardı: Malatya hangi meyveyle ünlüdür?
+
+GK_877. Dünyaca ünlü Nobel Ödülleri'nin vasiyetiyle kurulduğu İsveçli kimyager Alfred Nobel en çok hangi icadıyla servet kazanmıştır?
+Benzeri, pakette ikinci kez: Dinamiti icat eden ve servetini bilimsel ödüllere bırakan İsveçli kimyager kimdir?
+
+GK_494. Hangi ayda 4 yılda bir (artık yıllarda) 29 gün bulunur?
+Benzeri, oyunda vardı: Şubat ayı artık yıllarda kaç gün çeker?
+
+GK_227. Formula 1 yarışlarında yarışın bittiğini gösteren bayrak hangisidir?
+Benzeri, oyunda vardı: Motor yarışlarında damalı bayrak ne anlama gelir?
+
+TAR_150. Atatürk'ün 'Hayatta en hakiki mürşit ilimdir' sözü neye verilen önemi vurgular?
+Benzeri, pakette ikinci kez: Türkiye Cumhuriyeti'nin kurucusu Mustafa Kemal Atatürk'ün 'Hayatta en hakiki mürşit ilimdir' sözü neyi vurgulamaktadır?
+
+GK_1306. Kamboçya'da bulunan ve dünyanın en büyük dini anıt kompleksi sayılan 12. yüzyıl tapınağı hangisidir?
+Benzeri, oyunda vardı: Angkor Wat tapınağı hangi ülkededir?
+
+SAN_282. 'Dönüşüm' (Die Verwandlung) ve 'Dava' eserleriyle modern insanın yabancılaşmasını anlatan Prag doğumlu yazar kimdir?
+Benzeri, pakette ikinci kez: 'Dönüşüm' (Die Verwandlung) eserinde Gregor Samsa'nın bir sabah dev bir böceğe dönüşmesini anlatan yazar kimdir?
+
+BIL_221. Yer altındaki sıcak erimiş kaya kütlesine (magmaya) yeryüzüne çıktığında ne ad verilir?
+Benzeri, oyunda vardı: Yanardağdan yeryüzüne çıkan erimiş kayaya ne denir?
+
+SAN_160. Vatikan'daki Sistina Şapeli'nin tavan fresklerini ve 'Adem'in Yaratılışı' sahnesini kim yapmıştır?
+Benzeri, oyunda vardı: Sistina Şapeli’nin tavanındaki resimler kime aittir?
+
+BIL_101. Bitkilere yeşil rengini veren ve fotosentezde ışık enerjisini soğuran pigment nedir?
+Benzeri, oyunda vardı: Yapraklara yeşil rengini veren madde hangisidir?
+
+GK_178. Kaldırma kuvveti ilkesini ('Evreka!' sözüyle anılan) bulan Antik Yunan bilgini kimdir?
+Benzeri, oyunda vardı: Hamamda suyun kaldırma kuvvetini bulup “Evreka” dediği anlatılan bilgin kimdir?
+
+SPO_003. Türkiye A Milli Futbol Takımı, 2002 FIFA Dünya Kupası'nda hangi dereceyi elde etmiştir?
+Benzeri, oyunda vardı: Türkiye futbolda 2002 Dünya Kupası’nı kaçıncı bitirdi?
+
+GK_1230. Küresel ısınmaya yol açan başlıca sera gazlarından ikisi hangileridir?
+Benzeri, pakette ikinci kez: Atmosferde sıcaklık ve ısıyı tutarak Dünya'nın aşırı soğumasını önleyen ancak aşırı artışı küresel ısınmaya yol açan gazlardan başlıcaları hangileridir?
+
+GK_135. Brezilya'nın resmi dili nedir?
+Benzeri, oyunda vardı: Brezilya’da en çok konuşulan dil hangisidir?
+
+SPO_005. Avrupa kupalarında kupa kazanan tek Türk futbol kulübü hangisidir?
+Benzeri, pakette ikinci kez: 2000 yılında UEFA Kupası'nı kazanan ilk ve tek Türk futbol kulübü hangisidir?
+
+GK_264. Meksika'nın resmi dili nedir?
+Benzeri, oyunda vardı: Meksika’da en çok konuşulan dil hangisidir?
+
+GK_466. Yaylı çalgılar ailesinin en küçük ve en tiz sesli üyesi hangisidir?
+Benzeri, oyunda vardı: Aşağıdaki yaylı çalgılardan sesi en ince olan hangisidir?
+
+GK_1341. Karanlıkta parlayan basit bir ampulün öncüsü değil; 1879'da uzun ömürlü ticari akkor flamanlı ampulü geliştirerek dünyayı aydınlatan mucit kimdir?
+Benzeri, pakette ikinci kez: Elektrik ampulünün yaygınlaşmasında ve ticari gelişiminde en çok bilinen mucit kimdir?
+
+SPO_010. FIFA Dünya Kupası'nda 1930'daki ilk turnuvanın ev sahibi ve ilk şampiyonu olan ülke hangisidir?
+Benzeri, oyunda vardı: Futbolda ilk Dünya Kupası’na hangi ülke ev sahipliği yaptı?
+
+TAR_258. 13. yüzyılda tüm Moğol kabilelerini birleştirerek tarihin en büyük bitişik kara imparatorluğunu kuran lider kimdir?
+Benzeri, oyunda vardı: Moğol İmparatorluğu’nun kurucusu kimdir?
+
+GK_105. Satrançta oyunun başında her iki oyuncunun toplam kaç taşı vardır?
+Benzeri, oyunda vardı: Satrançta her oyuncu kaç taşla başlar?
+
+SAN_049. 'Fındıkkıran' (The Nutcracker) ve 'Kuğu Gölü' balelerinin ünlü Rus bestecisi kimdir?
+Benzeri, oyunda vardı: Kuğu Gölü balesinin bestecisi kimdir?
+
+COG_056. Dünyadaki tüm kıtalar arasında yüzölçümü en büyük olanı hangisidir?
+Benzeri, oyunda vardı: Yüzölçümü en büyük kıta hangisidir?
+
+GK_850. Dünyada şimdiye kadar yaşamış (dinozorlar dahil) en büyük hayvan türü hangisidir?
+Benzeri, oyunda vardı: Yaşayan en büyük hayvan hangisidir?
+
+GK_488. Bir ton kaç kilograma eşittir?
+Benzeri, oyunda vardı: Bir kilogram kaç gramdır?
+
+GK_975. Dünyanın en hızlı kara hayvanı çita iken, dalışta saatte 300 km'nin (320-389 km/s) üzerine çıkarak dünyanın en hızlı canlısı unvanını alan kuş hangisidir?
+Benzeri, oyunda vardı: Dalışta en hızlı olan kuş hangisidir?
+
+SPO_114. Voleybolda ilk dört set kaç sayı üzerinden oynanır ve en az kaç fark gerekir?
+Benzeri, oyunda vardı: Voleybolda bir set kaç sayıda biter?
+
+TAR_133. Güney Afrika'da ırk ayrımcılığına (Apartheid) karşı 27 yıl hapis yattıktan sonra ülkenin ilk siyahi devlet başkanı olan lider kimdir?
+Benzeri, oyunda vardı: Güney Afrika’nın ilk siyahi cumhurbaşkanı kimdir?
+
+BIL_147. Hangi gezegenin atmosferi çok kalın karbondioksit tabakasıyla kaplı olduğu için Güneş'e en yakın olmamasına rağmen en sıcak gezegendir?
+Benzeri, oyunda vardı: Güneş sisteminin en sıcak gezegeni hangisidir?
+
+GK_860. Avustralya'da yaşayan ve memeli olmasına rağmen yumurtlayarak üreyen iki canlı grubu (tek delikliler) hangileridir?
+Benzeri, oyunda vardı: Yumurtlayan memeli hangisidir?
+
+SPO_040. Bir futbol sahasının uluslararası standartlara göre penaltı noktası ile kale çizgisi arasındaki mesafe kaç metredir?
+Benzeri, oyunda vardı: Futbolda penaltı noktası kaleye yaklaşık kaç metre uzaktadır?
+
+GK_1329. Norveç kıyılarında buzulların derin vadileri oyması sonucu oluşan ve deniz suyunun içeri dolmasıyla meydana gelen dik yamaçlı dar körfezlere ne ad verilir?
+Benzeri, pakette ikinci kez: İskandinav Yarımadası'nda buzulların aşındırmasıyla oluşmuş derin ve dik yamaçlı deniz körfezlerine ne ad verilir?
+
+GK_668. Dünyanın en pahalı baharatı olarak bilinen ve Crocus sativus çiçeğinin tepeciklerinden elde edilen baharat hangisidir?
+Benzeri, oyunda vardı: Bir çiçekten elle toplanan, en pahalı baharat olarak bilinen hangisidir?
+
+GK_041. II. Dünya Savaşı hangi yıllar arasında gerçekleşmiştir?
+Benzeri, oyunda vardı: İkinci Dünya Savaşı hangi yıl başladı?
+
+ERI_206. Dünyada 4 Ocak günü neyin anısına 'Dünya Braille Günü' olarak kutlanmaktadır?
+Benzeri, oyunda vardı: Dünya Braille Günü hangi tarihtedir?
+
+GK_515. Girit Adası'ndaki labirentte hapsedilen yarı insan yarı boğa yaratığa ne ad verilir?
+Benzeri, pakette ikinci kez: Yunan mitolojisinde başı insan, gövdesi boğa veya yarı insan yarı at (Sentor) gibi figürlerden oluşan Labirent'teki boğa başlı yaratığın adı nedir?
+
+SPO_221. Yaz Olimpiyatları normal şartlarda kaç yılda bir düzenlenir?
+Benzeri, pakette ikinci kez: Modern Olimpiyat Oyunları kaç yılda bir düzenlenir?
+
+BIL_060. Kuru buz hangi gazın katılaşmış halidir?
+Benzeri, oyunda vardı: Kuru buz hangi maddenin katı hâlidir?
+
+GK_153. I. Dünya Savaşı hangi yıllar arasında yaşanmıştır?
+Benzeri, oyunda vardı: Birinci Dünya Savaşı hangi yıl bitti?
+
+GK_156. Tarihte ilk kez 1071 Malazgirt Savaşı'ndan sonra Anadolu'nun kapılarını Türklere açan Büyük Selçuklu hükümdarı kimdir?
+Benzeri, oyunda vardı: Malazgirt Savaşı’nda Selçuklu ordusunun başında kim vardı?
+
+GK_1061. Türkiye'de 'Kayseri' denince akla gelen hamur işi ve et ürünü ikilisi hangileridir?
+Benzeri, pakette ikinci kez: Kayseri ile özdeşleşmiş iki ünlü lezzet hangisidir?
+
+BIL_137. Güneş Sistemi'nin en dışındaki buz devi olan ve çok şiddetli rüzgarlarıyla bilinen mavi gezegen hangisidir?
+Benzeri, oyunda vardı: Güneşe en uzak gezegen hangisidir?
+
+SPO_111. Su topu (Water Polo) maçında her takımda kaleci dahil aynı anda suda kaç oyuncu bulunur?
+Benzeri, oyunda vardı: Su topunda bir takım, kaleciyle birlikte suda kaç oyuncuyla oynar?
+
+SAN_276. Osmanlı döneminde gölge ve perspektif olmadan, olayları kitap sayfalarında betimleyen resim sanatına ve ustasına (örneğin Levni, Matrakçı Nasuh) verilen adlar nelerdir?
+Benzeri, pakette ikinci kez: Perspektif ve ışık-gölge kullanılmadan kitap sayfalarına yapılan küçük boyutlu, detaylı geleneksel resim sanatına ne ad verilir?
+
+GK_733. Web sayfalarının renk, yazı tipi ve yerleşim gibi görsel tasarımını belirlemek için HTML ile birlikte kullanılan stil dili hangisidir?
+Benzeri, pakette ikinci kez: Bir web sayfasının görsel tasarımını (renkler, yazı tipleri, düzen) belirlemek için kullanılan dil hangisidir?
+
+GK_102. Olimpiyat oyunlarında halter branşında üst üste 3 altın madalya kazanan efsanevi Türk sporcumuz kimdir?
+Benzeri, oyunda vardı: Cep Herkülü lakaplı haltercimiz kimdir?
+
+GK_1351. 1928 yılında laboratuvarındaki bakteri kültürü kabında tesadüfen oluşan küfün bakterileri öldürdüğünü görerek ilk antibiyotik olan Penisilin'i keşfeden İskoç bilim insanı kimdir?
+Benzeri, pakette ikinci kez: Penisilini keşfederek tıp tarihinde devrim yaratan bilim insanı kimdir?
+
+GK_369. Atmosfer basıncını ölçmek için kullanılan alete ne ad verilir?
+Benzeri, oyunda vardı: Hava basıncını ölçen aletin adı nedir?
+
+GK_032. Kurtuluş Savaşı'nı başlatan tarih olarak kabul edilen Mustafa Kemal Atatürk'ün Samsun'a çıkışı hangi tarihtedir?
+Benzeri, oyunda vardı: Atatürk Samsun’a hangi yıl çıktı?
+
+GK_1369. Uçakların kanatlarında (üst yüzeyi kavisli, alt yüzeyi daha düz) kaldırma kuvveti oluşmasını açıklayan ve akışkanın hızı arttıkça basıncının düştüğünü belirten fizik ilkesi hangisidir?
+Benzeri, pakette ikinci kez: Bir uçağın kanatlarının havada kaldırma kuvveti oluşturmasını açıklayan temel akışkanlar mekaniği ilkesi kime aittir?
+
+GK_200. Hangi vitamin özellikle güneş ışığı yardımıyla insan derisinde sentezlenir?
+Benzeri, oyunda vardı: Güneş ışığı derimizde hangi vitaminin yapılmasını sağlar?
+
+GK_037. Yazıyı icat eden uygarlık hangisidir?
+Benzeri, oyunda vardı: Çivi yazısını bulan uygarlık hangisidir?
+
+GK_099. Bir futbol maçında her takım sahada kaleci dahil kaç oyuncuyla yer alır?
+Benzeri, oyunda vardı: Bir futbol takımı sahaya kaç oyuncuyla çıkar?
+
+GK_1420. Türkiye'de 'Çay' tarımının 1920'lerden itibaren Zihni Derin öncülüğünde başarıyla başlatıldığı ve bugün üretimin çok büyük kısmının yapıldığı ilimiz hangisidir?
+Benzeri, pakette ikinci kez: Çay üretiminin Türkiye'deki ana merkezi hangi ilimizdir?
+
+GK_1352. 1903 yılında Kuzey Karolina'daki Kitty Hawk'ta tarihin ilk kontrollü ve motorlu uçağıyla (Wright Flyer) 12 saniyelik ilk uçuşu gerçekleştiren kardeşler kimlerdir?
+Benzeri, pakette ikinci kez: Uçağı ilk kez motorlu ve kontrollü şekilde uçuran kardeşler kimlerdir?
+
+ERI_077. Kaldırımlarda görme engelli bireylerin bastonlarıyla ve ayak tabanlarıyla hissederek güvenli rotayı ve durma noktasını anlamalarını sağlayan sarı renkli kabartmalı zemin kaplamasına ne ad verilir?
+Benzeri, oyunda vardı: Kaldırımlarda görme engelliler için bulunan kabartmalı yola ne denir?
+
+GK_285. İskender kebap hangi şehrimizin mutfağından doğmuştur?
+Benzeri, oyunda vardı: İskender kebabı hangi ilimizle anılır?
+
+GK_242. Romen rakamlarında 'L' harfi hangi sayıyı ifade eder?
+Benzeri, oyunda vardı: Roma rakamıyla L kaçtır?
+
+BIL_118. Dünyamızı da içinde barındıran sarmal galaksinin adı nedir?
+Benzeri, oyunda vardı: İçinde bulunduğumuz gökadanın adı nedir?
+
+BIL_025. Ses şiddetini (gürlüğünü) ifade etmek için günlük hayatta en yaygın kullanılan birim nedir?
+Benzeri, oyunda vardı: Ses düzeyi hangi birimle ölçülür?
+
+GK_077. '1984' ve 'Hayvan Çiftliği' kitaplarının yazarı kimdir?
+Benzeri, oyunda vardı: Bin Dokuz Yüz Seksen Dört romanının yazarı kimdir?
+
+GK_1387. 'Ne olursan ol yine gel' çağrısıyla bilinen ve Mesnevi eseriyle tüm dünyada tanınan 13. yüzyıl düşünür ve mutasavvıfı kimdir?
+Benzeri, oyunda vardı: Mesnevi’nin yazarı kimdir?
+
+TAR_017. Antik Roma'da halkın eğlenmesi için gladyatör dövüşlerinin yapıldığı büyük arena hangisidir?
+Benzeri, pakette ikinci kez: İtalya'nın başkenti Roma'da MS 80 yılında tamamlanan ve gladyatör dövüşlerine ev sahipliği yapan dev amfi tiyatro hangisidir?
+
+SPO_001. FIFA Dünya Kupası tarihinde en fazla şampiyonluk yaşayan milli takım hangisidir?
+Benzeri, pakette ikinci kez: Dünya Kupası futbol turnuvasını en çok kazanan ülke hangisidir?
+
+GK_752. Akıllı telefonlarda veya bilgisayarlarda yazılım güncellemeleriyle düzeltilen, programlardaki beklenmedik hata veya aksaklıklara genel olarak ne ad verilir?
+Benzeri, pakette ikinci kez: Yazılım hatalarına bilgisayar jargonunda genel olarak ne ad verilir?

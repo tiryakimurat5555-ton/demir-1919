@@ -301,6 +301,11 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   köprü başına yarım saniyede tek vuruş çıktığı için birlikte vuranların biri hiç duyulmuyordu. Artık yürüyen her kart, iki yandan da (kendininki kısık), köprü başına en çok üç ses: `yuruyenler`, kesintisiz ve yürüdüğü kadar; khy sesleri silindi. Vuruş ve ölüm sınırı motorda kart başınadır (`duy`, SUNUCU İŞİ).
   Adımın temposu birimin hızına göre değişmez (yavaşlatılan ya da hızlanan birimde ses aynı hızda). Telefonda denenmedi.
 
+- 32.0 (2 Ocak, Murat yazısız gönderdi: bilgi_yarismasi_soru_bankasi.zip, 3300 soru): Bilgi Yarışması'na 2776 Türkçe soru. Çeviren araclar/soru/banka.py (elenen, düzeltilen, çakışan listeleri içinde); sonuç belgeler/SORU-BANKASI.txt.
+  Banka YALNIZ SUNUCUDA: sunucu/sorularTr.js, worker.js `bankaKoy`. Çevrilmedi; masadaki her oyuncunun dili Türkçe ise sorulur (`dil` isteği, `m.turkce`), yoksa SORULAR'daki 572 soru. Numarası 10000'den başlar, yeni soru sona eklenir.
+  Benim eklerim: "Soruların zorluğu" ayarı (yalnız Türkçe uygulamada görünür), Karışık'ta konular sırayla, açıklama kendiliğinden okunmaz, durum satırının rotorunda "Önceki sorunun açıklaması". Doğru şıkkın yanındaki parantez cevabı ele veriyordu, kalktı; doğru şık yine de soruların yüzde 39'unda en uzunu.
+  Eskiyebilecek sorular (rekor, ödül, kural) bankadadır: yanlış bildirilirse banka.py'de düzelt. TELEFONDA DENENMEDİ.
+
 ## Ses kuralı
 - Murat (27 Aralık): "bu kuralı mevcut tüm oyunlara uygulayıp yeniden efektler üretmelisin ve bundan sonra da". Bütün oyunlarda ses tarifi kartın, taşın, hamlenin oyunda yaptığı işe göre yazılır (belgeler/SES-TEMALARI.md "Ses tarifi yazma kuralı"). Yeni oyunda sorulmadan uygulanır.
 
@@ -316,7 +321,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - Murat (26 Aralık): "Dakika yemeyen güncellemeleri bana tekrardan sormadan yayınlayabilirsin… düzelttikten sonra tekrar sormana gerek yok". İstediği düzeltme bitip sınanınca main'e sormadan gönderilir (bu depo herkese açık, dakika gitmez).
   Kapsam yalnız uygulama güncellemesi: sunucu yenilemesi (gizli Deneme deposu, yaklaşık 2 dakika) ve APK derlemesi için yine sorulur.
 - Murat (27 Aralık): "Dakika harcayan güncellemeleri biriktirip toptan göndeririz". Sunucu işi bitince hemen yenileme teklif etme; burada biriktir, o isteyince ya da birkaç iş olunca tek seferde sor.
-  SUNUCUDA BEKLEYEN: 31.3 ve 31.4, Kule Hattı: olaylarda kart numarası, birlikte vuran birimlerin hepsinin duyulması.
+  SUNUCUDA BEKLEYEN: 31.3 ve 31.4, Kule Hattı: olaylarda kart numarası, birlikte vuran birimlerin hepsinin duyulması. 32.0, soru bankası.
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,
   EXPO_GO_BAGLANTISI satırı. Anahtar yoksa atlar; o zaman Expo iş akışı yayin.yml (mcp workflow_run).
 - runtimeVersion = sürüm 1.0.0. Aethelis APK'sı main kanalı 0.1.0'da; ona güncelleme gitmez.

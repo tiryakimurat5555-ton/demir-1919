@@ -6,6 +6,7 @@ import { Bolum, Sayfa, SecimSatiri, Satir, Tas, Yazi } from '../arayuz/bilesen';
 import { OBEKLER, oyunBul } from '../oyunlar';
 import { ayarYaz, useAyar } from '../arayuz/ayarlar';
 import { cevrimici } from '../sunucu';
+import { dilKodu } from '../dil';
 import { OyunSimge } from '../arayuz/gorsel';
 
 const SURE = [[0, 'Süresiz'], [30, '30 saniye'], [60, '1 dakika'], [120, '2 dakika']];
@@ -20,7 +21,7 @@ export function OyunListesi({ oyunlar, sec, eylemler }) {
 export const kisi = (o) => (o.enAz === o.enCok ? `${o.enAz} kişi` : `${o.enAz} ile ${o.enCok} kişi`);
 export const Kurallar = ({ o }) => <>{<Yazi agirlik="kalin" stil={{ marginBottom: ARA.m }}>{`${o.ozet} ${kisi(o)}, yaklaşık ${o.sure}.`}</Yazi>}{o.kurallar.map((k, i) => <Yazi key={i} stil={{ marginBottom: ARA.m }}>{k}</Yazi>)}{(o.cesitler || []).length ? <Bolum ad="Çeşitler" stil={{ marginTop: ARA.s }}>{o.cesitler.map(([ad, m]) => <Yazi key={ad} stil={{ marginBottom: ARA.m }}><Yazi agirlik="kalin">{ad}. </Yazi>{m}</Yazi>)}</Bolum> : null}</>;
 // Seçilen türde işe yaramayan seçenekler gösterilmez
-export const gorunenAyarlar = (o, ayar, n) => (o.ayarlar || []).filter((s) => !s.goster || s.goster(ayar, n));
+export const gorunenAyarlar = (o, ayar, n) => (o.ayarlar || []).filter((s) => !s.goster || s.goster(ayar, n, dilKodu()));
 // Özet: ilk seçenek (çoğunda tür) ve yalnız değiştirilmiş olanlar
 export const ayarMetni = (o, ayar, n) => { const l = gorunenAyarlar(o, ayar, n), y = kapaliSay(l, ayar); return [...l.filter((s, i) => !s.grup && (!i || ayar[s.id] !== s.v)).map((s) => `${s.ad}: ${(s.secenekler.find((x) => x[0] === ayar[s.id]) || [])[1]}`), y ? `${y} kart kapalı` : ''].filter(Boolean).join('. '); };
 const kapaliSay = (l, ayar) => l.filter((s) => s.grup && ayar[s.id] === 'kapali').length;
