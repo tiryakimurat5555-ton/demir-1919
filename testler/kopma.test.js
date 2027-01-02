@@ -29,10 +29,10 @@ test('bekleyen masada öteki bağlıysa masa ona geçer', async () => {
   expect(iyi(await s.i('b', 'masam')).koltuklar[0].kopuk).toBe(true); s.git(601); const g = iyi(await s.i('b', 'masam')); expect(g.kurucu).toBe(true); expect(g.koltuklar.map((k) => k.ad)).toEqual(['Bahar']);
 });
 test('oyunda 45 saniye sonra bot geçer, dönünce bot gider', async () => {
-  const [s, m] = await oyun(); m.d.sira = 0; s.koptu('a'); s.git(44); expect(m.koltuklar[0].vekil).toBe(undefined); expect(m.d.sira).toBe(0); s.git(9);
+  const [s, m] = await oyun(); m.d.sira = 0; s.koptu('a'); s.git(44); expect(m.koltuklar[0].vekil).toBe(undefined); expect(m.d.sira).toBe(0); s.git(6);
   expect(m.koltuklar[0].vekil).toBe(true); expect(m.d.sira).toBe(1); expect(soz(m, 'yerine bot oynuyor')).toBe(1);
   // Sonraki sıralarda yeniden 45 saniye beklenmez
-  const g = iyi(await s.i('b', 'masam')), h = g.g.bolgeler.find((b) => b.el).ogeler[0].h; iyi(await s.i('b', 'hamle', { h })); expect(m.d.sira).toBe(0); s.git(9); expect(m.d.sira).toBe(1); expect(soz(m, 'yerine bot oynuyor')).toBe(1);
+  const g = iyi(await s.i('b', 'masam')), h = g.g.bolgeler.find((b) => b.el).ogeler[0].h; iyi(await s.i('b', 'hamle', { h })); expect(m.d.sira).toBe(0); s.git(5); expect(m.d.sira).toBe(1); expect(soz(m, 'yerine bot oynuyor')).toBe(1);
   await gir(s, 'a', 'Ahmet'); expect(m.koltuklar[0]).toMatchObject({ ad: 'Ahmet', h: 'ahmet' }); expect(m.koltuklar[0].vekil).toBe(undefined); expect(soz(m, 'geri döndü')).toBe(1); expect(iyi(await s.i('a', 'masam')).ben).toBe(0);
   m.d.sira = 0; s.zamanla(m); s.git(300); expect(m.d.sira).toBe(0); expect(m.koltuklar.length).toBe(2);
 });

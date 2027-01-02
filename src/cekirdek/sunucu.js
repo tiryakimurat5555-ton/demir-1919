@@ -268,6 +268,7 @@ export class SunucuCekirdegi {
     const s = m.koltuklar[m.d.sira];
     if (!s) return;
     const bot = botMu(s);
+    if (!bot) m.sozNo = m.no; // insanın sırası gelene dek olanlar artık okunmuş sayılır
     if (!bot && !m.sure) return;
     const bekle = bot ? Math.max(HIZLAR[m.hiz] || HIZLAR.normal, es || !m.koltuklar.some((q) => !botMu(q)) ? 0 : sozBekle(m)) : es ? Math.max(0, m.esSon[m.d.sira].son - this.simdi()) : m.sure * 1000;
     if (!bot) m.sonAn = this.simdi() + bekle;
