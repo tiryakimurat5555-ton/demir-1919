@@ -42,7 +42,7 @@ function vurul(c, e, d, uzak, kim) {
   if (kim) kim.ver = (kim.ver || 0) + Math.min(d, e.h); e.h -= d; e.vr = 0; if (e.h <= 0) oldu(c, e);
 }
 function oldu(c, u) {
-  const q = KART[u.c], o = q.oz; u.h = 0; if (c.ot[u.l] <= 0 || q.iksir >= 5) { c.ot[u.l] = 0.3; de(c, undefined, 'ol', { o: q.olum, c: u.c, l: u.l, x: Math.round(u.x * 10) / 10 }); } if (o.iksir) { const D = c.D[u.k]; D.ix = Math.min(10, D.ix + 1); } if (sn(u.c) === 'y' && u.om > 0) ikisi(c, 'yikildi', () => ({ c: u.c }));
+  const q = KART[u.c], o = q.oz; u.h = 0; if (duy(c, `o${u.k}${u.l}${u.c}`, 0.3) || q.iksir >= 5) { de(c, undefined, 'ol', { o: q.olum, c: u.c, l: u.l, x: Math.round(u.x * 10) / 10 }); } if (o.iksir) { const D = c.D[u.k]; D.ix = Math.min(10, D.ix + 1); } if (sn(u.c) === 'y' && u.om > 0) ikisi(c, 'yikildi', () => ({ c: u.c }));
   if (u.sh) { ikisi(c, 'sahte', (k) => ({ l: u.l, ben: k === u.k ? 1 : 0 })); return; } if (o.lav) c.hz.push({ k: u.k, l: u.l, x: u.x, s: 3, d: o.lav, a: 0.4, yer: 1 });
   if (u.kp) return; if (o.patla) { c.U.forEach((e) => { if (e.k !== u.k && e.l === u.l && e.h > 0 && Math.abs(e.x - u.x) <= 0.45) { if (o.don) e.d = Math.max(e.d || 0, o.don); vurul(c, e, o.patla); } }); const [K, kx, j] = onK(c, u.k, u.l); if (Math.abs(kx - u.x) <= 0.45) kuleVur(c, u.k, K, j, u.l, o.patla); if (q.id !== 'zeplin') de(c, undefined, 'vur', { v: o.don ? 'anka' : 'bomba', l: u.l, x: u.x }); }
   if (o.bol) { const i = NO[o.bol[0]]; cikar(c, u.k, i, u.l, kendi(u.k, u.x), { n: o.bol[1], dogdu: true }); ikisi(c, 'bolundu', (k) => ({ c: u.c, y: i, n: o.bol[1], l: u.l, ben: k === u.k ? 1 : 0 })); }
@@ -53,7 +53,9 @@ function kuleVur(c, k, K, j, l, d) {
   if (K.h <= 0) { if (j === 2) return bitir(c, k, 'kale'); c.ist[k].kule++; ikisi(c, 'dustu', (q) => ({ l: j, ben: q === r ? 1 : 0 })); if (!c.K[r][2].uyan) { c.K[r][2].uyan = true; ikisi(c, 'uyandi', (q) => ({ ben: q === r ? 1 : 0 })); } if (c.ani) bitir(c, k, 'ani'); }
 }
 function bitir(c, w, neden) { if (c.bitti) return; c.bitti = { w, neden }; c.faz = 'bitti'; }
-const ses = (c, v, u) => { if (v && c.vt[u.l] <= 0) { c.vt[u.l] = 0.5; de(c, undefined, 'vur', { v, c: u.c, l: u.l, x: Math.round(u.x * 10) / 10, k: u.k, ...(c.kv ? { kl: 1 } : {}) }); c.kv = 0; } };
+// Aynı köprüde vuran her birim duyulur: yalnız aynı yanın aynı kartı yarım saniye içinde yinelenmez (31.4'e dek köprü başına tek vuruş çıkıyor, birlikte vuranların biri hiç duyulmuyordu)
+const duy = (c, a, s) => { c.sz = c.sz || {}; if (c.sz[a] > c.t) return false; c.sz[a] = c.t + s - 0.01; return true; };
+const ses = (c, v, u) => { if (v && duy(c, `v${u.k}${u.l}${v}${u.c}`, 0.5)) { de(c, undefined, 'vur', { v, c: u.c, l: u.l, x: Math.round(u.x * 10) / 10, k: u.k, ...(c.kv ? { kl: 1 } : {}) }); c.kv = 0; } };
 function saldir(c, u, t, K) {
   const q = KART[u.c], o = q.oz; let d = u.sh ? 0 : q.hasar * (u.kp ? 0.75 : 1), huc = false; if ((o.hucum && u.hu >= 2) || o.carp) { if (o.hucum) { d *= 2; huc = true; } if (kur_(c, 'kanli')) d *= 1.25; } if (u.hu !== undefined) u.hu = 0; const uzak = q.menzil > 0.4, vs = u.sh ? 'aynasahte' : q.vur;
   if (o.gulle) { c.gul.push({ s: o.gulle, k: u.k, l: u.l, x: t ? t.x : K[1], d, a: q.alan, u, ...(t ? {} : { j: K[2] }) }); ses(c, vs, u); return; }
@@ -63,7 +65,7 @@ function saldir(c, u, t, K) {
       if (o.kement && oz(e).uc) { if (!(e.yr > 0)) { ikisi(c, 'indi', (k) => ({ c: e.c, l: e.l, ben: k === e.k ? 1 : 0 })); de(c, undefined, 'vur', { v: 'kementcek', l: u.l, x: Math.round(e.x * 10) / 10, k: u.k }); } e.yr = o.kement; } if (o.sersem) { e.d = Math.max(e.d || 0, o.sersem); e.is = 0; if (e.hu !== undefined) e.hu = 0; } if (o.it && sn(e.c) !== 'y') { const g = (sn(e.c) === 'g' || KART[e.c].iksir >= 6 ? PAY.itA : PAY.itH); e.x = dunya(e.k, Math.max(0, kendi(e.k, e.x) - g)); if (e.hu !== undefined) e.hu = 0; } vurul(c, e, x, uzak, u); };
     if (q.alan) { const m = o.sarsar ? u.x : t.x; c.U.filter((e) => e.k !== u.k && e.l === u.l && e.h > 0 && gecerli(q, e) && Math.abs(e.x - m) <= q.alan).forEach(vur); } else if (o.zincir) { const e = dus(c, u).filter((e) => e !== t && gecerli(q, e) && Math.abs(e.x - t.x) <= o.zincir).sort((a, b) => Math.abs(a.x - t.x) - Math.abs(b.x - t.x))[0]; vur(t); if (e) vur(e); } else if (o.cift) dus(c, u).filter((e) => gecerli(q, e) && Math.abs(e.x - u.x) <= q.menzil).sort((a, b) => Math.abs(a.x - u.x) - Math.abs(b.x - u.x)).slice(0, o.cift).forEach(vur); else vur(t);
     if (o.havuz) c.hz.push({ k: u.k, l: u.l, x: t.x, s: 3, d: o.havuz, a: 0.25, yer: 1 });
-  } else { if (o.kor) d *= PAY.havan; kuleVur(c, u.k, K[0], K[2], u.l, d); if (!c.bitti && c.vt[u.l] <= 0.2) { c.vt[u.l] = 0.5; de(c, undefined, 'vur', { v: vs, c: u.c, l: u.l, x: Math.round(u.x * 10) / 10, k: u.k, kule: 1 }); } u.ver = (u.ver || 0) + d; if (o.carp) { u.h = 0; oldu(c, u); } return; }
+  } else { if (o.kor) d *= PAY.havan; kuleVur(c, u.k, K[0], K[2], u.l, d); if (!c.bitti && duy(c, `v${u.k}${u.l}${vs}${u.c}`, 0.5)) { de(c, undefined, 'vur', { v: vs, c: u.c, l: u.l, x: Math.round(u.x * 10) / 10, k: u.k, kule: 1 }); } u.ver = (u.ver || 0) + d; if (o.carp) { u.h = 0; oldu(c, u); } return; }
   ses(c, huc ? 'boynuz' : vs, u); if (o.sifa) iyi(c, u, o.sifa);
 }
 const iyi = (c, u, n) => c.U.forEach((e) => { if (e.k === u.k && e.l === u.l && e.h > 0 && e !== u && sn(e.c) !== 'y' && Math.abs(e.x - u.x) <= 0.8) { const a = Math.min(e.m - e.h, n); e.h += a; u.ver = (u.ver || 0) + a; } });
@@ -109,7 +111,7 @@ function birim(c, u) {
   const kx = kendi(u.k, u.x), v = ((DT / (q.hiz * PAY.yol)) * hiz * (ucar(u) && kur_(c, 'ruzgarli') ? 1.2 : 1) * (!ucar(u) && kur_(c, 'buz') && kx > 1.6 && kx < 2.4 ? 0.85 : 1) * (u.hu >= 2 ? 1.25 : 1)); if (u.hu !== undefined && yon > 0) u.hu += DT; u.x = dunya(u.k, Math.max(0, Math.min(K[2] === 2 ? 4.6 : 3.9, kx + v * yon))); u.yu = 1;
 }
 function kuleler(c) {
-  for (const k of [0, 1]) for (let j = 0; j < 3; j++) { const K = c.K[k][j]; if (K.h <= 0 || !K.uyan) continue; if (K.d > 0) { K.d -= DT; continue; } if ((K.a -= DT) > 0) continue; let t = null, en = 9; for (const u of c.U) { if (u.k === k || u.h <= 0 || (j < 2 ? u.l !== j : c.K[k][u.l].h > 0)) continue; const d = kendi(k, u.x) + (j === 2 ? 0.7 : 0); if (d <= PAY.menzil && d < en) { en = d; t = u; } } if (t) { K.a = 1; vurul(c, t, j === 2 ? PAY.kale : PAY.ok, true); if (c.vt[t.l] <= 0.1) { c.vt[t.l] = 0.4; de(c, undefined, 'vur', { v: 'kuleok', l: t.l, x: dunya(k, 0), k }); } } }
+  for (const k of [0, 1]) for (let j = 0; j < 3; j++) { const K = c.K[k][j]; if (K.h <= 0 || !K.uyan) continue; if (K.d > 0) { K.d -= DT; continue; } if ((K.a -= DT) > 0) continue; let t = null, en = 9; for (const u of c.U) { if (u.k === k || u.h <= 0 || (j < 2 ? u.l !== j : c.K[k][u.l].h > 0)) continue; const d = kendi(k, u.x) + (j === 2 ? 0.7 : 0); if (d <= PAY.menzil && d < en) { en = d; t = u; } } if (t) { K.a = 1; vurul(c, t, j === 2 ? PAY.kale : PAY.ok, true); if (duy(c, `k${k}${t.l}`, 0.4)) { de(c, undefined, 'vur', { v: 'kuleok', l: t.l, x: dunya(k, 0), k }); } } }
 }
 export function adim(c) {
   if (c.bitti) return; if (c.dur > 0) { c.dur -= DT; return; }

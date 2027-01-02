@@ -297,6 +297,10 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
   Sesin hangi karttan geldiğini sunucu artık olayda söyler (`c`); yüklenene kadar uygulama köprüdeki en yakın uygun birimden bulur (`kimden`, botlu maçlarda yüzde 99 doğru). Yürüyüş artık karta bağlıdır: sürüde en öndeki değişince baştan başlamaz.
   Yönergeye rağmen yapılmayan: süvari hücumunda 1,15 hız (isteğe bağlıydı). Sentor döngüsünün sonunda dosyanın kendi 0,45 saniyelik boşluğu var. Ölçümle yerleştirildi, kulakla dinlenmedi, telefonda denenmedi.
 
+- 31.4 (2 Ocak, Bahtiyar, Murat iletti: "sesleri sahadaki birimlerle eşleştirdimi sanki bazı birimler için halen problemler var", "seslerle atılan adımları eşliyomu"). Her birim tek tek sahaya sürülüp dökülünce bulunanlar: kendi birimlerinin yürüyüşü hiç çalmıyordu; khb'si olmayan on birimin adımı dursa da 1,7 saniyede bir çalıyordu;
+  köprü başına yarım saniyede tek vuruş çıktığı için birlikte vuranların biri hiç duyulmuyordu. Artık yürüyen her kart, iki yandan da (kendininki kısık), köprü başına en çok üç ses: `yuruyenler`, kesintisiz ve yürüdüğü kadar; khy sesleri silindi. Vuruş ve ölüm sınırı motorda kart başınadır (`duy`, SUNUCU İŞİ).
+  Adımın temposu birimin hızına göre değişmez (yavaşlatılan ya da hızlanan birimde ses aynı hızda). Telefonda denenmedi.
+
 ## Ses kuralı
 - Murat (27 Aralık): "bu kuralı mevcut tüm oyunlara uygulayıp yeniden efektler üretmelisin ve bundan sonra da". Bütün oyunlarda ses tarifi kartın, taşın, hamlenin oyunda yaptığı işe göre yazılır (belgeler/SES-TEMALARI.md "Ses tarifi yazma kuralı"). Yeni oyunda sorulmadan uygulanır.
 
@@ -312,7 +316,7 @@ Kayıt kullanıcı adı + parola. Şimdilik sunucuya bağlamak zorunlu değil am
 - Murat (26 Aralık): "Dakika yemeyen güncellemeleri bana tekrardan sormadan yayınlayabilirsin… düzelttikten sonra tekrar sormana gerek yok". İstediği düzeltme bitip sınanınca main'e sormadan gönderilir (bu depo herkese açık, dakika gitmez).
   Kapsam yalnız uygulama güncellemesi: sunucu yenilemesi (gizli Deneme deposu, yaklaşık 2 dakika) ve APK derlemesi için yine sorulur.
 - Murat (27 Aralık): "Dakika harcayan güncellemeleri biriktirip toptan göndeririz". Sunucu işi bitince hemen yenileme teklif etme; burada biriktir, o isteyince ya da birkaç iş olunca tek seferde sor.
-  SUNUCUDA BEKLEYEN: 31.3, Kule Hattı olaylarında kart numarası (acil değil, uygulama onsuz da çalışır).
+  SUNUCUDA BEKLEYEN: 31.3 ve 31.4, Kule Hattı: olaylarda kart numarası, birlikte vuran birimlerin hepsinin duyulması.
 - main'e gönderim → .github/workflows/expo-guncelleme.yml (testler + eas update --branch masabasi) → kayıt `yayin-kaydi` dalında,
   EXPO_GO_BAGLANTISI satırı. Anahtar yoksa atlar; o zaman Expo iş akışı yayin.yml (mcp workflow_run).
 - runtimeVersion = sürüm 1.0.0. Aethelis APK'sı main kanalı 0.1.0'da; ona güncelleme gitmez.

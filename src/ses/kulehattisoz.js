@@ -4,33 +4,38 @@ import { DUYURU, KART, KURAL, YON } from '../oyunlar/kulehattiveri';
 const SG = ['s', 'g'], uz = (x, ben) => (ben ? 4 - x : x), yakin = (x, ben) => 1 - 0.17 * Math.max(0, Math.min(4, uz(x, ben)));
 // Birime özel sesler (2 Ocak güncellemesi): khb kesintisiz yürüyüş, khw vuruş, khq yıkılış. Listede olmayan kart türünün ortak sesini çalar
 export const OZEL = {
-  b: new Set('piyade okcu izci mizrakli suvari arbaletci tufekci kocbasi sifaci sancaktar sovalye balyoz kusatma golem celik alevkoc kalkanaraba sahin ejderha anka kartal melek gargoyle atesbuyu buzbuyu elektrik zehir rahip klon isinla ruzgar kurt minotor hydra sentor kiklop trol siren silindir zeplin akrep semender'.split(' ')),
+  b: new Set('piyade okcu izci mizrakli suvari arbaletci tufekci kocbasi sifaci sancaktar sovalye balyoz kusatma golem celik alevkoc kalkanaraba sahin ejderha anka kartal melek gargoyle atesbuyu buzbuyu elektrik zehir rahip klon isinla ruzgar kurt minotor hydra sentor kiklop trol siren silindir zeplin akrep semender tank balon yarasa iskelet kement lagim kizak albatros ayna miknatis'.split(' ')),
   w: new Set('okcu izci mizrakli tufekci kocbasi sifaci sancaktar balyoz kusatma celik kalkanaraba sahin melek atesbuyu rahip klon iskelet kiklop trol'.split(' ')),
   q: new Set('piyade okcu izci mizrakli suvari arbaletci tufekci kocbasi sifaci sancaktar sovalye balyoz kusatma tank golem celik alevkoc kalkanaraba sahin yarasa ejderha anka balon kartal melek gargoyle atesbuyu buzbuyu elektrik zehir rahip klon isinla ruzgar kurt iskelet minotor hydra sentor kiklop trol siren'.split(' ')),
 };
 // Olayın hangi karttan geldiği: 31.3 sunucusu söyler (p.c), daha eskisinde köprüdeki en yakın uygun birimden bulunur. s: olayın sahadaki durumu (ölümde bir önceki)
-export function kimden(p, ben, s, alan, deger) {
+export function kimden(p, ben, s, alan, deger, once) {
   if (p.c !== undefined) return KART[p.c]; let e = null, en = 0.9; const x0 = uz(p.x, ben);
   for (const u of (s && s.U) || []) { const q = KART[u[1]]; if (u[2] !== p.l || q[alan] !== deger || (p.k !== undefined && !!u[0] !== (p.k === ben))) continue; const d = Math.abs(u[3] - x0); if (d < en) { en = d; e = q; } }
-  return e;
+  return e || (once ? kimden(p, ben, once, alan, deger) : null); // vururken ölen birim önceki durumdadır
 }
 const sahinSay = [0, 0]; // şahin 2 ya da 3 kez ilk sesiyle, sonra 1 kez öbürüyle vurur
 const vurus = (id, l) => { if (id !== 'sahin') return `khw${id}`; if (sahinSay[l] <= 0) { sahinSay[l] = 2 + Math.floor(Math.random() * 2); return 'khwsahinoz'; } sahinSay[l]--; return 'khwsahin'; };
 export function olaySesi(o, ben, s, once) {
   const p = o.p || {}, y = SG[p.l]; switch (o.kod) {
-    case 'kart': return [`khc${KART[p.c].id}${y}`, p.k === ben ? 0.8 : 1]; case 'vur': { const q = p.kl ? null : kimden(p, ben, s, 'vur', p.v); return [`${q && q.vur === p.v && OZEL.w.has(q.id) ? vurus(q.id, p.l) : `khv${p.kl ? 'kalkan' : p.v}`}${y}`, (p.kule ? 0.85 : 0.7) * yakin(p.x, ben)]; } case 'dogur': return [`khv${p.v}${y}`, 0.6 * yakin(p.x, ben)]; case 'yuru': { const e = enYakin(s, p.l); return e && OZEL.b.has(KART[e[1]].id) ? null : [`khy${p.y}${y}`, 0.6 * yakin(p.x, ben) ** 1.5]; }
+    case 'kart': return [`khc${KART[p.c].id}${y}`, p.k === ben ? 0.8 : 1]; case 'vur': { const q = p.kl ? null : kimden(p, ben, s, 'vur', p.v, once); return [`${q && q.vur === p.v && OZEL.w.has(q.id) ? vurus(q.id, p.l) : `khv${p.kl ? 'kalkan' : p.v}`}${y}`, (p.kule ? 0.85 : 0.7) * yakin(p.x, ben)]; } case 'dogur': return [`khv${p.v}${y}`, 0.6 * yakin(p.x, ben)];
+    // 'yuru' olayı eski uygulamalar içindir; yürüyüş artık birimin gerçekten yürüdüğü sürece çalan döngüdür (yuruyenler)
     case 'ol': { const q = kimden(p, ben, once || s, 'olum', p.o); return [`${q && OZEL.q.has(q.id) ? `khq${q.id}` : `kho${p.o}`}${y}`, 0.65 * yakin(p.x, ben)]; }
     case 'kulecan': case 'dustu': return [`kh${o.kod === 'dustu' ? 'yikil' : 'kulevur'}${p.l === 2 ? '' : y}`, p.ben ? 1 : 0.75]; default: { const d = DUYURU[o.kod]; return d && d.ses ? [`kh${d.ses}`, 0.9] : null; }
   }
 }
-// Kesintisiz yürüyen birim (ses/kuleyuru.js): köprüde sana en yakın düşman yürüyorsa ve sesi döngüyse
-const enYakin = (s, l) => { let e = null; if (s && s.U) for (const u of s.U) if (!u[0] && u[2] === l && KART[u[1]].yuru && (!e || u[3] < e[3])) e = u; return e; };
-export function yuruyen(s, l) { if (s.faz !== 'savas' || !s.U) return null; const e = enYakin(s, l); return e && e[7] && OZEL.b.has(KART[e[1]].id) ? { i: e[6], id: KART[e[1]].id, ses: 0.6 * (1 - 0.17 * Math.max(0, Math.min(4, e[3]))) ** 1.5 } : null; }
+// Yürüyüş (ses/kuleyuru.js): birim yürüdüğü sürece çalar, durduğu anda susar. İki yan da duyulur, kendi birimlerin daha kısıktır
+export const ENCOK = 3, YURU_KART = (c) => (KART[c].id === 'kaya' ? 'golem' : KART[c].id);
+export function yuruyenler(s, l, calan = {}) { // her kart (yanına göre) bir kez, en yakın olanıyla; en çok ENCOK ses: önce en yakın düşman, sonra gür olanlar
+  if (s.faz !== 'savas' || !s.U) return []; const G = {};
+  for (const u of s.U) { const id = YURU_KART(u[1]); if (u[2] !== l || !u[7] || !OZEL.b.has(id)) continue; const a = `${u[0] ? 'b' : 'r'}${id}`, v = (u[0] ? 0.42 : 0.6) * (1 - 0.17 * Math.max(0, Math.min(4, u[3]))) ** 1.5; if (!G[a] || v > G[a].ses) G[a] = { a, id, ben: !!u[0], ses: v }; }
+  const L = Object.values(G), yakin1 = L.filter((q) => !q.ben).sort((a, b) => b.ses - a.ses)[0], p = (q) => q.ses + (q === yakin1 ? 9 : 0) + (calan[q.a] ? 0.1 : 0); return L.sort((a, b) => p(b) - p(a)).slice(0, ENCOK);
+}
 export function yuruyusDuzeni(calan) {
-  const A = [null, null], kes = (l) => { if (A[l]) { A[l].o.kapat(); A[l] = null; } };
+  const A = [{}, {}], kes = (l, a) => { A[l][a].kapat(); delete A[l][a]; };
   return {
-    durum(s) { for (const l of [0, 1]) { const q = yuruyen(s, l), a = A[l]; if (q && a && a.id === q.id) a.o.ses(q.ses); /* sürüde en öndeki değişince baştan çalmaz */ else { kes(l); if (q) A[l] = { id: q.id, o: calan(`khb${q.id}${'sg'[l]}`, q.ses) }; } } },
-    kapat() { kes(0); kes(1); },
+    durum(s) { for (const l of [0, 1]) { const Q = yuruyenler(s, l, A[l]); for (const a in A[l]) if (!Q.some((q) => q.a === a)) kes(l, a); for (const q of Q) if (A[l][q.a]) A[l][q.a].ses(q.ses); else A[l][q.a] = calan(`khb${q.id}${'sg'[l]}`, q.ses); } },
+    kapat() { for (const l of [0, 1]) for (const a in A[l]) kes(l, a); },
   };
 }
 export const olaySozu = (o) => { const d = DUYURU[o.kod], x = d && d.m; return (typeof x === 'function' ? x(o.p || {}) : x) || ''; };

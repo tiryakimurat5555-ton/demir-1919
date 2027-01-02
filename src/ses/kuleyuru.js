@@ -1,6 +1,6 @@
 // Kule Hattı: birimlerin kesintisiz yürüyüşü (khb…). Başlangıç ve ardından süren döngü TEK dosyadadır (kulehattiek.py), ek yeri bu yüzden kusursuzdur.
 // Birim yürümeye başlayınca baştan çalar; durduğu, vurduğu ya da öldüğü anda susar, vuruş sesi yerini alır. Yeniden yürürse yeniden başlar.
-// Öteki yürüyüşler gibi yalnız köprüde sana en yakın düşman duyulur. Hangi köprüde ne duyulacağı kulehattisoz.js `yuruyusDuzeni`.
+// Köprüde yürüyen her kart (iki yandan da, en çok üç) duyulur. Hangi köprüde ne duyulacağı kulehattisoz.js `yuruyusDuzeni`.
 import { ac, adres, paketli } from './paket';
 import { yeniOynatici } from './ses';
 import { birak } from './havuz';

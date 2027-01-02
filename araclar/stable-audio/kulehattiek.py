@@ -27,9 +27,9 @@ def ekle(l, g=int(.004 * SR)):
     for i, x in enumerate(l): x = x.copy(); x[:g] *= w if i else 1; x[-g:] *= w[::-1] if i < len(l) - 1 else w[::-1]; y[k:k + len(x)] += x; k += len(x) - g
     return y
 BOY = dict(H=10, OH=12, O=15, Y=24)
-def yuru(ad, bas, donler, boy, sec=None):
+def yuru(ad, bas, donler, boy, sec=None, al_=tam):
     """bas: başlangıç dosyası ya da None, donler: döngü dosyaları, sec(k): k. turda hangi çeşit çalınır"""
-    D = [tam(f) for f in donler]; assert all(np.abs(d).max() > .01 for d in D), ad + ' döngüsü sessiz'
+    D = [al_(f) for f in donler]; assert all(np.abs(d).max() > .01 for d in D), ad + ' döngüsü sessiz'
     D = [d * 10 ** ((-18 - lufs(d)) / 20) for d in D] if len(D) > 1 else D; l = []; b = 0
     if bas: x = tam(bas); i = int(np.argmax(np.abs(x) > .02 * np.abs(x).max())); l = [x[max(0, i - 100):]]; b = len(l[0])
     n = 0; k = 0
