@@ -28,7 +28,7 @@ export default function KuleHatti({ masa, istek, git, ana, say, hataSoyle, bildi
     d.yuru = yuruyusSesi(); const kapat = sunucu().dinle((tur, v) => {
       if (tur !== 'canli' || !v || v.id !== masa.id) return; const x = v.s, once = d.s; d.s = x; setS(x); d.yuru.durum(x); if (!once && x.faz === 'savas' && !x.bas) setSoz('Savaş sürüyor'); if (d.sec !== null && x.el && !x.el.some((q) => q[0] === d.sec)) setSec(null);
       const yeni = v.o.filter((o) => o.no > d.no); if (!yeni.length) return; d.no = yeni[yeni.length - 1].no;
-      const calan = new Set(); yeni.forEach((o) => { const a = olaySesi(o, ben); if (a && !calan.has(a[0]) && calan.size < 5) { calan.add(a[0]); cal(a[0], a[1]); } });
+      const calan = new Set(); yeni.forEach((o) => { const a = olaySesi(o, ben, x, once); if (a && !calan.has(a[0]) && calan.size < 5) { calan.add(a[0]); cal(a[0], a[1]); } });
       const l = yeni.map((o) => ({ m: olaySozu(o), on: onemli(o) })).filter((q) => q.m); if (!l.length) return; const m = [...new Set(l.map((q) => q.m))].join('. '), on = l.some((q) => q.on), simdi = Date.now();
       // Önemli söz öbürünü keser; art arda gelen iki önemli söz de okunur
       if (on) { const ard = simdi - d.onemli < 1400; d.onemli = simdi; setSoz(m); soyle(m, { kes: !ard }); } else { if (simdi - d.onemli > 1400) setSoz(m); soyle(m); }

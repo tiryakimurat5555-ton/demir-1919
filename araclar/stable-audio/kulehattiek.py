@@ -18,10 +18,7 @@ L['khcakrep'] += ['spawn_kristal_akrep2', 'spawn_kristal_akrep3']; L['khoakrep']
 for a in ('akrep', 'semender'): L['khv' + a] += [f'atk_{AD[a]}{i}' for i in (2, 3)]
 L['khclagim'], L['khvlagimcik'] = ['move_lagim_kazici'], ['spawn_lagim_kazici']  # kart sürülünce kazar, yüzeye çıkınca çıkış sesi
 L |= dict(khvkizakvar=['hit_topcu_kizagi'], khvalbahazir=['charge_firtina_albatrosu'], khvaynasahte=['atk2_ayna_yanilsamaci'], khvkementcek=['pull_kementli_avci'], khvmiknatiscek=['pull_miknatis_ustasi'], khcters=['spell_ters_ruzgar'], khcgecit=['spell_cift_yonlu_gecit', 'spell_cift_yonlu_gecit2'])
-kul = set()
-for ad, l in L.items():
-    for no, b in enumerate(l, 1): kul.add(b); t = ad[:3]; iki(ad, no, sinir(son(al(b), .05), -18 if t == 'khy' else -17 if t in ('khv', 'kho') else -15.8))
-# Kesintisiz yürüyüş tek dosyadır: başlangıç + 32 saniye boyunca döngü (en yavaş birimin köprüyü geçmesinden uzun). Örnek örnek eklenir, ek yerinde 4 ms geçiş var, ses düzeyi ikisi için birdir:
+# Kesintisiz yürüyüş tek dosyadır: başlangıç (varsa) + birimin köprüyü geçmesinden uzun süren döngü (BOY: hızlı 10, orta 15, yavaş 24 saniye; Sakin tempo hesaba katıldı). Örnek örnek eklenir, ek yerinde 4 ms geçiş var, ses düzeyi ikisi için birdir:
 # telefonda zamanlayıcıyla birleştirmek boşluk ya da çift vuruş bırakıyordu. Gerçek boy dosyanın kendi kaydındadır (ffmpeg son bloğu sessizlikle doldurur).
 def tam(f):
     y = oku(f); n = int(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'stream=duration_ts', '-of', 'csv=p=0', f], capture_output=True, text=True).stdout.strip().strip(',')); return y[:min(n, len(y))]
@@ -29,8 +26,19 @@ def ekle(l, g=int(.004 * SR)):
     w = np.linspace(0, 1, g); y = np.zeros(sum(map(len, l)) - g * (len(l) - 1)); k = 0
     for i, x in enumerate(l): x = x.copy(); x[:g] *= w if i else 1; x[-g:] *= w[::-1] if i < len(l) - 1 else w[::-1]; y[k:k + len(x)] += x; k += len(x) - g
     return y
-for a in ('silindir', 'zeplin', 'akrep', 'semender'):
-    bas, don = (tam(f'{EK}/sfx_move_{AD[a]}_{x}.ogg') for x in ('start', 'loop')); kul |= {f'move_{AD[a]}_start', f'move_{AD[a]}_loop'}; assert np.abs(don).max() > .01, a + ' döngüsü sessiz'
-    i = int(np.argmax(np.abs(bas) > .02 * np.abs(bas).max())); bas = bas[max(0, i - 100):]; y = ekle([bas] + [don] * int(np.ceil(32 * SR / (len(don) - int(.004 * SR)))))
-    kz = min(10 ** ((-18 - lufs(y[len(bas):])) / 20), 20); y = y * kz; e = maximum_filter1d(np.abs(y), 221); iki('khb' + a, 1, y * uniform_filter1d(np.minimum(1, .9 / (e + 1e-9)), 221), '80k'); print(a, 'başlangıç', round(len(bas) / SR, 3), 'döngü', round(len(don) / SR, 3), 'kazanç', round(20 * np.log10(kz), 1))
-listele(); print('kullanılmayan:', [f for f in sorted(os.path.basename(f)[4:-4] for f in glob.glob(EK + '/sfx_*.ogg')) if f not in kul])
+BOY = dict(H=10, OH=12, O=15, Y=24)
+def yuru(ad, bas, donler, boy, sec=None):
+    """bas: başlangıç dosyası ya da None, donler: döngü dosyaları, sec(k): k. turda hangi çeşit çalınır"""
+    D = [tam(f) for f in donler]; assert all(np.abs(d).max() > .01 for d in D), ad + ' döngüsü sessiz'
+    D = [d * 10 ** ((-18 - lufs(d)) / 20) for d in D] if len(D) > 1 else D; l = []; b = 0
+    if bas: x = tam(bas); i = int(np.argmax(np.abs(x) > .02 * np.abs(x).max())); l = [x[max(0, i - 100):]]; b = len(l[0])
+    n = 0; k = 0
+    while n < boy * SR: d = D[sec(k) if sec else 0]; l.append(d); n += len(d) - int(.004 * SR); k += 1
+    y = ekle(l); kz = min(10 ** ((-18 - lufs(y[b:])) / 20), 20); y = y * kz; e = maximum_filter1d(np.abs(y), 221); iki('khb' + ad, 1, y * uniform_filter1d(np.minimum(1, .9 / (e + 1e-9)), 221), '64k')
+    return f'{ad} {b / SR:.2f}+{len(y) / SR - b / SR:.1f} sn, {20 * np.log10(kz):+.0f} dB'
+if __name__ == '__main__':
+    kul = set()
+    for ad, l in L.items():
+        for no, b in enumerate(l, 1): kul.add(b); t = ad[:3]; iki(ad, no, sinir(son(al(b), .05), -18 if t == 'khy' else -17 if t in ('khv', 'kho') else -15.8))
+    for a, h in dict(silindir='O', zeplin='Y', akrep='H', semender='O').items(): kul |= {f'move_{AD[a]}_start', f'move_{AD[a]}_loop'}; print(yuru(a, f'{EK}/sfx_move_{AD[a]}_start.ogg', [f'{EK}/sfx_move_{AD[a]}_loop.ogg'], BOY[h]))
+    listele(); print('kullanılmayan:', [f for f in sorted(os.path.basename(f)[4:-4] for f in glob.glob(EK + '/sfx_*.ogg')) if f not in kul])

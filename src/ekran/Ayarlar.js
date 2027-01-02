@@ -10,7 +10,7 @@ import { soyle, sus } from '../ses/anlatici';
 import { cevrimici } from '../sunucu';
 import { bildirimBagla, bildirimIzni, bildirimVar, cihazJetonu } from '../arayuz/telefon';
 
-export const SURUM = '31.2';
+export const SURUM = '31.3';
 const TURLER = [['mesaj', 'Özel mesajlar'], ['davet', 'Masa davetleri'], ['istek', 'Arkadaşlık istekleri'], ['kayit', 'Kayıtlı oyuna çağrılar']];
 // Uygulama kapalıyken gelen bildirimler. İzin yoksa tek satır, varsa türler
 function Bildirimler({ profil, setProfil, istek, hataSoyle, bildir }) {
